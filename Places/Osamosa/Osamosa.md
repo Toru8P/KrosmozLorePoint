@@ -43,6 +43,9 @@ One of the [[Divine dimensions]]. The wiki page about it holds little more than 
 | 1 | Osamosa is the divine dimension of Osamodas | [[Osamodas (god)\|Osamodas]] | Unknown | Unknown | reported | [Krosmoz wiki FR: Osamosa](https://krosmoz.fandom.com/fr/wiki/Osamosa) |
 | 2 | It lies within the Inglorium | [[Ingloriom]] | Unknown | Unknown | reported | [Krosmoz wiki FR: Osamosa](https://krosmoz.fandom.com/fr/wiki/Osamosa) |
 | 3 | The dimensions shelter the gods and demons | [[Gods]] | Unknown | Unknown | reported | [Krosmoz wiki FR: Dimensions](https://krosmoz.fandom.com/fr/wiki/Dimensions) |
+| 4 | The adventurer meets the god there in the shape of Mishell | [[Osamodas (god)]], [[Mishell]] | He found this form more fitting for a talk | About 977 | official | WAKFU 1.80 game text, key quest.osamosa.03.14, quest.osamosa.03.15 |
+| 5 | Osamodas makes creatures there that can live through extreme conditions | [[Osamodas (god)]] | He expects that nothing of the old world will remain | About 977 | official | WAKFU 1.80 game text, key content.75.4912, quest.osamosa.03.24 |
+| 6 | The whole dimension is Osamodas himself | [[Osamodas (god)]] | Unknown | About 977 | official | WAKFU 1.80 game text, key quest.osamosa.03.04 |
 
 ## Names and translations
 
@@ -62,10 +65,12 @@ None found.
 
 ## Not known
 
-- What it looks like.
 - When it appeared.
 
 ## Sources
 
 - [Krosmoz wiki FR: Osamosa](https://krosmoz.fandom.com/fr/wiki/Osamosa)
 - [Krosmoz wiki FR: Dimensions](https://krosmoz.fandom.com/fr/wiki/Dimensions)
+- WAKFU 1.80 game text, key quest.osamosa.03.14, quest.osamosa.03.15 ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, key content.75.4912, quest.osamosa.03.24 ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, key quest.osamosa.03.04 ([WAKFU](https://www.wakfu.com/))

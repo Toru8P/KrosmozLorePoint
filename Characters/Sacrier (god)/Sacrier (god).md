@@ -51,6 +51,8 @@ Sacrier was not one of the first ten [[Gods]]; she was a lesser goddess who ente
 | 6 | Rushu protested her admission | [[Rushu]], [[Sacrier (god)\|Sacrier]] | He claimed she was not worthy | When the gods met to welcome Sacrier | official | [Tears of a Goddess (part 2)](https://api.dofusdb.fr/documents/108) (DOFUS book, via DofusDB) |
 | 7 | A tear she shed on the Divine Clock made Bonta and Brakmar's future rebirth possible | [[Sacrier (god)\|Sacrier]] | Compassion | When the gods met to welcome Sacrier | official | [Tears of a Goddess (part 2)](https://api.dofusdb.fr/documents/108) (DOFUS book, via DofusDB) |
 | 8 | She drove demons off Incarnam with rock spikes | [[Sacrier (god)\|Sacrier]] | Young souls cried out | Unknown | official | [Sacrier's Spikes](https://api.dofusdb.fr/documents/286) (DOFUS book, via DofusDB) |
+| 9 | Chaki Triss says Sacrier shed tears on the Clock while passing a test that Rushu imposed for entry to the divine pantheon | [[Sacrier (god)\|Sacrier]], [[Rushu]] | Unknown | Unknown | reported | [DOFUS quest dialogue: The Dawn Shard](https://dofuswiki.fandom.com/wiki/The_Dawn_Shard) (game text copied on the Dofus Wiki) |
+| 10 | One of Sacrier's tears was crushed into rotten ground south-west of Brakmar, where life is said to fight to return | [[Sacrier (god)\|Sacrier]] | Unknown | Unknown | reported | [DOFUS quest dialogue: The Dawn Shard](https://dofuswiki.fandom.com/wiki/The_Dawn_Shard) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -82,3 +84,4 @@ None found.
 - [Gods and Demons](https://api.dofusdb.fr/documents/109) (DOFUS book, via DofusDB)
 - [Sacrier's Spikes](https://api.dofusdb.fr/documents/286) (DOFUS book, via DofusDB)
 - [krosmoz.com: L'avènement de deux nouvelles déesses](http://web.archive.org/web/2016/http://www.krosmoz.com/fr/4-dofus/5-monde-dix-monde-douze/21-avenement-deux-nouvelles-deesses)
+- [DOFUS quest dialogue: The Dawn Shard](https://dofuswiki.fandom.com/wiki/The_Dawn_Shard) (game text copied on the Dofus Wiki)

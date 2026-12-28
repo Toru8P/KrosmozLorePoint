@@ -47,6 +47,7 @@ Grand Master Hogmeiser founded an order of shoemakers. Klime made super powerful
 | 3 | He killed Arthur Luthuthu, sent after him | [[Klime]] | Self-defence, says Klime | Unknown | official | [Klime and Punishment](https://api.dofusdb.fr/documents/204) (DOFUS book, via DofusDB) |
 | 4 | Harebourg approached him for a special project | [[Klime]], [[Count Harebourg]] | Unknown | Unknown | official | [Klime and Punishment](https://api.dofusdb.fr/documents/204) (DOFUS book, via DofusDB) |
 | 5 | A fellow craftsman found him the most twisted man he met | [[Klime]], [[Nileza]] | Unknown | 26 Javian 551 | official | [In Search of Immortality](https://api.dofusdb.fr/documents/592) (DOFUS book, via DofusDB) |
+| 6 | Klime set out to make a creature that thought as he did; one result was the sadistic Psychopump, who believes it has a divine mission to make the dead atone | [[Klime]] | In his pursuit of perfection (English: looking for a new challenge) | Unknown | official | [DOFUS book: Wanted: Psychopump](https://api.dofusdb.fr/documents/355) (DOFUS book, via DofusDB) |
 
 ## Names and translations
 
@@ -72,3 +73,4 @@ None found.
 
 - [Klime and Punishment](https://api.dofusdb.fr/documents/204): facts above
 - [In Search of Immortality](https://api.dofusdb.fr/documents/592): facts above
+- [DOFUS book: Wanted: Psychopump](https://api.dofusdb.fr/documents/355) (DOFUS book, via DofusDB)

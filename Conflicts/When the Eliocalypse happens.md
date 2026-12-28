@@ -28,6 +28,8 @@ The French wiki places the prelude [[Eliocalypse - L'enfant lumiere]] in 649.
 
 The books of the [[Sanctuary of Last Hope]] read as a future age and the wiki gives [[Allisterine]] a death in 1000. Later quests say the Eliocalypse is still coming: [DOFUS quest step: A Tormented Heritage](https://api.dofusdb.fr/quest-steps/3080) (DOFUS quest, via DofusDB).
 
+In WAKFU, about 977, [[Pandora]] says that the disaster comes in a few years (WAKFU 1.80 game text, key content.75.4854) and that it cannot be prevented (content.75.5135).
+
 ## Possible explanations
 
 - Official: Pandora writes that the portal goes back in time ([DOFUS book: Pandora's Notes](https://api.dofusdb.fr/documents/625) (DOFUS book, via DofusDB)), so the Horsemen era can be a future seen from 649.

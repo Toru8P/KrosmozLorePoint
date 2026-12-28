@@ -53,6 +53,9 @@ Xelor is one of the gods who first took shape at [[Incarnam]] ([[Arrival of the 
 | 8 | He foretold that Sacrier's tear would let [[Bonta]] and [[Brakmar]] be reborn and chose not to correct it | [[Xelor (god)\|Xelor]], [[Sacrier (god)\|Sacrier]] | A second chance for the cities | At [[Sacrier's ascension]] | official | [Tears of a Goddess (part 2)](https://api.dofusdb.fr/documents/108) (DOFUS book, via DofusDB) |
 | 9 | A vision in a WAKFU cinematic names Xelor as watcher of the continuity of time in the Krosmoz | [[Xelor (god)\|Xelor]] | Unknown | Unknown | official | WAKFU 1.63 game text, key xelorium.end.cine.13-16 |
 | 10 | The wiki names [[Count Harebourg]] as his demigod son | [[Xelor (god)\|Xelor]] | Unknown | Unknown | reported | [Krosmoz wiki FR: Xélor](https://krosmoz.fandom.com/fr/wiki/X%C3%A9lor) |
+| 11 | Xelor lost one of his sandglasses, found it in Incarnam and chose to leave it there to remind young souls that time stops for no one | [[Xelor (god)\|Xelor]] | To remind young souls time stops for no man | Unknown | official | [DOFUS book: Xelor's Sandglass](https://api.dofusdb.fr/documents/288) (DOFUS book, via DofusDB) |
+| 12 | Martalo says the Great Timekeeper wanted the adventurer to discover the cave of the source, which will matter for the future | [[Xelor (god)\|Xelor]], [[Martalo]] | Unknown | Unknown | reported | [DOFUS quest dialogue: The Root of All Evil](https://dofuswiki.fandom.com/wiki/The_Root_of_All_Evil) (game text copied on the Dofus Wiki) |
+| 13 | Martalo says the Watchers do not interfere with history unless the Continuum is threatened, and each now watches one period; Frauguctor has the second century | [[Xelor (god)\|Xelor]], [[Watchers]], [[Martalo]] | Temporal anomalies | Unknown | reported | [DOFUS quest dialogue: A Time for Secrets](https://dofuswiki.fandom.com/wiki/A_Time_for_Secrets) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -83,3 +86,6 @@ None found.
 - [krosmoz.com: L'Horloge de Xélor](http://web.archive.org/web/2016/http://www.krosmoz.com/fr/4-dofus/4-harmonie/19-horloge-xelor)
 - [Xelor's Divine Clock](https://api.dofusdb.fr/documents/105) (DOFUS book, via DofusDB)
 - [Tears of a Goddess (part 2)](https://api.dofusdb.fr/documents/108) (DOFUS book, via DofusDB)
+- [DOFUS book: Xelor's Sandglass](https://api.dofusdb.fr/documents/288) (DOFUS book, via DofusDB)
+- [DOFUS quest dialogue: The Root of All Evil](https://dofuswiki.fandom.com/wiki/The_Root_of_All_Evil) (game text copied on the Dofus Wiki)
+- [DOFUS quest dialogue: A Time for Secrets](https://dofuswiki.fandom.com/wiki/A_Time_for_Secrets) (game text copied on the Dofus Wiki)

@@ -46,6 +46,9 @@ The prophecy of Senga Rettun names four bringers of the end: [[War]], [[Misery]]
 | 2 | Holds a desert domain; [[Allisterine]] goes to search it, thinking the answer is in its oasis | [[Misery]], [[Allisterine]] | The council shared out the search among its members | Unknown | official | [DOFUS book: The Council's Notes](https://api.dofusdb.fr/documents/622) (DOFUS book, via DofusDB) |
 | 3 | Legislation first set up by her, the Judgement of the Scales, is used to force people to stand trial | [[Misery]] | Unknown | Unknown | official | [DOFUS book: Letter of Summons](https://api.dofusdb.fr/documents/611) (DOFUS book, via DofusDB) |
 | 4 | Has a place in the story released with update 2.54 (a zone and a dungeon) | [[Misery]] | Game update | 2019-12 | reported | [Gamosaurus: DOFUS 2.54](https://www.gamosaurus.com/?p=19128) |
+| 5 | An old woman, whom the hero suspects is Allisterine, got into Misery's private chambers and stole a powerful item from her Reliquary | [[Misery]], [[Allisterine]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Storm Warning](https://dofuswiki.fandom.com/wiki/Storm_Warning) (game text copied on the Dofus Wiki) |
+| 6 | Misery threatens to use the other Horsemen on the thief, including having War make a copy of her from her blood | [[Misery]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Storm Warning](https://dofuswiki.fandom.com/wiki/Storm_Warning) (game text copied on the Dofus Wiki) |
+| 7 | Misery's people, the Miserites, are tried by her Judgement of the Scales, which she says always weighs in her favour | [[Misery]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Storm Warning](https://dofuswiki.fandom.com/wiki/Storm_Warning) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -73,3 +76,4 @@ None found.
 - [DOFUS book: Prophecies of Senga Rettun](https://api.dofusdb.fr/documents/618) (DOFUS book, via DofusDB): the prophecy
 - [DOFUS book: Sanctuary Register](https://api.dofusdb.fr/documents/621) (DOFUS book, via DofusDB): the war against them
 - [Krosmoz wiki FR: Guerre](https://krosmoz.fandom.com/fr/wiki/Guerre): gender and update
+- [DOFUS quest dialogue: Storm Warning](https://dofuswiki.fandom.com/wiki/Storm_Warning) (game text copied on the Dofus Wiki)

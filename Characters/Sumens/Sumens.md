@@ -49,6 +49,7 @@ summary: "Protector of Junssidor, the month number 6 of the calendar of the Twel
 | 5 | Invited to the private opening of [[Vulkania]] | [[Sumens]] | Important guest | 641 | official | [DOFUS book: About Vulkania's private opening](https://api.dofusdb.fr/documents/264) (DOFUS book, via DofusDB) |
 | 6 | In a DOFUS quest Brakmar has recovered one statuette of [[Sumens]] and wants the second, hidden in the Temple of the Great Ougaa | [[Sumens]] | Unknown | Unknown | official | [DOFUS quest step 790](https://api.dofusdb.fr/quest-steps/790) |
 | 7 | A costume shows [[Sumens]], who turns everything they eat into precious stones and minerals | [[Sumens]] | Unknown | Unknown | official | WAKFU 1.63 game text, key content.16.14273 |
+| 8 | The tale says Sumens broke the jewel to calm the other Dopples and placed the two dead ones in the sky as a sign | [[Sumens]] | To pay for the accident and honour the victims | Unknown | official | [DOFUS book: Dopples](https://api.dofusdb.fr/documents/324) (DOFUS book, via DofusDB) |
 
 ## Names and translations
 
@@ -77,3 +78,4 @@ None found.
 - [DOFUS book: About Vulkania's private opening](https://api.dofusdb.fr/documents/264) (DOFUS book, via DofusDB)
 - [DOFUS quest step 790](https://api.dofusdb.fr/quest-steps/790)
 - WAKFU 1.63 game text, key content.16.14273
+- [DOFUS book: Dopples](https://api.dofusdb.fr/documents/324) (DOFUS book, via DofusDB)

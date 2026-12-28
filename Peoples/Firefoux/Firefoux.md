@@ -42,6 +42,7 @@ They threaten the lantern festival held for the Fire Spirit. A pet one, Fifoux, 
 | 3 | A spirit is seen as a protector of the [[Firefoux]] | [[Firefoux]] | Unknown | Unknown | official | [DOFUS book: Mark Your Spirits](https://api.dofusdb.fr/documents/636) (DOFUS book, via DofusDB) |
 | 4 | The blood of a [[Firefoux]] runs in the veins of Lumino, making him a better healer | [[Firefoux]] | Unknown | Unknown | official | WAKFU 1.63 game text, key content.4.4115 |
 | 5 | The events of the comic about a [[Firefoux]] are placed here | [[Firefoux]] | Unknown | About 647 | reported | [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline) |
+| 6 | Founoroshi claims the Firefoux were not sabotaging the festival but entertaining the Fire Spirit, and that the Firefoux are one with that spirit | Founoroshi, [[Firefoux]] | To entertain the Fire Spirit during the festival | Unknown | reported | [DOFUS quest dialogue: Lantern Festival](https://dofuswiki.fandom.com/wiki/Lantern_Festival) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -70,3 +71,4 @@ None found.
 - [DOFUS book: Mark Your Spirits](https://api.dofusdb.fr/documents/636) (DOFUS book, via DofusDB)
 - WAKFU 1.63 game text, key content.4.4115
 - [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline)
+- [DOFUS quest dialogue: Lantern Festival](https://dofuswiki.fandom.com/wiki/Lantern_Festival) (game text copied on the Dofus Wiki)

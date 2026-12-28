@@ -43,6 +43,7 @@ Laid by the white dragon. It passed through [[Jahash Jurgen]] and [[Joris Jurgen
 | 4 | Held the soul of [[Dardondakal]] from 132 to 647 | [[Dardondakal]] | He was killed | 132 | reported | [Krosmoz wiki FR: Dardondakal](https://krosmoz.fandom.com/fr/wiki/Dardondakal) |
 | 5 | Guardianship passed to the king of [[Bonta]] | Kannell | Kannell reclaimed his birthright and became king of Bonta | Unknown | official | [DOFUS book 776](https://api.dofusdb.fr/documents/776) (DOFUS book, via DofusDB) |
 | 6 | [[Jahash Jurgen]] used it against the [[Ebony Dofus]] and died | [[Jahash Jurgen]] | The black egg ran wild | Unknown | reported | [Krosmoz wiki FR: Grougalorasalar](https://krosmoz.fandom.com/fr/wiki/Grougalorasalar) |
+| 7 | Meriana says the Ivory Dofus lay out of mortals' reach at the edges of the Krosmoz until a hero brought it back | [[Dardondakal]] | Unknown | Unknown | reported | [DOFUS quest dialogue: The White Dragon](https://dofuswiki.fandom.com/wiki/The_White_Dragon) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -70,3 +71,4 @@ None found.
 - [DOFUS book 417](https://api.dofusdb.fr/documents/417) (DOFUS book, via DofusDB)
 - [Krosmoz wiki FR: Dofus Primordiaux](https://krosmoz.fandom.com/fr/wiki/Dofus_Primordiaux)
 - [Krosmoz wiki FR: Dardondakal](https://krosmoz.fandom.com/fr/wiki/Dardondakal)
+- [DOFUS quest dialogue: The White Dragon](https://dofuswiki.fandom.com/wiki/The_White_Dragon) (game text copied on the Dofus Wiki)

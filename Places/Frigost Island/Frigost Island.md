@@ -49,6 +49,10 @@ Before the curse the island had mild weather with only short, hard winters, famo
 | 8 | A wiki says it stayed cut off until 640 | [[Count Harebourg]] | He stopped time | 640 | reported | [Krosmoz wiki FR: Comte Harebourg](https://krosmoz.fandom.com/fr/wiki/Comte_Harebourg) |
 | 9 | The waves freeze at once and a dome of ice forms over the island | [[Frigost Island]] | The cold of the island | During [[Ogrest's Chaos]] | official | [krosmoz.com: Le Mal revenu du froid](http://web.archive.org/web/20170421112259/http://www.krosmoz.com/fr/5-wakfu/11-cataclysme-renouveau/121-mal-revenu-froid) |
 | 10 | Warm winds from Otomai's island kept it mild; its harsh yearly winter gave it its name | [[Frigost Island]] | Unknown | Before the freeze | official | [krosmoz.com: Frigost](http://web.archive.org/web/20170709173013/http://www.krosmoz.com/fr/4-dofus/9-changements-maintenant/119-mal-venu-froid/120-frigost) |
+| 11 | During a famine, a young Mastogobbly ate crops magically modified by Jamie Coggut (MMOs) in a greenhouse and changed irreversibly | Jamie Coggut | Famine | Unknown | official | [DOFUS book: Wanted: Mastoslob](https://api.dofusdb.fr/documents/166) (DOFUS book, via DofusDB) |
+| 12 | Count Harebourg supplied one hundred flasks of magic fertiliser, called Ulgrude's Juice, to Frigost farmers; by Octolliard 552 all had been given out | [[Count Harebourg]] | Unknown | Supplied in 551; all given out by Octolliard 552 | official | [DOFUS book: Extract from the register of agricultural donations, dated Octolliard 552](https://api.dofusdb.fr/documents/348) (DOFUS book, via DofusDB) |
+| 13 | A watch of former Frigost Village clockmaker Rynwi, stopped at the exact moment of the big freeze, showed 12:12 | [[Frigost Island]] | Unknown | The moment of the big freeze | official | [DOFUS book: Transaction Registry (excerpt)](https://api.dofusdb.fr/documents/624) (DOFUS book, via DofusDB) |
+| 14 | Doctor Hoo says that on Frigost animals are born, live and die much as elsewhere, but reasoning beings appear stuck in an eternal present, and that the Divine Clock would soon catch up with them if they left | Doctor Hoo | Unknown | Since the freeze | reported | [DOFUS quest dialogue: Curses!](https://dofuswiki.fandom.com/wiki/Curses%21) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -79,3 +83,7 @@ None found.
 - [Krosmoz wiki FR: Comte Harebourg](https://krosmoz.fandom.com/fr/wiki/Comte_Harebourg): facts above
 - [krosmoz.com: Le Mal revenu du froid](http://web.archive.org/web/20170421112259/http://www.krosmoz.com/fr/5-wakfu/11-cataclysme-renouveau/121-mal-revenu-froid): read in the saved copy
 - [krosmoz.com: Frigost](http://web.archive.org/web/20170709173013/http://www.krosmoz.com/fr/4-dofus/9-changements-maintenant/119-mal-venu-froid/120-frigost): read in the saved copy
+- [DOFUS book: Wanted: Mastoslob](https://api.dofusdb.fr/documents/166) (DOFUS book, via DofusDB)
+- [DOFUS book: Extract from the register of agricultural donations, dated Octolliard 552](https://api.dofusdb.fr/documents/348) (DOFUS book, via DofusDB)
+- [DOFUS book: Transaction Registry (excerpt)](https://api.dofusdb.fr/documents/624) (DOFUS book, via DofusDB)
+- [DOFUS quest dialogue: Curses!](https://dofuswiki.fandom.com/wiki/Curses%21) (game text copied on the Dofus Wiki)

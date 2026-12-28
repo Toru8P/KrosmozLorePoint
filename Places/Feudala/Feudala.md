@@ -42,6 +42,8 @@ With [[Aerdala]] it rose against the council and receives adventurers with varyi
 | 1 | It is one of the four villages around Pandala village | [[Pandala]] | Unknown | Age of the Dofus | official | [How to Travel Without Ever Losing Your Way](https://api.dofusdb.fr/documents/128) (DOFUS book, via DofusDB) |
 | 2 | It rose against the decision to open the island | [[Pandawas]] | Opposed the Grandapan | After the council's decision to open the island | official | [How to Travel Without Ever Losing Your Way](https://api.dofusdb.fr/documents/128) (DOFUS book, via DofusDB) |
 | 3 | It became one of five zones of the reworked island | [[Pandala]] | Game rework | 2020 | reported | [JeuxOnLine, 5 June 2020](https://dofus.jeuxonline.info/actualite/58010/refonte-ile-pandala-premieres-informations) |
+| 4 | Feudala holds a lantern festival for the Fire Spirit, who shows their true form only then; visitors tend a lantern flame, and its going out means the spirit wants them gone | Fire Spirit | Unknown | Unknown | reported | [DOFUS quest dialogue: Lantern Festival](https://dofuswiki.fandom.com/wiki/Lantern_Festival) (game text copied on the Dofus Wiki) |
+| 5 | The monk Ozulan says those who settle in Feudala may bury their lantern so that it grows into a lantern-tree | Ozulan, Order of the Lantern | Unknown | Unknown | reported | [DOFUS quest dialogue: Lantern Festival](https://dofuswiki.fandom.com/wiki/Lantern_Festival) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -67,3 +69,4 @@ None found.
 
 - [How to Travel Without Ever Losing Your Way](https://api.dofusdb.fr/documents/128): facts above
 - [JeuxOnLine, 5 June 2020](https://dofus.jeuxonline.info/actualite/58010/refonte-ile-pandala-premieres-informations): facts above
+- [DOFUS quest dialogue: Lantern Festival](https://dofuswiki.fandom.com/wiki/Lantern_Festival) (game text copied on the Dofus Wiki)

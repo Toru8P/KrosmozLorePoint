@@ -45,6 +45,8 @@ A dungeon update of 2014 is named for her claws. In 2019 the quest [[Hero of the
 | 1 | Maysial sends the hero to ask her about the war in Cania of the prophecy | [[Kanigroula]], Maysial | Maysial fears the war will harm the Continuum | Unknown | official | [DOFUS quest step: Warpaths](https://api.dofusdb.fr/quest-steps/2776) (DOFUS quest, via DofusDB) |
 | 2 | Appears in a dream of the child Smoussy Trorance with the four Horsemen | [[Kanigroula]] | Unknown | 649 | reported | [Krosmoz wiki FR: Eliocalypse : l'enfant lumière (2/2)](https://krosmoz.fandom.com/fr/wiki/Eliocalypse_:_l%27enfant_lumi%C3%A8re_%282%2F2%29) |
 | 3 | Update 2.18 is titled for her claws | [[Kanigroula]] | Game content | 2014-02 | reported | [JeuxOnline: DOFUS over time](https://dofus.jeuxonline.info/article/8593/dofus-fil-temps) |
+| 4 | Kanigrula says she has no wish for war in Cania and has chosen diplomacy, as the Kanigs are new to those plains | [[Kanigroula]], [[Kanigs]] | She will not risk an unwinnable war | Unknown | reported | [DOFUS quest dialogue: Warpaths](https://dofuswiki.fandom.com/wiki/Warpaths) (game text copied on the Dofus Wiki) |
+| 5 | In a vision of a possible near future, the imprisoned Kanigrula says King Beldarion obeyed the steward and the steward's followers, and the militia overran the Kanig village while many of its warriors were fighting in the Peaks | [[Kanigroula]], [[Beldarion]] | The Kanigs were considered a threat to the White City | A possible future, a few years ahead | reported | [DOFUS quest dialogue: Warpaths](https://dofuswiki.fandom.com/wiki/Warpaths) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -70,3 +72,4 @@ None found.
 
 - [DOFUS quest step: Warpaths](https://api.dofusdb.fr/quest-steps/2776) (DOFUS quest, via DofusDB)
 - [Krosmoz wiki FR: Eliocalypse : l'enfant lumière (2/2)](https://krosmoz.fandom.com/fr/wiki/Eliocalypse_:_l%27enfant_lumi%C3%A8re_%282%2F2%29)
+- [DOFUS quest dialogue: Warpaths](https://dofuswiki.fandom.com/wiki/Warpaths) (game text copied on the Dofus Wiki)

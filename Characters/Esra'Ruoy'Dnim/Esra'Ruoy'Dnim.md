@@ -47,6 +47,7 @@ He arrived around 505 and broke the old pact of his kind with the humans. He for
 | 3 | He reduced the population to slavery to find treasures | [[Esra'Ruoy'Dnim]] | To find Amakna's treasures, above all the Dofus | 505 to 512 | official | [Esra'Ruoy'Dnim's Invasion](https://api.dofusdb.fr/documents/277) (DOFUS book, via DofusDB) |
 | 4 | He was trapped by Allister and imprisoned | [[Esra'Ruoy'Dnim]], [[Allister]] | Drunk sleep after a blood feast | After the invasion of 505 | official | [Esra'Ruoy'Dnim's Invasion](https://api.dofusdb.fr/documents/277) (DOFUS book, via DofusDB) |
 | 5 | He is called the liege of the lord Rushu | [[Esra'Ruoy'Dnim]], [[Rushu]] | Unknown | Age of the Dofus | official | [How to Travel Without Ever Losing Your Way](https://api.dofusdb.fr/documents/128) (DOFUS book, via DofusDB) |
+| 6 | A giant skull marked the entrance to the demons' territory once held by Esra'Ruoy'Dnim's henchmen, now gone; a War of the Steps veterans' association disclaims any incident off the path of remembrance there | [[Esra'Ruoy'Dnim]] | Unknown | Unknown | official | [DOFUS book: Path of Remembrance](https://api.dofusdb.fr/documents/549) (DOFUS book, via DofusDB) |
 
 ## Names and translations
 
@@ -72,3 +73,4 @@ None found.
 
 - [Esra'Ruoy'Dnim's Invasion](https://api.dofusdb.fr/documents/277): facts above
 - [How to Travel Without Ever Losing Your Way](https://api.dofusdb.fr/documents/128): facts above
+- [DOFUS book: Path of Remembrance](https://api.dofusdb.fr/documents/549) (DOFUS book, via DofusDB)

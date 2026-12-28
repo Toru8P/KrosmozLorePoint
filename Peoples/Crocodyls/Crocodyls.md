@@ -43,6 +43,8 @@ Once they raided villages and ate the weak. Then Crocoburio was born of a black 
 | 4 | Pazteks call them Galidylez and want them all dead | [[Pazteks]] | Unknown | Unknown | official | [The Pazteks: Customs and Anecdotes](https://api.dofusdb.fr/documents/582) (DOFUS book, via DofusDB) |
 | 5 | Survivors led by [[Crocatzin]] settled on the [[Misty Isle]] | [[Crocatzin]], [[Crocodyls]] | Their emperor was dead and their world in ruins | After the chaos that killed [[Crocoburio]] | official | [WAKFU book 429, journal of Crocatzin, page 1238](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]]) |
 | 6 | They fought the [[Bworkana Clan]] there and vanished | [[Bworkana Clan]], [[Crocodyls]] | Crocatzin blames a demon he had called | War from 905 | official | [WAKFU book 431, journal of the Bworkana clan, page 1247](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]]); [WAKFU book 429, journal of Crocatzin, page 1240](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]]) |
+| 7 | Crocodyl attacks had been increasing on the continent for decades while Astrub was still spared | [[Crocodyls]], [[Astrub]] | Astrub's ramparts and the skill of its fighters kept the reptiles away | Unknown | official | [DOFUS book: The Red-Eyed Threat](https://api.dofusdb.fr/documents/590) (DOFUS book, via DofusDB) |
+| 8 | Volkaragnar says Crocodyls brought imperial jade to the continent when they tried to conquer Amakna over a thousand years ago | [[Crocodyls]], [[Jade Bloodlord]] | A war of conquest | Over a thousand years ago, time of the Jade Bloodlord | reported | [DOFUS quest dialogue: Legendary Smith](https://dofuswiki.fandom.com/wiki/Legendary_Smith) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -73,3 +75,5 @@ None found.
 - [The Pazteks: Customs and Anecdotes](https://api.dofusdb.fr/documents/582) (DOFUS book, via DofusDB): used in the facts table
 - [WAKFU book 429, journal of Crocatzin, page 1238](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]])
 - [WAKFU book 431, journal of the Bworkana clan, page 1247](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]]); [WAKFU book 429, journal of Crocatzin, page 1240](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]])
+- [DOFUS book: The Red-Eyed Threat](https://api.dofusdb.fr/documents/590) (DOFUS book, via DofusDB)
+- [DOFUS quest dialogue: Legendary Smith](https://dofuswiki.fandom.com/wiki/Legendary_Smith) (game text copied on the Dofus Wiki)

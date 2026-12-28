@@ -44,6 +44,7 @@ Bonta family records list [[Zabelle]] as born into the line in 393. She and her 
 | 3 | The king tends the [[Tree of Life]] and is absent from the throne | [[Oakheart Sheran Sharm]] | The tree was upset by the death of the [[Soft Oak]] | 981 | reported | [Krosmoz wiki FR: Roi Sheran Sharm](https://krosmoz.fandom.com/fr/wiki/Roi_Sheran_Sharm) |
 | 4 | The king dies | [[Oakheart Sheran Sharm]] | Unknown | 990 | reported | [Krosmoz wiki FR: Roi Sheran Sharm](https://krosmoz.fandom.com/fr/wiki/Roi_Sheran_Sharm) |
 | 5 | [[Armand Sheran Sharm\|Armand]] rules the kingdom after being prince | [[Armand Sheran Sharm]] | Succession | Season 3 onwards | reported | [WAKFU wiki (wiki.gg): Armand Sheran Sharm](https://wakfu.wiki.gg/wiki/Armand_Sheran_Sharm) |
+| 6 | Oggius names Balbosus Sheran Sharm as a king of Bonta, killed by Dark Vlad | Balbosus Sheran Sharm, [[Dark Vlad]] | Unknown | Unknown | reported | [DOFUS quest dialogue: The Birth of a Mission](https://dofuswiki.fandom.com/wiki/The_Birth_of_a_Mission) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -71,3 +72,4 @@ None found.
 - [Zabelle's Tale – Chapter 3](https://api.dofusdb.fr/documents/776) (DOFUS book, via DofusDB)
 - [Krosmoz wiki FR: Roi Sheran Sharm](https://krosmoz.fandom.com/fr/wiki/Roi_Sheran_Sharm)
 - [WAKFU wiki (wiki.gg): Armand Sheran Sharm](https://wakfu.wiki.gg/wiki/Armand_Sheran_Sharm)
+- [DOFUS quest dialogue: The Birth of a Mission](https://dofuswiki.fandom.com/wiki/The_Birth_of_a_Mission) (game text copied on the Dofus Wiki)

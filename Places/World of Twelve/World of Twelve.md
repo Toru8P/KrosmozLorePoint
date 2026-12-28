@@ -57,6 +57,7 @@ The wiki's Waven era starts in 1010: the [[Eliocalypse]] ravages most lands, the
 | 5 | Today archipelagos are populated again by disciples of the Twelve | Disciples of the Twelve | The waters rose | Era of Wakfu | official | WAKFU 1.63 game text, key fresco.description.1.2 |
 | 6 | The wiki's Waven era: lands mostly destroyed and only Haven-Islands left | Four Horsemen of the Eliocalypse | [[Eliocalypse]] | From 1010 | reported | [Krosmoz wiki FR: Ère de Waven](https://krosmoz.fandom.com/fr/wiki/%C3%88re_de_Waven) |
 | 7 | A game-era book calls its world young yet full of old souls who remember past lives | Souls | A new world attracts souls | While the world was young | official | [Prophets, Cults and Faith](https://api.dofusdb.fr/documents/110) (DOFUS book, via DofusDB) |
+| 8 | Yova Etna claims the World of Twelve is flat, under a solid round sky that a giant firefly, the Sun, crawls across | Yova Etna | Unknown | Unknown | official | [DOFUS book: Astrology Lesson](https://api.dofusdb.fr/documents/334) (DOFUS book, via DofusDB) |
 
 ## Names and translations
 
@@ -86,3 +87,4 @@ None found.
 - [krosmoz.com: L'avènement de deux nouvelles déesses](http://web.archive.org/web/2016/http://www.krosmoz.com/fr/4-dofus/5-monde-dix-monde-douze/21-avenement-deux-nouvelles-deesses)
 - [Wakfu wiki.gg: World of Twelve](https://wakfu.wiki.gg/wiki/World_of_Twelve)
 - [Krosmoz wiki FR: Ère de Waven](https://krosmoz.fandom.com/fr/wiki/%C3%88re_de_Waven)
+- [DOFUS book: Astrology Lesson](https://api.dofusdb.fr/documents/334) (DOFUS book, via DofusDB)

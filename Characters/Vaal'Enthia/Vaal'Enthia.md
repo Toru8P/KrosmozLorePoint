@@ -27,9 +27,9 @@ summary: "Demon sister of Rushu who is said to have come back through a pact wit
 |---|---|
 | Kind | Demon |
 | People or class | [[Demons]] |
-| Family | Sister of [[Rushu]] (wiki) |
+| Family | Sister of [[Rushu]] |
 | Groups | Unknown |
-| Home | Kingdom of Despair in the [[Shustuft Crust]] (wiki) |
+| Home | [[Kingdom of Despair]] in the [[Shustuft Crust]] |
 | Born | Unknown |
 | Died | Killed once by [[Rushu]], reincarnated |
 | Powers | Unknown |
@@ -46,6 +46,11 @@ According to the wiki she was killed by her brother but returned through a pact 
 | 1 | Rushu killed her but she reincarnated through a pact with Corruption | [[Vaal'Enthia]], [[Rushu]] | To survive | Unknown | reported | [Krosmoz wiki FR: Démons](https://krosmoz.fandom.com/fr/wiki/D%C3%A9mons) |
 | 2 | She hides in the Kingdom of Despair | [[Vaal'Enthia]] | Unknown | Unknown | reported | [Krosmoz wiki FR: Démons](https://krosmoz.fandom.com/fr/wiki/D%C3%A9mons) |
 | 3 | WAKFU items carry her name (claw, boots) | [[Vaal'Enthia]] | Unknown | Unknown | official | WAKFU 1.94 items 29081-29086, game data ([[WAKFU (MMORPG)]]) |
+| 4 | Is a demon queen, a sister of Rushu, and once controlled the Kingdom of Despair | [[Vaal'Enthia]], [[Rushu]] | Unknown | Long ago | official | WAKFU 1.80 game text, key content.75.5395 |
+| 5 | Was brought back by Corruption, who wanted to raise an army of demons | [[Vaal'Enthia]], [[Corruption]] | Corruption wanted an army | Centuries after her death | official | WAKFU 1.80 game text, key content.75.5394, content.75.5396, content.75.5397 |
+| 6 | Is weakened and locked in her palace forever | [[Vaal'Enthia]] | The price of the pact with [[Corruption]] | MMO present | official | WAKFU 1.80 game text, key content.75.5395 |
+| 7 | Lived close to Corruption, who then left her to rot | [[Vaal'Enthia]], [[Corruption]] | Unknown | Before the MMO present | official | WAKFU 1.80 game text, key content.75.5398 |
+| 8 | Returns to life hours after each death, also when she tries to end her life herself | [[Vaal'Enthia]] | Her pact with [[Corruption]] | MMO present | official | WAKFU 1.80 game text, key content.75.5407 |
 
 ## Names and translations
 
@@ -58,6 +63,7 @@ None found.
 ## Canon conflicts
 
 - [[Did Rushu kill all his siblings]]
+- [[How Vaal'Enthia died]]
 
 ## Community
 
@@ -65,8 +71,12 @@ None found.
 
 ## Not known
 
-- What she did after her return.
+- What she wants, now that she cannot leave her palace.
 
 ## Sources
 
 - [Krosmoz wiki FR: Démons](https://krosmoz.fandom.com/fr/wiki/D%C3%A9mons)
+- WAKFU 1.80 game text, key content.75.5395 ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, key content.75.5394, content.75.5396, content.75.5397 ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, key content.75.5398 ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, key content.75.5407 ([WAKFU](https://www.wakfu.com/))

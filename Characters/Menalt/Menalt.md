@@ -50,6 +50,7 @@ summary: "Protector of Martalo, the month number 3 of the calendar of the Twelve
 | 6 | [[Raval]] carries the skull of [[Menalt]] in their sceptre to command ghosts | [[Raval]] | Unknown | Unknown | official | [DOFUS book: The Protectors of the Months](https://api.dofusdb.fr/documents/241) (DOFUS book, via DofusDB) |
 | 7 | [[Ulgrude]] is their successor at the Order of the Valiant Heart | [[Ulgrude]] | [[Menalt]] fell | Unknown | official | [DOFUS book: Order of the Valiant Heart](https://api.dofusdb.fr/documents/251) (DOFUS book, via DofusDB) |
 | 8 | A hammer symbolises the power of [[Menalt]], centaur warrior and first Protector of Martalo | [[Menalt]] | Unknown | Unknown | official | WAKFU 1.63 game text, key content.16.14286 |
+| 9 | Menalt's spirit says they are still the true master of the Order of the Valiant Heart and sent its Centorors against Hyrkul | [[Menalt]], [[Hyrkul]] | Hyrkul was about to attack an ally | Unknown | reported | [DOFUS quest dialogue: Norrdeal](https://dofuswiki.fandom.com/wiki/Norrdeal) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -79,3 +80,4 @@ None found.
 - [DOFUS book: The Protectors of the Months](https://api.dofusdb.fr/documents/241) (DOFUS book, via DofusDB)
 - [DOFUS book: Order of the Valiant Heart](https://api.dofusdb.fr/documents/251) (DOFUS book, via DofusDB)
 - WAKFU 1.63 game text, key content.16.14286
+- [DOFUS quest dialogue: Norrdeal](https://dofuswiki.fandom.com/wiki/Norrdeal) (game text copied on the Dofus Wiki)

@@ -52,6 +52,7 @@ In 505 [[Allister]] was still grazing his Gobballs when demons led by [[Esra'Ruo
 | 8 | He built the Royal Stud Farms to distract from dark moods | [[Allister]] | Dark moods | Unknown | official | [How to Travel Without Ever Losing Your Way](https://api.dofusdb.fr/documents/128) (DOFUS book, via DofusDB) |
 | 9 | He was born in 490 and died in 789 | [[Allister]] | Unknown | 490 to 789 | reported | [Krosmoz wiki FR: Roi Allister](https://krosmoz.fandom.com/fr/wiki/Roi_Allister) |
 | 10 | His envoy signed the Edict of Velik for Amakna | [[Allister]] | Agreement of the states | 643 | official | [Edict of Velik](https://api.dofusdb.fr/documents/364) (DOFUS book, via DofusDB) |
+| 11 | King Allister started a revival of guild activity in Amakna after decades of stagnation | [[Allister]] | Unknown | Flovor 635 | official | [DOFUS book: About Guilds](https://api.dofusdb.fr/documents/659) (DOFUS book, via DofusDB) |
 
 ## Names and translations
 
@@ -80,3 +81,4 @@ None found.
 - [How to Travel Without Ever Losing Your Way](https://api.dofusdb.fr/documents/128): facts above
 - [Krosmoz wiki FR: Roi Allister](https://krosmoz.fandom.com/fr/wiki/Roi_Allister): facts above
 - [Edict of Velik](https://api.dofusdb.fr/documents/364): facts above
+- [DOFUS book: About Guilds](https://api.dofusdb.fr/documents/659) (DOFUS book, via DofusDB)

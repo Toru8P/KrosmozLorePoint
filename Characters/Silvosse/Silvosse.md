@@ -50,6 +50,7 @@ summary: "Protector of Flovor, the month number 2 of the calendar of the Twelve"
 | 6 | The wiki timeline says they turn lumberjacks into [[Treechnids]] | [[Silvosse]] | They punish lumberjacks | 68 | reported | [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline) |
 | 7 | An Order of the Sharp Eye has them as Protector | [[Silvosse]] | Unknown | Unknown | official | [DOFUS book: Order of the Sharp Eye](https://api.dofusdb.fr/documents/242) (DOFUS book, via DofusDB) |
 | 8 | A costume shows [[Silvosse]], Master of Cuttings and Protector of Flovor | [[Silvosse]] | Unknown | Unknown | official | WAKFU 1.63 game text, key content.16.14270 |
+| 9 | The Master of Cuttings, guardian of Flovor, has gone bad and Corruption acts through Silvosse; Simple paid dearly for standing up to the Master | [[Silvosse]], [[Corruption]] | Corruption | Unknown | official | [DOFUS quest: Protect Us From the Protector](https://api.dofusdb.fr/quest-steps/3145) (DOFUS quest, via DofusDB) |
 
 ## Names and translations
 
@@ -79,3 +80,4 @@ None found.
 - [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline)
 - [DOFUS book: Order of the Sharp Eye](https://api.dofusdb.fr/documents/242) (DOFUS book, via DofusDB)
 - WAKFU 1.63 game text, key content.16.14270
+- [DOFUS quest: Protect Us From the Protector](https://api.dofusdb.fr/quest-steps/3145) (DOFUS quest, via DofusDB)

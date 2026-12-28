@@ -47,6 +47,7 @@ A wanted notice says the rat lord banished Mastigator, who had struck terror int
 | 3 | He is a dungeon keeper in heart box lists | [[Sphincter Cell]] | Unknown | Unknown | official | [Hearts for Cuspular](https://api.dofusdb.fr/documents/296) (DOFUS book, via DofusDB) |
 | 4 | A distant cousin called Fhenrat is mentioned | [[Sphincter Cell]] | Unknown | WAKFU era | official | WAKFU 1.63 game text, key content.16.19097 |
 | 5 | He led the Rats of Bonta then those of Amakna Castle | [[Sphincter Cell]] | Unknown | Unknown | reported | [Krosmoz wiki FR: Sphincter Cell](https://krosmoz.fandom.com/fr/wiki/Sphincter_Cell) |
+| 6 | Clawigraphs are rock engravings by rats in the canals under Bonta, handed down from master Sphincter Cell and his disciples | [[Sphincter Cell]] | Unknown | Unknown | reported | [DOFUS quest dialogue: The Pact of the Depths](https://dofuswiki.fandom.com/wiki/The_Pact_of_the_Depths) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -75,3 +76,4 @@ None found.
 - [Hearts for Cuspular](https://api.dofusdb.fr/documents/296): facts above
 - WAKFU 1.63 game text, key content.16.19097: facts above
 - [Krosmoz wiki FR: Sphincter Cell](https://krosmoz.fandom.com/fr/wiki/Sphincter_Cell): facts above
+- [DOFUS quest dialogue: The Pact of the Depths](https://dofuswiki.fandom.com/wiki/The_Pact_of_the_Depths) (game text copied on the Dofus Wiki)

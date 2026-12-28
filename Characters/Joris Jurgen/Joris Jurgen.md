@@ -56,6 +56,8 @@ Born to [[Julith Jurgen]] and [[Jahash Jurgen]], he took the soul of the black d
 | 12 | Sent in 988 with Kerubim and Atcham to recover the Eliatrope Dofus | [[Joris Jurgen]] | Ogrest's Chaos | 988 | reported | [Krosmoz FR: Atcham Crépin](https://krosmoz.fandom.com/fr/wiki/Atcham_Cr%C3%A9pin) |
 | 13 | Married Lilotte, according to Welsh & Shedar episode 4 | [[Joris Jurgen]], [[Lilotte]] | Unknown | Unknown | reported | [Wakfu Fandom: Master Joris](https://wakfu.fandom.com/wiki/Master_Joris) |
 | 14 | Is one of the characters that tie the Krosmoz works together | [[Joris Jurgen]], [[Tot]] | Tot said so in a film blog post | Unknown | reported | [Wakfu Fandom: Master Joris](https://wakfu.fandom.com/wiki/Master_Joris) |
+| 15 | Joris says that to become guardian of the Ivory Dofus Joris had to prove able to resist the thirst for power | [[Joris Jurgen]], [[Dardondakal]] | Unknown | Unknown | reported | [DOFUS quest dialogue: The White Dragon](https://dofuswiki.fandom.com/wiki/The_White_Dragon) (game text copied on the Dofus Wiki) |
+| 16 | Joris says the Black Dragon's soul once lived in Joris's body, and a tiny part of each still remains in the other | [[Joris Jurgen]], [[Grougalorasalar]] | Unknown | Unknown | reported | [DOFUS quest dialogue: A Painful Separation](https://dofuswiki.fandom.com/wiki/A_Painful_Separation) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -84,3 +86,5 @@ None found.
 - [Krosmoz FR: Dofus, livre I : Julith](https://krosmoz.fandom.com/fr/wiki/Dofus,_livre_I_:_Julith): film plot
 - [Zabelle's Tale, chapter 4](https://api.dofusdb.fr/documents/777) (DOFUS book, via DofusDB): official account of Zabelle
 - [The Ebony Dofus](https://api.dofusdb.fr/documents/755) (DOFUS book, via DofusDB): Ebony Dofus owners
+- [DOFUS quest dialogue: The White Dragon](https://dofuswiki.fandom.com/wiki/The_White_Dragon) (game text copied on the Dofus Wiki)
+- [DOFUS quest dialogue: A Painful Separation](https://dofuswiki.fandom.com/wiki/A_Painful_Separation) (game text copied on the Dofus Wiki)

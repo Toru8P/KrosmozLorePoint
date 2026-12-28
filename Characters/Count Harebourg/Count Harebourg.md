@@ -54,10 +54,20 @@ In 550 he wins the Frigost competition with a water clock and receives the Ice D
 | 10 | He says that he is the son of Xelor | [[Count Harebourg]], [[Xelor (god)]] | He explains how he could enter the dimension of Xelor | Seen in the observatory of Xelor | official | [WAKFU book 379, Minutes of the Conversation with Count Harebourg, page 1033](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]]) |
 | 11 | He says that pieces of the timeline have been removed and that even Xelor does not know by whom | [[Count Harebourg]], [[Xelor (god)]] | Unknown | Unknown | official | [WAKFU book 379, Minutes of the Conversation with Count Harebourg, page 1034](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]]) |
 | 12 | He attacked Pandalucia and the [[Sadida Kingdom]] | [[Count Harebourg]] | He blames the nations for ruining the world and wants power to save [[Frigost Island\|Frigost]] | Before the conversation | official | [WAKFU book 379, Minutes of the Conversation with Count Harebourg, page 1035-1040](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]]) |
+| 13 | Asked the leaders of Amakna to move to Frigost and was refused | [[Count Harebourg]], [[Alibert]] | He said the nation was doomed | About 976 | official | WAKFU 1.80 game text, key content.75.4737 |
+| 14 | Has his engineer Sylargh cut down Sadida forest, and says he needs all of it to save Frigost | [[Count Harebourg]], Sylargh | To save [[Frigost Island\|Frigost]] | After the attack on Brakmar | official | WAKFU 1.80 game text, key content.75.4781, quest.sadida.05.07, quest.sadida.09.11 |
+| 15 | The alchemist says Harebourg entered the Lost Dimension, asked about Shadow, then froze the alchemist with a spell for years, maybe decades | [[Count Harebourg]] | Unknown | Unknown | official | [DOFUS book: Alchemist's Journal](https://api.dofusdb.fr/documents/378) (DOFUS book, via DofusDB) |
+| 16 | The alchemist says Harebourg captured the alchemist's creations and froze them in ice, though Shadow later escaped | [[Count Harebourg]] | Unknown | Unknown | official | [DOFUS book: Alchemist's Journal](https://api.dofusdb.fr/documents/378) (DOFUS book, via DofusDB) |
+| 17 | After the curse, a bored Harebourg built a Sinistro Fleaster egg with an artificial heart, then abandoned it | [[Count Harebourg]] | To kill time; he never got a Fleaster egg | After the curse on Frigost | official | [DOFUS book: Wanted: Erotegg](https://api.dofusdb.fr/documents/357) (DOFUS book, via DofusDB) |
+| 18 | Nikos Mahdman was superintendent to Count Harebourg and was sent a request for more flasks of fertiliser | [[Count Harebourg]], Nikos Mahdman | Unknown | 552 | official | [DOFUS book: Extract from the register of agricultural donations, dated Octolliard 552](https://api.dofusdb.fr/documents/348) (DOFUS book, via DofusDB) |
+| 19 | The notice accuses the Count of high treason against the Frigostians, mental manipulation of crowds and abuse of magic powers | [[Count Harebourg]] | Unknown | Unknown | official | [DOFUS book: Wanted: Count Harebourg](https://api.dofusdb.fr/documents/172) (DOFUS book, via DofusDB) |
+| 20 | Count Harebourg is accused of misleading the Frigostian population and causing the Ice Age, with a large reward for whoever eliminates him | [[Count Harebourg]] | Unknown | Unknown | official | [DOFUS quest: Find and eliminate Count Harebourg](https://api.dofusdb.fr/quest-steps/1201) (DOFUS quest, via DofusDB) |
+| 21 | Herr Peece designed a creature to destroy Count Harebourg, but it escaped | Herr Peece, [[Count Harebourg]] | To destroy Harebourg | Unknown | official | [DOFUS quest: Herr Peece's Monster](https://api.dofusdb.fr/quest-steps/1280) (DOFUS quest, via DofusDB) |
 
 ## Names and translations
 
 French: Comte Harebourg.
+The English DOFUS texts call him Jacquemart Astron Harebourg where the French ones say Jacquemart Tocante de Harebourg.
 
 ## Changes by version
 
@@ -81,7 +91,6 @@ French: Comte Harebourg.
 
 ## Sources
 
-
 - [Krosmoz wiki (FR): Comte Harebourg](https://krosmoz.fandom.com/fr/wiki/Comte_Harebourg): used for the facts above
 - [Krosmoz wiki (FR): Wakfu : La quête des six Dofus Eliatropes](https://krosmoz.fandom.com/fr/wiki/Wakfu_:_La_qu%C3%AAte_des_six_Dofus_Eliatropes): used for the facts above
 - [Wikipedia (FR): Saison 4 de Wakfu](https://fr.wikipedia.org/wiki/Saison_4_de_Wakfu): used for the facts above
@@ -89,3 +98,11 @@ French: Comte Harebourg.
 - [WAKFU book 379, Minutes of the Conversation with Count Harebourg, page 1033](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]])
 - [WAKFU book 379, Minutes of the Conversation with Count Harebourg, page 1034](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]])
 - [WAKFU book 379, Minutes of the Conversation with Count Harebourg, page 1035-1040](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]])
+- WAKFU 1.80 game text, key content.75.4737 ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, key content.75.4781, quest.sadida.05.07, quest.sadida.09.11 ([WAKFU](https://www.wakfu.com/))
+- [DOFUS book: Alchemist's Journal](https://api.dofusdb.fr/documents/378) (DOFUS book, via DofusDB)
+- [DOFUS book: Wanted: Erotegg](https://api.dofusdb.fr/documents/357) (DOFUS book, via DofusDB)
+- [DOFUS book: Extract from the register of agricultural donations, dated Octolliard 552](https://api.dofusdb.fr/documents/348) (DOFUS book, via DofusDB)
+- [DOFUS book: Wanted: Count Harebourg](https://api.dofusdb.fr/documents/172) (DOFUS book, via DofusDB)
+- [DOFUS quest: Find and eliminate Count Harebourg](https://api.dofusdb.fr/quest-steps/1201) (DOFUS quest, via DofusDB)
+- [DOFUS quest: Herr Peece's Monster](https://api.dofusdb.fr/quest-steps/1280) (DOFUS quest, via DofusDB)

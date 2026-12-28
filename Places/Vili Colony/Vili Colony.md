@@ -42,6 +42,7 @@ The Eliatropes fled a war with the [[Mechasms]], landed, turned the ship into [[
 | 1 | The Eliatropes chose the name [[Vili Colony]] for their rebuilt civilisation | [[Eliatropes]] | New start after the crash | Unknown | reported | [Krosmoz wiki FR: Chibi](https://krosmoz.fandom.com/fr/wiki/Chibi) |
 | 2 | [[Chibi]] handed [[Yugo]] the care of the Eliatropes | [[Chibi]], [[Yugo]] | Chibi was tired | -10100 | reported | [Krosmoz wiki FR: Chibi](https://krosmoz.fandom.com/fr/wiki/Chibi) |
 | 3 | A wiki lists the colony as the former realm of the Eliatropes | [[Eliatropes]] | Unknown | Primitive Age | reported | [Krosmoz wiki FR: Éliatropes](https://krosmoz.fandom.com/fr/wiki/Eliatropes) |
+| 4 | Astrub was built on its ruins, says the ferryman of Incarnam | [[Astrub]], [[Vili Colony]] | Unknown | Unknown | official | WAKFU 1.55 game text, key content.75.193 |
 
 ## Names and translations
 
@@ -49,7 +50,7 @@ None found.
 
 ## Changes by version
 
-None found.
+- [[WAKFU drops the ferryman of Incarnam]]
 
 ## Canon conflicts
 
@@ -67,3 +68,4 @@ None found.
 
 - [Krosmoz wiki FR: Chibi](https://krosmoz.fandom.com/fr/wiki/Chibi)
 - [Krosmoz wiki FR: Éliatropes](https://krosmoz.fandom.com/fr/wiki/Eliatropes)
+- WAKFU 1.55 game text, key content.75.193 ([WAKFU](https://www.wakfu.com/))

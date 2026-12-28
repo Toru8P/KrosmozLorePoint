@@ -56,6 +56,10 @@ In the [[DOFUS (MMORPG)]] books he is a rowdy boy of Gisgoul who drove off the m
 | 12 | He stopped Rushu's first invasion in the personality of [[Dark Vlad]] | [[Goultard]], [[Rushu]] | Rushu broke the pact to invade | 24 | official | [krosmoz.com: L'invasion des Shushus de Rushu](http://web.archive.org/web/20161017150941/http://www.krosmoz.com/fr/4-dofus/6-confrontation-bien-mal/79-invasion-shushus-rushu) |
 | 13 | He is immortal and made several personalities, Dark Vlad and Vald among them | [[Goultard]], [[Dark Vlad]] | To bear eternity, as the page suggests | Unknown | official | [krosmoz.com: Goultard](http://web.archive.org/web/20160821045917/http://www.krosmoz.com/fr/3-primitive/1-genese/82-arty-vald/64-goultard) |
 | 14 | The defeated Rushu lies under his feet and serves him as a foot rest | [[Goultard]], [[Rushu]] | Rushu lost their long fight | 988 | reported | [Krosmoz wiki FR: Rushu](https://krosmoz.fandom.com/fr/wiki/Rushu) |
+| 15 | Trains the adventurer in the territory of Dementya and guesses that the whole island is one Shushu | [[Goultard]], The adventurer, [[Dementya]] | All the eyes there seem to belong to one being | MMO present | official | WAKFU 1.80 game text, key content.75.5355, content.75.5368, content.63.4987 |
+| 16 | Has a small illness and thinks of a few quiet years, or of visiting Rushu | [[Goultard]] | Unknown | MMO present, while Dally is almost old enough to travel | official | WAKFU 1.80 game text, key content.75.5378, content.75.5379 |
+| 17 | When Dark Vlad is beaten, with Prysmaradoth's talisman as the key, Goultard is freed and calls Dark Vlad Goultard's evil double | [[Goultard]], [[Dark Vlad]] | Unknown | Unknown | reported | [DOFUS quest dialogue: A Trip Back in Time](https://dofuswiki.fandom.com/wiki/A_Trip_Back_in_Time) (game text copied on the Dofus Wiki) |
+| 18 | Freed of Dark Vlad, Goultard gives up the Emerald Dofus because it brings back bad memories | [[Goultard]], [[Emerald Dofus]] | Unknown | Unknown | reported | [DOFUS quest dialogue: A Trip Back in Time](https://dofuswiki.fandom.com/wiki/A_Trip_Back_in_Time) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -86,3 +90,6 @@ None found.
 - [krosmoz.com: Goultard](http://web.archive.org/web/20160821045917/http://www.krosmoz.com/fr/3-primitive/1-genese/82-arty-vald/64-goultard)
 - [krosmoz.com: L'invasion des Shushus de Rushu](http://web.archive.org/web/20161017150941/http://www.krosmoz.com/fr/4-dofus/6-confrontation-bien-mal/79-invasion-shushus-rushu)
 - [Krosmoz wiki FR: Rushu](https://krosmoz.fandom.com/fr/wiki/Rushu)
+- WAKFU 1.80 game text, key content.75.5355, content.75.5368, content.63.4987 ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, key content.75.5378, content.75.5379 ([WAKFU](https://www.wakfu.com/))
+- [DOFUS quest dialogue: A Trip Back in Time](https://dofuswiki.fandom.com/wiki/A_Trip_Back_in_Time) (game text copied on the Dofus Wiki)

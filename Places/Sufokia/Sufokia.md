@@ -43,6 +43,9 @@ Its archivist is Master Screech and its emblem an octopus. The arkaeologists fin
 | 2 | Has a sunken temple of Oktapodas | [[Oktapodas]] | Former place of worship | Unknown | official | WAKFU 1.63 game text, key content.16.19661 |
 | 3 | Sufokia closed its borders once | Master Screech | Quarrel with neighbours | MMO present | official | WAKFU 1.63 game text, key content.67.151 |
 | 4 | Said by the wiki to have sunk to the ocean floor in the flood | [[Ogrest]] | The flood | 789 | reported | [WAKFU wiki: Ogrest](https://wakfu.fandom.com/wiki/Ogrest) |
+| 5 | Arthur says a vanished civilisation built a sanctuary under Sufokia Bay that held a relic able to open portals to other dimensions | [[Arthur Coward]], [[Echo]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Sufokia's Missing Person](https://dofuswiki.fandom.com/wiki/Sufokia%27s_Missing_Person) (game text copied on the Dofus Wiki) |
+| 6 | Markaris remembers being one of many guinea pigs of a corporation that tried to make deep-sea agents who need no Foggernaut technomagic | [[Foggernauts]] | To produce agents able to explore the deep | Unknown | reported | [DOFUS quest dialogue: Memoires of an Amnesiac](https://dofuswiki.fandom.com/wiki/Memoires_of_an_Amnesiac) (game text copied on the Dofus Wiki) |
+| 7 | Markaris says the experiments kept failing until an enraged Leviatun destroyed the underwater laboratory | [[Foggernauts]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Memoires of an Amnesiac](https://dofuswiki.fandom.com/wiki/Memoires_of_an_Amnesiac) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -68,3 +71,5 @@ None found.
 
 - [WAKFU wiki: Sufokia](https://wakfu.fandom.com/wiki/Sufokia)
 - [Krosmoz wiki FR: Sufokia](https://krosmoz.fandom.com/fr/wiki/Sufokia)
+- [DOFUS quest dialogue: Sufokia's Missing Person](https://dofuswiki.fandom.com/wiki/Sufokia%27s_Missing_Person) (game text copied on the Dofus Wiki)
+- [DOFUS quest dialogue: Memoires of an Amnesiac](https://dofuswiki.fandom.com/wiki/Memoires_of_an_Amnesiac) (game text copied on the Dofus Wiki)

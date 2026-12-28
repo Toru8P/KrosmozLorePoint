@@ -44,6 +44,11 @@ They were Lost ones who found their way again. The first generation took the nam
 | 3 | The first generation bear month names | [[Watchers]] | Unknown | Unknown | reported | [Krosmoz wiki FR: Veilleurs](https://krosmoz.fandom.com/fr/wiki/Veilleurs) |
 | 4 | Did not hesitate when the Dodecariam came, unlike Jullier | [[Watchers]], [[Jullier]] | Unknown | Unknown | official | [DOFUS book: Pandora's Notes](https://api.dofusdb.fr/documents/625) (DOFUS book, via DofusDB) |
 | 5 | The prophecy says the Guardians of the Continuum will seek the source of evil | Guardians of the Continuum | The end of time approaching | Unknown | official | [DOFUS book: Prophecies of Senga Rettun](https://api.dofusdb.fr/documents/626) (DOFUS book, via DofusDB) |
+| 6 | Are immortal and can move through space and time in the service of Xelor | [[Watchers]], [[Xelor (god)]] | Unknown | MMO present | official | WAKFU 1.80 game text, key content.75.4828 |
+| 7 | Were created to keep the lost memory of the gods and pass it on to mortals | [[Xelor (god)]], [[Watchers]] | Xelor foresaw that Ogrest would beat the Twelve | Unknown | official | WAKFU 1.80 game text, key content.75.4831, content.75.5012 |
+| 8 | Only a few are left | [[Watchers]] | [[Ogrest's Chaos]] took their powers or killed them | Since [[Ogrest's Chaos]] | official | WAKFU 1.80 game text, key content.75.4829, content.75.4832 |
+| 9 | Martalo says most of the Watchers died just before the disaster of Ogrest's Chaos | [[Martalo]], [[Watchers]] | They sacrificed themselves (implied: Jullier did not want to) | Just before Ogrest's Chaos | reported | [DOFUS quest dialogue: Who Watches the Watchers?](https://dofuswiki.fandom.com/wiki/Who_Watches_the_Watchers%3F) (game text copied on the Dofus Wiki) |
+| 10 | Jullier says a time paradox like running into oneself could very likely rip space-time; Watchers are meant to guard the Continuum, not cause incidents | [[Jullier]] | Unknown | Unknown | reported | [DOFUS quest dialogue: The Root of All Evil](https://dofuswiki.fandom.com/wiki/The_Root_of_All_Evil) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -69,3 +74,8 @@ None found.
 
 - [Krosmoz wiki FR: Veilleurs](https://krosmoz.fandom.com/fr/wiki/Veilleurs)
 - [DOFUS book: Pandora's Notes](https://api.dofusdb.fr/documents/625) (DOFUS book, via DofusDB)
+- WAKFU 1.80 game text, key content.75.4828 ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, key content.75.4831, content.75.5012 ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, key content.75.4829, content.75.4832 ([WAKFU](https://www.wakfu.com/))
+- [DOFUS quest dialogue: Who Watches the Watchers?](https://dofuswiki.fandom.com/wiki/Who_Watches_the_Watchers%3F) (game text copied on the Dofus Wiki)
+- [DOFUS quest dialogue: The Root of All Evil](https://dofuswiki.fandom.com/wiki/The_Root_of_All_Evil) (game text copied on the Dofus Wiki)

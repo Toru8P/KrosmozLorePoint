@@ -43,6 +43,8 @@ An archipelago of fine food and leather, with a Royal Gobball emblem and orange-
 | 3 | Rebuilt to withstand the Chaos | Amakna | Protection from floods | Era of Wakfu | official | WAKFU 1.63 game text, key quest.sufokia.mercenary.flaqueux.06.39 |
 | 4 | King Allister drowned | [[Allister]] | The flood | 789 | reported | [WAKFU wiki: Timeline](https://wakfu.fandom.com/wiki/Timeline) |
 | 5 | Emblem: Royal Gobball; colours orange and black | Amakna | Unknown | Era of Wakfu | reported | [WAKFU wiki: Amakna](https://wakfu.fandom.com/wiki/Amakna) |
+| 6 | Its researchers make a new energy from wind and call it "zaapfu" for now | Researchers in the Holey Forest, engineers of [[Bonta]] | They want to study it and do not yet know what it is good for | MMO present | official | WAKFU 1.55 game text, key content.63.2396 |
+| 7 | They suspect Brakmar of sabotage; a Necrosamodas, reportedly seen leaving a ship from there, seems to confirm it | [[Amakna]], [[Brakmar]] | Brakmar has a similar technology and may want to keep its lead | MMO present | official | WAKFU 1.55 game text, key content.63.2396, content.63.2397 |
 
 ## Names and translations
 
@@ -69,3 +71,5 @@ None found.
 - [Krosmoz wiki FR: Amakna](https://krosmoz.fandom.com/fr/wiki/Amakna)
 - [WAKFU wiki: Amakna](https://wakfu.fandom.com/wiki/Amakna)
 - [WAKFU wiki: Timeline](https://wakfu.fandom.com/wiki/Timeline)
+- WAKFU 1.55 game text, key content.63.2396 ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.55 game text, key content.63.2396, content.63.2397 ([WAKFU](https://www.wakfu.com/))

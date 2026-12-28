@@ -26,7 +26,7 @@ summary: "Lord of the demons who ordered Brakmar built in his honour"
 |---|---|
 | Kind | demon |
 | People or class | [[Shushus]] / demons |
-| Family | Unknown |
+| Family | Nine siblings, among them [[Vaal'Enthia]], [[Mongrelamus]] and [[Helzbeth]] |
 | Groups | Demon army |
 | Home | Demonic plane |
 | Born | Unknown |
@@ -52,6 +52,9 @@ He crushed a piece of [[Xelor (god)]]'s Clock, imposed [[Djaul]] as Protector of
 | 8 | [[Qilby]] offered to help him return, and he landed on the [[Crimson Claw Archipelago]], where [[Goultard]] waited | [[Rushu]], [[Qilby]] | He wanted to invade the [[World of Twelve]] | Unknown | official | [krosmoz.com: Rushu](http://web.archive.org/web/20121020043152/http://www.krosmoz.com/fr/3-primitive/1-genese/9-dieux-demons-dimensions/23-rushu) |
 | 9 | [[Rubilax]] contacted him and proposed using [[Yugo]]'s portals to invade again | [[Rushu]], [[Rubilax]] | To invade again | 982 | reported | [Krosmoz wiki FR: Rushu](https://krosmoz.fandom.com/fr/wiki/Rushu) |
 | 10 | Beaten by Goultard, he lies under Goultard's feet as a foot rest | [[Rushu]], [[Goultard]] | He lost their long fight | 988 | reported | [Krosmoz wiki FR: Rushu](https://krosmoz.fandom.com/fr/wiki/Rushu) |
+| 11 | Had nine brothers and sisters and tried to murder them all | [[Rushu]] | To rule the [[Shustuft Crust]] alone | About the creation of the World of Ten | official | WAKFU 1.80 game text, key content.75.5394 |
+| 12 | Has sent supervisors in secret to watch for the return of his siblings | [[Rushu]], [[Badd'Luk]] | Unknown | For centuries by the MMO present | official | WAKFU 1.80 game text, key content.75.5396 |
+| 13 | Fights the adventurer in his palace, uses up his strength and breaks off the fight | [[Rushu]], The adventurer | Unknown | MMO present | official | WAKFU 1.80 game text, key rushu.fight.end.win.dialog.08, rushu.fight.end.win.dialog.09 |
 
 ## Names and translations
 
@@ -83,3 +86,6 @@ None found.
 - [krosmoz.com: Dieux, démons et dimensions](http://web.archive.org/web/20161016141010/http://www.krosmoz.com/fr/3-primitive/1-genese/9-dieux-demons-dimensions)
 - [krosmoz.com: Rushu](http://web.archive.org/web/20121020043152/http://www.krosmoz.com/fr/3-primitive/1-genese/9-dieux-demons-dimensions/23-rushu)
 - [Krosmoz wiki FR: Rushu](https://krosmoz.fandom.com/fr/wiki/Rushu)
+- WAKFU 1.80 game text, key content.75.5394 ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, key content.75.5396 ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, key rushu.fight.end.win.dialog.08, rushu.fight.end.win.dialog.09 ([WAKFU](https://www.wakfu.com/))

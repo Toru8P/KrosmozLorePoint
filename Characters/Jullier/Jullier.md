@@ -46,6 +46,13 @@ He broke the trust of Xelor by saving himself before the Dodecariam. Later he he
 | 2 | Helps build the chronomagic portal | [[Jullier]], [[Pandora]] | Maybe to earn Xelor's forgiveness | Eliocalypse era | official | [DOFUS book: Pandora's Notes](https://api.dofusdb.fr/documents/625) (DOFUS book, via DofusDB) |
 | 3 | Seems to be held by the Horsemen | [[Jullier]], [[Four Horsemen of the Eliocalypse\|the Horsemen]] | Unknown | Eliocalypse era | official | [DOFUS quest step: Who Watches the Watchers?](https://api.dofusdb.fr/quest-steps/2788) (DOFUS quest, via DofusDB) |
 | 4 | Disappears after a fight with the Horsemen | [[Jullier]] | Unknown | Unknown | official | [DOFUS quest step: The Root of All Evil](https://api.dofusdb.fr/quest-steps/2790) (DOFUS quest, via DofusDB) |
+| 5 | Martalo says Jullier is the only one who kept freedom to act in the centuries after Ogrest's Chaos | [[Jullier]] | Jullier did not sacrifice himself, which cost him some prerogatives; he stayed loyal to Xelor | Centuries after Ogrest's Chaos | reported | [DOFUS quest dialogue: Who Watches the Watchers?](https://dofuswiki.fandom.com/wiki/Who_Watches_the_Watchers%3F) (game text copied on the Dofus Wiki) |
+| 6 | Jullier had been to the Sanctuary of Last Hope and was in contact with a few council members | [[Jullier]], [[Last Hope]] | Unknown | Eliocalypse era | reported | [DOFUS quest dialogue: Who Watches the Watchers?](https://dofuswiki.fandom.com/wiki/Who_Watches_the_Watchers%3F) (game text copied on the Dofus Wiki) |
+| 7 | Jullier is held in a cage in Servitude's Galley that only Servitude can open and where Jullier cannot use magic | [[Jullier]], [[Servitude]] | Servitude took precautions | Eliocalypse era | reported | [DOFUS quest dialogue: Who Watches the Watchers?](https://dofuswiki.fandom.com/wiki/Who_Watches_the_Watchers%3F) (game text copied on the Dofus Wiki) |
+| 8 | Jullier says he gave his clock hand to his apprentice for safekeeping before Servitude captured him | [[Jullier]] | For safekeeping | Unknown | reported | [DOFUS quest dialogue: The Root of All Evil](https://dofuswiki.fandom.com/wiki/The_Root_of_All_Evil) (game text copied on the Dofus Wiki) |
+| 9 | Jullier says Servitude captured him after the Council was defeated, having traced his chronoglob through time | [[Jullier]], [[Servitude]] | The Horseman identified the chronoglob | Eliocalypse era | reported | [DOFUS quest dialogue: The Root of All Evil](https://dofuswiki.fandom.com/wiki/The_Root_of_All_Evil) (game text copied on the Dofus Wiki) |
+| 10 | Jullier was the Watcher in charge of the sixth century; each Watcher is thought to protect one period of history | [[Jullier]] | Unknown | Unknown | reported | [DOFUS quest dialogue: The Root of All Evil](https://dofuswiki.fandom.com/wiki/The_Root_of_All_Evil) (game text copied on the Dofus Wiki) |
+| 11 | Jullier lived for a few decades in a network of warrens among Wabbits before it flooded | [[Jullier]], [[Wabbits]] | Unknown | Unknown | reported | [DOFUS quest dialogue: The Root of All Evil](https://dofuswiki.fandom.com/wiki/The_Root_of_All_Evil) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -71,3 +78,5 @@ None found.
 
 - [DOFUS book: Pandora's Notes](https://api.dofusdb.fr/documents/625) (DOFUS book, via DofusDB)
 - [DOFUS quest step: The Root of All Evil](https://api.dofusdb.fr/quest-steps/2790) (DOFUS quest, via DofusDB)
+- [DOFUS quest dialogue: Who Watches the Watchers?](https://dofuswiki.fandom.com/wiki/Who_Watches_the_Watchers%3F) (game text copied on the Dofus Wiki)
+- [DOFUS quest dialogue: The Root of All Evil](https://dofuswiki.fandom.com/wiki/The_Root_of_All_Evil) (game text copied on the Dofus Wiki)

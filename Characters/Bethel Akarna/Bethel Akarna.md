@@ -46,6 +46,7 @@ In 492 a storm and a dragon shape in the sky hit Sufokia, and the city looked fo
 | 2 | His family house is sold at auction after his death | [[Bethel Akarna]] | His death | 492 | official | [DOFUS book: Sufokia Land Registries](https://api.dofusdb.fr/documents/469) (DOFUS book, via DofusDB) |
 | 3 | Is an Osamodas, linked to Frigost, the Forgotten Brotherhood and the Trépamorts | [[Bethel Akarna]] | Unknown | Unknown | reported | [Krosmoz wiki FR: Bethel Akarna](https://krosmoz.fandom.com/fr/wiki/Bethel_Akarna) |
 | 4 | Is brought back by [[Raval]] | [[Bethel Akarna]], [[Raval]] | Unknown | 647 | reported | [Krosmoz wiki FR: Bethel Akarna](https://krosmoz.fandom.com/fr/wiki/Bethel_Akarna) |
+| 5 | Lilia Nah reasons that sailors brought Servants of the Unspeakable near Frigost, and that Bethel likely enslaved their dead as Veriun Dead to recover their cargo | [[Bethel Akarna]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Touching the Depths](https://dofuswiki.fandom.com/wiki/Touching_the_Depths) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -72,3 +73,4 @@ None found.
 - [DOFUS book: Sufokian Archives](https://api.dofusdb.fr/documents/468) (DOFUS book, via DofusDB)
 - [DOFUS book: Sufokia Land Registries](https://api.dofusdb.fr/documents/469) (DOFUS book, via DofusDB)
 - [Krosmoz wiki FR: Bethel Akarna](https://krosmoz.fandom.com/fr/wiki/Bethel_Akarna)
+- [DOFUS quest dialogue: Touching the Depths](https://dofuswiki.fandom.com/wiki/Touching_the_Depths) (game text copied on the Dofus Wiki)

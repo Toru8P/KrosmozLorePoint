@@ -45,6 +45,10 @@ The first Watchers took the names of months. Martalo tries to reach the captive 
 | 1 | Uses a Chronoglob to try to contact [[Jullier]] | [[Martalo]], [[Jullier]] | [[Jullier]] is held by the Horsemen | Eliocalypse era | official | [DOFUS quest step: Who Watches the Watchers?](https://api.dofusdb.fr/quest-steps/2788) (DOFUS quest, via DofusDB) |
 | 2 | Is a notable member of the Watchers | [[Martalo]], [[Watchers]] | Unknown | Unknown | reported | [Krosmoz wiki FR: Veilleurs](https://krosmoz.fandom.com/fr/wiki/Veilleurs) |
 | 3 | Is a friend of [[Pandora]] | [[Martalo]], [[Pandora]] | Unknown | Unknown | reported | [Krosmoz wiki FR: Pandora](https://krosmoz.fandom.com/fr/wiki/Pandora) |
+| 4 | Martalo says a faint trace of an anomaly led him to the Cursed Day, its beginnings and consequences | [[Martalo]] | Searching for the source of the anomalies | Unknown | reported | [DOFUS quest dialogue: Things Will Be Better Before](https://dofuswiki.fandom.com/wiki/Things_Will_Be_Better_Before) (game text copied on the Dofus Wiki) |
+| 5 | Martalo says the traces he found in the Zaap network all pointed to the future, where it all started | [[Martalo]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Things Will Be Better Before](https://dofuswiki.fandom.com/wiki/Things_Will_Be_Better_Before) (game text copied on the Dofus Wiki) |
+| 6 | Martalo was caught in a time loop by the guardian of an anomaly near Tainela and was freed by the adventurer | [[Martalo]], [[Ganymede]] | A wave of energy took Martalo by surprise while weakening the guardian | Right after the Cursed Day | reported | [DOFUS quest dialogue: Things Will Be Better Before](https://dofuswiki.fandom.com/wiki/Things_Will_Be_Better_Before) (game text copied on the Dofus Wiki) |
+| 7 | Martalo says he reactivated an ancient portal and linked it to the Dofus Era thanks to the Chronomorph Entropix | [[Martalo]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Translucent Dreams](https://dofuswiki.fandom.com/wiki/Translucent_Dreams) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -70,3 +74,5 @@ None found.
 
 - [DOFUS quest step: Who Watches the Watchers?](https://api.dofusdb.fr/quest-steps/2788) (DOFUS quest, via DofusDB)
 - [Krosmoz wiki FR: Veilleurs](https://krosmoz.fandom.com/fr/wiki/Veilleurs)
+- [DOFUS quest dialogue: Things Will Be Better Before](https://dofuswiki.fandom.com/wiki/Things_Will_Be_Better_Before) (game text copied on the Dofus Wiki)
+- [DOFUS quest dialogue: Translucent Dreams](https://dofuswiki.fandom.com/wiki/Translucent_Dreams) (game text copied on the Dofus Wiki)

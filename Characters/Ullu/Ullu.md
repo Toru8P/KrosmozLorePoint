@@ -45,6 +45,8 @@ Ullu gathers crews for [[Zinit Beach]] and calls the player the hero of a prophe
 | 1 | Encourages adventurers to fight Ogrest, near the Astrub Clan Member | [[Ullu]] | To end the Chaos | MMO present | reported | [WAKFU wiki: Astrub](https://wakfu.fandom.com/wiki/Astrub) |
 | 2 | Takes groups by boat to Zinit Beach | [[Ullu]] | To learn what goes on with Ogrest | MMO present | official | WAKFU 1.63 game text, key content.67.749 |
 | 3 | Admits there is no real prophecy | [[Ullu]] | To get the player to rescue them | MMO present | official | WAKFU 1.63 game text, key quest.zinit.ch2.cine.ullu.rencontre.09, quest.zinit.ch2.cine.ullu.rencontre.10 |
+| 4 | Calls himself the envoy of the gods | [[Ullu]] | Unknown | MMO present | official | WAKFU 1.55 game text, key content.75.2137 |
+| 5 | An unnamed speaker, probably [[Master Bossowl]], deeply distrusts him and says that a wise person would stay away | [[Master Bossowl]], [[Ullu]] | Unknown | MMO present | official | WAKFU 1.55 game text, key content.75.2447 |
 
 ## Names and translations
 
@@ -70,3 +72,5 @@ None found.
 
 - [WAKFU wiki: Astrub](https://wakfu.fandom.com/wiki/Astrub)
 - WAKFU 1.63 game text
+- WAKFU 1.55 game text, key content.75.2137 ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.55 game text, key content.75.2447 ([WAKFU](https://www.wakfu.com/))

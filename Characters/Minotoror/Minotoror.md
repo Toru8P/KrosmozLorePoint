@@ -45,6 +45,7 @@ WAKFU game text tells that adventurers who came to take the Dofus he guarded nev
 | 1 | He lived on an isolated island west of Amakna | [[Minotoror]] | Unknown | Age of the Dofus | official | WAKFU 1.63 game text, key content.67.306 |
 | 2 | He was entrusted with a Dofus and crushed all challengers | [[Minotoror]] | Unknown | Age of the Dofus | official | WAKFU 1.63 game text, key content.67.306 |
 | 3 | The Crimson Dofus was owned by Crail, Goultard and the Minotoror | [[Minotoror]], [[Goultard]] | Unknown | Unknown | official | [The Crimson Dofus](https://api.dofusdb.fr/documents/752) (DOFUS book, via DofusDB) |
+| 4 | A tale says the Minotoror, angry that the first constellation showed a Gobball, hurled Tofus at it with a Dofus-boosted arm and made a new constellation | [[Minotoror]] | Jealousy of the Gobball | The first constellation | official | [DOFUS book: Minotoror](https://api.dofusdb.fr/documents/323) (DOFUS book, via DofusDB) |
 
 ## Names and translations
 
@@ -56,7 +57,7 @@ None found.
 
 ## Canon conflicts
 
-None found.
+- [[Who guards the Crimson Dofus]]
 
 ## Community
 
@@ -71,3 +72,4 @@ None found.
 
 - WAKFU 1.63 game text, key content.67.306: facts above
 - [The Crimson Dofus](https://api.dofusdb.fr/documents/752): facts above
+- [DOFUS book: Minotoror](https://api.dofusdb.fr/documents/323) (DOFUS book, via DofusDB)

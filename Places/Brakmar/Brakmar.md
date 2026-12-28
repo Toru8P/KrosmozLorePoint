@@ -42,6 +42,8 @@ Archivist Master Barney. Its bank calls the nation engulfed by the Chaos. It onc
 | 1 | Built as Rushu's city | [[Djaul]], [[Brumaire]] | For [[Rushu]] | 24 | reported | [WAKFU wiki: Timeline](https://wakfu.fandom.com/wiki/Timeline) |
 | 2 | Claims strength from its minted kamas and its forges | Master Barney | Recruiting citizens | Era of Wakfu | official | WAKFU 1.63 game text, key content.67.158 |
 | 4 | Closed its borders for a time | Master Barney | Quarrel with neighbours | MMO present | official | WAKFU 1.63 game text, key content.67.152 |
+| 5 | Shushus who escape the Shustuft Crust hide near Djaul's Tooth, and the nation hunts them in spite of its old tie with Djaul | [[Brakmar]], [[Shushus]], [[Djaul]] | They threaten its resources | MMO present | official | WAKFU 1.55 game text, key content.63.2367 |
+| 6 | Most mines of the Sidimote Moors belong to the Winceys (Mondar in French), the family of its Jonk | The Wincey family | Unknown | MMO present | official | WAKFU 1.55 game text, key content.62.2404, content.63.2404 |
 
 ## Names and translations
 
@@ -68,3 +70,6 @@ None found.
 - [Krosmoz wiki FR: Brâkmar](https://krosmoz.fandom.com/fr/wiki/Br%C3%A2kmar)
 - [WAKFU wiki: Brakmar](https://wakfu.fandom.com/wiki/Brakmar)
 - [WAKFU wiki: Timeline](https://wakfu.fandom.com/wiki/Timeline)
+- WAKFU 1.55 game text, key content.63.2367 ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.55 game text, key content.63.2404 ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.55 game text, key content.62.2404, content.63.2404 ([WAKFU](https://www.wakfu.com/))

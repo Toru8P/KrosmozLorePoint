@@ -41,6 +41,9 @@ The island was inaugurated in Junssidor 641 with rich guests. It is also the hom
 | 3 | [[Nevark]] the hunter lives in Vulkania Village during the summer festival season | [[Nevark]] | Unknown | Summer | official | [DOFUS book: Page from Portim Portex's Register](https://api.dofusdb.fr/documents/488) (DOFUS book, via DofusDB) |
 | 4 | Charlie's Agents offer summer trips to the islands south of [[Otomai Island]] | Charlie's Agents | Tourism | Summer | official | [DOFUS book: Vulkania, Land of Adventure](https://api.dofusdb.fr/documents/246) (DOFUS book, via DofusDB) |
 | 5 | The titans [[Grozilla]] and [[Grasmera]] are the lords of the island | [[Grozilla]], [[Grasmera]] | Unknown | Unknown | official | [DOFUS book: Vulkania, Land of Adventure](https://api.dofusdb.fr/documents/246) (DOFUS book, via DofusDB) |
+| 6 | An old legend says giant monsters once roamed Vulkania, and their remains suggest they chose the spot to die | Unknown | Unknown | Long ago | official | [DOFUS book: About Billabone Cemetery](https://api.dofusdb.fr/documents/269) (DOFUS book, via DofusDB) |
+| 7 | A few people propose the bones come from a great battle between many dragons, perhaps over a Dofus; dracologists dismiss it | [[Dragons (people)\|Dragons]] | Unknown | Unknown | official | [DOFUS book: About Billabone Cemetery](https://api.dofusdb.fr/documents/269) (DOFUS book, via DofusDB) |
+| 8 | Onthea Crater was the site of a battle between 300 mercenaries led by Kaz Rednys and thousands of Sauroshells; the whole company died | Kaz Rednys | Unknown | Unknown | official | [DOFUS book: Onthea Crater](https://api.dofusdb.fr/documents/259) (DOFUS book, via DofusDB) |
 
 ## Names and translations
 
@@ -68,3 +71,5 @@ None found.
 - [DOFUS book: About Vulkania's private opening](https://api.dofusdb.fr/documents/264) (DOFUS book, via DofusDB)
 - [DOFUS book: Page from Portim Portex's Register](https://api.dofusdb.fr/documents/488) (DOFUS book, via DofusDB)
 - [DOFUS book: Vulkania, Land of Adventure](https://api.dofusdb.fr/documents/246) (DOFUS book, via DofusDB)
+- [DOFUS book: About Billabone Cemetery](https://api.dofusdb.fr/documents/269) (DOFUS book, via DofusDB)
+- [DOFUS book: Onthea Crater](https://api.dofusdb.fr/documents/259) (DOFUS book, via DofusDB)

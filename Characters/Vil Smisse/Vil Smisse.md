@@ -45,6 +45,7 @@ Too impatient to finish his training, he joined [[Djaul]] and later attacked the
 | 1 | Was a sensible pupil of Crail before joining Djaul in Brakmar | [[Vil Smisse]], [[Crail]], [[Djaul]] | He wanted to finish training faster | Unknown | reported | [Wikipédia FR: Dofus (manfra)](https://fr.wikipedia.org/wiki/Dofus_(manfra)) |
 | 2 | Attacked the house of Crail and Arty | [[Vil Smisse]] | Served Djaul | Unknown | reported | [Krosmoz FR: Ignemikhal](https://krosmoz.fandom.com/fr/wiki/Ignemikhal) |
 | 3 | Appears on the cover of volume 20 as Gloutovil | [[Vil Smisse]] | Unknown | Volume 20 | reported | [Wikipédia FR: Dofus (manfra)](https://fr.wikipedia.org/wiki/Dofus_(manfra)) |
+| 4 | Vil Smisse says the Contorted King took Leorictus's crown from the freshly cut head of the Prince of Brakmar | [[Vil Smisse]], [[Leorictus]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Time Theft](https://dofuswiki.fandom.com/wiki/Time_Theft_%28Quest%29) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -70,3 +71,4 @@ None found.
 
 - [Wikipédia FR: Dofus (manfra)](https://fr.wikipedia.org/wiki/Dofus_(manfra)): manga characters
 - [Krosmoz FR: Ignemikhal](https://krosmoz.fandom.com/fr/wiki/Ignemikhal): attack
+- [DOFUS quest dialogue: Time Theft](https://dofuswiki.fandom.com/wiki/Time_Theft_%28Quest%29) (game text copied on the Dofus Wiki)

@@ -54,7 +54,7 @@ None found.
 
 ## Changes by version
 
-None found.
+- [[WAKFU cuts eight elements to four]]
 
 ## Canon conflicts
 

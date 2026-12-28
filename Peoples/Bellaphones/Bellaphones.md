@@ -50,6 +50,8 @@ They begin as small water creatures and metamorphose near the eggshells of the s
 | 11 | Many appeared to fight [[Ogrest]] when he gathered the dragon eggs, and failed | [[Bellaphones]], [[Ogrest]] | To stop him | End of the Dofus Era | official | [WAKFU book 447, on the Bellaphones, page 1281](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]]) |
 | 12 | They lost the powers of the dragons, and it is said also their memories; some became monsters | [[Bellaphones]], [[Primordial Dragons]] | The dragons did not forgive the failure of their heralds | After their defeat | official | [WAKFU book 447, on the Bellaphones, page 1281-1282](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]]) |
 | 13 | One of the last used the rest of her power to keep the history of her people in a temple that floats in the sky | A Bellaphone, not named | To keep it out of reach of [[Ogrest's Chaos]] | After their defeat | official | [WAKFU book 447, on the Bellaphones, page 1282](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]]) |
+| 14 | Buodica's rebellious spirit won Crimson admiration and dread from other lineages; her passion, stirring hearts and soothing fears, made her the Protector's worthy heir | Buodica, [[Bellaphones]] | Unknown | Unknown | official | [DOFUS book: Buodica the Untameable](https://api.dofusdb.fr/documents/806) (DOFUS book, via DofusDB) |
+| 15 | Nadehuena, an Ivory-lineage poet, was closer to the Ochre sisters than any other Ivory | Nadehuena, [[Bellaphones]] | Unknown | Unknown | official | [DOFUS book: Nadehuena the Word Weaver](https://api.dofusdb.fr/documents/808) (DOFUS book, via DofusDB) |
 
 ## Names and translations
 
@@ -83,3 +85,5 @@ None found.
 - [WAKFU book 447, on the Bellaphones, page 1281](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]])
 - [WAKFU book 447, on the Bellaphones, page 1281-1282](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]])
 - [WAKFU book 447, on the Bellaphones, page 1282](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]])
+- [DOFUS book: Buodica the Untameable](https://api.dofusdb.fr/documents/806) (DOFUS book, via DofusDB)
+- [DOFUS book: Nadehuena the Word Weaver](https://api.dofusdb.fr/documents/808) (DOFUS book, via DofusDB)

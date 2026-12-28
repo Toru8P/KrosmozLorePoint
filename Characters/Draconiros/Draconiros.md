@@ -45,6 +45,7 @@ He lives in the Astral Plane. In 648 he built the Well of Infinite Dreams; later
 | 1 | Son of Prysmaradoth and master of dreams | [[Draconiros]] | Unknown | Unknown | reported | [Krosmoz wiki FR: Draconiros](https://krosmoz.fandom.com/fr/wiki/Draconiros) |
 | 2 | Created the Well of Infinite Dreams | [[Draconiros]] | He feared mortals would stop dreaming | 648 | reported | [Krosmoz wiki FR: Draconiros](https://krosmoz.fandom.com/fr/wiki/Draconiros) |
 | 3 | Captured and later freed while facing the four horsemen of the Eliocalypse | Four horsemen | He tried to negotiate | Unknown | reported | [Krosmoz wiki FR: Draconiros](https://krosmoz.fandom.com/fr/wiki/Draconiros) |
+| 4 | Draconiros says he is Master of Nightmares as well as of Dreams and will not destroy a bad dream unless the astral plane is in danger | [[Draconiros]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Reasons of Wrath](https://dofuswiki.fandom.com/wiki/Reasons_of_Wrath) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -69,3 +70,4 @@ None found.
 ## Sources
 
 - [Krosmoz wiki FR: Draconiros](https://krosmoz.fandom.com/fr/wiki/Draconiros)
+- [DOFUS quest dialogue: Reasons of Wrath](https://dofuswiki.fandom.com/wiki/Reasons_of_Wrath) (game text copied on the Dofus Wiki)

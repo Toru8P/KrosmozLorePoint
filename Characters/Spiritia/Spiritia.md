@@ -46,6 +46,8 @@ Spiritia gave colour to water, fire, earth and air. From that came the elemental
 | 2 | Sits on Osamodas's shoulder and clasps the new world in rings | [[Osamodas (god)]] | Unknown | When the World of Ten was born | official | [DOFUS book 90](https://api.dofusdb.fr/documents/90) (DOFUS book, via DofusDB) |
 | 3 | The gods ask that Spiritia join their wishes into one will | [[Gods]] | The gods' circle | When the World of Ten was born | official | [DOFUS book 102](https://api.dofusdb.fr/documents/102) (DOFUS book, via DofusDB) |
 | 4 | The wiki describes Spiritia as female; the in-game books use masculine forms | Unknown | Unknown | Unknown | reported | [Krosmoz wiki FR: Spiritia](https://krosmoz.fandom.com/fr/wiki/Spiritia) |
+| 5 | An unnamed speaker at the temple says Spiritia's breath gave birth to the elemental dragons and that Spiritia commands wind, fire, water and earth | [[Spiritia]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Reasons of Wrath](https://dofuswiki.fandom.com/wiki/Reasons_of_Wrath) (game text copied on the Dofus Wiki) |
+| 6 | Terrakourial calls the prismatic dragon Spiritia their Mother, whose eye has never left the dragons | [[Terrakourial]], [[Spiritia]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Forest Dragon](https://dofuswiki.fandom.com/wiki/Forest_Dragon) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -72,3 +74,5 @@ None found.
 - [DOFUS book 103](https://api.dofusdb.fr/documents/103) (DOFUS book, via DofusDB)
 - [DOFUS book 90](https://api.dofusdb.fr/documents/90) (DOFUS book, via DofusDB)
 - [Krosmoz wiki FR: Spiritia](https://krosmoz.fandom.com/fr/wiki/Spiritia)
+- [DOFUS quest dialogue: Reasons of Wrath](https://dofuswiki.fandom.com/wiki/Reasons_of_Wrath) (game text copied on the Dofus Wiki)
+- [DOFUS quest dialogue: Forest Dragon](https://dofuswiki.fandom.com/wiki/Forest_Dragon) (game text copied on the Dofus Wiki)

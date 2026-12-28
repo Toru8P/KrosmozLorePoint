@@ -47,6 +47,8 @@ It appears as a dungeon keeper and fights with its pack.
 | 3 | Its bark frightens enemies who come too close | [[Moowolf]] | Unknown | Unknown | official | WAKFU 1.63 game text, key content.4.2935 |
 | 4 | Filled with fury it attacks every enemy | [[Moowolf]] | Unknown | Unknown | official | WAKFU 1.63 game text, key content.4.2960 |
 | 5 | It regains 10% of its health at the start of each turn | [[Moowolf]] | Unknown | Unknown | official | WAKFU 1.63 game text, key content.9.1363 |
+| 6 | A specialist and guards on their way to the Lunar Altar disappeared | A specialist, guards | A pack of boowolves attacked, says a survivor | MMO present | official | WAKFU 1.55 game text, key content.75.1856, content.75.1857, content.75.1862 |
+| 7 | The door of its lair opens only to the right melody | [[Moowolf]] | Unknown | MMO present | official | WAKFU 1.55 game text, key content.75.1863, content.75.1864 |
 
 ## Names and translations
 
@@ -75,3 +77,6 @@ None found.
 - WAKFU 1.63 game text, key content.4.2935
 - WAKFU 1.63 game text, key content.4.2960
 - WAKFU 1.63 game text, key content.9.1363
+- WAKFU 1.55 game text, key content.75.1857 ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.55 game text, key content.75.1863, content.75.1864 ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.55 game text, key content.75.1856, content.75.1857, content.75.1862 ([WAKFU](https://www.wakfu.com/))

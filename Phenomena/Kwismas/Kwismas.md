@@ -41,6 +41,7 @@ Nicholas Kwismas, an [[Enutrofs|Enutrof]] toymaker on [[Frigost Island|Frigost]]
 | 3 | [[Kwismas Island]] is first seen in 636 | [[Djaul]] | [[Djaul]] sailed it there | 636 | official | [DOFUS book: How to Travel Without Ever Losing Your Way](https://api.dofusdb.fr/documents/146) (DOFUS book, via DofusDB) |
 | 4 | At the end of 639 [[Amakna]] is under snow | [[Amakna]] | Island's influence | 639 | official | [DOFUS book: Second Kwismas Carol](https://api.dofusdb.fr/documents/304) (DOFUS book, via DofusDB) |
 | 5 | [[Kerubim Crepin]] wishes a happy Kwismas in a season of itztings and snowballs | [[Kerubim Crepin]] | Feast | Unknown | official | [DOFUS book: Kerub wishes you a very merry Kwismas](https://api.dofusdb.fr/documents/340) (DOFUS book, via DofusDB) |
+| 6 | A tale says the feast honours an old Enutrof hermit called Kwismas, who died bringing supplies to starving Fecas | [[Kwismas]] | To remember his sacrifice | A long time ago | official | [DOFUS book: The Kwismas Gift](https://api.dofusdb.fr/documents/20) (DOFUS book, via DofusDB) |
 
 ## Names and translations
 
@@ -68,3 +69,4 @@ None found.
 - [DOFUS book: How to Travel Without Ever Losing Your Way](https://api.dofusdb.fr/documents/146) (DOFUS book, via DofusDB)
 - [DOFUS book: Second Kwismas Carol](https://api.dofusdb.fr/documents/304) (DOFUS book, via DofusDB)
 - [DOFUS book: Kerub wishes you a very merry Kwismas](https://api.dofusdb.fr/documents/340) (DOFUS book, via DofusDB)
+- [DOFUS book: The Kwismas Gift](https://api.dofusdb.fr/documents/20) (DOFUS book, via DofusDB)

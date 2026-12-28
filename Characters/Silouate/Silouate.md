@@ -51,6 +51,7 @@ Farmers fear [[Silouate]] although they are not really bad. They are one of the 
 | 7 | The wiki timeline dates the ravage to 125 and the cure to 127 | [[Silouate]], [[Rosal]] | Unknown | 125 to 127 | reported | [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline) |
 | 8 | A costume shows [[Silouate]], wise [[Minotoror]] and Protector of Aperirel | [[Silouate]] | Unknown | Unknown | official | WAKFU 1.63 game text, key content.16.14272 |
 | 9 | He stopped a plague among pets by tying their health to the people of [[Amakna]] | [[Silouate]] | It was killing every sick pet | Aperirel 463 | official | [Dofus Touch book 45, Bwak, by Oshimo Bigglip](https://github.com/NelsonJQ/d3-library/blob/main/data/touch/en.json) (via [[Dofus Ingame Library]]) |
+| 10 | Silouate says Silouate was once poisoned by a malevolent being and recovered thanks to Rosal | [[Silouate]], [[Rosal]] | Unknown | Unknown | reported | [DOFUS quest dialogue: A Draconian Remedy](https://dofuswiki.fandom.com/wiki/A_Draconian_Remedy) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -81,3 +82,4 @@ None found.
 - [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline)
 - WAKFU 1.63 game text, key content.16.14272
 - [Dofus Touch book 45, Bwak, by Oshimo Bigglip](https://github.com/NelsonJQ/d3-library/blob/main/data/touch/en.json) (via [[Dofus Ingame Library]])
+- [DOFUS quest dialogue: A Draconian Remedy](https://dofuswiki.fandom.com/wiki/A_Draconian_Remedy) (game text copied on the Dofus Wiki)

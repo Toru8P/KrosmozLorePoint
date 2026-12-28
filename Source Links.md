@@ -4,7 +4,7 @@ type: generated
 ---
 # Source Links
 
-Every web page that the notes cite: 1191 pages on 104 sites. Click a page to open it, or a note to see what was taken from it. Look here first to see whether a site was used before. *Kind*: `Ankama` = a site of the publisher, `staff blog` = Tot's own blog, `fan site` = has a note in `Community/`, `not used` = a site we chose not to use, `other` = not sorted by us. For the works themselves see [[World of Twelve Sources]].
+Every web page that the notes cite: 1728 pages on 104 sites. Click a page to open it, or a note to see what was taken from it. Look here first to see whether a site was used before. *Kind*: `Ankama` = a site of the publisher, `staff blog` = Tot's own blog, `fan site` = has a note in `Community/`, `not used` = a site we chose not to use, `other` = not sorted by us. For the works themselves see [[World of Twelve Sources]].
 
 *Written by `_tools/build_vault.py`. Change the notes, not this page.*
 
@@ -12,14 +12,15 @@ Every web page that the notes cite: 1191 pages on 104 sites. Click a page to ope
 
 | Site | Kind | Our note | Pages cited | Notes that cite it | What we know |
 |---|---|---|---|---|---|
-| [api.dofusdb.fr](https://dofusdb.fr/) | fan site | [[DofusDB]] | [[#api.dofusdb.fr\|382]] | 480 | A fan database of Dofus game data, used by this vault to read Ankama's in-game books and quests. |
-| [krosmoz.fandom.com](https://krosmoz.fandom.com/) | fan site | [[Krosmoz wiki (English)]], [[Krosmoz wiki (French)]] | [[#krosmoz.fandom.com\|247]] | 630 | A small but well sourced English wiki with a referenced timeline.; The richest fan wiki for story and years; some pages were removed in 2026. |
+| [api.dofusdb.fr](https://dofusdb.fr/) | fan site | [[DofusDB]] | [[#api.dofusdb.fr\|855]] | 514 | A fan database of Dofus game data, used by this vault to read Ankama's in-game books and quests. |
+| [krosmoz.fandom.com](https://krosmoz.fandom.com/) | fan site | [[Krosmoz wiki (English)]], [[Krosmoz wiki (French)]] | [[#krosmoz.fandom.com\|247]] | 631 | A small but well sourced English wiki with a referenced timeline.; The richest fan wiki for story and years; some pages were removed in 2026. |
 | [wakfu.fandom.com](https://wakfu.fandom.com/) | fan site | [[Wakfu wiki (Fandom English)]], [[Wakfu wiki (Fandom French)]], [[Wakfu wiki (Fandom German)]], [[Wakfu wiki (Fandom Spanish)]] | [[#wakfu.fandom.com\|77]] | 263 | The older Wakfu wiki, kept on Fandom after wiki.gg appeared.; A small French Wakfu wiki.; A small German Wakfu wiki.; A Spanish Wakfu wiki. |
-| [wakfu.wiki.gg](https://wakfu.wiki.gg/) | fan site | [[Wakfu wiki (wiki.gg)]] | [[#wakfu.wiki.gg\|73]] | 147 | The largest and most active English Wakfu wiki. |
+| [wakfu.wiki.gg](https://wakfu.wiki.gg/) | fan site | [[Wakfu wiki (wiki.gg)]] | [[#wakfu.wiki.gg\|73]] | 148 | The largest and most active English Wakfu wiki. |
+| [dofuswiki.fandom.com](https://dofuswiki.fandom.com/) | fan site | [[Dofus wiki (English)]], [[Dofus wiki (French)]] | [[#dofuswiki.fandom.com\|65]] | 119 | The biggest Dofus wiki, good for quests and in-game books.; A small French Dofus wiki. |
 | [fr.wikipedia.org](https://fr.wikipedia.org/) | other | - | [[#fr.wikipedia.org\|57]] | 187 | - |
 | [krosmoz.com](https://www.krosmoz.com/) | Ankama | - | [[#krosmoz.com\|56]] | 104 | - |
 | [dofus.com](https://www.dofus.com/) | Ankama | [[Dofus RP lore forum]] | [[#dofus.com\|47]] | 59 | The official French forum section where role-players collect background and theories. |
-| [wakfu.com](https://www.wakfu.com/) | Ankama | [[General lore thread]] | [[#wakfu.com\|41]] | 93 | A pinned English forum thread of 135 pages, 2013 onward, where an Ankama writer answered questions. |
+| [wakfu.com](https://www.wakfu.com/) | Ankama | [[General lore thread]] | [[#wakfu.com\|41]] | 184 | A pinned English forum thread of 135 pages, 2013 onward, where an Ankama writer answered questions. |
 | [dofus.jeuxonline.info](https://dofus.jeuxonline.info/) | other | - | [[#dofus.jeuxonline.info\|26]] | 47 | - |
 | [totaime.wordpress.com](https://totaime.wordpress.com/) | staff blog | - | [[#totaime.wordpress.com\|17]] | 19 | - |
 | [ankama-shop.com](https://www.ankama-shop.com/) | Ankama | - | [[#ankama-shop.com\|14]] | 25 | - |
@@ -33,7 +34,7 @@ Every web page that the notes cite: 1191 pages on 104 sites. Click a page to ope
 | [planetebd.com](https://www.planetebd.com/) | other | - | [[#planetebd.com\|4]] | 16 | - |
 | [breakflip.com](https://www.breakflip.com/) | other | - | [[#breakflip.com\|3]] | 4 | - |
 | [everybodywiki.com](https://everybodywiki.com/) | other | - | [[#everybodywiki.com\|3]] | 4 | - |
-| [github.com](https://github.com/) | other | - | [[#github.com\|3]] | 45 | - |
+| [github.com](https://github.com/) | other | - | [[#github.com\|3]] | 46 | - |
 | [boardgamegeek.com](https://boardgamegeek.com/) | other | - | [[#boardgamegeek.com\|2]] | 6 | - |
 | [en.1jour-1jeu.com](https://en.1jour-1jeu.com/) | other | - | [[#en.1jour-1jeu.com\|2]] | 4 | - |
 | [gamedeveloper.com](https://www.gamedeveloper.com/) | other | - | [[#gamedeveloper.com\|2]] | 2 | - |
@@ -66,7 +67,6 @@ Every web page that the notes cite: 1191 pages on 104 sites. Click a page to ope
 | [dlh.net](https://www.dlh.net/) | other | - | [[#dlh.net\|1]] | 3 | - |
 | [dofus-la-serie.com](http://www.dofus-la-serie.com/) | other | - | [[#dofus-la-serie.com\|1]] | 1 | - |
 | [dofuspourlesnoobs.com](https://www.dofuspourlesnoobs.com/) | fan site | [[Dofus pour les Noobs]] | [[#dofuspourlesnoobs.com\|1]] | 1 | A French Dofus guide site with almost all quests; no lore section. |
-| [dofuswiki.fandom.com](https://dofuswiki.fandom.com/) | fan site | [[Dofus wiki (English)]], [[Dofus wiki (French)]] | [[#dofuswiki.fandom.com\|1]] | 1 | The biggest Dofus wiki, good for quests and in-game books.; A small French Dofus wiki. |
 | [eurogamer.de](https://www.eurogamer.de/) | other | - | [[#eurogamer.de\|1]] | 2 | - |
 | [francetvpro.fr](https://www.francetvpro.fr/) | other | - | [[#francetvpro.fr\|1]] | 1 | - |
 | [gamatomic.com](https://www.gamatomic.com/) | other | - | [[#gamatomic.com\|1]] | 2 | - |
@@ -139,6 +139,7 @@ Every web page that the notes cite: 1191 pages on 104 sites. Click a page to ope
 | [Tears of a Goddess (part 2)](https://api.dofusdb.fr/documents/108) | [[Sacrier (god)]], [[Sacrier's ascension]], [[Xelor (god)]] |
 | [Gods and Demons](https://api.dofusdb.fr/documents/109) | [[Births of the gods]], [[Gods]], [[Hel Munster]], [[Minor gods]], [[Sacrier (god)]], [[Sacrier's ascension]] |
 | [Prophets, Cults and Faith](https://api.dofusdb.fr/documents/110) | [[Divine faith]], [[Prespics]], [[World of Twelve]] |
+| [DOFUS book: The Seriane-Kerm Clan](https://api.dofusdb.fr/documents/112) | [[Iop (god)]], [[Sériane-Kerm]] |
 | [Six Dofus](https://api.dofusdb.fr/documents/113) | [[Demons]], [[Dofus]], [[Feca (god)]], [[Gods]], [[Iop (god)]], [[Is Rushu a Shushu or a demon]], [[Minor gods]], [[Osamodas (god)]], [[Pact of non-aggression]], [[Rushu]], [[Where demons come from]], [[Whether demons or the world came from Osamodas]], [[Why the pact of non-aggression was made]] |
 | [Hyrkul's Advent](https://api.dofusdb.fr/documents/119) | [[Founding of Bonta]], [[Founding of Brakmar]], [[Hyrkul]], [[Order of the Valiant Heart]] |
 | [How to Travel Without Ever Losing Your Way](https://api.dofusdb.fr/documents/128) | [[Aerdala]], [[Akwadala]], [[Allister]], [[Arachnees]], [[Band of Brutas]], [[Brutas]], [[Cania Plains]], [[Chafers]], [[Crail]], [[Crimson Dawn]], [[DOFUS (MMORPG)]], [[DOFUS reworks Pandala]], [[Eratz]], [[Esra'Ruoy'Dnim]], [[Feudala]], [[Founding of Astrub]], [[Founding of Brakmar]], [[Founding of Sufokia]], [[Gisgoul]], [[Grandapan]], [[How Astrub got its name]], [[Hyrkul]], [[Imps]], [[Lenalds]], [[Militia of Bonta]], [[Militia of Brakmar]], [[Names changed by translation in DOFUS books]], [[Nomekop]], [[Opening of Pandala]], [[Pandala]], [[Rocky Plains]], [[Royal Gobball]], [[Rushu]], [[Sidimote Moors]], [[Terrdala]], [[Treechnid Forest]], [[Treechnids]], [[Trool Fair]], [[War of the Cities]], [[Who built Brakmar]], [[Year Pandala was opened]] |
@@ -148,13 +149,16 @@ Every web page that the notes cite: 1191 pages on 104 sites. Click a page to ope
 | [Extracts from Goultard's Childhood](https://api.dofusdb.fr/documents/145) | [[Goultard]] |
 | [How to Travel Without Ever Losing Your Way](https://api.dofusdb.fr/documents/146) | [[Bworks]], [[Crackler Mountain]], [[Crocoburio]], [[Discovery of Kwismas Island]], [[Djaul]], [[Dreggon Peninsula]], [[Dreggons]], [[Elliot Nagrond]], [[Kanniballs]], [[Koalak Mountain]], [[Koalaks]], [[Kwismas]], [[Kwismas creatures]], [[Kwismas Island]], [[Lenalds]], [[Mushds]], [[Skeunk]], [[Wa Wabbit]], [[Wabbits]] |
 | [Public Notice](https://api.dofusdb.fr/documents/147) | [[Cantile]], [[Frigost Agricultural Competition]], [[Frigost Island]] |
+| [DOFUS book: Details of the Agricultural Competition](https://api.dofusdb.fr/documents/148) | [[Frigost Agricultural Competition]] |
 | [Memoirs of a Hothead](https://api.dofusdb.fr/documents/149) | [[Hazieff Taroun]] |
 | [Hungry Planet Guide - Discover Frigost](https://api.dofusdb.fr/documents/150) | [[Frigost Island]] |
 | [The Submerged Village](https://api.dofusdb.fr/documents/152) | [[Frigost Island]] |
 | [DOFUS book: Operation Log](https://api.dofusdb.fr/documents/153) | [[Closure of the Sakai Mine]], [[Names changed by translation in DOFUS books]] |
+| [DOFUS book: Wanted: Mastoslob](https://api.dofusdb.fr/documents/166) | [[Frigost Island]] |
 | [Wanted: Katigger](https://api.dofusdb.fr/documents/168) | [[Katigger]], [[Wabbits]] |
 | [DOFUS book: The Legend of Crocoburio](https://api.dofusdb.fr/documents/17) | [[Crocoburio]], [[Crocodyls]] |
 | [Wanted: The YeCh'Ti](https://api.dofusdb.fr/documents/171) | [[Oto Mustam]] |
+| [DOFUS book: Wanted: Count Harebourg](https://api.dofusdb.fr/documents/172) | [[Count Harebourg]] |
 | [DOFUS book: Agricultural Donations (fr, es)](https://api.dofusdb.fr/documents/177) | [[Frigost Agricultural Competition]], [[Sakai Island]], [[Who went to Sakai, the workers or the food]] |
 | [DOFUS book: D for...](https://api.dofusdb.fr/documents/178) | [[Death of Solar]], [[Djaul]], [[Djaul captures Jiva]], [[End of the Long Descendre]], [[How Djaul became Protector of Descendre]], [[Jiva]], [[Jiva succeeds Solar]], [[Sacrier's ascension]], [[Solar]], [[Ulgrude]], [[Year 0]], [[Year of Solar's death]] |
 | [DOFUS book: Let's Go a-Beating in the Woods](https://api.dofusdb.fr/documents/180) | [[Jiva]] |
@@ -164,6 +168,7 @@ Every web page that the notes cite: 1191 pages on 104 sites. Click a page to ope
 | [DOFUS book: Mission Orders](https://api.dofusdb.fr/documents/189) | [[Jiva]], [[Jiva declines the Bontarian Council]] |
 | [The Notes of Captain Ronan, Bonta Militia](https://api.dofusdb.fr/documents/190) | [[Militia of Bonta]] |
 | [On Wakfu](https://api.dofusdb.fr/documents/192) | [[Chibi]], [[Eliatropes]], [[Founding of the Vili Colony]], [[Great Dragon]], [[Great Goddess]], [[Is Stasis a second energy]], [[Stasis]], [[Wakfu]], [[Who made the Krosmoz egg]] |
+| [DOFUS book: The Kwismas Gift](https://api.dofusdb.fr/documents/20) | [[Kwismas]] |
 | [Klime and Punishment](https://api.dofusdb.fr/documents/204) | [[Klime]] |
 | [In Search of Immortality](https://api.dofusdb.fr/documents/205) | [[Nileza]], [[Nileza leaves for Frigost]] |
 | [The Accursed Sylargh](https://api.dofusdb.fr/documents/206) | [[Captain Amakna]], [[Sylargh]] |
@@ -195,15 +200,19 @@ Every web page that the notes cite: 1191 pages on 104 sites. Click a page to ope
 | [Of Sauroshells and Dreggons](https://api.dofusdb.fr/documents/244) | [[Dreggons]] |
 | [Project Vulkania](https://api.dofusdb.fr/documents/245) | [[Dreggons]] |
 | [DOFUS book: Vulkania, Land of Adventure](https://api.dofusdb.fr/documents/246) | [[Otomai Island]], [[Vulkania]] |
+| [DOFUS book: Creating Magic Items for Ninnies](https://api.dofusdb.fr/documents/25) | [[Quadramental Breeze]] |
 | [DOFUS book: Order of the Valiant Heart](https://api.dofusdb.fr/documents/251) | [[Menalt]], [[Names changed by translation in DOFUS books]], [[Order of the Valiant Heart]], [[Ulgrude succeeds Menalt]] |
 | [Order of the Salvatory Spirit](https://api.dofusdb.fr/documents/252) | [[Jiva]], [[Order of the Salvatory Spirit]] |
 | [Order of the Bleeding Heart](https://api.dofusdb.fr/documents/253) | [[Djaul]], [[Order of the Bleeding Heart]] |
 | [Order of the Putrid Eye](https://api.dofusdb.fr/documents/254) | [[Names changed by translation in DOFUS books]], [[Order of the Putrid Eye]] |
 | [Order of the Unsound Mind](https://api.dofusdb.fr/documents/255) | [[Hecate]], [[Order of the Unsound Mind]] |
+| [DOFUS book: Onthea Crater](https://api.dofusdb.fr/documents/259) | [[Vulkania]] |
 | [DOFUS book: About Vulkania Hotel](https://api.dofusdb.fr/documents/263) | [[Opening of Vulkania]], [[Order of the Unsound Mind]], [[Vulkania]] |
 | [DOFUS book: About Vulkania's private opening](https://api.dofusdb.fr/documents/264) | [[Opening of Vulkania]], [[Sumens]], [[Vulkania]] |
 | [DOFUS book: About Surf Beach](https://api.dofusdb.fr/documents/265) | [[Opening of Vulkania]] |
 | [About Otomaisle](https://api.dofusdb.fr/documents/266) | [[Otomai Island]] |
+| [DOFUS book: About Vulkorog](https://api.dofusdb.fr/documents/267) | [[Korog]] |
+| [DOFUS book: About Billabone Cemetery](https://api.dofusdb.fr/documents/269) | [[Vulkania]] |
 | [DOFUS book: About the Hunting Lodge](https://api.dofusdb.fr/documents/271) | [[Nevark]] |
 | [DOFUS book: The Legend of Rykke Errel](https://api.dofusdb.fr/documents/274) | [[Helsephine]], [[Where the six primordial Dofus came from]], [[Who loved Helsephine]] |
 | [The Crimson Dawn (part 1)](https://api.dofusdb.fr/documents/275) | [[Crimson Dawn]], [[Founding of Bonta]], [[Founding of Brakmar]], [[Goblins]], [[Gods who helped build Bonta]], [[How Djaul became Protector of Descendre]], [[Is Rushu a god]], [[Jiva]], [[Jiva succeeds Solar]], [[Menalt]], [[Menalt's order name]], [[Militia of Bonta]], [[Protectors of the Months]], [[Rushu]], [[War of the Cities]], [[Who built Brakmar]], [[Xelor's Clock]] |
@@ -219,25 +228,43 @@ Every web page that the notes cite: 1191 pages on 104 sites. Click a page to ope
 | [Pandawa's Tankard](https://api.dofusdb.fr/documents/285) | [[Pandawa (god)]] |
 | [Sacrier's Spikes](https://api.dofusdb.fr/documents/286) | [[Sacrier (god)]] |
 | [Sadida's Brambles](https://api.dofusdb.fr/documents/287) | [[Sadida (god)]] |
+| [DOFUS book: Xelor's Sandglass](https://api.dofusdb.fr/documents/288) | [[Xelor (god)]] |
+| [DOFUS book: Enutrof's Pick](https://api.dofusdb.fr/documents/289) | [[Incarnam]] |
 | [DOFUS book: Kwismas](https://api.dofusdb.fr/documents/294) | [[Kwismas Island]] |
 | [DOFUS book: Hearts for Cuspular](https://api.dofusdb.fr/documents/296) | [[Koumiho]], [[Larvae]], [[Moowolf]], [[Royal Tofu]], [[Sphincter Cell]] |
 | [DOFUS book: First Kwismas Carol](https://api.dofusdb.fr/documents/303) | [[Father Kwismas]], [[Kwismas]] |
 | [DOFUS book: Second Kwismas Carol](https://api.dofusdb.fr/documents/304) | [[Kwismas]], [[Kwismas Island]], [[Snowfall of the year 639]] |
+| [DOFUS book: Third Kwismas Carol](https://api.dofusdb.fr/documents/305) | [[Father Kwismas]] |
+| [DOFUS book: Fourth Kwismas Carol](https://api.dofusdb.fr/documents/306) | [[Father Kwismas]] |
 | [DOFUS book: The Legend of Jeff Stobbs](https://api.dofusdb.fr/documents/307) | [[Jellies]], [[King Jellix]] |
 | [The Gweat Wabbit's Prophecy](https://api.dofusdb.fr/documents/309) | [[Wa Wabbit]], [[Wabbits]] |
 | [DOFUS book: Notepaper](https://api.dofusdb.fr/documents/312) | [[Nevark]] |
 | [Foggernauts' Steam](https://api.dofusdb.fr/documents/317) | [[Foggernauts]], [[Kraloves]], [[Oktapodas]], [[Translation notes]] |
 | [OKTAPODAS](https://api.dofusdb.fr/documents/318) | [[Kraloves]], [[Oktapodas]] |
 | [Gobball](https://api.dofusdb.fr/documents/322) | [[Gobballs]], [[Gragrantwa]], [[Translation notes]] |
+| [DOFUS book: Minotoror](https://api.dofusdb.fr/documents/323) | [[Minotoror]] |
+| [DOFUS book: Dopples](https://api.dofusdb.fr/documents/324) | [[Sumens]] |
+| [DOFUS book: Craboral](https://api.dofusdb.fr/documents/325) | [[Feca (god)]] |
+| [DOFUS book: Bow Meow](https://api.dofusdb.fr/documents/326) | [[Ecaflip (god)]] |
 | [DOFUS book: Bworkette](https://api.dofusdb.fr/documents/327) | [[Raval]] |
 | [DOFUS book: Kilibriss](https://api.dofusdb.fr/documents/328) | [[Maimane]] |
+| [DOFUS book: Scurvion](https://api.dofusdb.fr/documents/329) | [[Brumaire]] |
+| [DOFUS book: Centoror](https://api.dofusdb.fr/documents/330) | [[Djaul]] |
+| [DOFUS book: Seadragon](https://api.dofusdb.fr/documents/331) | [[Jiva]] |
 | [Puddly](https://api.dofusdb.fr/documents/332) | [[Puddlies]], [[Translation notes]] |
 | [Snappers](https://api.dofusdb.fr/documents/333) | [[Snappers]], [[Translation notes]] |
+| [DOFUS book: Astrology Lesson](https://api.dofusdb.fr/documents/334) | [[Calendar of the Twelve]], [[Krosmoz]], [[World of Twelve]] |
 | [DOFUS book: The Curse of Al Howin](https://api.dofusdb.fr/documents/335) | [[Al Howin]], [[How Al Howin got the giant Pumpkwins]] |
 | [DOFUS book: the same book, fr](https://api.dofusdb.fr/documents/337) | [[Kerub or Kerubim]] |
 | [Kerub wishes you a very merry Kwismas!](https://api.dofusdb.fr/documents/340) | [[Kerub's Shop]], [[Kerubim Crepin]], [[Kwismas]] |
 | [DOFUS book: The Meridian Effect for Ninnies](https://api.dofusdb.fr/documents/341) | [[Ax]] |
+| [DOFUS book: Remember!](https://api.dofusdb.fr/documents/347) | [[Badmorva]] |
+| [DOFUS book: Extract from the register of agricultural donations, dated Octolliard 552](https://api.dofusdb.fr/documents/348) | [[Count Harebourg]], [[Frigost Island]] |
 | [An Official and Confidential Message](https://api.dofusdb.fr/documents/349) | [[Cantile]], [[Hazieff Taroun]], [[Nileza]] |
+| [DOFUS book: Wanted: Doctor Gobotnegg](https://api.dofusdb.fr/documents/352) | [[Sakai Island]], [[Sylargh]] |
+| [DOFUS book: Wanted: Psychopump](https://api.dofusdb.fr/documents/355) | [[Klime]] |
+| [DOFUS book: Wanted: The Ice Knight](https://api.dofusdb.fr/documents/356) | [[Missiz Freezz]] |
+| [DOFUS book: Wanted: Erotegg](https://api.dofusdb.fr/documents/357) | [[Count Harebourg]] |
 | [Page from Harebourg's Journal](https://api.dofusdb.fr/documents/359) | [[Jiva declines the Bontarian Council]], [[Year of the Frigost freeze]] |
 | [Wanted: Count Harebourg](https://api.dofusdb.fr/documents/360) | [[Rediscovery of Frigost]] |
 | [Brutas, Founder of Astrub](https://api.dofusdb.fr/documents/361) | [[Brutas]], [[Founding of Astrub]] |
@@ -245,8 +272,14 @@ Every web page that the notes cite: 1191 pages on 104 sites. Click a page to ope
 | [Edict of Velik](https://api.dofusdb.fr/documents/364) | [[Allister]], [[Amayiro]], [[Danathor]], [[Edict of Velik]], [[Oto Mustam]], [[Pandala]], [[Sebklav]], [[War of the Cities]] |
 | [Wanted: Mastigator](https://api.dofusdb.fr/documents/365) | [[Mastigator]], [[Otomai Island]], [[Rats]], [[Sphincter Cell]] |
 | [DOFUS book: Wanted: Dumsh](https://api.dofusdb.fr/documents/367) | [[Captain Amakna]], [[Heads For No Tails or Trip Trap Shackles]] |
+| [DOFUS book: Wanted: Poison Amy](https://api.dofusdb.fr/documents/368) | [[Otomai]] |
 | [DOFUS book: Ecce, Man](https://api.dofusdb.fr/documents/370) | [[Merkator]], [[Submerged Sufokia]], [[Which Merkator is which]] |
+| [DOFUS book: Shariva Arrives in Terra Amakna](https://api.dofusdb.fr/documents/371) | [[Shariva]] |
+| [DOFUS book: The Marquis of Lhambadda: A Curious Fellow](https://api.dofusdb.fr/documents/372) | [[Marquis of Lhambadda]] |
+| [DOFUS book: The Formation of the Council of Finkertons](https://api.dofusdb.fr/documents/373) | [[Marquis of Lhambadda]], [[Shariva]] |
+| [DOFUS book: How the Marquis and Shariva Became Acquainted](https://api.dofusdb.fr/documents/374) | [[Marquis of Lhambadda]], [[Shariva]] |
 | [DOFUS book: Alchemist's Journal (Ereziah Melkewel)](https://api.dofusdb.fr/documents/377) | [[Aguabrial]], [[End of the Long Descendre]], [[Primordial Dofus]], [[Silvosse]] |
+| [DOFUS book: Alchemist's Journal](https://api.dofusdb.fr/documents/378) | [[Count Harebourg]], [[Shadow]] |
 | [Dark Vlad's Letter](https://api.dofusdb.fr/documents/379) | [[Dark Vlad]] |
 | [DOFUS book: Wanted: Gein](https://api.dofusdb.fr/documents/385) | [[Gein]] |
 | [Jade Twilight](https://api.dofusdb.fr/documents/388) | [[Tressa Yerg]], [[What book 388 tells]] |
@@ -255,6 +288,7 @@ Every web page that the notes cite: 1191 pages on 104 sites. Click a page to ope
 | [DOFUS book: Wanted: Storclout!](https://api.dofusdb.fr/documents/392) | [[Dimensional Travellers]], [[Storclout]], [[Vortex]], [[Xelorium]] |
 | [https://api.dofusdb.fr/documents/401](https://api.dofusdb.fr/documents/401) | [[Ogrest's Chaos]] |
 | [book 403](https://api.dofusdb.fr/documents/403) | [[Translation notes]] |
+| [DOFUS book: Historibus Compendium (excerpt)](https://api.dofusdb.fr/documents/405) | [[Methea]] |
 | [DOFUS book: Agent Bloude's Journal](https://api.dofusdb.fr/documents/406) | [[Dimensional Travellers]], [[Names changed by translation in DOFUS books]], [[Orichor]], [[Whether Agent Bloude met the orichor conveyors]] |
 | [DOFUS book: Espionage Report](https://api.dofusdb.fr/documents/407) | [[Dimensional Travellers]] |
 | [Eliotrope's Portal](https://api.dofusdb.fr/documents/408) | [[Eliotropes born by accident or older than Xelor's Clock]], [[God-King]], [[Submerged Sufokia]], [[Sufokia Bay]], [[Translation notes]] |
@@ -273,57 +307,78 @@ Every web page that the notes cite: 1191 pages on 104 sites. Click a page to ope
 | [DOFUS book 467](https://api.dofusdb.fr/documents/467) | [[Abyssal Dofus]] |
 | [Sufokian Archives](https://api.dofusdb.fr/documents/468) | [[Bethel Akarna]], [[Sufokia Storm of 492]] |
 | [DOFUS book: Sufokia Land Registries](https://api.dofusdb.fr/documents/469) | [[Bethel Akarna]], [[Sufokia Storm of 492]] |
+| [DOFUS book: Journal of a Lighthouse Guardian](https://api.dofusdb.fr/documents/480) | [[Lady Jhessica]] |
 | [Ouginak class book](https://api.dofusdb.fr/documents/483) | [[Arrival of the Ouginaks]], [[Ohwymi]], [[Ouginak (god)]], [[Ouginak and Ecaflip]], [[Ouginaks]], [[Translation notes]] |
 | [God Ouginak](https://api.dofusdb.fr/documents/485) | [[Ouginak (god)]], [[Ouginak and Ecaflip]] |
 | [DOFUS book: Page from Portim Portex's Register](https://api.dofusdb.fr/documents/488) | [[Nevark]], [[Vulkania]] |
 | [DOFUS book: The Decline of the Night](https://api.dofusdb.fr/documents/493) | [[Erzal]], [[Ilyzaelle]], [[Ilyzaelle's Hunt for Erzal]], [[Leorictus]] |
+| [DOFUS book: Extract from Erzal's journal](https://api.dofusdb.fr/documents/494) | [[Erzal]] |
+| [DOFUS book: Extract from Erzal's journal](https://api.dofusdb.fr/documents/495) | [[Erzal]] |
 | [Hyrkul's Demise](https://api.dofusdb.fr/documents/503) | [[Death of Hyrkul]], [[Gisgoul]], [[Hyrkul]], [[Ilyzaelle]], [[Katar]], [[Possession of Lukryh Leuk]], [[Ulgrude]], [[When Hyrkul died]] |
+| [DOFUS book: Page Torn from Erzal's Alchemy Manual](https://api.dofusdb.fr/documents/504) | [[Chafers]] |
 | [505](https://api.dofusdb.fr/documents/505) | [[Militia of Brakmar]], [[Names changed by translation in DOFUS books]] |
 | [Wanted: Lafinkowi](https://api.dofusdb.fr/documents/508) | [[Taurs]] |
 | [DOFUS book: Wanted: Darma](https://api.dofusdb.fr/documents/509) | [[Darma]], [[Zoths]] |
 | [DOFUS book: Unsung Heroes](https://api.dofusdb.fr/documents/515) | [[Incarnam]], [[Leorictus]] |
 | [DOFUS book: A Disastrous Military Campaign](https://api.dofusdb.fr/documents/516) | [[Leorictus]] |
+| [DOFUS book: Hogmeiser's Knowledge](https://api.dofusdb.fr/documents/517) | [[Quadramental Breeze]] |
 | [Page from Grym Tooff's Book](https://api.dofusdb.fr/documents/519) | [[Grym Tooff]] |
 | [Page from Grym Tooff's Book](https://api.dofusdb.fr/documents/534) | [[Grym Tooff]], [[Grym Tooff's age this year or next]] |
 | [DOFUS book: Scribbled Scroll (en, de)](https://api.dofusdb.fr/documents/544) | [[Brotherhood of the Forgotten]], [[Who signed the scribbled scroll]] |
 | [DOFUS book: The War of the Steps](https://api.dofusdb.fr/documents/545) | [[How the War of the Steps ended]], [[Militia of Brakmar]], [[Sidimote Moors]], [[War of the Cities]], [[War of the Steps]] |
 | [DOFUS book: Path of Remembrance](https://api.dofusdb.fr/documents/547) | [[War of the Steps]] |
+| [DOFUS book: Path of Remembrance](https://api.dofusdb.fr/documents/549) | [[Esra'Ruoy'Dnim]] |
+| [DOFUS book: The Infernal Well](https://api.dofusdb.fr/documents/550) | [[Arak'Imperitax]], [[Death Slayer]] |
+| [DOFUS book: The Death Slayer](https://api.dofusdb.fr/documents/551) | [[Death Slayer]] |
 | [DOFUS book: An Underwater Explorer's Notebook](https://api.dofusdb.fr/documents/552) | [[Submerged Sufokia]] |
 | [DOFUS book 553, via DofusDB](https://api.dofusdb.fr/documents/553) | [[Brotherhood of the Forgotten]] |
 | [War Bow Wows](https://api.dofusdb.fr/documents/555) | [[Band of Brutas]], [[Battle of Astrub]], [[Jade Bloodlord]], [[Kanniballs]], [[Ratathrosk]], [[When the demons first broke the pact]] |
 | [The Dragon of Astrub](https://api.dofusdb.fr/documents/556) | [[Autumn Knight]], [[Ratathrosk]], [[Was the Autumn Knight a woman]] |
 | [The Battle of Astrub](https://api.dofusdb.fr/documents/560) | [[Autumn Knight]], [[Battle of Astrub]], [[Jade Bloodlord]], [[Ratathrosk]], [[Tressa Yerg]] |
+| [DOFUS book: Destination: Maelstrom](https://api.dofusdb.fr/documents/561) | [[Marquis of Lhambadda]], [[Shariva]], [[The Maelstrom]] |
 | [King Dazahk's Bible](https://api.dofusdb.fr/documents/562) | [[Brokkr]], [[Cantile]], [[Crocodyls]], [[Eitri]], [[Goblins]], [[King Dazahk]], [[Missiz Freezz]], [[Sylargh]] |
 | [The Seven Clans](https://api.dofusdb.fr/documents/563) | [[Bworks]], [[Crackler Mountain]], [[Cracklers]], [[Great Smith]], [[Koalak Mountain]], [[Koalaks]], [[Stubbyobs]], [[Translation notes]] |
 | [Confidential Note](https://api.dofusdb.fr/documents/564) | [[Ninth Smythposium]], [[Ogivol Scalarcin]] |
+| [DOFUS book: King Dazahk's Bible](https://api.dofusdb.fr/documents/565) | [[King Dazahk]], [[Missiz Freezz]], [[Stubbyobs]] |
 | [Forged by Our Fathers](https://api.dofusdb.fr/documents/566) | [[Cania Plains]], [[Great Smith]], [[Jade Bloodlord]], [[Murder of Skori Whitebeerd]], [[Sidimote Moors]], [[Sidoas]], [[Skori Whitebeerd]], [[Stubbyobs]], [[Tressa Yerg]], [[Trools]] |
 | [DOFUS book: The Smythposium](https://api.dofusdb.fr/documents/567) | [[Brokkr]], [[Durandial]], [[Eitri]], [[Great Smith]], [[King Dazahk]], [[Ninth Smythposium]], [[Skori Whitebeerd]], [[Stubbyobs]], [[Thud Ymero]] |
+| [DOFUS book: Memories of Between Worlds](https://api.dofusdb.fr/documents/568) | [[Aure]], [[Norrai]], [[Ratathrosk]] |
 | [Memories of Between Worlds](https://api.dofusdb.fr/documents/569) | [[Enutrof (god)]], [[Externam]], [[Ingloriom]] |
 | [DOFUS book: Paztek for Ninnies](https://api.dofusdb.fr/documents/576) | [[Pazteks]] |
 | [DOFUS book 578](https://api.dofusdb.fr/documents/578) | [[Phoenix]] |
 | [DOFUS book: The Pazteks: Customs and Anecdotes](https://api.dofusdb.fr/documents/582) | [[Crocodyls]], [[Koalaks]], [[Mahiya]], [[Pazteks]] |
 | [DOFUS book: Tales and Legends of the Bayou](https://api.dofusdb.fr/documents/583) | [[Arachnees]], [[Archipelago of Scales]], [[Crocuzko]], [[Ixchelonia]], [[Kinichinti]] |
+| [DOFUS book: Agent Rayuz's Report](https://api.dofusdb.fr/documents/587) | [[Children of Many]] |
 | [Fleaster Island Chocolate Factory](https://api.dofusdb.fr/documents/588) | [[Etnop]] |
+| [DOFUS book: The Red-Eyed Threat](https://api.dofusdb.fr/documents/590) | [[Blood Stinger]], [[Crocodyls]] |
+| [DOFUS book: In Search of Immortality](https://api.dofusdb.fr/documents/591) | [[Bearbarians]], [[Nileza]] |
 | [In Search of Immortality](https://api.dofusdb.fr/documents/592) | [[Klime]], [[Missiz Freezz]], [[Nileza]], [[Nileza leaves for Frigost]], [[Sylargh]] |
 | [DOFUS book: Almanax Archives - Year 113 (excerpt)](https://api.dofusdb.fr/documents/594) | [[Almanax]], [[Almanax archive of the year 113]], [[Bill Tell]], [[Cebeyon]], [[Meridia]], [[Tyzerion]] |
 | [Don't forget the Goblins!](https://api.dofusdb.fr/documents/599) | [[Goblins]] |
 | [DOFUS book: The Kikimaster](https://api.dofusdb.fr/documents/605) | [[Katar]] |
+| [DOFUS book: Birth Register From Before the Clock](https://api.dofusdb.fr/documents/606) | [[Sigrid of Korussant]] |
+| [DOFUS book: Vagabond Noble](https://api.dofusdb.fr/documents/607) | [[Astrub]], [[Sigrid of Korussant]] |
 | [DOFUS book: Letter of Summons](https://api.dofusdb.fr/documents/611) | [[Misery]] |
 | [The Nice and Not So Nice Prophecies of Senga Rettun, Scribe](https://api.dofusdb.fr/documents/613) | [[Senga Rettun]] |
 | [The Nice and Not So Nice Prophecies](https://api.dofusdb.fr/documents/614) | [[Eliocalypse]], [[God-King]] |
 | [The Nice and Not So Nice Prophecies of Senga Rettun, Scribe](https://api.dofusdb.fr/documents/617) | [[Senga Rettun]] |
-| [DOFUS book: Prophecies of Senga Rettun](https://api.dofusdb.fr/documents/618) | [[Corruption]], [[Eliocalypse]], [[Four Horsemen of the Eliocalypse]], [[Misery]], [[Senga Rettun]], [[Servitude]], [[War]] |
+| [DOFUS book: Prophecies of Senga Rettun](https://api.dofusdb.fr/documents/618) | [[Corruption]], [[Eliocalypse]], [[Four Horsemen of the Eliocalypse]], [[Four or five Horsemen]], [[Misery]], [[Senga Rettun]], [[Servitude]], [[War]] |
+| [DOFUS book: The Nice and Not So Nice Prophecies of Senga Rettun, Scribe](https://api.dofusdb.fr/documents/619) | [[Senga Rettun]] |
 | [DOFUS book: Sanctuary Register](https://api.dofusdb.fr/documents/621) | [[Allisterine]], [[Corruption]], [[Dayatsu]], [[Eliocalypse]], [[Fallanster]], [[Four Horsemen of the Eliocalypse]], [[Last Hope]], [[Misery]], [[Pandora]], [[Sanctuary of Last Hope]], [[Servitude]], [[War]] |
 | [DOFUS book: The Council's Notes](https://api.dofusdb.fr/documents/622) | [[Allisterine]], [[Last Hope]], [[Misery]], [[Sanctuary of Last Hope]], [[Wounds of War]] |
 | [DOFUS book: Prophecies of Senga Rettun](https://api.dofusdb.fr/documents/623) | [[Fall of the Horsemen]] |
+| [DOFUS book: Transaction Registry (excerpt)](https://api.dofusdb.fr/documents/624) | [[Frigost Island]] |
 | [DOFUS book: Pandora's Notes](https://api.dofusdb.fr/documents/625) | [[Allisterine]], [[Fall of the Horsemen]], [[Four Horsemen of the Eliocalypse]], [[Jullier]], [[Last Hope]], [[Pandora]], [[Watchers]], [[When the Eliocalypse happens]] |
 | [DOFUS book: Prophecies of Senga Rettun](https://api.dofusdb.fr/documents/626) | [[Watchers]] |
 | [The Tale of the Errant Guide](https://api.dofusdb.fr/documents/628) | [[Kitsous]] |
+| [DOFUS book: Geoglyphs for Ninnies](https://api.dofusdb.fr/documents/629) | [[Tanukis]] |
 | [Plantala Bamboo Grove Harvesting Register](https://api.dofusdb.fr/documents/632) | [[Plantala]] |
 | [The Paths of Pandawushu](https://api.dofusdb.fr/documents/635) | [[Aerdala]], [[Pandala]] |
 | [DOFUS book: Mark Your Spirits](https://api.dofusdb.fr/documents/636) | [[Firefoux]] |
 | [Call to Arms](https://api.dofusdb.fr/documents/637) | [[Akwadala]] |
+| [DOFUS book: The Silky Echo of Their Wings](https://api.dofusdb.fr/documents/639) | [[Pandala]] |
 | [DOFUS book: Words to Speak By](https://api.dofusdb.fr/documents/642) | [[Imagirorukam]] |
+| [DOFUS book: With a Confident Stroke](https://api.dofusdb.fr/documents/643) | [[Tanukis]] |
 | [Mimilk Delivery List](https://api.dofusdb.fr/documents/646) | [[Terrdala]] |
 | [Faded Leaves: An Anthology](https://api.dofusdb.fr/documents/647) | [[Moskitos]] |
 | [Fallen from the Heavens](https://api.dofusdb.fr/documents/648) | [[Pandala]] |
@@ -331,28 +386,38 @@ Every web page that the notes cite: 1191 pages on 104 sites. Click a page to ope
 | [DOFUS book: Pandora's Notes](https://api.dofusdb.fr/documents/651) | [[Pandora]], [[Septangel (Watcher)]] |
 | [Goultard's Childhood](https://api.dofusdb.fr/documents/657) | [[Gisgoul]] |
 | [DOFUS book: The Original Lance (commandments)](https://api.dofusdb.fr/documents/658) | [[Ilyzaelle]] |
+| [DOFUS book: About Guilds](https://api.dofusdb.fr/documents/659) | [[Allister]], [[Allister's Guild]], [[Coronation of Allister]], [[Year Allister became king]] |
+| [DOFUS book: Creator's Manual: Ashenstone Flower](https://api.dofusdb.fr/documents/661) | [[Cire Momore]] |
 | [DOFUS book: The Legend of Arthodan](https://api.dofusdb.fr/documents/662) | [[Arthodan]], [[How Arthodan and Valonia ended]], [[Original Lance]] |
 | [DOFUS book: Seven Lances](https://api.dofusdb.fr/documents/663) | [[Albuera]], [[Boowolves]], [[Forgelance Oath]], [[Forgelances]], [[Noa]], [[Original Lance]] |
 | [DOFUS book: The Forgelance Heritage](https://api.dofusdb.fr/documents/664) | [[Albuera]], [[Forgelances]], [[Gods]], [[Original Lance]], [[Translation notes]] |
+| [DOFUS book: News from the Mainland (excerpt)](https://api.dofusdb.fr/documents/666) | [[Astrub]], [[Fallanster]] |
 | [DOFUS book: A Gift from Above](https://api.dofusdb.fr/documents/667) | [[Ilyzaelle]], [[Noa]] |
 | [Wanted: Qil Bil](https://api.dofusdb.fr/documents/67) | [[Militia of Bonta]], [[Qil Bil]] |
+| [DOFUS book: Legendary Lives – Ougicle](https://api.dofusdb.fr/documents/671) | [[Ougicle]] |
 | [DOFUS book: Reforge the Menologium](https://api.dofusdb.fr/documents/672) | [[Menologium]], [[Tal Kasha]] |
 | [DOFUS book: Twelve Months](https://api.dofusdb.fr/documents/673) | [[Menologium]] |
 | [DOFUS book: Big days for little gods](https://api.dofusdb.fr/documents/674) | [[Flovor]], [[Javian]], [[King Jellix]], [[Mazic]], [[Meridia]], [[Sebklav]], [[Xelor's Clock]] |
 | [Big days for little gods](https://api.dofusdb.fr/documents/675) | [[Azra]], [[Etnop]], [[Kwaks]], [[Loss of the green fairy]], [[Meridia]], [[Pandawa (god)]], [[Pwak]], [[Wish]] |
 | [DOFUS book: Big days for little gods, Maysial](https://api.dofusdb.fr/documents/676) | [[Cawwot Dofus]], [[Gobbowl]], [[Nell]], [[Rosal]], [[Rosal cures Silouate]], [[Silouate]], [[Silouate ravages the fields]], [[Translation notes]] |
+| [DOFUS book: Big Days for Little Gods](https://api.dofusdb.fr/documents/677) | [[Meridia]], [[Sadida (god)]], [[Zuart]] |
 | [Big days for little gods](https://api.dofusdb.fr/documents/678) | [[Bill Tell]], [[Dragoturkeys]], [[Hank Skivin]] |
 | [Big Days for Little Gods](https://api.dofusdb.fr/documents/679) | [[Kwismas creatures]] |
 | [Wanted: Brumen Tinctorias](https://api.dofusdb.fr/documents/68) | [[Story of Brumen Tinctorias]] |
+| [DOFUS book: Don't forget the Goblins!](https://api.dofusdb.fr/documents/680) | [[Goblins]] |
+| [DOFUS book: A Hunter's Fate](https://api.dofusdb.fr/documents/687) | [[Wild Hunt]] |
 | [Wanted: Ogivol Scalarcin](https://api.dofusdb.fr/documents/69) | [[Ogivol Scalarcin]] |
 | [DOFUS book: Junssidor Orders](https://api.dofusdb.fr/documents/693) | [[Nidas]] |
+| [DOFUS book: Ephemeral Thoughts](https://api.dofusdb.fr/documents/711) | [[Meridia]] |
 | [Mummy Nova](https://api.dofusdb.fr/documents/712) | [[Taurs]] |
+| [DOFUS book: The Queen, the Painter and the Princess](https://api.dofusdb.fr/documents/744) | [[Cire Momore]], [[Ephedra]] |
 | [DOFUS book 750](https://api.dofusdb.fr/documents/750) | [[Dark Vlad]], [[Emerald Dofus]], [[Nomekop]], [[Which Dofus Dark Vlad held]] |
 | [The Turquoise Dofus](https://api.dofusdb.fr/documents/751) | [[Dragon Pig]], [[Soft Oak]], [[Turquoise Dofus]] |
-| [The Crimson Dofus](https://api.dofusdb.fr/documents/752) | [[Crail]], [[Crimson Dofus]], [[Execution of Crail]], [[Minotoror]] |
+| [The Crimson Dofus](https://api.dofusdb.fr/documents/752) | [[Crail]], [[Crimson Dofus]], [[Execution of Crail]], [[Minotoror]], [[Who guards the Crimson Dofus]] |
 | [DOFUS book 753](https://api.dofusdb.fr/documents/753) | [[Ochre Dofus]] |
 | [The Ivory Dofus](https://api.dofusdb.fr/documents/754) | [[Ivory Dofus]], [[Jahash Jurgen]], [[Previous owners of the Ivory Dofus]], [[Welsh]] |
 | [The Ebony Dofus](https://api.dofusdb.fr/documents/755) | [[Ebony Dofus]], [[Joris Jurgen]], [[Julith Jurgen]] |
+| [DOFUS book: Joris's Notes](https://api.dofusdb.fr/documents/756) | [[Dardondakal]] |
 | [DOFUS book: Tiama, The First-Born Child of the Source](https://api.dofusdb.fr/documents/761) | [[Tiama]] |
 | [DOFUS book: Utu, The Dawn After Darkness](https://api.dofusdb.fr/documents/762) | [[Utu]] |
 | [DOFUS book: Zabelle's Tale - Chapter 1](https://api.dofusdb.fr/documents/765) | [[Birth of Zabelle]], [[Zabelle]] |
@@ -369,12 +434,17 @@ Every web page that the notes cite: 1191 pages on 104 sites. Click a page to ope
 | [DOFUS book: The Bellaphone Lineage](https://api.dofusdb.fr/documents/787) | [[Awakening of the Bellaphones]], [[Bellaphones]], [[Primordial Dofus]], [[Primordial Dragons]], [[Primordial dragons born from the Dofus or layers of them]], [[The Source]], [[Translation notes]] |
 | [City of Bonta – Register of Births](https://api.dofusdb.fr/documents/788) | [[Sheran Sharm family]] |
 | [DOFUS book: Safety Instructions](https://api.dofusdb.fr/documents/791) | [[Rocky Plains]], [[Rocky Plains Mine notice of 421]] |
+| [DOFUS book: Buodica the Untameable](https://api.dofusdb.fr/documents/806) | [[Bellaphones]] |
+| [DOFUS book: Nadehuena the Word Weaver](https://api.dofusdb.fr/documents/808) | [[Bellaphones]] |
 | [The Hymn of the World](https://api.dofusdb.fr/documents/90) | [[Creation of the World of Ten]], [[How the World of Ten came to life]], [[Prespics]], [[Spiritia]], [[Tofus]], [[Was the World of Twelve empty when the gods came]] |
+| [DOFUS book: Wanted: Marzwel the Goblin](https://api.dofusdb.fr/documents/96) | [[Pandala]] |
 | [DOFUS book: Wanted: Zatoishwan](https://api.dofusdb.fr/documents/98) | [[Zatoishwan]] |
 | [Koalak Time](https://api.dofusdb.fr/quest-steps/1034) | [[Skeunk]] |
 | [DOFUS quest: Toy Factory](https://api.dofusdb.fr/quest-steps/1063) | [[Father Kwismas]] |
 | [DOFUS quest: The Untold Story](https://api.dofusdb.fr/quest-steps/1093) | [[Goultard]] |
+| [DOFUS quest: Find and eliminate Count Harebourg](https://api.dofusdb.fr/quest-steps/1201) | [[Count Harebourg]] |
 | [Wanted: Katigger](https://api.dofusdb.fr/quest-steps/1215) | [[Katigger]] |
+| [DOFUS quest: Herr Peece's Monster](https://api.dofusdb.fr/quest-steps/1280) | [[Count Harebourg]] |
 | [DOFUS quest: Who Are You?](https://api.dofusdb.fr/quest-steps/1356) | [[Nevark]] |
 | [DOFUS quest: The Tourist](https://api.dofusdb.fr/quest-steps/1357) | [[Nevark]] |
 | [DOFUS quest 1458](https://api.dofusdb.fr/quest-steps/1458) | [[Cawwot Dofus]] |
@@ -384,16 +454,382 @@ Every web page that the notes cite: 1191 pages on 104 sites. Click a page to ope
 | [DOFUS quest 1567](https://api.dofusdb.fr/quest-steps/1567) | [[Zaapis]] |
 | [DOFUS quest: Magus Ax's Almanax](https://api.dofusdb.fr/quest-steps/1571) | [[Ax]] |
 | [DOFUS quest 1572](https://api.dofusdb.fr/quest-steps/1572) | [[Dolmanax]] |
-| [DOFUS quest step: Offering for Ketzakwet](https://api.dofusdb.fr/quest-steps/1578) | [[Ketzakwet]] |
-| [DOFUS quest: Offering for Mazic](https://api.dofusdb.fr/quest-steps/1689) | [[Mazic]] |
-| [DOFUS quest: Offering for Sebklav](https://api.dofusdb.fr/quest-steps/1694) | [[Sebklav]] |
-| [Offering for Wish](https://api.dofusdb.fr/quest-steps/1766) | [[Wish]] |
-| [DOFUS quest: Offering for Cebeyon](https://api.dofusdb.fr/quest-steps/1770) | [[Cebeyon]] |
-| [Offering for Azra](https://api.dofusdb.fr/quest-steps/1782) | [[Azra]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1573) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1574) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1575) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1576) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1577) | [[Meridia]] |
+| [DOFUS quest step: Offering for Ketzakwet](https://api.dofusdb.fr/quest-steps/1578) | [[Ketzakwet]], [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1579) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1580) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1581) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1582) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1583) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1584) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1585) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1586) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1587) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1588) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1589) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1590) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1591) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1592) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1593) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1594) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1595) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1596) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1597) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1598) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1599) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1600) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1601) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1602) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1603) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1604) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1605) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1606) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1607) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1608) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1609) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1610) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1611) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1612) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1613) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1614) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1615) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1616) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1617) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1618) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1619) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1620) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1621) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1622) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1623) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1624) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1625) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1626) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1627) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1628) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1629) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1630) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1631) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1632) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1633) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1634) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1635) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1636) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1637) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1638) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1639) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1640) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1641) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1642) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1643) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1644) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1645) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1646) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1647) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1648) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1649) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1650) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1651) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1652) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1653) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1654) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1655) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1656) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1657) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1658) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1659) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1660) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1661) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1662) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1663) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1664) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1665) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1666) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1667) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1668) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1669) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1670) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1671) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1672) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1673) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1674) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1675) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1676) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1677) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1678) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1679) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1683) | [[Meridia]] |
+| [DOFUS quest: Offering for Mazic](https://api.dofusdb.fr/quest-steps/1689) | [[Mazic]], [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1690) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1691) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1692) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1693) | [[Meridia]] |
+| [DOFUS quest: Offering for Sebklav](https://api.dofusdb.fr/quest-steps/1694) | [[Meridia]], [[Sebklav]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1695) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1696) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1697) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1698) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1699) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1700) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1701) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1702) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1703) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1704) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1705) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1706) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1707) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1708) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1709) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1710) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1711) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1712) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1713) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1714) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1715) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1716) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1717) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1718) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1719) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1720) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1721) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1722) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1723) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1724) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1725) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1726) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1727) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1728) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1729) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1730) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1731) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1732) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1733) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1734) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1735) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1736) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1737) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1738) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1739) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1740) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1741) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1742) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1743) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1744) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1745) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1746) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1747) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1748) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1749) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1750) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1751) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1752) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1753) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1754) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1755) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1756) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1757) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1758) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1759) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1760) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1761) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1762) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1763) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1764) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1765) | [[Meridia]] |
+| [Offering for Wish](https://api.dofusdb.fr/quest-steps/1766) | [[Meridia]], [[Wish]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1767) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1768) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1769) | [[Meridia]] |
+| [DOFUS quest: Offering for Cebeyon](https://api.dofusdb.fr/quest-steps/1770) | [[Cebeyon]], [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1771) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1772) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1773) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1774) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1775) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1776) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1777) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1778) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1779) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1780) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1781) | [[Meridia]] |
+| [Offering for Azra](https://api.dofusdb.fr/quest-steps/1782) | [[Azra]], [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1783) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1784) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1785) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1786) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1787) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1788) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1789) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1790) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1791) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1792) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1793) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1794) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1795) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1796) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1797) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1798) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1799) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1800) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1801) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1802) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1803) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1804) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1805) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1806) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1807) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1808) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1809) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1810) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1811) | [[Meridia]] |
 | [Kerub's Crib](https://api.dofusdb.fr/quest-steps/1817) | [[Kerubim Crepin]] |
-| [Offering for Nell](https://api.dofusdb.fr/quest-steps/1833) | [[Nell]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1819) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1820) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1821) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1822) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1823) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1824) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1825) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1826) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1827) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1828) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1829) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1830) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1831) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1832) | [[Meridia]] |
+| [Offering for Nell](https://api.dofusdb.fr/quest-steps/1833) | [[Meridia]], [[Nell]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1834) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1835) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1836) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1837) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1838) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1839) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1840) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1841) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1842) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1843) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1844) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1845) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1846) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1847) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1848) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1849) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1850) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1851) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1852) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1853) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1854) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1855) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1856) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1857) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1858) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1859) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1860) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1861) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1862) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1863) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1864) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1865) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1866) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1867) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1868) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1869) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1870) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1871) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1872) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1873) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1874) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1875) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1876) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1877) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1878) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1879) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1880) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1881) | [[Meridia]] |
 | [DOFUS quest: Wanted: Doctor Gobotnegg](https://api.dofusdb.fr/quest-steps/1936) | [[Sakai Island]] |
 | [Sylargh's Plans](https://api.dofusdb.fr/quest-steps/1941) | [[Imps]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1952) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1953) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1954) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1955) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1956) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1957) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1958) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1959) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1960) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1961) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1962) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1963) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1964) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1965) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1966) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1967) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1968) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1969) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1970) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1971) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1972) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1973) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1974) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1975) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1976) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1977) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1978) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1979) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1980) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1981) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1982) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1983) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1984) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1985) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1986) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1987) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1988) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1989) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1990) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1991) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1992) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1993) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1994) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1995) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1996) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1997) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1998) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/1999) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/2000) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/2001) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/2002) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/2003) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/2004) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/2005) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/2006) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/2007) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/2008) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/2009) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/2010) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/2011) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/2012) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/2013) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/2014) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/2015) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/2016) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/2017) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/2018) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/2019) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/2020) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/2021) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/2022) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/2023) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/2024) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/2025) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/2026) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/2027) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/2028) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/2029) | [[Meridia]] |
+| [quest](https://api.dofusdb.fr/quest-steps/2030) | [[Meridia]] |
 | [DOFUS quest: Painting the Town Bread](https://api.dofusdb.fr/quest-steps/2031) | [[Porkass]] |
 | [DOFUS quest: Wanted: Zatoishwan](https://api.dofusdb.fr/quest-steps/204) | [[Zatoishwan]] |
 | [DOFUS quest: Protect and Scourge](https://api.dofusdb.fr/quest-steps/2043) | [[Captain Amakna]] |
@@ -401,7 +837,10 @@ Every web page that the notes cite: 1191 pages on 104 sites. Click a page to ope
 | [Wanted: Mastigator](https://api.dofusdb.fr/quest-steps/2050) | [[Mastigator]] |
 | [DOFUS quest step: Don't Drink the Water](https://api.dofusdb.fr/quest-steps/2064) | [[Merkator]] |
 | [See Dark Vlad Again and Still Live](https://api.dofusdb.fr/quest-steps/2083) | [[Meriana]] |
+| [DOFUS quest: Nabur's Lost Love](https://api.dofusdb.fr/quest-steps/2086) | [[Nabur]] |
 | [DOFUS quest: The Cania Bandits](https://api.dofusdb.fr/quest-steps/2089) | [[Eratz]], [[Nomekop]], [[Prysmaradoth]] |
+| [DOFUS quest: The Treasure Chest](https://api.dofusdb.fr/quest-steps/2102) | [[Terra family]] |
+| [DOFUS quest: Terra Carta](https://api.dofusdb.fr/quest-steps/2103) | [[Terra family]] |
 | [DOFUS quest step: The Entrance To Enurado](https://api.dofusdb.fr/quest-steps/2105) | [[Coming of the Dimensional Travellers]], [[Dimensional Travellers]] |
 | [DOFUS quest: Orichomania](https://api.dofusdb.fr/quest-steps/2106) | [[Orichor]] |
 | [DOFUS quest step: Richard Gets Richer](https://api.dofusdb.fr/quest-steps/2112) | [[Nidas]] |
@@ -409,12 +848,16 @@ Every web page that the notes cite: 1191 pages on 104 sites. Click a page to ope
 | [DOFUS quest step: Dissroyal](https://api.dofusdb.fr/quest-steps/2116) | [[Nidas]] |
 | [Goose Egg For Ecaflip](https://api.dofusdb.fr/quest-steps/2131) | [[Kerubim Crepin]] |
 | [The Book of Taurs](https://api.dofusdb.fr/quest-steps/2141) | [[Meriana]] |
+| [DOFUS quest: Totankama's Treasure](https://api.dofusdb.fr/quest-steps/2143) | [[Crimson Dofus]], [[Who guards the Crimson Dofus]] |
+| [Wayward Soul](https://api.dofusdb.fr/quest-steps/2148) | [[Who guards the Crimson Dofus]] |
+| [DOFUS quest: The Power Behind the Throne](https://api.dofusdb.fr/quest-steps/2149) | [[Crimson Dofus]] |
 | [DOFUS quest step: The City of Unspeakable Evil](https://api.dofusdb.fr/quest-steps/2150) | [[Gein]] |
 | [DOFUS quest step: The Court of Miracles](https://api.dofusdb.fr/quest-steps/2186) | [[Queen of Thieves]] |
 | [DOFUS quest: Thread the Needle](https://api.dofusdb.fr/quest-steps/2205) | [[Xelorium]] |
 | [DOFUS quest step: Identity Crisis](https://api.dofusdb.fr/quest-steps/2233) | [[Dimensional Travellers]] |
 | [DOFUS quest: Munster Makes the Mystery Less Mysterious](https://api.dofusdb.fr/quest-steps/2240) | [[Hel Munster]] |
 | [DOFUS quest: Fire Extinction](https://api.dofusdb.fr/quest-steps/2274) | [[Ereziah Melkewel]] |
+| [DOFUS quest: South It Seems](https://api.dofusdb.fr/quest-steps/2276) | [[Terra family]] |
 | [DOFUS quest: Skeletons and Amulets](https://api.dofusdb.fr/quest-steps/2295) | [[LeChouque]] |
 | [DOFUS quest: Riff-Raft](https://api.dofusdb.fr/quest-steps/2297) | [[LeChouque]] |
 | [DOFUS quest: Shake Our Hand](https://api.dofusdb.fr/quest-steps/2302) | [[LeChouque]] |
@@ -437,7 +880,12 @@ Every web page that the notes cite: 1191 pages on 104 sites. Click a page to ope
 | [Speaker for the Dead](https://api.dofusdb.fr/quest-steps/2508) | [[Imaguni]] |
 | [Burin's Dane](https://api.dofusdb.fr/quest-steps/2509) | [[Imaguni]] |
 | [DOFUS quest step 2511](https://api.dofusdb.fr/quest-steps/2511) | [[Boowolves]] |
+| [DOFUS quest: Start the Fire](https://api.dofusdb.fr/quest-steps/2512) | [[Boowolves]] |
 | [DOFUS quest step 2513](https://api.dofusdb.fr/quest-steps/2513) | [[Goblins]] |
+| [DOFUS quest: The White Dragon](https://api.dofusdb.fr/quest-steps/2543) | [[Dardondakal]] |
+| [DOFUS quest: Passing Test](https://api.dofusdb.fr/quest-steps/2544) | [[Externam]] |
+| [DOFUS quest: The Grey Country](https://api.dofusdb.fr/quest-steps/2545) | [[Externam]] |
+| [DOFUS quest: Norrdeal](https://api.dofusdb.fr/quest-steps/2547) | [[Dardondakal]], [[Norrai]] |
 | [DOFUS quest: Wanted: Darma](https://api.dofusdb.fr/quest-steps/2572) | [[Darma]] |
 | [DOFUS quest: The Toxine Gang](https://api.dofusdb.fr/quest-steps/2574) | [[Jalcas]], [[Toxine]] |
 | [DOFUS quest step 2575, via DofusDB](https://api.dofusdb.fr/quest-steps/2575) | [[Toxine]] |
@@ -448,16 +896,23 @@ Every web page that the notes cite: 1191 pages on 104 sites. Click a page to ope
 | [DOFUS quest: The Bible of Grudges](https://api.dofusdb.fr/quest-steps/2663) | [[King Dazahk]] |
 | [DOFUS quest: In Search of Crocoburio](https://api.dofusdb.fr/quest-steps/2690) | [[Crocoburio]] |
 | [DOFUS quest step: Crocabulia's Egg](https://api.dofusdb.fr/quest-steps/2695) | [[Crocahualpa]] |
+| [DOFUS quest: New Heir](https://api.dofusdb.fr/quest-steps/2696) | [[Crocoburio]] |
 | [DOFUS quest step: In the Dragon's Mouth](https://api.dofusdb.fr/quest-steps/2701) | [[Hero of the Twelve]] |
+| [DOFUS quest: Armed Against Destiny](https://api.dofusdb.fr/quest-steps/2702) | [[Norrai]] |
 | [DOFUS quest: Loud Aure Quiet](https://api.dofusdb.fr/quest-steps/2704) | [[Phoenix]] |
+| [DOFUS quest: An Egg of One's Own](https://api.dofusdb.fr/quest-steps/2710) | [[Fleaster Island]] |
+| [DOFUS quest: Chocomagic vs Chocomancy](https://api.dofusdb.fr/quest-steps/2711) | [[Fleaster Island]] |
+| [DOFUS quest: Chocolate Mystery and Eggs](https://api.dofusdb.fr/quest-steps/2712) | [[Fleaster Island]] |
 | [DOFUS quest step: Infinite Nightmare](https://api.dofusdb.fr/quest-steps/2736) | [[Tylezia]] |
 | [DOFUS quest step: Night-that-Roars](https://api.dofusdb.fr/quest-steps/2737) | [[Ixchelonia]] |
 | [DOFUS quest step: Lost in Time](https://api.dofusdb.fr/quest-steps/2741) | [[Crocuzko]] |
 | [DOFUS quest step: Of Maps and Missteps](https://api.dofusdb.fr/quest-steps/2744) | [[Crocuzko]] |
 | [DOFUS quest: The Other Side of the Mirror](https://api.dofusdb.fr/quest-steps/2748) | [[Trool Fair]] |
 | [DOFUS quest step: Four Against One](https://api.dofusdb.fr/quest-steps/2752) | [[Hero of the Twelve]] |
+| [DOFUS quest: The Longest Day](https://api.dofusdb.fr/quest-steps/2766) | [[War]] |
 | [DOFUS quest step: Break One's Chains](https://api.dofusdb.fr/quest-steps/2768) | [[Servitude]] |
 | [DOFUS quest step: One Box to Rule Them All](https://api.dofusdb.fr/quest-steps/2769) | [[Servitude]] |
+| [DOFUS quest: Journey to the End of Externam](https://api.dofusdb.fr/quest-steps/2771) | [[Externam]] |
 | [DOFUS quest step: Warpaths](https://api.dofusdb.fr/quest-steps/2776) | [[Kanigroula]] |
 | [DOFUS quest step: The Four Wills](https://api.dofusdb.fr/quest-steps/2777) | [[Four Horsemen of the Eliocalypse]] |
 | [DOFUS quest step: Meridiawful Power](https://api.dofusdb.fr/quest-steps/2786) | [[Corruption]] |
@@ -465,14 +920,25 @@ Every web page that the notes cite: 1191 pages on 104 sites. Click a page to ope
 | [DOFUS quest step: Who Watches the Watchers?](https://api.dofusdb.fr/quest-steps/2788) | [[Jullier]], [[Martalo]] |
 | [DOFUS quest step: The Root of All Evil](https://api.dofusdb.fr/quest-steps/2790) | [[Jullier]] |
 | [DOFUS quest step 2805](https://api.dofusdb.fr/quest-steps/2805) | [[DOFUS reworks Pandala]], [[Pandala]], [[Pandala Island Rework]] |
+| [DOFUS quest: Caught in a Thicket of Wrath](https://api.dofusdb.fr/quest-steps/2807) | [[Plantala]] |
 | [DOFUS quest: Lantern Festival](https://api.dofusdb.fr/quest-steps/2810) | [[Firefoux]] |
+| [DOFUS quest: The Saga of the Pilgrim Monk](https://api.dofusdb.fr/quest-steps/2814) | [[Pandala]] |
 | [DOFUS quest step: The Dragon Effect](https://api.dofusdb.fr/quest-steps/2825) | [[Imagirorukam]], [[Pandala Island Rework]] |
 | [DOFUS quest: Fifoux's Folly](https://api.dofusdb.fr/quest-steps/2831) | [[Firefoux]] |
+| [DOFUS quest: Existential Questions](https://api.dofusdb.fr/quest-steps/2833) | [[Kozaru]] |
+| [DOFUS quest: No More Monkey Business](https://api.dofusdb.fr/quest-steps/2834) | [[Kozaru]] |
 | [DOFUS quest step: Cursed Disappearance](https://api.dofusdb.fr/quest-steps/2835) | [[Dorigami]], [[Imagiro]] |
+| [DOFUS quest: Requiem for a Yokai](https://api.dofusdb.fr/quest-steps/2836) | [[Dorigami]] |
+| [DOFUS quest: Gokwa: Path of the Staff](https://api.dofusdb.fr/quest-steps/2838) | [[Pandawas]] |
+| [DOFUS quest: Yonkwa: Path of the Sabre](https://api.dofusdb.fr/quest-steps/2839) | [[Pandawas]] |
+| [DOFUS quest: Sankwa: Path of the Shield](https://api.dofusdb.fr/quest-steps/2840) | [[Pandawas]] |
+| [DOFUS quest: Nikwa: Path of the Five Claws](https://api.dofusdb.fr/quest-steps/2841) | [[Pandala]] |
+| [DOFUS quest: Godanwa: Transcendence](https://api.dofusdb.fr/quest-steps/2847) | [[Pandala]] |
 | [DOFUS quest step: Bleeding Ink](https://api.dofusdb.fr/quest-steps/2854) | [[Orukam]] |
 | [To the Last Sigh](https://api.dofusdb.fr/quest-steps/2855) | [[Kitsous]], [[Koumiho]] |
 | [DOFUS quest step: Two Breaths, One Inhalation](https://api.dofusdb.fr/quest-steps/2859) | [[Imagiro]], [[Orukam]] |
 | [DOFUS quest step: In this Garden that Unites Us](https://api.dofusdb.fr/quest-steps/2860) | [[Imagirorukam]] |
+| [DOFUS quest: The Last Rampart](https://api.dofusdb.fr/quest-steps/3063) | [[Kozaru]] |
 | [DOFUS quest step: In the Course of a Lost Dream](https://api.dofusdb.fr/quest-steps/3065) | [[Hero of the Twelve]] |
 | [DOFUS quest step: Every Possession Dispossesses](https://api.dofusdb.fr/quest-steps/3068) | [[Coming of the Destroyers]], [[Destroyers]] |
 | [DOFUS quest step: Pandamonium Sings](https://api.dofusdb.fr/quest-steps/3069) | [[Kabaal]] |
@@ -482,15 +948,22 @@ Every web page that the notes cite: 1191 pages on 104 sites. Click a page to ope
 | [DOFUS quest step: Ashes to Ashes, Dust to Descendre](https://api.dofusdb.fr/quest-steps/3079) | [[Dissonance of the Dofus]], [[Mother of the Destroyers]] |
 | [DOFUS quest step: A Tormented Heritage](https://api.dofusdb.fr/quest-steps/3080) | [[Mother of the Destroyers]], [[Nightmarish Dofus]], [[When the Eliocalypse happens]] |
 | [DOFUS quest step 3082](https://api.dofusdb.fr/quest-steps/3082) | [[Maimane]] |
+| [DOFUS quest: After Him, the Flood](https://api.dofusdb.fr/quest-steps/3099) | [[Terrakourial]] |
 | [DOFUS quest: Crobak on a Wire](https://api.dofusdb.fr/quest-steps/3100) | [[Hel Munster]] |
+| [DOFUS quest: Feisty Spirits](https://api.dofusdb.fr/quest-steps/3103) | [[Terrakourial]] |
+| [DOFUS quest: Sleeping Beasty](https://api.dofusdb.fr/quest-steps/3105) | [[Terrakourial]] |
 | [DOFUS quest step: The P.P.O.S. Plot](https://api.dofusdb.fr/quest-steps/3125) | [[Albuera]] |
+| [DOFUS quest: A Last Wish](https://api.dofusdb.fr/quest-steps/3137) | [[Forgelance Oath]] |
 | [DOFUS quest: Time for Farewells](https://api.dofusdb.fr/quest-steps/3138) | [[Skori Whitebeerd]] |
+| [DOFUS quest: Occupational Hazard](https://api.dofusdb.fr/quest-steps/3139) | [[Cire Momore]] |
+| [DOFUS quest: Protect Us From the Protector](https://api.dofusdb.fr/quest-steps/3145) | [[Silvosse]] |
 | [DOFUS quest step: Welcome to Osatopia](https://api.dofusdb.fr/quest-steps/3147) | [[Osatopia]] |
 | [DOFUS quest: The Colours of Astrub](https://api.dofusdb.fr/quest-steps/3148) | [[Fallanster]] |
 | [DOFUS quest: In the Kingdom of Intrigue](https://api.dofusdb.fr/quest-steps/3149) | [[Fallanster]] |
 | [DOFUS quest step: Alone Against the League](https://api.dofusdb.fr/quest-steps/3151) | [[Osatopia]] |
 | [DOFUS quest step: Trouble in Paradise](https://api.dofusdb.fr/quest-steps/3196) | [[Opening of Osavora]], [[Osavora]] |
 | [DOFUS quest step: The Hunt Is On!](https://api.dofusdb.fr/quest-steps/3207) | [[Osavora]] |
+| [DOFUS quest: To Follow One's Instinct](https://api.dofusdb.fr/quest-steps/3208) | [[Osavora]] |
 | [DOFUS quest step: Something Itchy](https://api.dofusdb.fr/quest-steps/3210) | [[Opening of Osavora]], [[Osavora]] |
 | [DOFUS quest step: Open Source](https://api.dofusdb.fr/quest-steps/3234) | [[Opening of the Source]], [[The Source]] |
 | [DOFUS quest step: The Sleeping Bellaphone](https://api.dofusdb.fr/quest-steps/3235) | [[Tiama]] |
@@ -734,7 +1207,7 @@ Every web page that the notes cite: 1191 pages on 104 sites. Click a page to ope
 | [Krosmoz wiki FR: Tylezia](https://krosmoz.fandom.com/fr/wiki/Tylezia) | [[Archipelago of Scales]], [[Tylezia]] |
 | [Krosmoz wiki (FR): Ush Galesh](https://krosmoz.fandom.com/fr/wiki/Ush_Galesh) | [[Ush Galesh]] |
 | [Krosmoz FR wiki: Vampyro](https://krosmoz.fandom.com/fr/wiki/Vampyro) | [[Katrepat]], [[Vampyro]] |
-| [Krosmoz wiki FR: Veilleurs](https://krosmoz.fandom.com/fr/wiki/Veilleurs) | [[Martalo]], [[Septangel (Watcher)]], [[Watchers]] |
+| [Krosmoz wiki FR: Veilleurs](https://krosmoz.fandom.com/fr/wiki/Veilleurs) | [[Martalo]], [[Septangel (Watcher)]], [[Watchers]], [[Why the Watchers were founded]] |
 | [Krosmoz wiki FR: Voyageurs Dimensionnels](https://krosmoz.fandom.com/fr/wiki/Voyageurs_Dimensionnels) | [[Coming of the Dimensional Travellers]], [[Dimensional Travellers]], [[Gein]], [[Opening of Srambad]] |
 | [Krosmoz wiki FR: Wa Wabbit](https://krosmoz.fandom.com/fr/wiki/Wa_Wabbit) | [[Wa Wabbit]] |
 | [Krosmoz wiki FR: Wakfu](https://krosmoz.fandom.com/fr/wiki/Wakfu) | [[Wakfu]] |
@@ -886,7 +1359,7 @@ Every web page that the notes cite: 1191 pages on 104 sites. Click a page to ope
 | [WAKFU wiki.gg: Phaeris](https://wakfu.wiki.gg/wiki/Phaeris) | [[Phaeris]] |
 | [WAKFU wiki.gg: Qilby](https://wakfu.wiki.gg/wiki/Qilby) | [[Qilby]], [[Yugo]] |
 | [WAKFU wiki (wiki.gg): Rats](https://wakfu.wiki.gg/wiki/Rats) | [[Rats]] |
-| [WAKFU wiki.gg: Timeline](https://wakfu.wiki.gg/wiki/Timeline) | [[Adamai]], [[Birth of Bolgrot]], [[Birth of the Six Eliatrope Dofus]], [[Bolgrot]], [[Chibi]], [[Council of Six]], [[Creation of the Primordial Dofus]], [[Death of Phaeris]], [[Deaths of Bolgrot and Rykke Errel]], [[Dofus of Chibi and Grougaloragran]], [[Dofus of Qilby and Shinonome]], [[Dofus of Yugo and Adamai]], [[Eliacube]], [[Eliatrope Dofus]], [[Flight of the Eliatrope Children to Emrub]], [[Founding of the Vili Colony]], [[Glip]], [[Grougaloragran]], [[Ice Dofus]], [[Ogrest's age of a thousand]], [[Pandora's time loop]], [[Phaeris]], [[Qilby]], [[Reactivation of the Eliacube]], [[Rebirth of Yugo and Adamai]], [[Vald or Dark Vlad as Arty's friend]], [[What stopped time on Frigost]], [[When the demons first broke the pact]], [[When the Eliatrope children were sent to safety]], [[Who made the Primordial Dragons]], [[Year of Wakfu season 3]], [[Year Ogrest began gathering the Dofus]], [[Yugo]], [[Yugo's Coronation]], [[Zinit (vessel)]] |
+| [WAKFU wiki.gg: Timeline](https://wakfu.wiki.gg/wiki/Timeline) | [[Adamai]], [[Birth of Bolgrot]], [[Birth of the Six Eliatrope Dofus]], [[Bolgrot]], [[Chibi]], [[Council of Six]], [[Creation of the Primordial Dofus]], [[Death of Phaeris]], [[Deaths of Bolgrot and Rykke Errel]], [[Dofus of Chibi and Grougaloragran]], [[Dofus of Qilby and Shinonome]], [[Dofus of Yugo and Adamai]], [[Eliacube]], [[Eliatrope Dofus]], [[Flight of the Eliatrope Children to Emrub]], [[Founding of the Vili Colony]], [[Glip]], [[Grougaloragran]], [[Ice Dofus]], [[Ogrest's age of a thousand]], [[Pandora's time loop]], [[Phaeris]], [[Qilby]], [[Reactivation of the Eliacube]], [[Rebirth of Yugo and Adamai]], [[Vald or Dark Vlad as Arty's friend]], [[What stopped time on Frigost]], [[When the demons first broke the pact]], [[When the Eliatrope children were sent to safety]], [[Who made the Primordial Dragons]], [[Who made the time loop of 977]], [[Year of Wakfu season 3]], [[Year Ogrest began gathering the Dofus]], [[Yugo]], [[Yugo's Coronation]], [[Zinit (vessel)]] |
 | [wiki.gg: Update 1.05](https://wakfu.wiki.gg/wiki/Update_1.05) | [[Ogrest's Chaos twice a week]] |
 | [wiki.gg: Update 1.15](https://wakfu.wiki.gg/wiki/Update_1.15) | [[Foggernaut class added]], [[Foggernauts]], [[Return of the Foggernauts]] |
 | [wiki.gg: Update 1.20](https://wakfu.wiki.gg/wiki/Update_1.20) | [[Ogrest's Chaos removed from the game]] |
@@ -922,6 +1395,76 @@ Every web page that the notes cite: 1191 pages on 104 sites. Click a page to ope
 | [WAKFU wiki (wiki.gg): Yugo](https://wakfu.wiki.gg/wiki/Yugo) | [[Yugo]], [[Yugo's birth date]] |
 | [WAKFU wiki.gg: Zaap](https://wakfu.wiki.gg/wiki/Zaap) | [[Zaaps]] |
 | [WAKFU wiki (wiki.gg): Zinit Beach](https://wakfu.wiki.gg/wiki/Zinit_Beach) | [[Zinit Beach]] |
+
+## dofuswiki.fandom.com
+
+| Page | Cited in |
+|---|---|
+| [DOFUS quest dialogue: A Crystal-Clear Voice](https://dofuswiki.fandom.com/wiki/A_Crystal-Clear_Voice) | [[Kallishindri]], [[Nileza]] |
+| [DOFUS quest dialogue: A Draconian Remedy](https://dofuswiki.fandom.com/wiki/A_Draconian_Remedy) | [[Rosal]], [[Silouate]] |
+| [DOFUS quest dialogue: A Painful Separation](https://dofuswiki.fandom.com/wiki/A_Painful_Separation) | [[Crocoburio]], [[Grougalorasalar]], [[Joris Jurgen]] |
+| [DOFUS quest dialogue: A Time for Secrets](https://dofuswiki.fandom.com/wiki/A_Time_for_Secrets) | [[Osamodas (god)]], [[Tylezia]], [[Tyzerion]], [[Xelor (god)]] |
+| [DOFUS quest dialogue: A Trip Back in Time](https://dofuswiki.fandom.com/wiki/A_Trip_Back_in_Time) | [[Dark Vlad]], [[Goultard]], [[Meriana]], [[Three Eds]], [[Which Dofus Dark Vlad held]] |
+| [DOFUS quest dialogue: Caught in a Thicket of Wrath](https://dofuswiki.fandom.com/wiki/Caught_in_a_Thicket_of_Wrath) | [[Damadrya]], [[Plantala]], [[Wood Spirit]] |
+| [DOFUS quest dialogue: Cursed Disappearance](https://dofuswiki.fandom.com/wiki/Cursed_Disappearance) | [[Dorigami]], [[Lenalds]] |
+| [DOFUS quest dialogue: Curses!](https://dofuswiki.fandom.com/wiki/Curses%21) | [[Badmorva]], [[Frigost Island]], [[Norrai]] |
+| [DOFUS quest dialogue: Deathly Hollow](https://dofuswiki.fandom.com/wiki/Deathly_Hollow) | [[Funestaro]] |
+| [DOFUS quest dialogue: Destroyer of Worlds](https://dofuswiki.fandom.com/wiki/Destroyer_of_Worlds) | [[Osavora]] |
+| [DOFUS quest dialogue: Doomin and Dragons](https://dofuswiki.fandom.com/wiki/Doomin_and_Dragons) | [[Aguabrial]], [[Bolgrot]], [[Ereziah Melkewel]], [[Meriana]] |
+| [DOFUS quest dialogue: Fire Extinction](https://dofuswiki.fandom.com/wiki/Fire_Extinction) | [[Bolgrot]], [[Dofus]], [[Guardians of Amakna]], [[Meriana]] |
+| [DOFUS quest dialogue: Forest Dragon](https://dofuswiki.fandom.com/wiki/Forest_Dragon) | [[Spiritia]], [[Terrakourial]] |
+| [DOFUS quest dialogue: Hand in Hand](https://dofuswiki.fandom.com/wiki/Hand_in_Hand) | [[Chtiger's Fist]], [[Imagirorukam]] |
+| [DOFUS quest dialogue: In Search of Crocoburio](https://dofuswiki.fandom.com/wiki/In_Search_of_Crocoburio) | [[Crocoburio]] |
+| [DOFUS quest dialogue: In the Name of Art](https://dofuswiki.fandom.com/wiki/In_the_Name_of_Art) | [[Akwadala]], [[Tanukis]], [[Terrdala]] |
+| [DOFUS quest dialogue: In this Garden that Unites Us](https://dofuswiki.fandom.com/wiki/In_this_Garden_that_Unites_Us) | [[Imagirorukam]], [[Pandala]], [[Pandawa (god)]], [[Which Dofus belongs to Pandala's dragon]] |
+| [DOFUS quest dialogue: Journey to the End of Externam](https://dofuswiki.fandom.com/wiki/Journey_to_the_End_of_Externam) | [[Autumn Knight]], [[Externam]], [[Four Horsemen of the Eliocalypse]], [[War]] |
+| [DOFUS quest dialogue: Kaliste's Destiny](https://dofuswiki.fandom.com/wiki/Kaliste%27s_Destiny) | [[Kaliste]] |
+| [DOFUS quest dialogue: Lantern Festival](https://dofuswiki.fandom.com/wiki/Lantern_Festival) | [[Feudala]], [[Fire Spirit]], [[Firefoux]] |
+| [DOFUS quest dialogue: Legendary Smith](https://dofuswiki.fandom.com/wiki/Legendary_Smith) | [[Crocoburio]], [[Crocodyls]], [[Volkaragnar]] |
+| [DOFUS quest dialogue: Martero](https://dofuswiki.fandom.com/wiki/Martero) | [[Martero]] |
+| [DOFUS quest dialogue: Memoires of an Amnesiac](https://dofuswiki.fandom.com/wiki/Memoires_of_an_Amnesiac) | [[Sufokia]] |
+| [DOFUS quest dialogue: Meriana's Crucible](https://dofuswiki.fandom.com/wiki/Meriana%27s_Crucible) | [[Crocabulia]] |
+| [DOFUS quest dialogue: Meridiawful Power](https://dofuswiki.fandom.com/wiki/Meridiawful_Power) | [[Corruption]], [[Ratathrosk]], [[Soft Oak]] |
+| [DOFUS quest dialogue: Mother of the Dreggons](https://dofuswiki.fandom.com/wiki/Mother_of_the_Dreggons) | [[Dreggons]], [[Tylezia]], [[Vulbis Dofus]] |
+| [DOFUS quest dialogue: Nabur's Lost Love](https://dofuswiki.fandom.com/wiki/Nabur%27s_Lost_Love) | [[Dreggons]], [[Nabur]] |
+| [DOFUS quest dialogue: Norrdeal](https://dofuswiki.fandom.com/wiki/Norrdeal) | [[Agony the Necromancer]], [[Hyrkul]], [[Maewin]], [[Menalt]], [[Norrai]] |
+| [DOFUS quest dialogue: Pandala Awakens](https://dofuswiki.fandom.com/wiki/Pandala_Awakens) | [[Doukwang]] |
+| [English DOFUS wiki: Piwis](https://dofuswiki.fandom.com/wiki/Piwi) | [[Piwis]] |
+| [DOFUS quest dialogue: Prey to the Truths](https://dofuswiki.fandom.com/wiki/Prey_to_the_Truths) | [[Cra (god)]], [[Kroketh]], [[Wild Hunt]] |
+| [DOFUS quest dialogue: Reasons of Wrath](https://dofuswiki.fandom.com/wiki/Reasons_of_Wrath) | [[Draconiros]], [[Otomai]], [[Spiritia]], [[Terrakourial]], [[Tylezia]], [[Tyzerion]] |
+| [DOFUS quest dialogue: Requiem for a Yokai](https://dofuswiki.fandom.com/wiki/Requiem_for_a_Yokai) | [[Dorigami]], [[Imagiro]], [[Koumiho]], [[Pandala]], [[Shogun Tofugawa]], [[Yor Solismynao]] |
+| [DOFUS quest dialogue: See Dark Vlad and Die... or Not](https://dofuswiki.fandom.com/wiki/See_Dark_Vlad_and_Die..._or_Not) | [[Dark Vlad]], [[Lenalds]], [[Which Dofus Dark Vlad held]] |
+| [DOFUS quest dialogue: Storm Warning](https://dofuswiki.fandom.com/wiki/Storm_Warning) | [[Misery]] |
+| [DOFUS quest dialogue: Sufokia's Missing Person](https://dofuswiki.fandom.com/wiki/Sufokia%27s_Missing_Person) | [[Echo]], [[Sufokia]] |
+| [DOFUS quest dialogue: Sword from the Stone](https://dofuswiki.fandom.com/wiki/Sword_from_the_Stone) | [[Crocoburio]], [[Ebony Dofus]], [[Grougalorasalar]] |
+| [DOFUS quest dialogue: The Balance of Power](https://dofuswiki.fandom.com/wiki/The_Balance_of_Power) | [[Kozaru]], [[Pandawas]], [[Shun Gokong]], [[Wind Spirit]] |
+| [DOFUS quest dialogue: The Birth of a Mission](https://dofuswiki.fandom.com/wiki/The_Birth_of_a_Mission) | [[Dark Vlad]], [[Sheran Sharm family]] |
+| [DOFUS quest dialogue: The Black Dragon](https://dofuswiki.fandom.com/wiki/The_Black_Dragon) | [[Grougalorasalar]] |
+| [DOFUS quest dialogue: The Chokao Case](https://dofuswiki.fandom.com/wiki/The_Chokao_Case) | [[Chokao]], [[Theo Broma]] |
+| [DOFUS quest dialogue: The Costs of Fate](https://dofuswiki.fandom.com/wiki/The_Costs_of_Fate) | [[Yor Solismynao]] |
+| [DOFUS quest dialogue: The Dawn Shard](https://dofuswiki.fandom.com/wiki/The_Dawn_Shard) | [[Rob Mirbelec]], [[Sacrier (god)]] |
+| [DOFUS quest dialogue: The Dofus Receptacle](https://dofuswiki.fandom.com/wiki/The_Dofus_Receptacle) | [[Pandala]] |
+| [DOFUS quest dialogue: The Grey Country](https://dofuswiki.fandom.com/wiki/The_Grey_Country) | [[Dardondakal]], [[Externam]] |
+| [DOFUS quest dialogue: The Last Rock](https://dofuswiki.fandom.com/wiki/The_Last_Rock) | [[Prosperus Elementor]], [[Rimanda]], [[Shadow]] |
+| [DOFUS quest dialogue: The Pact of the Depths](https://dofuswiki.fandom.com/wiki/The_Pact_of_the_Depths) | [[Danathor]], [[Sphincter Cell]] |
+| [DOFUS quest dialogue: The Root of All Evil](https://dofuswiki.fandom.com/wiki/The_Root_of_All_Evil) | [[Eliocalypse]], [[Four Horsemen of the Eliocalypse]], [[Jullier]], [[Last Hope]], [[Pandora]], [[Rynwi]], [[Watchers]], [[Xelor (god)]] |
+| [DOFUS quest dialogue: The Saga of the Pilgrim Monk](https://dofuswiki.fandom.com/wiki/The_Saga_of_the_Pilgrim_Monk) | [[Grand Puddah]], [[Pandalucia]], [[Pandawas]], [[Shun Gokong]], [[Tanukis]], [[Where the Pandawas come from]] |
+| [DOFUS quest dialogue: The White Dragon](https://dofuswiki.fandom.com/wiki/The_White_Dragon) | [[Dardondakal]], [[Ivory Dofus]], [[Joris Jurgen]], [[Osamodas (god)]] |
+| [DOFUS quest dialogue: Things Will Be Better Before](https://dofuswiki.fandom.com/wiki/Things_Will_Be_Better_Before) | [[Martalo]], [[Zaaps]] |
+| [DOFUS quest dialogue: Three Hearts, One King](https://dofuswiki.fandom.com/wiki/Three_Hearts%2C_One_King) | [[Osavora]], [[Rhoarim]] |
+| [DOFUS quest dialogue: Time Theft](https://dofuswiki.fandom.com/wiki/Time_Theft_%28Quest%29) | [[Danathor]], [[Huppermages]], [[Vil Smisse]] |
+| [DOFUS quest dialogue: To the Last Sigh](https://dofuswiki.fandom.com/wiki/To_the_Last_Sigh) | [[Kitsous]], [[Koumiho]] |
+| [DOFUS quest dialogue: Totankama's Treasure](https://dofuswiki.fandom.com/wiki/Totankama%27s_Treasure) | [[Crimson Dofus]] |
+| [DOFUS quest dialogue: Touching the Depths](https://dofuswiki.fandom.com/wiki/Touching_the_Depths) | [[Bethel Akarna]] |
+| [DOFUS quest dialogue: Translucent Dreams](https://dofuswiki.fandom.com/wiki/Translucent_Dreams) | [[Eliocalypse]], [[Martalo]], [[Maysial]], [[Pandora]], [[Senga Rettun]], [[Zaaps]] |
+| [DOFUS quest dialogue: Two Breaths, One Inhalation](https://dofuswiki.fandom.com/wiki/Two_Breaths%2C_One_Inhalation) | [[Chtiger's Fist]], [[Imagirorukam]], [[Kian Zhi]], [[Myamowa Musashwan]], [[Pandala]], [[Pandawas]], [[Tanukis]] |
+| [DOFUS quest dialogue: Under the Northern Lights](https://dofuswiki.fandom.com/wiki/Under_the_Northern_Lights) | [[Dorigami]], [[Grandapan]], [[Imagirorukam]], [[Pandala]] |
+| [DOFUS quest dialogue: Uprising Damp](https://dofuswiki.fandom.com/wiki/Uprising_Damp) | [[Astrub]], [[Ratathrosk]] |
+| [DOFUS quest dialogue: Warpaths](https://dofuswiki.fandom.com/wiki/Warpaths) | [[Four Horsemen of the Eliocalypse]], [[Kanigroula]] |
+| [DOFUS quest dialogue: Water Dragon](https://dofuswiki.fandom.com/wiki/Water_Dragon) | [[Aguabrial]] |
+| [DOFUS quest dialogue: Wayward Soul](https://dofuswiki.fandom.com/wiki/Wayward_Soul) | [[Crimson Dofus]] |
+| [DOFUS quest dialogue: Who Watches the Watchers?](https://dofuswiki.fandom.com/wiki/Who_Watches_the_Watchers%3F) | [[Jullier]], [[War]], [[Watchers]] |
+| [DOFUS quest dialogue: Wind Dragon](https://dofuswiki.fandom.com/wiki/Wind_Dragon) | [[Aerafal]] |
 
 ## fr.wikipedia.org
 
@@ -1102,7 +1645,7 @@ Every web page that the notes cite: 1191 pages on 104 sites. Click a page to ope
 
 | Page | Cited in |
 |---|---|
-| [WAKFU](https://www.wakfu.com/) | [[Eliotropes born by accident or older than Xelor's Clock]], [[Etnop]], [[Gobball War Chief]], [[Hank Skivin]], [[Imps]], [[Iop's Wrath]], [[Is Rushu a god]], [[Is Rushu a Shushu or a demon]], [[King Shhhudoku]], [[Kwaks]], [[Moogrrs]], [[Order of the Putrid Eye]], [[Taurs]], [[WAKFU (MMORPG)]], [[Was Nox a renowned or a failed inventor]], [[What Dathura was made of]], [[What stopped time on Frigost]], [[Which enemy killed the first Yugo]], [[Zinit Beach]] |
+| [WAKFU](https://www.wakfu.com/) | [[Adale]], [[Aguabrial]], [[Albuera]], [[Amakna]], [[Ar'Nan]], [[Arlemia Tchatch]], [[Astrub]], [[Badd'Luk]], [[Berylbell Copperbeard]], [[Brakmar]], [[Ch'Tyx]], [[Charles-Henri]], [[Cire Momore]], [[Citadel of Horror]], [[Clans of Astrub]], [[Corruption]], [[Count Harebourg]], [[Crateros]], [[Crocoburio]], [[Cyross]], [[Dementya]], [[Destroyers]], [[Dimensional Travellers]], [[Djaul]], [[Eliocalypse]], [[Eliotropes born by accident or older than Xelor's Clock]], [[Enutrof (god)]], [[Ephedra]], [[Ereboria]], [[Etnop]], [[Excarnates]], [[Excarnus]], [[Externam]], [[Fallen Souls' Crossing]], [[Foggernauts]], [[Forgelances]], [[Gnashville]], [[Gobball War Chief]], [[Goultard]], [[Grampar]], [[Hank Skivin]], [[Harebourg's campaign against the nations]], [[Helzbeth]], [[How Vaal'Enthia died]], [[Imps]], [[Incarnam]], [[Iop's Wrath]], [[Is Rushu a god]], [[Is Rushu a Shushu or a demon]], [[Is the Clan Member of the swamps the real Crocoburio]], [[Juspark]], [[Kabaal]], [[Kali]], [[Kelba]], [[King Shhhudoku]], [[Kingdom of Despair]], [[Knowledge of the gods]], [[Kwaks]], [[Lance Dur]], [[Last Voyager]], [[Magmog]], [[Massacre of the Sidimote miners]], [[Master Kano]], [[Milo Tchatch]], [[Mishell]], [[Mongrelamus]], [[Moogrrs]], [[Moowolf]], [[Nascherite]], [[Ogrest's Cult]], [[Order of the Putrid Eye]], [[Osamosa]], [[Otomai]], [[Pandalucia]], [[Pandora]], [[Pandora's time loop]], [[Route of the Dead]], [[Rushu]], [[Scarapocalypto]], [[Septangel (Watcher)]], [[Shhhudoku Island]], [[Shustuft Crust]], [[Spriggiss]], [[Srambad]], [[Sthulhu]], [[Stubbyobs]], [[Taurs]], [[Thanatena]], [[Theft of the gods' knowledge]], [[Turquoise Dofus]], [[Ullu]], [[Vaal'Enthia]], [[Val'Ture]], [[Vili Colony]], [[Void Spiral]], [[WAKFU (MMORPG)]], [[WAKFU cuts eight elements to four]], [[WAKFU drops Adamai as guide of new players]], [[WAKFU drops Jelus Verne and his rod]], [[WAKFU drops the ferryman of Incarnam]], [[WAKFU drops the plot against the Dark Master]], [[WAKFU drops the talk of the Astrub clans]], [[WAKFU drops what Kano says of the Excarnates]], [[WAKFU rewrites the greeting of Aguabrial]], [[War of Harmony and Chaos]], [[Was Nox a renowned or a failed inventor]], [[Watchers]], [[What Dathura was made of]], [[What stopped time on Frigost]], [[Which enemy killed the first Yugo]], [[Wilby]], [[Zinit Beach]] |
 | [Official Wakfu forum: New Quest System, 2012](https://www.wakfu.com/en/forum/195-devblogs/44869-new-quest-system) | [[Troyle]], [[WAKFU (MMORPG)]] |
 | [announcement](https://www.wakfu.com/en/forum/533-news/177816-q-eliotrope-lore) | [[Ankama on the Eliotrope questions]], [[Eliotrope lore Q&A of 2014]], [[Eliotropes as echoes of Yugo]], [[Eliotropes born by accident or older than Xelor's Clock]], [[Eliotropes changed the timeline]], [[RyF on Corvus Corbeau]], [[RyF on demigods and godhood]], [[RyF on Otomai in the Wakfu era]], [[RyF on the gods concept art]], [[RyF on the Harebourg and Dragon Pig story]], [[RyF on the primordial Dofus staying with Ogrest]] |
 | [Source](https://www.wakfu.com/en/forum/533-news/245731-wakfu-s5-season-talk-episode-one-online) | [[Ankama on the unanswered season 5 questions]] |
@@ -1329,7 +1872,7 @@ Every web page that the notes cite: 1191 pages on 104 sites. Click a page to ope
 |---|---|
 | [Islands of Wakfu, Mystery 7](https://github.com/NelsonJQ/d3-library/blob/main/data/islandswakfu/mysteries.json) | [[Chibi]], [[Islands of Wakfu]], [[Mount Zinit]] |
 | [Dofus Touch book 45, Bwak, by Oshimo Bigglip](https://github.com/NelsonJQ/d3-library/blob/main/data/touch/en.json) | [[Balthazar]], [[Pet plague of 463]], [[Sakai Island]], [[Silouate]] |
-| [WAKFU book 429, journal of Crocatzin, page 1240](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) | [[Alraune]], [[Bellaphones]], [[Birth of Zulnara]], [[Boowolves]], [[Building of Qilby's hidden island]], [[Bworkana]], [[Bworkana Clan]], [[Bworkana Clan lands on the Misty Isle]], [[Bworks]], [[Chester Copperpot]], [[Count Harebourg]], [[Count Harebourg says he is Xelor's son]], [[Crocatzin]], [[Crocoburio]], [[Crocodyls]], [[Dementya]], [[Fall of the Crocodyls of the Misty Isle]], [[Flight of the Crocodyls to the Misty Isle]], [[Founding of the Bworkana Clan]], [[Gisgoul]], [[King Shhhudoku]], [[Magmog]], [[Misty Isle]], [[Mount Zinit]], [[Nox]], [[Nox reaches the Misty Isle]], [[Qilby]], [[Qilby studies the stele]], [[Reactivation of the Eliacube]], [[Shhhudomoan]], [[Shinonome]], [[Shustuft Crust]], [[Sumorse]], [[Viziew]], [[Wa Wabbit]], [[When the new Bellaphones appear]], [[Whisperers]], [[Who ended the Crocodyls of the Misty Isle]], [[Zulnara]] |
+| [WAKFU book 429, journal of Crocatzin, page 1240](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) | [[Alraune]], [[Bellaphones]], [[Birth of Zulnara]], [[Boowolves]], [[Building of Qilby's hidden island]], [[Bworkana]], [[Bworkana Clan]], [[Bworkana Clan lands on the Misty Isle]], [[Bworks]], [[Chester Copperpot]], [[Count Harebourg]], [[Count Harebourg says he is Xelor's son]], [[Crocatzin]], [[Crocoburio]], [[Crocodyls]], [[Dementya]], [[Fall of the Crocodyls of the Misty Isle]], [[Flight of the Crocodyls to the Misty Isle]], [[Founding of the Bworkana Clan]], [[Gisgoul]], [[Is the Clan Member of the swamps the real Crocoburio]], [[King Shhhudoku]], [[Magmog]], [[Misty Isle]], [[Mount Zinit]], [[Nox]], [[Nox reaches the Misty Isle]], [[Qilby]], [[Qilby studies the stele]], [[Reactivation of the Eliacube]], [[Shhhudomoan]], [[Shinonome]], [[Shustuft Crust]], [[Sumorse]], [[Viziew]], [[Wa Wabbit]], [[When the new Bellaphones appear]], [[Whisperers]], [[Who ended the Crocodyls of the Misty Isle]], [[Zulnara]] |
 
 ## boardgamegeek.com
 
@@ -1534,12 +2077,6 @@ Every web page that the notes cite: 1191 pages on 104 sites. Click a page to ope
 | Page | Cited in |
 |---|---|
 | [Dofus pour les noobs: Calendrier de l'Avent 656](https://www.dofuspourlesnoobs.com/calendrier-de-lavent-656.html) | [[Calendar of the Twelve]] |
-
-## dofuswiki.fandom.com
-
-| Page | Cited in |
-|---|---|
-| [English DOFUS wiki: Piwis](https://dofuswiki.fandom.com/wiki/Piwi) | [[Piwis]] |
 
 ## eurogamer.de
 
@@ -1869,6 +2406,39 @@ Mostly texts from the game files, which have no web page of their own. `through 
 | key content.67.187 | game files, no web page | [[Sadida dolls]] |
 | key gelutin.amakna.grandeEau | game files, no web page | [[Percimol]] |
 | key tour.hub.arpagone.behaviour.2 | game files, no web page | [[Arpagone]] |
+| WAKFU 1.55 game text, key content.24.-869 | game files, no web page | [[Excarnates]] |
+| WAKFU 1.55 game text, key content.62.2404, content.63.2404 | game files, no web page | [[Brakmar]] |
+| WAKFU 1.55 game text, key content.63.2367 | game files, no web page | [[Brakmar]] |
+| WAKFU 1.55 game text, key content.63.2367; WAKFU 1.80 game text, key content.35.6239 | game files, no web page | [[Djaul]] |
+| WAKFU 1.55 game text, key content.63.2369 | game files, no web page | [[Magmog]] |
+| WAKFU 1.55 game text, key content.63.2374 | game files, no web page | [[Gnashville]] |
+| WAKFU 1.55 game text, key content.63.2388 | game files, no web page | [[Wilby]] |
+| WAKFU 1.55 game text, key content.63.2389 | game files, no web page | [[Srambad]] |
+| WAKFU 1.55 game text, key content.63.2390 | game files, no web page | [[Srambad]] |
+| WAKFU 1.55 game text, key content.63.2391 | game files, no web page | [[Srambad]], [[Wilby]] |
+| WAKFU 1.55 game text, key content.63.2396 | game files, no web page | [[Amakna]] |
+| WAKFU 1.55 game text, key content.63.2396, content.63.2397 | game files, no web page | [[Amakna]] |
+| WAKFU 1.55 game text, key content.63.2400; WAKFU 1.80 game text, key content.49.20070120 | game files, no web page | [[Crocoburio]] |
+| WAKFU 1.55 game text, key content.63.2401 | game files, no web page | [[Scarapocalypto]] |
+| WAKFU 1.55 game text, key content.63.2407 | game files, no web page | [[Gnashville]] |
+| WAKFU 1.55 game text, key content.75.1763 | game files, no web page | [[Astrub]], [[Clans of Astrub]] |
+| WAKFU 1.55 game text, key content.75.1806 | game files, no web page | [[Ogrest's Cult]] |
+| WAKFU 1.55 game text, key content.75.1845 | game files, no web page | [[Excarnus]] |
+| WAKFU 1.55 game text, key content.75.1846 | game files, no web page | [[Excarnates]], [[Externam]] |
+| WAKFU 1.55 game text, key content.75.1847 | game files, no web page | [[Excarnus]], [[Externam]], [[Master Kano]] |
+| WAKFU 1.55 game text, key content.75.1856, content.75.1857, content.75.1862 | game files, no web page | [[Moowolf]] |
+| WAKFU 1.55 game text, key content.75.1863, content.75.1864 | game files, no web page | [[Moowolf]] |
+| WAKFU 1.55 game text, key content.75.1867, content.75.1868 | game files, no web page | [[Kelba]] |
+| WAKFU 1.55 game text, key content.75.1873 | game files, no web page | [[Master Kano]] |
+| WAKFU 1.55 game text, key content.75.193 | game files, no web page | [[Astrub]], [[Vili Colony]] |
+| WAKFU 1.55 game text, key content.75.193, content.75.199 | game files, no web page | [[Incarnam]] |
+| WAKFU 1.55 game text, key content.75.195 | game files, no web page | [[Enutrof (god)]] |
+| WAKFU 1.55 game text, key content.75.2137 | game files, no web page | [[Ullu]] |
+| WAKFU 1.55 game text, key content.75.2340, content.75.2477 | game files, no web page | [[Ogrest's Cult]] |
+| WAKFU 1.55 game text, key content.75.2341 | game files, no web page | [[Ogrest's Cult]] |
+| WAKFU 1.55 game text, key content.75.236 | game files, no web page | [[Incarnam]] |
+| WAKFU 1.55 game text, key content.75.2447 | game files, no web page | [[Ullu]] |
+| WAKFU 1.55 game text, key content.75.825, content.75.826 | game files, no web page | [[Crocoburio]] |
 | WAKFU 1.63 game text | game files, no web page | [[Arpagone]], [[Black Ink]], [[Maskemane]], [[Moon Island]], [[Ogrest's Cult]], [[Percimol]], [[Sadida dolls]], [[Sunken Temple of Sufokia]], [[Ullu]], [[Ush Galesh]] |
 | WAKFU 1.63 game text (keys in the facts) | game files, no web page | [[Rebuilding of the nations]], [[Return of the Huppermages]] |
 | WAKFU 1.63 game text, key astrub.clan.help.01 | game files, no web page | [[Astrub]] |
@@ -2192,6 +2762,194 @@ Mostly texts from the game files, which have no web page of their own. `through 
 | WAKFU 1.63 game text;  key gelutin.amakna.grandeEau | game files, no web page | [[Percimol]] |
 | WAKFU 1.63 game text;  key tour.hub.arpagone.behaviour.2 | game files, no web page | [[Arpagone]] |
 | WAKFU 1.63, in-game time command | game files, no web page | [[Almanax]], [[Calendar of the Twelve]] |
+| WAKFU 1.80 game text, key companionBackgroundText.3084 | game files, no web page | [[Wilby]] |
+| WAKFU 1.80 game text, key content.16.10805 | game files, no web page | [[Clans of Astrub]] |
+| WAKFU 1.80 game text, key content.16.11724 | game files, no web page | [[Clans of Astrub]] |
+| WAKFU 1.80 game text, key content.16.14129 | game files, no web page | [[Excarnus]] |
+| WAKFU 1.80 game text, key content.16.14132 | game files, no web page | [[Excarnus]] |
+| WAKFU 1.80 game text, key content.16.29668 | game files, no web page | [[Excarnus]] |
+| WAKFU 1.80 game text, key content.16.30703 | game files, no web page | [[Cire Momore]] |
+| WAKFU 1.80 game text, key content.63.4703 | game files, no web page | [[Harebourg's campaign against the nations]] |
+| WAKFU 1.80 game text, key content.63.4835, content.75.5088, content.75.5089 | game files, no web page | [[Shhhudoku Island]] |
+| WAKFU 1.80 game text, key content.63.4951 | game files, no web page | [[Kingdom of Despair]] |
+| WAKFU 1.80 game text, key content.63.4962 | game files, no web page | [[Ar'Nan]], [[Void Spiral]] |
+| WAKFU 1.80 game text, key content.63.4984 | game files, no web page | [[Citadel of Horror]], [[Crateros]] |
+| WAKFU 1.80 game text, key content.63.5044, quest.ereboria.zone.01.03, content.16.30722 | game files, no web page | [[Ereboria]] |
+| WAKFU 1.80 game text, key content.63.5047 | game files, no web page | [[Ereboria]] |
+| WAKFU 1.80 game text, key content.64.10245, content.75.5294, content.75.5393 | game files, no web page | [[Ar'Nan]] |
+| WAKFU 1.80 game text, key content.64.4741 | game files, no web page | [[Scarapocalypto]] |
+| WAKFU 1.80 game text, key content.67.1025 | game files, no web page | [[Massacre of the Sidimote miners]] |
+| WAKFU 1.80 game text, key content.67.1133 | game files, no web page | [[War of Harmony and Chaos]] |
+| WAKFU 1.80 game text, key content.67.1133, content.67.1136 | game files, no web page | [[Thanatena]] |
+| WAKFU 1.80 game text, key content.67.1133, content.67.1137 | game files, no web page | [[Ch'Tyx]] |
+| WAKFU 1.80 game text, key content.67.1134 | game files, no web page | [[War of Harmony and Chaos]] |
+| WAKFU 1.80 game text, key content.67.1135 | game files, no web page | [[War of Harmony and Chaos]] |
+| WAKFU 1.80 game text, key content.67.1136 | game files, no web page | [[War of Harmony and Chaos]] |
+| WAKFU 1.80 game text, key content.67.1136, content.67.1137 | game files, no web page | [[War of Harmony and Chaos]] |
+| WAKFU 1.80 game text, key content.67.1205 | game files, no web page | [[Nascherite]] |
+| WAKFU 1.80 game text, key content.67.1205, content.75.5572 | game files, no web page | [[Cire Momore]] |
+| WAKFU 1.80 game text, key content.7.5283 | game files, no web page | [[Ar'Nan]] |
+| WAKFU 1.80 game text, key content.7.5301, content.64.10277, content.75.5426 | game files, no web page | [[Route of the Dead]] |
+| WAKFU 1.80 game text, key content.75.4648, content.75.4649 | game files, no web page | [[Pandalucia]] |
+| WAKFU 1.80 game text, key content.75.4662, quest.pandalousie.01.13 | game files, no web page | [[Pandalucia]] |
+| WAKFU 1.80 game text, key content.75.4688 | game files, no web page | [[Pandalucia]] |
+| WAKFU 1.80 game text, key content.75.4720, content.75.4729 | game files, no web page | [[Massacre of the Sidimote miners]] |
+| WAKFU 1.80 game text, key content.75.4723, content.75.4726 | game files, no web page | [[Charles-Henri]] |
+| WAKFU 1.80 game text, key content.75.4723, content.75.4726, content.75.4727 | game files, no web page | [[Charles-Henri]] |
+| WAKFU 1.80 game text, key content.75.4726 | game files, no web page | [[Charles-Henri]], [[Massacre of the Sidimote miners]] |
+| WAKFU 1.80 game text, key content.75.4727 | game files, no web page | [[Massacre of the Sidimote miners]] |
+| WAKFU 1.80 game text, key content.75.4735, content.75.4736, content.75.4737 | game files, no web page | [[Harebourg's campaign against the nations]] |
+| WAKFU 1.80 game text, key content.75.4737 | game files, no web page | [[Count Harebourg]] |
+| WAKFU 1.80 game text, key content.75.4745 | game files, no web page | [[Charles-Henri]] |
+| WAKFU 1.80 game text, key content.75.4748, content.75.4749 | game files, no web page | [[Charles-Henri]] |
+| WAKFU 1.80 game text, key content.75.4749 | game files, no web page | [[Charles-Henri]] |
+| WAKFU 1.80 game text, key content.75.4781, quest.sadida.05.07, quest.sadida.09.11 | game files, no web page | [[Count Harebourg]] |
+| WAKFU 1.80 game text, key content.75.4781, quest.sadida.09.11, content.63.4703 | game files, no web page | [[Harebourg's campaign against the nations]] |
+| WAKFU 1.80 game text, key content.75.4786, quest.sadida.11.02, quest.sadida.11.23, quest.sadida.11.34, quest.sadida.11.36 | game files, no web page | [[Harebourg's campaign against the nations]] |
+| WAKFU 1.80 game text, key content.75.4827, content.75.4829 | game files, no web page | [[Pandora]], [[Septangel (Watcher)]] |
+| WAKFU 1.80 game text, key content.75.4828 | game files, no web page | [[Watchers]] |
+| WAKFU 1.80 game text, key content.75.4829, content.75.4832 | game files, no web page | [[Watchers]] |
+| WAKFU 1.80 game text, key content.75.4831, content.75.5012 | game files, no web page | [[Knowledge of the gods]], [[Watchers]] |
+| WAKFU 1.80 game text, key content.75.4854, content.75.4856 | game files, no web page | [[Eliocalypse]] |
+| WAKFU 1.80 game text, key content.75.4857, content.75.4853, content.75.5134 | game files, no web page | [[Septangel (Watcher)]] |
+| WAKFU 1.80 game text, key content.75.4857, content.75.5134 | game files, no web page | [[Pandora]] |
+| WAKFU 1.80 game text, key content.75.4912, quest.osamosa.03.24 | game files, no web page | [[Osamosa]] |
+| WAKFU 1.80 game text, key content.75.4926 | game files, no web page | [[Dimensional Travellers]] |
+| WAKFU 1.80 game text, key content.75.4951, content.75.4952 | game files, no web page | [[Dimensional Travellers]] |
+| WAKFU 1.80 game text, key content.75.4963, content.75.5166 | game files, no web page | [[Grampar]] |
+| WAKFU 1.80 game text, key content.75.4964 | game files, no web page | [[Grampar]] |
+| WAKFU 1.80 game text, key content.75.4972 | game files, no web page | [[Grampar]], [[King Shhhudoku]] |
+| WAKFU 1.80 game text, key content.75.4972, content.75.4964 | game files, no web page | [[Shhhudoku Island]] |
+| WAKFU 1.80 game text, key content.75.5009 | game files, no web page | [[Knowledge of the gods]] |
+| WAKFU 1.80 game text, key content.75.5011 | game files, no web page | [[Knowledge of the gods]] |
+| WAKFU 1.80 game text, key content.75.5023 | game files, no web page | [[Knowledge of the gods]] |
+| WAKFU 1.80 game text, key content.75.5031, content.75.5041, content.75.5044 | game files, no web page | [[Last Voyager]] |
+| WAKFU 1.80 game text, key content.75.5031, quest.chuchoku.07.03 | game files, no web page | [[Theft of the gods' knowledge]] |
+| WAKFU 1.80 game text, key content.75.5032, content.75.5033, content.75.5035, content.75.5037 | game files, no web page | [[Otomai]] |
+| WAKFU 1.80 game text, key content.75.5034 | game files, no web page | [[Aguabrial]] |
+| WAKFU 1.80 game text, key content.75.5035 | game files, no web page | [[Turquoise Dofus]] |
+| WAKFU 1.80 game text, key content.75.5038, quest.chuchoku.06.0.11, quest.chuchoku.08.02 | game files, no web page | [[Aguabrial]] |
+| WAKFU 1.80 game text, key content.75.5046, content.75.5047 | game files, no web page | [[Last Voyager]] |
+| WAKFU 1.80 game text, key content.75.5048 | game files, no web page | [[Last Voyager]] |
+| WAKFU 1.80 game text, key content.75.5049, content.75.5050 | game files, no web page | [[Last Voyager]] |
+| WAKFU 1.80 game text, key content.75.5055 | game files, no web page | [[Last Voyager]] |
+| WAKFU 1.80 game text, key content.75.5117, content.75.5119 | game files, no web page | [[Juspark]] |
+| WAKFU 1.80 game text, key content.75.5120 | game files, no web page | [[Juspark]] |
+| WAKFU 1.80 game text, key content.75.5121, content.75.5122 | game files, no web page | [[Juspark]] |
+| WAKFU 1.80 game text, key content.75.5133, content.75.5134 | game files, no web page | [[Eliocalypse]] |
+| WAKFU 1.80 game text, key content.75.5135, content.75.5136 | game files, no web page | [[Eliocalypse]] |
+| WAKFU 1.80 game text, key content.75.5137, content.75.5140, content.75.5142, content.75.5144 | game files, no web page | [[Pandora]] |
+| WAKFU 1.80 game text, key content.75.5137, content.75.5142, content.75.5143, content.76.12300 | game files, no web page | [[Pandora's time loop]] |
+| WAKFU 1.80 game text, key content.75.5154 | game files, no web page | [[Pandora's time loop]] |
+| WAKFU 1.80 game text, key content.75.5155, content.75.5156 | game files, no web page | [[Pandora]] |
+| WAKFU 1.80 game text, key content.75.5161 | game files, no web page | [[Juspark]] |
+| WAKFU 1.80 game text, key content.75.5167 | game files, no web page | [[Grampar]] |
+| WAKFU 1.80 game text, key content.75.5170, content.75.5171, content.75.5172 | game files, no web page | [[Last Voyager]] |
+| WAKFU 1.80 game text, key content.75.5204 | game files, no web page | [[Arlemia Tchatch]] |
+| WAKFU 1.80 game text, key content.75.5208, content.75.5215 | game files, no web page | [[Arlemia Tchatch]] |
+| WAKFU 1.80 game text, key content.75.5209 | game files, no web page | [[Void Spiral]] |
+| WAKFU 1.80 game text, key content.75.5213, content.75.5214 | game files, no web page | [[Arlemia Tchatch]] |
+| WAKFU 1.80 game text, key content.75.5223 | game files, no web page | [[Milo Tchatch]] |
+| WAKFU 1.80 game text, key content.75.5238, content.75.5240, content.75.5243, content.75.5440 | game files, no web page | [[Juspark]] |
+| WAKFU 1.80 game text, key content.75.5246, content.75.5248, content.75.5249 | game files, no web page | [[Sthulhu]] |
+| WAKFU 1.80 game text, key content.75.5253 | game files, no web page | [[Fallen Souls' Crossing]] |
+| WAKFU 1.80 game text, key content.75.5253, content.75.5254 | game files, no web page | [[Sthulhu]] |
+| WAKFU 1.80 game text, key content.75.5257 | game files, no web page | [[Sthulhu]] |
+| WAKFU 1.80 game text, key content.75.5257, content.75.5521 | game files, no web page | [[Shustuft Crust]] |
+| WAKFU 1.80 game text, key content.75.5297, content.75.5300, content.75.5301 | game files, no web page | [[Arlemia Tchatch]] |
+| WAKFU 1.80 game text, key content.75.5303 | game files, no web page | [[Milo Tchatch]] |
+| WAKFU 1.80 game text, key content.75.5304 | game files, no web page | [[Milo Tchatch]] |
+| WAKFU 1.80 game text, key content.75.5315, content.75.5318 | game files, no web page | [[Crateros]] |
+| WAKFU 1.80 game text, key content.75.5318 | game files, no web page | [[Citadel of Horror]] |
+| WAKFU 1.80 game text, key content.75.5319, content.75.5320 | game files, no web page | [[Crateros]] |
+| WAKFU 1.80 game text, key content.75.5324 | game files, no web page | [[Kali]] |
+| WAKFU 1.80 game text, key content.75.5325, content.75.5327, content.75.5330 | game files, no web page | [[Kali]] |
+| WAKFU 1.80 game text, key content.75.5336, quest.shukrute.03.16, quest.shukrute.03.17 | game files, no web page | [[Kali]] |
+| WAKFU 1.80 game text, key content.75.5355, content.75.5368, content.63.4987 | game files, no web page | [[Goultard]] |
+| WAKFU 1.80 game text, key content.75.5368, content.75.5369, content.63.4987 | game files, no web page | [[Dementya]] |
+| WAKFU 1.80 game text, key content.75.5378, content.75.5379 | game files, no web page | [[Goultard]] |
+| WAKFU 1.80 game text, key content.75.5381, content.75.5382 | game files, no web page | [[Badd'Luk]] |
+| WAKFU 1.80 game text, key content.75.5384, content.75.5396 | game files, no web page | [[Badd'Luk]] |
+| WAKFU 1.80 game text, key content.75.5393, content.75.5396, content.75.5398 | game files, no web page | [[Kingdom of Despair]] |
+| WAKFU 1.80 game text, key content.75.5394 | game files, no web page | [[Rushu]] |
+| WAKFU 1.80 game text, key content.75.5394, content.75.5396, content.75.5397 | game files, no web page | [[Vaal'Enthia]] |
+| WAKFU 1.80 game text, key content.75.5395 | game files, no web page | [[Corruption]], [[Kingdom of Despair]], [[Vaal'Enthia]] |
+| WAKFU 1.80 game text, key content.75.5396 | game files, no web page | [[Rushu]] |
+| WAKFU 1.80 game text, key content.75.5397 | game files, no web page | [[Badd'Luk]], [[Corruption]] |
+| WAKFU 1.80 game text, key content.75.5398 | game files, no web page | [[Badd'Luk]], [[Corruption]], [[Vaal'Enthia]] |
+| WAKFU 1.80 game text, key content.75.5401 | game files, no web page | [[Shustuft Crust]] |
+| WAKFU 1.80 game text, key content.75.5402 | game files, no web page | [[Citadel of Horror]], [[Crateros]] |
+| WAKFU 1.80 game text, key content.75.5405 | game files, no web page | [[Helzbeth]], [[Mongrelamus]] |
+| WAKFU 1.80 game text, key content.75.5407 | game files, no web page | [[Vaal'Enthia]] |
+| WAKFU 1.80 game text, key content.75.5415 | game files, no web page | [[Helzbeth]], [[Val'Ture]] |
+| WAKFU 1.80 game text, key content.75.5416 | game files, no web page | [[Ch'Tyx]], [[Route of the Dead]] |
+| WAKFU 1.80 game text, key content.75.5417 | game files, no web page | [[Ch'Tyx]], [[Destroyers]] |
+| WAKFU 1.80 game text, key content.75.5418 | game files, no web page | [[Destroyers]] |
+| WAKFU 1.80 game text, key content.75.5419 | game files, no web page | [[Helzbeth]] |
+| WAKFU 1.80 game text, key content.75.5419, content.75.5426 | game files, no web page | [[Destroyers]] |
+| WAKFU 1.80 game text, key content.75.5420 | game files, no web page | [[Kabaal]] |
+| WAKFU 1.80 game text, key content.75.5426 | game files, no web page | [[Helzbeth]] |
+| WAKFU 1.80 game text, key content.75.5426, content.75.5424 | game files, no web page | [[Val'Ture]] |
+| WAKFU 1.80 game text, key content.75.5434 | game files, no web page | [[Route of the Dead]] |
+| WAKFU 1.80 game text, key content.75.5434, content.75.5436 | game files, no web page | [[Kabaal]] |
+| WAKFU 1.80 game text, key content.75.5434, content.75.5436, content.75.5437 | game files, no web page | [[Val'Ture]] |
+| WAKFU 1.80 game text, key content.75.5438 | game files, no web page | [[Kabaal]], [[Val'Ture]] |
+| WAKFU 1.80 game text, key content.75.5440, content.75.5448 | game files, no web page | [[Juspark]] |
+| WAKFU 1.80 game text, key content.75.5521 | game files, no web page | [[Fallen Souls' Crossing]] |
+| WAKFU 1.80 game text, key content.75.5523 | game files, no web page | [[Sthulhu]] |
+| WAKFU 1.80 game text, key content.75.5568, content.75.5572, content.75.5591, content.75.5634 | game files, no web page | [[Berylbell Copperbeard]] |
+| WAKFU 1.80 game text, key content.75.5568, content.75.5592, content.75.5594 | game files, no web page | [[Stubbyobs]] |
+| WAKFU 1.80 game text, key content.75.5572, content.75.5592, content.75.5634 | game files, no web page | [[Ephedra]] |
+| WAKFU 1.80 game text, key content.75.5575, content.75.5576 | game files, no web page | [[Berylbell Copperbeard]] |
+| WAKFU 1.80 game text, key content.75.5575, content.75.5577, content.75.5580 | game files, no web page | [[Berylbell Copperbeard]] |
+| WAKFU 1.80 game text, key content.75.5581 | game files, no web page | [[Cire Momore]] |
+| WAKFU 1.80 game text, key content.75.5592 | game files, no web page | [[Ephedra]] |
+| WAKFU 1.80 game text, key content.75.5599 | game files, no web page | [[Cyross]], [[Lance Dur]] |
+| WAKFU 1.80 game text, key content.75.5600 | game files, no web page | [[Albuera]], [[Cyross]] |
+| WAKFU 1.80 game text, key content.75.5602 | game files, no web page | [[Cyross]], [[Forgelances]] |
+| WAKFU 1.80 game text, key content.75.5636 | game files, no web page | [[Ephedra]], [[Ereboria]] |
+| WAKFU 1.80 game text, key content.75.5638 | game files, no web page | [[Cire Momore]] |
+| WAKFU 1.80 game text, key content.75.5640 | game files, no web page | [[Ereboria]] |
+| WAKFU 1.80 game text, key content.75.5641, content.75.5642, content.75.5643 | game files, no web page | [[Nascherite]] |
+| WAKFU 1.80 game text, key content.75.5642 | game files, no web page | [[Forgelances]], [[Nascherite]] |
+| WAKFU 1.80 game text, key content.75.5643 | game files, no web page | [[Nascherite]] |
+| WAKFU 1.80 game text, key content.75.5650 | game files, no web page | [[Spriggiss]] |
+| WAKFU 1.80 game text, key content.75.5662 | game files, no web page | [[Spriggiss]] |
+| WAKFU 1.80 game text, key content.75.5682 | game files, no web page | [[Spriggiss]] |
+| WAKFU 1.80 game text, key content.75.5683 | game files, no web page | [[Spriggiss]] |
+| WAKFU 1.80 game text, key content.75.5693, content.75.5699, content.75.5708 | game files, no web page | [[Ereboria]] |
+| WAKFU 1.80 game text, key content.75.5715, content.75.5718, content.75.5723 | game files, no web page | [[Adale]] |
+| WAKFU 1.80 game text, key content.75.5728, content.75.5716 | game files, no web page | [[Adale]] |
+| WAKFU 1.80 game text, key content.76.11636, content.75.4732, content.76.11692 | game files, no web page | [[Pandalucia]] |
+| WAKFU 1.80 game text, key content.76.1594 | game files, no web page | [[Crocoburio]] |
+| WAKFU 1.80 game text, key content.9.1404 | game files, no web page | [[Excarnates]] |
+| WAKFU 1.80 game text, key donjon.destin.02, content.67.747 | game files, no web page | [[Clans of Astrub]] |
+| WAKFU 1.80 game text, key donjon.repit.06 | game files, no web page | [[Clans of Astrub]] |
+| WAKFU 1.80 game text, key incarnam.intro.eca2 | game files, no web page | [[Master Kano]] |
+| WAKFU 1.80 game text, key quest.chuchoku.01.22, quest.chuchoku.01.24, quest.chuchoku.01.25, quest.chuchoku.01.28, quest.chuchoku.01.29 | game files, no web page | [[King Shhhudoku]] |
+| WAKFU 1.80 game text, key quest.chuchoku.06.0.06, quest.chuchoku.06.0.07 | game files, no web page | [[Aguabrial]] |
+| WAKFU 1.80 game text, key quest.chuchoku.06.0.11, quest.chuchoku.06.03, content.75.5037 | game files, no web page | [[Theft of the gods' knowledge]] |
+| WAKFU 1.80 game text, key quest.chuchoku.06.03, content.75.5037, content.76.12344 | game files, no web page | [[Turquoise Dofus]] |
+| WAKFU 1.80 game text, key quest.chuchoku.07.16, quest.chuchoku.07.182 | game files, no web page | [[Theft of the gods' knowledge]] |
+| WAKFU 1.80 game text, key quest.chuchoku.07.16, quest.chuchoku.07.182, quest.chuchoku.07.188, content.75.5152 | game files, no web page | [[Pandora's time loop]] |
+| WAKFU 1.80 game text, key quest.chuchoku.07.201, quest.chuchoku.07.21, content.75.5012 | game files, no web page | [[Knowledge of the gods]] |
+| WAKFU 1.80 game text, key quest.chuchoku.07.201, quest.chuchoku.07.21, quest.chuchoku.07.26 | game files, no web page | [[Theft of the gods' knowledge]] |
+| WAKFU 1.80 game text, key quest.excarnus.guard.noquest | game files, no web page | [[Excarnus]] |
+| WAKFU 1.80 game text, key quest.osamosa.02.25, content.75.4854, content.75.4866, content.75.4868 | game files, no web page | [[Pandora]] |
+| WAKFU 1.80 game text, key quest.osamosa.03.04 | game files, no web page | [[Osamosa]] |
+| WAKFU 1.80 game text, key quest.osamosa.03.14, quest.osamosa.03.15 | game files, no web page | [[Mishell]], [[Osamosa]] |
+| WAKFU 1.80 game text, key quest.osamosa.03.22, quest.osamosa.03.24, quest.osamosa.03.25, quest.osamosa.03.27 | game files, no web page | [[Eliocalypse]] |
+| WAKFU 1.80 game text, key quest.pandalousie.01.15 | game files, no web page | [[Pandalucia]] |
+| WAKFU 1.80 game text, key quest.pandalousie.04.14, quest.pandalousie.04.15 | game files, no web page | [[Pandalucia]] |
+| WAKFU 1.80 game text, key quest.pandalousie.04.14, quest.pandalousie.04.15, content.63.4702 | game files, no web page | [[Harebourg's campaign against the nations]] |
+| WAKFU 1.80 game text, key quest.pandalousie.05.12, content.75.4702, content.63.4699, content.76.11692 | game files, no web page | [[Pandalucia]] |
+| WAKFU 1.80 game text, key quest.shukrute.03.17 | game files, no web page | [[Crateros]] |
+| WAKFU 1.80 game text, key quest.shukrute.zone.010.19, quest.shukrute.zone.011.01, content.75.5387, content.75.5393 | game files, no web page | [[Badd'Luk]] |
+| WAKFU 1.80 game text, key quest.shukrute.zone.020.07, quest.shukrute.zone.025.01 | game files, no web page | [[Milo Tchatch]] |
+| WAKFU 1.80 game text, key quest.shukrute.zone.020.16, content.75.5294 | game files, no web page | [[Void Spiral]] |
+| WAKFU 1.80 game text, key quest.shukrute.zone.020.16, content.75.5306 | game files, no web page | [[Arlemia Tchatch]] |
+| WAKFU 1.80 game text, key rushu.fight.end.win.dialog.08, rushu.fight.end.win.dialog.09 | game files, no web page | [[Rushu]] |
+| WAKFU 1.80 game text, key shukrute.hub.dialog.04, shukrute.hub.dialog.05, content.75.5257 | game files, no web page | [[Fallen Souls' Crossing]] |
 | WAKFU 1.94 game data, item 28417 | game files, no web page | [[Turquoise Dofus]] |
 | WAKFU 1.94 game data, item 31361 | game files, no web page | [[Dardondakal]] |
 | WAKFU 1.94 game data, item 32351 | game files, no web page | [[Ebony Dofus]], [[Grougalorasalar]] |
@@ -2208,3 +2966,4 @@ Mostly texts from the game files, which have no web page of their own. `through 
 | WAKFU 1.94 item data, item 29481 | game files, no web page | [[Bilbiza]] |
 | WAKFU 1.94 item texts by Ankama, kept in the research folder | game files, no web page | [[Translation notes]] |
 | WAKFU 1.94 items 29081-29086, game data ([[WAKFU (MMORPG)]]) | through its note | [[Vaal'Enthia]] |
+| WAKFU beta 2016-10 game text, key content.63.657 | game files, no web page | [[Foggernauts]] |

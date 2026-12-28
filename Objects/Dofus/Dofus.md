@@ -43,6 +43,7 @@ Several families exist: the six [[Eliatrope Dofus]], the six Primordial Dofus of
 | 4 | Six Primordial eggs together can make their owner a god's equal | [[Dofus]] | Their power | Unknown | reported | [Krosmoz wiki FR: Dofus Primordiaux](https://krosmoz.fandom.com/fr/wiki/Dofus_Primordiaux) |
 | 5 | Abusing their power can cause endless thirst for more | [[Toross Mordal]] | He wanted ever more | Unknown | reported | [Krosmoz wiki FR: Dofus](https://krosmoz.fandom.com/fr/wiki/Dofus) |
 | 6 | Other eggs include the Vulbis, the Dolmanax and the Ice Dofus | [[Dragons (people)]] | Unknown | Unknown | reported | [WAKFU wiki.gg: Dofus](https://wakfu.wiki.gg/wiki/Dofus) |
+| 7 | Mama Ayuto reports Ereziah Melkewel's theory that each Dofus is both one and infinite and can be in several places at once | [[Ereziah Melkewel]], Mama Ayuto | Unknown | Unknown | reported | [DOFUS quest dialogue: Fire Extinction](https://dofuswiki.fandom.com/wiki/Fire_Extinction) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -69,3 +70,4 @@ None found.
 - [Krosmoz wiki FR: Dofus](https://krosmoz.fandom.com/fr/wiki/Dofus)
 - [DOFUS book 113](https://api.dofusdb.fr/documents/113) (DOFUS book, via DofusDB)
 - [WAKFU wiki.gg: Dofus](https://wakfu.wiki.gg/wiki/Dofus)
+- [DOFUS quest dialogue: Fire Extinction](https://dofuswiki.fandom.com/wiki/Fire_Extinction) (game text copied on the Dofus Wiki)

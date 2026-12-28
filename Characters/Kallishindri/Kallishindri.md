@@ -1,0 +1,70 @@
+---
+tags: [character]
+type: character
+aliases: []
+name_en: "Kallishindri"
+name_fr:
+name_es:
+name_de:
+name_pt:
+name_ja:
+name_ru:
+name_ru_from:
+era: "Age of the Dofus"
+first_seen: "[[DOFUS (MMORPG)]]"
+kind: mortal
+status: unknown
+summary: "Singer of Frigost said to have sculpted crystals with her voice"
+---
+# Kallishindri
+
+> [[Kallishindri]] sang on [[Frigost Island|Frigost]] and died in the fighting at the castle.
+
+## Profile
+
+| | |
+|---|---|
+| Kind | Mortal |
+| People or class | Unknown |
+| Family | Unknown |
+| Groups | Unknown |
+| Home | [[Frigost Island]] |
+| Born | Unknown |
+| Died | Unknown |
+| Powers | Unknown |
+| Appears in | [[DOFUS (MMORPG)]] |
+
+## Story
+
+See the facts below. They come from conversations in the game, so each one says who claims it.
+
+## Facts
+
+| # | What | Who | Why | When | Status | Source |
+|---|---|---|---|---|---|---|
+| 1 | Kallishindri, a singer of Frigost, died in the battle at the castle barracks more than five years ago and was later reincarnated | Kallishindri | Frigost fighting at Harebourg's castle | More than five years ago | reported | [DOFUS quest dialogue: A Crystal-Clear Voice](https://dofuswiki.fandom.com/wiki/A_Crystal-Clear_Voice) (game text copied on the Dofus Wiki) |
+| 2 | A ghost says Kallishindri could sculpt Resonance Crystals with her voice alone, though the ghost never saw it | Kallishindri | Unknown | Unknown | reported | [DOFUS quest dialogue: A Crystal-Clear Voice](https://dofuswiki.fandom.com/wiki/A_Crystal-Clear_Voice) (game text copied on the Dofus Wiki) |
+
+## Names and translations
+
+None found.
+
+## Changes by version
+
+None found.
+
+## Canon conflicts
+
+None found.
+
+## Community
+
+None found.
+
+## Not known
+
+- The French name in the game.
+
+## Sources
+
+- [DOFUS quest dialogue: A Crystal-Clear Voice](https://dofuswiki.fandom.com/wiki/A_Crystal-Clear_Voice) (game text copied on the Dofus Wiki) 

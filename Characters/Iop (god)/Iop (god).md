@@ -59,6 +59,7 @@ Iop is one of the gods who first took shape at [[Incarnam]] ([[Arrival of the go
 | 14 | A book calls him the bearded god | [[Iop (god)\|Iop]] | Unknown | Unknown | official | [Cra's Api](https://api.dofusdb.fr/documents/278) (DOFUS book, via DofusDB) |
 | 15 | [[Osamodas (god)\|Osamodas]] openly scolded him for abandoning their last world; Iop believes Osamodas is jealous | [[Iop (god)\|Iop]], [[Osamodas (god)\|Osamodas]] | A meteorite had destroyed that world and its souls | Before the founding of the World of Ten | official | [The Choice of the Gods](https://api.dofusdb.fr/documents/102) (DOFUS book, via DofusDB) |
 | 16 | His titles are the Great Battle Hero, Lord of the Brave and King of the Sword | [[Iop (god)\|Iop]] | Unknown | Unknown | official | [IOP](https://api.dofusdb.fr/documents/227) (DOFUS book, via DofusDB) |
+| 17 | In the war among the gods Iop stayed neutral, then hired out services to gods who asked, and was seen as an opportunist | [[Iop (god)\|Iop]] | To show his superiority once more | The war of the gods | official | [DOFUS book: The Seriane-Kerm Clan](https://api.dofusdb.fr/documents/112) (DOFUS book, via DofusDB) |
 
 ## Names and translations
 
@@ -92,3 +93,4 @@ None found.
 - [Xelor's Divine Clock](https://api.dofusdb.fr/documents/105) (DOFUS book, via DofusDB)
 - [Cra's Api](https://api.dofusdb.fr/documents/278)
 - [IOP](https://api.dofusdb.fr/documents/227)
+- [DOFUS book: The Seriane-Kerm Clan](https://api.dofusdb.fr/documents/112) (DOFUS book, via DofusDB)

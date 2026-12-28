@@ -43,6 +43,7 @@ Made by the black dragon to keep him company. [[Julith Jurgen]] used it against 
 | 4 | Created by the black dragon for company | [[Grougalorasalar]] | Loneliness | Unknown | official | WAKFU 1.94 game data, item 32351 |
 | 5 | The soul of the dragon hid in [[Joris Jurgen]] when the egg cracked | [[Joris Jurgen]] | Fight with the [[Ivory Dofus]] | Unknown | reported | [Krosmoz wiki FR: Grougalorasalar](https://krosmoz.fandom.com/fr/wiki/Grougalorasalar) |
 | 6 | [[Zabelle]] held it as queen of [[Amakna]] | [[Zabelle]] | She and her brother Kannell reclaimed their birthright | Unknown | official | [DOFUS book 776](https://api.dofusdb.fr/documents/776) (DOFUS book, via DofusDB) |
+| 7 | Meriana says the Ebony Dofus's cracked shell was once displayed in Bonta as a trophy before Grougalorasalar recovered it | [[Grougalorasalar]], [[Bonta]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Sword from the Stone](https://dofuswiki.fandom.com/wiki/Sword_from_the_Stone) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -70,3 +71,4 @@ None found.
 - [DOFUS book 417](https://api.dofusdb.fr/documents/417) (DOFUS book, via DofusDB)
 - [Krosmoz wiki FR: Dofus Primordiaux](https://krosmoz.fandom.com/fr/wiki/Dofus_Primordiaux)
 - [Krosmoz wiki FR: Grougalorasalar](https://krosmoz.fandom.com/fr/wiki/Grougalorasalar)
+- [DOFUS quest dialogue: Sword from the Stone](https://dofuswiki.fandom.com/wiki/Sword_from_the_Stone) (game text copied on the Dofus Wiki)

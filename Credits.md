@@ -14,15 +14,15 @@ Volunteers wrote these wikis over many years. Many facts and dates in this vault
 
 | Wiki | Made by | License | Pages used | Notes that use it |
 |---|---|---|---|---|
-| [Krosmoz wiki (French)](https://krosmoz.fandom.com/fr/wiki/Wiki_Krosmoz) | Fandom community; admins: 22Matt22, Fizelemag Jr, Hakkajiten, John Derat, Surali M, ~Zexion~ and others | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | 246 | 503 |
+| [Krosmoz wiki (French)](https://krosmoz.fandom.com/fr/wiki/Wiki_Krosmoz) | Fandom community; admins: 22Matt22, Fizelemag Jr, Hakkajiten, John Derat, Surali M, ~Zexion~ and others | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | 246 | 504 |
 | [Wakfu wiki (Fandom English)](https://wakfu.fandom.com/wiki/Wakfu_Wiki) | Fandom community; admins: 88PH03N1X88, Dominic1743, Shadow and Light am I right? | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | 77 | 263 |
 | [Wikipedia (French)](https://fr.wikipedia.org/) | Wikipedia volunteers | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | 57 | 187 |
 | [Krosmoz wiki (English)](https://krosmoz.fandom.com/wiki/Krosmoz_Wiki) | Fandom community; admins: SethFu | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | 1 | 168 |
-| [Wakfu wiki (wiki.gg)](https://wakfu.wiki.gg/) | wiki.gg community; admins: Asolire, Deleca7755, ImpSassy, Turtle4Man, XanderSilver | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | 73 | 147 |
+| [Wakfu wiki (wiki.gg)](https://wakfu.wiki.gg/) | wiki.gg community; admins: Asolire, Deleca7755, ImpSassy, Turtle4Man, XanderSilver | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | 73 | 148 |
+| [Dofus wiki (English)](https://dofuswiki.fandom.com/wiki/Dofus_Wiki) | Fandom community; admins: a large admin team (6ofOne, Cizagna, Jouki, Lirielle, Peet and others) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | 65 | 119 |
 | [Wikipedia (English)](https://en.wikipedia.org/) | Wikipedia volunteers | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | 8 | 109 |
 | [TV Tropes](https://tvtropes.org/) | TV Tropes volunteers | [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/) | 2 | 6 |
 | [Wikipedia (Russian)](https://ru.wikipedia.org/) | Wikipedia volunteers | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | 1 | 2 |
-| [Dofus wiki (English)](https://dofuswiki.fandom.com/wiki/Dofus_Wiki) | Fandom community; admins: a large admin team (6ofOne, Cizagna, Jouki, Lirielle, Peet and others) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | 1 | 1 |
 
 ### A note about the French Krosmoz wiki
 

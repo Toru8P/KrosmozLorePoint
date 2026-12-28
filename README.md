@@ -18,7 +18,7 @@ You can read it like a wiki, open it as an [Obsidian](https://obsidian.md) vault
 
 ## What's inside
 
-More than 1,300 notes and 3,900 facts, as of December 2026. Good places to start:
+More than 1,400 notes and 4,600 facts, as of December 2026. Good places to start:
 
 | I want to... | Open |
 |---|---|

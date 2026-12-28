@@ -47,6 +47,7 @@ The player meets her on the Wild Beach, brings her eggs and learns her group cam
 | 4 | She is a little [[Osamodas\|Osamodas]] girl who crossed the passage on [[Mount Zinit]] with her group with surprising ease | [[Mishell]] | Unknown | MMO present | official | WAKFU 1.63 game text, key content.63.3224 |
 | 5 | She is the only one with inside knowledge of Zinit and beats the best mercenaries who come near | [[Mishell]] | She lets nobody get close | MMO present | official | WAKFU 1.63 game text, key content.63.3283 |
 | 6 | Her companion is a Gobgob | [[Mishell]] | Unknown | MMO present | official | WAKFU 1.63 game text, key content.63.3283, content.16.22025 |
+| 7 | Osamodas takes her shape to talk with the adventurer in Osamosa | [[Osamodas (god)]], The adventurer | He found this form more fitting for a talk | About 977 | official | WAKFU 1.80 game text, key quest.osamosa.03.14, quest.osamosa.03.15 |
 
 ## Names and translations
 
@@ -74,3 +75,4 @@ None found.
 - WAKFU 1.63 game text, key content.63.3224
 - WAKFU 1.63 game text, key content.63.3283
 - WAKFU 1.63 game text, key content.63.3283, content.16.22025
+- WAKFU 1.80 game text, key quest.osamosa.03.14, quest.osamosa.03.15 ([WAKFU](https://www.wakfu.com/))

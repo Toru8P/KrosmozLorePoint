@@ -55,6 +55,7 @@ summary: "Protector of Javian, the month number 1 of the calendar of the Twelve"
 | 12 | A costume shows the beautiful and wise [[Jiva]], formidable Protector of Javian | [[Jiva]] | Unknown | Unknown | official | WAKFU 1.63 game text, key content.16.14463 |
 | 13 | Protector of Javian, who has to beat [[Djaul]] again every year | [[Jiva]], [[Djaul]] | To end the cold of Descendre | Every year | official | [Krosmoz Almanax (Ankama): 1 Javian](https://www.krosmoz.com/en/almanax/2026-01-01) |
 | 14 | [[Djaul]] passes himself off as [[Xelor (god)]] to capture [[Jiva]] | [[Djaul]], [[Jiva]] | Unknown | 132 | official | [krosmoz.com: Jiva](http://web.archive.org/web/20161225183615/http://www.krosmoz.com/fr/4-dofus/7-apogee-brakmar/7-apogee-brakmar/123-jiva) |
+| 15 | A tale says Djaul once flung Jiva into the southern seas; a Seadragon saved her and Jiva made its constellation from seawater drops | [[Jiva]], [[Djaul]] | To thank the Seadragon | Unknown | official | [DOFUS book: Seadragon](https://api.dofusdb.fr/documents/331) (DOFUS book, via DofusDB) |
 
 ## Names and translations
 
@@ -89,3 +90,4 @@ None found.
 - [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline)
 - WAKFU 1.63 game text, key content.16.14463
 - [krosmoz.com: Jiva](http://web.archive.org/web/20161225183615/http://www.krosmoz.com/fr/4-dofus/7-apogee-brakmar/7-apogee-brakmar/123-jiva): read in the saved copy
+- [DOFUS book: Seadragon](https://api.dofusdb.fr/documents/331) (DOFUS book, via DofusDB)

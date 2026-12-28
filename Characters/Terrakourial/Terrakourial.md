@@ -11,7 +11,7 @@ name_ja:
 name_ru: "Терракуриаль"
 name_ru_from: "game"
 kind: dragon
-status: alive
+status: dead
 era: Primitive Age
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Elemental dragon of earth, one of the ten Primordial Dragons"
@@ -30,7 +30,7 @@ summary: "Elemental dragon of earth, one of the ten Primordial Dragons"
 | Groups | Unknown |
 | Home | Unknown |
 | Born | Unknown |
-| Died | Unknown |
+| Died | Killed by a servant of [[Osamodas (god)\|Osamodas]], as the god admits in DOFUS |
 | Powers | Power of earth |
 | Appears in | DOFUS in-game books, [[Wakfu (TV series)\|Wakfu OVAs]] |
 
@@ -47,6 +47,13 @@ Terrakourial guards earth (one book says forests). He laid the [[Ochre Dofus]], 
 | 3 | Created the [[Ochre Dofus]], bigger than a mountain | [[Terrakourial]] | Unknown | Unknown | official | WAKFU 1.63 game text, key content.67.924 |
 | 4 | Described as dragon of the forests | Unknown | Unknown | Unknown | official | [DOFUS book 417](https://api.dofusdb.fr/documents/417) (DOFUS book, via DofusDB) |
 | 5 | Is the father of Tylezia, who laid the [[Vulbis Dofus]] | [[Terrakourial]] | Unknown | Unknown | reported | [Krosmoz wiki FR: Dragons](https://krosmoz.fandom.com/fr/wiki/Dragons) |
+| 6 | The Horned Queen, a demon, was forced to stay prisoner in a block of amber and has some connection to Terrakourial | Horned Queen, [[Terrakourial]] | Unknown | Unknown | official | [DOFUS quest: Sleeping Beasty](https://api.dofusdb.fr/quest-steps/3105) (DOFUS quest, via DofusDB) |
+| 7 | Otomai fears that the evil imprisoned by Terrakourial might escape from the Evil Forest | [[Otomai]], [[Terrakourial]] | Unknown | Unknown | official | [DOFUS quest: After Him, the Flood](https://api.dofusdb.fr/quest-steps/3099) (DOFUS quest, via DofusDB) |
+| 8 | An elusive creature feeds the ghostly fire that consumes Terrakourial's seal | [[Terrakourial]] | Unknown | Unknown | official | [DOFUS quest: Feisty Spirits](https://api.dofusdb.fr/quest-steps/3103) (DOFUS quest, via DofusDB) |
+| 9 | In a dream, the dead dragon Terrakourial says he never meant to hurt Tylezia and that he was blinded by rage | [[Terrakourial]], [[Tylezia]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Reasons of Wrath](https://dofuswiki.fandom.com/wiki/Reasons_of_Wrath) (game text copied on the Dofus Wiki) |
+| 10 | Otomai says legend has it that the Giant Kralove killed Terrakourial, and everyone believes a huge skull in the peat bog is the dragon's; Otomai says Terrakourial's soul took refuge in the Ochre Dofus | Otomai, [[Terrakourial]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Forest Dragon](https://dofuswiki.fandom.com/wiki/Forest_Dragon) (game text copied on the Dofus Wiki) |
+| 11 | Tungussi says part of Terrakourial's soul is in the Ochre Dofus and part at the Gates of Onekros by Externam, and that the dragon is whole only in the dragon's own dreams | Tungussi, [[Terrakourial]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Forest Dragon](https://dofuswiki.fandom.com/wiki/Forest_Dragon) (game text copied on the Dofus Wiki) |
+| 12 | Terrakourial says the forests diminished in his absence and has Verdant Roots planted, says the Primordial Forest will be reborn there if fate so decides, and that one day he will fly again | [[Terrakourial]] | The forests diminished | May take years | reported | [DOFUS quest dialogue: Forest Dragon](https://dofuswiki.fandom.com/wiki/Forest_Dragon) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -73,3 +80,8 @@ None found.
 - [DOFUS book 103](https://api.dofusdb.fr/documents/103) (DOFUS book, via DofusDB)
 - [DOFUS book 417](https://api.dofusdb.fr/documents/417) (DOFUS book, via DofusDB)
 - [Krosmoz wiki FR: Terrakourial](https://krosmoz.fandom.com/fr/wiki/Terrakourial)
+- [DOFUS quest: Sleeping Beasty](https://api.dofusdb.fr/quest-steps/3105) (DOFUS quest, via DofusDB)
+- [DOFUS quest: After Him, the Flood](https://api.dofusdb.fr/quest-steps/3099) (DOFUS quest, via DofusDB)
+- [DOFUS quest: Feisty Spirits](https://api.dofusdb.fr/quest-steps/3103) (DOFUS quest, via DofusDB)
+- [DOFUS quest dialogue: Reasons of Wrath](https://dofuswiki.fandom.com/wiki/Reasons_of_Wrath) (game text copied on the Dofus Wiki)
+- [DOFUS quest dialogue: Forest Dragon](https://dofuswiki.fandom.com/wiki/Forest_Dragon) (game text copied on the Dofus Wiki)

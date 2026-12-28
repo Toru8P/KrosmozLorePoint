@@ -53,6 +53,8 @@ summary: "Feca shepherd possessed by a black dragon, champion of Brakmar"
 | 9 | He is called the executioner of Dardondakal | [[Hyrkul]], [[Dardondakal]] | Unknown | Unknown | official | [Hyrkul's Demise](https://api.dofusdb.fr/documents/503) (DOFUS book, via DofusDB) |
 | 10 | He clings to life as a lich with a few followers | [[Hyrkul]] | He escaped the guards of Externam | After his death | official | [Hyrkul's Demise](https://api.dofusdb.fr/documents/503) (DOFUS book, via DofusDB) |
 | 11 | A wiki gives his death year as 647 | [[Hyrkul]] | Unknown | 647 | reported | [Krosmoz wiki FR: Hyrkul](https://krosmoz.fandom.com/fr/wiki/Hyrkul) |
+| 12 | Hyrkul boasts of killing Menalt and Dardondakal and of surviving death itself | [[Hyrkul]], [[Menalt]], [[Dardondakal]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Norrdeal](https://dofuswiki.fandom.com/wiki/Norrdeal) (game text copied on the Dofus Wiki) |
+| 13 | The adventurer calls Hyrkul a lich possessed by a Black Dragon; Menalt says the necromancer Agony would know how to kill Hyrkul | [[Hyrkul]], [[Agony the Necromancer]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Norrdeal](https://dofuswiki.fandom.com/wiki/Norrdeal) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -82,3 +84,4 @@ None found.
 - [How to Travel Without Ever Losing Your Way](https://api.dofusdb.fr/documents/128): facts above
 - [Hyrkul's Demise](https://api.dofusdb.fr/documents/503): facts above
 - [Krosmoz wiki FR: Hyrkul](https://krosmoz.fandom.com/fr/wiki/Hyrkul): facts above
+- [DOFUS quest dialogue: Norrdeal](https://dofuswiki.fandom.com/wiki/Norrdeal) (game text copied on the Dofus Wiki)

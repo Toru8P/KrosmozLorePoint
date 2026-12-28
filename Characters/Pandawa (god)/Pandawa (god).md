@@ -51,6 +51,7 @@ Pandawa was not one of the first ten [[Gods]]; she was a lesser goddess who ente
 | 6 | She persuaded the Eleven with drink and became the twelfth | [[Pandawa (god)\|Pandawa]] | She wanted the rank of a major goddess | After [[Sacrier's ascension]] | official | [krosmoz.com: L'avènement de deux nouvelles déesses](http://web.archive.org/web/2016/http://www.krosmoz.com/fr/4-dofus/5-monde-dix-monde-douze/21-avenement-deux-nouvelles-deesses) |
 | 7 | She drank dry a tavern on Incarnam and left her tankard | [[Pandawa (god)\|Pandawa]] | Thirst | Unknown | official | [Pandawa's Tankard](https://api.dofusdb.fr/documents/285) (DOFUS book, via DofusDB) |
 | 8 | A DOFUS memoir says another character resents her becoming a great goddess | Wish, Meridia of the Colour Green | Wish says Pandawa stole their limelight and became a great goddess instead of Wish | Unknown | official | [DOFUS book 675](https://api.dofusdb.fr/documents/675) (via DofusDB) |
+| 9 | Pandiwan Kenobi says Pandawa wanted the Hand ritual held in Amakna because the Pandala spirits are a threat and the Twelve might step in | Pandiwan Kenobi, [[Pandawa (god)\|Pandawa]] | Pandawa does not want to be accused of covering up events on Pandala | Unknown | reported | [DOFUS quest dialogue: In this Garden that Unites Us](https://dofuswiki.fandom.com/wiki/In_this_Garden_that_Unites_Us) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -81,3 +82,4 @@ None found.
 - [Pandawa's Pint](https://api.dofusdb.fr/documents/223) (DOFUS book, via DofusDB)
 - [Pandawa's Tankard](https://api.dofusdb.fr/documents/285) (DOFUS book, via DofusDB)
 - [krosmoz.com: L'avènement de deux nouvelles déesses](http://web.archive.org/web/2016/http://www.krosmoz.com/fr/4-dofus/5-monde-dix-monde-douze/21-avenement-deux-nouvelles-deesses)
+- [DOFUS quest dialogue: In this Garden that Unites Us](https://dofuswiki.fandom.com/wiki/In_this_Garden_that_Unites_Us) (game text copied on the Dofus Wiki)

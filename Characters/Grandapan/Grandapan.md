@@ -45,6 +45,7 @@ summary: "Leader of Pandala's council, through whom Pandawa speaks"
 | 1 | The goddess speaks through the Grandapan in the Forbidden Inn | [[Grandapan]], [[Pandawa (god)\|Pandawa (goddess)]] | Unknown | Unknown | official | [DOFUS book: Pandawa's Pint](https://api.dofusdb.fr/documents/223) (DOFUS book, via DofusDB) |
 | 2 | The council directed by the Grandapan opened the island to the world | [[Grandapan]] | Unknown | Unknown | official | [DOFUS book: How to Travel Without Ever Losing Your Way](https://api.dofusdb.fr/documents/128) (DOFUS book, via DofusDB) |
 | 3 | This ended the harmony of the five villages; [[Pandala\|Aerdala]] and Feudala rose against it | [[Pandawas]] | Opposition to the decision | Unknown | official | [DOFUS book: How to Travel Without Ever Losing Your Way](https://api.dofusdb.fr/documents/128) (DOFUS book, via DofusDB) |
+| 4 | The Grandapan has retired to the Forbidden Inn and appears to the Pandassembly, which the Grandapan chairs, in disembodied form | [[Grandapan]], [[Pandala]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Under the Northern Lights](https://dofuswiki.fandom.com/wiki/Under_the_Northern_Lights) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -70,3 +71,4 @@ None found.
 
 - [DOFUS book: Pandawa's Pint](https://api.dofusdb.fr/documents/223) (DOFUS book, via DofusDB)
 - [DOFUS book: How to Travel Without Ever Losing Your Way](https://api.dofusdb.fr/documents/128) (DOFUS book, via DofusDB)
+- [DOFUS quest dialogue: Under the Northern Lights](https://dofuswiki.fandom.com/wiki/Under_the_Northern_Lights) (game text copied on the Dofus Wiki)

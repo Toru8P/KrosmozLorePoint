@@ -50,6 +50,7 @@ summary: "Protector of Maysial, the month number 5 of the calendar of the Twelve
 | 6 | Healy Thursday honours them and invites healers to give their help | [[Rosal]], [[Eniripsas]] | To honour Rosal, protector of Maysial | In Maysial, after the Maysial Munch | official | [DOFUS book: Folkloric Chronicles](https://api.dofusdb.fr/documents/362) (DOFUS book, via DofusDB) |
 | 7 | Saved the crops from [[Silouate]] | [[Rosal]] | Silouate would have ravaged them | Unknown | official | [DOFUS book: Big days for little gods, Maysial](https://api.dofusdb.fr/documents/676) (DOFUS book, via DofusDB) |
 | 8 | A costume shows [[Rosal]], Master of Flowers and Protector of Maysial | [[Rosal]] | Unknown | Unknown | official | WAKFU 1.63 game text, key content.16.14280 |
+| 9 | Rosal says the draconic panacea has sixty-four ingredients, including a golden Api pip, celestial nectar and the blood of four elemental dragons | [[Rosal]] | Unknown | Unknown | reported | [DOFUS quest dialogue: A Draconian Remedy](https://dofuswiki.fandom.com/wiki/A_Draconian_Remedy) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -78,3 +79,4 @@ None found.
 - [DOFUS book: Folkloric Chronicles](https://api.dofusdb.fr/documents/362) (DOFUS book, via DofusDB)
 - [DOFUS book: Big days for little gods, Maysial](https://api.dofusdb.fr/documents/676) (DOFUS book, via DofusDB)
 - WAKFU 1.63 game text, key content.16.14280
+- [DOFUS quest dialogue: A Draconian Remedy](https://dofuswiki.fandom.com/wiki/A_Draconian_Remedy) (game text copied on the Dofus Wiki)

@@ -44,6 +44,7 @@ The lance fell on its peak and broke Valonia into an archipelago with Albuera, E
 | 3 | Has a dam that has been sabotaged | [[Albuera]] | Unknown | Unknown | official | [DOFUS quest step: The P.P.O.S. Plot](https://api.dofusdb.fr/quest-steps/3125) (DOFUS quest, via DofusDB) |
 | 4 | Becomes a kingdom in Waven, its king [[Lance Dur]] | [[Lance Dur]] | Unknown | Era of Waven | reported | [Krosmoz wiki FR: Lance Dur](https://krosmoz.fandom.com/fr/wiki/Lance_Dur) |
 | 5 | A gigantic lance struck [[Valonia]] over a thousand years ago and split it into islands | [[Original Lance]] | Unknown | Over 1,000 years before the devblog's present | official | [DOFUS devblog: Valonia & Forgelances](https://www.dofus.com/en/mmorpg/news/devblog/tickets/1539740-valonia-forgelances) |
+| 6 | Cannot be reached, and a Count governs it | [[Forgelances]] | [[Ogrest's Chaos]] | MMO present | official | WAKFU 1.80 game text, key content.75.5600 |
 
 ## Names and translations
 
@@ -69,3 +70,4 @@ None found.
 
 - [DOFUS book: Seven Lances](https://api.dofusdb.fr/documents/663) (DOFUS book, via DofusDB)
 - [DOFUS book: The Forgelance Heritage](https://api.dofusdb.fr/documents/664) (DOFUS book, via DofusDB)
+- WAKFU 1.80 game text, key content.75.5600 ([WAKFU](https://www.wakfu.com/))

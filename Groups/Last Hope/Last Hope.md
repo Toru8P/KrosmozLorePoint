@@ -44,6 +44,7 @@ It holds representatives of nations and armies and one dragon. It loses its firs
 | 3 | Loses the Duke, Krysaor and likely Kratz in its first big battle | [[War]] | The Horsemen were underestimated | Eliocalypse era | official | [DOFUS book: Sanctuary Register](https://api.dofusdb.fr/documents/621) (DOFUS book, via DofusDB) |
 | 4 | Votes four to one to enter the Horsemen territories | [[Last Hope]] | Few choices left | Eliocalypse era | official | [DOFUS book: Sanctuary Register](https://api.dofusdb.fr/documents/621) (DOFUS book, via DofusDB) |
 | 5 | Prepares a final time journey to the pact of the Horsemen | [[Pandora]] | To destroy their bond | Eliocalypse era | official | [DOFUS book: Pandora's Notes](https://api.dofusdb.fr/documents/625) (DOFUS book, via DofusDB) |
+| 6 | Jullier says the Council discovered that the source of the four Plagues' power lies in the depths of the earth, at the centre of the world | [[Last Hope]], [[Jullier]] | Unknown | Unknown | reported | [DOFUS quest dialogue: The Root of All Evil](https://dofuswiki.fandom.com/wiki/The_Root_of_All_Evil) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -69,3 +70,4 @@ None found.
 
 - [DOFUS book: Sanctuary Register](https://api.dofusdb.fr/documents/621) (DOFUS book, via DofusDB)
 - [DOFUS book: The Council's Notes](https://api.dofusdb.fr/documents/622) (DOFUS book, via DofusDB)
+- [DOFUS quest dialogue: The Root of All Evil](https://dofuswiki.fandom.com/wiki/The_Root_of_All_Evil) (game text copied on the Dofus Wiki)

@@ -47,6 +47,7 @@ When the fetters of [[Esra'Ruoy'Dnim|Uk'Not'Allag]] had to be moved away, [[Fall
 | 3 | Pandora's sanctuary register names [[Allisterine]] as his descendant | [[Fallanster]], [[Allisterine]] | Unknown | Unknown | official | [DOFUS book: Sanctuary Register](https://api.dofusdb.fr/documents/621) (DOFUS book, via DofusDB) |
 | 4 | A quest names a Fallanster who is arena master in [[Astrub]] and holds the Iridescent Spiritite | [[Fallanster]] | Unknown | Unknown | official | [DOFUS quest: The Colours of Astrub](https://api.dofusdb.fr/quest-steps/3148) (via DofusDB) |
 | 5 | Fallanster asks for an investigation into the smugglers behind a black market in kidnapped Modsters | [[Fallanster]] | Modsters were being kidnapped | Unknown | official | [DOFUS quest: In the Kingdom of Intrigue](https://api.dofusdb.fr/quest-steps/3149) (via DofusDB) |
+| 6 | Fallanster sat on the Astrub Council and argued that the mercenaries did not care which faith warmed a warrior | [[Fallanster]], [[Astrub]] | To calm the council; Fallanster said other points of view are a strength | Unknown | official | [DOFUS book: News from the Mainland (excerpt)](https://api.dofusdb.fr/documents/666) (DOFUS book, via DofusDB) |
 
 ## Names and translations
 
@@ -75,3 +76,4 @@ None found.
 - [DOFUS book: Sanctuary Register](https://api.dofusdb.fr/documents/621) (DOFUS book, via DofusDB)
 - [DOFUS quest: The Colours of Astrub](https://api.dofusdb.fr/quest-steps/3148) (via DofusDB)
 - [DOFUS quest: In the Kingdom of Intrigue](https://api.dofusdb.fr/quest-steps/3149) (via DofusDB)
+- [DOFUS book: News from the Mainland (excerpt)](https://api.dofusdb.fr/documents/666) (DOFUS book, via DofusDB)

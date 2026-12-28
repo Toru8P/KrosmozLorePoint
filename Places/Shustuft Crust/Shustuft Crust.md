@@ -45,6 +45,8 @@ Floating rocks and lava. In the MMO, sealed vaults can release waves of its mons
 | 4 | Eliocalypse quest goes there for the extinguished stars | Ankama | Update 1.74 | Real world 2021-12-07 | reported | [wiki.gg: Update 1.74](https://wakfu.wiki.gg/wiki/Update_1.74) |
 | 5 | Its Supreme Court found a guard at fault for a theft from the demon Fat'A'Loss, in a case that seems to date from the year 124 | Muss'taat, presiding judge | The guard played cards and drank on duty | 124 (the reader of the book is not sure) | official | [WAKFU book 403, Shushu case law, page 1153-1154](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]]) |
 | 6 | People who attack others under a Demonic Pact and lose are sent to a prison there | Unknown | Game rule | WAKFU game | official | [WAKFU book 393, Demonic Pacts, page 1114](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]]) |
+| 7 | Some lands there are independent or still ruled by servants of Rushu's dead siblings | [[Badd'Luk]], [[Rushu]] | Unknown | MMO present | official | WAKFU 1.80 game text, key content.75.5401 |
+| 8 | Five forgotten islands hold the parts of the key to the palace of Rushu | [[Sthulhu]], [[Rushu]] | Unknown | MMO present | official | WAKFU 1.80 game text, key content.75.5257, content.75.5521 |
 
 ## Names and translations
 
@@ -68,8 +70,9 @@ None found.
 
 ## Sources
 
-
 - [WAKFU wiki: Shustuft Crust](https://wakfu.fandom.com/wiki/Shustuft_Crust)
 - [Krosmoz wiki FR: Shukrute](https://krosmoz.fandom.com/fr/wiki/Shukrute)
 - [WAKFU book 403, Shushu case law, page 1153-1154](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]])
 - [WAKFU book 393, Demonic Pacts, page 1114](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]])
+- WAKFU 1.80 game text, key content.75.5401 ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, key content.75.5257, content.75.5521 ([WAKFU](https://www.wakfu.com/))

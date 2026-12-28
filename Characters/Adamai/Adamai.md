@@ -57,7 +57,7 @@ None found.
 
 ## Changes by version
 
-None found.
+- [[WAKFU drops Adamai as guide of new players]]
 
 ## Canon conflicts
 

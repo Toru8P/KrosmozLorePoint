@@ -36,3 +36,7 @@ The 2.56 press summary says none is on Pandala and the dragons own a black and a
 ## What the owner could check
 
 The 2.56 official devblog.
+
+## Added from the game's conversations
+
+[[Imagirorukam]] makes an egg in the secret garden of Pandala and speaks of the guardian of the Black-Spotted Dofus. This supports version A, and it happens on Pandala, against version B. Source: [DOFUS quest dialogue: In this Garden that Unites Us](https://dofuswiki.fandom.com/wiki/In_this_Garden_that_Unites_Us) (game text copied on the Dofus Wiki)

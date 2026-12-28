@@ -46,6 +46,10 @@ His birth threw the Primordial Dofus out of rhythm. Grown strong he terrorised [
 | 2 | His birth broke the harmony of the Dofus | [[Bolgrot]] | The true [[Turquoise Dofus]] lost its pulse | Ten years after the guardians were chosen | official | [DOFUS book 106](https://api.dofusdb.fr/documents/106) (DOFUS book, via DofusDB) |
 | 3 | Befriended by Rykke Errel | Rykke Errel | Unknown | 130 | reported | [WAKFU wiki.gg: Timeline](https://wakfu.wiki.gg/wiki/Timeline) |
 | 4 | Killed with Rykke Errel; six [[Dofus]] found in his body | [[Bolgrot]], Rykke Errel | Jealousy over Helsephine | 130 | reported | [Krosmoz wiki FR: Bolgrot](https://krosmoz.fandom.com/fr/wiki/Bolgrot) |
+| 5 | Bolgrot's spirit lingers in the Abyssal Dimension, reached from a peak off the coast of Sufokia, and hates the parent who sired Bolgrot | [[Bolgrot]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Fire Extinction](https://dofuswiki.fandom.com/wiki/Fire_Extinction) (game text copied on the Dofus Wiki) |
+| 6 | Ereziah says Bolgrot could never make a Dofus of his own, so he tried to take his sire's | [[Bolgrot]], [[Aguabrial]], [[Ereziah Melkewel]] | He could not create one | Unknown | reported | [DOFUS quest dialogue: Doomin and Dragons](https://dofuswiki.fandom.com/wiki/Doomin_and_Dragons) (game text copied on the Dofus Wiki) |
+| 7 | Ereziah says Aguabrial does not consider Bolgrot his son | [[Aguabrial]], [[Bolgrot]], [[Ereziah Melkewel]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Doomin and Dragons](https://dofuswiki.fandom.com/wiki/Doomin_and_Dragons) (game text copied on the Dofus Wiki) |
+| 8 | Meriana says Bolgrot is long dead, but his immortal soul keeps seeking rebirth and was locked away in another dimension | [[Bolgrot]], [[Meriana]] | So that he could never harm anyone again | Unknown | reported | [DOFUS quest dialogue: Doomin and Dragons](https://dofuswiki.fandom.com/wiki/Doomin_and_Dragons) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -72,3 +76,5 @@ None found.
 - [DOFUS book 106](https://api.dofusdb.fr/documents/106) (DOFUS book, via DofusDB)
 - [Krosmoz wiki FR: Bolgrot](https://krosmoz.fandom.com/fr/wiki/Bolgrot)
 - [WAKFU wiki.gg: Timeline](https://wakfu.wiki.gg/wiki/Timeline)
+- [DOFUS quest dialogue: Fire Extinction](https://dofuswiki.fandom.com/wiki/Fire_Extinction) (game text copied on the Dofus Wiki)
+- [DOFUS quest dialogue: Doomin and Dragons](https://dofuswiki.fandom.com/wiki/Doomin_and_Dragons) (game text copied on the Dofus Wiki)

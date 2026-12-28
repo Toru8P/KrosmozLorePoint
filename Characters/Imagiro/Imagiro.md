@@ -46,6 +46,7 @@ Both twins are weak after the split. The hero must gather the dragons' breaths a
 | 2 | Lives in the Ether and is allied with its twin | [[Imagiro]] | Unknown | Unknown | reported | [Krosmoz wiki FR: Imagiro](https://krosmoz.fandom.com/fr/wiki/Imagiro) |
 | 3 | Is the White Dragon of Pandala; its Dofus, the [[Dorigami]], has disappeared | [[Imagiro]], [[Dorigami]] | Unknown | Unknown | official | [DOFUS quest step: Cursed Disappearance](https://api.dofusdb.fr/quest-steps/2835) (DOFUS quest, via DofusDB) |
 | 4 | Has lost part of itself and its history, like its twin | [[Imagiro]], [[Orukam]] | Unknown | Unknown | official | [DOFUS quest step: Two Breaths, One Inhalation](https://api.dofusdb.fr/quest-steps/2859) (DOFUS quest, via DofusDB) |
+| 5 | Imagiro must return to Orukam in the Ether so that the two reunite and the Black-Spotted Dofus returns | [[Imagiro]], [[Orukam]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Requiem for a Yokai](https://dofuswiki.fandom.com/wiki/Requiem_for_a_Yokai) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -71,3 +72,4 @@ None found.
 
 - [Krosmoz wiki FR: Imagiro](https://krosmoz.fandom.com/fr/wiki/Imagiro)
 - [DOFUS quest step: Two Breaths, One Inhalation](https://api.dofusdb.fr/quest-steps/2859) (DOFUS quest, via DofusDB)
+- [DOFUS quest dialogue: Requiem for a Yokai](https://dofuswiki.fandom.com/wiki/Requiem_for_a_Yokai) (game text copied on the Dofus Wiki)

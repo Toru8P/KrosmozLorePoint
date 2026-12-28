@@ -46,6 +46,7 @@ The French wiki gives -600 as the creation of the class. The books only say the 
 | 1 | Eleven envoys start climbing; three turn back | [[Forgelances]] | One threw himself off, three thought it a trick | Unknown | official | [DOFUS book: Seven Lances for One Destiny](https://api.dofusdb.fr/documents/663) (DOFUS book, via DofusDB) |
 | 2 | Seven reach the Lance and are no longer Eniripsa, Amaknian, Pandawa, Enutrof, Sadida, Sacrier and Stubbyob | [[Forgelances]] | They understood what unites them | Unknown | official | [DOFUS book: Seven Lances for One Destiny](https://api.dofusdb.fr/documents/663) (DOFUS book, via DofusDB) |
 | 3 | Seven lances, Noa, Sigel, Jormun, Elding, Ydra, Muspel and Mani, are forged | The Smith's daughter and her six companions | Unknown | Unknown | official | [DOFUS book: Seven Lances for One Destiny](https://api.dofusdb.fr/documents/663) (DOFUS book, via DofusDB) |
+| 4 | Namuna and Ilyzaelle were the last two Forgelances of the Oath to rally around the round table | Namuna, [[Ilyzaelle]] | Unknown | Unknown | official | [DOFUS quest: A Last Wish](https://api.dofusdb.fr/quest-steps/3137) (DOFUS quest, via DofusDB) |
 
 ## Names and translations
 
@@ -72,3 +73,4 @@ None found.
 - [DOFUS book: Seven Lances](https://api.dofusdb.fr/documents/663) (DOFUS book, via DofusDB)
 - [Krosmoz wiki FR: Forgelances](https://krosmoz.fandom.com/fr/wiki/Forgelances)
 - [Krosmoz wiki FR: Lance Originelle](https://krosmoz.fandom.com/fr/wiki/Lance_Originelle)
+- [DOFUS quest: A Last Wish](https://api.dofusdb.fr/quest-steps/3137) (DOFUS quest, via DofusDB)

@@ -47,6 +47,12 @@ During an epidemic in Astrub a knight climbed a hill to defy the gods. The drago
 | 3 | It protected Astrub for two centuries | [[Ratathrosk]] | An ally of the mercenaries | More than two centuries | official | [War Bow Wows](https://api.dofusdb.fr/documents/555) (DOFUS book, via DofusDB) |
 | 4 | It died when the Autumn Knight did | [[Ratathrosk]], [[Autumn Knight]] | Unknown | Before the six Primordial Dofus were created | official | [War Bow Wows](https://api.dofusdb.fr/documents/555) (DOFUS book, via DofusDB) |
 | 5 | A ghostly figure in the Autumn Knight's helm stopped the Bloodlord's blade, and the dragon Protector of Astrub returned to keep its promise | [[Tressa Yerg]], the dragon Protector of Astrub | To keep its promise | Battle of Astrub | official | [The Battle of Astrub](https://api.dofusdb.fr/documents/560) (DOFUS book, via DofusDB) |
+| 6 | The dragon, called the Vagabond, received the name Ratathrosk from a word whispered as a starflower opened on a branch of the Great Tree | [[Ratathrosk]] | Unknown | Unknown | official | [DOFUS book: Memories of Between Worlds](https://api.dofusdb.fr/documents/568) (DOFUS book, via DofusDB) |
+| 7 | Ratathrosk travelled between dimensions with the phoenix Aure, born from the starflower, through Ingloriom, the Ether and dream kingdoms guarded by astral dragons | [[Ratathrosk]], [[Aure]] | Unknown | Unknown | official | [DOFUS book: Memories of Between Worlds](https://api.dofusdb.fr/documents/568) (DOFUS book, via DofusDB) |
+| 8 | Grieving Aure, Ratathrosk defied his mother's warnings and crossed the Grey Country, threatened the gods and begged the three Norrai sisters, who refused | [[Ratathrosk]] | To find Aure again | Unknown | official | [DOFUS book: Memories of Between Worlds](https://api.dofusdb.fr/documents/568) (DOFUS book, via DofusDB) |
+| 9 | Ratathrosk created a silver egg, a Dofus, as a last gift of love, and Aure was reborn from its fire | [[Ratathrosk]], [[Aure]] | Love for Aure | Unknown | official | [DOFUS book: Memories of Between Worlds](https://api.dofusdb.fr/documents/568) (DOFUS book, via DofusDB) |
+| 10 | Ratathrosk returns to the Great Tree to stop the corruption and cannot risk falling under its control | [[Ratathrosk]], [[Corruption]] | Unknown | Eliocalypse (unforeseen future) | reported | [DOFUS quest dialogue: Meridiawful Power](https://dofuswiki.fandom.com/wiki/Meridiawful_Power) (game text copied on the Dofus Wiki) |
+| 11 | Rotceres kept the young dragon Ratathrosk locked in their mine, forcing him to breathe fire into their machine | [[Ratathrosk]], Rotceres | Unknown | Unknown | reported | [DOFUS quest dialogue: Uprising Damp](https://dofuswiki.fandom.com/wiki/Uprising_Damp) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -73,3 +79,6 @@ None found.
 - [The Dragon of Astrub](https://api.dofusdb.fr/documents/556): facts above
 - [War Bow Wows](https://api.dofusdb.fr/documents/555): facts above
 - [The Battle of Astrub](https://api.dofusdb.fr/documents/560): facts above
+- [DOFUS book: Memories of Between Worlds](https://api.dofusdb.fr/documents/568) (DOFUS book, via DofusDB)
+- [DOFUS quest dialogue: Meridiawful Power](https://dofuswiki.fandom.com/wiki/Meridiawful_Power) (game text copied on the Dofus Wiki)
+- [DOFUS quest dialogue: Uprising Damp](https://dofuswiki.fandom.com/wiki/Uprising_Damp) (game text copied on the Dofus Wiki)

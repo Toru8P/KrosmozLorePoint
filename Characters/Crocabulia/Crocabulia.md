@@ -48,6 +48,7 @@ She served [[Osamodas (god)]] as guardian of the new Dreggon race and was lured 
 | 4 | Last Dreggons saved one of her eggs, hatching now | Dreggons | Unknown | Unknown | official | WAKFU 1.63 game text, key content.63.3727 |
 | 5 | Appointed guardian of the Dreggons by [[Osamodas (god)]] | [[Osamodas (god)]] | A bargain after her faults | Unknown | reported | [Krosmoz wiki FR: Crocabulia](https://krosmoz.fandom.com/fr/wiki/Crocabulia) |
 | 6 | Guardian of the [[Vulbis Dofus]] after attacking Amakna's primordial village | [[Crocabulia]] | Unknown | Unknown | reported | [Krosmoz wiki FR: Crocabulia](https://krosmoz.fandom.com/fr/wiki/Crocabulia) |
+| 7 | Meriana says Osamodas created Crocabulia from the mud of the swamps | [[Crocabulia]], [[Osamodas (god)\|Osamodas]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Meriana's Crucible](https://dofuswiki.fandom.com/wiki/Meriana%27s_Crucible) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -73,3 +74,4 @@ None found.
 
 - WAKFU 1.63 game text, key content.67.436
 - [Krosmoz wiki FR: Crocabulia](https://krosmoz.fandom.com/fr/wiki/Crocabulia)
+- [DOFUS quest dialogue: Meriana's Crucible](https://dofuswiki.fandom.com/wiki/Meriana%27s_Crucible) (game text copied on the Dofus Wiki)

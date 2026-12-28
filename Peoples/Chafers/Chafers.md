@@ -41,6 +41,7 @@ The Heroes' Cemetery of [[Bonta]] is home to a family of Chafers that clink thei
 | 2 | A revived creature sends a wave through the Chafer army | [[Chafers]] | Unknown | Unknown | official | WAKFU 1.63 game text, key content.9.1704 |
 | 3 | Missiz Freezz leads hordes of Chafers | [[Missiz Freezz]] | Unknown | Unknown | official | WAKFU 1.63 game text, key content.75.2060 |
 | 4 | A Chafer King was killed wearing his cloak | [[Chafers]] | Unknown | Unknown | official | WAKFU 1.63 game text, key content.16.11578 |
+| 5 | Erzal's manual says the Chafers have a special language hidden in the rattling of their bones, partly understood after a corpse-appearance brew made with Atolmond Beer | [[Chafers]], [[Erzal]] | Unknown | Unknown | official | [DOFUS book: Page Torn from Erzal's Alchemy Manual](https://api.dofusdb.fr/documents/504) (DOFUS book, via DofusDB) |
 
 ## Names and translations
 
@@ -68,3 +69,4 @@ None found.
 - WAKFU 1.63 game text, key content.9.1704: used in the facts table
 - WAKFU 1.63 game text, key content.75.2060: used in the facts table
 - WAKFU 1.63 game text, key content.16.11578: used in the facts table
+- [DOFUS book: Page Torn from Erzal's Alchemy Manual](https://api.dofusdb.fr/documents/504) (DOFUS book, via DofusDB)

@@ -45,6 +45,8 @@ Seven first Stubbyobs rose from the gods' anvil and founded the clans Worldbeard
 | 6 | Skori was assassinated during the [[Crimson Dawn]] and the kingdom ended | [[Skori Whitebeerd]] | He refused to take sides | Crimson Dawn | official | [Forged by Our Fathers](https://api.dofusdb.fr/documents/566) (DOFUS book, via DofusDB) |
 | 7 | A Freezammer judge got Durandial disqualified at the ninth Smythposium | [[Durandial]] | His beard was too short | Year -7 | official | [The Smythposium](https://api.dofusdb.fr/documents/567) (DOFUS book, via DofusDB) |
 | 8 | The Dofus brought hope before a dragon stole them | [[Dofus]], a dragon | Unknown | Unknown | official | [Forged by Our Fathers](https://api.dofusdb.fr/documents/566) (DOFUS book, via DofusDB) |
+| 9 | Clans in conflict joined to win back what Queen Ephedra stole | [[Stubbyobs]], [[Berylbell Copperbeard]], [[Ephedra]] | She robbed them while they were in mourning | Centuries before the MMO present | official | WAKFU 1.80 game text, key content.75.5568, content.75.5592, content.75.5594 |
+| 10 | The Freezammer book says a Crocodyl attempt to invade the World of Twelve, led by the Jade Bloodlord, killed many Stubbyobs; the grievance dates from King Gonoth's reign | [[Stubbyobs]], [[Jade Bloodlord]], [[Crocodyls]] | Unknown | Grievance added under King Gonoth | official | [DOFUS book: King Dazahk's Bible](https://api.dofusdb.fr/documents/565) (DOFUS book, via DofusDB) |
 
 ## Names and translations
 
@@ -72,3 +74,5 @@ None found.
 - [The Seven Clans](https://api.dofusdb.fr/documents/563) (DOFUS book, via DofusDB): used in the facts table
 - [Forged by Our Fathers](https://api.dofusdb.fr/documents/566) (DOFUS book, via DofusDB): used in the facts table
 - [The Smythposium](https://api.dofusdb.fr/documents/567) (DOFUS book, via DofusDB): used in the facts table
+- WAKFU 1.80 game text, key content.75.5568, content.75.5592, content.75.5594 ([WAKFU](https://www.wakfu.com/))
+- [DOFUS book: King Dazahk's Bible](https://api.dofusdb.fr/documents/565) (DOFUS book, via DofusDB)

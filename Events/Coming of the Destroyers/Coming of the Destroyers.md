@@ -8,9 +8,9 @@ name_es:
 name_de: 
 name_pt: 
 name_ja: 
-sort_year: 648.7
-when: "No date given"
-precision: placed
+sort_year: 651
+when: "651"
+precision: exact
 era: "Age of the Dofus"
 who: "[[Destroyers]], [[Mother of the Destroyers]]"
 where: "[[Amakna]], Huppermage Island"
@@ -30,14 +30,14 @@ summary: "Demonic Destroyers sow chaos before the Horsemen"
 | Who | [[Destroyers]], [[Mother of the Destroyers]] |
 | What | Demonic Destroyers sow chaos before the Horsemen |
 | Why | To bring a demonic horde |
-| When | No date given |
+| When | 651 |
 | Where | [[Amakna]], Huppermage Island |
 | Before it | [[Dissonance of the Dofus]] |
 | After it | [[Eliocalypse]] |
 
 ## Why it is at this place in the timeline
 
-The prophecy puts the days of the Destroyers just before the Horsemen. The quests that show them were added after the Horsemen chapters, see the conflict.
+The year 651 is given in WAKFU 1.80 game text, key content.75.5418. The DOFUS quests give no year. The prophecy puts the days of the Destroyers just before the Horsemen, while a wiki dates the prelude of the [[Eliocalypse]] to 649. The quests that show them were added after the Horsemen chapters, see the conflict.
 
 ## Facts
 

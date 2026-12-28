@@ -40,6 +40,8 @@ The [[Eliatropes]] invented them. A traveller can go to a Zaap already visited. 
 | 2 | Invented by the ancient [[Eliatropes]] | [[Eliatropes]] | Unknown | Unknown | reported | [Krosmoz wiki FR: Zaap](https://krosmoz.fandom.com/fr/wiki/Zaap) |
 | 3 | This Zaap teleports to any other known Zaap, but does not work in the other direction | Unknown | Unknown | Unknown | official | WAKFU 1.63 game text, key content.127.23 |
 | 4 | On [[Mount Zinit]] they have a counterpart called Silo | Unknown | Unknown | Unknown | reported | [WAKFU wiki.gg: Zaap](https://wakfu.wiki.gg/wiki/Zaap) |
+| 5 | Martalo says that after he informed the Great Timekeeper, the Zaaps were hidden for one year, which let him explore the network undisturbed | [[Martalo]], [[Xelor (god)\|Xelor]] | Martalo had reported the trace of an anomaly | Unknown | reported | [DOFUS quest dialogue: Things Will Be Better Before](https://dofuswiki.fandom.com/wiki/Things_Will_Be_Better_Before) (game text copied on the Dofus Wiki) |
+| 6 | Maysial says the forgotten zaap off the coast of Astrub is probably one of the first ever built in the World of Twelve | Maysial | Unknown | Unknown | reported | [DOFUS quest dialogue: Translucent Dreams](https://dofuswiki.fandom.com/wiki/Translucent_Dreams) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -66,3 +68,5 @@ None found.
 - [Krosmoz wiki FR: Zaap](https://krosmoz.fandom.com/fr/wiki/Zaap)
 - [WAKFU wiki.gg: Zaap](https://wakfu.wiki.gg/wiki/Zaap)
 - WAKFU 1.63 game text, key content.123.30
+- [DOFUS quest dialogue: Things Will Be Better Before](https://dofuswiki.fandom.com/wiki/Things_Will_Be_Better_Before) (game text copied on the Dofus Wiki)
+- [DOFUS quest dialogue: Translucent Dreams](https://dofuswiki.fandom.com/wiki/Translucent_Dreams) (game text copied on the Dofus Wiki)

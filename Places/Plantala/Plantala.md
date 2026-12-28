@@ -42,6 +42,9 @@ A harvesting register records yields; the island rework counts it as a zone of i
 | 1 | A bamboo grove harvest register records its yearly yield | Kykori, Master Lumberjack | Unknown | Unknown | official | [Plantala Bamboo Grove Harvesting Register](https://api.dofusdb.fr/documents/632) (DOFUS book, via DofusDB) |
 | 2 | Old bamboos need official authorisation to be cut | Pandassembly | Unknown | Agreed at the 18th Pandassembly meeting | official | [Plantala Bamboo Grove Harvesting Register](https://api.dofusdb.fr/documents/632) (DOFUS book, via DofusDB) |
 | 3 | It is one of the five zones of the reworked island | [[Pandala]] | Game rework | 2020 | reported | [JeuxOnLine, 5 June 2020](https://dofus.jeuxonline.info/actualite/58010/refonte-ile-pandala-premieres-informations) |
+| 4 | The Wood Spirit is Plantala's protector | Wood Spirit | Unknown | Unknown | official | [DOFUS quest: Caught in a Thicket of Wrath](https://api.dofusdb.fr/quest-steps/2807) (DOFUS quest, via DofusDB) |
+| 5 | Damadrya says Plantalas attacked because lumberjacks cut bamboo shoots before they matured, which takes three years, after someone organised it for private profit | Damadrya, Kykori | Over-harvesting for profit | Unknown | reported | [DOFUS quest dialogue: Caught in a Thicket of Wrath](https://dofuswiki.fandom.com/wiki/Caught_in_a_Thicket_of_Wrath) (game text copied on the Dofus Wiki) |
+| 6 | The lumberjack boss Kykori had a part in a contraband trade in concentrated bamboo juice sold to the continent, hidden by a copied harvest register | Kykori | Profit | Unknown | reported | [DOFUS quest dialogue: Caught in a Thicket of Wrath](https://dofuswiki.fandom.com/wiki/Caught_in_a_Thicket_of_Wrath) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -67,3 +70,5 @@ None found.
 
 - [Plantala Bamboo Grove Harvesting Register](https://api.dofusdb.fr/documents/632): facts above
 - [JeuxOnLine, 5 June 2020](https://dofus.jeuxonline.info/actualite/58010/refonte-ile-pandala-premieres-informations): facts above
+- [DOFUS quest: Caught in a Thicket of Wrath](https://api.dofusdb.fr/quest-steps/2807) (DOFUS quest, via DofusDB)
+- [DOFUS quest dialogue: Caught in a Thicket of Wrath](https://dofuswiki.fandom.com/wiki/Caught_in_a_Thicket_of_Wrath) (game text copied on the Dofus Wiki)

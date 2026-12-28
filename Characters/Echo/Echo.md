@@ -48,6 +48,8 @@ As the Explorancienne she founded an order of dimension travellers to steal god 
 | 4 | Uses [[Jiva]] to try to get the six Eliatrope Dofus, promising to revive [[Ulgrude]] | [[Echo]], [[Jiva]] | To obtain the Dofus unnoticed | 983 | reported | [Krosmoz wiki (FR): Echo](https://krosmoz.fandom.com/fr/wiki/Echo); [Krosmoz wiki (FR): Wakfu (manga)](https://krosmoz.fandom.com/fr/wiki/Wakfu_(manga)) |
 | 5 | Holds two Eliatrope Dofus to warn [[Adamai]] against bringing them near Ogrest's six | [[Echo]] | Two sets together could destroy the world | 988 | reported | [Krosmoz wiki (FR): Echo](https://krosmoz.fandom.com/fr/wiki/Echo); [Krosmoz wiki (FR): Livre II : Ush](https://krosmoz.fandom.com/fr/wiki/Livre_II_:_Ush) |
 | 6 | Turns on Oropo and dies with him after sending the others into [[Ingloriom]] | [[Echo]] | She stops the bomb from reaching the gods | 990 | reported | [Krosmoz wiki (FR): Echo](https://krosmoz.fandom.com/fr/wiki/Echo); [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) |
+| 7 | Arthur Coward says the Explorancient hides behind a disguise and is really Echo, leader of a mysterious guild with dark ambitions | [[Echo]], [[Arthur Coward]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Sufokia's Missing Person](https://dofuswiki.fandom.com/wiki/Sufokia%27s_Missing_Person) (game text copied on the Dofus Wiki) |
+| 8 | Arthur Coward says the Explorancient provided all Arthur needed to uncover an underwater sanctuary of a vanished civilisation, then abandoned Arthur there, locked in | [[Echo]], [[Arthur Coward]] | To keep him from revealing her secret, Arthur thinks | Unknown | reported | [DOFUS quest dialogue: Sufokia's Missing Person](https://dofuswiki.fandom.com/wiki/Sufokia%27s_Missing_Person) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -75,3 +77,4 @@ None found.
 - [Krosmoz wiki (FR): Wakfu (manga)](https://krosmoz.fandom.com/fr/wiki/Wakfu_(manga)): used for the facts above
 - [Krosmoz wiki (FR): Livre II : Ush](https://krosmoz.fandom.com/fr/wiki/Livre_II_:_Ush): used for the facts above
 - [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes): used for the facts above
+- [DOFUS quest dialogue: Sufokia's Missing Person](https://dofuswiki.fandom.com/wiki/Sufokia%27s_Missing_Person) (game text copied on the Dofus Wiki)

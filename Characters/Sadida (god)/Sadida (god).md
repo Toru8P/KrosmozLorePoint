@@ -53,6 +53,7 @@ Sadida is one of the gods who first took shape at [[Incarnam]] ([[Arrival of the
 | 8 | He split a destructive child's soul and sealed it into masks; Masqueraiders are said to guard the power | [[Sadida (god)\|Sadida]], [[Masqueraiders]] | The child was invincible | Unknown | official | [The Masqueraider Mystique](https://api.dofusdb.fr/documents/225) (DOFUS book, via DofusDB) |
 | 9 | He destroyed with brambles a living scarecrow that he had animated | [[Sadida (god)\|Sadida]] | It had turned cruel | Unknown | official | [Sadida's Brambles](https://api.dofusdb.fr/documents/287) (DOFUS book, via DofusDB) |
 | 10 | He sang while frowning, mindful of his sons the trees, after the flood | [[Sadida (god)\|Sadida]] | Lumberjacks had cut too many trees | After [[Ogrest's Chaos]] | official | WAKFU 1.63 game text, key fresco.description.1.5 |
+| 11 | One night Sadida turned off the stars, causing panic, then quickly turned them back on; Orreip, Meridia of Shooting Stars, tells it | [[Sadida (god)\|Sadida]], [[Meridia]] | Unknown | 15 Frauguctor is the Star Lazing Festival; date of the event Unknown | official | [DOFUS book: Big Days for Little Gods](https://api.dofusdb.fr/documents/677) (DOFUS book, via DofusDB) |
 
 ## Names and translations
 
@@ -84,3 +85,4 @@ None found.
 - [The Masqueraider Mystique](https://api.dofusdb.fr/documents/225) (DOFUS book, via DofusDB)
 - [Sadida's Brambles](https://api.dofusdb.fr/documents/287) (DOFUS book, via DofusDB)
 - [Xelor's Divine Clock](https://api.dofusdb.fr/documents/105) (DOFUS book, via DofusDB)
+- [DOFUS book: Big Days for Little Gods](https://api.dofusdb.fr/documents/677) (DOFUS book, via DofusDB)

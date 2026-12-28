@@ -47,6 +47,9 @@ She found her husband with another woman, killed them both with summoned hands, 
 | 3 | A splash of the liquid froze her left eye | [[Missiz Freezz]] | Accident | Unknown | official | [Me, Missiz Freezz](https://api.dofusdb.fr/documents/181) (DOFUS book, via DofusDB) |
 | 4 | She joined the water clock team on 17 Flovor 551 | [[Missiz Freezz]] | Her smithmagic | 551 | official | [In Search of Immortality](https://api.dofusdb.fr/documents/592) (DOFUS book, via DofusDB) |
 | 5 | King Dazahk accuses her of unnatural forging | [[Missiz Freezz]] | Cursed armour production | Unknown | official | [King Dazahk's Bible](https://api.dofusdb.fr/documents/562) (DOFUS book, via DofusDB) |
+| 6 | A poster says enquiries indicate Missiz Freezz is apparently behind the return of the Ice Knight, whose remains, missing since the big freeze, reappeared in armour | [[Missiz Freezz]], Ice Knight | She is apparently after his secrets of cold smithmagic | Unknown | official | [DOFUS book: Wanted: The Ice Knight](https://api.dofusdb.fr/documents/356) (DOFUS book, via DofusDB) |
+| 7 | Moomoo, the Meridia of Forgetfulness, is said to have hidden the Ice Knight's smithmagic secrets, holding Missiz Freezz in check | [[Missiz Freezz]], Moomoo | Unknown | Unknown | official | [DOFUS book: Wanted: The Ice Knight](https://api.dofusdb.fr/documents/356) (DOFUS book, via DofusDB) |
+| 8 | Dazahk's book asks for an end to cursed armour production, the destruction of the Frostforge and her permanent banishment | [[King Dazahk]], [[Missiz Freezz]] | Unnatural forging techniques | Unknown | official | [DOFUS book: King Dazahk's Bible](https://api.dofusdb.fr/documents/565) (DOFUS book, via DofusDB) |
 
 ## Names and translations
 
@@ -73,3 +76,5 @@ None found.
 - [Me, Missiz Freezz](https://api.dofusdb.fr/documents/181): facts above
 - [In Search of Immortality](https://api.dofusdb.fr/documents/592): facts above
 - [King Dazahk's Bible](https://api.dofusdb.fr/documents/562): facts above
+- [DOFUS book: Wanted: The Ice Knight](https://api.dofusdb.fr/documents/356) (DOFUS book, via DofusDB)
+- [DOFUS book: King Dazahk's Bible](https://api.dofusdb.fr/documents/565) (DOFUS book, via DofusDB)

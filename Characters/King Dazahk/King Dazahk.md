@@ -47,6 +47,7 @@ His royal Bible records every offence against the clan. As a prince he was given
 | 3 | His Bible demands the total eradication of [[Goblins]] | [[King Dazahk]] | Wrongs too many to list | Unknown | official | [DOFUS book: King Dazahk's Bible](https://api.dofusdb.fr/documents/562) (DOFUS book, via DofusDB) |
 | 4 | It lists a theft of Brikkr's Hammer by Volkaragnar | [[King Dazahk]] | Theft and forgery | Unknown | official | [DOFUS book: King Dazahk's Bible](https://api.dofusdb.fr/documents/562) (DOFUS book, via DofusDB) |
 | 5 | Three wrongs of his book are chosen for redress | [[King Dazahk]] | Unknown | Unknown | official | [DOFUS quest: The Bible of Grudges](https://api.dofusdb.fr/quest-steps/2663) (via DofusDB) |
+| 6 | Dazahk's full title is Dazahk Freezammer, descendant of Ludzuk and Hodhad the First as well as son of Nordoth and grandson of Gonoth | [[King Dazahk]] | Unknown | Unknown | official | [DOFUS book: King Dazahk's Bible](https://api.dofusdb.fr/documents/565) (DOFUS book, via DofusDB) |
 
 ## Names and translations
 
@@ -73,3 +74,4 @@ None found.
 - [DOFUS book: King Dazahk's Bible](https://api.dofusdb.fr/documents/562) (DOFUS book, via DofusDB)
 - [DOFUS book: The Smythposium](https://api.dofusdb.fr/documents/567) (DOFUS book, via DofusDB)
 - [DOFUS quest: The Bible of Grudges](https://api.dofusdb.fr/quest-steps/2663) (via DofusDB)
+- [DOFUS book: King Dazahk's Bible](https://api.dofusdb.fr/documents/565) (DOFUS book, via DofusDB)

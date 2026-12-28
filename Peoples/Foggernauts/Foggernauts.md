@@ -49,6 +49,7 @@ A tidal wave destroyed their towns. Scientists built a dome under the sea. Their
 | 10 | They love the sea and technomagic, which earned them the name of marine inventors | [[Foggernauts]] | Unknown | Unknown | official | [Foggernauts' Steam](https://api.dofusdb.fr/documents/317) (DOFUS book, via DofusDB) |
 | 11 | Their ingenious machines run mainly on steam | [[Foggernauts]] | Unknown | DOFUS era | official | [Foggernauts' Steam](https://api.dofusdb.fr/documents/317) (DOFUS book, via DofusDB) |
 | 12 | Their worship goes to the Great [[Oktapodas]], a form of [[Osamodas (god)\|Osamodas]] | [[Foggernauts]], [[Oktapodas]] | The sea people loved that form in ancient times | Ancient times | official | [Foggernauts' Steam](https://api.dofusdb.fr/documents/317) (DOFUS book, via DofusDB) |
+| 13 | Jelus Verne, who turns out to be a Foggernaut, tricks the adventurer to recover his Stasis rod Macleod | Jelus Verne, The adventurer | To get his weapon back | MMO present | official | WAKFU beta 2016-10 game text, key content.63.657 |
 
 ## Names and translations
 
@@ -57,6 +58,7 @@ None found.
 ## Changes by version
 
 - [[Foggernaut class added]]
+- [[WAKFU drops Jelus Verne and his rod]]
 
 ## Canon conflicts
 
@@ -75,3 +77,4 @@ None found.
 - [WAKFU wiki: Foggernaut](https://wakfu.fandom.com/wiki/Foggernaut)
 - [wiki.gg: Foggernaut](https://wakfu.wiki.gg/wiki/Foggernaut)
 - [Foggernauts' Steam](https://api.dofusdb.fr/documents/317)
+- WAKFU beta 2016-10 game text, key content.63.657 ([WAKFU](https://www.wakfu.com/))

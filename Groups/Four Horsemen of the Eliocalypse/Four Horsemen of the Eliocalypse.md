@@ -44,6 +44,12 @@ The prophecy of Senga Rettun announced them, in a chain of events that begins wi
 | 3 | Can sow doubt in the bravest and impose their will by a glance | [[Four Horsemen of the Eliocalypse\|the Horsemen]] | Their power grew | Eliocalypse era | official | [DOFUS book: Sanctuary Register](https://api.dofusdb.fr/documents/621) (DOFUS book, via DofusDB) |
 | 4 | Became invincible once joined; breaking their bond is the only chance | [[Pandora]] | Their pact | Eliocalypse era | official | [DOFUS book: Pandora's Notes](https://api.dofusdb.fr/documents/625) (DOFUS book, via DofusDB) |
 | 5 | A quest asks the four wills of the Horsemen to see the future | [[Four Horsemen of the Eliocalypse\|the Horsemen]], Maysial | Maysial wants to know the future | Unknown | official | [DOFUS quest step: The Four Wills](https://api.dofusdb.fr/quest-steps/2777) (DOFUS quest, via DofusDB) |
+| 6 | The Horsemen say the Twelvians are the source of their power and that Twelvians themselves are the plagues | [[Four Horsemen of the Eliocalypse]] | Unknown | Unknown | reported | [DOFUS quest dialogue: The Root of All Evil](https://dofuswiki.fandom.com/wiki/The_Root_of_All_Evil) (game text copied on the Dofus Wiki) |
+| 7 | Servitude says their present incarnation was born of recent events, but they have existed since souls flooded down to fill the Krosmoz | [[Servitude]] | Unknown | Unknown | reported | [DOFUS quest dialogue: The Root of All Evil](https://dofuswiki.fandom.com/wiki/The_Root_of_All_Evil) (game text copied on the Dofus Wiki) |
+| 8 | At the cave of their source of power, a Horseman says no one gets near the pact without the Horsemen being warned | [[Four Horsemen of the Eliocalypse]] | Unknown | Unknown | reported | [DOFUS quest dialogue: The Root of All Evil](https://dofuswiki.fandom.com/wiki/The_Root_of_All_Evil) (game text copied on the Dofus Wiki) |
+| 9 | Commander Chay Gevaria says the Garri-Yeros rebels were Twelvians who joined War during the Eliocalypse, then regained their minds and turned on War | [[War]] | Unknown | Eliocalypse | reported | [DOFUS quest dialogue: Journey to the End of Externam](https://dofuswiki.fandom.com/wiki/Journey_to_the_End_of_Externam) (game text copied on the Dofus Wiki) |
+| 10 | Maysial concludes that the Horsemen are behind the coming war between Bonta and the Kanigs | [[Four Horsemen of the Eliocalypse]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Warpaths](https://dofuswiki.fandom.com/wiki/Warpaths) (game text copied on the Dofus Wiki) |
+| 11 | Maysial says no trace of this Cania war exists in past or future; it is a war that was never supposed to happen | [[Four Horsemen of the Eliocalypse]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Warpaths](https://dofuswiki.fandom.com/wiki/Warpaths) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -70,3 +76,6 @@ None found.
 - [DOFUS book: Prophecies of Senga Rettun](https://api.dofusdb.fr/documents/618) (DOFUS book, via DofusDB)
 - [DOFUS book: Sanctuary Register](https://api.dofusdb.fr/documents/621) (DOFUS book, via DofusDB)
 - [Krosmoz wiki FR: Guerre](https://krosmoz.fandom.com/fr/wiki/Guerre)
+- [DOFUS quest dialogue: The Root of All Evil](https://dofuswiki.fandom.com/wiki/The_Root_of_All_Evil) (game text copied on the Dofus Wiki)
+- [DOFUS quest dialogue: Journey to the End of Externam](https://dofuswiki.fandom.com/wiki/Journey_to_the_End_of_Externam) (game text copied on the Dofus Wiki)
+- [DOFUS quest dialogue: Warpaths](https://dofuswiki.fandom.com/wiki/Warpaths) (game text copied on the Dofus Wiki)

@@ -48,6 +48,7 @@ The book opens the chapter at year 512 and places the ruse there, so the crownin
 | 3 | He was venerated and named king | [[Allister]] | Saviour of Amakna | After the capture of the demon | official | [Esra'Ruoy'Dnim's Invasion](https://api.dofusdb.fr/documents/277) (DOFUS book, via DofusDB) |
 | 4 | Allister becomes king of Amakna | [[Allister]] | Unknown | 536 | reported | [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline), citing Ankama's studio timeline (Dofus) |
 | 5 | [[Allister]] is named king of the province of [[Amakna]] | [[Allister]] | Unknown | 536 | official | [Ankama timeline board, photo 4](https://wakfu.fandom.com/zh/wiki/Timeline) |
+| 6 | Allister's coronation ceremony in Amakna was held on 6 Javian 536, when forty-two guilds were created | [[Allister]] | Unknown | 6 Javian 536 | official | [DOFUS book: About Guilds](https://api.dofusdb.fr/documents/659) (DOFUS book, via DofusDB) |
 
 ## Names and translations
 
@@ -74,3 +75,4 @@ None found.
 - [Esra'Ruoy'Dnim's Invasion](https://api.dofusdb.fr/documents/277): facts above
 - [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline), citing Ankama's studio timeline (Dofus)
 - [[Ankama timeline board]], photo 4: the year
+- [DOFUS book: About Guilds](https://api.dofusdb.fr/documents/659) (DOFUS book, via DofusDB)

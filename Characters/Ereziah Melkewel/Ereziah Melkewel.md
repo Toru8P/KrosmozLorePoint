@@ -46,6 +46,7 @@ He saw through the water sprite that [[Djaul]] sent to [[Aguabrial]], and chaine
 | 2 | He suspected the water sprite was a demon trick and played along | [[Ereziah Melkewel]], [[Djaul]] | She was too good to be true | Unknown | official | [DOFUS book: Birth of Bolgrot](https://api.dofusdb.fr/documents/106) (DOFUS book, via DofusDB) |
 | 3 | He trapped her in magic manacles | [[Ereziah Melkewel]] | To stop the trick | Unknown | official | [DOFUS book: Birth of Bolgrot](https://api.dofusdb.fr/documents/106) (DOFUS book, via DofusDB) |
 | 4 | With [[Aguabrial]] he weighs the hero as new guardian of the Turquoise [[Dofus]] | [[Ereziah Melkewel]], [[Aguabrial]] | Unknown | Unknown | official | [DOFUS quest: Fire Extinction](https://api.dofusdb.fr/quest-steps/2274) (via DofusDB) |
+| 5 | Ereziah says he was present at Bolgrot's birth and regrets every day that he could not prevent it | [[Ereziah Melkewel]], [[Bolgrot]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Doomin and Dragons](https://dofuswiki.fandom.com/wiki/Doomin_and_Dragons) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -71,3 +72,4 @@ None found.
 
 - [DOFUS book: Birth of Bolgrot](https://api.dofusdb.fr/documents/106) (DOFUS book, via DofusDB)
 - [DOFUS quest: Fire Extinction](https://api.dofusdb.fr/quest-steps/2274) (via DofusDB)
+- [DOFUS quest dialogue: Doomin and Dragons](https://dofuswiki.fandom.com/wiki/Doomin_and_Dragons) (game text copied on the Dofus Wiki)

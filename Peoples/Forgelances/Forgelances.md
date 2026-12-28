@@ -45,6 +45,8 @@ Seven pilgrims of different peoples reached the top of Mount Albuera, saw the Tw
 | 6 | A French wiki dates the creation to year -600, no source given | [[Forgelances]] | Unknown | -600 | reported | [French Krosmoz wiki: Forgelances](https://krosmoz.fandom.com/fr/wiki/Forgelances) |
 | 7 | Seven who believed a vision of the end forged seven lances and became the Forgelances of the Oath | [[Forgelances]] | To break away from the gods through free will | Unknown | official | [DOFUS devblog: Valonia & Forgelances](https://www.dofus.com/en/mmorpg/news/devblog/tickets/1539740-valonia-forgelances) |
 | 8 | Forgelances appeared in large numbers and [[Gidrud]] led them to settle on [[Albuera]] | [[Gidrud]] | To build a refuge against the [[Eliocalypse]] | 652 | official | [DOFUS devblog: Valonia & Forgelances](https://www.dofus.com/en/mmorpg/news/devblog/tickets/1539740-valonia-forgelances) |
+| 9 | Follow no god; they unite around the Original Lance and want to protect the world by their own will | [[Forgelances]], [[Original Lance]] | The gods did not stop the Chaos or the Destroyers | MMO present | official | WAKFU 1.80 game text, key content.75.5602 |
+| 10 | One of the seven of the Oath, Nascherite, is a Stubbyob | [[Nascherite]] | Unknown | Unknown | official | WAKFU 1.80 game text, key content.75.5642 |
 
 ## Names and translations
 
@@ -73,3 +75,5 @@ None found.
 - [Seven Lances for One Destiny](https://api.dofusdb.fr/documents/663) (DOFUS book, via DofusDB): used in the facts table
 - [Gamosaurus: DOFUS 2.66](https://www.gamosaurus.com/jeux/dofus/dofus-2-66-resume-de-la-mise-a-jour-et-date-de-sortie): used in the facts table
 - [French Krosmoz wiki: Forgelances](https://krosmoz.fandom.com/fr/wiki/Forgelances): used in the facts table
+- WAKFU 1.80 game text, key content.75.5602 ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, key content.75.5642 ([WAKFU](https://www.wakfu.com/))

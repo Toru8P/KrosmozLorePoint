@@ -45,6 +45,7 @@ Known from one unsigned note. After some decades of peace, Dementya grew by abso
 | 1 | He absorbed everything in his path until he controlled the whole territory | [[Dementya]] | Unknown | After some decades of peace | official | [WAKFU book 404, unsigned note on Dementya, page 1155](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]]) |
 | 2 | The land was the stronghold of a Demon King centuries ago | A Demon King, not named | Unknown | Centuries before the note | official | [WAKFU book 404, unsigned note on Dementya, page 1155](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]]) |
 | 3 | The writer suspects, without being sure, that a power controls both Dementya and all who enter | [[Dementya]] | Remains of the power of the Demon King | Unknown | official | [WAKFU book 404, unsigned note on Dementya, page 1155](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]]) |
+| 4 | His whole island may be the Shushu itself, with one brain to destroy, says Goultard | [[Dementya]], [[Goultard]] | All the eyes there belong to one being | MMO present | official | WAKFU 1.80 game text, key content.75.5368, content.75.5369, content.63.4987 |
 
 ## Names and translations
 
@@ -52,7 +53,7 @@ None found.
 
 ## Changes by version
 
-The text is not in WAKFU 1.63, so it came later; the exact version is Unknown.
+The text is not in WAKFU 1.63 but it is in WAKFU 1.80, so it came between the two.
 
 ## Canon conflicts
 
@@ -64,9 +65,9 @@ None found.
 
 ## Not known
 
-- Which territory it is.
 - Who the Demon King was.
 
 ## Sources
 
 - [WAKFU book 404, unsigned note on Dementya, page 1155](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]])
+- WAKFU 1.80 game text, key content.75.5368, content.75.5369, content.63.4987 ([WAKFU](https://www.wakfu.com/))

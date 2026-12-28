@@ -46,6 +46,8 @@ He used the dead of Brakmar cemetery as soldiers, fled to the Desecrated Highlan
 | 2 | Gets protection from white-faced lords in the Desecrated Highlands | [[Erzal]] | He begged for it | Unknown | official | [DOFUS book: The Decline of the Night](https://api.dofusdb.fr/documents/493) (DOFUS book, via DofusDB) |
 | 3 | Faces [[Ilyzaelle]] and loses in a sacred place | [[Erzal]], [[Ilyzaelle]] | The hunt ordered by [[Leorictus]] | Unknown | official | [DOFUS book: The Decline of the Night](https://api.dofusdb.fr/documents/493) (DOFUS book, via DofusDB) |
 | 4 | Tries to open a portal to the realm of the dead in the barracks of the endless days on Frigost | [[Erzal]], [[Ilyzaelle]] | Unknown | Unknown | reported | [Krosmoz wiki FR: Ilyzaelle](https://krosmoz.fandom.com/fr/wiki/Ilyzaelle) |
+| 5 | Erzal writes of counselling the young Prince Djamal Brecht, whose reforms should end political instability and restore Brakmar | [[Erzal]], Djamal Brecht, [[Brakmar]] | To restore Brakmar's glory | Unknown | official | [DOFUS book: Extract from Erzal's journal](https://api.dofusdb.fr/documents/495) (DOFUS book, via DofusDB) |
+| 6 | Erzal ordered an investigation into Queen Alissa and was pleased it found proof she acted on behalf of Frigost (English: the count of Frigost); Erzal expects her to be beheaded | [[Erzal]], [[Count Harebourg]] | Unknown | Unknown | official | [DOFUS book: Extract from Erzal's journal](https://api.dofusdb.fr/documents/494) (DOFUS book, via DofusDB) |
 
 ## Names and translations
 
@@ -71,3 +73,5 @@ None found.
 
 - [DOFUS book: The Decline of the Night](https://api.dofusdb.fr/documents/493) (DOFUS book, via DofusDB)
 - [Krosmoz wiki FR: Ilyzaelle](https://krosmoz.fandom.com/fr/wiki/Ilyzaelle)
+- [DOFUS book: Extract from Erzal's journal](https://api.dofusdb.fr/documents/495) (DOFUS book, via DofusDB)
+- [DOFUS book: Extract from Erzal's journal](https://api.dofusdb.fr/documents/494) (DOFUS book, via DofusDB)

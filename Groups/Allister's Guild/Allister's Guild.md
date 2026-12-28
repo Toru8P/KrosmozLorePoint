@@ -42,6 +42,7 @@ The invaders took [[Amakna]] as their playground and never expected a group of i
 | 1 | A group of inexperienced youths and old men became the invaders' downfall | [[Allister's Guild]] | Unknown | Unknown | official | [DOFUS book: Esra'Ruoy'Dnim's Invasion](https://api.dofusdb.fr/documents/277) (DOFUS book, via DofusDB) |
 | 2 | [[Allister]] created the world's first guild after [[Feca (goddess)\|Feca]] visited him | [[Allister]], [[Feca (goddess)]] | The demons enslaved [[Amakna]] | 512 | reported | [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline) |
 | 3 | They defeated [[Esra'Ruoy'Dnim\|Uk'Not'Allag]] with a ruse | [[Allister]], [[Esra'Ruoy'Dnim\|Uk'Not'Allag]] | To free [[Amakna]] | 512 | reported | [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline) |
+| 4 | The author doubts that Allister's guild was the very first, citing earlier guardians of the Dofus, Buhorado's Firm, the Kuild and a war between the guilds of Ror, Kyrta and Nascalo | [[Allister's Guild]] | Unknown | Unknown | official | [DOFUS book: About Guilds](https://api.dofusdb.fr/documents/659) (DOFUS book, via DofusDB) |
 
 ## Names and translations
 
@@ -67,3 +68,4 @@ None found.
 
 - [DOFUS book: Esra'Ruoy'Dnim's Invasion](https://api.dofusdb.fr/documents/277) (DOFUS book, via DofusDB)
 - [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline)
+- [DOFUS book: About Guilds](https://api.dofusdb.fr/documents/659) (DOFUS book, via DofusDB)

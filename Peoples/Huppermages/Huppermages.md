@@ -41,6 +41,7 @@ They disappeared at the time of the Chaos, returned years later, contacted [[Bon
 | 2 | Returned years after the Chaos began and contacted Bonta | [[Huppermages]] | Unknown | Years after [[Ogrest's Chaos]] began | official | WAKFU 1.63 game text, key content.75.3361 |
 | 3 | Draw power from the Quadramental Breeze and the magic of the Twelvians | [[Huppermages]] | To restore the [[Krosmic Balance]] | Era of Wakfu | official | WAKFU 1.63 game text, key content.67.838, breedLongDesc.19 |
 | 4 | Playable class released | Ankama | Update 1.45 | Real world 2015-12-15 | reported | [wiki.gg: Update 1.45](https://wakfu.wiki.gg/wiki/Update_1.45) |
+| 5 | Danathor cites a white fire sceptre, a Huppermage-type artefact only Bonta's rightful future king can hold unburned; Beldarion took it before the Council and ascended | [[Huppermages]], [[Beldarion]], [[Danathor]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Time Theft](https://dofuswiki.fandom.com/wiki/Time_Theft_%28Quest%29) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -67,3 +68,4 @@ None found.
 - [wiki.gg: Huppermage](https://wakfu.wiki.gg/wiki/Huppermage)
 - [wiki.gg: Update 1.45](https://wakfu.wiki.gg/wiki/Update_1.45)
 - [WAKFU wiki: Huppermage](https://wakfu.fandom.com/wiki/Huppermage)
+- [DOFUS quest dialogue: Time Theft](https://dofuswiki.fandom.com/wiki/Time_Theft_%28Quest%29) (game text copied on the Dofus Wiki)

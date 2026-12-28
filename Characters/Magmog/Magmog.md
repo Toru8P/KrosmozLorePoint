@@ -46,6 +46,8 @@ A note by a descendant of [[Karibd]] says that Charles-Henri woke him by digging
 | 2 | Charles-Henri woke him by digging in the volcano, says a descendant of [[Karibd]] | [[Magmog]], Charles-Henri | He was looking for a source of energy | Unknown | official | [WAKFU book 413, note of a descendant of Karibd, page 1200](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]]) |
 | 3 | That descendant tried to lock the Gobbalrogs in and the ritual seems to have killed the writer | A descendant of [[Karibd]] | To save [[Brakmar]] | Unknown | official | [WAKFU book 413, note of a descendant of Karibd, page 1200](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]]) |
 | 4 | The game calls him Magmog the Gobbalrog and places his fight in [[Brakmar]] | [[Magmog]] | Unknown | WAKFU game | official | WAKFU 1.63 game text, keys content.7.42 and news.newbu.magmog |
+| 5 | His lair is locked and its door is too small for him to get out | [[Magmog]] | Unknown | MMO present | official | WAKFU 1.55 game text, key content.63.2369 |
+| 6 | Some say that Gobbalrogs come from the suffering of the planet | Gobbalrogs | The slaughter of gobballs | MMO present | official | WAKFU 1.55 game text, key content.63.2369 |
 
 ## Names and translations
 
@@ -71,3 +73,4 @@ None found.
 
 - [WAKFU book 413, note of a descendant of Karibd, page 1200](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]])
 - WAKFU 1.63 game text, keys content.7.42 and news.newbu.magmog
+- WAKFU 1.55 game text, key content.63.2369 ([WAKFU](https://www.wakfu.com/))

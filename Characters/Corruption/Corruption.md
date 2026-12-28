@@ -46,10 +46,15 @@ The prophecy of Senga Rettun names four bringers of the end: [[War]], [[Misery]]
 | 2 | Wants to corrupt every magic tree of the World of Twelve through the Great Tree | [[Corruption]], [[Ratathrosk]] | Unknown | Unknown | official | [DOFUS quest step: Meridiawful Power](https://api.dofusdb.fr/quest-steps/2786) (DOFUS quest, via DofusDB) |
 | 3 | The hero removed Corruption's influence in their own time with the power of the god Sadida and the Meridia, and must then seal the Tree of Death in Corruption's dimension | [[Corruption]], [[Hero of the Twelve]] | To stop its influence spreading | Unknown | official | [DOFUS quest step: Death and Renewal](https://api.dofusdb.fr/quest-steps/2787) (DOFUS quest, via DofusDB) |
 | 4 | Has a place in the story released with update 2.54 (a zone and a dungeon) | [[Corruption]] | Game update | 2019-12 | reported | [Gamosaurus: DOFUS 2.54](https://www.gamosaurus.com/?p=19128) |
+| 5 | Came to the Shustuft Crust and raised Vaal'Enthia | [[Corruption]], [[Vaal'Enthia]] | To raise an army of demons | Before the MMO present | official | WAKFU 1.80 game text, key content.75.5397 |
+| 6 | Grows stronger by perverting minds and matter | [[Corruption]] | Unknown | Unknown | official | WAKFU 1.80 game text, key content.75.5395 |
+| 7 | Left the Kingdom of Despair and Vaal'Enthia behind | [[Corruption]], [[Vaal'Enthia]] | Unknown | Before the MMO present | official | WAKFU 1.80 game text, key content.75.5398 |
+| 8 | The god Sadida says Corruption's magic is too close to Sadida's divine essence to be undone by Sadida alone | [[Corruption]], [[Sadida (god)\|Sadida]] | Combined energy of lesser gods of nature is needed | Unknown | reported | [DOFUS quest dialogue: Meridiawful Power](https://dofuswiki.fandom.com/wiki/Meridiawful_Power) (game text copied on the Dofus Wiki) |
+| 9 | Corruption's influence reached Kimbo and Soft Oak in the adventurer's own time | [[Corruption]], Kimbo, [[Soft Oak]] | Unknown | Present of the MMO | reported | [DOFUS quest dialogue: Meridiawful Power](https://dofuswiki.fandom.com/wiki/Meridiawful_Power) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
-None found.
+The French text of WAKFU calls Corruption "elle" (she); the English text of the same lines writes "he".
 
 ## Changes by version
 
@@ -73,3 +78,7 @@ None found.
 - [DOFUS book: Prophecies of Senga Rettun](https://api.dofusdb.fr/documents/618) (DOFUS book, via DofusDB): the prophecy
 - [DOFUS book: Sanctuary Register](https://api.dofusdb.fr/documents/621) (DOFUS book, via DofusDB): the war against them
 - [Krosmoz wiki FR: Guerre](https://krosmoz.fandom.com/fr/wiki/Guerre): gender and update
+- WAKFU 1.80 game text, key content.75.5397 ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, key content.75.5395 ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, key content.75.5398 ([WAKFU](https://www.wakfu.com/))
+- [DOFUS quest dialogue: Meridiawful Power](https://dofuswiki.fandom.com/wiki/Meridiawful_Power) (game text copied on the Dofus Wiki)

@@ -46,6 +46,7 @@ Aerafal guards air. His body is clear as crystal. He laid the [[Emerald Dofus]] 
 | 2 | The [[Emerald Dofus]] is this dragon's egg | [[Aerafal]] | Unknown | Unknown | official | [DOFUS book 417](https://api.dofusdb.fr/documents/417) (DOFUS book, via DofusDB) |
 | 3 | His body is transparent like crystal, as the air became | [[Spiritia]] | Unknown | The Dragon Era | official | [DOFUS book 103](https://api.dofusdb.fr/documents/103) (DOFUS book, via DofusDB) |
 | 4 | After the fight on [[Mount Zinit]], he receives the [[Emerald Dofus]] back | [[Ogrest]] | Ogrest was freed from the eggs | 988-989 | reported | [Krosmoz wiki FR: Aerafal](https://krosmoz.fandom.com/fr/wiki/Aerafal) |
+| 5 | Aerafal is reached at Aerafal's Outcrop by Striches Peak after a fight with the Guardian of the Winds, and agrees to give blood to the guardian of the Emerald Dofus, as an exception, in exchange for the fire from the sky: lightning captured from a storm | [[Aerafal]], Guardian of the Winds | Unknown | Unknown | reported | [DOFUS quest dialogue: Wind Dragon](https://dofuswiki.fandom.com/wiki/Wind_Dragon) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -72,3 +73,4 @@ None found.
 - [DOFUS book 103](https://api.dofusdb.fr/documents/103) (DOFUS book, via DofusDB)
 - [DOFUS book 417](https://api.dofusdb.fr/documents/417) (DOFUS book, via DofusDB)
 - [Krosmoz wiki FR: Aerafal](https://krosmoz.fandom.com/fr/wiki/Aerafal)
+- [DOFUS quest dialogue: Wind Dragon](https://dofuswiki.fandom.com/wiki/Wind_Dragon) (game text copied on the Dofus Wiki)

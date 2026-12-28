@@ -45,6 +45,8 @@ A storm from the [[Ether]] scattered the astral body of [[Prosperus Elementor]],
 | 1 | After an astral body scattered in a storm from the [[Ether]], the mage became aware of the [[Krosmic Balance]] | [[Prosperus Elementor]] | A revelation | Unknown | official | [DOFUS book: Huppermage's Rune](https://api.dofusdb.fr/documents/449) (DOFUS book, via DofusDB) |
 | 2 | The balance showed him the Omnirune | [[Krosmic Balance]] | It needs champions | Unknown | official | [DOFUS book: Huppermage's Rune](https://api.dofusdb.fr/documents/449) (DOFUS book, via DofusDB) |
 | 3 | He is counted among the famous representatives of its disciples, with Jahash and [[Julith Jurgen\|Julith]] | [[Prosperus Elementor]] | Unknown | Unknown | official | [DOFUS book: THE KROSMIC BALANCE](https://api.dofusdb.fr/documents/450) (DOFUS book, via DofusDB) |
+| 4 | Rimanda says Prosperus Elementor built a pyramid in the Ether to lock in a minuscule particle of Void | Rimanda, [[Prosperus Elementor]] | The Void wants to destroy matter and return to Oblivion | Unknown | reported | [DOFUS quest dialogue: The Last Rock](https://dofuswiki.fandom.com/wiki/The_Last_Rock) (game text copied on the Dofus Wiki) |
+| 5 | Rimanda says Prosperus sacrificed himself when a shadow entered the pyramid to free the Void | [[Prosperus Elementor]], [[Shadow]] | To stop the Void being freed | Centuries ago | reported | [DOFUS quest dialogue: The Last Rock](https://dofuswiki.fandom.com/wiki/The_Last_Rock) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -70,3 +72,4 @@ None found.
 
 - [DOFUS book: Huppermage's Rune](https://api.dofusdb.fr/documents/449) (DOFUS book, via DofusDB)
 - [DOFUS book: THE KROSMIC BALANCE](https://api.dofusdb.fr/documents/450) (DOFUS book, via DofusDB)
+- [DOFUS quest dialogue: The Last Rock](https://dofuswiki.fandom.com/wiki/The_Last_Rock) (game text copied on the Dofus Wiki)

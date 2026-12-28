@@ -48,6 +48,7 @@ A guardian chosen to assist [[Xelor (god)]]. Unlike the others he did not look d
 | 4 | Is merciless and crafty and enjoys provoking chaos | [[Brumaire]] | His only pleasure | Unknown | official | WAKFU 1.63 game text, key content.67.342 |
 | 5 | Accompanies Many as a cloud to hunt Arty | [[Brumaire]], [[Many]] | For Djaul | 350 | reported | [Krosmoz FR: Many](https://krosmoz.fandom.com/fr/wiki/Many) |
 | 6 | Called Katar back from the dead | [[Brumaire]], [[Katar]] | He wants to possess the strongest warriors | Unknown | reported | [Wikipédia FR: Dofus (manfra)](https://fr.wikipedia.org/wiki/Dofus_(manfra)) |
+| 7 | A tale says Brumaire launched a Scurvion into the night sky to spread chaos among the Doziak signs, where it became a constellation beside the Kilibriss | [[Brumaire]] | To wreak havoc in the starry sky | Unknown | official | [DOFUS book: Scurvion](https://api.dofusdb.fr/documents/329) (DOFUS book, via DofusDB) |
 
 ## Names and translations
 
@@ -74,3 +75,4 @@ None found.
 - [DOFUS book 106](https://api.dofusdb.fr/documents/106) (DOFUS book, via DofusDB): official books
 - WAKFU 1.63 game text, key content.67.342: game text
 - [Wikipédia FR: Dofus (manfra)](https://fr.wikipedia.org/wiki/Dofus_(manfra)): manga
+- [DOFUS book: Scurvion](https://api.dofusdb.fr/documents/329) (DOFUS book, via DofusDB)

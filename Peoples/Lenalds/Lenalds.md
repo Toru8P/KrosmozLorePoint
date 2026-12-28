@@ -43,6 +43,9 @@ The DOFUS guide calls them an oppressed people; WAKFU text shows them locking a 
 | 4 | A Lenald dojo has two clans in yellow and blue that hate each other | [[Lenalds]] | Unknown | Unknown | official | WAKFU 1.63 game text, key content.63.1426 |
 | 5 | Lenalds celebrate a victory over the Wabbits with drink | [[Lenalds]], [[Wabbits]] | Unknown | Era of Wakfu | official | WAKFU 1.63 game text, key content.63.1515 |
 | 6 | The name refers to Reynard the fox (wiki explanation) | [[Lenalds]] | Unknown | Unknown | reported | [English WAKFU wiki: Lenalds](https://wakfu.fandom.com/wiki/Lenald) |
+| 7 | Ronald says he made a pact with Inali, goddess of lice, spreading her word among the Lenalds in exchange for a Yokai protector | Ronald the Wise Lenald, Inali | For protection | Unknown | reported | [DOFUS quest dialogue: Cursed Disappearance](https://dofuswiki.fandom.com/wiki/Cursed_Disappearance) (game text copied on the Dofus Wiki) |
+| 8 | Ronald says the Lenalds once guarded an immaculate Dofus, until the Pandawas of Feudala conspired with the Wabbits and drove them from their islands | [[Lenalds]], [[Pandawas]], [[Wabbits]] | The Pandawas coveted the Dofus, Ronald says | Unknown | reported | [DOFUS quest dialogue: See Dark Vlad and Die... or Not](https://dofuswiki.fandom.com/wiki/See_Dark_Vlad_and_Die..._or_Not) (game text copied on the Dofus Wiki) |
+| 9 | In exile Ronald hid the Lenalds' egg somewhere on Pandala he thought safe, without reckoning on Dark Vlad and the curse | [[Lenalds]], [[Pandala]], [[Dark Vlad]] | To keep it safe | Unknown | reported | [DOFUS quest dialogue: See Dark Vlad and Die... or Not](https://dofuswiki.fandom.com/wiki/See_Dark_Vlad_and_Die..._or_Not) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -72,3 +75,5 @@ None found.
 - WAKFU 1.63 game text, key content.63.1426: used in the facts table
 - WAKFU 1.63 game text, key content.63.1515: used in the facts table
 - [English WAKFU wiki: Lenalds](https://wakfu.fandom.com/wiki/Lenald): used in the facts table
+- [DOFUS quest dialogue: Cursed Disappearance](https://dofuswiki.fandom.com/wiki/Cursed_Disappearance) (game text copied on the Dofus Wiki)
+- [DOFUS quest dialogue: See Dark Vlad and Die... or Not](https://dofuswiki.fandom.com/wiki/See_Dark_Vlad_and_Die..._or_Not) (game text copied on the Dofus Wiki)

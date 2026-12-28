@@ -47,6 +47,7 @@ As a youth he travelled with Mouche, Biste, Chaille and Cadence; Cadence died wh
 | 3 | Has a son, Agard, with Belladone, who then leaves | [[Lance Dur]] | Unknown | Unknown | reported | [Krosmoz wiki FR: Lance Dur](https://krosmoz.fandom.com/fr/wiki/Lance_Dur) |
 | 4 | Sets off to save his granddaughter Ozie from a witch | [[Lance Dur]] | Kidnapping | About thirty years after Wakfu | reported | [Gameblog: Forgelances](https://www.gameblog.fr/jeu-video/ed/news/dofus-accueille-une-nouvelle-classe-les-forgelances-412187) |
 | 5 | Dies | [[Lance Dur]] | Unknown | 1023 | reported | [Krosmoz wiki FR: Lance Dur](https://krosmoz.fandom.com/fr/wiki/Lance_Dur) |
+| 6 | Is called the Prince by a Forgelance who looks for him in the archipelago | [[Lance Dur]], [[Cyross]] | Unknown | MMO present | official | WAKFU 1.80 game text, key content.75.5599 |
 
 ## Names and translations
 
@@ -72,3 +73,4 @@ None found.
 
 - [Krosmoz wiki FR: Lance Dur](https://krosmoz.fandom.com/fr/wiki/Lance_Dur)
 - [Gameblog: Forgelances](https://www.gameblog.fr/jeu-video/ed/news/dofus-accueille-une-nouvelle-classe-les-forgelances-412187)
+- WAKFU 1.80 game text, key content.75.5599 ([WAKFU](https://www.wakfu.com/))

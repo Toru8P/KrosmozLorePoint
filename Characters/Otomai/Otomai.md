@@ -50,6 +50,9 @@ He raised [[Ogrest]] on [[Otomai Island]] and lost him. In the MMO he meets the 
 | 6 | Penetrates Ogrest's stomach and takes out the six Dofus | [[Otomai]] | To stop the flood | 988 or 989 | reported | [Krosmoz wiki FR: Otomaï](https://krosmoz.fandom.com/fr/wiki/Otoma%C3%AF) |
 | 7 | A group of scholars who explain the flood by science takes his name | [[Otomai's Disciples]] | Unknown | Era of Wakfu | official | WAKFU 1.63 game text, key content.67.98 |
 | 8 | Raised [[Ogrest]] as a son and turned into a [[Mufafah]] and a fly to find him again | [[Otomai]] | Ogrest had disappeared | Unknown | official | [WAKFU devblog: Quest of Otomai's Disciples](https://www.wakfu.com/en/mmorpg/news/devblog/tickets/552193-devblog-quest-otomai-disciples) |
+| 9 | Calls Ogrest his son and tells the adventurer to ask Aguabrial for a Dofus | [[Otomai]], [[Ogrest]], [[Aguabrial]] | To match the power of the [[Last Voyager]] | 977 | official | WAKFU 1.80 game text, key content.75.5032, content.75.5033, content.75.5035, content.75.5037 |
+| 10 | Otomai injected various toxins into a Sadida named Amy to develop a vaccine against all poisons, nearly killing her twice, then left her for dead; she was healed in the Dark Jungle | [[Otomai]], Amy | To develop a vaccine against all kinds of poison | Unknown | official | [DOFUS book: Wanted: Poison Amy](https://api.dofusdb.fr/documents/368) (DOFUS book, via DofusDB) |
+| 11 | Otomai says he still shares the guardianship of the Ochre Dofus with others | [[Otomai]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Reasons of Wrath](https://dofuswiki.fandom.com/wiki/Reasons_of_Wrath) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -76,3 +79,6 @@ None found.
 
 - [Krosmoz wiki FR: Otomaï](https://krosmoz.fandom.com/fr/wiki/Otoma%C3%AF)
 - [WAKFU wiki: Otomaï](https://wakfu.fandom.com/wiki/Otoma%C3%AF)
+- WAKFU 1.80 game text, key content.75.5032, content.75.5033, content.75.5035, content.75.5037 ([WAKFU](https://www.wakfu.com/))
+- [DOFUS book: Wanted: Poison Amy](https://api.dofusdb.fr/documents/368) (DOFUS book, via DofusDB)
+- [DOFUS quest dialogue: Reasons of Wrath](https://dofuswiki.fandom.com/wiki/Reasons_of_Wrath) (game text copied on the Dofus Wiki)

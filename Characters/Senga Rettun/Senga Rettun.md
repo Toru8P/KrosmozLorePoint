@@ -45,6 +45,9 @@ summary: "Scribe who wrote the Eliocalypse prophecies"
 | 1 | Writes that the God-King entrusted the Eliocalypse revelation to dreams | [[God-King]] | To show disciples what is to come | Unknown | official | [The Nice and Not So Nice Prophecies of Senga Rettun, Scribe](https://api.dofusdb.fr/documents/618) (DOFUS book, via DofusDB) |
 | 2 | Predicts that Gaston the Braggart loses his home and faith | Unknown | Unknown | Unknown | official | [The Nice and Not So Nice Prophecies of Senga Rettun, Scribe](https://api.dofusdb.fr/documents/613) (DOFUS book, via DofusDB) |
 | 3 | Predicts the death of ambassador Jowkinson at [[Amakna]] castle | [[Allister]] | Poisoned cake | Unknown | official | [The Nice and Not So Nice Prophecies of Senga Rettun, Scribe](https://api.dofusdb.fr/documents/617) (DOFUS book, via DofusDB) |
+| 4 | Senga Rettun prophesies that the war in Cania will be the worst of the Dofus Era, naming Bonta, Brakmar, Crocoburio and Esra'Ruoy'Dnim | [[Senga Rettun]], [[Crocoburio]], [[Esra'Ruoy'Dnim]] | Unknown | Unknown | official | [DOFUS book: The Nice and Not So Nice Prophecies of Senga Rettun, Scribe](https://api.dofusdb.fr/documents/619) (DOFUS book, via DofusDB) |
+| 5 | Aurelia says nobody knows when Senga Rettun lived; Senga was called a witch and a visionary | Senga Rettun | Unknown | Unknown | reported | [DOFUS quest dialogue: Translucent Dreams](https://dofuswiki.fandom.com/wiki/Translucent_Dreams) (game text copied on the Dofus Wiki) |
+| 6 | Aurelia says the texts of the God-King's library fade from memory and are hard to fix on any medium | [[God-King]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Translucent Dreams](https://dofuswiki.fandom.com/wiki/Translucent_Dreams) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -71,3 +74,5 @@ None found.
 - [The Nice and Not So Nice Prophecies of Senga Rettun, Scribe](https://api.dofusdb.fr/documents/618) (DOFUS book, via DofusDB)
 - [The Nice and Not So Nice Prophecies of Senga Rettun, Scribe](https://api.dofusdb.fr/documents/613) (DOFUS book, via DofusDB)
 - [The Nice and Not So Nice Prophecies of Senga Rettun, Scribe](https://api.dofusdb.fr/documents/617) (DOFUS book, via DofusDB)
+- [DOFUS book: The Nice and Not So Nice Prophecies of Senga Rettun, Scribe](https://api.dofusdb.fr/documents/619) (DOFUS book, via DofusDB)
+- [DOFUS quest dialogue: Translucent Dreams](https://dofuswiki.fandom.com/wiki/Translucent_Dreams) (game text copied on the Dofus Wiki)

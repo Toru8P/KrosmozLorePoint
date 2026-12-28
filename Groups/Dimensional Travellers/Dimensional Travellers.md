@@ -44,6 +44,8 @@ Their first signs were strange disappearances in the months of Flovor and Martal
 | 3 | The Explorancient's real identity is to be revealed to the bosses of the Voyagers | The Explorancient | Unknown | Unknown | official | [DOFUS quest step: Identity Crisis](https://api.dofusdb.fr/quest-steps/2233) (DOFUS quest, via DofusDB) |
 | 4 | The Explorancient falsified the report on a portal generator project, which was then shut down | The Explorancient | To keep the head of research unaware of the team's discovery | Unknown | official | [DOFUS book: Agent Bloude's Journal](https://api.dofusdb.fr/documents/406) (DOFUS book, via DofusDB) |
 | 5 | All the voyagers have caught an illness, some much worse than others | [[Dimensional Travellers]] | Unknown | Unknown | official | [DOFUS book: Wanted: Storclout!](https://api.dofusdb.fr/documents/392) (DOFUS book, via DofusDB) |
+| 6 | Travel between dimensions gives people an illness called Dimensional Sickness | [[Dimensional Travellers]], [[Mishell]] | Unknown | MMO present | official | WAKFU 1.80 game text, key content.75.4951, content.75.4952 |
+| 7 | Four of them lived in Osamosa; their portal closed, one was found dead and three are missing | [[Dimensional Travellers]] | Unknown | Before 977 | official | WAKFU 1.80 game text, key content.75.4926 |
 
 ## Names and translations
 
@@ -71,3 +73,5 @@ None found.
 - [Krosmoz wiki FR: Voyageurs Dimensionnels](https://krosmoz.fandom.com/fr/wiki/Voyageurs_Dimensionnels)
 - [DOFUS book: Espionage Report](https://api.dofusdb.fr/documents/407) (DOFUS book, via DofusDB)
 - [DOFUS quest step: The Entrance To Enurado](https://api.dofusdb.fr/quest-steps/2105) (DOFUS quest, via DofusDB)
+- WAKFU 1.80 game text, key content.75.4951, content.75.4952 ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, key content.75.4926 ([WAKFU](https://www.wakfu.com/))

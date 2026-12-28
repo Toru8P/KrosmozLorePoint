@@ -53,6 +53,8 @@ summary: "Protector of Descendre, the month number 12 of the calendar of the Twe
 | 9 | The Brakmarian Order of the Bleeding Heart has them as Protector | [[Djaul]] | Unknown | Unknown | official | [DOFUS book: Order of the Bleeding Heart](https://api.dofusdb.fr/documents/253) (DOFUS book, via DofusDB) |
 | 10 | A costume shows [[Djaul]], Protector of Descendre and one of the rare demons able to destroy the World of Twelve | [[Djaul]] | Unknown | Unknown | official | WAKFU 1.63 game text, key content.16.14277 |
 | 11 | Captures and murders [[Crail]] | [[Djaul]], [[Crail]] | Unknown | Unknown | official | [krosmoz.com: Djaul](http://web.archive.org/web/20130519083926/http://www.krosmoz.com/fr/3-primitive/1-genese/23-rushu/24-djaul) |
+| 12 | A rock in the Pabong Fields of Brakmar is called Djaul's Tooth | [[Djaul]], [[Brakmar]] | Unknown | MMO present | official | WAKFU 1.55 game text, key content.63.2367; WAKFU 1.80 game text, key content.35.6239 |
+| 13 | A tale says the protector of Descendre kicked an arrogant Centoror Perceptor into the sky, creating the Centoror constellation next to the Scurvion | [[Djaul]] | The Centoror demanded his spoils as tax | Unknown | official | [DOFUS book: Centoror](https://api.dofusdb.fr/documents/330) (DOFUS book, via DofusDB) |
 
 ## Names and translations
 
@@ -85,3 +87,5 @@ None found.
 - [DOFUS book: Order of the Bleeding Heart](https://api.dofusdb.fr/documents/253) (DOFUS book, via DofusDB)
 - WAKFU 1.63 game text, key content.16.14277
 - [krosmoz.com: Djaul](http://web.archive.org/web/20130519083926/http://www.krosmoz.com/fr/3-primitive/1-genese/23-rushu/24-djaul): read in the saved copy
+- WAKFU 1.55 game text, key content.63.2367; WAKFU 1.80 game text, key content.35.6239 ([WAKFU](https://www.wakfu.com/))
+- [DOFUS book: Centoror](https://api.dofusdb.fr/documents/330) (DOFUS book, via DofusDB)

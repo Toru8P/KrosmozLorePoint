@@ -42,6 +42,7 @@ A milk delivery list names a resident there.
 | 1 | It is one of the four villages around Pandala village | [[Pandala]] | Unknown | Age of the Dofus | official | [How to Travel Without Ever Losing Your Way](https://api.dofusdb.fr/documents/128) (DOFUS book, via DofusDB) |
 | 2 | A mimilk delivery is addressed to Anatakwa there | Anatakwa | Delivery | Unknown | official | [Mimilk Delivery List](https://api.dofusdb.fr/documents/646) (DOFUS book, via DofusDB) |
 | 3 | It became one of five zones of the reworked island | [[Pandala]] | Game rework | 2020 | reported | [JeuxOnLine, 5 June 2020](https://dofus.jeuxonline.info/actualite/58010/refonte-ile-pandala-premieres-informations) |
+| 4 | The Daimya says Terrdalans mine their own ore and forge magic tankards that stop fermented bamboo milk causing hangovers | [[Pandawas]] | Unknown | Unknown | reported | [DOFUS quest dialogue: In the Name of Art](https://dofuswiki.fandom.com/wiki/In_the_Name_of_Art) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -68,3 +69,4 @@ None found.
 - [How to Travel Without Ever Losing Your Way](https://api.dofusdb.fr/documents/128): facts above
 - [Mimilk Delivery List](https://api.dofusdb.fr/documents/646): facts above
 - [JeuxOnLine, 5 June 2020](https://dofus.jeuxonline.info/actualite/58010/refonte-ile-pandala-premieres-informations): facts above
+- [DOFUS quest dialogue: In the Name of Art](https://dofuswiki.fandom.com/wiki/In_the_Name_of_Art) (game text copied on the Dofus Wiki)

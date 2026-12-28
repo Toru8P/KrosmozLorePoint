@@ -42,6 +42,8 @@ Laid by the water dragon. [[Djaul]] later tricked him into laying a second egg t
 | 3 | Encircled by the purest water | [[Aguabrial]] | Unknown | Unknown | official | WAKFU 1.63 game text, key content.67.925 |
 | 4 | Lay under [[Aguabrial]]'s hoard and lost its rhythm after [[Bolgrot]]'s birth | [[Aguabrial]] | [[Djaul]]'s trick | Ten years after the guardians were chosen | official | [DOFUS book 106](https://api.dofusdb.fr/documents/106) (DOFUS book, via DofusDB) |
 | 5 | In WAKFU it can be given by Aguabrial and might bring a threat like Bolgrot | [[Aguabrial]] | Unknown | Unknown | official | WAKFU 1.94 game data, item 28417 |
+| 6 | Aguabrial had made two: one is held by Ogrest, the other hatched Bolgrot | [[Aguabrial]], [[Ogrest]], [[Bolgrot]] | Unknown | Before 977 | official | WAKFU 1.80 game text, key content.75.5035 |
+| 7 | The adventurer receives another one and uses it for a time loop | [[Aguabrial]], The adventurer | To beat the [[Last Voyager]] | 977 | official | WAKFU 1.80 game text, key quest.chuchoku.06.03, content.75.5037, content.76.12344 |
 
 ## Names and translations
 
@@ -68,3 +70,5 @@ None found.
 - [DOFUS book 751](https://api.dofusdb.fr/documents/751) (DOFUS book, via DofusDB)
 - [DOFUS book 417](https://api.dofusdb.fr/documents/417) (DOFUS book, via DofusDB)
 - [Krosmoz wiki FR: Dofus Primordiaux](https://krosmoz.fandom.com/fr/wiki/Dofus_Primordiaux)
+- WAKFU 1.80 game text, key content.75.5035 ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, key quest.chuchoku.06.03, content.75.5037, content.76.12344 ([WAKFU](https://www.wakfu.com/))

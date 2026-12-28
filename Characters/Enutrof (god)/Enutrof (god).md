@@ -54,6 +54,7 @@ Enutrof is one of the gods who first took shape at [[Incarnam]] ([[Arrival of th
 | 9 | He helped push the dragons to love so that Dofus would be laid | [[Enutrof (god)\|Enutrof]], [[Sram (god)\|Sram]], [[Sadida (god)\|Sadida]] | Without Dofus the world would fall into chaos | Before the [[Creation of the Primordial Dofus]] | official | [The Dofus Era](https://api.dofusdb.fr/documents/104) (DOFUS book, via DofusDB) |
 | 10 | He lost sleep over Eniripsa's flask and was healed when she gave it to him | [[Enutrof (god)\|Enutrof]], [[Eniripsa (god)\|Eniripsa]] | Greed | When [[Incarnam]] was young | official | [Eniripsa's Flask](https://api.dofusdb.fr/documents/282) (DOFUS book, via DofusDB) |
 | 11 | The wiki timeline credits him with creating the Kama currency | [[Enutrof (god)\|Enutrof]] | Unknown | About -5990 (wiki, source not given) | reported | [Krosmoz wiki EN: Timeline](https://krosmoz.fandom.com/wiki/Timeline) |
+| 12 | Wants everyone to be able to mint their own coins | [[Enutrof (god)\|Enutrof]] | Unknown | Since [[Ogrest's Chaos]] | official | WAKFU 1.55 game text, key content.75.195 |
 
 ## Names and translations
 
@@ -61,7 +62,7 @@ None found.
 
 ## Changes by version
 
-None found.
+- [[WAKFU drops the ferryman of Incarnam]]
 
 ## Canon conflicts
 
@@ -86,3 +87,4 @@ None found.
 - [Eniripsa's Flask](https://api.dofusdb.fr/documents/282) (DOFUS book, via DofusDB)
 - [Xelor's Divine Clock](https://api.dofusdb.fr/documents/105) (DOFUS book, via DofusDB)
 - [Krosmoz wiki EN: Timeline](https://krosmoz.fandom.com/wiki/Timeline)
+- WAKFU 1.55 game text, key content.75.195 ([WAKFU](https://www.wakfu.com/))

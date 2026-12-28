@@ -48,6 +48,13 @@ Seduced by the doll Ibago he laid the [[Ivory Dofus]]. In 132 Hyrkul hunted and 
 | 4 | Reborn after 515 years thanks to a hero | Unknown | Unknown | 647 | reported | [Krosmoz wiki FR: Dardondakal](https://krosmoz.fandom.com/fr/wiki/Dardondakal) |
 | 5 | Said to whiten the Ivory Dofus with his breath every morning | [[Dardondakal]] | An old trick of his grandmother | Unknown | official | WAKFU 1.94 game data, item 31361 |
 | 6 | Recovered his Dofus after the battle on [[Mount Zinit]] | [[Ogrest]] | Ogrest was freed | 988-989 | reported | [Krosmoz wiki FR: Dardondakal](https://krosmoz.fandom.com/fr/wiki/Dardondakal) |
+| 7 | The White Dragon seems to have accepted a decision of Thanatena | [[Dardondakal]], [[Thanatena]] | Unknown | Unknown | official | [DOFUS quest: Norrdeal](https://api.dofusdb.fr/quest-steps/2547) (DOFUS quest, via DofusDB) |
+| 8 | According to Meriana, Dardondakal is ready to entrust the Ivory Dofus to a Twelvian | [[Dardondakal]], [[Meriana]] | Unknown | Unknown | official | [DOFUS quest: The White Dragon](https://api.dofusdb.fr/quest-steps/2543) (DOFUS quest, via DofusDB) |
+| 9 | Joris notes that Dardondakal's breath of light revealed four columns, said to be on Moon Island, the Wabbit Islands, Otomai Island and hidden in south-east Amakna | [[Dardondakal]], Joris | Unknown | Unknown | official | [DOFUS book: Joris's Notes](https://api.dofusdb.fr/documents/756) (DOFUS book, via DofusDB) |
+| 10 | A Brakmar militiaman says the skull exhibited there is Dardondakal's and that Hyrkul killed the dragon | [[Dardondakal]], [[Hyrkul]], [[Brakmar]] | Unknown | Unknown | reported | [DOFUS quest dialogue: The White Dragon](https://dofuswiki.fandom.com/wiki/The_White_Dragon) (game text copied on the Dofus Wiki) |
+| 11 | Osamodas's disciples used to be allowed to perform sacred rites before Dardondakal's skull in Brakmar; that is over | [[Dardondakal]], [[Brakmar]] | Unknown | In the past | reported | [DOFUS quest dialogue: The White Dragon](https://dofuswiki.fandom.com/wiki/The_White_Dragon) (game text copied on the Dofus Wiki) |
+| 12 | A Sacrier in Externam says Hyrkul sent them to warn the adventurer off, because Hyrkul wants Dardondakal to stay dead | [[Hyrkul]], [[Dardondakal]] | Unknown | Unknown | reported | [DOFUS quest dialogue: The Grey Country](https://dofuswiki.fandom.com/wiki/The_Grey_Country) (game text copied on the Dofus Wiki) |
+| 13 | Joris says Dardondakal passed over centuries ago and survives as a spirit that shows himself only when he wishes | [[Dardondakal]], [[Joris Jurgen]] | Unknown | Centuries ago | reported | [DOFUS quest dialogue: The White Dragon](https://dofuswiki.fandom.com/wiki/The_White_Dragon) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -74,3 +81,8 @@ None found.
 - [DOFUS book 103](https://api.dofusdb.fr/documents/103) (DOFUS book, via DofusDB)
 - [Krosmoz wiki FR: Dardondakal](https://krosmoz.fandom.com/fr/wiki/Dardondakal)
 - WAKFU 1.94 game data, item 31361
+- [DOFUS quest: Norrdeal](https://api.dofusdb.fr/quest-steps/2547) (DOFUS quest, via DofusDB)
+- [DOFUS quest: The White Dragon](https://api.dofusdb.fr/quest-steps/2543) (DOFUS quest, via DofusDB)
+- [DOFUS book: Joris's Notes](https://api.dofusdb.fr/documents/756) (DOFUS book, via DofusDB)
+- [DOFUS quest dialogue: The White Dragon](https://dofuswiki.fandom.com/wiki/The_White_Dragon) (game text copied on the Dofus Wiki)
+- [DOFUS quest dialogue: The Grey Country](https://dofuswiki.fandom.com/wiki/The_Grey_Country) (game text copied on the Dofus Wiki)

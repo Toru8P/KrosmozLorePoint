@@ -39,3 +39,7 @@ The studio timeline image and the DOFUS book.
 ## Added from Ankama's timeline board
 
 The board has a separate card for the crown: 536. It puts the visit of the goddess and the guild in 512 and the capture in 513. This supports version B. Source: [[Ankama timeline board]], photo 4.
+
+## Added from a DOFUS book
+
+A book on guilds dates the coronation to 6 Javian 536 and says that forty-two guilds were created that day. So version B now has an official text. Source: [DOFUS book: About Guilds](https://api.dofusdb.fr/documents/659) (DOFUS book, via DofusDB)

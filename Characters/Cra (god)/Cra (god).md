@@ -52,6 +52,7 @@ Cra is one of the gods who first took shape at [[Incarnam]] ([[Arrival of the go
 | 7 | She asked the quarrelling gods to turn their attention to the newborn world | [[Cra (god)\|Cra]] | The newborn world deserves their attention | At the founding | official | [The Choice of the Gods](https://api.dofusdb.fr/documents/102) (DOFUS book, via DofusDB) |
 | 8 | The wiki says she is one of the oldest goddesses, taken in with eleven others by the Great Goddess, then helped make [[Necromonde]] | [[Cra (god)\|Cra]], [[Great Goddess]] | Unknown | Primitive Age | reported | [Krosmoz wiki FR: Crâ](https://krosmoz.fandom.com/fr/wiki/Cr%C3%A2) |
 | 9 | The wiki says the gods banished the Great Goddess to [[Necromonde]], with Cra among them | [[Cra (god)\|Cra]], [[Great Goddess]] | Her affair with the Great Dragon and her own world | Unknown | reported | [Krosmoz wiki FR: Crâ](https://krosmoz.fandom.com/fr/wiki/Cr%C3%A2) |
+| 10 | Cra says that giving the blue api to the Venerable One threatened a pact between her and Osamodas | [[Cra (god)\|Cra]], [[Osamodas (god)\|Osamodas]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Prey to the Truths](https://dofuswiki.fandom.com/wiki/Prey_to_the_Truths) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -82,3 +83,4 @@ None found.
 - [Krosmoz wiki FR: Crâ](https://krosmoz.fandom.com/fr/wiki/Cr%C3%A2)
 - [Cra's Api](https://api.dofusdb.fr/documents/278) (DOFUS book, via DofusDB)
 - [Xelor's Divine Clock](https://api.dofusdb.fr/documents/105) (DOFUS book, via DofusDB)
+- [DOFUS quest dialogue: Prey to the Truths](https://dofuswiki.fandom.com/wiki/Prey_to_the_Truths) (game text copied on the Dofus Wiki)

@@ -55,6 +55,10 @@ Osamodas is one of the gods who first took shape at [[Incarnam]] ([[Arrival of t
 | 10 | Osamodas claim a distant kinship with dragons and their tails look dragon-like | [[Osamodas]] | Unknown | Unknown | official | [Osamodas' Whip](https://api.dofusdb.fr/documents/219) (DOFUS book, via DofusDB) |
 | 11 | Osamodas cursed a [[Iops\|Iop]] dragon hunter into a larva and ate him for cutting his pet's tails | [[Osamodas (god)\|Osamodas]] | The hunter attacked his favourite | Unknown | official | [Osamodas's Forked Tails](https://api.dofusdb.fr/documents/284) (DOFUS book, via DofusDB) |
 | 12 | In a 2008 interview Tot called the god Osamodas a pillar of WAKFU | Tot | Explaining the Osamodas class | 2008-06-21 (real date) | staff | [JeuxOnLine interview of Tot, 2008-06-21](https://dofus.jeuxonline.info/article/2048/projets-ankama-interview-tot) |
+| 13 | Osamodas followers light draconic candles to beg the help of Helioboros, Ouronigride, Spiritia and their descendants | [[Helioboros]], [[Ouronigride]], [[Spiritia]] | Unknown | Unknown | reported | [DOFUS quest dialogue: The White Dragon](https://dofuswiki.fandom.com/wiki/The_White_Dragon) (game text copied on the Dofus Wiki) |
+| 14 | Osamodas admits that his peat bog servant killed the forest dragon Terrakourial, who went looking for the egg the god had taken | [[Osamodas (god)\|Osamodas]], [[Terrakourial]], [[Tyzerion]] | Terrakourial had refused him a Dofus | Unknown | reported | [DOFUS quest dialogue: A Time for Secrets](https://dofuswiki.fandom.com/wiki/A_Time_for_Secrets) (game text copied on the Dofus Wiki) |
+| 15 | Osamodas adopted Terrakourial's daughter Tylezia to replace her father and kept the truth from her | [[Osamodas (god)\|Osamodas]], [[Tylezia]], [[Terrakourial]] | To make up for the tragedy | Unknown | reported | [DOFUS quest dialogue: A Time for Secrets](https://dofuswiki.fandom.com/wiki/A_Time_for_Secrets) (game text copied on the Dofus Wiki) |
+| 16 | Osamodas says Xelor knows what happened to Terrakourial and keeps silent | [[Osamodas (god)\|Osamodas]], [[Xelor (god)\|Xelor]] | Unknown | Unknown | reported | [DOFUS quest dialogue: A Time for Secrets](https://dofuswiki.fandom.com/wiki/A_Time_for_Secrets) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -89,3 +93,5 @@ None found.
 - [Osamodas's Forked Tails](https://api.dofusdb.fr/documents/284) (DOFUS book, via DofusDB)
 - [Xelor's Divine Clock](https://api.dofusdb.fr/documents/105) (DOFUS book, via DofusDB)
 - [JeuxOnLine interview of Tot, 2008-06-21](https://dofus.jeuxonline.info/article/2048/projets-ankama-interview-tot)
+- [DOFUS quest dialogue: The White Dragon](https://dofuswiki.fandom.com/wiki/The_White_Dragon) (game text copied on the Dofus Wiki)
+- [DOFUS quest dialogue: A Time for Secrets](https://dofuswiki.fandom.com/wiki/A_Time_for_Secrets) (game text copied on the Dofus Wiki)

@@ -53,6 +53,7 @@ Feca is one of the gods who first took shape at [[Incarnam]] ([[Arrival of the g
 | 8 | She drew her shield closer when Rushu mocked the gods about the pact | [[Feca (god)\|Feca]], [[Rushu]] | Unknown | When the Dofus were new | official | [Six Dofus](https://api.dofusdb.fr/documents/113) (DOFUS book, via DofusDB) |
 | 9 | She beat an artist who mocked her with a drawing and left her staff and shield behind on [[Incarnam]] | [[Feca (god)\|Feca]] | He made fun of her request | Unknown | official | [Feca's Staff and Shield](https://api.dofusdb.fr/documents/283) (DOFUS book, via DofusDB) |
 | 10 | The wiki names [[Otomai]] and [[Black Bump]] as her demigod sons | [[Feca (god)\|Feca]], [[Otomai]] | Unknown | Unknown | reported | [Krosmoz wiki FR: Féca](https://krosmoz.fandom.com/fr/wiki/F%C3%A9ca) |
+| 11 | A tale says Feca, resting on Otomai Island, struck a crab that pinched her toe into the sky, creating the Craboral constellation | [[Feca (god)\|Feca]], [[Otomai Island]] | Anger at being pinched | Unknown | official | [DOFUS book: Craboral](https://api.dofusdb.fr/documents/325) (DOFUS book, via DofusDB) |
 
 ## Names and translations
 
@@ -84,3 +85,4 @@ None found.
 - [Feca's Staff and Shield](https://api.dofusdb.fr/documents/283) (DOFUS book, via DofusDB)
 - [Six Dofus](https://api.dofusdb.fr/documents/113) (DOFUS book, via DofusDB)
 - [Xelor's Divine Clock](https://api.dofusdb.fr/documents/105) (DOFUS book, via DofusDB)
+- [DOFUS book: Craboral](https://api.dofusdb.fr/documents/325) (DOFUS book, via DofusDB)

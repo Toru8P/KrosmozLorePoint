@@ -47,6 +47,7 @@ When settlers burned the forests, one part north-west of Amakna could not be des
 | 3 | Pouchecot once made it bend double with laughter | [[Pouchecot]] | A joke | Unknown | official | [The Protectors of the Months](https://api.dofusdb.fr/documents/241) (DOFUS book, via DofusDB) |
 | 4 | It is listed as a previous owner of the Turquoise Dofus, with the Dragon Pig and Dodge | [[Soft Oak]] | Unknown | Unknown | official | [The Turquoise Dofus](https://api.dofusdb.fr/documents/751) (DOFUS book, via DofusDB) |
 | 5 | It dies in battle against Nox | [[Soft Oak]], [[Nox]] | Nox hunted [[Wakfu]] | 981 | reported | [Krosmoz wiki FR: Chêne Mou](https://krosmoz.fandom.com/fr/wiki/Ch%C3%AAne_Mou) |
+| 6 | Soft Oak says he has lived with rage for years and channelled it thanks to Silvosse | [[Soft Oak]], [[Silvosse]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Meridiawful Power](https://dofuswiki.fandom.com/wiki/Meridiawful_Power) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -74,3 +75,4 @@ None found.
 - [The Protectors of the Months](https://api.dofusdb.fr/documents/241): facts above
 - [The Turquoise Dofus](https://api.dofusdb.fr/documents/751): facts above
 - [Krosmoz wiki FR: Chêne Mou](https://krosmoz.fandom.com/fr/wiki/Ch%C3%AAne_Mou): facts above
+- [DOFUS quest dialogue: Meridiawful Power](https://dofuswiki.fandom.com/wiki/Meridiawful_Power) (game text copied on the Dofus Wiki)

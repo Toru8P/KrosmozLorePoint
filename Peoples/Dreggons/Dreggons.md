@@ -43,6 +43,9 @@ Beneath the old village of Amakna lay the Dreggon Sanctuary. Its discoverers bre
 | 4 | Osamodas resolved to punish the breeders and the gods reopened the sanctuary | [[Osamodas (god)]] | To make them wise | Long ago | official | [How to Travel Without Ever Losing Your Way](https://api.dofusdb.fr/documents/146) (DOFUS book, via DofusDB) |
 | 5 | Expedition members woke Grozilla and Grasmera, probably the parents of the Dreggons | [[Grozilla]], [[Grasmera]] | Exploring the Pinki Crater | Unknown | official | [Project Vulkania](https://api.dofusdb.fr/documents/245) (DOFUS book, via DofusDB) |
 | 6 | Madreggons can be domesticated but are sterile | [[Dreggons]] | Unknown | Age of the Dofus | official | [Of Sauroshells and Dreggons](https://api.dofusdb.fr/documents/244) (DOFUS book, via DofusDB) |
+| 7 | Zeurg says Amaknians enslaved the Dreggons trying to create a Dofus and thought they had succeeded when they found a Dragostess brooding on the Vulbis | [[Dreggons]], [[Vulbis Dofus]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Mother of the Dreggons](https://dofuswiki.fandom.com/wiki/Mother_of_the_Dreggons) (game text copied on the Dofus Wiki) |
+| 8 | Zeurg says Crocabulia is only the Dreggons' guardian and that Osamodas decreed their mother's identity stay a mystery | [[Crocabulia]], [[Osamodas (god)\|Osamodas]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Mother of the Dreggons](https://dofuswiki.fandom.com/wiki/Mother_of_the_Dreggons) (game text copied on the Dofus Wiki) |
+| 9 | Ziho says Amakna village was built on top of the Dreggons' Sanctuary to conceal it, and its people forgot what their ancestors had done | [[Dreggons]] | To hide the wrongdoing, Ziho suggests | Unknown | reported | [DOFUS quest dialogue: Nabur's Lost Love](https://dofuswiki.fandom.com/wiki/Nabur%27s_Lost_Love) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -69,3 +72,5 @@ None found.
 - [Of Sauroshells and Dreggons](https://api.dofusdb.fr/documents/244): facts above
 - [How to Travel Without Ever Losing Your Way](https://api.dofusdb.fr/documents/146): facts above
 - [Project Vulkania](https://api.dofusdb.fr/documents/245): facts above
+- [DOFUS quest dialogue: Mother of the Dreggons](https://dofuswiki.fandom.com/wiki/Mother_of_the_Dreggons) (game text copied on the Dofus Wiki)
+- [DOFUS quest dialogue: Nabur's Lost Love](https://dofuswiki.fandom.com/wiki/Nabur%27s_Lost_Love) (game text copied on the Dofus Wiki)

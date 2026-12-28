@@ -41,6 +41,7 @@ The note of a DOFUS writer says Goblins sow chaos without meaning to and that th
 | 2 | King Dazahk of the Freezammers lists total eradication of Goblins as redress | [[King Dazahk]], [[Stubbyobs]] | Unknown | Unknown | official | [King Dazahk's Bible](https://api.dofusdb.fr/documents/562) (DOFUS book, via DofusDB) |
 | 3 | A goblin horde attacked Bontarian outposts; forty knights died | [[Goblins]], [[Bonta]] | Unknown | Time of the Crimson Dawn story | official | [The Crimson Dawn (part 1)](https://api.dofusdb.fr/documents/275) (DOFUS book, via DofusDB) |
 | 4 | Goblin miners demand doubled wages from Bworkemada | [[Goblins]], Bworkemada | The miners feel exploited | Unknown | official | [DOFUS quest step 2513](https://api.dofusdb.fr/quest-steps/2513) |
+| 5 | A note signed H. claims Goblins are essential to the balance of the Krosmoz, which without them would lack the grain of folly that gives the universe its flavour | [[Goblins]] | Unknown | Unknown | official | [DOFUS book: Don't forget the Goblins!](https://api.dofusdb.fr/documents/680) (DOFUS book, via DofusDB) |
 
 ## Names and translations
 
@@ -68,3 +69,4 @@ None found.
 - [King Dazahk's Bible](https://api.dofusdb.fr/documents/562) (DOFUS book, via DofusDB): used in the facts table
 - [The Crimson Dawn (part 1)](https://api.dofusdb.fr/documents/275) (DOFUS book, via DofusDB): used in the facts table
 - [DOFUS quest step 2513](https://api.dofusdb.fr/quest-steps/2513): used in the facts table
+- [DOFUS book: Don't forget the Goblins!](https://api.dofusdb.fr/documents/680) (DOFUS book, via DofusDB)

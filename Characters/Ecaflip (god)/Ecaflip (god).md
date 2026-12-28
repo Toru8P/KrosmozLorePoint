@@ -52,6 +52,7 @@ Ecaflip is one of the gods who first took shape at [[Incarnam]] ([[Arrival of th
 | 7 | He tried to settle a quarrel between [[Iop (god)\|Iop]] and Xelor by coin toss | [[Ecaflip (god)\|Ecaflip]] | To stop the dispute | At the founding | official | [The Choice of the Gods](https://api.dofusdb.fr/documents/102) (DOFUS book, via DofusDB) |
 | 8 | The wiki lists many demigod children, among them [[Kerubim Crepin\|Kerubim]], [[Atcham Crepin\|Atcham]] and [[Ush Galesh]] | [[Ecaflip (god)\|Ecaflip]] | Unknown | Unknown | reported | [Krosmoz wiki FR: Demi-Dieux](https://krosmoz.fandom.com/fr/wiki/Demi-Dieux) |
 | 9 | In Tot's 2008 WAKFU concept, Ecaflip and Sacrier had fused into one god, the Ecrieur | Tot, [[Sacrier (god)\|Sacrier]] | Gods merged to survive without followers (concept) | 2008-06-21 (real date) | staff | [JeuxOnLine interview of Tot, 2008-06-21](https://dofus.jeuxonline.info/article/2048/projets-ankama-interview-tot) |
+| 10 | A tale says the god Ecaflip made a Bow Meow beautiful; it licked its coat off and the flying tufts became stars | [[Ecaflip (god)\|Ecaflip]] | The Bow Meow wanted to shine even brighter | Unknown | official | [DOFUS book: Bow Meow](https://api.dofusdb.fr/documents/326) (DOFUS book, via DofusDB) |
 
 ## Names and translations
 
@@ -84,3 +85,4 @@ None found.
 - [Krosmoz wiki FR: Demi-Dieux](https://krosmoz.fandom.com/fr/wiki/Demi-Dieux)
 - [JeuxOnLine interview of Tot, 2008-06-21](https://dofus.jeuxonline.info/article/2048/projets-ankama-interview-tot)
 - [Xelor's Divine Clock](https://api.dofusdb.fr/documents/105) (DOFUS book, via DofusDB)
+- [DOFUS book: Bow Meow](https://api.dofusdb.fr/documents/326) (DOFUS book, via DofusDB)

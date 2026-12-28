@@ -50,6 +50,8 @@ For [[DOFUS (MMORPG)]] a fan guide of December 2026 shows the in-game date 11/12
 | 8 | WAKFU shows year = server year minus 1042 (minus one more in January and February, except 29 February) | [[WAKFU (MMORPG)]] | Unknown | Version 1.63 | official | WAKFU 1.63, in-game time command |
 | 9 | A December 2026 fan guide shows the in-game date 11/12/656 | [[DOFUS (MMORPG)]] | Unknown | 2026-12 | reported | [Dofus pour les noobs: Calendrier de l'Avent 656](https://www.dofuspourlesnoobs.com/calendrier-de-lavent-656.html) |
 | 10 | Javian is the start of the new year | Unknown | Unknown | Each year | official | [DOFUS book: Folkloric Chronicles](https://api.dofusdb.fr/documents/362) (DOFUS book, via DofusDB) |
+| 11 | The astrologer Yova Etna lists twelve Doziak signs: Gobball, Minotoror, Dopples, Craboral, Bow Meow, Bworkette, Kilibriss, Scurvion, Centoror, Seadragon, Puddly, Snappers | Yova Etna | Unknown | Unknown | official | [DOFUS book: Astrology Lesson](https://api.dofusdb.fr/documents/334) (DOFUS book, via DofusDB) |
+| 12 | Yova Etna dates the signs from Gobball (21 Martalo - 20 Aperirel) round to Snappers (19 Flovor - 20 Martalo) | Yova Etna | Unknown | Unknown | official | [DOFUS book: Astrology Lesson](https://api.dofusdb.fr/documents/334) (DOFUS book, via DofusDB) |
 
 ## Names and translations
 
@@ -81,3 +83,4 @@ None found.
 - WAKFU 1.63, in-game time command
 - [Dofus pour les noobs: Calendrier de l'Avent 656](https://www.dofuspourlesnoobs.com/calendrier-de-lavent-656.html)
 - [DOFUS book: Folkloric Chronicles](https://api.dofusdb.fr/documents/362) (DOFUS book, via DofusDB)
+- [DOFUS book: Astrology Lesson](https://api.dofusdb.fr/documents/334) (DOFUS book, via DofusDB)
