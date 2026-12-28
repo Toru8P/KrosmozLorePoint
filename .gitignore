@@ -2,8 +2,10 @@
 .obsidian/workspace*.json
 .obsidian/graph.json
 .obsidian/cache
-.obsidian/plugins/
-.obsidian/community-plugins.json
+.obsidian/plugins/*
+# The one plugin that belongs to the vault. Its data.json only holds your own view settings.
+!.obsidian/plugins/lore-timeline/
+.obsidian/plugins/lore-timeline/data.json
 .trash/
 
 # Python, from _tools/

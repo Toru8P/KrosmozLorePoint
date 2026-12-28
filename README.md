@@ -23,6 +23,7 @@ More than 1,400 notes and 4,600 facts, as of December 2026. Good places to start
 | I want to... | Open |
 |---|---|
 | Follow the story in order | [Timeline](Timeline.md) |
+| Explore the story as a map you can click | [Lore Timeline](#explore-the-lore-timeline), in Obsidian |
 | Look up a character | [Characters](Characters/), for example [Nox](Characters/Nox/Nox.md) |
 | Look up a place, people or object | [Places](Places/), [Peoples](Peoples/), [Objects](Objects/) |
 | See where sources contradict each other | [Canon Conflicts](Canon%20Conflicts.md) |
@@ -42,7 +43,21 @@ More than 1,400 notes and 4,600 facts, as of December 2026. Good places to start
 1. On the GitHub page, press **Code**, then **Download ZIP**, and unzip it. If you use Git, clone it instead.
 2. Install the free [Obsidian](https://obsidian.md) app, and keep it up to date: some tables need a recent version.
 3. In Obsidian, choose **Open folder as vault** and pick the unzipped folder.
-4. Open the note called **Home**.
+4. Obsidian asks if you trust the plugins of this vault. There is one, the Lore Timeline described below. The rest of the vault works without it too.
+5. Open the note called **Home**.
+
+### Explore the Lore Timeline
+
+The vault comes with its own Obsidian plugin. Click the **signpost** icon on the left, then **Show me around** for a short tour. [See it move in the guide](https://toru8p.github.io/KrosmozLorePoint/#guide-timeline).
+
+- **Lore map:** the whole history on one line. Click a dot to read what happened, or a name to follow it through time.
+- **Walk the story:** one event at a time, with paths to what came before, after, and beside it.
+- **Games, series and books:** what came out when, and who made it.
+- **Fun fact** and **Surprise me**, for when you don't know where to start.
+
+**To turn it on**, choose *Trust author and enable plugins* when Obsidian asks. If you said no before: **Settings > Community plugins > Turn on community plugins**, then switch on **Lore Timeline**.
+
+It only reads the notes of this vault. It never changes them and never goes online, and [its code](.obsidian/plugins/lore-timeline/main.js) is there for anyone to read.
 
 ## How far to trust a fact
 
