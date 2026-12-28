@@ -1,0 +1,30 @@
+name: Report a mistake
+description: A wrong fact, a typo, a dead link or a bad translation.
+title: "Mistake: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Thank you for helping. Fill in what you know. Short answers are fine.
+  - type: input
+    id: note
+    attributes:
+      label: Which note is it in?
+      description: The name of the note, and the fact number if there is one.
+      placeholder: Nox, fact 5
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong?
+      description: Say what the note says now and what it should say.
+      placeholder: The note says he was born about 750, but ...
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Where can we check it?
+      description: A link, or the work with its episode, chapter or page. If you have no source, leave this empty and we will look for one.
+      placeholder: Wakfu (TV series), season 1, episode 26

@@ -1,0 +1,73 @@
+---
+tags: [character]
+type: character
+aliases: []
+name_en: "Imagiro"
+name_fr: "Imagiro"
+name_es: 
+name_de: 
+name_pt: 
+name_ja: 
+name_ru: "Имагиро"
+name_ru_from: "ours"
+kind: dragon
+status: alive
+era: "Age of the Dofus"
+first_seen: "[[DOFUS (MMORPG)]]"
+summary: "The white dragon born from the split soul of Pandala's dragon"
+---
+# Imagiro
+
+> [[Imagiro]] is the white dragon that came from the soul of [[Imagirorukam]].
+
+## Profile
+
+| | |
+|---|---|
+| Kind | White dragon |
+| People or class | Unknown |
+| Family | Twin of [[Orukam]] |
+| Groups | Unknown |
+| Home | Ether, [[Pandala]] |
+| Born | Unknown |
+| Died | Unknown |
+| Powers | Unknown |
+| Appears in | [[DOFUS (MMORPG)]] |
+
+## Story
+
+Both twins are weak after the split. The hero must gather the dragons' breaths and the goddess's approval to reopen the secret garden where the two can become one. [[Imagiro]] is guardian of the Dorigami.
+
+## Facts
+
+| # | What | Who | Why | When | Status | Source |
+|---|---|---|---|---|---|---|
+| 1 | Is the white half of the soul of [[Imagirorukam]] | [[Imagiro]], [[Imagirorukam]] | The split during time travel | After the Eliocalypse story | reported | [Krosmoz wiki FR: Imagiro](https://krosmoz.fandom.com/fr/wiki/Imagiro) |
+| 2 | Lives in the Ether and is allied with its twin | [[Imagiro]] | Unknown | Unknown | reported | [Krosmoz wiki FR: Imagiro](https://krosmoz.fandom.com/fr/wiki/Imagiro) |
+| 3 | Is the White Dragon of Pandala; its Dofus, the [[Dorigami]], has disappeared | [[Imagiro]], [[Dorigami]] | Unknown | Unknown | official | [DOFUS quest step: Cursed Disappearance](https://api.dofusdb.fr/quest-steps/2835) (DOFUS quest, via DofusDB) |
+| 4 | Has lost part of itself and its history, like its twin | [[Imagiro]], [[Orukam]] | Unknown | Unknown | official | [DOFUS quest step: Two Breaths, One Inhalation](https://api.dofusdb.fr/quest-steps/2859) (DOFUS quest, via DofusDB) |
+
+## Names and translations
+
+None found.
+
+## Changes by version
+
+[[DOFUS reworks Pandala]]
+
+## Canon conflicts
+
+None found.
+
+## Community
+
+None found.
+
+## Not known
+
+- No open question beyond the Unknown cells above.
+
+## Sources
+
+- [Krosmoz wiki FR: Imagiro](https://krosmoz.fandom.com/fr/wiki/Imagiro)
+- [DOFUS quest step: Two Breaths, One Inhalation](https://api.dofusdb.fr/quest-steps/2859) (DOFUS quest, via DofusDB)

@@ -1,0 +1,65 @@
+---
+tags: [creator]
+type: creator
+aliases: ["Pitch"]
+name_en: "Pierre-Jean Beaudoin"
+kind: "composer"
+role: "Audio director of Ankama; composer of Waven, Princess Dragon, Lance Dur and Welsh & Shedar"
+companies: "[[Ankama]]"
+works: "[[Slage]], [[Wakfu (TV series)]], [[Dofus Book 1 - Julith]], [[Princess Dragon]], [[Waven]], [[Dofus - The Treasures of Kerubim]], [[Lance Dur (series)]], [[Welsh & Shedar]]"
+active: "2009 to today"
+summary: "Audio director of Ankama and composer of the Waven soundtrack"
+---
+# Pierre-Jean Beaudoin
+
+> Head of sound at [[Ankama]], known as Pitch. Public work only.
+
+## Works
+
+| Work | What they did | Years | Source |
+|---|---|---|---|
+| [[Slage]] | Sound lead | 2009 on | [Gamosaurus: interview of Pitch, 2022-11-29](https://www.gamosaurus.com/interview/interview-de-pitch-directeur-du-pole-audio-dankama) |
+| [[Wakfu (TV series)]] | Sound work on seasons 2 and 3 | Unknown | [Gamosaurus: interview of Pitch, 2022-11-29](https://www.gamosaurus.com/interview/interview-de-pitch-directeur-du-pole-audio-dankama) |
+| [[Dofus Book 1 - Julith]] | Sound work | about 2016 | [Gamosaurus: interview of Pitch, 2022-11-29](https://www.gamosaurus.com/interview/interview-de-pitch-directeur-du-pole-audio-dankama) |
+| [[Princess Dragon]] | Composed the score | about 2021 | [Gamosaurus: interview of Pitch, 2022-11-29](https://www.gamosaurus.com/interview/interview-de-pitch-directeur-du-pole-audio-dankama) |
+| [[Waven]] | Composer of the two soundtrack volumes | 2023 | [VGMdb: Waven Vol.1](https://vgmdb.net/album/143790) (read as a search excerpt) |
+| [[Dofus - The Treasures of Kerubim]] | Sound work | 2013 | [Gamosaurus, interview with Pitch](https://www.gamosaurus.com/interview/interview-de-pitch-directeur-du-pole-audio-dankama) |
+| [[Lance Dur (series)]] | Original music | 2023 | [French Wikipedia, Lance Dur](https://fr.wikipedia.org/wiki/Lance_Dur) |
+| [[Welsh & Shedar]] | Music with Jose Pavli | 2026 | [French Wikipedia, Welsh & Shedar](https://fr.wikipedia.org/wiki/Welsh_%26_Shedar) |
+
+## What they created or shaped
+
+The sound of [[Waven]]: old DOFUS and WAKFU melodies broken apart.
+
+The music of [[Lance Dur (series)]] and, with Jose Pavli, of [[Welsh & Shedar]].
+
+## In their own words
+
+- [[Pierre-Jean Beaudoin on the music of Waven]]: why old themes are broken apart
+
+## Facts
+
+| # | What | Who | Why | When | Status | Source |
+|---|---|---|---|---|---|---|
+| 1 | Joined [[Ankama]] after [[Ubisoft]] | [[Pierre-Jean Beaudoin]] | Unknown | 2009 | reported | [Gamosaurus: interview of Pitch, 2022-11-29](https://www.gamosaurus.com/interview/interview-de-pitch-directeur-du-pole-audio-dankama) |
+| 2 | Became audio director | [[Pierre-Jean Beaudoin]] | Unknown | 2017 | reported | [Gamosaurus: interview of Pitch, 2022-11-29](https://www.gamosaurus.com/interview/interview-de-pitch-directeur-du-pole-audio-dankama) |
+| 3 | Is credited as composer of the Waven soundtrack, released by Ankama | [[Pierre-Jean Beaudoin]] | Unknown | 2023-12 | reported | [VGMdb: Waven Vol.1](https://vgmdb.net/album/143790) (read as a search excerpt) |
+| 4 | Composed [[Princess Dragon]] at [[Tot]]'s request | [[Pierre-Jean Beaudoin]] | Film score | 2021 | reported | [Gamosaurus, interview with Pitch](https://www.gamosaurus.com/interview/interview-de-pitch-directeur-du-pole-audio-dankama) |
+| 5 | Composed [[Lance Dur (series)\|Lance Dur]] | [[Pierre-Jean Beaudoin]] | Series music | 2023 | reported | [French Wikipedia, Lance Dur](https://fr.wikipedia.org/wiki/Lance_Dur) |
+| 6 | Co-composed [[Welsh & Shedar]] with Jose Pavli | [[Pierre-Jean Beaudoin]] | Series music | 2026 | reported | [French Wikipedia, Welsh & Shedar](https://fr.wikipedia.org/wiki/Welsh_%26_Shedar) |
+
+## Said about them
+
+None found.
+
+## Not known
+
+- Full list of scores.
+- The music credits of seasons 4 and 5.
+
+## Sources
+
+- [Gamosaurus: interview of Pitch, 2022-11-29](https://www.gamosaurus.com/interview/interview-de-pitch-directeur-du-pole-audio-dankama)
+- [VGMdb: Waven Vol.1](https://vgmdb.net/album/143790) (read as a search excerpt)
+- [French Wikipedia, Lance Dur](https://fr.wikipedia.org/wiki/Lance_Dur): screen credits
+- [French Wikipedia, Welsh & Shedar](https://fr.wikipedia.org/wiki/Welsh_%26_Shedar): screen credits

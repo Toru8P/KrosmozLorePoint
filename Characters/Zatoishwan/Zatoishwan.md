@@ -1,0 +1,75 @@
+---
+tags: [character]
+type: character
+aliases: ["Zatoïshwan"]
+name_en: "Zatoishwan"
+name_fr: "Zatoïshwan"
+name_es:
+name_de:
+name_pt:
+name_ja:
+name_ru: "Затоишван"
+name_ru_from: "ours"
+kind: mortal
+status: unknown
+era: "Age of the Dofus"
+first_seen: "[[DOFUS (MMORPG)]]"
+summary: "Blind Pandawa master of Pandawushu who turned to crime"
+---
+# Zatoishwan
+
+> [[Zatoishwan]] is a blind [[Pandawas|Pandawa]] and gambler wanted in [[Astrub]].
+
+## Profile
+
+| | |
+|---|---|
+| Kind | Unknown |
+| People or class | [[Pandawas]] |
+| Family | Unknown |
+| Groups | Unknown |
+| Home | [[Pandala\|Feudala]] |
+| Born | Unknown |
+| Died | Unknown |
+| Powers | Pandawushu |
+| Appears in | Unknown |
+
+## Story
+
+Struck by lightning while brooding over his luck at games, he received Pandawushu from [[Pandawa (god)|Pandawa]]. He first righted wrongs, then decided crime paid better.
+
+## Facts
+
+| # | What | Who | Why | When | Status | Source |
+|---|---|---|---|---|---|---|
+| 1 | The goddess [[Pandawa (god)\|Pandawa]] revealed Pandawushu to him | [[Zatoishwan]] | He was struck by lightning while meditating | Unknown | official | [DOFUS book: Wanted: Zatoishwan](https://api.dofusdb.fr/documents/98) (DOFUS book, via DofusDB) |
+| 2 | For a while he defended the weak | [[Zatoishwan]] | He saw himself as her hand of justice | Unknown | official | [DOFUS book: Wanted: Zatoishwan](https://api.dofusdb.fr/documents/98) (DOFUS book, via DofusDB) |
+| 3 | He turned on the weak and became the enemy of [[Astrub]] | [[Zatoishwan]] | Money looked better than glory | Unknown | official | [DOFUS book: Wanted: Zatoishwan](https://api.dofusdb.fr/documents/98) (DOFUS book, via DofusDB) |
+| 4 | A quest reports him near Feudala, sentenced to prison | [[Zatoishwan]] | Unknown | Unknown | official | [DOFUS quest: Wanted: Zatoishwan](https://api.dofusdb.fr/quest-steps/204) (via DofusDB) |
+| 5 | The events of the comic about him are placed here | [[Zatoishwan]] | Unknown | 637 | reported | [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline) |
+
+## Names and translations
+
+None found.
+
+## Changes by version
+
+None found.
+
+## Canon conflicts
+
+None found.
+
+## Community
+
+None found.
+
+## Not known
+
+- His fate.
+
+## Sources
+
+- [DOFUS book: Wanted: Zatoishwan](https://api.dofusdb.fr/documents/98) (DOFUS book, via DofusDB)
+- [DOFUS quest: Wanted: Zatoishwan](https://api.dofusdb.fr/quest-steps/204) (via DofusDB)
+- [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline)

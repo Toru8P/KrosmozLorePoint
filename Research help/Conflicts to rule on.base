@@ -1,0 +1,47 @@
+filters:
+  and:
+    - file.inFolder("Conflicts")
+    - type == "conflict"
+properties:
+  note.summary:
+    displayName: What disagrees
+  note.version_a:
+    displayName: Version A
+  note.version_b:
+    displayName: Version B
+  note.official_answer:
+    displayName: Official answer
+  note.ruling:
+    displayName: Your ruling
+  note.ruling_note:
+    displayName: Your note
+views:
+  - type: table
+    name: Open
+    filters:
+      and:
+        - ruling == "open"
+    order:
+      - file.name
+      - severity
+      - version_a
+      - version_b
+      - official_answer
+      - ruling
+      - ruling_note
+    sort:
+      - property: severity
+        direction: ASC
+    columnSize:
+      note.version_b: 364
+  - type: table
+    name: Ruled
+    filters:
+      and:
+        - ruling != "open"
+    order:
+      - file.name
+      - version_a
+      - version_b
+      - ruling
+      - ruling_note

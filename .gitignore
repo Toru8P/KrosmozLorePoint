@@ -1,0 +1,27 @@
+# Obsidian: your own open tabs, graph view and plugins (plugin settings can hold private keys)
+.obsidian/workspace*.json
+.obsidian/graph.json
+.obsidian/cache
+.obsidian/plugins/
+.obsidian/community-plugins.json
+.trash/
+
+# Python, from _tools/
+__pycache__/
+*.pyc
+.venv/
+
+# Private files and local settings of editors and AI tools
+.env
+.env.*
+.claude/
+.vscode/
+.idea/
+
+# System files and leftovers
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+*~

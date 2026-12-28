@@ -1,0 +1,26 @@
+filters:
+  and:
+    - file.inFolder("Statements")
+    - checked == false
+properties:
+  note.person:
+    displayName: Who
+  note.date:
+    displayName: Date
+  note.where_said:
+    displayName: Where
+  note.summary:
+    displayName: What they said
+  note.checked:
+    displayName: Read in the original
+views:
+  - type: table
+    name: Not read in the original
+    order:
+      - file.name
+      - person
+      - date
+      - where_said
+      - summary
+      - url
+      - checked

@@ -1,0 +1,69 @@
+---
+tags: [place]
+type: "place"
+aliases: []
+name_en: "Plantala"
+name_fr: "Plantala"
+name_es: ""
+name_de: ""
+name_pt: ""
+name_ja: ""
+name_ru: "Плантала"
+name_ru_from: "ours"
+kind: "city"
+era: "Age of the Dofus"
+first_seen: "[[DOFUS (MMORPG)]]"
+summary: "Plant zone of Pandala with a harvested bamboo grove"
+---
+# Plantala
+
+> [[Plantala]] is the bamboo grove zone of [[Pandala]].
+
+## Profile
+
+| | |
+|---|---|
+| Part of | [[Pandala]] |
+| Ruler | Unknown |
+| Inhabitants | [[Pandawas]] |
+| Founded | Unknown |
+| Fate | Zone of the reworked island |
+| State in the Dofus era | Coveted by Bonta and Brakmar |
+| State in the Wakfu era | Unknown |
+
+## Description and history
+
+A harvesting register records yields; the island rework counts it as a zone of its own.
+
+## Facts
+
+| # | What | Who | Why | When | Status | Source |
+|---|---|---|---|---|---|---|
+| 1 | A bamboo grove harvest register records its yearly yield | Kykori, Master Lumberjack | Unknown | Unknown | official | [Plantala Bamboo Grove Harvesting Register](https://api.dofusdb.fr/documents/632) (DOFUS book, via DofusDB) |
+| 2 | Old bamboos need official authorisation to be cut | Pandassembly | Unknown | Agreed at the 18th Pandassembly meeting | official | [Plantala Bamboo Grove Harvesting Register](https://api.dofusdb.fr/documents/632) (DOFUS book, via DofusDB) |
+| 3 | It is one of the five zones of the reworked island | [[Pandala]] | Game rework | 2020 | reported | [JeuxOnLine, 5 June 2020](https://dofus.jeuxonline.info/actualite/58010/refonte-ile-pandala-premieres-informations) |
+
+## Names and translations
+
+None found.
+
+## Changes by version
+
+None found.
+
+## Canon conflicts
+
+None found.
+
+## Community
+
+None found.
+
+## Not known
+
+None found.
+
+## Sources
+
+- [Plantala Bamboo Grove Harvesting Register](https://api.dofusdb.fr/documents/632): facts above
+- [JeuxOnLine, 5 June 2020](https://dofus.jeuxonline.info/actualite/58010/refonte-ile-pandala-premieres-informations): facts above

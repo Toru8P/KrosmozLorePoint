@@ -1,0 +1,79 @@
+---
+tags: [character]
+type: character
+aliases: []
+name_en: "Dathura"
+name_fr: "Dathura"
+name_es: 
+name_de: 
+name_pt: 
+name_ja: 
+name_ru: "Датура"
+name_ru_from: "game, dub"
+kind: mortal
+status: alive
+era: "Primitive Age to Era of Wakfu"
+first_seen: "[[Ogrest (manga)]]"
+summary: "Divine doll of Sadida loved by Ogrest"
+---
+# Dathura
+
+> [[Dathura]] is the tenth divine doll made by [[Sadida (god)|Sadida]] and the love for whom [[Ogrest]] gathered the [[Dofus]].
+
+## Profile
+
+| | |
+|---|---|
+| Kind | Divine doll (the wikis also call her a demigoddess) |
+| People or class | Divine doll of [[Sadida (god)\|Sadida]] |
+| Family | [[Sadida (god)\|Sadida]] (maker), [[Lacrima]] (sister) |
+| Groups | [[Brotherhood of the Forgotten]] (later) |
+| Home | Sadida's garden, Otomai Island, [[Frigost Island]] |
+| Born | -211 (wiki) |
+| Died | Struck around year 3, revived by Ogrest in 634 (wiki) |
+| Powers | Purity that no one, god or mortal, can spoil |
+| Appears in | [[Ogrest (manga)]], [[Wakfu (TV series)]] |
+
+## Story
+
+Sadida made ten dolls to seduce the elemental dragons; she won [[Aguabrial]], who laid the Turquoise Dofus. Her jealous sister [[Lacrima]] struck her and her ogrine heart broke. [[Ogrest]] repaired it with his tears. Whether she fell, was thrown or left of her own will is disputed.
+
+## Facts
+
+| # | What | Who | Why | When | Status | Source |
+|---|---|---|---|---|---|---|
+| 1 | One of ten dolls made to seduce the dragons; the water dragon fell for her first | [[Sadida (god)\|Sadida]], [[Aguabrial]] | To create the Dofus | Dawn of time | official | WAKFU 1.63 game text, key fresco.description.0.4, worldDescription.dathura |
+| 2 | Made from rags and a heart of ogrines | [[Sadida (god)\|Sadida]] | Unknown | Unknown | official | WAKFU 1.63 game text, key worldDescription.dathura |
+| 3 | Ogrest brought her back to life and she fell in love with him | [[Ogrest]] | Unknown | Before the great flood | official | WAKFU 1.63 game text, key fresco.description.0.4 |
+| 4 | She wanted to become human | [[Dathura]] | Unknown | Unknown | official | WAKFU 1.63 game text, key worldDescription.dathura |
+| 5 | Legend: she fell into the abyss and Ogrest's heart broke | Unknown | Nobody knows what happened | Before the great flood | official | WAKFU 1.63 game text, key fresco.description.0.5 |
+| 6 | Her broken heart was mended by Ogrest's tears | [[Ogrest]] | His tears have a magic of their own | 634 | reported | [Krosmoz wiki FR: Otomaï](https://krosmoz.fandom.com/fr/wiki/Otoma%C3%AF) |
+| 7 | A sorority waits for her return | [[Sisters of Dathura]] | Only she can restore balance | Era of Wakfu | official | WAKFU 1.63 game text, key content.67.90, content.67.91 |
+| 8 | A shock puts her in a coma; [[Ogrest]] manages to wake her | [[Dathura]], [[Ogrest]] | Her quest for power and mortality | Age of the Dofus | official | [krosmoz.com: Dathura](http://web.archive.org/web/20170714041510/http://www.krosmoz.com/fr/4-dofus/10-geste-ogrest/86-quete-6-dofus/106-dathura) |
+| 9 | While trying to reason with [[Ogrest]] during his fight with the gods, she falls into the abysses of time | [[Dathura]], [[Ogrest]] | She wanted to calm him | During the fight on [[Mount Zinit]] | official | [krosmoz.com: Dathura](http://web.archive.org/web/20170714041510/http://www.krosmoz.com/fr/4-dofus/10-geste-ogrest/86-quete-6-dofus/106-dathura) |
+
+## Names and translations
+
+None found.
+
+## Changes by version
+
+None found.
+
+## Canon conflicts
+
+- [[How Dathura was lost]]
+
+## Community
+
+None found.
+
+## Not known
+
+- Nothing more was found in the sources opened.
+
+## Sources
+
+- [Krosmoz wiki FR: Dathura](https://krosmoz.fandom.com/fr/wiki/Dathura)
+- [WAKFU wiki: Dathura (Sadida)](https://wakfu.fandom.com/wiki/Dathura_(Sadida))
+- [krosmoz.com: Dathura](http://web.archive.org/web/20170714041510/http://www.krosmoz.com/fr/4-dofus/10-geste-ogrest/86-quete-6-dofus/106-dathura): read in the saved copy

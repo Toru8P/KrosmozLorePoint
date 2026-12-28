@@ -1,0 +1,73 @@
+---
+tags: [character]
+type: character
+aliases: ["The Masked Gobbowler", "Boufbowler Masqué"]
+name_en: "Maude"
+name_fr: "Maude"
+name_es: 
+name_de: 
+name_pt: 
+name_ja: 
+name_ru: "Мод"
+name_ru_from: "ours"
+kind: mortal
+status: alive
+era: "Era of Wakfu"
+first_seen: "[[Wakfu (TV series)]]"
+summary: "Sram who hides her sex under a mask to play Gobbowl in Brakmar."
+---
+# Maude
+
+> A [[Srams|Sram]] player, childhood friend of [[Kriss Krass]].
+
+## Profile
+
+| | |
+|---|---|
+| Kind | Unknown |
+| People or class | [[Srams\|Sram]] |
+| Family | Love: [[Kriss Krass]] |
+| Groups | Unknown |
+| Home | [[Brakmar]] |
+| Born | Unknown |
+| Died | Unknown |
+| Powers | Unknown |
+| Appears in | [[Wakfu (TV series)]] season 2, [[Wakfu (manga)]] |
+
+## Story
+
+Women may not play in [[Brakmar]], so [[Maude]] plays for the Brak'n'Black as the masked player. She shows her face to save [[Kriss Krass]]. In 983 she is a guest at [[Yugo]]'s birthday.
+
+## Facts
+
+| # | What | Who | Why | When | Status | Source |
+|---|---|---|---|---|---|---|
+| 1 | Plays masked for the Brak'n'Black team | [[Maude]] | Women are banned from the stadium | 982 | reported | [Krosmoz FR wiki: Maude](https://krosmoz.fandom.com/fr/wiki/Maude) |
+| 2 | Reveals her face to stop an execution | [[Maude]], [[Kriss Krass]] | To save Kriss | 982 | reported | [Wakfu wiki: Maude](https://wakfu.fandom.com/wiki/Maude) |
+| 3 | Is invited to [[Yugo]] and [[Adamai]]'s 14th birthday | [[Maude]] | Unknown | 983 | reported | [Krosmoz FR wiki: Maude](https://krosmoz.fandom.com/fr/wiki/Maude) |
+| 4 | Is planning a mixed Gobbowl team with [[Kriss Krass]] | [[Maude]] | Unknown | 983 | reported | [Krosmoz FR wiki: Maude](https://krosmoz.fandom.com/fr/wiki/Maude) |
+
+## Names and translations
+
+None found.
+
+## Changes by version
+
+None found.
+
+## Canon conflicts
+
+None found.
+
+## Community
+
+None found.
+
+## Not known
+
+- Her age.
+
+## Sources
+
+- [Krosmoz FR wiki: Maude](https://krosmoz.fandom.com/fr/wiki/Maude)
+- [Wakfu wiki: Maude](https://wakfu.fandom.com/wiki/Maude)

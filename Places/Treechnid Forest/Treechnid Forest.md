@@ -1,0 +1,71 @@
+---
+tags: [place]
+type: place
+aliases: []
+name_en: "Treechnid Forest"
+name_fr: "Forêt des Abraknydes"
+name_es:
+name_de:
+name_pt:
+name_ja:
+name_ru: "Лес Трихнидов"
+name_ru_from: "ours"
+kind: region
+era: "Age of the Dofus"
+first_seen: "[[DOFUS (MMORPG)]]"
+summary: "Remnant forest of living trees north of Amakna village"
+---
+# Treechnid Forest
+
+> The [[Treechnid Forest]] is the home of the [[Treechnids]].
+
+## Profile
+
+| | |
+|---|---|
+| Part of | [[Amakna]] |
+| Ruler | Unknown |
+| Inhabitants | [[Treechnids]], Arachnees |
+| Founded | Unknown |
+| Fate | Unknown |
+| State in the Dofus era | Unknown |
+| State in the Wakfu era | Unknown |
+
+## Description and history
+
+Settlers burned the living forests, and only a part north-west of [[Amakna]] survived.
+
+## Facts
+
+| # | What | Who | Why | When | Status | Source |
+|---|---|---|---|---|---|---|
+| 1 | [[Treechnids]] attacked newcomers who settled near their forests | [[Treechnids]] | Anger at the settlers | Long ago | official | [DOFUS book: The Treechnid Forest](https://api.dofusdb.fr/documents/23) (DOFUS book, via DofusDB) |
+| 2 | Settlers took to burning the land and the [[Treechnids]] gradually disappeared; one part of the forest north-west of [[Amakna]] stayed intact | [[Treechnids]] | To build | Long ago | official | [DOFUS book: The Treechnid Forest](https://api.dofusdb.fr/documents/23) (DOFUS book, via DofusDB) |
+| 3 | Its trees give off scented odours and [[Treechnids]] pelt walkers with Arachnees | [[Treechnids]] | Unknown | Unknown | official | [DOFUS book: How to Travel Without Ever Losing Your Way](https://api.dofusdb.fr/documents/128) (DOFUS book, via DofusDB) |
+| 4 | [[Hel Munster]] is said to be of the former [[Treechnid Forest]] in a pet description | [[Hel Munster]] | Unknown | Unknown | official | WAKFU 1.63 game text, key content.16.14335 |
+
+## Names and translations
+
+None found.
+
+## Changes by version
+
+None found.
+
+## Canon conflicts
+
+None found.
+
+## Community
+
+None found.
+
+## Not known
+
+- When it began.
+
+## Sources
+
+- [DOFUS book: The Treechnid Forest](https://api.dofusdb.fr/documents/23) (DOFUS book, via DofusDB)
+- [DOFUS book: How to Travel Without Ever Losing Your Way](https://api.dofusdb.fr/documents/128) (DOFUS book, via DofusDB)
+- WAKFU 1.63 game text, key content.16.14335

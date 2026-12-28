@@ -1,0 +1,445 @@
+"""Checks every note and writes the generated pages.
+
+Run in the vault folder: python _tools/build_vault.py [--check]
+--check only reports problems. PyYAML is needed.
+"""
+import collections
+import datetime
+import os
+import re
+import sys
+
+import yaml
+
+VAULT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+FOLDERS = {
+    "Characters": "character", "Peoples": "people", "Groups": "group", "Places": "place", "Events": "event",
+    "Objects": "object", "Phenomena": "phenomenon", "Sources": "source", "Statements": "statement",
+    "Conflicts": "conflict", "Version changes": "version-change", "Community": "community",
+    "Creators": "creator", "Companies": "company",
+}
+DOSSIERS = {"character", "people", "group", "place", "event", "object", "phenomenon", "creator", "company"}
+NEEDED = {
+    "event": ["sort_year", "when", "precision", "who", "where", "why", "status", "source"],
+    "source": ["medium", "canon", "release"],
+    "statement": ["person", "role", "date", "where_said", "checked", "saved_on", "source_state"],
+    "conflict": ["about", "version_a", "source_a", "version_b", "source_b", "official_answer", "ruling"],
+    "version-change": ["game", "version", "date", "kind", "before", "after"],
+    "community": ["kind", "author", "official_reaction"],
+    "creator": ["kind", "role", "works"],
+    "company": ["kind", "role", "works"],
+}
+LANGS = ["fr", "es", "de", "pt", "ja"]
+FACT_STATUS = {"official", "staff", "reported"}
+LINK = re.compile(r"\[\[([^\]|#\\]+)(?:#[^\]|\\]*)?(?:\\?\|[^\]]*)?\]\]")
+CELL = re.compile(r"(?<!\\)\|")
+
+
+def load():
+    notes, problems = {}, []
+    for root, dirs, files in os.walk(VAULT):
+        dirs[:] = [d for d in dirs if not d.startswith((".", "_"))]
+        for file in files:
+            if not file.endswith(".md"):
+                continue
+            path = os.path.join(root, file)
+            rel = os.path.relpath(path, VAULT).replace(os.sep, "/")
+            with open(path, encoding="utf-8-sig") as handle:
+                text = handle.read()
+            if rel.startswith("Templates/"):
+                continue
+            props, body = {}, text
+            match = re.match(r"---\r?\n(.*?)\r?\n---\r?\n?", text, re.S)
+            if match:
+                body = text[match.end():]
+                try:
+                    props = yaml.safe_load(match.group(1)) or {}
+                except yaml.YAMLError as error:
+                    problems.append((rel, "bad properties: " + str(error).replace("\n", " ")[:160]))
+            elif "/" in rel:
+                problems.append((rel, "no properties"))
+            name = file[:-3]
+            if name in notes:
+                problems.append((rel, f"same name as {notes[name]['rel']}"))
+            notes[name] = {"rel": rel, "props": props, "body": body, "text": text}
+    return notes, problems
+
+
+def check(notes, problems):
+    known = {n.lower() for n in notes}
+    owners = {}
+    for name, note in notes.items():
+        for alias in note["props"].get("aliases") or []:
+            owners.setdefault(str(alias).lower(), name)
+    banned = {n: site_of(str(x["props"].get("url"))) for n, x in notes.items() if x["props"].get("use") == "never"}
+    missing = collections.Counter()
+    unknown = collections.Counter()
+    facts = 0
+    for name, note in notes.items():
+        rel, props, body = note["rel"], note["props"], note["body"]
+        top = rel.split("/")[0]
+        if top not in FOLDERS:
+            continue
+        kind = props.get("type")
+        if kind != FOLDERS[top]:
+            problems.append((rel, f"type is {kind}, the folder needs {FOLDERS[top]}"))
+        if kind in DOSSIERS and rel != f"{top}/{name}/{name}.md":
+            problems.append((rel, "a dossier must be in a folder with its own name"))
+        for field in ["summary"] + NEEDED.get(kind, []):
+            if props.get(field) in (None, "", []):
+                problems.append((rel, f"property {field} is empty"))
+        if kind == "event" and not isinstance(props.get("sort_year"), (int, float)):
+            problems.append((rel, "sort_year must be a number"))
+        if kind == "event" and props.get("precision") not in ("exact", "approx", "placed"):
+            problems.append((rel, "precision must be exact, approx or placed"))
+        for site, host in banned.items():
+            if name != site and (host in note["text"].lower() or f"[[{site}" in note["text"]):
+                problems.append((rel, f"cites {site}, a site we do not use (Rules, section 8)"))
+        if "http" not in note["text"]:
+            problems.append((rel, "no source link"))
+        if "\\\\|" in note["text"]:
+            problems.append((rel, "a link has two backslashes before |, needs one"))
+        if "One line" == props.get("summary") or "[title](url)" in note["text"]:
+            problems.append((rel, "template text left in"))
+        if kind in DOSSIERS:
+            section = re.search(r"^## Facts\s*\n(.*?)(?=^## |\Z)", body, re.S | re.M)
+            rows = [r for r in (section.group(1).splitlines() if section else []) if re.match(r"\|\s*\d+", r)]
+            if not rows:
+                problems.append((rel, "no facts table"))
+            for row in rows:
+                cells = [c.strip() for c in CELL.split(row.strip().strip("|"))]
+                facts += 1
+                if len(cells) != 7:
+                    problems.append((rel, f"fact {cells[0]} has {len(cells)} cells, needs 7"))
+                    continue
+                if not all(cells):
+                    problems.append((rel, f"fact {cells[0]} has an empty cell"))
+                if cells[5].strip("`").lower() not in FACT_STATUS:
+                    problems.append((rel, f"fact {cells[0]} has status '{cells[5]}'"))
+                unknown[name] += sum(c.lower().startswith("unknown") for c in cells[2:5])
+        for target in LINK.findall(note["text"]):
+            target = target.strip().split("/")[-1]
+            if target.lower() not in known and not target.endswith(".base"):
+                missing[target] += 1
+    return missing, owners, unknown, facts
+
+
+def link(name, text=None):
+    return f"[[{name}\\|{text}]]" if text else f"[[{name}]]"
+
+
+def cell(value):
+    if value is None or value == "" or value == []:
+        return "Unknown"
+    if isinstance(value, list):
+        value = ", ".join(str(v) for v in value)
+    value = str(value).replace("\n", " ").replace("\r", "")
+    return re.sub(r"(?<!\\)\|", r"\\|", value)
+
+
+def table(head, rows):
+    return "\n".join(["| " + " | ".join(head) + " |", "|" + "---|" * len(head)]
+                     + ["| " + " | ".join(row) + " |" for row in rows])
+
+
+def page(name, intro, body, folder=""):
+    text = ("---\ntags: [generated]\ntype: generated\n---\n"
+            f"# {name}\n\n{intro}\n\n*Written by `_tools/build_vault.py`. Change the notes, not this page.*\n\n{body}\n")
+    with open(os.path.join(VAULT, folder, name + ".md"), "w", encoding="utf-8", newline="\n") as handle:
+        handle.write(text)
+
+
+ERAS = [(-1e12, "Before the calendar: creation and the first peoples"), (-9999.5, "Primitive Age (-10000 to -1)"),
+        (0, "Age of the Dofus (year 0 to 649)"), (650, "Ogrest's Chaos and after (650 to 968)"),
+        (969, "Era of Wakfu (969 and later)")]
+
+
+def write_pages(notes, missing, unknown):
+    of = lambda kind: [(n, x["props"]) for n, x in notes.items() if x["props"].get("type") == kind]
+
+    events = sorted((e for e in of("event") if isinstance(e[1].get("sort_year"), (int, float))),
+                    key=lambda e: (e[1]["sort_year"], e[0]))
+    parts = []
+    for i, (start, title) in enumerate(ERAS):
+        end = ERAS[i + 1][0] if i + 1 < len(ERAS) else 1e12
+        rows = [[cell(p.get("when")), cell(p.get("precision")), link(n), cell(p.get("summary")), cell(p.get("who")),
+                 cell(p.get("where")), cell(p.get("why")), cell(p.get("status")), cell(p.get("source"))]
+                for n, p in events if start <= p["sort_year"] < end]
+        if rows:
+            parts.append(f"## {title}\n\n" + table(
+                ["When", "Precision", "Event", "What", "Who", "Where", "Why", "Status", "Source"], rows))
+    page("Timeline", "Every event of the vault in order of in-world time. `exact`: a source gives the year. `approx`: a "
+         "rough date from a source. `placed`: **no source gives a year**, we put it here by what comes before and after; "
+         "the event's note says why.", "\n\n".join(parts))
+
+    conflicts = sorted(of("conflict"), key=lambda c: (c[1].get("ruling") != "open", c[1].get("severity") != "major", c[0]))
+    rows = [[link(n), cell(p.get("kind")), cell(p.get("severity")), cell(p.get("about")),
+             f"{cell(p.get('version_a'))} ({cell(p.get('source_a'))})", f"{cell(p.get('version_b'))} ({cell(p.get('source_b'))})",
+             cell(p.get("official_answer")), cell(p.get("suggestion")), f"**{cell(p.get('ruling'))}** {p.get('ruling_note') or ''}"]
+            for n, p in conflicts]
+    page("Canon Conflicts", "Places where sources disagree. **To rule on one:** type in the *ruling* and *ruling_note* "
+         "columns of the first table; they are saved in the conflict's note.\n\n![[Conflicts to rule on.base]]",
+         "## Full table\n\n" + table(["Conflict", "Kind", "Severity", "About", "Version A", "Version B",
+                                      "Official answer", "What would solve it", "Ruling"], rows))
+
+    order = {"main": 0, "side": 1, "unclear": 2, "parody": 3}
+    works = sorted(of("source"), key=lambda s: (str(s[1].get("release") or "9999"), s[0]))
+    rows = [[cell(p.get("release")), link(n), cell(p.get("name_fr")), cell(p.get("medium")), cell(p.get("canon")),
+             cell(p.get("in_world")), cell(p.get("summary")), cell(p.get("official_url"))] for n, p in works]
+    counts = collections.Counter(p.get("canon") for _, p in works)
+    page("World of Twelve Sources", "Every work set in the World of Twelve, with a link to its specification. Canon level: "
+         + ", ".join(f"{k} {v}" for k, v in sorted(counts.items(), key=lambda x: order.get(x[0], 9)))
+         + ". The canon level is our reading unless the note names an official statement.",
+         table(["Released", "Work", "French title", "Medium", "Canon level", "Set in", "What it is", "Official page"], rows))
+
+    parts = []
+    for title, kind in (("Characters", "character"), ("Places", "place"), ("Peoples", "people"), ("Groups", "group"),
+                        ("Objects", "object"), ("Phenomena", "phenomenon"), ("Works", "source")):
+        rows = []
+        for n, x in sorted(notes.items(), key=lambda t: t[0].lower()):
+            p = x["props"]
+            if p.get("type") != kind:
+                continue
+            section = re.search(r"^## Names and translations\s*\n(.*?)(?=^## |\Z)", x["body"], re.S | re.M)
+            explained = section and not section.group(1).strip().lower().startswith("none found")
+            others = ", ".join(f"{l}: {p['name_' + l]}" for l in LANGS if l != "fr" and p.get("name_" + l))
+            rows.append([link(n), cell(p.get("name_fr") or "?"), cell(p.get("name_ru") or "?"), cell(p.get("name_ru_from") or "-"),
+                         cell(others or "-"), "yes" if explained else "-"])
+        parts.append(f"## {title}\n\n" + table(["English", "French", "Russian", "Russian from", "Other languages", "Explained"], rows))
+    page("Translation Variants", "Every name in English, French and Russian. **?** = no source found yet. "
+         "**Russian is a label, not a source of knowledge:** *game* = the community Russian text of WAKFU, *dub* = the series and "
+         "works, by Russian Wikipedia, *ours* = written by us, may change. The game text writes Элиотроп for both Eliatrope and Eliotrope. *Explained* means that the dossier's section "
+         "*Names and translations* says how the meaning or the name differs.", "\n\n".join(parts))
+
+    changes = sorted(of("version-change"), key=lambda c: (str(c[1].get("game")), str(c[1].get("date")), c[0]))
+    parts = []
+    for game in dict.fromkeys(str(p.get("game")) for _, p in changes):
+        rows = [[cell(p.get("version")), cell(p.get("date")), link(n), cell(p.get("kind")), cell(p.get("before")),
+                 cell(p.get("after")), cell(p.get("about")), cell(p.get("status")), cell(p.get("source"))]
+                for n, p in changes if str(p.get("game")) == game]
+        parts.append(f"## {game}\n\n" + table(["Version", "Real date", "Change", "Kind", "Before", "After", "About",
+                                               "Status", "Source"], rows))
+    page("Lore Changes by Version", "Lore that Ankama added, changed or removed in a game version, by real date.",
+         "\n\n".join(parts))
+
+    people = sorted(of("creator"), key=lambda c: c[0].lower())
+    firms = sorted(of("company"), key=lambda c: c[0].lower())
+    said = collections.Counter(str(p.get("person")).lower() for _, p in of("statement"))
+    rows = [[link(n), cell(p.get("kind")), cell(p.get("role")), cell(p.get("works")), cell(p.get("companies")), cell(p.get("active")),
+             str(sum(count for who, count in said.items()
+                     if any(re.search(rf"\b{re.escape(str(x).lower())}\b", who) for x in [n] + (p.get("aliases") or []))) or "-")]
+            for n, p in people]
+    firm_rows = [[link(n), cell(p.get("kind")), cell(p.get("country")), cell(p.get("role")), cell(p.get("works")), cell(p.get("active"))]
+                 for n, p in firms]
+    page("Creators and Companies", "The real people and companies behind the World of Twelve: public work only. *Own comments* counts "
+         "the notes in `Statements/`.",
+         "## Creators\n\n" + table(["Name", "Kind", "Role", "Works", "Companies", "Active", "Own comments"], rows)
+         + "\n\n## Companies\n\n" + table(["Name", "Kind", "Country", "Role", "Works", "Active"], firm_rows))
+
+    page("Gaps", "What is still open, one row per name, the biggest gaps first. The numbers under *who*, *why* and *when* "
+         "are the rows of the dossier's Facts table where the answer is `Unknown`.",
+         table(["Name", "Folder", "Gap", "Who is unknown", "Why is unknown", "When is unknown", "Open questions",
+                "Links to it"], gap_rows(notes, missing)), "Research help")
+
+
+def section_of(body, title):
+    found = re.search(rf"^## {title}\s*\n(.*?)(?=^## |\Z)", body, re.S | re.M)
+    return found.group(1) if found else ""
+
+
+def gap_rows(notes, missing):
+    links = collections.Counter(t.strip().split("/")[-1].lower() for x in notes.values() for t in LINK.findall(x["text"]))
+    rows = [(1000 + count, [link(name), "-", "**No dossier yet**", "-", "-", "-", "-", str(count)])
+            for name, count in missing.items()]
+    for name, note in notes.items():
+        props = note["props"]
+        if props.get("type") not in DOSSIERS:
+            continue
+        unknown = {2: [], 3: [], 4: []}
+        for line in section_of(note["body"], "Facts").splitlines():
+            cells = [c.strip() for c in CELL.split(line.strip().strip("|"))]
+            if len(cells) == 7 and cells[0].isdigit():
+                for column, numbers in unknown.items():
+                    if cells[column].lower().startswith("unknown"):
+                        numbers.append(cells[0])
+        questions = [q.strip(" -*") for q in section_of(note["body"], "Not known").splitlines() if q.strip().startswith(("-", "*"))]
+        questions = [q for q in questions if q and not q.lower().startswith("none")]
+        kinds = ["no year in any source"] if props.get("precision") == "placed" else []
+        kinds += ["facts not complete"] if any(unknown.values()) else []
+        kinds += ["open questions"] if questions else []
+        if kinds:
+            size = sum(map(len, unknown.values())) + len(questions) + (1 if "no year in any source" in kinds else 0)
+            rows.append((size, [link(name), note["rel"].split("/")[0], ", ".join(kinds)]
+                         + [", ".join(unknown[c]) or "-" for c in (2, 3, 4)]
+                         + [cell("<br>".join(questions) or "-"), str(links[name.lower()])]))
+    return [row for _, row in sorted(rows, key=lambda r: (-r[0], r[1][0]))]
+
+
+URL = r"https?://(?:[^\s()<>\"|\]\\]|\([^\s()<>|]*\))+"
+TITLED = re.compile(r"\[([^\[\]]+)\]\((" + URL + r")\)")
+ARCHIVE = re.compile(r"https?://web\.archive\.org/web/[^/]+/(.+)")
+ANKAMA_SITES = ("ankama.com", "ankama-shop.com", "dofus.com", "wakfu.com", "krosmoz.com", "waven-game.com")
+
+
+def site_of(url):
+    copy = ARCHIVE.match(url)
+    host = re.sub(r"^https?://", "", copy.group(1) if copy else url).split("/")[0].split(":")[0].lower()
+    return re.sub(r"^www\.", "", host)
+
+
+def of_site(host, site):
+    return host == site or host.endswith("." + site)
+
+
+WIKIPEDIA = [("Wikipedia (French)", "fr.wikipedia.org"), ("Wikipedia (English)", "en.wikipedia.org"),
+             ("Wikipedia (Russian)", "ru.wikipedia.org")]
+CC = "https://creativecommons.org/licenses/"
+
+
+def credits_page(sites, notes, fan_sites):
+    """Credits: everybody whose pages the notes use. The wikis come first, because their licence asks for credit."""
+    language = lambda url: (re.search(r"fandom\.com/(fr|es|de)/", url) or [None, "en"])[1]
+    cited = lambda entries: (len(entries), len(set().union(*(e["notes"] for e in entries))) if entries else 0)
+    rows = []
+    for name, props in fan_sites.items():
+        if "**Licence:** CC" not in notes[name]["text"]:
+            continue
+        home, host = str(props.get("url")), site_of(str(props.get("url")))
+        entries = [e for e in sites.get(host, []) if "fandom.com" not in host or language(e["url"]) == language(home)]
+        licence = f"[CC BY-SA 3.0]({CC}by-sa/3.0/)" if "fandom.com" in host else f"[CC BY-SA 4.0]({CC}by-sa/4.0/)"
+        rows.append((cited(entries), name, home, str(props.get("author")), licence))
+    for name, host in WIKIPEDIA:
+        rows.append((cited(sites.get(host, [])), name, f"https://{host}/", "Wikipedia volunteers", f"[CC BY-SA 4.0]({CC}by-sa/4.0/)"))
+    rows.append((cited(sites.get("tvtropes.org", [])), "TV Tropes", "https://tvtropes.org/", "TV Tropes volunteers",
+                 f"[CC BY-NC-SA 3.0]({CC}by-nc-sa/3.0/)"))
+    rows = sorted((r for r in rows if r[0][0]), key=lambda r: (-r[0][1], r[1]))
+    done = {site_of(r[2]) for r in rows}
+    fan_hosts = {site_of(str(p.get("url") or "")) for p in fan_sites.values()}
+    fans = [f"- [{cell(n)}]({p.get('url')}): {p.get('author')}" for n, p in sorted(fan_sites.items())
+            if "**Licence:** CC" not in notes[n]["text"] and p.get("author") not in (None, "", "Unknown") and p.get("use") != "never"]
+    never = [f"- [{cell(n)}]({p.get('url')})" for n, p in sorted(fan_sites.items()) if p.get("use") == "never"]
+    groups = {"ankama": [], "fan": [], "other": []}
+    for host, entries in sorted(sites.items()):
+        if host in done:
+            continue
+        group = "ankama" if any(of_site(host, a) for a in ANKAMA_SITES) or host == "totaime.wordpress.com" else \
+            "fan" if any(h and of_site(host, h) for h in fan_hosts) else "other"
+        if not entries or host == "github.com":  # github.com is only the data of the Dofus Ingame Library
+            continue
+        direct = [e["url"] for e in entries if not ARCHIVE.match(e["url"])]
+        home = "/".join(direct[0].split("/")[:3]).lower() if direct else f"http://www.{host}"
+        groups[group].append(f"[{host}]({home}/)")
+    said = {g: ", ".join(found) for g, found in groups.items()}
+    page("Credits", "This vault stands on other people's work. Thank you to everyone listed here.",
+         "## The wikis\n\nVolunteers wrote these wikis over many years. Many facts and dates in this vault come from them. "
+         "We retold them in short form, translated them and combined them with other sources, so any mistakes are ours. "
+         "Each fact links to the wiki page it came from, and that page's history names its authors. Text from these wikis stays under the wiki's own license.\n\n"
+         + table(["Wiki", "Made by", "License", "Pages used", "Notes that use it"],
+                 [[f"[{cell(n)}]({u})", cell(a), l, str(c[0]), str(c[1])] for c, n, u, a, l in rows])
+         + "\n\n### A note about the French Krosmoz wiki\n\nIn 2026 its volunteers removed pages because AI-generated sites had copied their work without credit. "
+         "AI helped write this vault, and the vault uses their wiki a lot, so we want to be open about it. **For the full story, please read "
+         "[their wiki](https://krosmoz.fandom.com/fr/wiki/Wiki_Krosmoz).** Do not use this vault to replace it or to copy their pages.\n\n"
+         "If you wrote for any of these wikis and want something credited differently, changed or removed, please open an issue.\n\n"
+         "## Ankama and its team\n\nWAKFU, DOFUS and the World of Twelve are Ankama's creation. Names, characters, artwork and quoted texts belong to Ankama or their other owners. "
+         "The people behind the works are in [Creators and Companies](Creators%20and%20Companies.md).\n\nPages used: " + said["ankama"]
+         + ".\n\n## Fan databases, forums and sites\n\nUsed as a source, or checked during the research:\n\n" + "\n".join(fans)
+         + "\n\nSpecial thanks to DofusDB and the Dofus Ingame Library, which make the in-game books and quests readable outside the games.\n\n"
+         "## Press, shops, databases and personal pages\n\n" + said["other"]
+         + (".\n\n## Not used, and not linked to us\n\nWe do not use these sites as a source, now or later. No fact in this vault rests on them, and we are not linked "
+            "to them in any way. This is only a choice about our sources, not a judgement of their work.\n\n" + "\n".join(never) if never else ".")
+         + "\n\n## Every single page\n\n[Source Links](Source%20Links.md) lists every page we used and the notes that use it.")
+
+
+def links_page(notes):
+    """Source Links: every web page the notes cite, clickable, with the notes that cite it."""
+    pages, plain = {}, collections.defaultdict(set)
+    fan_sites = {n: x["props"] for n, x in notes.items() if x["props"].get("kind") == "fan site"}
+    for name, note in notes.items():
+        if name in fan_sites or note["props"].get("type") in (None, "doc", "generated"):
+            continue
+        titles = {url: text for text, url in TITLED.findall(note["text"])}
+        for url in re.findall(URL, note["text"]):
+            url = url if url in titles else url.rstrip(".,;:'*`")
+            key = re.sub(r"^https?://(www\.)?", "", url).rstrip("/")
+            entry = pages.setdefault(key, {"url": url, "titles": collections.Counter(), "notes": set()})
+            entry["notes"].add(name)
+            if url in titles:
+                entry["titles"][titles[url].strip()] += 1
+        cited = [line.strip()[1:] for line in section_of(note["body"], "Sources").splitlines() if line.strip().startswith("-")]
+        for line in section_of(note["body"], "Facts").splitlines():
+            cells = [c.strip() for c in CELL.split(line.strip().strip("|"))]
+            if len(cells) == 7 and cells[0].isdigit():
+                cited.append(cells[6])
+        for text in cited:
+            if "http" in text:
+                continue
+            text = re.split(r":\s", text.strip())[0].strip(" .")
+            if text and not text.lower().startswith(("none", "unknown")):
+                plain[text.replace("\\|", "|")].add(name)
+
+    sites = collections.defaultdict(list)
+    for entry in pages.values():
+        sites[site_of(entry["url"])].append(entry)
+    fan_hosts = {n: site_of(str(p.get("url") or "")) for n, p in fan_sites.items()}
+    for host in fan_hosts.values():
+        if host and not any(of_site(h, host) for h in sites):
+            sites[host] = []
+
+    names = lambda found: ", ".join(link(n) for n in sorted(found, key=str.lower))
+    rows, parts = [], []
+    for host, entries in sorted(sites.items(), key=lambda s: (-len(s[1]), s[0])):
+        about = sorted(n for n, h in fan_hosts.items() if h and of_site(host, h))
+        kind = "Ankama" if any(of_site(host, a) for a in ANKAMA_SITES) else "not used" if any(fan_sites[n].get("use") == "never" for n in about) else "fan site" if about else "other"
+        users = set().union(*(e["notes"] for e in entries))
+        kind = "staff blog" if host == "totaime.wordpress.com" else kind
+        direct = [e["url"] for e in entries if not ARCHIVE.match(e["url"])] or [str(fan_sites[n].get("url")) for n in about]
+        home = "/".join(direct[0].split("/")[:3]) + "/" if direct else f"http://www.{host}/"
+        if kind in ("fan site", "not used") and len(about) == 1:
+            home = str(fan_sites[about[0]].get("url"))
+        rows.append([f"[{host}]({home})", kind, names(about) or "-",
+                     f"[[#{host}\\|{len(entries)}]]" if entries else "0", str(len(users)),
+                     cell("; ".join(str(fan_sites[n].get("summary")) for n in about) or "-")])
+        lines = []
+        for e in sorted(entries, key=lambda e: e["url"].lower()):
+            title = e["titles"].most_common(1)[0][0] if e["titles"] else e["url"]
+            target = e["url"].replace("(", "%28").replace(")", "%29")
+            lines.append([f"[{cell(title)}]({target})" + (" (archived copy)" if ARCHIVE.match(e["url"]) else ""), names(e["notes"])])
+        if lines:
+            parts.append(f"## {host}\n\n" + table(["Page", "Cited in"], lines))
+    rest = [[cell(text), "through its note" if "[[" in text else "game files, no web page" if re.search(r"WAKFU \d|\bkeys? ", text) else "**missing**", names(found)]
+            for text, found in sorted(plain.items(), key=lambda t: t[0].lower())]
+    page("Source Links", f"Every web page that the notes cite: {len(pages)} pages on {sum(map(bool, sites.values()))} sites. Click a "
+         "page to open it, or a note to see what was taken from it. Look here first to see whether a site was used before. *Kind*: `Ankama` = "
+         "a site of the publisher, `staff blog` = Tot's own blog, `fan site` = has a note in `Community/`, `not used` = a site we chose not to use, `other` = not sorted by us. For the works themselves see "
+         "[[World of Twelve Sources]].",
+         "## Sites\n\n" + table(["Site", "Kind", "Our note", "Pages cited", "Notes that cite it", "What we know"], rows)
+         + "\n\n" + "\n\n".join(parts)
+         + "\n\n## Without a web link\n\nMostly texts from the game files, which have no web page of their own. `through its note` = click the note, its own source is there. "
+         "`missing` = we have no link yet.\n\n"
+         + table(["Source", "Link", "Cited in"], rest))
+    credits_page(sites, notes, fan_sites)
+    return len(pages), len(rest)
+
+
+def main():
+    sys.stdout.reconfigure(encoding="utf-8")
+    notes, problems = load()
+    generated = {n for n, x in notes.items() if x["props"].get("type") == "generated"}
+    for name in generated:
+        notes[name]["text"] = notes[name]["body"] = ""
+    missing, owners, unknown, facts = check(notes, problems)
+    alias_hits = {t: owners[t.lower()] for t in missing if t.lower() in owners}
+    if "--check" not in sys.argv:
+        write_pages(notes, missing, unknown)
+        links_page(notes)
+    kinds = collections.Counter(x["props"].get("type") for x in notes.values())
+    print(datetime.date.today(), dict(kinds), "facts:", facts)
+    for target, owner in sorted(alias_hits.items()):
+        print(f"ALIAS [[{target}]] should be [[{owner}|{target}]]")
+    for rel, text in sorted(problems):
+        print(f"PROBLEM {rel}: {text}")
+    print(f"{len(problems)} problems, {len(missing)} names without a note, {len(alias_hits)} links by alias")
+
+
+if __name__ == "__main__":
+    main()

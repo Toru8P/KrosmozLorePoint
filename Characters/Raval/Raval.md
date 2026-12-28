@@ -1,0 +1,83 @@
+---
+tags: [character]
+type: character
+aliases: ["Protector of Septangel"]
+name_en: "Raval"
+name_fr: "Raval"
+name_es: "Raval"
+name_de: "Raval"
+name_pt: "Raval"
+name_ja:
+name_ru: "Раваль"
+name_ru_from: "game"
+kind: other
+status: unknown
+era: "Age of the Dofus"
+first_seen: "[[DOFUS (MMORPG)]]"
+summary: "Protector of Septangel, the month number 9 of the calendar of the Twelve"
+---
+# Raval
+
+> [[Raval]] the Terrible is a sad, dark Protector who raised dead knights to win back stolen hours.
+
+## Profile
+
+| | |
+|---|---|
+| Kind | Protector of a month |
+| People or class | Unknown |
+| Family | Unknown |
+| Groups | [[Protectors of the Months]], [[Rogues]] (founder) |
+| Home | Unknown |
+| Born | Unknown |
+| Died | Unknown |
+| Powers | Raises the dead, sucks the life out of plants and animals |
+| Appears in | [[DOFUS (MMORPG)]] books, [[WAKFU (MMORPG)]] costumes |
+
+## Story
+
+[[Raval]] founded the clan of the [[Rogues]] until [[Sram (god)]] took it. During the first [[Crimson Dawn]] they raised the fallen knights of [[Bonta]]. They once escaped a marriage by turning the Bworkette into a constellation.
+
+## Facts
+
+| # | What | Who | Why | When | Status | Source |
+|---|---|---|---|---|---|---|
+| 1 | [[Raval]] is in the list of month Protectors appointed by the gods, for Septangel | [[Raval]] | [[Xelor (god)]] needed a guardian for each month | After the Divine Clock was made | official | [DOFUS book: Xelor's Divine Clock](https://api.dofusdb.fr/documents/105) (DOFUS book, via DofusDB) |
+| 2 | Drives out the excess of Frauguctor and drains flora and fauna | [[Raval]] | Their sinister but needed task | Septangel | official | [DOFUS book: The Protectors of the Months](https://api.dofusdb.fr/documents/241) (DOFUS book, via DofusDB) |
+| 3 | Raised the knights who had fallen at the [[Crimson Dawn]] | [[Raval]] | Five hours of their month had been stolen by the endless night | At the Crimson Dawn | official | [DOFUS book: The Crimson Dawn (part 2)](https://api.dofusdb.fr/documents/276) (DOFUS book, via DofusDB) |
+| 4 | Carries [[Menalt]]'s skull on the sceptre to command ghosts | [[Raval]] | Power over the dead | Unknown | official | [DOFUS book: The Protectors of the Months](https://api.dofusdb.fr/documents/241) (DOFUS book, via DofusDB) |
+| 5 | Founded the [[Rogues]] clan | [[Raval]] | Unknown | Unknown | official | [DOFUS book: Rogue's Ruse](https://api.dofusdb.fr/documents/224) (DOFUS book, via DofusDB) |
+| 6 | [[Sram (god)]] took the Rogues from them under the name Eugor | [[Sram (god)]] | Unknown | Unknown | official | [DOFUS book: Rogue's Ruse](https://api.dofusdb.fr/documents/224) (DOFUS book, via DofusDB) |
+| 7 | A game text says [[Sram (god)]] beat [[Raval]] and took all the disciples | [[Sram (god)]] | Unknown | Unknown | official | WAKFU 1.63 game text, key content.24.-888 |
+| 8 | Turned the Bworkette into a constellation to avoid marrying her | [[Raval]] | A blind promise to marry | Unknown | official | [DOFUS book: Bworkette](https://api.dofusdb.fr/documents/327) (DOFUS book, via DofusDB) |
+| 9 | A costume shows [[Raval]], the terrible Protector of Septangel | [[Raval]] | Unknown | Unknown | official | WAKFU 1.63 game text, key content.16.14275 |
+
+## Names and translations
+
+Month of Septangel is "Septange" in French. Name forms in the Clock book: see the name properties.
+
+## Changes by version
+
+None found.
+
+## Canon conflicts
+
+None found.
+
+## Community
+
+None found.
+
+## Not known
+
+- No open question beyond the Unknown cells above.
+
+## Sources
+
+- [DOFUS book: Xelor's Divine Clock](https://api.dofusdb.fr/documents/105) (DOFUS book, via DofusDB)
+- [DOFUS book: The Protectors of the Months](https://api.dofusdb.fr/documents/241) (DOFUS book, via DofusDB)
+- [DOFUS book: The Crimson Dawn (part 2)](https://api.dofusdb.fr/documents/276) (DOFUS book, via DofusDB)
+- [DOFUS book: Rogue's Ruse](https://api.dofusdb.fr/documents/224) (DOFUS book, via DofusDB)
+- WAKFU 1.63 game text, key content.24.-888
+- [DOFUS book: Bworkette](https://api.dofusdb.fr/documents/327) (DOFUS book, via DofusDB)
+- WAKFU 1.63 game text, key content.16.14275

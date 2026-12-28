@@ -1,0 +1,25 @@
+filters:
+  and:
+    - file.inFolder("Events")
+    - precision == "placed"
+properties:
+  note.sort_year:
+    displayName: Placed at
+  note.when:
+    displayName: What sources say
+  note.summary:
+    displayName: What happened
+  note.source:
+    displayName: Source
+views:
+  - type: table
+    name: No source gives a year
+    order:
+      - file.name
+      - sort_year
+      - when
+      - summary
+      - source
+    sort:
+      - property: sort_year
+        direction: ASC

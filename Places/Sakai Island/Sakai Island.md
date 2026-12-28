@@ -1,0 +1,79 @@
+---
+tags: [place]
+type: place
+aliases: ["Sakai"]
+name_en: "Sakai Island"
+name_fr: "Île de Sakaï"
+name_es:
+name_de:
+name_pt:
+name_ja:
+name_ru: "Остров Сакай"
+name_ru_from: "game"
+kind: island
+era: "Age of the Dofus"
+first_seen: "[[DOFUS (MMORPG)]]"
+summary: "Island of a mine, later engulfed by Ogrest's Chaos"
+---
+# Sakai Island
+
+> [[Sakai Island]] is an island with a mine, linked to [[Frigost Island|Frigost]].
+
+## Profile
+
+| | |
+|---|---|
+| Part of | Unknown |
+| Ruler | Unknown |
+| Inhabitants | Unknown |
+| Founded | Unknown |
+| Fate | Unknown |
+| State in the Dofus era | Workers sent there |
+| State in the Wakfu era | Engulfed |
+
+## Description and history
+
+Part of the donations for [[Count Harebourg]]'s workers was meant for people sent there. Later [[Ogrest's Chaos]] swallowed it.
+
+## Facts
+
+| # | What | Who | Why | When | Status | Source |
+|---|---|---|---|---|---|---|
+| 1 | Some of [[Count Harebourg]]'s workers were to be sent there | [[Count Harebourg]] | For his project | Unknown | official | [DOFUS book: Inventory Document: Agricultural Donations](https://api.dofusdb.fr/documents/177) (DOFUS book, via DofusDB) |
+| 2 | Doctor Gobotnegg is said to be heard there | [[Sakai Island]] | Unknown | Unknown | official | [DOFUS quest: Wanted: Doctor Gobotnegg](https://api.dofusdb.fr/quest-steps/1936) (via DofusDB) |
+| 3 | It was engulfed | [[Ogrest]] | [[Ogrest's Chaos]] | Unknown | official | WAKFU 1.63 game text, key content.16.14347 |
+| 4 | The wiki once had a person jump through a rift onto the island, now marked retconned | Unknown | Unknown | 640 | reported | [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline) |
+| 5 | [[Count Harebourg]] sent an unnamed writer from [[Emrub]] to wait in its old mine | [[Count Harebourg]], an unnamed writer | He said that others would want to use the powers of the writer | Unknown | official | [Dofus Touch book 154, unsigned note](https://github.com/NelsonJQ/d3-library/blob/main/data/touch/en.json) (via [[Dofus Ingame Library]]) |
+| 6 | The writer had jumped into a whirlwind of mist in [[Emrub]] and come out in the ice of [[Frigost Island]] | An unnamed writer | To reach the real world | Unknown | official | [Dofus Touch book 154, unsigned note](https://github.com/NelsonJQ/d3-library/blob/main/data/touch/en.json) (via [[Dofus Ingame Library]]); [Dofus Touch book 156, unsigned note](https://github.com/NelsonJQ/d3-library/blob/main/data/touch/en.json) (via [[Dofus Ingame Library]]) |
+
+## Names and translations
+
+None found.
+
+## Changes by version
+
+None found.
+
+## Canon conflicts
+
+None found.
+
+## Community
+
+None found.
+
+## Not known
+
+
+- Whether it resurfaced.
+- Whether the writer of the Dofus Touch notes is the person of [[N arrives on Sakai Island]]. The notes give no name, and they put the arrival on Frigost, not on Sakai.
+
+## Sources
+
+
+- [DOFUS book: Inventory Document: Agricultural Donations](https://api.dofusdb.fr/documents/177) (DOFUS book, via DofusDB)
+- [DOFUS quest: Wanted: Doctor Gobotnegg](https://api.dofusdb.fr/quest-steps/1936) (via DofusDB)
+- WAKFU 1.63 game text, key content.16.14347
+- [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline)
+- [Dofus Touch book 154, unsigned note](https://github.com/NelsonJQ/d3-library/blob/main/data/touch/en.json) (via [[Dofus Ingame Library]])
+- [Dofus Touch book 154, unsigned note](https://github.com/NelsonJQ/d3-library/blob/main/data/touch/en.json) (via [[Dofus Ingame Library]]); [Dofus Touch book 156, unsigned note](https://github.com/NelsonJQ/d3-library/blob/main/data/touch/en.json) (via [[Dofus Ingame Library]])

@@ -1,0 +1,72 @@
+---
+tags: [character]
+type: character
+aliases: ["Katigrou"]
+name_en: "Katigger"
+name_fr: "Katigrou"
+name_es:
+name_de:
+name_pt:
+name_ja:
+name_ru: "Катигру"
+name_ru_from: "ours"
+kind: "creature"
+status: unknown
+era: "Age of the Dofus"
+first_seen: "[[DOFUS (MMORPG)]]"
+summary: "Orange and black leaper of Frigost"
+---
+# Katigger
+
+> [[Katigger]] is an orange and black beast that leaps about [[Frigost Island]].
+
+## Profile
+
+| | |
+|---|---|
+| Kind | Creature |
+| People or class | Unknown |
+| Family | Unknown |
+| Groups | Unknown |
+| Home | [[Frigost Island]] |
+| Born | Unknown |
+| Died | Unknown |
+| Powers | Unknown |
+| Appears in | Unknown |
+
+## Story
+
+Katigger was tolerated for having driven the Wabbits off the island before the freeze, but its leaps now injure travellers.
+
+## Facts
+
+| # | What | Who | Why | When | Status | Source |
+|---|---|---|---|---|---|---|
+| 1 | Ravages Jojo Wabbit's carrot fields and likes to jump on travellers | [[Katigger]] | Unknown | Unknown | official | [Wanted: Katigger](https://api.dofusdb.fr/documents/168) (DOFUS book, via DofusDB) |
+| 2 | Caused the Wabbits to vanish from Frigost before the big freeze | [[Wabbits]] | Unknown | Before the big freeze | official | [Wanted: Katigger](https://api.dofusdb.fr/documents/168) (DOFUS book, via DofusDB) |
+| 3 | Is wanted for fatal bodyslamming | [[Katigger]] | Several travellers were hurt | Over a century after the freeze | official | [Wanted: Katigger](https://api.dofusdb.fr/quest-steps/1215) (DOFUS quest, via DofusDB) |
+
+## Names and translations
+
+None found.
+
+## Changes by version
+
+None found.
+
+## Canon conflicts
+
+None found.
+
+## Community
+
+None found.
+
+## Not known
+
+- Whether it was caught.
+
+## Sources
+
+- [Wanted: Katigger](https://api.dofusdb.fr/documents/168) (DOFUS book, via DofusDB)
+- [Wanted: Katigger](https://api.dofusdb.fr/quest-steps/1215) (DOFUS quest, via DofusDB)

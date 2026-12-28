@@ -1,0 +1,74 @@
+---
+tags: [character]
+type: "character"
+aliases: ["Pinpin", "Pin de Percedal", "Tristegnon"]
+name_en: "Pin"
+name_fr: "Pin"
+name_es:
+name_de:
+name_pt:
+name_ja:
+name_ru: "Пин"
+name_ru_from: "dub"
+kind: "demigod"
+status: "alive"
+era: "Era of Wakfu"
+first_seen: "[[Wakfu (TV series)]]"
+summary: "Youngest child of Percedal and Evangelyne, born during the battle in Oropo's Tower"
+---
+# Pin
+
+> Pin is the baby Iop born in [[Oropo's Tower]]. His power is greater than that of [[Oropo]].
+
+## Profile
+
+| | |
+|---|---|
+| Kind | [[Demigods\|Demigod]] |
+| People or class | [[Iops]] |
+| Family | [[Percedal]], [[Evangelyne]], [[Elely]], [[Flopin]] |
+| Groups | Unknown |
+| Home | Unknown |
+| Born | About 990, in [[Oropo's Tower]] |
+| Died | Unknown |
+| Powers | Telekinesis, healing, brute force |
+| Appears in | [[Wakfu (TV series)]] seasons 3 and 4 |
+
+## Story
+
+Still in the womb he stops an arrow of [[Toxine]] and heals his mother. His birth shakes the tower apart. [[Sipho]] tries to take him and is beaten. In [[Ingloriom]] the demon [[Rasha]] possesses him until Evangelyne stops him.
+
+## Facts
+
+| # | What | Who | Why | When | Status | Source |
+|---|---|---|---|---|---|---|
+| 1 | Saves his mother from a poisoned shot before birth | [[Pin]] | Toxine attacked | 990 | reported | [Krosmoz wiki (FR): Pin de Percedal](https://krosmoz.fandom.com/fr/wiki/Pin_de_Percedal) |
+| 2 | Is born in the tower with [[Echo]] helping | [[Evangelyne]], [[Echo]] | The shock of the fight started labour | 990 | reported | [Krosmoz wiki (FR): Pin de Percedal](https://krosmoz.fandom.com/fr/wiki/Pin_de_Percedal); [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) |
+| 3 | His birth wrecks the tower and ends the wager with the heroes | [[Pin]], [[Oropo]] | His power is immense | 990 | reported | [Krosmoz wiki (FR): Oropo](https://krosmoz.fandom.com/fr/wiki/Oropo); [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) |
+| 4 | Is possessed by [[Rasha]] in [[Ingloriom]] and freed by his mother | [[Rasha]], [[Pin]] | Rasha wanted revenge on the Iop god | Unknown | reported | [Krosmoz wiki (FR): Pin de Percedal](https://krosmoz.fandom.com/fr/wiki/Pin_de_Percedal) |
+
+## Names and translations
+
+None found.
+
+## Changes by version
+
+None found.
+
+## Canon conflicts
+
+None found.
+
+## Community
+
+None found.
+
+## Not known
+
+- His French or other official name beyond Pin was not seen in Ankama text.
+
+## Sources
+
+- [Krosmoz wiki (FR): Pin de Percedal](https://krosmoz.fandom.com/fr/wiki/Pin_de_Percedal): used for the facts above
+- [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes): used for the facts above
+- [Krosmoz wiki (FR): Oropo](https://krosmoz.fandom.com/fr/wiki/Oropo): used for the facts above

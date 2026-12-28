@@ -1,0 +1,73 @@
+---
+tags: [character]
+type: character
+aliases: []
+name_en: "Many"
+name_fr: "Many"
+name_es: 
+name_de: 
+name_pt: 
+name_ja: 
+name_ru: "Мани"
+name_ru_from: "ours"
+kind: mortal
+status: dead
+era: Age of the Dofus
+first_seen: "[[Dofus (manga)]]"
+summary: "Djaul's Xelor executioner, killed by Arty"
+---
+# Many
+
+> A cruel [[Xelors|Xelor]] of [[Brakmar]] who works for [[Djaul]].
+
+## Profile
+
+| | |
+|---|---|
+| Kind | Mortal |
+| People or class | [[Xelors\|Xelor]] |
+| Family | Unknown |
+| Groups | Unknown |
+| Home | [[Brakmar]] |
+| Born | Unknown |
+| Died | 350 |
+| Powers | Beheading, time portals |
+| Appears in | [[Dofus (manga)]] vols. 2 to 7, 9, 10 and 12 |
+
+## Story
+
+He helps Djaul question [[Crail]] using the pendulum of Gudule, then hunts [[Ignemikhal|Arty]] with [[Brumaire]] and brings him his grandfather's head. Arty turns into a dragon, chases him through a portal and kills him.
+
+## Facts
+
+| # | What | Who | Why | When | Status | Source |
+|---|---|---|---|---|---|---|
+| 1 | Does Djaul's dirty work | [[Many]], [[Djaul]] | He enjoys it | Unknown | reported | [Wikipédia FR: Dofus (manfra)](https://fr.wikipedia.org/wiki/Dofus_(manfra)) |
+| 2 | Reads Crail's memory with the pendulum of Gudule | [[Many]], [[Crail]] | To find the Crimson Dofus | 350 | reported | [Krosmoz FR: Many](https://krosmoz.fandom.com/fr/wiki/Many) |
+| 3 | Brings Arty his grandfather's severed head | [[Many]], [[Ignemikhal\|Arty]] | The hunt for the egg | 350 | reported | [Krosmoz FR: Many](https://krosmoz.fandom.com/fr/wiki/Many) |
+| 4 | Is killed by the dragon after fleeing to Brakmar | [[Many]], [[Ignemikhal]] | Arty's rage | 350 | reported | [Krosmoz FR: Many](https://krosmoz.fandom.com/fr/wiki/Many) |
+
+## Names and translations
+
+None found.
+
+## Changes by version
+
+None found.
+
+## Canon conflicts
+
+None found.
+
+## Community
+
+None found.
+
+## Not known
+
+- His birth year.
+
+## Sources
+
+- [Krosmoz FR: Many](https://krosmoz.fandom.com/fr/wiki/Many): profile
+- [Wikipédia FR: Dofus (manfra)](https://fr.wikipedia.org/wiki/Dofus_(manfra)): manga

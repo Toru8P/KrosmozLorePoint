@@ -1,0 +1,84 @@
+---
+tags: [character]
+type: "character"
+aliases: ["Sacrieur", "Sacrier (goddess)"]
+name_en: "Sacrier (god)"
+name_fr: "Sacrieur"
+name_es:
+name_de:
+name_pt:
+name_ja:
+name_ru: "Сакриер"
+name_ru_from: "game"
+kind: "god"
+status: "alive"
+era: "Creation"
+first_seen: "[[DOFUS (MMORPG)]]"
+summary: "Goddess who joined the gods through suffering, making the World of Ten the World of Eleven"
+---
+
+# Sacrier (god)
+
+> Sacrier, the goddess of pain and sacrifice. Goddess who joined the gods through suffering, making the World of Ten the World of Eleven.
+
+## Profile
+
+| | |
+|---|---|
+| Kind | Goddess |
+| People or class | [[Gods]]; patron of [[Sacriers]] |
+| Family | Daughters [[Lupa]] and [[Kali|Kalinka]] (wiki) |
+| Groups | The Twelve (joined after the first ten [[Gods]]) |
+| Home | [[Ingloriom]] |
+| Born | Unknown (see [[Births of the gods]]) |
+| Died | Unknown |
+| Powers | Strength from wounds |
+| Appears in | Unknown |
+
+## Story
+
+Sacrier was not one of the first ten [[Gods]]; she was a lesser goddess who entered the pantheon after the [[Creation of the World of Ten]]. She entered the pantheon during the hard winter after [[Djaul]] killed [[Solar]] ([[Sacrier's ascension]]).
+
+## Facts
+
+| # | What | Who | Why | When | Status | Source |
+|---|---|---|---|---|---|---|
+| 1 | Sacrier is the goddess of pain and sacrifice and the patron of the [[Sacriers]] | [[Sacrier (god)\|Sacrier]] | Unknown | Unknown | reported | [Krosmoz wiki FR: Sacrieur](https://krosmoz.fandom.com/fr/wiki/Sacrieur) |
+| 2 | Sacrier was not one of the first ten [[Gods]] who incarnated on [[Incarnam]]; the ten listed do not include her | [[Sacrier (god)\|Sacrier]] | She was still a lesser goddess | [[Creation of the Krosmoz]] | official | [krosmoz.com: Dieux, démons et dimensions](http://web.archive.org/web/20161016141010/http://www.krosmoz.com/fr/3-primitive/1-genese/9-dieux-demons-dimensions) |
+| 3 | She joined the ten gods later, as a new major goddess after the World of Ten already existed | [[Sacrier (god)\|Sacrier]] | Her followers had grown many | After the death of [[Solar]] | official | [krosmoz.com: L'avènement de deux nouvelles déesses](http://web.archive.org/web/20161027173714/http://www.krosmoz.com/fr/4-dofus/5-monde-dix-monde-douze/21-avenement-deux-nouvelles-deesses) |
+| 4 | She chose a clumsy apprentice lumberjack as her prophet | [[Sacrier (god)\|Sacrier]] | She saw a gap among the gods | Unknown (the prophet preached during the terrible winter caused by [[Solar]]'s death) | official | [Gods and Demons](https://api.dofusdb.fr/documents/109) (DOFUS book, via DofusDB) |
+| 5 | Believers flocked to her during the famine and she became a major goddess | [[Sacrier (god)\|Sacrier]] | Her power turned pain into strength | After [[Djaul]] took the month of Javian | official | [krosmoz.com: L'avènement de deux nouvelles déesses](http://web.archive.org/web/2016/http://www.krosmoz.com/fr/4-dofus/5-monde-dix-monde-douze/21-avenement-deux-nouvelles-deesses) |
+| 6 | Rushu protested her admission | [[Rushu]], [[Sacrier (god)\|Sacrier]] | He claimed she was not worthy | When the gods met to welcome Sacrier | official | [Tears of a Goddess (part 2)](https://api.dofusdb.fr/documents/108) (DOFUS book, via DofusDB) |
+| 7 | A tear she shed on the Divine Clock made Bonta and Brakmar's future rebirth possible | [[Sacrier (god)\|Sacrier]] | Compassion | When the gods met to welcome Sacrier | official | [Tears of a Goddess (part 2)](https://api.dofusdb.fr/documents/108) (DOFUS book, via DofusDB) |
+| 8 | She drove demons off Incarnam with rock spikes | [[Sacrier (god)\|Sacrier]] | Young souls cried out | Unknown | official | [Sacrier's Spikes](https://api.dofusdb.fr/documents/286) (DOFUS book, via DofusDB) |
+
+## Names and translations
+
+French writes the name Sacrieur; English and the game books write Sacrier, a female deity in both.
+
+## Changes by version
+
+None found.
+
+## Canon conflicts
+
+- [[Did Sacrier and Ecaflip merge]]
+
+## Community
+
+None found.
+
+## Not known
+
+- When and how Sacrier was born.
+
+## Sources
+
+- [krosmoz.com: Dieux, démons et dimensions](http://web.archive.org/web/2016/http://www.krosmoz.com/fr/3-primitive/1-genese/9-dieux-demons-dimensions)
+- [krosmoz.com: Le retour à la vie](http://web.archive.org/web/2016/http://www.krosmoz.com/fr/3-primitive/3-monde-dix-dieux-terre-aventuriers/14-retour-vie)
+- [The Choice of the Gods](https://api.dofusdb.fr/documents/102) (DOFUS book, via DofusDB)
+- [Krosmoz wiki FR: Sacrieur](https://krosmoz.fandom.com/fr/wiki/Sacrieur)
+- [Tears of a Goddess (part 2)](https://api.dofusdb.fr/documents/108) (DOFUS book, via DofusDB)
+- [Gods and Demons](https://api.dofusdb.fr/documents/109) (DOFUS book, via DofusDB)
+- [Sacrier's Spikes](https://api.dofusdb.fr/documents/286) (DOFUS book, via DofusDB)
+- [krosmoz.com: L'avènement de deux nouvelles déesses](http://web.archive.org/web/2016/http://www.krosmoz.com/fr/4-dofus/5-monde-dix-monde-douze/21-avenement-deux-nouvelles-deesses)

@@ -1,0 +1,75 @@
+---
+tags: [character]
+type: character
+aliases: []
+name_en: "Az"
+name_fr: "Az"
+name_es: 
+name_de: 
+name_pt: 
+name_ja: 
+name_ru: "Аз"
+name_ru_from: "dub"
+kind: creature
+status: alive
+era: "Era of Wakfu"
+first_seen: "[[Wakfu (TV series)]]"
+summary: "Yugo's Tofu companion, sent with him by Grougaloragran."
+---
+# Az
+
+> The [[Tofus|Tofu]] that stays by [[Yugo]] from the day the baby is found.
+
+## Profile
+
+| | |
+|---|---|
+| Kind | Bird |
+| People or class | [[Tofus\|Tofu]] |
+| Family | A mate and five young (special episodes) |
+| Groups | [[Brotherhood of the Tofu]] |
+| Home | [[Emelka]] |
+| Born | 969 |
+| Died | Unknown |
+| Powers | Carried a message in a feather |
+| Appears in | [[Wakfu (TV series)]] |
+
+## Story
+
+[[Grougaloragran]] leaves [[Az]] with the baby [[Yugo]] as a messenger. [[Az]] follows the boy on the quest and inspires the name of the [[Brotherhood of the Tofu]]. His feather becomes the group's sign. [[Vampyro]] turns out to be allergic to him.
+
+## Facts
+
+| # | What | Who | Why | When | Status | Source |
+|---|---|---|---|---|---|---|
+| 1 | Is left with the baby as a messenger | [[Grougaloragran]], [[Alibert]] | To tell the adopter what to do | 969 | reported | [Wakfu wiki: Alibert](https://wakfu.fandom.com/wiki/Alibert) |
+| 2 | Gives the [[Brotherhood of the Tofu]] its name and sign | [[Az]] | His feather is used as the symbol | 981 | reported | [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) |
+| 3 | Weakens [[Vampyro]], who is allergic to him | [[Az]] | Unknown | 981 | reported | [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) |
+| 4 | Is 12 in season 1 and 19 in the special episodes | [[Az]] | Unknown | Series years | reported | [Krosmoz FR wiki: Az](https://krosmoz.fandom.com/fr/wiki/Az) |
+| 5 | Has a family of five Tofus, one named Ad | [[Az]] | Unknown | Special episodes | reported | [Krosmoz FR wiki: Az](https://krosmoz.fandom.com/fr/wiki/Az) |
+
+## Names and translations
+
+None found.
+
+## Changes by version
+
+None found.
+
+## Canon conflicts
+
+- [[Year Az and Yugo were found]]
+
+## Community
+
+None found.
+
+## Not known
+
+- Who his own parents are.
+
+## Sources
+
+- [Krosmoz FR wiki: Az](https://krosmoz.fandom.com/fr/wiki/Az): profile
+- [Wakfu wiki: Alibert](https://wakfu.fandom.com/wiki/Alibert): arrival
+- [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes): episodes

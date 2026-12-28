@@ -1,0 +1,71 @@
+---
+tags: [place]
+type: place
+aliases: ["Blank Dimension", "Dimension Blanche"]
+name_en: "White Dimension"
+name_fr: "Dimension Blanche"
+name_es: 
+name_de: 
+name_pt: 
+name_ja: 
+name_ru: "Белое измерение"
+name_ru_from: "ours"
+kind: dimension
+era: Primitive Age
+first_seen: "[[Wakfu (TV series)]]"
+summary: "Timeless white prison where Qilby was held"
+---
+# White Dimension
+
+> The White Dimension, also called the Blank Dimension, is an endless white void where time does not flow.
+
+## Profile
+
+| | |
+|---|---|
+| Part of | [[Krosmoz]] |
+| Ruler | Holder of the Eliacube |
+| Inhabitants | [[Qilby]] at times |
+| Founded | Unknown |
+| Fate | Unknown |
+| State in the Dofus era | Unknown |
+| State in the Wakfu era | Used as a prison |
+
+## Description and history
+
+Only the [[Eliacube]] opens it, and whoever holds the cube controls its rules. There is no ageing and no death there. [[Qilby]] spent thousands of years in it.
+
+## Facts
+
+| # | What | Who | Why | When | Status | Source |
+|---|---|---|---|---|---|---|
+| 1 | No time, no direction, no ageing, no death | Unknown | Unknown | Unknown | reported | [WAKFU wiki.gg: White Dimension](https://wakfu.wiki.gg/wiki/White_Dimension) |
+| 2 | Only the [[Eliacube]] allows entry and exit | [[Eliacube]] | Unknown | Unknown | reported | [WAKFU wiki.gg: White Dimension](https://wakfu.wiki.gg/wiki/White_Dimension) |
+| 3 | [[Qilby]] was locked in by [[Yugo]] after the betrayal | [[Yugo]] | Punishment | -10000 | reported | [WAKFU wiki.gg: Council of Six](https://wakfu.wiki.gg/wiki/Council_of_Six) |
+| 4 | He was locked in again | [[Yugo]] | To stop him | 982 | reported | [Krosmoz wiki FR: La Dimension Blanche](https://krosmoz.fandom.com/fr/wiki/La_Dimension_Blanche) |
+| 5 | The [[Great Goddess]] and [[Nora]] freed him | [[Great Goddess]], [[Nora]] | Unknown | 991 | reported | [WAKFU wiki.gg: White Dimension](https://wakfu.wiki.gg/wiki/White_Dimension) |
+
+## Names and translations
+
+The series is referred to as both White and Blank Dimension in English; French says Dimension Blanche.
+
+## Changes by version
+
+None found.
+
+## Canon conflicts
+
+None found.
+
+## Community
+
+None found.
+
+## Not known
+
+- None recorded.
+
+## Sources
+
+- [WAKFU wiki.gg: White Dimension](https://wakfu.wiki.gg/wiki/White_Dimension)
+- [Krosmoz wiki FR: La Dimension Blanche](https://krosmoz.fandom.com/fr/wiki/La_Dimension_Blanche)

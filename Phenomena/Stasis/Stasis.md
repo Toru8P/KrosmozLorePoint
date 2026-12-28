@@ -1,0 +1,78 @@
+---
+tags: [phenomenon]
+type: "phenomenon"
+aliases: []
+name_en: "Stasis"
+name_fr: "Stasis"
+name_es:
+name_de:
+name_pt:
+name_ja:
+name_ru: "Стазис"
+name_ru_from: "game"
+kind: "energy"
+era: "Creation"
+first_seen: "[[WAKFU (MMORPG)]]"
+summary: "The energy of destruction, opposite or arrested state of Wakfu"
+---
+
+# Stasis
+
+> Stasis is the destructive side of the universe's energy.
+
+## Profile
+
+| | |
+|---|---|
+| What it is | Energy of destruction; or arrested Wakfu |
+| Cause | Embodied by the [[Great Dragon]]; or blocked flow of [[Wakfu]] |
+| Effects | Corrupts, explodes, consumes Wakfu; powers machines |
+| Who can use it | [[Nox]], [[Sufokia]] and [[Foggernauts]], [[Yugo]] (wiki) |
+
+## Explanation
+
+Officially the Stasis of the [[Great Dragon]] completes Wakfu. The book 'On Wakfu' instead says it is radiation given off by stopped Wakfu that eats more Wakfu, and that it fades once its source is removed. It can be used for generators and healing.
+
+## Facts
+
+| # | What | Who | Why | When | Status | Source |
+|---|---|---|---|---|---|---|
+| 1 | Stasis is the energy of destruction embodied by the Great Dragon | [[Great Dragon]] | Unknown | [[Creation of the Krosmoz]] | official | [krosmoz.com: Le Krosmoz, là où tout commence](http://web.archive.org/web/2016/http://www.krosmoz.com/fr/3-primitive/1-genese/8-krosmoz-ou-commence) |
+| 2 | A DOFUS book says it is not a different energy but arrested Wakfu | Lyrad the Silent | Research on solid Wakfu | Unknown | official | [On Wakfu](https://api.dofusdb.fr/documents/192) (DOFUS book, via DofusDB) |
+| 3 | It converts Wakfu into more Stasis and expires once the source is removed | Disciples of [[Otomai]] | Experiments | Unknown | official | [On Wakfu](https://api.dofusdb.fr/documents/192) (DOFUS book, via DofusDB) |
+| 4 | It can run machines and cure some illnesses | Unknown | Unknown | Unknown | official | [On Wakfu](https://api.dofusdb.fr/documents/192) (DOFUS book, via DofusDB) |
+| 5 | Nox used it in machines such as his cannons | [[Nox]] | His war on the Sadida kingdom | Era of Wakfu | reported | [Krosmoz wiki FR: Stasis](https://krosmoz.fandom.com/fr/wiki/Stasis) |
+| 6 | WAKFU calls it probably the most unstable substance in existence | Unknown | Unknown | Unknown | official | WAKFU 1.63 game text, key content.16.16956 |
+| 7 | Stasis and [[Wakfu]] are complementary, opposite forms of one energy; Stasis stands for stability, stillness and death | [[Wakfu]] | Imbalance would destroy the [[Krosmoz]] | Unknown | official | WAKFU 1.63 game text, key content.75.3515 |
+| 8 | A dye the game calls ultra-violet gives off strong Stasis energy, and a quest asks for a dark purple dye rich in Stasis | Unknown | Unknown | WAKFU game | official | WAKFU 1.63 game text, key content.16.26342, content.75.4365 |
+| 9 | Its colour is violet, where Wakfu is blue | [[Wakfu]] | Unknown | Unknown | reported | [Krosmoz wiki FR: Stasis](https://krosmoz.fandom.com/fr/wiki/Stasis) |
+| 10 | [[Stasis]] is an energy of its own and yet a facet of Wakfu | [[Great Dragon]] | Unknown | Unknown | official | [krosmoz.com: Le Grand Dragon](http://web.archive.org/web/20160813015129/http://www.krosmoz.com/fr/3-primitive/1-genese/8-krosmoz-ou-commence/98-grand-dragon) |
+
+## Names and translations
+
+None found.
+
+## Changes by version
+
+None found.
+
+## Canon conflicts
+
+- [[Is Stasis a second energy]]
+
+## Community
+
+None found.
+
+## Not known
+
+- Whether it is one energy or two.
+
+## Sources
+
+- [krosmoz.com: Le Krosmoz, là où tout commence](http://web.archive.org/web/2016/http://www.krosmoz.com/fr/3-primitive/1-genese/8-krosmoz-ou-commence)
+- [On Wakfu](https://api.dofusdb.fr/documents/192) (DOFUS book, via DofusDB)
+- [Krosmoz wiki FR: Stasis](https://krosmoz.fandom.com/fr/wiki/Stasis)
+- WAKFU 1.63 game text, key content.75.3515
+- WAKFU 1.63 game text, key content.16.26342, content.75.4365
+- [krosmoz.com: Le Grand Dragon](http://web.archive.org/web/20160813015129/http://www.krosmoz.com/fr/3-primitive/1-genese/8-krosmoz-ou-commence/98-grand-dragon): read in the saved copy

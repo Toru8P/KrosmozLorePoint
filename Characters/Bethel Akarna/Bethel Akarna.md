@@ -1,0 +1,74 @@
+---
+tags: [character]
+type: character
+aliases: []
+name_en: "Bethel Akarna"
+name_fr: "Bethel Akarna"
+name_es: 
+name_de: 
+name_pt: 
+name_ja: 
+name_ru: "Бетель Акарна"
+name_ru_from: "ours"
+kind: mortal
+status: varies
+era: "Age of the Dofus"
+first_seen: "[[DOFUS (MMORPG)]]"
+summary: "Osamodas sorcerer who boasted he could revive Bolgrot"
+---
+# Bethel Akarna
+
+> [[Bethel Akarna]] was an [[Osamodas]] sorcerer of [[Sufokia]] linked to [[Bolgrot]].
+
+## Profile
+
+| | |
+|---|---|
+| Kind | Sorcerer |
+| People or class | [[Osamodas]] |
+| Family | Unknown |
+| Groups | Unknown |
+| Home | [[Sufokia]], later [[Frigost Island]] |
+| Born | Unknown |
+| Died | 492; raised in 647 (wiki) |
+| Powers | Unknown |
+| Appears in | [[DOFUS (MMORPG)]] |
+
+## Story
+
+In 492 a storm and a dragon shape in the sky hit Sufokia, and the city looked for him. His house was sold after his death that year. A wiki says [[Raval]] brought him back to life in 647.
+
+## Facts
+
+| # | What | Who | Why | When | Status | Source |
+|---|---|---|---|---|---|---|
+| 1 | Boasts he can bring [[Bolgrot]] back from the dead and is sought after a magic storm | [[Bethel Akarna]], [[Bolgrot]] | Unknown | Junssidor 492 | official | [DOFUS book: Sufokian Archives](https://api.dofusdb.fr/documents/468) (DOFUS book, via DofusDB) |
+| 2 | His family house is sold at auction after his death | [[Bethel Akarna]] | His death | 492 | official | [DOFUS book: Sufokia Land Registries](https://api.dofusdb.fr/documents/469) (DOFUS book, via DofusDB) |
+| 3 | Is an Osamodas, linked to Frigost, the Forgotten Brotherhood and the Trépamorts | [[Bethel Akarna]] | Unknown | Unknown | reported | [Krosmoz wiki FR: Bethel Akarna](https://krosmoz.fandom.com/fr/wiki/Bethel_Akarna) |
+| 4 | Is brought back by [[Raval]] | [[Bethel Akarna]], [[Raval]] | Unknown | 647 | reported | [Krosmoz wiki FR: Bethel Akarna](https://krosmoz.fandom.com/fr/wiki/Bethel_Akarna) |
+
+## Names and translations
+
+None found.
+
+## Changes by version
+
+None found.
+
+## Canon conflicts
+
+None found.
+
+## Community
+
+None found.
+
+## Not known
+
+- No open question beyond the Unknown cells above.
+
+## Sources
+
+- [DOFUS book: Sufokian Archives](https://api.dofusdb.fr/documents/468) (DOFUS book, via DofusDB)
+- [DOFUS book: Sufokia Land Registries](https://api.dofusdb.fr/documents/469) (DOFUS book, via DofusDB)
+- [Krosmoz wiki FR: Bethel Akarna](https://krosmoz.fandom.com/fr/wiki/Bethel_Akarna)

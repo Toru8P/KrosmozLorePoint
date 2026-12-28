@@ -1,0 +1,70 @@
+---
+tags: [people]
+type: people
+aliases: ["Gobelin", "Goblin"]
+name_en: "Goblins"
+name_fr: "Gobelin"
+name_es:
+name_de:
+name_pt:
+name_ja:
+name_ru: "Гоблины"
+name_ru_from: "ours"
+kind: race
+era:
+first_seen:
+summary: "Chaos-loving small folk who run mines and plague the Stubbyobs."
+---
+# Goblins
+
+> Goblins are small troublemakers. One official book says they keep the Krosmoz from being predictable.
+
+## Profile
+
+| | |
+|---|---|
+| Origin | Unknown |
+| God or creator | Unknown |
+| Homeland | Unknown |
+| Powers | Unknown |
+| Known members | Unknown |
+
+## Culture and history
+
+The note of a DOFUS writer says Goblins sow chaos without meaning to and that their idiocy is akin to genius. The [[Stubbyobs]] want them wiped out. In a quest they ask for higher mining pay.
+
+## Facts
+
+| # | What | Who | Why | When | Status | Source |
+|---|---|---|---|---|---|---|
+| 1 | Goblins are called crucial to the alignment of the Krosmoz | [[Goblins]] | They add the grain of folly | Unknown | official | [Don't forget the Goblins!](https://api.dofusdb.fr/documents/599) (DOFUS book, via DofusDB) |
+| 2 | King Dazahk of the Freezammers lists total eradication of Goblins as redress | [[King Dazahk]], [[Stubbyobs]] | Unknown | Unknown | official | [King Dazahk's Bible](https://api.dofusdb.fr/documents/562) (DOFUS book, via DofusDB) |
+| 3 | A goblin horde attacked Bontarian outposts; forty knights died | [[Goblins]], [[Bonta]] | Unknown | Time of the Crimson Dawn story | official | [The Crimson Dawn (part 1)](https://api.dofusdb.fr/documents/275) (DOFUS book, via DofusDB) |
+| 4 | Goblin miners demand doubled wages from Bworkemada | [[Goblins]], Bworkemada | The miners feel exploited | Unknown | official | [DOFUS quest step 2513](https://api.dofusdb.fr/quest-steps/2513) |
+
+## Names and translations
+
+None found.
+
+## Changes by version
+
+None found.
+
+## Canon conflicts
+
+None found.
+
+## Community
+
+None found.
+
+## Not known
+
+- Origin and homeland.
+
+## Sources
+
+- [Don't forget the Goblins!](https://api.dofusdb.fr/documents/599) (DOFUS book, via DofusDB): used in the facts table
+- [King Dazahk's Bible](https://api.dofusdb.fr/documents/562) (DOFUS book, via DofusDB): used in the facts table
+- [The Crimson Dawn (part 1)](https://api.dofusdb.fr/documents/275) (DOFUS book, via DofusDB): used in the facts table
+- [DOFUS quest step 2513](https://api.dofusdb.fr/quest-steps/2513): used in the facts table

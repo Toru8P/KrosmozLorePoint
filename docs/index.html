@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KrosmozLorePoint: guides</title>
+<meta name="description" content="Short guides to reading, checking and improving a sourced collection of WAKFU and DOFUS lore.">
+<style>
+:root{
+  color-scheme:light;
+  --bg:#edf5f3;--panel:#fff;--ink:#12302f;--soft:#48625f;--line:#c3d8d3;--accent:#08756b;--on-accent:#fff;--deep:#103c3a;--on-deep:#e9f7f3;--deep-soft:#a9cdc5;--edge:#0f3b39;--official:#08756b;--staff:#5746a8;--reported:#8a5300;--community:#a5325c;--wave:#1a6660;--wave2:#1f756d;--main:#7fe3d2;--on-main:#06201e;--hit:#b5f5e6;--on-hit:#0f3b39;
+  --head:"Trebuchet MS","Segoe UI",system-ui,sans-serif;
+}
+/* Without a picked theme the page follows the device. */
+@media (prefers-color-scheme:dark){:root:not([data-theme]){color-scheme:dark;--bg:#0c1d1d;--panel:#142a2a;--ink:#e2f0ec;--soft:#a3bfb9;--line:#2b4745;--accent:#5fd3c1;--on-accent:#06201e;--deep:#143836;--edge:#030c0c;--official:#5fd3c1;--staff:#b6a8ff;--reported:#f0b45c;--community:#f593b5;}}
+[data-theme=dark]{color-scheme:dark;--bg:#0c1d1d;--panel:#142a2a;--ink:#e2f0ec;--soft:#a3bfb9;--line:#2b4745;--accent:#5fd3c1;--on-accent:#06201e;--deep:#143836;--edge:#030c0c;--official:#5fd3c1;--staff:#b6a8ff;--reported:#f0b45c;--community:#f593b5;}
+[data-theme=wakfu]{color-scheme:dark;--bg:#07464e;--panel:#0a5861;--ink:#f0fffc;--soft:#b4e2dc;--line:#23787f;--accent:#74f2de;--on-accent:#06201e;--deep:#06323a;--deep-soft:#b4e2dc;--edge:#02232a;--official:#74f2de;--staff:#d2c8ff;--reported:#ffcf7a;--community:#ffb9d2;--wave:#0a5f68;--wave2:#0e7a7e;--main:#74f2de;}
+[data-theme=stasis]{color-scheme:dark;--bg:#1b0d2b;--panel:#2a1541;--ink:#faeefb;--soft:#cdb3dc;--line:#51306f;--accent:#ff92d3;--on-accent:#2b0a24;--deep:#2b0f45;--on-deep:#fdf0fb;--deep-soft:#dcbfe8;--edge:#0b0314;--official:#8fe9d5;--staff:#c3b5ff;--reported:#ffc673;--community:#ff9dbb;--wave:#7a1d74;--wave2:#a82a80;--main:#ff92d3;--on-main:#2b0a24;--hit:#ffd0ec;--on-hit:#3a0f35;}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:1.5rem}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.0625rem/1.6 system-ui,"Segoe UI",sans-serif}
+h1,h2,h3{font-family:var(--head);line-height:1.15;text-wrap:balance;margin:0}
+h2{font-size:clamp(1.6rem,3.4vw,2.2rem)}
+h3{font-size:1.2rem}
+p{margin:0;max-width:62ch}
+a{color:var(--accent);text-underline-offset:.18em}
+a:focus-visible,button:focus-visible{outline:3px solid var(--reported);outline-offset:3px;border-radius:4px}
+.wrap{width:min(1080px,100% - 2.5rem);margin-inline:auto}
+code{font-family:ui-monospace,Consolas,monospace;font-size:.92em}
+
+.hero{background:var(--deep);color:var(--on-deep)}
+.hero a{color:inherit}
+.hero .in-card{color:var(--accent)}
+.hero .wrap{padding-block:1.4rem 3.5rem}
+nav{display:flex;flex-wrap:wrap;gap:.4rem 1.5rem;align-items:baseline;margin-bottom:3rem}
+nav strong{font-family:var(--head);margin-right:auto}
+.lead{display:grid;grid-template-columns:1fr 1.05fr;gap:3rem;align-items:center}
+h1{font-size:clamp(2.1rem,4.6vw,3.3rem);letter-spacing:-.02em}
+.lead>div>p{margin-top:1.2rem;color:var(--deep-soft)}
+.actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.8rem}
+.btn{display:inline-block;padding:.65rem 1.1rem;border-radius:8px;font-weight:600;text-decoration:none;border:1px solid var(--deep-soft)}
+.hero .btn.main{background:var(--main);color:var(--on-main);border-color:var(--main)}
+
+.fact{box-shadow:5px 7px 0 var(--edge);background:var(--panel);color:var(--ink);border-radius:12px;padding:1.5rem}
+.fact h2{font-size:1.15rem}
+.fact dl{margin:1rem 0 0}
+.fact div{display:grid;grid-template-columns:5rem 1fr;gap:0 1rem;padding:.6rem 0;border-top:1px solid var(--line)}
+.fact dt{font-weight:600}
+.fact dd{margin:0}
+.fact small{display:block;color:var(--soft);font-size:.9rem;line-height:1.45}
+
+section{padding-block:3.5rem 0}
+.creator{margin:0;border-left:6px solid var(--accent);padding-left:1.4rem;font-size:1.15rem}
+.creator p+p{margin-top:.7rem}
+.creator .by{color:var(--soft);font-size:1rem}
+section>.wrap>p{margin-top:.8rem;color:var(--soft)}
+.tag{font-weight:700}
+.official{color:var(--official)}.staff{color:var(--staff)}.reported{color:var(--reported)}.community{color:var(--community)}
+
+.river{position:relative;margin-top:4rem}
+.years{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(8,1fr);position:relative}
+.years::before{content:"";position:absolute;top:6px;left:0;right:0;height:3px;border-radius:2px;background:linear-gradient(90deg,var(--staff),var(--accent));transform-origin:0 0}
+.years li{position:relative;padding:1.7rem .9rem 0 0;font-size:.98rem;line-height:1.4}
+.years li::before{content:"";position:absolute;top:0;left:0;width:15px;height:15px;border-radius:50%;background:var(--bg);border:3px solid var(--accent)}
+.years b{display:block;font:700 1.35rem/1.3 var(--head);font-variant-numeric:tabular-nums}
+.runner{position:absolute;width:34px;height:34px;top:-27px;left:calc(100% - 34px);margin:0;padding:0;background:none;color:inherit}
+.runner svg{display:block;width:100%;height:100%;overflow:visible}
+/* lies over the block that lands on the Eliacube note, drawn at 320,27 of 400x260 */
+.peek{position:absolute;width:34px;height:34px;margin:-17px;padding:0;left:calc(1rem + (100% - 2rem)*.8);top:calc(1rem + (100% - 2rem)*.104);background:none}
+.stage{position:relative}
+.tip{position:absolute;right:0;bottom:calc(100% + 10px);width:max-content;max-width:15rem;padding:.5rem .8rem;border:2px solid var(--edge);border-radius:8px;background:var(--hit);color:var(--on-hit);box-shadow:2px 3px 0 var(--edge);font-size:.95rem;font-weight:600;line-height:1.35;pointer-events:none;visibility:hidden}
+.joke:hover .tip,.joke:focus .tip{visibility:visible}
+.doors{columns:2;column-gap:3rem;list-style:none;padding:0;margin:2rem 0 0}
+.doors li{break-inside:avoid;padding:.55rem 0;border-bottom:1px solid var(--line)}
+
+.guide{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem 3.5rem;padding-block:3rem;border-top:1px solid var(--line);align-items:center}
+.guide:first-of-type{margin-top:2rem}
+.guide header{grid-column:1/-1}
+.guide h3{font-size:1.5rem}
+.guide header p{color:var(--soft);margin-top:.5rem;font-size:1rem}
+.guide ol{margin:0;padding-left:1.4rem}
+.guide li{padding-left:.3rem;margin-bottom:.6rem;max-width:62ch}
+.guide>div>*+*{margin-top:1rem}
+.guide>div{min-width:0}
+.example{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:1rem 1.2rem}
+.example p+p{margin-top:.5rem}
+pre{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;font:0.95rem/1.55 ui-monospace,Consolas,monospace}
+button{margin-top:1rem;font:600 1rem/1 inherit;font-family:inherit;padding:.7rem 1.1rem;border:0;border-radius:8px;background:var(--accent);color:var(--on-accent);cursor:pointer}
+.statuses{margin:1.8rem 0 0}
+.statuses>div{display:grid;grid-template-columns:7rem 1fr 1.1fr;gap:.4rem 1.5rem;align-items:center;padding:1rem 0;border-top:1px solid var(--line)}
+.statuses dd{margin:0}
+.chain{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;font-size:.95rem}
+.chain span{padding:.3rem .75rem;border:2px solid currentColor;border-radius:99px;font-weight:600}
+.chain i{width:1.8rem;height:5px;border-radius:2px;background:currentColor;transform-origin:0 50%}
+.jobs{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.8rem}
+.jobs a{display:block;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:1.2rem;color:var(--ink);text-decoration:none}
+.jobs a:hover{border-color:var(--accent)}
+.jobs strong{display:block;color:var(--accent);font-family:var(--head);font-size:1.1rem;text-decoration:underline;text-underline-offset:.18em}
+footer{margin-top:4rem;border-top:1px solid var(--line);padding-block:2rem 3rem;color:var(--soft);font-size:.95rem}
+footer p+p{margin-top:.5rem}
+
+.guide .wide{grid-column:1/-1}
+h4{margin:0;font:700 1.1rem/1.3 var(--head)}
+.uses{margin:0;display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem 2rem}
+.uses dt{font-weight:700;color:var(--accent)}
+.uses dd{margin:.2rem 0 0}
+.guide .names{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem 3.5rem;align-items:center;margin-top:2.4rem}
+.names p{margin-top:.7rem}
+.guide .ways{margin-top:1rem;align-items:start}
+.ways ol{margin-top:.8rem}
+#guide-ai .scene{align-self:start}
+.themes{display:inline-flex;border:1px solid var(--deep-soft);border-radius:8px;overflow:hidden}
+.themes button{margin:0;padding:.45rem .7rem;font-size:.92rem;font-weight:400;border-radius:0;background:transparent;color:inherit}
+.themes button+button{border-left:1px solid var(--deep-soft)}
+.themes button[aria-pressed=true]{background:var(--main);color:var(--on-main);font-weight:600}
+.themes button:focus-visible{outline-offset:-3px}
+html:not(.js) .themes{display:none}
+/* pictures */
+.scene{position:relative}
+.stage{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:1rem}
+.stage svg{display:block;width:100%;height:auto;overflow:visible}
+svg text{font:600 15px system-ui,"Segoe UI",sans-serif;fill:var(--ink);text-anchor:middle}
+svg .sub{font-weight:400;font-size:14px;fill:var(--soft)}
+svg .box{fill:var(--bg);stroke:var(--edge);stroke-width:2}
+svg .pop>:not(text):not(.icon),svg .move,svg .hop,svg .pan-a>.box,svg .pan-b>.box{filter:drop-shadow(2px 3px 0 var(--edge))}
+svg .line{fill:none;stroke:var(--accent);stroke-width:5;stroke-linecap:round}
+svg .icon{fill:none;stroke:var(--accent);stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+button.again{margin:.6rem 0 0;padding:.45rem .8rem;font-size:.92rem;background:transparent;color:var(--accent);border:1px solid var(--line)}
+.chat{display:grid;gap:.8rem;font-size:1rem;line-height:1.45}
+.chat p{padding:.7rem 1rem;border-radius:14px;max-width:88%}
+.chat .ask,.chat .say,.chain span{box-shadow:2px 3px 0 var(--edge)}
+.chat .ask{background:var(--accent);color:var(--on-accent);justify-self:end;border-bottom-right-radius:4px}
+.chat .say{background:var(--bg);border:1px solid var(--line);border-bottom-left-radius:4px}
+.turn{display:grid;justify-items:start}
+.turn>*{grid-area:1/1}
+.typing{display:none;gap:.35rem;align-self:start;padding:.8rem 1rem;border:1px solid var(--line);border-radius:14px;background:var(--bg);box-shadow:2px 3px 0 var(--edge)}
+.typing i{width:9px;height:9px;border-radius:2px;background:var(--accent)}
+.chat ul{list-style:none;display:flex;flex-wrap:wrap;gap:.5rem;padding:0;margin:0}
+.chat li{padding:.25rem .7rem;border:1px solid var(--line);border-radius:6px;margin:0;color:var(--soft)}
+.chat li.hit{border:2px solid var(--edge);background:var(--hit);color:var(--on-hit);font-weight:600;box-shadow:2px 3px 0 var(--edge)}
+.hero{position:relative;overflow:hidden}
+.hero .wrap{position:relative}
+.stream{position:absolute;inset:0;width:100%;height:100%}
+.stream path{fill:none;stroke:var(--wave);stroke-width:88}
+.stream path+path{stroke:var(--wave2);stroke-width:34}
+.stamp{display:inline-block;border:3px solid currentColor;border-radius:6px;padding:0 .55rem;transform:rotate(-4deg)}
+
+/* Without motion, every picture simply shows its finished state. */
+@media (prefers-reduced-motion:reduce){button.again{display:none}}
+html:not(.js) button.again{display:none}
+@media (prefers-reduced-motion:no-preference){
+  .js .scene .in{opacity:0}
+  .js .scene .pop,.js .scene .draw,.js .scene .grow{visibility:hidden}
+  .js .scene .move{opacity:0}
+  .js .on .in{animation:rise .55s var(--d,0s) both}
+  .js .on .pop{visibility:visible;transform-box:fill-box;transform-origin:center;animation:pop .6s var(--d,0s) both}
+  .js .on .draw{visibility:visible;stroke-dasharray:1;animation:draw var(--t,.6s) var(--d,0s) both ease-in-out}
+  .js .on .grow{visibility:visible;animation:grow .35s var(--d,0s) both ease-out}
+  .js .on .stamp{animation:stamp .7s var(--d,0s) both}
+  .js .on .move{transform-box:fill-box;transform-origin:50% 100%;animation:var(--go) var(--t,1s) var(--d,0s) both linear}
+  .js .river .years::before{transform:scaleX(0)}
+  .js .river.on .years::before{animation:grow 4s both linear}
+  .js .river.on .runner{animation:along 4s both linear}
+  .js .river.on .hop{transform-box:fill-box;transform-origin:50% 100%;animation:hop .5s 8 both linear}
+  .js .river.on li::before{animation:press .4s calc(var(--i)*.5s) both}
+  .js .on .typing{display:flex;animation:think var(--t) var(--d) both}
+  .js .on .typing i{animation:tap .6s infinite}
+  .js .on .typing i:nth-child(2){animation-delay:.12s}
+  .js .on .typing i:nth-child(3){animation-delay:.24s}
+  .joke:hover .tip,.joke:focus .tip{transform-origin:85% 100%;animation:tip .35s both}
+  .js .scene .peek{visibility:hidden}
+  .js .on .peek{animation:ready .1s 3.3s forwards}
+  .js .on .hit{animation:hit .7s var(--d,0s) both}
+  .js .hero.on .fact{animation:thud .35s 3s both}
+  .js .river li{opacity:0}
+  .js .river.on li{animation:rise .5s calc(var(--i)*.5s) both ease-out}
+  .js .on .beam{transform-origin:200px 70px;animation:tilt 4.5s .6s both ease-in-out}
+  .js .on .pan-a{animation:pan-a 4.5s .6s both ease-in-out}
+  .js .on .pan-b{animation:pan-b 4.5s .6s both ease-in-out}
+}
+@keyframes rise{0%{opacity:0;transform:translateY(16px) scale(1.04,.86)}55%{opacity:1;transform:translateY(-5px) scale(.98,1.04)}100%{opacity:1;transform:none}}
+@keyframes pop{0%{opacity:0;transform:scale(.2)}15%{opacity:1;transform:scale(.34,.24)}50%{transform:scale(1.02,1.2)}70%{transform:scale(1.1,.9)}86%{transform:scale(.98,1.03)}100%{opacity:1;transform:none}}
+@keyframes think{0%{opacity:0;transform:scale(.5)}14%{opacity:1;transform:scale(1.06,.9)}24%,90%{opacity:1;transform:none}100%{opacity:0;transform:scale(.8)}}
+@keyframes tap{0%,60%,100%{transform:none}12%{transform:scale(1.2,.7)}32%{transform:translateY(-7px) scale(.92,1.1)}50%{transform:scale(1.2,.75)}}
+@keyframes hit{0%{opacity:0;transform:scale(.4)}35%{opacity:1;transform:scale(1.1,.78)}60%{transform:translateY(-12px) scale(.95,1.12)}82%{transform:scale(1.08,.9)}100%{opacity:1;transform:none}}
+@keyframes ready{to{visibility:visible}}
+@keyframes tip{0%{opacity:0;transform:scale(.6,.4)}55%{opacity:1;transform:translateY(-4px) scale(.97,1.08)}80%{transform:scale(1.04,.94)}100%{opacity:1;transform:none}}
+@keyframes press{50%{transform:translateY(3px) scale(1.25,.75)}}
+@keyframes thud{35%{transform:translateY(4px) rotate(-.35deg)}70%{transform:translateY(-1px)}}
+@keyframes hop{0%,100%{transform:none}10%{transform:scale(1.2,.76)}28%{transform:translateY(-15px) scale(.94,1.1)}52%{transform:translateY(-24px)}76%{transform:translateY(-12px) scale(.94,1.1)}90%{transform:scale(1.2,.76)}}
+@keyframes hop-side{0%,100%{transform:none}12%,88%{transform:scale(1.18,.8)}50%{transform:translateX(9px) scale(.95,1.08)}}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes grow{from{transform:scaleX(0)}to{transform:none}}
+@keyframes stamp{0%{opacity:0;transform:translateY(-14px) rotate(6deg) scale(1.5)}40%{opacity:1;transform:translateY(-20px) rotate(9deg) scale(1.75)}58%{transform:rotate(-4deg) scale(1.12,.8)}78%{transform:rotate(-4deg) scale(.97,1.06)}100%{opacity:1;transform:rotate(-4deg)}}
+@keyframes along{from{left:-10px}to{left:calc(100% - 34px)}}
+@keyframes down{from{top:-8px}to{top:calc(100% - 34px)}}
+@keyframes grow-y{from{transform:scaleY(0)}to{transform:none}}
+@keyframes tilt{0%,100%{transform:none}20%{transform:rotate(-7deg)}45%{transform:rotate(7deg)}65%{transform:rotate(-4deg)}82%{transform:rotate(2deg)}}
+@keyframes pan-a{0%,100%{transform:none}20%{transform:translateY(16px)}45%{transform:translateY(-16px)}65%{transform:translateY(9px)}82%{transform:translateY(-4px)}}
+@keyframes pan-b{0%,100%{transform:none}20%{transform:translateY(-16px)}45%{transform:translateY(16px)}65%{transform:translateY(-9px)}82%{transform:translateY(4px)}}
+@keyframes to-cube{0%{opacity:1;transform:translate(-120px,68px) scale(1,1)}14%{opacity:1;transform:translate(-120px,68px) scale(1.22,0.74)}21%{opacity:1;transform:translate(-108px,49px) scale(0.91,1.14)}31.5%{opacity:1;transform:translate(-90px,25.5px) scale(0.95,1.09)}49%{opacity:1;transform:translate(-60px,0px) scale(1,1)}66.5%{opacity:1;transform:translate(-30px,-8.5px) scale(0.95,1.09)}78.4%{opacity:1;transform:translate(-9.6px,-4.6px) scale(0.91,1.15)}86%{opacity:1;transform:translate(0px,0px) scale(1.26,0.7)}94%{opacity:1;transform:translate(0px,0px) scale(0.95,1.08)}100%{opacity:1;transform:translate(0px,0px) scale(1,1)}}
+@keyframes to-bridge{0%{opacity:1;transform:translate(-240px,-2px) scale(1,1)}6.4%{opacity:1;transform:translate(-240px,-2px) scale(1.22,0.74)}9.7%{opacity:1;transform:translate(-228px,-16.5px) scale(0.91,1.14)}14.5%{opacity:1;transform:translate(-210px,-33.8px) scale(0.95,1.09)}22.5%{opacity:1;transform:translate(-180px,-50.5px) scale(1,1)}30.6%{opacity:1;transform:translate(-150px,-52.2px) scale(0.95,1.09)}36.1%{opacity:1;transform:translate(-129.6px,-44.9px) scale(0.91,1.15)}39.6%{opacity:1;transform:translate(-120px,-39px) scale(1.26,0.7)}43.2%{opacity:1;transform:translate(-120px,-39px) scale(0.95,1.08)}46%{opacity:1;transform:translate(-120px,-39px) scale(1,1)}54%{opacity:1;transform:translate(-120px,-39px) scale(1,1)}60.4%{opacity:1;transform:translate(-120px,-39px) scale(1.22,0.74)}63.7%{opacity:1;transform:translate(-108px,-45.9px) scale(0.91,1.14)}68.5%{opacity:1;transform:translate(-90px,-51.8px) scale(0.95,1.09)}76.5%{opacity:1;transform:translate(-60px,-49.5px) scale(1,1)}84.6%{opacity:1;transform:translate(-30px,-32.2px) scale(0.95,1.09)}90.1%{opacity:1;transform:translate(-9.6px,-12px) scale(0.91,1.15)}93.6%{opacity:1;transform:translate(0px,0px) scale(1.26,0.7)}97.2%{opacity:1;transform:translate(0px,0px) scale(0.95,1.08)}100%{opacity:1;transform:translate(0px,0px) scale(1,1)}}
+@keyframes to-book{0%{opacity:1;transform:translate(-276px,57px) scale(1,1)}5.9%{opacity:1;transform:translate(-276px,57px) scale(1.22,0.74)}8.8%{opacity:1;transform:translate(-262.1px,47.9px) scale(0.91,1.14)}13.2%{opacity:1;transform:translate(-241.2px,38.2px) scale(0.95,1.09)}20.6%{opacity:1;transform:translate(-206.5px,32.5px) scale(1,1)}27.9%{opacity:1;transform:translate(-171.8px,39.8px) scale(0.95,1.09)}32.9%{opacity:1;transform:translate(-148.1px,52.1px) scale(0.91,1.15)}36.1%{opacity:1;transform:translate(-137px,60px) scale(1.26,0.7)}39.5%{opacity:1;transform:translate(-137px,60px) scale(0.95,1.08)}42%{opacity:1;transform:translate(-137px,60px) scale(1,1)}58%{opacity:1;transform:translate(-137px,60px) scale(1,1)}63.9%{opacity:1;transform:translate(-137px,60px) scale(1.22,0.74)}66.8%{opacity:1;transform:translate(-123.3px,44.6px) scale(0.91,1.14)}71.2%{opacity:1;transform:translate(-102.8px,25.5px) scale(0.95,1.09)}78.6%{opacity:1;transform:translate(-68.5px,4px) scale(1,1)}85.9%{opacity:1;transform:translate(-34.2px,-4.5px) scale(0.95,1.09)}90.9%{opacity:1;transform:translate(-11px,-2.9px) scale(0.91,1.15)}94.1%{opacity:1;transform:translate(0px,0px) scale(1.26,0.7)}97.5%{opacity:1;transform:translate(0px,0px) scale(0.95,1.08)}100%{opacity:1;transform:translate(0px,0px) scale(1,1)}}
+@keyframes to-review{0%{opacity:1;transform:translate(-280px,0px) scale(1,1)}3.1%{opacity:1;transform:translate(-280px,0px) scale(1.22,0.74)}4.6%{opacity:1;transform:translate(-266px,-5.1px) scale(0.91,1.14)}6.9%{opacity:1;transform:translate(-245px,-10.6px) scale(0.95,1.09)}10.8%{opacity:1;transform:translate(-210px,-14.1px) scale(1,1)}14.6%{opacity:1;transform:translate(-175px,-10.6px) scale(0.95,1.09)}17.2%{opacity:1;transform:translate(-151.2px,-4.2px) scale(0.91,1.15)}18.9%{opacity:1;transform:translate(-140px,0px) scale(1.26,0.7)}20.7%{opacity:1;transform:translate(-140px,0px) scale(0.95,1.08)}22%{opacity:1;transform:translate(-140px,0px) scale(1,1)}40%{opacity:1;transform:translate(-140px,0px) scale(1,1)}42.1%{opacity:1;transform:translate(-140px,0px) scale(1.22,0.74)}43.1%{opacity:1;transform:translate(-154px,-5.1px) scale(0.91,1.14)}44.7%{opacity:1;transform:translate(-175px,-10.6px) scale(0.95,1.09)}47.4%{opacity:1;transform:translate(-210px,-14.1px) scale(1,1)}50%{opacity:1;transform:translate(-245px,-10.6px) scale(0.95,1.09)}51.8%{opacity:1;transform:translate(-268.8px,-4.2px) scale(0.91,1.15)}52.9%{opacity:1;transform:translate(-280px,0px) scale(1.26,0.7)}54.1%{opacity:1;transform:translate(-280px,0px) scale(0.95,1.08)}55%{opacity:1;transform:translate(-280px,0px) scale(1,1)}66%{opacity:1;transform:translate(-280px,0px) scale(1,1)}68%{opacity:1;transform:translate(-280px,0px) scale(1.22,0.74)}68.9%{opacity:1;transform:translate(-266px,-5.1px) scale(0.91,1.14)}70.4%{opacity:1;transform:translate(-245px,-10.6px) scale(0.95,1.09)}72.9%{opacity:1;transform:translate(-210px,-14.1px) scale(1,1)}75.3%{opacity:1;transform:translate(-175px,-10.6px) scale(0.95,1.09)}77%{opacity:1;transform:translate(-151.2px,-4.2px) scale(0.91,1.15)}78%{opacity:1;transform:translate(-140px,0px) scale(1.26,0.7)}79.2%{opacity:1;transform:translate(-140px,0px) scale(0.95,1.08)}80%{opacity:1;transform:translate(-140px,0px) scale(1,1)}86%{opacity:1;transform:translate(-140px,0px) scale(1,1)}88%{opacity:1;transform:translate(-140px,0px) scale(1.22,0.74)}88.9%{opacity:1;transform:translate(-126px,-5.1px) scale(0.91,1.14)}90.4%{opacity:1;transform:translate(-105px,-10.6px) scale(0.95,1.09)}92.9%{opacity:1;transform:translate(-70px,-14.1px) scale(1,1)}95.3%{opacity:1;transform:translate(-35px,-10.6px) scale(0.95,1.09)}97%{opacity:1;transform:translate(-11.2px,-4.2px) scale(0.91,1.15)}98%{opacity:1;transform:translate(0px,0px) scale(1.26,0.7)}99.2%{opacity:1;transform:translate(0px,0px) scale(0.95,1.08)}100%{opacity:1;transform:translate(0px,0px) scale(1,1)}}
+@keyframes drop{0%{opacity:0;transform:translateY(-56px)}12%{opacity:1;transform:translateY(-62px) scale(.92,1.1)}45%{transform:scale(1.3,.66)}65%{transform:translateY(-13px) scale(.96,1.06)}84%{transform:scale(1.12,.86)}100%{opacity:1;transform:none}}
+
+@media (max-width:800px){
+  nav{margin-bottom:2rem}nav strong{flex-basis:100%}
+  .lead,.guide{grid-template-columns:1fr}
+  .lead{gap:2.2rem}
+  .stream{opacity:.4}
+  .jobs,.uses,.guide .names{grid-template-columns:1fr}
+  .statuses>div{grid-template-columns:1fr}
+  .years{grid-template-columns:1fr;gap:1.1rem}
+  .years::before{top:0;bottom:0;left:6px;right:auto;width:3px;height:auto;background:linear-gradient(var(--staff),var(--accent))}
+  .years li{padding:0 0 0 2rem}
+  .years li::before{top:.45rem}
+  .runner{left:-10px;top:calc(100% - 34px)}
+  .runner .tip{left:0;right:auto}
+}
+@media (max-width:800px) and (prefers-reduced-motion:no-preference){
+  .js .river .years::before{transform:scaleY(0)}
+  .js .river.on .years::before{animation-name:grow-y}
+  .js .river.on .runner{animation-name:down}
+  .js .river.on .hop{animation-name:hop-side}
+}
+@media (max-width:520px){.doors{columns:1}}
+</style>
+<script>
+document.documentElement.classList.add("js");
+// Before the page is drawn, so a picked theme doesn't flash.
+try { const theme = localStorage.getItem("theme"); if (theme) document.documentElement.dataset.theme = theme; } catch {}
+</script>
+</head>
+<body>
+
+<div class="hero scene"><svg class="stream" viewBox="0 0 1200 600" preserveAspectRatio="none" aria-hidden="true"><path class="draw" style="--t:1.6s" pathLength="1" d="M-60 545C170 440 320 610 560 505S760 170 1260 70"/><path class="draw" style="--t:1.6s;--d:.15s" pathLength="1" d="M-60 545C170 440 320 610 560 505S760 170 1260 70"/></svg><div class="wrap">
+  <nav aria-label="On this page">
+    <strong>KrosmozLorePoint</strong>
+    <a href="#explore">Explore</a><a href="#guides">Guides</a><a href="#trust">Trust</a><a href="#help">Help out</a>
+    <span class="themes" role="group" aria-label="Page colors"><button type="button" data-pick="light">Light</button><button type="button" data-pick="dark">Dark</button><button type="button" data-pick="wakfu">Wakfu</button><button type="button" data-pick="stasis">Stasis</button></span>
+  </nav>
+  <div class="lead">
+    <div>
+      <h1>WAKFU and DOFUS lore, with the source beside every fact</h1>
+      <p>Look up characters, follow the timeline, or help settle what nobody has worked out yet. Expect spoilers for everything.</p>
+      <div class="actions">
+        <a class="btn main" href="#guides">Read the guides</a>
+        <a class="btn" href="../README.md" data-repo-home>Open the vault</a>
+      </div>
+    </div>
+    <article class="fact">
+      <h2>How to read a fact</h2>
+      <dl>
+        <div class="in" style="--d:0.3s"><dt>What</dt><dd>His family disappeared in Ogrest's Chaos</dd></div>
+        <div class="in" style="--d:0.7s"><dt>Who</dt><dd><a href="../Characters/Nox/Nox.md" class="in-card">Nox</a></dd></div>
+        <div class="in" style="--d:1.1s"><dt>Why</dt><dd>Unknown <small>This source gives no reason, so the note does not guess.</small></dd></div>
+        <div class="in" style="--d:1.5s"><dt>When</dt><dd>At Ogrest's Chaos</dd></div>
+        <div class="in" style="--d:1.9s"><dt>Status</dt><dd><span class="tag official stamp" style="--d:2.7s">official</span> <small>Read directly in something Ankama published.</small></dd></div>
+        <div class="in" style="--d:2.3s"><dt>Source</dt><dd>WAKFU X.XX version <small>Where to look if you want to check it.</small></dd></div>
+      </dl>
+    </article>
+  </div>
+</div></div>
+
+<main>
+<section id="about"><div class="wrap"><blockquote class="creator">
+  <p>We are not using AI to create new art or anything like that. The point of this project is lore, lore, lore and lore again, nothing else.</p>
+  <p>As the creator, I want a space where people can see connections, search for information, make sure and find their knowledge. It's about help. It's not about politics, conflicts or disagreements on any theme, except lore of course :D</p>
+  <p class="by">The creator of KrosmozLorePoint</p>
+</blockquote></div></section>
+
+<section id="explore"><div class="wrap">
+  <h2>Start somewhere in the story</h2>
+  <p>Eight moments from more than 250 events. Years follow the calendar of the World of Twelve, so a minus sign means before year 0.</p>
+  <div class="river scene"><ol class="years">
+    <li style="--i:0"><b>-10200</b><a href="../Events/Eliatrope Exodus/Eliatrope Exodus.md">The Eliatropes flee aboard the Zinit</a></li>
+    <li style="--i:1"><b>-8000</b><a href="../Events/Creation of the World of Ten/Creation of the World of Ten.md">The gods revive a dead planet</a></li>
+    <li style="--i:2"><b>-211</b><a href="../Events/Creation of the Primordial Dofus/Creation of the Primordial Dofus.md">Six Primordial Dofus are laid</a></li>
+    <li style="--i:3"><b>0</b><a href="../Events/Year 0/Year 0.md">Xelor starts the calendar</a></li>
+    <li style="--i:4"><b>25</b><a href="../Events/Founding of Bonta/Founding of Bonta.md">Bonta is built</a></li>
+    <li style="--i:5"><b>634</b><a href="../Events/Start of the DOFUS MMORPG/Start of the DOFUS MMORPG.md">The story of the DOFUS game begins</a></li>
+    <li style="--i:6"><b>789</b><a href="../Events/Ogrest reunites the six Dofus/Ogrest reunites the six Dofus.md">Ogrest gathers all six Dofus</a></li>
+    <li style="--i:7"><b>969</b><a href="../Events/Rebirth of Yugo and Adamai/Rebirth of Yugo and Adamai.md">Yugo and Adamai are reborn</a></li>
+  </ol><button type="button" class="runner joke" aria-label="Not the Eliacube. You can relax."><svg viewBox="-14 -14 28 28" aria-hidden="true"><g class="hop"><path fill="#f2b544" d="M-9.9 -5.5L0 0V11L-9.9 5.5z"/><path fill="#c98425" d="M9.9 -5.5L0 0V11L9.9 5.5z"/><path fill="#ffe08a" d="M0 -11L9.9 -5.5L0 0L-9.9 -5.5z"/></g></svg><span class="tip" aria-hidden="true">Not the Eliacube.<br>You can relax.</span></button></div>
+  <ul class="doors">
+    <li><a href="../Timeline.md">Timeline</a>: every event in order</li>
+    <li><a href="../Characters/">Characters</a>: people, gods, dragons, demons</li>
+    <li><a href="../Places/">Places</a>: worlds, nations, cities, islands</li>
+    <li><a href="../Peoples/">Peoples</a>: classes, races, creatures</li>
+    <li><a href="../World of Twelve Sources.md">Sources</a>: every series, game and comic</li>
+    <li><a href="../Statements/">Statements</a>: what the creators said</li>
+    <li><a href="../Canon Conflicts.md">Canon conflicts</a>: where sources disagree</li>
+    <li><a href="../Translation Variants.md">Translations</a>: names in each language</li>
+  </ul>
+</div></section>
+
+<section id="guides"><div class="wrap">
+  <h2>Guides</h2>
+  <p>Each one uses a real example from the vault.</p>
+
+  <article class="guide" id="guide-obsidian">
+    <header><h3>Open the vault on your computer</h3><p>Best for browsing. Every name becomes a link you can click.</p></header>
+    <div class="scene"><div class="stage"><svg viewBox="0 0 400 260" role="img" aria-label="Notes joined by links. A light moves from the note Nox to the note Eliacube."><path class="line draw" style="--d:0.5s;--t:0.6s" pathLength="1" d="M200 130L320 58"/><path class="line draw" style="--d:0.7s;--t:0.6s" pathLength="1" d="M200 130L325 200"/><path class="line draw" style="--d:0.9s;--t:0.6s" pathLength="1" d="M200 130L75 58"/><path class="line draw" style="--d:1.1s;--t:0.6s" pathLength="1" d="M200 130L80 200"/><g class="pop" style="--d:1s"><rect class="box" x="264.0" y="38" width="112" height="40" rx="20"/><text x="320" y="63">Eliacube</text></g><g class="pop" style="--d:1.2s"><rect class="box" x="269.0" y="180" width="112" height="40" rx="20"/><text x="325" y="205">Galanthe</text></g><g class="pop" style="--d:1.4s"><rect class="box" x="19.0" y="38" width="112" height="40" rx="20"/><text x="75" y="63">Yugo</text></g><g class="pop" style="--d:1.6s"><rect class="box" x="10.0" y="180" width="140" height="40" rx="20"/><text x="80" y="205">Ogrest's Chaos</text></g><g class="pop" style="--d:.1s"><rect x="150" y="106" width="100" height="48" rx="24" fill="var(--accent)"/><text x="200" y="136" style="fill:var(--on-accent)">Nox</text></g><g transform="translate(320 27)"><g class="move" style="--go:to-cube;--d:2.2s;--t:1.1s"><path fill="#f2b544" d="M-9.9 -5.5L0 0V11L-9.9 5.5z"/><path fill="#c98425" d="M9.9 -5.5L0 0V11L9.9 5.5z"/><path fill="#ffe08a" d="M0 -11L9.9 -5.5L0 0L-9.9 -5.5z"/></g></g></svg><button type="button" class="peek joke" aria-label="Still not the real one."><span class="tip" aria-hidden="true">Still not the real one.</span></button></div><button type="button" class="again">Play again</button></div>
+    <div>
+      <ol>
+        <li>Open <a href="../README.md" data-repo-home>the project on GitHub</a>. Press <b>Code</b>, then <b>Download ZIP</b>, and unzip it.</li>
+        <li>Install <a href="https://obsidian.md">Obsidian</a>, a free app for linked notes.</li>
+        <li>Choose <b>Open folder as vault</b> and pick the unzipped folder.</li>
+        <li>Open the note called <b>Home</b>.</li>
+      </ol>
+      <div class="example"><p><b>Try it:</b> press <kbd>Ctrl</kbd>+<kbd>O</kbd> (<kbd>Cmd</kbd>+<kbd>O</kbd> on a Mac), type <code>Nox</code> and press Enter. From his note, click <b>Eliacube</b> to read about the object behind his downfall.</p></div>
+    </div>
+  </article>
+
+  <article class="guide" id="guide-graph">
+    <header><h3>See how everything connects</h3><p>Obsidian can draw your notes as a map. Each circle is a note, each line is a link, and a bigger circle has more links.</p></header>
+    <div class="scene"><div class="stage"><svg viewBox="0 0 400 275" role="img" aria-label="A small graph of notes. Nox and Qilby have no line between them, but a light travels from Nox through the Eliacube to Qilby."><path class="draw" style="--d:0.9s;--t:.4s" pathLength="1" fill="none" stroke="var(--line)" stroke-width="2" d="M85 150L205 115"/><path class="draw" style="--d:1.0s;--t:.4s" pathLength="1" fill="none" stroke="var(--line)" stroke-width="2" d="M85 150L205 215"/><path class="draw" style="--d:1.1s;--t:.4s" pathLength="1" fill="none" stroke="var(--line)" stroke-width="2" d="M85 150L75 45"/><path class="draw" style="--d:1.2s;--t:.4s" pathLength="1" fill="none" stroke="var(--line)" stroke-width="2" d="M85 150L190 30"/><path class="draw" style="--d:1.3s;--t:.4s" pathLength="1" fill="none" stroke="var(--line)" stroke-width="2" d="M205 115L325 150"/><path class="draw" style="--d:1.4s;--t:.4s" pathLength="1" fill="none" stroke="var(--line)" stroke-width="2" d="M205 115L205 215"/><path class="draw" style="--d:1.5s;--t:.4s" pathLength="1" fill="none" stroke="var(--line)" stroke-width="2" d="M205 115L75 45"/><path class="draw" style="--d:1.6s;--t:.4s" pathLength="1" fill="none" stroke="var(--line)" stroke-width="2" d="M205 115L190 30"/><path class="draw" style="--d:1.7s;--t:.4s" pathLength="1" fill="none" stroke="var(--line)" stroke-width="2" d="M205 115L330 45"/><path class="draw" style="--d:1.8s;--t:.4s" pathLength="1" fill="none" stroke="var(--line)" stroke-width="2" d="M325 150L205 215"/><path class="draw" style="--d:1.9s;--t:.4s" pathLength="1" fill="none" stroke="var(--line)" stroke-width="2" d="M325 150L330 45"/><path class="draw" style="--d:2.0s;--t:.4s" pathLength="1" fill="none" stroke="var(--line)" stroke-width="2" d="M205 215L190 30"/><path class="draw" style="--d:2.1s;--t:.4s" pathLength="1" fill="none" stroke="var(--line)" stroke-width="2" d="M205 215L330 45"/><path class="line draw" style="--d:2.8s;--t:1.8s" pathLength="1" d="M85 150L205 115L325 150"/><g class="pop" style="--d:0.1s"><circle cx="85" cy="150" r="19" fill="var(--accent)"/><text x="85" y="186">Nox</text></g><g class="pop" style="--d:0.2s"><circle cx="205" cy="115" r="18" fill="var(--accent)"/><text x="205" y="153">Eliacube</text></g><g class="pop" style="--d:0.3s"><circle cx="325" cy="150" r="17" fill="var(--accent)"/><text x="325" y="184">Qilby</text></g><g class="pop" style="--d:0.4s"><circle cx="205" cy="215" r="23" fill="var(--soft)"/><text class="sub" x="205" y="255">Yugo</text></g><g class="pop" style="--d:0.5s"><circle cx="75" cy="45" r="11" fill="var(--soft)"/><text class="sub" x="75" y="73">Galanthe</text></g><g class="pop" style="--d:0.6s"><circle cx="190" cy="30" r="17" fill="var(--soft)"/><text class="sub" x="190" y="64">Oropo</text></g><g class="pop" style="--d:0.7s"><circle cx="330" cy="45" r="13" fill="var(--soft)"/><text class="sub" x="330" y="75">Orgonax</text></g><g transform="translate(325 122)"><g class="move" style="--go:to-bridge;--d:2.8s;--t:2.2s"><path fill="#f2b544" d="M-9.9 -5.5L0 0V11L-9.9 5.5z"/><path fill="#c98425" d="M9.9 -5.5L0 0V11L9.9 5.5z"/><path fill="#ffe08a" d="M0 -11L9.9 -5.5L0 0L-9.9 -5.5z"/></g></g></svg></div><button type="button" class="again">Play again</button></div>
+    <div>
+      <ol>
+        <li>Open a note, such as <b>Nox</b>. Press <kbd>Ctrl</kbd>+<kbd>P</kbd> (<kbd>Cmd</kbd>+<kbd>P</kbd> on a Mac), type <code>local graph</code> and press Enter. You see only that note and its neighbours.</li>
+        <li>Point at a circle to light up its links. Click it to open the note.</li>
+        <li>To look further, press the <b>cog</b> in the graph's corner and raise <b>Depth</b> under Filters.</li>
+        <li>For the whole vault, press <kbd>Ctrl</kbd>+<kbd>P</kbd> again and choose <b>Open graph view</b>.</li>
+      </ol>
+      <div class="example"><p><b>Example:</b> the notes on Nox and Qilby don't link to each other. The graph shows what they share: the <a href="../Objects/Eliacube/Eliacube.md">Eliacube</a>. Qilby made it, and Nox later used it to turn back time.</p></div>
+    </div>
+    <div class="wide">
+      <h4>What it helps with</h4>
+      <dl class="uses">
+        <div><dt>Clear the clutter</dt><dd>List pages link to almost everything. In the cog menu, type <code>-tag:#generated</code> in the search box under Filters to hide them.</dd></div>
+        <div><dt>Color it in</dt><dd>Under Groups, press <b>New group</b> and type <code>path:Characters</code>, then pick a color. Do the same with <code>path:Places</code> or <code>path:Events</code>.</dd></div>
+        <div><dt>Find work to do</dt><dd>Keep <b>Existing files only</b> switched off. The faded circles are names that nobody has written a note for yet.</dd></div>
+      </dl>
+      <div class="names">
+        <div class="scene"><div class="stage"><svg viewBox="0 0 400 215" role="img" aria-label="Left: a link written as Zobal makes a second, faded circle beside Masqueraiders. Right: a link written as Masqueraiders, shown as Zobal, leads to the one real circle."><path d="M200 12V203" stroke="var(--line)" stroke-width="2"/>
+<g class="in" style="--d:.2s"><text x="98" y="30" style="fill:var(--community)">Splits in two</text><text x="98" y="55" style="font:600 12.5px ui-monospace,Consolas,monospace">[[Zobal]]</text></g>
+<g class="pop" style="--d:.8s"><circle cx="58" cy="125" r="20" fill="var(--accent)"/><text class="sub" x="58" y="165">Masqueraiders</text></g>
+<g class="pop" style="--d:1.4s"><circle cx="152" cy="125" r="13" fill="none" stroke="var(--community)" stroke-width="3" stroke-dasharray="5 4"/><text class="sub" x="152" y="165">Zobal</text></g>
+<g class="in" style="--d:2.4s"><text x="302" y="30" style="fill:var(--official)">Stays together</text><text x="302" y="55" style="font:600 12.5px ui-monospace,Consolas,monospace">[[Masqueraiders|Zobal]]</text></g>
+<g class="pop" style="--d:3s"><circle cx="302" cy="125" r="24" fill="var(--accent)"/><text x="302" y="168">Masqueraiders</text><text class="sub" x="302" y="188">also called Zobal</text></g>
+<g transform="translate(302 90)"><g class="move" style="--go:drop;--d:3.5s;--t:1.1s"><path fill="#f2b544" d="M-9.9 -5.5L0 0V11L-9.9 5.5z"/><path fill="#c98425" d="M9.9 -5.5L0 0V11L9.9 5.5z"/><path fill="#ffe08a" d="M0 -11L9.9 -5.5L0 0L-9.9 -5.5z"/></g></g></svg></div><button type="button" class="again">Play again</button></div>
+        <div>
+          <h4>Why can one thing have two circles?</h4>
+          <p>The graph makes one circle for each <b>note name</b>. It doesn't know that two names mean the same thing.</p>
+          <p><b>Example:</b> <a href="../Peoples/Masqueraiders/Masqueraiders.md">Masqueraiders</a> are called Zobal in French. They are one class with one note, so they should be one circle. But if somebody writes the link as <code>[[Zobal]]</code>, a second, empty circle appears.</p>
+          <p><b>To avoid it:</b> type <code>[[Zobal</code> in Obsidian and pick the suggestion. It writes <code>[[Masqueraiders|Zobal]]</code>, which shows the French name but leads to the right note.</p>
+          <p><b>Some pairs are separate on purpose.</b> <a href="../Characters/Iop (god)/Iop (god).md">Iop (god)</a> and <a href="../Peoples/Iops/Iops.md">Iops</a> are two notes, because the god and his followers are not the same thing.</p>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article class="guide" id="guide-ai">
+    <header><h3>Ask an AI about the lore</h3><p>Give it a link in your browser, or the whole folder on your computer.</p></header>
+    <div class="scene"><div class="stage"><div class="chat"><p class="ask in" style="--d:0.2s">How far did Nox turn back time?</p>
+<ul aria-label="Notes it searches"><li class="in" style="--d:1.2s">Eliacube</li><li class="in" style="--d:1.5s">Yugo</li><li class="hit in" style="--d:1.8s">Nox</li></ul>
+<div class="turn"><span class="typing" style="--d:2.4s;--t:1.2s" aria-hidden="true"><i></i><i></i><i></i></span><p class="say in" style="--d:3.6s">Only 20 minutes. He wanted 200 years.<br>Source: the note Nox, fact 9.</p></div>
+<p class="ask in" style="--d:6.4s">Only 20?? I'm not sure. Can you check again?</p>
+<ul aria-label="What it checks again"><li class="in" style="--d:7.8s">Rules</li><li class="hit in" style="--d:8.1s">Nox, fact 9</li></ul>
+<div class="turn"><span class="typing" style="--d:8.6s;--t:1.4s" aria-hidden="true"><i></i><i></i><i></i></span><p class="say in" style="--d:10s">Checked: still 20 minutes. Status: <span class="tag reported">reported</span>. It comes from a wiki, and the note links the exact page.</p></div>
+<p class="ask in" style="--d:14.2s">All that for 20 minutes? I just spent 20 minutes reading about him!</p>
+<p class="ask in" style="--d:16s">Great, I want my 20 minutes back.</p>
+<div class="turn"><span class="typing" style="--d:17.6s;--t:1.8s" aria-hidden="true"><i></i><i></i><i></i></span><p class="say in" style="--d:19.4s">Nox wanted that too. Look how it went.</p></div></div></div><button type="button" class="again">Play again</button></div>
+    <div>
+      <h4>Quick way: just a link</h4>
+      <p>For a chat in your browser, if the assistant can open web pages. Paste this, then add your question.</p>
+      <div class="example">
+<pre id="prompt-link">Use only this project for WAKFU and DOFUS lore:
+https://github.com/Toru8P/KrosmozLorePoint
+Open Rules.md and Home.md first, then the notes you need.
+
+- Name the note, the source and the status behind each answer.
+- If a note in Conflicts/ covers the topic and its ruling is "open", give both versions.
+- Present anything from Community/ as fan opinion, never as fact.
+- If you can't open a page, or the notes don't answer the question, say so. Do not guess.</pre>
+        <button type="button" data-copy="prompt-link" aria-live="polite">Copy text</button>
+      </div>
+      <p>It usually opens only a few pages, not every note. If your question is about one character or place, add the link to that note too.</p>
+    </div>
+    <div class="wide">
+      <div class="names ways"><div>
+      <h4>Best way: the whole folder</h4>
+      <p>For an assistant that can read files on your computer. It can search every note, so it misses less.</p>
+      <ol>
+        <li>Download the vault, as in the <a href="#guide-obsidian">first guide</a>.</li>
+        <li>Open the folder in your assistant and paste these instructions.</li>
+        <li>Ask your question.</li>
+      </ol>
+      <p><b>Either way, check the answer.</b> AI can be wrong and still sound sure. Ask it to check again, then open the note it names and see if the fact is there.</p>
+      <p><b>Try asking:</b> "What happened to Nox's family, and how sure are we?"</p>
+      </div>
+      <div class="example">
+<pre id="prompt">Answer questions about WAKFU and DOFUS lore using only the notes in this folder.
+Read Rules.md first, then use Home.md to find your way around.
+
+- Name the note, the source and the status behind each answer.
+- If a note in Conflicts/ covers the topic and its ruling is "open", give both versions.
+- Present anything from Community/ as fan opinion, never as fact.
+- If the notes do not answer the question, say so. Do not guess.</pre>
+        <button type="button" data-copy="prompt" aria-live="polite">Copy instructions</button>
+      </div>
+      </div>
+    </div>
+  </article>
+
+  <article class="guide" id="guide-check">
+    <header><h3>Check a fact</h3><p>The most useful way to help if you own a book, game or episode.</p></header>
+    <div class="scene"><div class="stage"><svg viewBox="0 0 400 250" role="img" aria-label="A reported fact is compared with the original work. If it matches it becomes official. If it differs the note is fixed."><g class="pop" style="--d:.1s"><rect class="box" x="5" y="92" width="112" height="66" rx="10"/><text x="61" y="120">A fact</text><text x="61" y="143" style="fill:var(--reported)">reported</text></g><path class="line draw" style="--d:0.7s;--t:0.4s" pathLength="1" d="M117 125H165"/><g class="pop" style="--d:1s"><path class="icon" d="M200 104c-9-7-20-8-30-6v50c10-2 21-1 30 6c9-7 20-8 30-6v-50c-10-2-21-1-30 6zm0 0v50"/><text x="200" y="184">The original</text></g><path class="line draw" style="--d:2s;--t:0.5s" pathLength="1" d="M236 116L280 68"/><path class="line draw" style="--d:2.9s;--t:0.5s" pathLength="1" d="M236 134L280 182"/><g class="pop" style="--d:2.4s"><rect class="box" x="280" y="35" width="115" height="66" rx="10"/><text x="337" y="63">It matches</text><text x="337" y="86" style="fill:var(--official)">official</text></g><g class="pop" style="--d:3.3s"><rect class="box" x="280" y="149" width="115" height="66" rx="10"/><text x="337" y="177">It differs</text><text x="337" y="200" style="fill:var(--community)">fix the note</text></g><g transform="translate(337 24)"><g class="move" style="--go:to-book;--d:0.9s;--t:2.4s"><path fill="#f2b544" d="M-9.9 -5.5L0 0V11L-9.9 5.5z"/><path fill="#c98425" d="M9.9 -5.5L0 0V11L9.9 5.5z"/><path fill="#ffe08a" d="M0 -11L9.9 -5.5L0 0L-9.9 -5.5z"/></g></g></svg></div><button type="button" class="again">Play again</button></div>
+    <div>
+      <ol>
+        <li>Find a fact marked <span class="tag reported">reported</span>. It came from a wiki or the press, and nobody here has checked the original.</li>
+        <li>Look for the same thing in the work itself.</li>
+        <li>Tell us what you found, even if the fact turns out to be right. Include the episode, chapter or page.</li>
+      </ol>
+      <div class="example">
+        <p><b>Example:</b> <a href="../Characters/Nox/Nox.md">Nox</a>, fact 5, says he was born about 750. The only source is a wiki timeline. A game text, book or episode that gives his age would settle it.</p>
+      </div>
+      <p><a href="../README.md#help-out" data-issue="1-mistake.yml">Report what you found</a></p>
+    </div>
+  </article>
+
+  <article class="guide" id="guide-conflict">
+    <header><h3>Help when sources disagree</h3><p>Even official sources contradict each other. We keep both versions.</p></header>
+    <div class="scene"><div class="stage"><svg viewBox="0 0 400 250" role="img" aria-label="A balance with 790 from a game book on one side and 789 from the fan wikis on the other. It rocks and stops level: still open."><path class="icon" d="M200 70V205M150 205H250"/><path class="icon beam" d="M75 70H325"/><circle cx="200" cy="70" r="8" fill="var(--accent)"/><g class="pan-a"><path class="icon" stroke-width="2" d="M75 70L30 120M75 70L120 120"/><rect class="box" x="13" y="120" width="124" height="62" rx="10"/><text x="75" y="147" style="font-size:20px">790</text><text class="sub" x="75" y="169">game book</text></g><g class="pan-b"><path class="icon" stroke-width="2" d="M325 70L280 120M325 70L370 120"/><rect class="box" x="263" y="120" width="124" height="62" rx="10"/><text x="325" y="147" style="font-size:20px">789</text><text class="sub" x="325" y="169">fan wikis</text></g><text class="in" style="--d:5s" x="200" y="236">Still open</text></svg></div><button type="button" class="again">Play again</button></div>
+    <div>
+      <p><b>Example:</b> in which year did Ogrest's Chaos begin? A history book inside the WAKFU game says 790. The fan wikis say 789.</p>
+      <p>The game book is official, but it may describe the year after the start. The question is still open, and the last volume of the Ogrest manga might answer it. See <a href="../Conflicts/Year the Chaos began.md">the full note</a>.</p>
+      <ol>
+        <li>Pick an open question from <a href="../Canon Conflicts.md">Canon conflicts</a>.</li>
+        <li>Look for evidence, not for the version you like best.</li>
+        <li>Share the source. The project owner makes the final ruling.</li>
+      </ol>
+    </div>
+  </article>
+
+  <article class="guide" id="guide-issues">
+    <header><h3>Tell us something with a GitHub issue</h3><p>An issue is a public message to the project. Each one is about one thing and has its own page, where people can reply.</p></header>
+    <div class="scene"><div class="stage"><svg viewBox="0 0 400 262" role="img" aria-label="An example issue called Mistake: typo in a note. It is open. Someone asks which line, the writer answers fact 3, and the issue is closed because it is fixed."><g class="pop" style="--d:.1s"><rect class="box" x="15" y="12" width="370" height="50" rx="10"/><text x="32" y="43" style="text-anchor:start">Mistake: typo in a note</text></g><g class="pop" style="--d:.8s"><rect x="306" y="23" width="66" height="28" rx="14" fill="var(--accent)"/><text x="339" y="42" style="fill:var(--on-accent)">Open</text></g><path class="line draw" style="--d:1.2s;--t:2.6s" pathLength="1" d="M40 66V204"/><g class="pop" style="--d:1.6s"><rect class="box" x="66" y="80" width="150" height="42" rx="10"/><text x="141" y="106">Which line?</text></g><g class="pop" style="--d:2.6s"><rect class="box" x="235" y="136" width="150" height="42" rx="10"/><text x="310" y="162">Fact 3</text></g><g class="pop" style="--d:3.8s"><rect x="15" y="206" width="180" height="38" rx="19" fill="var(--staff)"/><text x="105" y="231" style="fill:var(--bg)">Closed: it's fixed</text></g></svg></div><button type="button" class="again">Play again</button></div>
+    <div>
+      <ol>
+        <li>Make a free GitHub account, or sign in.</li>
+        <li>Open <a href="../README.md" data-repo-home>the project</a> and press <b>Issues</b> at the top. Search first, in case somebody already wrote about it.</li>
+        <li>Press <b>New issue</b> and pick a form: a mistake, new lore, or something to research.</li>
+        <li>Fill in what you know and send it. Short is fine.</li>
+      </ol>
+      <p><b>What happens next?</b> The issue stays <b>open</b> while people talk about it or look for a source. When it's done, it gets <b>closed</b>. Nothing is deleted, so you can still read it later.</p>
+      <p>You don't have to fix anything yourself. Everyone can read issues, so don't put private things in them.</p>
+      <p><a href="#help">Pick a form</a></p>
+    </div>
+  </article>
+
+  <article class="guide" id="guide-edit">
+    <header><h3>Fix a note yourself</h3><p>Everything happens in your browser. You need a free GitHub account.</p></header>
+    <div class="scene"><div class="stage"><svg viewBox="0 0 400 190" role="img" aria-label="You edit a note, someone reviews it and asks for a source, you add it, and the change goes into the vault."><path class="line draw" style="--d:0.4s;--t:0.5s" pathLength="1" d="M94 105H166"/><path class="line draw" style="--d:0.6s;--t:0.5s" pathLength="1" d="M234 105H306"/><g class="pop" style="--d:0.1s"><circle class="box" cx="60" cy="105" r="34"/><path class="icon" d="M47 118l3-11 19-19 8 8-19 19z"/><text x="60" y="168">You edit</text></g><g class="pop" style="--d:0.3s"><circle class="box" cx="200" cy="105" r="34"/><path class="icon" d="M181 105c10-15 28-15 38 0c-10 15-28 15-38 0zM200 105v.1"/><text x="200" y="168">Someone checks</text></g><g class="pop" style="--d:0.5s"><circle class="box" cx="340" cy="105" r="34"/><path class="icon" d="M325 106l11 11 20-23"/><text x="340" y="168">It goes in</text></g><g class="in" style="--d:2.4s"><rect class="box" x="145" y="14" width="110" height="34" rx="10"/><text x="200" y="36">Source?</text></g><g class="in" style="--d:4s"><rect class="box" x="10" y="14" width="100" height="34" rx="10"/><text x="60" y="36">Added!</text></g><g transform="translate(340 60)"><g class="move" style="--go:to-review;--d:1.2s;--t:5s"><path fill="#f2b544" d="M-9.9 -5.5L0 0V11L-9.9 5.5z"/><path fill="#c98425" d="M9.9 -5.5L0 0V11L9.9 5.5z"/><path fill="#ffe08a" d="M0 -11L9.9 -5.5L0 0L-9.9 -5.5z"/></g></g></svg></div><button type="button" class="again">Play again</button></div>
+    <div>
+      <ol>
+        <li>Open the note on GitHub and press the <b>pencil</b> icon. GitHub makes your own copy to edit.</li>
+        <li>Make the change and add your source. For a new note, start from a <a href="../Templates/">template</a>.</li>
+        <li>Press <b>Commit changes</b>, then open a <b>pull request</b>. That is a request to add your change to the project.</li>
+        <li>Someone reviews it and may ask a question before it goes in.</li>
+      </ol>
+      <p>Some pages, such as the Timeline, are built by a script, so edits to them get lost. The <a href="../README.md#pages-you-should-not-edit">README lists them</a>.</p>
+    </div>
+  </article>
+</div></section>
+
+<section id="trust"><div class="wrap">
+  <h2>How far to trust a fact</h2>
+  <p>AI helped write these notes, so mistakes are possible. If a fact matters to you, open its source.</p>
+  <dl class="statuses scene">
+    <div><dt class="tag official">official</dt><dd>Read directly in something Ankama published.</dd><dd class="chain official" aria-label="Path of the fact: Ankama's work, then This vault"><span class="in" style="--d:0.00s">Ankama's work</span><i class="grow" style="--d:0.25s"></i><span class="in" style="--d:0.45s">This vault</span></dd></div>
+    <div><dt class="tag staff">staff</dt><dd>Said by someone at Ankama outside a work, such as in an interview.</dd><dd class="chain staff" aria-label="Path of the fact: Ankama person, then This vault"><span class="in" style="--d:0.70s">Ankama person</span><i class="grow" style="--d:0.95s"></i><span class="in" style="--d:1.15s">This vault</span></dd></div>
+    <div><dt class="tag reported">reported</dt><dd>A wiki or the press says so. The original has not been checked.</dd><dd class="chain reported" aria-label="Path of the fact: Ankama's work, then Wiki or press, then This vault"><span class="in" style="--d:1.40s">Ankama's work</span><i class="grow" style="--d:1.65s"></i><span class="in" style="--d:1.85s">Wiki or press</span><i class="grow" style="--d:2.10s"></i><span class="in" style="--d:2.30s">This vault</span></dd></div>
+    <div><dt class="tag community">community</dt><dd>A fan theory or opinion, kept in its own folder.</dd><dd class="chain community" aria-label="Path of the fact: Fan idea, then Community folder"><span class="in" style="--d:2.10s">Fan idea</span><i class="grow" style="--d:2.35s"></i><span class="in" style="--d:2.55s">Community folder</span></dd></div>
+  </dl>
+</div></section>
+
+<section id="help"><div class="wrap">
+  <h2>Help out</h2>
+  <p>You don't need to be a lore expert. Pick a form and fill in what you know. New to GitHub? See <a href="#guide-issues">how issues work</a>.</p>
+  <div class="jobs">
+    <a href="../README.md#help-out" data-issue="1-mistake.yml"><strong>Report a mistake</strong>A wrong fact, a typo or a dead link.</a>
+    <a href="../README.md#help-out" data-issue="2-new-lore.yml"><strong>Share new lore</strong>A fact, a name or a source the vault is missing.</a>
+    <a href="../README.md#help-out" data-issue="3-research.yml"><strong>Suggest research</strong>An open question for someone to look into.</a>
+  </div>
+  <p>Looking for a task? <a href="../Research help/Gaps.md">Gaps</a> lists what is still missing, and <a href="../Rules.md">Rules</a> explains how notes are written.</p>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <p>Built on the work of volunteers: the <a href="https://krosmoz.fandom.com/fr/wiki/Wiki_Krosmoz">French Krosmoz wiki</a>, the <a href="https://wakfu.wiki.gg/">Wakfu wikis</a>, Wikipedia, <a href="https://dofusdb.fr/">DofusDB</a> and many more. <a href="../Credits.md">See everyone we credit</a>.</p>
+  <p>This is a fan project, not made or approved by Ankama. WAKFU, DOFUS and their worlds belong to Ankama.</p>
+  <p>The text of this vault is free to use and change under <a href="../LICENSE">CC BY-SA 4.0</a>. Give credit, and share your version the same way.</p>
+</div></footer>
+
+<script>
+// On GitHub Pages the links below are pointed at the repository, which is worked out from the
+// page address. With a custom domain, write the repository here, for example "owner/name".
+const REPO = "";
+
+const repo = REPO || (() => {
+  const owner = location.hostname.match(/^(.+)\.github\.io$/i);
+  if (!owner) return "";
+  const name = location.pathname.split("/").filter(Boolean)[0];
+  return owner[1] + "/" + (name && !name.endsWith(".html") ? name : location.hostname);
+})();
+
+if (repo) {
+  const base = "https://github.com/" + repo;
+  for (const a of document.querySelectorAll('a[href^="../"]')) {
+    const path = a.getAttribute("href").slice(3);
+    if (a.dataset.issue) a.href = base + "/issues/new?template=" + a.dataset.issue;
+    else if ("repoHome" in a.dataset) a.href = base;
+    else a.href = base + (path.endsWith("/") ? "/tree/HEAD/" : "/blob/HEAD/") + path;
+  }
+}
+
+const picks = document.querySelectorAll("[data-pick]");
+const night = matchMedia("(prefers-color-scheme: dark)");
+const showPick = () => {
+  const now = document.documentElement.dataset.theme || (night.matches ? "dark" : "light");
+  for (const button of picks) button.setAttribute("aria-pressed", button.dataset.pick === now);
+};
+for (const button of picks) button.addEventListener("click", () => {
+  document.documentElement.dataset.theme = button.dataset.pick;
+  try { localStorage.setItem("theme", button.dataset.pick); } catch {}
+  showPick();
+});
+night.addEventListener("change", showPick);
+showPick();
+
+// Each picture plays once when it comes into view, and again on request.
+const seen = new IntersectionObserver((entries) => {
+  for (const entry of entries) if (entry.isIntersecting) {
+    entry.target.classList.add("on");
+    seen.unobserve(entry.target);
+  }
+}, { rootMargin: "0px 0px -30% 0px" });
+for (const scene of document.querySelectorAll(".scene")) seen.observe(scene);
+
+for (const button of document.querySelectorAll(".again")) button.addEventListener("click", () => {
+  const scene = button.closest(".scene");
+  scene.classList.remove("on");
+  void scene.offsetWidth;
+  scene.classList.add("on");
+});
+
+for (const button of document.querySelectorAll("[data-copy]")) button.addEventListener("click", async (event) => {
+  const prompt = document.getElementById(button.dataset.copy);
+  try {
+    await navigator.clipboard.writeText(prompt.textContent);
+    event.target.textContent = "Copied";
+  } catch {
+    getSelection().selectAllChildren(prompt);
+    event.target.textContent = "Selected. Now press Ctrl+C or Cmd+C";
+  }
+});
+</script>
+</body>
+</html>

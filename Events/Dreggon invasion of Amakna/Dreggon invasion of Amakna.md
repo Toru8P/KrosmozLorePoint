@@ -1,0 +1,72 @@
+---
+tags: [event]
+type: event
+aliases: []
+name_en: "Dreggon invasion of Amakna"
+name_fr:
+name_es:
+name_de:
+name_pt:
+name_ja:
+sort_year: 497
+when: "Year 493 to 497"
+precision: exact
+era: "Age of the Dofus"
+who: "[[Dreggons]]"
+where: "[[Amakna]]"
+why: "Unknown"
+status: reported
+source: "[Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline)"
+summary: "Dreggons invade Amakna"
+---
+# Dreggon invasion of Amakna
+
+> [[Dreggons]] invade [[Amakna]].
+
+## Who, what, why, when
+
+| | |
+|---|---|
+| Who | [[Dreggons]] |
+| What | Dreggons invade Amakna |
+| Why | Unknown |
+| When | Year 493 to 497 |
+| Where | [[Amakna]] |
+| Before it | [[Sufokia Storm of 492]] |
+| After it | [[Capture of Uk'Not'Allag]] |
+
+## Why it is at this place in the timeline
+
+The [Krosmoz wiki timeline](https://krosmoz.fandom.com/wiki/Timeline) gives year 497. No Ankama text read for this vault gives this year. A community list gives 493 to 497.
+
+## Facts
+
+| # | What | Who | Why | When | Status | Source |
+|---|---|---|---|---|---|---|
+| 1 | [[Amakna]] is invaded by [[Dreggons]] | [[Dreggons]] | Unknown | 497 | reported | [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline), citing Ankama's studio timeline (Dofus) |
+| 2 | The Dreggons invade [[Amakna]] | [[Dreggons]] | Unknown | 497 | official | [Ankama timeline board, photo 3](https://wakfu.fandom.com/zh/wiki/Timeline) |
+
+## Names and translations
+
+None found.
+
+## Changes by version
+
+None found.
+
+## Canon conflicts
+
+None found.
+
+## Community
+
+None found.
+
+## Not known
+
+- No open question beyond the Unknown cells above.
+
+## Sources
+
+- [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline), citing Ankama's studio timeline (Dofus)
+- [[Ankama timeline board]], photo 3: the year

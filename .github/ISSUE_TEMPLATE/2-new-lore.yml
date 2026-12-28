@@ -1,0 +1,47 @@
+name: Share new lore or a source
+description: Something the vault does not have yet, such as a fact, a name, an interview or a book.
+title: "New: "
+labels: ["enhancement"]
+body:
+  - type: input
+    id: about
+    attributes:
+      label: Who or what is it about?
+      placeholder: Count Saverne
+    validations:
+      required: true
+  - type: textarea
+    id: found
+    attributes:
+      label: What did you find?
+      description: Use your own words. Keep any quote under 15 words. If you know who, why and when, include them.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Where did you find it?
+      description: A link, or the work with its episode, chapter or page. Please do not attach scans or episodes.
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of source is it?
+      options:
+        - "Official: something Ankama published"
+        - "Staff: said by someone who works or worked at Ankama"
+        - "Reported: a wiki or the press"
+        - "Community: a fan theory or opinion"
+        - "I am not sure"
+    validations:
+      required: true
+  - type: dropdown
+    id: checked
+    attributes:
+      label: Did you see the original yourself?
+      options:
+        - "Yes"
+        - "No, I read about it somewhere else"
+    validations:
+      required: true

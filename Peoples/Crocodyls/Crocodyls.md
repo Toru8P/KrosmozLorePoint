@@ -1,0 +1,75 @@
+---
+tags: [people]
+type: people
+aliases: ["Crocodaille", "Crocodyl"]
+name_en: "Crocodyls"
+name_fr: "Crocodaille"
+name_es:
+name_de:
+name_pt:
+name_ja:
+name_ru: "Крокодайлы"
+name_ru_from: "game"
+kind: race
+era:
+first_seen:
+summary: "Reptile people, once a great danger, today sometimes at war with dwarves and Pazteks."
+---
+# Crocodyls
+
+> Crocodyls are a lizard people. Their most famous one is [[Crocoburio]], child of [[Grougalorasalar]] and [[Crocabulia]].
+
+## Profile
+
+| | |
+|---|---|
+| Origin | Unknown |
+| God or creator | Unknown |
+| Homeland | Swamps |
+| Powers | Unknown |
+| Known members | Unknown |
+
+## Culture and history
+
+Once they raided villages and ate the weak. Then Crocoburio was born of a black dragon and a Crocodyl mother and killed all the males. They were later part of the [[Jade Bloodlord]]'s war on the World.
+
+## Facts
+
+| # | What | Who | Why | When | Status | Source |
+|---|---|---|---|---|---|---|
+| 1 | Crocodyls raided villages and were atop the food chain | [[Crocodyls]] | Unknown | Very long ago | official | [The Legend of Crocoburio](https://api.dofusdb.fr/documents/17) (DOFUS book, via DofusDB) |
+| 2 | Crocoburio, son of Grougalorasalar and Crocabulia, killed all males in weeks | [[Crocoburio]], [[Grougalorasalar]], [[Crocabulia]] | His unnatural birth, made possible by his father's powers, had grave consequences | Very long ago | official | [The Legend of Crocoburio](https://api.dofusdb.fr/documents/17) (DOFUS book, via DofusDB) |
+| 3 | Stubbyobs blame the Crocodyls for the deaths of many in an invasion led by the Jade Bloodlord | [[Jade Bloodlord]] | Unknown | Unknown | official | [King Dazahk's Bible](https://api.dofusdb.fr/documents/562) (DOFUS book, via DofusDB) |
+| 4 | Pazteks call them Galidylez and want them all dead | [[Pazteks]] | Unknown | Unknown | official | [The Pazteks: Customs and Anecdotes](https://api.dofusdb.fr/documents/582) (DOFUS book, via DofusDB) |
+| 5 | Survivors led by [[Crocatzin]] settled on the [[Misty Isle]] | [[Crocatzin]], [[Crocodyls]] | Their emperor was dead and their world in ruins | After the chaos that killed [[Crocoburio]] | official | [WAKFU book 429, journal of Crocatzin, page 1238](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]]) |
+| 6 | They fought the [[Bworkana Clan]] there and vanished | [[Bworkana Clan]], [[Crocodyls]] | Crocatzin blames a demon he had called | War from 905 | official | [WAKFU book 431, journal of the Bworkana clan, page 1247](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]]); [WAKFU book 429, journal of Crocatzin, page 1240](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]]) |
+
+## Names and translations
+
+French Crocodaille is a pun on crocodile and canaille (scoundrel), our reading.
+
+## Changes by version
+
+None found.
+
+## Canon conflicts
+
+
+- [[Who ended the Crocodyls of the Misty Isle]]
+
+## Community
+
+None found.
+
+## Not known
+
+- Their origin.
+
+## Sources
+
+
+- [The Legend of Crocoburio](https://api.dofusdb.fr/documents/17) (DOFUS book, via DofusDB): used in the facts table
+- [King Dazahk's Bible](https://api.dofusdb.fr/documents/562) (DOFUS book, via DofusDB): used in the facts table
+- [The Pazteks: Customs and Anecdotes](https://api.dofusdb.fr/documents/582) (DOFUS book, via DofusDB): used in the facts table
+- [WAKFU book 429, journal of Crocatzin, page 1238](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]])
+- [WAKFU book 431, journal of the Bworkana clan, page 1247](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]]); [WAKFU book 429, journal of Crocatzin, page 1240](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]])

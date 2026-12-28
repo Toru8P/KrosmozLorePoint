@@ -1,0 +1,76 @@
+---
+tags: [character]
+type: character
+aliases: []
+name_en: "Grasmera"
+name_fr: "Grasmera"
+name_es:
+name_de:
+name_pt:
+name_ja:
+name_ru: "Грасмера"
+name_ru_from: "ours"
+kind: dragon
+status: alive
+era: "Age of the Dofus"
+first_seen: "[[DOFUS (MMORPG)]]"
+summary: "One of the two guardians of the Dreggon Sanctuary, paired with Grozilla"
+---
+# Grasmera
+
+> [[Grasmera]] is, with [[Grozilla]], a great beast often counted as a dragon that guards the Dreggon Sanctuary.
+
+## Profile
+
+| | |
+|---|---|
+| Kind | Dragon, though some scholars reject this |
+| People or class | Unknown |
+| Family | Descendant of [[Crocabulia]], or summoned by [[Osamodas (god)]]: accounts differ |
+| Groups | Unknown |
+| Home | Dreggon Sanctuary under [[Dreggon Peninsula]], later [[Vulkania]] |
+| Born | Unknown |
+| Died | Unknown |
+| Powers | Unknown |
+| Appears in | Unknown |
+
+## Story
+
+[[Grasmera]] slept for centuries with [[Grozilla]]. Their first awakening destroyed the first village of [[Amakna]]. They woke again in 639, swam to [[Kwismas Island]] with their eggs, and after an explosion settled on [[Vulkania]].
+
+## Facts
+
+| # | What | Who | Why | When | Status | Source |
+|---|---|---|---|---|---|---|
+| 1 | Old tales make it a descendant of [[Crocabulia]]; others say [[Osamodas (god)\|Osamodas]] summoned it to help her watch the Dreggon Sanctuary | [[Grasmera]] | Unknown | Unknown | official | [DOFUS book: The Legend of Grozilla and Grasmera](https://api.dofusdb.fr/documents/243) (DOFUS book, via DofusDB) |
+| 2 | Its first awakening with [[Grozilla]] destroyed the first village of [[Amakna]] | [[Grasmera]], [[Grozilla]] | Unknown | Unknown | official | [DOFUS book: The Legend of Grozilla and Grasmera](https://api.dofusdb.fr/documents/243) (DOFUS book, via DofusDB) |
+| 3 | Adventurers claimed to have met the guardians in the depths of the sanctuary | Adventurers | Unknown | 637 | official | [DOFUS book: The Legend of Grozilla and Grasmera](https://api.dofusdb.fr/documents/243) (DOFUS book, via DofusDB) |
+| 4 | It came out after many Sauroshells were destroyed on the [[Dreggon Peninsula]] | [[Grasmera]] | The destruction of the eggs | 639 | official | [DOFUS book: The Legend of Grozilla and Grasmera](https://api.dofusdb.fr/documents/243) (DOFUS book, via DofusDB) |
+| 5 | The pair swam to [[Kwismas Island]] with the last Sauroshells, which exploded there | [[Grasmera]], [[Grozilla]] | Unknown | Unknown | official | [DOFUS book: The Legend of Grozilla and Grasmera](https://api.dofusdb.fr/documents/243) (DOFUS book, via DofusDB) |
+| 6 | An expedition found the pair asleep among Sauroshells under the Pinki Crater of [[Vulkania]] | [[Grasmera]] | Unknown | Unknown | official | [DOFUS book: The Legend of Grozilla and Grasmera](https://api.dofusdb.fr/documents/243) (DOFUS book, via DofusDB) |
+| 7 | The French wiki lists it as a child of [[Crocabulia]] | [[Crocabulia]] | Unknown | Unknown | reported | [Krosmoz wiki FR: Crocabulia](https://krosmoz.fandom.com/fr/wiki/Crocabulia) |
+
+## Names and translations
+
+None found.
+
+## Changes by version
+
+None found.
+
+## Canon conflicts
+
+- [[Are Grozilla and Grasmera the children of Crocabulia]]
+
+## Community
+
+None found.
+
+## Not known
+
+- Its true parentage.
+
+## Sources
+
+- [DOFUS book: The Legend of Grozilla and Grasmera](https://api.dofusdb.fr/documents/243) (DOFUS book, via DofusDB)
+- [Krosmoz wiki FR: Crocabulia](https://krosmoz.fandom.com/fr/wiki/Crocabulia)

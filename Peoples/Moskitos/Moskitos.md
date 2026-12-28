@@ -1,0 +1,66 @@
+---
+tags: [people]
+type: people
+aliases: ["Moskito"]
+name_en: "Moskitos"
+name_fr: "Moskito"
+name_es: "Moskito"
+name_de:
+name_pt: "Moskito"
+name_ja:
+name_ru: "Москиты"
+name_ru_from: "game"
+kind: creature family
+era:
+first_seen:
+summary: "Mosquito creatures; some are now extinct."
+---
+# Moskitos
+
+> Moskitos are flying insects found in forests and swamps.
+
+## Profile
+
+| | |
+|---|---|
+| Origin | Unknown |
+| God or creator | Unknown |
+| Homeland | Unknown |
+| Powers | Unknown |
+| Known members | Unknown |
+
+## Culture and history
+
+A bow was used to wipe out Exotic Moskitos. A haiku names a Moskito king of the rice paddies.
+
+## Facts
+
+| # | What | Who | Why | When | Status | Source |
+|---|---|---|---|---|---|---|
+| 1 | Exotic Moskitos were wiped out by a very efficient bow used against them | [[Moskitos]] | Nocturnal invaders | Unknown | official | WAKFU 1.63 game text, key content.16.15032 |
+| 2 | A haiku mentions a Moskito king | [[Moskitos]] | Unknown | Unknown | official | [Faded Leaves: An Anthology](https://api.dofusdb.fr/documents/647) (DOFUS book, via DofusDB) |
+
+## Names and translations
+
+None found.
+
+## Changes by version
+
+None found.
+
+## Canon conflicts
+
+None found.
+
+## Community
+
+None found.
+
+## Not known
+
+- Origin and society.
+
+## Sources
+
+- WAKFU 1.63 game text, key content.16.15032: used in the facts table
+- [Faded Leaves: An Anthology](https://api.dofusdb.fr/documents/647) (DOFUS book, via DofusDB): used in the facts table
