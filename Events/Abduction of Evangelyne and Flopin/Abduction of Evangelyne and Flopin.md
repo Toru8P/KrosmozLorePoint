@@ -12,7 +12,10 @@ sort_year: 990.1
 when: "About 990"
 precision: "approx"
 era: "Era of Wakfu"
-who: "[[Adamai]], [[Poo]], [[Toxine]]"
+who:
+  - "[[Adamai]]"
+  - "[[Poo]]"
+  - "[[Toxine]]"
 where: "The Percedal home"
 why: "Oropo needed a demigod of each class"
 status: "reported"

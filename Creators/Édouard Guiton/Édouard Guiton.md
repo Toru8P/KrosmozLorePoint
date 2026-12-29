@@ -6,7 +6,12 @@ name_en: "Édouard Guiton"
 kind: "illustrator"
 role: "Character designer: Krosmaster figures and games"
 companies: "[[Ankama]]"
-works: "[[Krosmaster Arena]], [[Krosmaster]], [[Krosmaster Blast]], [[Boufbowl (board game)]], [[Wakfu (TV series)]]"
+works:
+  - "[[Krosmaster Arena]]"
+  - "[[Krosmaster]]"
+  - "[[Krosmaster Blast]]"
+  - "[[Boufbowl (board game)]]"
+  - "[[Wakfu (TV series)]]"
 active: "2009 to Unknown"
 summary: "Designer of the chibi-style Krosmaster figures"
 ---

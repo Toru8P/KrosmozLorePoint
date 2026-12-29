@@ -12,7 +12,11 @@ sort_year: 643
 when: "25 Junssidor 643"
 precision: "exact"
 era: "Age of the Dofus"
-who: "[[Danathor]], [[Amayiro]], [[Oto Mustam]], [[Allister]]"
+who:
+  - "[[Danathor]]"
+  - "[[Amayiro]]"
+  - "[[Oto Mustam]]"
+  - "[[Allister]]"
 where: "World of Twelve"
 why: "To regulate the right of conquest"
 status: "official"

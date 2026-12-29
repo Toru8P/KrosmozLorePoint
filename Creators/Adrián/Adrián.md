@@ -6,7 +6,9 @@ name_en: "Adrián"
 kind: "comic artist, writer"
 role: "Artist of Remington, The Black Crow and Tangomango"
 companies: "[[Ankama]]"
-works: "[[Remington (comic)]], [[Wakfu Heroes]]"
+works:
+  - "[[Remington (comic)]]"
+  - "[[Wakfu Heroes]]"
 active: "2010 to 2014"
 summary: "Drew the Black Crow origin and wrote and drew the pirate trilogy Tangomango"
 ---

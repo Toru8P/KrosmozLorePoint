@@ -12,8 +12,12 @@ sort_year: 982.5
 when: "982"
 precision: exact
 era: Era of Wakfu
-who: "[[Yugo]], [[Qilby]]"
-where: "[[Emrub]] and [[White Dimension]]"
+who:
+  - "[[Yugo]]"
+  - "[[Qilby]]"
+where:
+  - "[[Emrub]]"
+  - "[[White Dimension]]"
 why: "Qilby tried to drain the world"
 status: official
 source: "[Ankama timeline board, photo 6](https://wakfu.fandom.com/zh/wiki/Timeline)"

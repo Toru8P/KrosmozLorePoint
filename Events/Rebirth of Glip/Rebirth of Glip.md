@@ -12,7 +12,9 @@ sort_year: 983.5
 when: "983"
 precision: exact
 era: Era of Wakfu
-who: "[[Glip]], [[Balthazar]]"
+who:
+  - "[[Glip]]"
+  - "[[Balthazar]]"
 where: "[[Emrub]]"
 why: "The six Dofus and the Eliacube were joined"
 status: reported

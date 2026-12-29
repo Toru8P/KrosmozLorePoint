@@ -11,6 +11,7 @@ Only lore of the World of Twelve and the Krosmoz lives here.
 - Every character, people, group, place, event, object and phenomenon has its own folder with a dossier of the same
   name: `Characters/Yugo/Yugo.md`. Pictures or extra notes about it go in the same folder.
 - Every name in any note is a link: `[[Yugo]]`. Inside a table, write a link with other text as `[[Yugo\|he]]`.
+- A property with several links is a list, one link per line. Obsidian reads `"[[Yugo]], [[Az]]"` as one link, and a click on it makes an empty note.
 - The note name is the official **English** name. Other languages go in `name_fr`, `name_es`, `name_de`, `name_pt`,
   `name_ja`, `name_ru`, and in `aliases` so that Obsidian finds them.
 - A god and the class named after them are two notes: `Iop (god)` and `Iops`.

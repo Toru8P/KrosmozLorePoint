@@ -12,7 +12,9 @@ sort_year: 980
 when: "980"
 precision: exact
 era: "Era of Wakfu"
-who: "[[Alibert]], [[Yugo]]"
+who:
+  - "[[Alibert]]"
+  - "[[Yugo]]"
 where: "Unknown"
 why: "Unknown"
 status: official

@@ -6,7 +6,11 @@ name_en: "Camille Chafer"
 kind: "developer, game designer"
 role: "Co-founder and technical director of Ankama; developer of its games"
 companies: "[[Ankama]]"
-works: "[[DOFUS (MMORPG)]], [[WAKFU (MMORPG)]], [[Krosmaga]], [[Waven]]"
+works:
+  - "[[DOFUS (MMORPG)]]"
+  - "[[WAKFU (MMORPG)]]"
+  - "[[Krosmaga]]"
+  - "[[Waven]]"
 active: "2001 to today"
 summary: "Co-founder of Ankama and the programmer behind DOFUS, later WAKFU and Waven"
 ---

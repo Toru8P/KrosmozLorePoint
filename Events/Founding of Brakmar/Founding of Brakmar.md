@@ -12,7 +12,9 @@ sort_year: 24.5
 when: "Year 24"
 precision: exact
 era: "Age of the Dofus"
-who: "[[Djaul]], [[Rushu]]"
+who:
+  - "[[Djaul]]"
+  - "[[Rushu]]"
 where: "[[Sidimote Moors]]"
 why: "Rushu wanted worshippers after being refused godhood"
 status: "official"

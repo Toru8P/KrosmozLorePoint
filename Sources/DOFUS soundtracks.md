@@ -13,7 +13,9 @@ release_end:
 in_world_from: 
 in_world_to: 
 in_world: "Age of the Dofus"
-makers: "[[Ankama]]; [[Guillaume Pladys]]"
+makers:
+  - "[[Ankama]]"
+  - "[[Guillaume Pladys]]"
 languages: ["en"]
 official_url: ""
 status: reported

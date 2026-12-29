@@ -6,7 +6,10 @@ name_en: "oTTami"
 kind: "comic artist"
 role: "Finishing artist of Dofus Arena"
 companies: "[[Ankama]]"
-works: "[[Dofus Arena (manga)]], [[Dofus Monster]], [[Goultard Bazar]]"
+works:
+  - "[[Dofus Arena (manga)]]"
+  - "[[Dofus Monster]]"
+  - "[[Goultard Bazar]]"
 active: "2008 to 2012"
 summary: "Drew the last Dofus Arena volumes"
 ---

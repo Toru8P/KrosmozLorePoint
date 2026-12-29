@@ -12,8 +12,13 @@ sort_year: 400.2
 when: "400"
 precision: exact
 era: Age of the Dofus
-who: "[[Kerubim Crepin]], [[Julith Jurgen]], [[Joris Jurgen]]"
-where: "[[Kerub's Shop]], [[Ecaflipus]]"
+who:
+  - "[[Kerubim Crepin]]"
+  - "[[Julith Jurgen]]"
+  - "[[Joris Jurgen]]"
+where:
+  - "[[Kerub's Shop]]"
+  - "[[Ecaflipus]]"
 why: "Julith wanted the dragon inside Joris"
 status: reported
 source: "[Krosmoz FR: Dofus, livre I : Julith](https://krosmoz.fandom.com/fr/wiki/Dofus,_livre_I_:_Julith)"

@@ -14,7 +14,9 @@ sort_year: 975
 when: "975"
 precision: exact
 era: "Era of Wakfu"
-who: "[[Nox]], [[Bworkana Clan]]"
+who:
+  - "[[Nox]]"
+  - "[[Bworkana Clan]]"
 where: "[[Misty Isle]]"
 why: "Unknown"
 status: official

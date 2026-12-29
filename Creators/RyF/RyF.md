@@ -6,7 +6,9 @@ name_en: "RyF"
 kind: "writer, game designer"
 role: "WAKFU game designer and background writer"
 companies: "[[Ankama]]"
-works: "[[Slage]], [[WAKFU (MMORPG)]]"
+works:
+  - "[[Slage]]"
+  - "[[WAKFU (MMORPG)]]"
 active: "2010 to 2016"
 summary: "WAKFU background writer who answered players on the lore"
 ---

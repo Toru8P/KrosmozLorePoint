@@ -6,7 +6,9 @@ name_en: "Japanime Games"
 kind: "board game publisher"
 country: "Unknown"
 role: "First English-language publisher of Krosmaster"
-works: "[[Krosmaster]], [[Krosmaster Arena]]"
+works:
+  - "[[Krosmaster]]"
+  - "[[Krosmaster Arena]]"
 active: "2013 to 2015 as distributor"
 summary: "Published the English Krosmaster Arena, funded on Kickstarter, until CMON took over in 2016."
 ---

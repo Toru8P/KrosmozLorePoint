@@ -12,8 +12,12 @@ sort_year: 135
 when: "Year 135"
 precision: exact
 era: "Age of the Dofus"
-who: "[[Bonta]], [[Brakmar]]"
-where: "[[Bonta]], [[Brakmar]]"
+who:
+  - "[[Bonta]]"
+  - "[[Brakmar]]"
+where:
+  - "[[Bonta]]"
+  - "[[Brakmar]]"
 why: "Unknown"
 status: official
 source: "[Ankama timeline board, photo 2](https://wakfu.fandom.com/zh/wiki/Timeline)"

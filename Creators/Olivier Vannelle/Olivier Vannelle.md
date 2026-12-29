@@ -6,7 +6,10 @@ name_en: "Olivier Vannelle"
 kind: "writer"
 role: "Scriptwriter of the Wakfu series, the Ogrest special and the Julith film"
 companies: "[[Ankama]]"
-works: "[[Wakfu (TV series)]], [[Ogrest the Legend]], [[Dofus Book 1 - Julith]]"
+works:
+  - "[[Wakfu (TV series)]]"
+  - "[[Ogrest the Legend]]"
+  - "[[Dofus Book 1 - Julith]]"
 active: "2008 to at least 2016"
 summary: "Scriptwriter who wrote much of early Wakfu with Tot and co-wrote Julith."
 ---

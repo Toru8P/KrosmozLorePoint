@@ -12,7 +12,10 @@ sort_year: 636
 when: "21 Aperirel 636 (the French wiki says 634)"
 precision: exact
 era: "Age of the Dofus"
-who: "[[Esra'Ruoy'Dnim|Uk'Not'Allag]], [[Lethaline Sigisbul]], [[Vil Smisse]]"
+who:
+  - "[[Esra'Ruoy'Dnim|Uk'Not'Allag]]"
+  - "[[Lethaline Sigisbul]]"
+  - "[[Vil Smisse]]"
 where: "[[Amakna]]"
 why: "Brakmar wanted its imprisoned demon back; Rogues guarded the road"
 status: official

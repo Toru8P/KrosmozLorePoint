@@ -13,7 +13,23 @@ release_end: 2024-03-15
 in_world_from: 969
 in_world_to: 990
 in_world: "981 with a prologue in 969 (S1); 982 (S2); 988 (OVAs); about 990 (S3); no year read for S4"
-makers: "[[Ankama]] Animations, Ankama Japan; [[Tot]], [[France Télévisions]], [[Pictanovo]], [[Netflix]], [[Olivier Vannelle]], [[Olivier Thulliez]], [[Fabrice Nzinzi]], [[Malec]], [[Xavier Houssin]], [[Kim Etinoff]], [[Guillaume Houzé]], [[Fafah Togora]], [[Julien Bachelet]], [[Kosal Sok]]"
+makers:
+  - "[[Ankama]] Animations"
+  - "Ankama Japan"
+  - "[[Tot]]"
+  - "[[France Télévisions]]"
+  - "[[Pictanovo]]"
+  - "[[Netflix]]"
+  - "[[Olivier Vannelle]]"
+  - "[[Olivier Thulliez]]"
+  - "[[Fabrice Nzinzi]]"
+  - "[[Malec]]"
+  - "[[Xavier Houssin]]"
+  - "[[Kim Etinoff]]"
+  - "[[Guillaume Houzé]]"
+  - "[[Fafah Togora]]"
+  - "[[Julien Bachelet]]"
+  - "[[Kosal Sok]]"
 languages: ["fr", "en"]
 official_url: "https://www.ankama.com/fr/animations"
 status: reported

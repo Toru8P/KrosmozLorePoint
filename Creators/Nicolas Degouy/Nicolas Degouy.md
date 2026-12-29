@@ -6,7 +6,9 @@ name_en: "Nicolas Degouy"
 kind: "game designer"
 role: "Co-designer of Krosmaster board games"
 companies: "[[Ankama]]"
-works: "[[Krosmaster Arena]], [[Krosmaster Junior]]"
+works:
+  - "[[Krosmaster Arena]]"
+  - "[[Krosmaster Junior]]"
 active: "2012 to 2015"
 summary: "Board game designer of the Krosmaster line"
 ---

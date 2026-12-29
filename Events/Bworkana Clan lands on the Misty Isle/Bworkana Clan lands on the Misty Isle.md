@@ -14,7 +14,9 @@ sort_year: 905
 when: "905"
 precision: exact
 era: "Era of Wakfu"
-who: "[[Bworkana Clan]], [[Crocodyls]]"
+who:
+  - "[[Bworkana Clan]]"
+  - "[[Crocodyls]]"
 where: "[[Misty Isle]]"
 why: "The island came into sight and gave the clan a new aim"
 status: official

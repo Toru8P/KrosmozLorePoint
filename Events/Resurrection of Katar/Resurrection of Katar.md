@@ -12,7 +12,9 @@ sort_year: 350
 when: "Year 350"
 precision: exact
 era: "Age of the Dofus"
-who: "[[Brumaire]], [[Katar]]"
+who:
+  - "[[Brumaire]]"
+  - "[[Katar]]"
 where: "Unknown"
 why: "Unknown"
 status: reported

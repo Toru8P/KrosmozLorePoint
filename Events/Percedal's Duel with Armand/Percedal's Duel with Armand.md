@@ -12,7 +12,10 @@ sort_year: 981.05
 when: "981"
 precision: approx
 era: "Era of Wakfu"
-who: "[[Percedal]], [[Armand Sheran Sharm]], [[Rubilax]]"
+who:
+  - "[[Percedal]]"
+  - "[[Armand Sheran Sharm]]"
+  - "[[Rubilax]]"
 where: "[[Sadida Kingdom]]"
 why: "Armand mocked him; Percedal answered about his breath"
 status: reported

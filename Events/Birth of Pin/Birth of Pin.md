@@ -12,7 +12,10 @@ sort_year: 990.3
 when: "About 990"
 precision: "approx"
 era: "Era of Wakfu"
-who: "[[Pin]], [[Evangelyne]], [[Echo]]"
+who:
+  - "[[Pin]]"
+  - "[[Evangelyne]]"
+  - "[[Echo]]"
 where: "[[Oropo's Tower]]"
 why: "Labour started after Toxine's attack"
 status: "reported"

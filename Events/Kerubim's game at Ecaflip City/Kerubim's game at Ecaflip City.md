@@ -12,7 +12,9 @@ sort_year: 340.0
 when: "Kerubim's adulthood, no year"
 precision: placed
 era: Age of the Dofus
-who: "[[Kerubim Crepin]], [[Lou]]"
+who:
+  - "[[Kerubim Crepin]]"
+  - "[[Lou]]"
 where: "[[Ecaflip City]]"
 why: "Winning streak turned him reckless"
 status: reported

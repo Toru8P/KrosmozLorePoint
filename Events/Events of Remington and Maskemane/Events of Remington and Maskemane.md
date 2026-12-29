@@ -12,7 +12,9 @@ sort_year: 979
 when: "Year 979"
 precision: exact
 era: "Era of Wakfu"
-who: "[[Remington Smisse]], [[Maskemane]]"
+who:
+  - "[[Remington Smisse]]"
+  - "[[Maskemane]]"
 where: "Unknown"
 why: "Unknown"
 status: official

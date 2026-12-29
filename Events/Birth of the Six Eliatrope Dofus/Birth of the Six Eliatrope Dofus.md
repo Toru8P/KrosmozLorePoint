@@ -12,7 +12,9 @@ sort_year: -11500
 when: "No date given"
 precision: placed
 era: Creation
-who: "[[Great Goddess]], [[Great Dragon]]"
+who:
+  - "[[Great Goddess]]"
+  - "[[Great Dragon]]"
 where: "Eliatrope home world"
 why: "Creation"
 status: official

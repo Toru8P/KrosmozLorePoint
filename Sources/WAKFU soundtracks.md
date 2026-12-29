@@ -13,7 +13,10 @@ release_end:
 in_world_from: 
 in_world_to: 
 in_world: "Era of Wakfu"
-makers: "[[Ankama]]; [[Guillaume Pladys]], [[Guillaume Houzé]]"
+makers:
+  - "[[Ankama]]"
+  - "[[Guillaume Pladys]]"
+  - "[[Guillaume Houzé]]"
 languages: ["fr"]
 official_url: ""
 status: reported

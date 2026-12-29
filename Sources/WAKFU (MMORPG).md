@@ -13,7 +13,16 @@ release_end:
 in_world_from: 969
 in_world_to: 977
 in_world: "969 to 977 (Krosmoz wiki infobox)"
-makers: "[[Ankama]]; [[Tot]], [[Camille Chafer]], [[Azael (game designer)|Azael]], [[RyF]], [[Scheik]], [[Guillaume Pladys]], [[Square Enix]], [[Speedy Bird]]"
+makers:
+  - "[[Ankama]]"
+  - "[[Tot]]"
+  - "[[Camille Chafer]]"
+  - "[[Azael (game designer)|Azael]]"
+  - "[[RyF]]"
+  - "[[Scheik]]"
+  - "[[Guillaume Pladys]]"
+  - "[[Square Enix]]"
+  - "[[Speedy Bird]]"
 languages: ["fr"]
 official_url: "https://www.wakfu.com"
 status: reported

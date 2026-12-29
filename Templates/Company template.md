@@ -6,7 +6,9 @@ name_en:
 kind:                       # developer | publisher | animation studio | broadcaster | distributor | board game publisher | comic publisher (several: separate with commas)
 country: 
 role: "What it did for the World of Twelve, in one line"
-works: "[[Work]], [[Work]]"
+works:
+  - "[[Work]]"
+  - "[[Work]]"
 active: "2011 to 2013, or Unknown"
 summary: "One line"
 ---

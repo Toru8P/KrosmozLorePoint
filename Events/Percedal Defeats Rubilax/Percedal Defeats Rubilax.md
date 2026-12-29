@@ -12,7 +12,10 @@ sort_year: 981.06
 when: "981"
 precision: approx
 era: "Era of Wakfu"
-who: "[[Percedal]], [[Rubilax]], [[Goultard]]"
+who:
+  - "[[Percedal]]"
+  - "[[Rubilax]]"
+  - "[[Goultard]]"
 where: "A desert, at Goultard's grave"
 why: "To regain his honour and title"
 status: reported

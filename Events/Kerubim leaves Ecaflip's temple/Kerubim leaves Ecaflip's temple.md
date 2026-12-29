@@ -12,7 +12,9 @@ sort_year: 312.0
 when: "Kerubim's youth, no year"
 precision: placed
 era: Age of the Dofus
-who: "[[Kerubim Crepin]], [[Ecaflip (god)]]"
+who:
+  - "[[Kerubim Crepin]]"
+  - "[[Ecaflip (god)]]"
 where: "the temple of [[Ecaflip (god)]]"
 why: "Kerubim longed for adventure"
 status: reported

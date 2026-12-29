@@ -13,7 +13,10 @@ release_end:
 in_world_from: 
 in_world_to: 
 in_world: "Unknown"
-makers: "[[Ankama]] Animations; Loïc Roger, [[Fafah Togora]]"
+makers:
+  - "[[Ankama]] Animations"
+  - "Loïc Roger"
+  - "[[Fafah Togora]]"
 languages: ["fr"]
 official_url: ""
 status: reported

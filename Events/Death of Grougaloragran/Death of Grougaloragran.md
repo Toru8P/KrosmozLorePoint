@@ -12,7 +12,9 @@ sort_year: 981.035
 when: "981"
 precision: exact
 era: Era of Wakfu
-who: "[[Grougaloragran]], [[Nox]]"
+who:
+  - "[[Grougaloragran]]"
+  - "[[Nox]]"
 where: "[[Oma Island]]"
 why: "Nox wanted his Wakfu"
 status: official

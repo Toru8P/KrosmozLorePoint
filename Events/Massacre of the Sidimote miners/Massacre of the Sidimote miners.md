@@ -15,7 +15,9 @@ when: "No date given"
 precision: placed
 era: "Era of Wakfu"
 who: "[[Charles-Henri]]"
-where: "[[Sidimote Moors]], [[Brakmar]]"
+where:
+  - "[[Sidimote Moors]]"
+  - "[[Brakmar]]"
 why: "To stop paying the miners when the mine was empty"
 status: official
 source: "WAKFU 1.80 game text, key content.75.4726 ([WAKFU](https://www.wakfu.com/))"

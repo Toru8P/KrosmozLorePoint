@@ -13,7 +13,9 @@ release_end:
 in_world_from: 
 in_world_to: 
 in_world: "Unknown"
-makers: "[[Ankama]]; [[Matthieu Berthier]]"
+makers:
+  - "[[Ankama]]"
+  - "[[Matthieu Berthier]]"
 languages: ["fr"]
 official_url: ""
 status: reported

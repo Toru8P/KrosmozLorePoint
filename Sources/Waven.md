@@ -13,7 +13,13 @@ release_end:
 in_world_from: 1000
 in_world_to: 1000
 in_world: "1000 (Krosmoz wiki); about ten years after season 4 (French Wikipedia)"
-makers: "[[Ankama]]; [[Tot]], [[Antoine Thiebaut]], [[Aurore Noury]], [[Pierre-Jean Beaudoin]], [[New Tales]]"
+makers:
+  - "[[Ankama]]"
+  - "[[Tot]]"
+  - "[[Antoine Thiebaut]]"
+  - "[[Aurore Noury]]"
+  - "[[Pierre-Jean Beaudoin]]"
+  - "[[New Tales]]"
 languages: ["fr"]
 official_url: "https://www.waven-game.com"
 status: reported

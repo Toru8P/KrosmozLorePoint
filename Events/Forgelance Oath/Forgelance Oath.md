@@ -12,7 +12,9 @@ sort_year: -600
 when: "About -600 (wiki, class creation)"
 precision: approx
 era: "Primitive Age"
-who: "[[Original Lance]], [[Forgelances]]"
+who:
+  - "[[Original Lance]]"
+  - "[[Forgelances]]"
 where: "[[Albuera]]"
 why: "A vision of the Twilight of the Gods freed them to choose their own destiny"
 status: reported

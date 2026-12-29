@@ -12,7 +12,9 @@ sort_year: 10.99
 when: "End of year 10 (other source: 31 Descendre 11)"
 precision: "approx"
 era: "Age of the Dofus"
-who: "[[Djaul]], [[Solar]]"
+who:
+  - "[[Djaul]]"
+  - "[[Solar]]"
 where: "Mountains of [[Amakna]]"
 why: "Revenge and more time for Descendre"
 status: "official"

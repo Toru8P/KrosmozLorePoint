@@ -11,7 +11,10 @@ name_ja:
 kind: "developer, publisher, animation studio, comic publisher"
 country: "France"
 role: "Created the World of Twelve and makes most of its works"
-works: "[[DOFUS (MMORPG)]], [[WAKFU (MMORPG)]], [[Wakfu (TV series)]]"
+works:
+  - "[[DOFUS (MMORPG)]]"
+  - "[[WAKFU (MMORPG)]]"
+  - "[[Wakfu (TV series)]]"
 active: "2001 to today"
 era: "Real world"
 first_seen: "[[DOFUS (MMORPG)]]"

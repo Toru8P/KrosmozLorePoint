@@ -12,7 +12,9 @@ sort_year: 207
 when: "About year 207"
 precision: approx
 era: "Age of the Dofus"
-who: "[[Dragon Pig]], [[Porkass]]"
+who:
+  - "[[Dragon Pig]]"
+  - "[[Porkass]]"
 where: "Unknown"
 why: "To keep them safe"
 status: official

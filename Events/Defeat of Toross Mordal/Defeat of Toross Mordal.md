@@ -12,7 +12,12 @@ sort_year: 990.8
 when: "End of season 4"
 precision: "placed"
 era: "Era of Wakfu"
-who: "[[Yugo]], [[Nora]], [[Goultard]], [[Joris Jurgen]], [[Toross Mordal]]"
+who:
+  - "[[Yugo]]"
+  - "[[Nora]]"
+  - "[[Goultard]]"
+  - "[[Joris Jurgen]]"
+  - "[[Toross Mordal]]"
 where: "[[Necromonde]]"
 why: "Nora was freed and the Necromes fell"
 status: "reported"

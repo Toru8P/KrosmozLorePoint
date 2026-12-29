@@ -12,7 +12,9 @@ sort_year: 17
 when: "About year 17"
 precision: approx
 era: "Age of the Dofus"
-who: "[[Soft Oak]], [[Feuille]]"
+who:
+  - "[[Soft Oak]]"
+  - "[[Feuille]]"
 where: "Unknown"
 why: "Unknown"
 status: official

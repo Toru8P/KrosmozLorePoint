@@ -12,7 +12,9 @@ sort_year: 130
 when: "Year 130"
 precision: exact
 era: "Age of the Dofus"
-who: "[[Rykke Errel]], [[Bolgrot]]"
+who:
+  - "[[Rykke Errel]]"
+  - "[[Bolgrot]]"
 where: "Unknown"
 why: "Bolgrot was destroying everything, disowned by his father"
 status: reported

@@ -12,7 +12,11 @@ sort_year: 969.1
 when: "969"
 precision: exact
 era: "Era of Wakfu"
-who: "[[Grougaloragran]], [[Alibert]], [[Yugo]], [[Az]]"
+who:
+  - "[[Grougaloragran]]"
+  - "[[Alibert]]"
+  - "[[Yugo]]"
+  - "[[Az]]"
 where: "[[Emelka]] area"
 why: "Grougaloragran judged Alibert's soul pure and wanted the child safe from [[Nox]]"
 status: official

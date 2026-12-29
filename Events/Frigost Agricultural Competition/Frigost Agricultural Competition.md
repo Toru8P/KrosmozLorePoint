@@ -12,7 +12,9 @@ sort_year: 550
 when: "Maysial to Frauguctor 550"
 precision: "exact"
 era: "Age of the Dofus"
-who: "[[Cantile]], [[Count Harebourg]]"
+who:
+  - "[[Cantile]]"
+  - "[[Count Harebourg]]"
 where: "[[Frigost Island]]"
 why: "To compete with the continent"
 status: "official"

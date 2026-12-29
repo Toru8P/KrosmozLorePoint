@@ -12,7 +12,11 @@ sort_year: 350.1
 when: "350"
 precision: exact
 era: Age of the Dofus
-who: "[[Ignemikhal]], [[Goultard]], [[Many]], [[Brumaire]]"
+who:
+  - "[[Ignemikhal]]"
+  - "[[Goultard]]"
+  - "[[Many]]"
+  - "[[Brumaire]]"
 where: "[[Bonta]]"
 why: "Arty saw his grandfather's severed head"
 status: reported

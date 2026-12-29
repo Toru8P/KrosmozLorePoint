@@ -13,7 +13,9 @@ release_end:
 in_world_from: 
 in_world_to: 
 in_world: "Unknown"
-makers: "[[Ankama]]; [[Murat Célébi]]"
+makers:
+  - "[[Ankama]]"
+  - "[[Murat Célébi]]"
 languages: ["en"]
 official_url: ""
 status: reported

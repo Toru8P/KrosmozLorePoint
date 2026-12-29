@@ -6,7 +6,9 @@ name_en: "Wuye Changjie"
 kind: "comic artist"
 role: "Artist of the first two Wakfu series albums and of Percimol"
 companies: "[[Ankama]]"
-works: "[[Wakfu The Series (comic)]], [[Wakfu Heroes]]"
+works:
+  - "[[Wakfu The Series (comic)]]"
+  - "[[Wakfu Heroes]]"
 active: "2010 to 2012"
 summary: "Drew the first Wakfu series albums"
 ---

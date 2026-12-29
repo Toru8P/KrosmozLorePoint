@@ -12,8 +12,12 @@ sort_year: -7500
 when: "Year -7500"
 precision: exact
 era: "Primitive Age"
-who: "[[Rushu]], [[Osamodas (god)]]"
-where: "[[World of Twelve]], [[Incarnam]]"
+who:
+  - "[[Rushu]]"
+  - "[[Osamodas (god)]]"
+where:
+  - "[[World of Twelve]]"
+  - "[[Incarnam]]"
 why: "Souls leave [[Incarnam]] for the living planet"
 status: official
 source: "[Ankama timeline board, photo 1](https://wakfu.fandom.com/zh/wiki/Timeline)"

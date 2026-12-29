@@ -12,7 +12,10 @@ sort_year: 990.55
 when: "Directly after season 3"
 precision: "placed"
 era: "Era of Wakfu"
-who: "[[Brotherhood of the Tofu]], [[Great Goddess]], [[Yugo]]"
+who:
+  - "[[Brotherhood of the Tofu]]"
+  - "[[Great Goddess]]"
+  - "[[Yugo]]"
 where: "[[Ingloriom]]"
 why: "Echo sent them there"
 status: "reported"

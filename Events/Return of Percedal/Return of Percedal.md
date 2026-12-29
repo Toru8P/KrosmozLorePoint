@@ -12,7 +12,10 @@ sort_year: 982.01
 when: "982"
 precision: approx
 era: "Era of Wakfu"
-who: "[[Percedal]], [[Evangelyne]], [[Rubilax]]"
+who:
+  - "[[Percedal]]"
+  - "[[Evangelyne]]"
+  - "[[Rubilax]]"
 where: "[[Rubilaxia]]"
 why: "[[Rubilax]] gives up the body"
 status: official

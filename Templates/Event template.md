@@ -14,8 +14,11 @@ sort_year: 0              # number, always filled
 when: "Year 0"            # as the source says it, or: No date given
 precision: exact          # exact | approx | placed
 era:                      # Creation | Primitive Age | Age of the Dofus | Era of Wakfu | after
-who: "[[Name]], [[Name]]"
-where: "[[Place]]"
+who:
+  - "[[Name]]"
+  - "[[Name]]"
+where:
+  - "[[Place]]"
 why: "Reason, or Unknown"
 status: reported          # official | staff | reported
 source: "[title](url)"

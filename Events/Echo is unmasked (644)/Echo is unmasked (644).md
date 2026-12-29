@@ -12,7 +12,9 @@ sort_year: 644
 when: "Year 644"
 precision: "exact"
 era: "Age of the Dofus"
-who: "[[Echo]], [[Gein]]"
+who:
+  - "[[Echo]]"
+  - "[[Gein]]"
 where: "Unknown"
 why: "Gein tried to kill her and exposed her"
 status: "reported"

@@ -6,7 +6,10 @@ name_en: "Pictanovo"
 kind: "producer"
 country: "France"
 role: "Regional film body listed as co-producer of Ankama's animation"
-works: "[[Wakfu (TV series)]], [[Dofus Book 1 - Julith]], [[Princess Dragon]]"
+works:
+  - "[[Wakfu (TV series)]]"
+  - "[[Dofus Book 1 - Julith]]"
+  - "[[Princess Dragon]]"
 active: "Unknown"
 summary: "Northern French image body credited on Wakfu seasons 3 and 4 and both Ankama feature films."
 ---

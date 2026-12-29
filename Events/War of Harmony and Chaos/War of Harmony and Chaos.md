@@ -14,7 +14,11 @@ sort_year: 675.9
 when: "Year 675 in the book, and after"
 precision: approx
 era: "Age of the Dofus"
-who: "[[Rushu]], [[Vaal'Enthia]], [[Four Horsemen of the Eliocalypse]], [[Thanatena]]"
+who:
+  - "[[Rushu]]"
+  - "[[Vaal'Enthia]]"
+  - "[[Four Horsemen of the Eliocalypse]]"
+  - "[[Thanatena]]"
 where: "Another world like the [[World of Twelve]]; [[Externam]], [[Shustuft Crust]]"
 why: "A war between the followers of Harmony and of Chaos"
 status: official

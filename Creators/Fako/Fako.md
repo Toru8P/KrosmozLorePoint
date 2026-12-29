@@ -6,7 +6,10 @@ name_en: "Fako"
 kind: "writer, producer"
 role: "Background writer then editor of the Dofus lines"
 companies: "[[Ankama]]"
-works: "[[Dofus Arena (manga)]], [[Goultard Bazar]], [[Dofus Monster]]"
+works:
+  - "[[Dofus Arena (manga)]]"
+  - "[[Goultard Bazar]]"
+  - "[[Dofus Monster]]"
 active: "2008 to 2012 or later"
 summary: "Ankama background writer and editor who co-wrote Goultard Bazar and Dofus Arena 4"
 ---

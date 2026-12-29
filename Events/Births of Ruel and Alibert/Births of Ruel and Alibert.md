@@ -12,7 +12,9 @@ sort_year: 770
 when: "About year 770"
 precision: approx
 era: "Age of the Dofus"
-who: "[[Ruel Stroud]], [[Alibert]]"
+who:
+  - "[[Ruel Stroud]]"
+  - "[[Alibert]]"
 where: "Unknown"
 why: "Unknown"
 status: official

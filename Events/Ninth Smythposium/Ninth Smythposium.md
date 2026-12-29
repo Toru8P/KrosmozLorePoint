@@ -12,7 +12,11 @@ sort_year: -7
 when: "Year -7 of the Twelvian calendar"
 precision: exact
 era:
-who: "[[Brokkr]], [[Eitri]], [[Durandial]], [[Skori Whitebeerd]]"
+who:
+  - "[[Brokkr]]"
+  - "[[Eitri]]"
+  - "[[Durandial]]"
+  - "[[Skori Whitebeerd]]"
 where: "Unknown"
 why: "A contest every 777 years in honour of the [[Great Smith]]"
 status: official

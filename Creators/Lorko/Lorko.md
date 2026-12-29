@@ -6,7 +6,9 @@ name_en: "Lorko"
 kind: "art director"
 role: "Art director of DOFUS on Unity"
 companies: "[[Ankama]]"
-works: "[[Dofus 3]], [[DOFUS (MMORPG)]]"
+works:
+  - "[[Dofus 3]]"
+  - "[[DOFUS (MMORPG)]]"
 active: "2022 to 2024 (dates of the sources)"
 summary: "Art director of the Unity version of DOFUS"
 ---

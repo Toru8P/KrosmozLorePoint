@@ -12,7 +12,10 @@ sort_year: 318
 when: "Year 318"
 precision: exact
 era: "Age of the Dofus"
-who: "[[Kerubim Crepin]], [[Crocosec]], [[King Abrazif]]"
+who:
+  - "[[Kerubim Crepin]]"
+  - "[[Crocosec]]"
+  - "[[King Abrazif]]"
 where: "Unknown"
 why: "A rat invasion"
 status: official

@@ -12,7 +12,11 @@ sort_year: 790.5
 when: "No date given"
 precision: placed
 era: "Era of Wakfu"
-who: "[[Enutrof (god)|Enutrof]], [[Osamodas]], [[Sadida (god)|Sadida]], [[Feca (god)|Feca]]"
+who:
+  - "[[Enutrof (god)|Enutrof]]"
+  - "[[Osamodas]]"
+  - "[[Sadida (god)|Sadida]]"
+  - "[[Feca (god)|Feca]]"
 where: "[[World of Twelve]]"
 why: "To restore prosperity"
 status: official

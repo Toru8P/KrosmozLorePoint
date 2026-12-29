@@ -12,7 +12,9 @@ sort_year: -10200
 when: "around -10200"
 precision: exact
 era: Primitive Age
-who: "[[Council of Six]], [[Eliatropes]]"
+who:
+  - "[[Council of Six]]"
+  - "[[Eliatropes]]"
 where: "[[Zinit (vessel)]]"
 why: "To survive the Mechasms"
 status: official

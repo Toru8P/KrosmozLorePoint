@@ -6,7 +6,9 @@ name_en: "Saturax"
 kind: "comic artist"
 role: "Credited on Shak Shaka and Dofus Monster 8"
 companies: "[[Ankama]]"
-works: "[[Shak Shaka]], [[Dofus Monster]]"
+works:
+  - "[[Shak Shaka]]"
+  - "[[Dofus Monster]]"
 active: "2012 to 2013"
 summary: "Third name on Shak Shaka and co-author of the Wa Wabbit book"
 ---

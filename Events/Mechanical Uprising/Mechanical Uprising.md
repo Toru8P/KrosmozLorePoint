@@ -12,7 +12,9 @@ sort_year: 816
 when: "About 816"
 precision: approx
 era: "Age of the Dofus"
-who: "[[Foggernauts]], [[King Agon]]"
+who:
+  - "[[Foggernauts]]"
+  - "[[King Agon]]"
 where: "[[Sufokia]]"
 why: "Reformed Foggers wanted everyone to take Stasis implants"
 status: official

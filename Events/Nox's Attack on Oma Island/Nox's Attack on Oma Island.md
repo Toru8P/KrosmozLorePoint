@@ -12,7 +12,11 @@ sort_year: 981.03
 when: "981"
 precision: approx
 era: "Era of Wakfu"
-who: "[[Nox]], [[Grougaloragran]], [[Adamai]], [[Yugo]]"
+who:
+  - "[[Nox]]"
+  - "[[Grougaloragran]]"
+  - "[[Adamai]]"
+  - "[[Yugo]]"
 where: "[[Oma Island]]"
 why: "To take Grougaloragran's wakfu for the rewind"
 status: reported

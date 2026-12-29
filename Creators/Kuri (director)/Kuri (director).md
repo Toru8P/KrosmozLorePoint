@@ -6,7 +6,9 @@ name_en: "Kuri (director)"
 kind: "director, animator"
 role: "Director of the three 2014 Wakfu specials; lead Flash animator on Goultard"
 companies: "[[Ankama]]"
-works: "[[Goultard the Barbarian]], [[Wakfu The Quest for the Six Eliatrope Dofus]]"
+works:
+  - "[[Goultard the Barbarian]]"
+  - "[[Wakfu The Quest for the Six Eliatrope Dofus]]"
 active: "Unknown"
 summary: "Director of the three 2014 specials."
 ---

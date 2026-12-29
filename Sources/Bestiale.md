@@ -13,7 +13,11 @@ release_end:
 in_world_from: 
 in_world_to: 
 in_world: "Unknown"
-makers: "[[Ankama]] Animations, Unagi, [[Kosal Sok]], [[Julien Bachelet]]"
+makers:
+  - "[[Ankama]] Animations"
+  - "Unagi"
+  - "[[Kosal Sok]]"
+  - "[[Julien Bachelet]]"
 languages: ["fr"]
 official_url: "https://www.ankama.com/en/animations/project-bestiale"
 status: official

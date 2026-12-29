@@ -12,7 +12,9 @@ sort_year: 25
 when: "Year 25"
 precision: exact
 era: "Age of the Dofus"
-who: "[[Jiva]], [[Xelor (god)]]"
+who:
+  - "[[Jiva]]"
+  - "[[Xelor (god)]]"
 where: "Unknown"
 why: "Solar had been killed by Djaul"
 status: official

@@ -12,7 +12,9 @@ sort_year: 800.5
 when: "Several years after the Chaos began"
 precision: placed
 era: "Era of Wakfu"
-who: "[[Huppermages]], [[Bonta]]"
+who:
+  - "[[Huppermages]]"
+  - "[[Bonta]]"
 where: "[[Bonta]]"
 why: "Unknown"
 status: official

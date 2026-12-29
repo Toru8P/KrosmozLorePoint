@@ -6,7 +6,9 @@ name_en: "Gebeka Films"
 kind: "distributor"
 country: "France"
 role: "French cinema distributor of Ankama's two animated features"
-works: "[[Dofus Book 1 - Julith]], [[Princess Dragon]]"
+works:
+  - "[[Dofus Book 1 - Julith]]"
+  - "[[Princess Dragon]]"
 active: "Unknown"
 summary: "Released Julith and Princess Dragon in French cinemas."
 ---

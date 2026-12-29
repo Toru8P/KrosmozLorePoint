@@ -12,7 +12,9 @@ sort_year: 965
 when: "No date given; in game from 2012"
 precision: placed
 era: "Era of Wakfu"
-who: "[[Foggernauts]], [[Prince Adal]]"
+who:
+  - "[[Foggernauts]]"
+  - "[[Prince Adal]]"
 where: "[[Crimson Claw Archipelago]], then the nations"
 why: "Find Stasis mines and prepare the return of their people"
 status: official

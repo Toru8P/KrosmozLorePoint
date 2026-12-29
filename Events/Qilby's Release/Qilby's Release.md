@@ -12,7 +12,10 @@ sort_year: 982.02
 when: "982"
 precision: approx
 era: "Era of Wakfu"
-who: "[[Yugo]], [[Adamai]], [[Qilby]]"
+who:
+  - "[[Yugo]]"
+  - "[[Adamai]]"
+  - "[[Qilby]]"
 where: "Unknown"
 why: "The twins wanted to meet their own people"
 status: official

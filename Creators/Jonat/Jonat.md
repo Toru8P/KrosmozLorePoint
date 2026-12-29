@@ -6,7 +6,9 @@ name_en: "Jonat"
 kind: "comic artist"
 role: "Artist of Dofus Monster 6 and Goultard Bazar"
 companies: "[[Ankama]]"
-works: "[[Dofus Monster]], [[Goultard Bazar]]"
+works:
+  - "[[Dofus Monster]]"
+  - "[[Goultard Bazar]]"
 active: "2010"
 summary: "Drew the Brumen Tinctorias volume and a Goultard story"
 ---

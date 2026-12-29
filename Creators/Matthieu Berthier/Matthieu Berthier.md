@@ -6,7 +6,9 @@ name_en: "Matthieu Berthier"
 kind: "game designer"
 role: "Designer of Krosmaster Arena 2.0 and Blast"
 companies: "[[Ankama]]"
-works: "[[Krosmaster Arena]], [[Krosmaster Blast]]"
+works:
+  - "[[Krosmaster Arena]]"
+  - "[[Krosmaster Blast]]"
 active: "2016 to about 2020"
 summary: "Designer of the later Krosmaster games"
 ---

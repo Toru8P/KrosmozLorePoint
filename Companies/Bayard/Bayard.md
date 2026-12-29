@@ -6,7 +6,9 @@ name_en: "Bayard"
 kind: "publisher"
 country: "France"
 role: "Published novels set in the Krosmoz"
-works: "[[Wakfu (novels)]], [[Dofus The Treasures of Kerubim (novels)]]"
+works:
+  - "[[Wakfu (novels)]]"
+  - "[[Dofus The Treasures of Kerubim (novels)]]"
 active: "Unknown"
 summary: "French publisher of the Wakfu and Kerubim novels."
 ---

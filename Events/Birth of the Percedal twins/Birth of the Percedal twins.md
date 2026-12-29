@@ -12,7 +12,11 @@ sort_year: 983.9
 when: "983 or 984"
 precision: "approx"
 era: "Era of Wakfu"
-who: "[[Elely]], [[Flopin]], [[Evangelyne]], [[Percedal]]"
+who:
+  - "[[Elely]]"
+  - "[[Flopin]]"
+  - "[[Evangelyne]]"
+  - "[[Percedal]]"
 where: "[[Frigost Island|Chillberg Island]]"
 why: "Unknown"
 status: "reported"

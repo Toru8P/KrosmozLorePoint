@@ -6,7 +6,11 @@ name_en: "Éric Hérenguel"
 kind: "writer, comic artist, illustrator"
 role: "Writer of Dofus Heroes and co-writer on Wakfu"
 companies: "[[Ankama]]"
-works: "[[Dofus Heroes]], [[Remington (comic)]], [[Wakfu (TV series)]], [[Wakfu TCG]]"
+works:
+  - "[[Dofus Heroes]]"
+  - "[[Remington (comic)]]"
+  - "[[Wakfu (TV series)]]"
+  - "[[Wakfu TCG]]"
 active: "2009 to 2013"
 summary: "French comics author who co-wrote Wakfu episodes and the Kerubim comics"
 ---

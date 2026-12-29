@@ -12,7 +12,9 @@ sort_year: 988.2
 when: "Year 988"
 precision: "exact"
 era: "Era of Wakfu"
-who: "[[Count Harebourg]], [[Amalia Sheran Sharm]]"
+who:
+  - "[[Count Harebourg]]"
+  - "[[Amalia Sheran Sharm]]"
 where: "[[Frigost Island|Chillberg Island]]"
 why: "The Count offered help against the flood for the Dofus"
 status: "reported"

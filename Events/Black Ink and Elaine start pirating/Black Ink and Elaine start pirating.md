@@ -12,7 +12,10 @@ sort_year: 982.0
 when: "982"
 precision: exact
 era: "Era of Wakfu"
-who: "[[Black Ink]], [[Elaine]], [[Poupo Mogrovejo|Poupo Mongrovejo]]"
+who:
+  - "[[Black Ink]]"
+  - "[[Elaine]]"
+  - "[[Poupo Mogrovejo|Poupo Mongrovejo]]"
 where: "[[Warm Seas]]"
 why: "Unknown"
 status: reported

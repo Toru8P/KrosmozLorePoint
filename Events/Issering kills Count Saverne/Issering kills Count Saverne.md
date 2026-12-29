@@ -12,7 +12,9 @@ sort_year: 337
 when: "Year 337"
 precision: exact
 era: "Age of the Dofus"
-who: "[[Issering the Handyman]], [[Count Saverne]]"
+who:
+  - "[[Issering the Handyman]]"
+  - "[[Count Saverne]]"
 where: "Unknown"
 why: "Unknown"
 status: official

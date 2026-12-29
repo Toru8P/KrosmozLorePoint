@@ -12,7 +12,9 @@ sort_year: 990.5
 when: "About 990"
 precision: "approx"
 era: "Era of Wakfu"
-who: "[[Echo]], [[Oropo]]"
+who:
+  - "[[Echo]]"
+  - "[[Oropo]]"
 where: "Oropo's dimension"
 why: "Echo sent the others away and Oropo turned back to her"
 status: "reported"

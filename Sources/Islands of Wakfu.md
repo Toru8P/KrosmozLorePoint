@@ -13,7 +13,12 @@ release_end:
 in_world_from: -10000
 in_world_to: 
 in_world: "-10000 (Ankama timeline board); 10,000 years before the arrival of the Twelve Gods (French Wikipedia)"
-makers: "[[Ankama]] Play; [[David Calvo]], Sylvain Trabut, [[Guillaume Pervieux]], [[Microsoft Studios]]"
+makers:
+  - "[[Ankama]] Play"
+  - "[[David Calvo]]"
+  - "Sylvain Trabut"
+  - "[[Guillaume Pervieux]]"
+  - "[[Microsoft Studios]]"
 languages: ["fr", "en"]
 official_url: ""
 status: reported

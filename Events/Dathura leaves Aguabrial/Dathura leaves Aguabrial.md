@@ -12,7 +12,9 @@ sort_year: 3
 when: "Year 3"
 precision: exact
 era: "Age of the Dofus"
-who: "[[Dathura]], [[Aguabrial]]"
+who:
+  - "[[Dathura]]"
+  - "[[Aguabrial]]"
 where: "Unknown"
 why: "She wants to become human"
 status: official

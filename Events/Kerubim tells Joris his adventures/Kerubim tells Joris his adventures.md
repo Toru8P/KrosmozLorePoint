@@ -12,7 +12,9 @@ sort_year: 397
 when: "Year 397"
 precision: exact
 era: "Age of the Dofus"
-who: "[[Kerubim Crepin]], [[Joris Jurgen]]"
+who:
+  - "[[Kerubim Crepin]]"
+  - "[[Joris Jurgen]]"
 where: "[[Kerub's Shop|Kerub Shop]]"
 why: "He is retired and has the time"
 status: official

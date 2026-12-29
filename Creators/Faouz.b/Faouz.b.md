@@ -6,7 +6,9 @@ name_en: "Faouz.b"
 kind: "writer"
 role: "Writer of Wakfu Heroes: Justice, co-author of Dofus Monster 10"
 companies: "[[Ankama]]"
-works: "[[Wakfu Heroes]], [[Dofus Monster]]"
+works:
+  - "[[Wakfu Heroes]]"
+  - "[[Dofus Monster]]"
 active: "2013 or earlier"
 summary: "Wrote the Justice Knight album"
 ---

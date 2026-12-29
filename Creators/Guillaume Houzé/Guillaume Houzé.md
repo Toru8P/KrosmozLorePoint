@@ -6,7 +6,10 @@ name_en: "Guillaume Houzé"
 kind: "composer"
 role: "Composer for the Wakfu series and the Julith film"
 companies: "[[Ankama]]"
-works: "[[Wakfu (TV series)]], [[Dofus Book 1 - Julith]], [[Wakfu The Quest for the Six Eliatrope Dofus]]"
+works:
+  - "[[Wakfu (TV series)]]"
+  - "[[Dofus Book 1 - Julith]]"
+  - "[[Wakfu The Quest for the Six Eliatrope Dofus]]"
 active: "2008 to 2024"
 summary: "Composer of the Wakfu series music and the Julith soundtrack"
 ---

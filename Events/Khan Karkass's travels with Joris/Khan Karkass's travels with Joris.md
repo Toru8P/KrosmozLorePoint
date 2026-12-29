@@ -12,7 +12,9 @@ sort_year: 401.0
 when: "When Joris was 8, or after the film"
 precision: placed
 era: Age of the Dofus
-who: "[[Khan Karkass]], [[Joris Jurgen]]"
+who:
+  - "[[Khan Karkass]]"
+  - "[[Joris Jurgen]]"
 where: "the World of Twelve"
 why: "Knee injury ended his Gobbowl career"
 status: official

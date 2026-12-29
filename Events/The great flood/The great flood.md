@@ -12,8 +12,12 @@ sort_year: 789.5
 when: "789 (wikis); a game book says the Chaos reigned in 790"
 precision: approx
 era: "Era of Wakfu"
-who: "[[Ogrest]], [[Dathura]]"
-where: "[[World of Twelve]], from [[Mount Zinit]]"
+who:
+  - "[[Ogrest]]"
+  - "[[Dathura]]"
+where:
+  - "[[World of Twelve]]"
+  - "from [[Mount Zinit]]"
 why: "Grief after losing Dathura"
 status: official
 source: "WAKFU 1.63 game text, key fresco.description.0.6, content.67.836"

@@ -12,7 +12,9 @@ sort_year: 10
 when: "year 10"
 precision: exact
 era: Age of the Dofus
-who: "[[Djaul]], [[Aguabrial]]"
+who:
+  - "[[Djaul]]"
+  - "[[Aguabrial]]"
 where: "Lair of Aguabrial"
 why: "Djaul wanted a Dofus for Rushu"
 status: official

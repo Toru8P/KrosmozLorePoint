@@ -12,7 +12,9 @@ sort_year: 11
 when: "9 Flovor, year 11"
 precision: exact
 era: "Age of the Dofus"
-who: "[[Silvosse]], [[Djaul]]"
+who:
+  - "[[Silvosse]]"
+  - "[[Djaul]]"
 where: "[[World of Twelve]]"
 why: "Djaul had stretched Descendre over the following month"
 status: official

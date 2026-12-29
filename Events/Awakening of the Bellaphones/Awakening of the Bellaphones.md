@@ -12,7 +12,9 @@ sort_year: 652.5
 when: "No date given"
 precision: placed
 era: "Age of the Dofus"
-who: "[[Tiama]], [[Bellaphones]]"
+who:
+  - "[[Tiama]]"
+  - "[[Bellaphones]]"
 where: "[[The Source]]"
 why: "Shells of the six Dofus transform water creatures or a dragon wills it"
 status: official

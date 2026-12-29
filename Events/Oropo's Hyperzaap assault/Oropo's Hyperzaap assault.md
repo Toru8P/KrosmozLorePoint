@@ -12,7 +12,10 @@ sort_year: 990.4
 when: "About 990"
 precision: "approx"
 era: "Era of Wakfu"
-who: "[[Oropo]], [[Brotherhood of the Tofu]], [[Goultard]]"
+who:
+  - "[[Oropo]]"
+  - "[[Brotherhood of the Tofu]]"
+  - "[[Goultard]]"
 where: "Oropo's dimension"
 why: "To destroy the gods in Ingloriom"
 status: "reported"

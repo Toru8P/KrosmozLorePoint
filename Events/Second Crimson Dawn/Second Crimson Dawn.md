@@ -12,7 +12,9 @@ sort_year: 635.5
 when: "About year 635"
 precision: approx
 era: "Age of the Dofus"
-who: "[[Bonta]], [[Brakmar]]"
+who:
+  - "[[Bonta]]"
+  - "[[Brakmar]]"
 where: "Unknown"
 why: "Unknown"
 status: official

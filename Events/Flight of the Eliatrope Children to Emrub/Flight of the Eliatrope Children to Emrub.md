@@ -12,7 +12,9 @@ sort_year: -9999.7
 when: "-10000"
 precision: exact
 era: Primitive Age
-who: "[[Balthazar]], [[Glip]]"
+who:
+  - "[[Balthazar]]"
+  - "[[Glip]]"
 where: "[[Emrub]]"
 why: "To save them from the Mechasms"
 status: official

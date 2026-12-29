@@ -12,7 +12,9 @@ sort_year: 972
 when: "No date given; in-game books dated 972"
 precision: placed
 era: "Era of Wakfu"
-who: "[[Jenry Hones]], [[Oktapodas]]"
+who:
+  - "[[Jenry Hones]]"
+  - "[[Oktapodas]]"
 where: "[[Sufokia]]"
 why: "Arkaeology and a powerful relic"
 status: official

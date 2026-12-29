@@ -12,7 +12,10 @@ sort_year: 649.5
 when: "No date given"
 precision: placed
 era: "Age of the Dofus"
-who: "[[Pandora]], [[Last Hope]], [[Hero of the Twelve]]"
+who:
+  - "[[Pandora]]"
+  - "[[Last Hope]]"
+  - "[[Hero of the Twelve]]"
 where: "[[Sanctuary of Last Hope]]"
 why: "Joined Horsemen are invincible"
 status: reported

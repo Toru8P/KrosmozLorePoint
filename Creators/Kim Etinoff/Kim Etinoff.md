@@ -6,7 +6,9 @@ name_en: "Kim Etinoff"
 kind: "illustrator, animator"
 role: "Character designer of the Wakfu series and Goultard"
 companies: "[[Ankama]]"
-works: "[[Goultard the Barbarian]], [[Wakfu (TV series)]]"
+works:
+  - "[[Goultard the Barbarian]]"
+  - "[[Wakfu (TV series)]]"
 active: "Unknown"
 summary: "Character designer (Tcho) of early Wakfu with Xa."
 ---

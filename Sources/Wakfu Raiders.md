@@ -13,7 +13,9 @@ release_end: 2016-06-28
 in_world_from: 
 in_world_to: 
 in_world: "Alternate world Etatim"
-makers: "[[Gumi Asia]], with [[Ankama]]"
+makers:
+  - "[[Gumi Asia]]"
+  - "with [[Ankama]]"
 languages: ["fr"]
 official_url: ""
 status: reported

@@ -12,7 +12,9 @@ sort_year: 982.55
 when: "982"
 precision: exact
 era: "Era of Wakfu"
-who: "[[Grougaloragran]], [[Chibi]]"
+who:
+  - "[[Grougaloragran]]"
+  - "[[Chibi]]"
 where: "Unknown"
 why: "Unknown"
 status: official

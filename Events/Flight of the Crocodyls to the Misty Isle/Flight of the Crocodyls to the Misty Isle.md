@@ -14,7 +14,9 @@ sort_year: 795
 when: "After the chaos that killed Crocoburio; no year given"
 precision: placed
 era: "Era of Wakfu"
-who: "[[Crocatzin]], [[Crocodyls]]"
+who:
+  - "[[Crocatzin]]"
+  - "[[Crocodyls]]"
 where: "[[Misty Isle]]"
 why: "Their world was ruined and their emperor dead"
 status: official

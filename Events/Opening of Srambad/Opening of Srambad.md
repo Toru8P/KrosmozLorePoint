@@ -12,7 +12,9 @@ sort_year: 644.5
 when: "Months after 644"
 precision: placed
 era: "Age of the Dofus"
-who: "[[Dimensional Travellers]], [[Gein]]"
+who:
+  - "[[Dimensional Travellers]]"
+  - "[[Gein]]"
 where: "[[Srambad]]"
 why: "Thefts were blamed on the voyagers and Gein may have tried to kill the Explorancient"
 status: reported

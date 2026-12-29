@@ -12,7 +12,9 @@ sort_year: 26
 when: "Year 26"
 precision: exact
 era: "Age of the Dofus"
-who: "[[Ulgrude]], [[Menalt]]"
+who:
+  - "[[Ulgrude]]"
+  - "[[Menalt]]"
 where: "[[Bonta]]"
 why: "Menalt had fallen in the war"
 status: official

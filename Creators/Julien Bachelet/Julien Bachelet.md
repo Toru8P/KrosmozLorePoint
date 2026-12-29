@@ -6,7 +6,10 @@ name_en: "Julien Bachelet"
 kind: "director"
 role: "Co-director of Bestiale; assistant director of Julith"
 companies: "[[Ankama]]"
-works: "[[Wakfu (TV series)]], [[Dofus Book 1 - Julith]], [[Bestiale]]"
+works:
+  - "[[Wakfu (TV series)]]"
+  - "[[Dofus Book 1 - Julith]]"
+  - "[[Bestiale]]"
 active: "2008 to 2025"
 summary: "Co-director of Bestiale and assistant director of Julith."
 ---

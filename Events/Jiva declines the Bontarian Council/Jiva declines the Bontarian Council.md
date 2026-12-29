@@ -12,7 +12,9 @@ sort_year: 552
 when: "Septangel 551 to Frauguctor 552"
 precision: exact
 era: "Age of the Dofus"
-who: "[[Jiva]], [[King of Bonta]]"
+who:
+  - "[[Jiva]]"
+  - "[[King of Bonta]]"
 where: "[[Bonta]]"
 why: "She said she was on duty for Xelor"
 status: official

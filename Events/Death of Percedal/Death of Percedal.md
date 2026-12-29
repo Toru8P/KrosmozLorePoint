@@ -12,7 +12,10 @@ sort_year: 981.08
 when: "981"
 precision: approx
 era: "Era of Wakfu"
-who: "[[Percedal]], [[Evangelyne]], [[XII Razortime]]"
+who:
+  - "[[Percedal]]"
+  - "[[Evangelyne]]"
+  - "[[XII Razortime]]"
 where: "[[Sadida Kingdom]]"
 why: "He shielded [[Evangelyne]]"
 status: official

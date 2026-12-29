@@ -13,7 +13,11 @@ release_end:
 in_world_from: 
 in_world_to: 
 in_world: "Age of the Dofus (no single year read for this work)"
-makers: "[[Ankama]]; Papinaut, Lakha, [[Lorko]]"
+makers:
+  - "[[Ankama]]"
+  - "Papinaut"
+  - "Lakha"
+  - "[[Lorko]]"
 languages: ["fr"]
 official_url: ""
 status: reported

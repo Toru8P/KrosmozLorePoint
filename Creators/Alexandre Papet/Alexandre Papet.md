@@ -6,7 +6,10 @@ name_en: "Alexandre Papet"
 kind: "illustrator, art director"
 role: "Artist of Krosmaster and of the Wakfu adventure board game"
 companies: "[[Ankama]]"
-works: "[[Krosmaster Arena]], [[Krosmaster Blast]], [[Wakfu The Adventure Game]]"
+works:
+  - "[[Krosmaster Arena]]"
+  - "[[Krosmaster Blast]]"
+  - "[[Wakfu The Adventure Game]]"
 active: "2011 to Unknown"
 summary: "Illustrator of Krosmaster Arena and art director on Krosmaster Blast"
 ---

@@ -12,7 +12,9 @@ sort_year: -9999.6
 when: "-10000"
 precision: exact
 era: Primitive Age
-who: "[[Nora]], [[Great Goddess]]"
+who:
+  - "[[Nora]]"
+  - "[[Great Goddess]]"
 where: "[[World of Twelve]]"
 why: "The people were about to die"
 status: official

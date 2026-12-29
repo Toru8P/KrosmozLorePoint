@@ -12,8 +12,12 @@ sort_year: 969
 when: "969"
 precision: exact
 era: Era of Wakfu
-who: "[[Grougaloragran]], [[Alibert]]"
-where: "[[Emelka]] and [[Oma Island]]"
+who:
+  - "[[Grougaloragran]]"
+  - "[[Alibert]]"
+where:
+  - "[[Emelka]]"
+  - "[[Oma Island]]"
 why: "The Emerald Eliatrope Dofus hatches"
 status: official
 source: "[krosmoz.com (Ankama, archived): La re-naissance de Yugo et Adamaï](http://web.archive.org/web/20161002182729/http://www.krosmoz.com/fr/5-wakfu/11-cataclysme-renouveau/91-re-naissance-yugo-adamai)"

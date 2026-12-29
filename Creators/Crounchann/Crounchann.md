@@ -6,7 +6,10 @@ name_en: "Crounchann"
 kind: "comic artist, writer"
 role: "Co-artist of the first Dofus manga volumes and author of Dofus Monster 1"
 companies: "[[Ankama]]"
-works: "[[Dofus (manga)]], [[Dofus Monster]], [[Goultard Bazar]]"
+works:
+  - "[[Dofus (manga)]]"
+  - "[[Dofus Monster]]"
+  - "[[Goultard Bazar]]"
 active: "2005 to 2010 or later"
 summary: "Drew the first Dofus manga volumes and opened the Dofus Monster series"
 ---

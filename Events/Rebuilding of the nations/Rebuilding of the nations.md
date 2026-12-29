@@ -12,7 +12,11 @@ sort_year: 800
 when: "No date given"
 precision: placed
 era: "Era of Wakfu"
-who: "[[Amakna]], [[Bonta]], [[Brakmar]], [[Sufokia]]"
+who:
+  - "[[Amakna]]"
+  - "[[Bonta]]"
+  - "[[Brakmar]]"
+  - "[[Sufokia]]"
 where: "[[World of Twelve]]"
 why: "After the flood"
 status: official

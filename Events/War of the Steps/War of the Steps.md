@@ -12,7 +12,9 @@ sort_year: 506
 when: "No date given (six years, while the demons swept over Amakna)"
 precision: placed
 era: "Age of the Dofus"
-who: "[[Esra'Ruoy'Dnim]], [[Brakmar]]"
+who:
+  - "[[Esra'Ruoy'Dnim]]"
+  - "[[Brakmar]]"
 where: "[[Sidimote Moors]]"
 why: "The demons coveted the Dark City; Brakmar would not let them threaten it"
 status: official

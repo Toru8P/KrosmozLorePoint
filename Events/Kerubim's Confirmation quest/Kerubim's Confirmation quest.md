@@ -12,7 +12,9 @@ sort_year: 310.0
 when: "Kerubim's youth, no year"
 precision: placed
 era: Age of the Dofus
-who: "[[Kerubim Crepin]], [[Ecaflip (god)]]"
+who:
+  - "[[Kerubim Crepin]]"
+  - "[[Ecaflip (god)]]"
 where: "the temple of [[Ecaflip (god)]]"
 why: "Temple rite: a quest drawn by lot"
 status: reported

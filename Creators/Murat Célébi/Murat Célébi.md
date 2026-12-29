@@ -6,7 +6,9 @@ name_en: "Murat Célébi"
 kind: "game designer"
 role: "Designer of Krosmaster Arena and Quest"
 companies: "[[Ankama]]"
-works: "[[Krosmaster Arena]], [[Krosmaster Quest]]"
+works:
+  - "[[Krosmaster Arena]]"
+  - "[[Krosmaster Quest]]"
 active: "2012 to 2015"
 summary: "Board game designer of Krosmaster Arena and Quest"
 ---

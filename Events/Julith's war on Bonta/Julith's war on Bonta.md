@@ -12,7 +12,9 @@ sort_year: 389.0
 when: "Before the birth of Joris, year not given"
 precision: placed
 era: Age of the Dofus
-who: "[[Julith Jurgen]], [[Jahash Jurgen]]"
+who:
+  - "[[Julith Jurgen]]"
+  - "[[Jahash Jurgen]]"
 where: "[[Bonta]]"
 why: "Julith wanted the fall of Bonta; the two cities fought over the Dofus"
 status: reported

@@ -12,7 +12,9 @@ sort_year: 655
 when: "Unknown (update 3.2 of 2025)"
 precision: placed
 era: "Age of the Dofus"
-who: "[[Gargandyas]], [[Osamodas (god)]]"
+who:
+  - "[[Gargandyas]]"
+  - "[[Osamodas (god)]]"
 where: "[[Osavora]]"
 why: "Gargandyas is disturbed; why is not said"
 status: official

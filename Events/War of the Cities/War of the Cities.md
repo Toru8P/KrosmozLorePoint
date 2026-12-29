@@ -12,7 +12,9 @@ sort_year: 26
 when: "From 26 (Crimson Dawn); long afterwards"
 precision: "exact"
 era: "Age of the Dofus"
-who: "[[Bonta]], [[Brakmar]]"
+who:
+  - "[[Bonta]]"
+  - "[[Brakmar]]"
 where: "Cania, the moors and the islands"
 why: "Cities born to oppose each other"
 status: "official"

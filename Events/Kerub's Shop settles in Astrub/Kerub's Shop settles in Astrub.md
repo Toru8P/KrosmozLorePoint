@@ -12,7 +12,9 @@ sort_year: 642
 when: "Year 642"
 precision: exact
 era: "Age of the Dofus"
-who: "[[Kerubim Crepin]], [[Joris Jurgen]]"
+who:
+  - "[[Kerubim Crepin]]"
+  - "[[Joris Jurgen]]"
 where: "[[Astrub]]"
 why: "The house had fled Joris's enemies"
 status: official

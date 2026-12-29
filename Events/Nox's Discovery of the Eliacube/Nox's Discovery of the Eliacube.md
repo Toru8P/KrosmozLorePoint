@@ -12,7 +12,10 @@ sort_year: 789.1
 when: "About 789"
 precision: approx
 era: "Era of Wakfu"
-who: "[[Nox]], [[Galanthe]], [[Igole]]"
+who:
+  - "[[Nox]]"
+  - "[[Galanthe]]"
+  - "[[Igole]]"
 where: "A cave by the sea"
 why: "The clockmaker wanted recognition"
 status: reported

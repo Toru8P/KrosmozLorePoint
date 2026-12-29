@@ -13,7 +13,10 @@ release_end:
 in_world_from: 
 in_world_to: 
 in_world: "After the great cataclysm (no year given)"
-makers: "[[Ankama]] Animations, [[Sonia Demichelis]], [[Rudyard Heaton]]"
+makers:
+  - "[[Ankama]] Animations"
+  - "[[Sonia Demichelis]]"
+  - "[[Rudyard Heaton]]"
 languages: []
 official_url: "https://www.ankama.com/en/animations/project-waven"
 status: official

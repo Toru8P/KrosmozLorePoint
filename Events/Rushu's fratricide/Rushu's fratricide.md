@@ -12,7 +12,9 @@ sort_year: -7995
 when: "About year -8000"
 precision: approx
 era: "Primitive Age"
-who: "[[Rushu]], the other [[Demons]]"
+who:
+  - "[[Rushu]]"
+  - "the other [[Demons]]"
 where: "[[Shustuft Crust]]"
 why: "Rushu tired of sharing the spotlight"
 status: "official"

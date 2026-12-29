@@ -12,7 +12,11 @@ sort_year: 400.3
 when: "400, start of the 5th century"
 precision: exact
 era: Age of the Dofus
-who: "[[Julith Jurgen]], [[Joris Jurgen]], [[Atcham Crepin]], [[Khan Karkass]]"
+who:
+  - "[[Julith Jurgen]]"
+  - "[[Joris Jurgen]]"
+  - "[[Atcham Crepin]]"
+  - "[[Khan Karkass]]"
 where: "[[Bonta]] Gobbowl stadium"
 why: "Julith needed lives to revive Jahash"
 status: official

@@ -12,7 +12,10 @@ sort_year: 553
 when: "553 (wiki)"
 precision: exact
 era: "Age of the Dofus"
-who: "[[Ilyzaelle]], [[Leorictus]], [[Erzal]]"
+who:
+  - "[[Ilyzaelle]]"
+  - "[[Leorictus]]"
+  - "[[Erzal]]"
 where: "[[Brakmar]]"
 why: "Erzal had to pay for his crimes"
 status: reported

@@ -6,7 +6,10 @@ name_en: "Fafah Togora"
 kind: "director, animator"
 role: "Director of early Ankama animation: Goultard, Wakfu season 1, Dofus Mini"
 companies: "[[Ankama]]"
-works: "[[Goultard the Barbarian]], [[Wakfu (TV series)]], [[Dofus Mini]]"
+works:
+  - "[[Goultard the Barbarian]]"
+  - "[[Wakfu (TV series)]]"
+  - "[[Dofus Mini]]"
 active: "2007 to at least 2010"
 summary: "Co-director of Ankama's first animated short and of episodes of Wakfu season 1."
 ---

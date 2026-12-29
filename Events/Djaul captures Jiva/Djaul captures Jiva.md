@@ -12,7 +12,10 @@ sort_year: 132
 when: "Year 132"
 precision: exact
 era: "Age of the Dofus"
-who: "[[Djaul]], [[Jiva]], [[Ulgrude]]"
+who:
+  - "[[Djaul]]"
+  - "[[Jiva]]"
+  - "[[Ulgrude]]"
 where: "Unknown"
 why: "To prolong Descendre during the war of the cities"
 status: official

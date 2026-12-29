@@ -12,7 +12,12 @@ sort_year: 789.6
 when: "789"
 precision: exact
 era: "Era of Wakfu"
-who: "[[Galanthe]], [[Quartz]], [[Aiguille]], [[Pulsar]], [[Nox]]"
+who:
+  - "[[Galanthe]]"
+  - "[[Quartz]]"
+  - "[[Aiguille]]"
+  - "[[Pulsar]]"
+  - "[[Nox]]"
 where: "Isle of Mayara"
 why: "[[Ogrest's Chaos]] flooded the land"
 status: official

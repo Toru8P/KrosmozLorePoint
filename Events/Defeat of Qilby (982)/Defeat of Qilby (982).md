@@ -12,7 +12,11 @@ sort_year: 982.06
 when: "982"
 precision: approx
 era: "Era of Wakfu"
-who: "[[Yugo]], [[Qilby]], [[Phaeris]], [[Adamai]]"
+who:
+  - "[[Yugo]]"
+  - "[[Qilby]]"
+  - "[[Phaeris]]"
+  - "[[Adamai]]"
 where: "[[Crimson Claw Archipelago]]"
 why: "Qilby tried to use everything for his own ends"
 status: reported

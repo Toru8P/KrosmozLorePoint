@@ -12,7 +12,10 @@ sort_year: 390.98
 when: "Descendre 32, 390"
 precision: exact
 era: Age of the Dofus
-who: "[[Joris Jurgen]], [[Julith Jurgen]], [[Jahash Jurgen]]"
+who:
+  - "[[Joris Jurgen]]"
+  - "[[Julith Jurgen]]"
+  - "[[Jahash Jurgen]]"
 where: "[[Bonta]]"
 why: "Child of Julith and Jahash"
 status: official

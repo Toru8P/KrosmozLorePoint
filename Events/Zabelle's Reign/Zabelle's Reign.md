@@ -12,8 +12,12 @@ sort_year: 415
 when: "No year given (early fifth century)"
 precision: placed
 era: "Age of the Dofus"
-who: "[[Zabelle]], [[Kannell]]"
-where: "[[Amakna]], [[Bonta]]"
+who:
+  - "[[Zabelle]]"
+  - "[[Kannell]]"
+where:
+  - "[[Amakna]]"
+  - "[[Bonta]]"
 why: "To reclaim their birthright"
 status: official
 source: "[DOFUS book: Zabelle's Tale 3](https://api.dofusdb.fr/documents/776) (DOFUS book, via DofusDB)"

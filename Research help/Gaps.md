@@ -126,7 +126,7 @@ What is still open, one row per name, the biggest gaps first. The numbers under 
 | [[Zaaps]] | Phenomena | facts not complete, open questions | 1, 3, 4 | 2, 3, 4, 6 | 1, 2, 3, 4, 5, 6 | When they were built | 1 |
 | [[Tyzerion]] | Characters | facts not complete, open questions | - | 1, 2, 3, 4, 5, 7 | 2, 3, 4, 5, 6 | The cause of death.<br>Whether the dated page gives the day of death or only remembers it. | 13 |
 | [[Watchers]] | Groups | facts not complete, open questions | - | 2, 3, 4, 6, 10 | 1, 2, 3, 4, 5, 7, 10 | When they were founded. | 26 |
-| [[Yugo]] | Characters | facts not complete, open questions | 5, 6, 12 | 5, 6, 7, 13, 16 | 2, 3, 7, 12 | How many times Yugo had been reborn before 969 | 312 |
+| [[Yugo]] | Characters | facts not complete, open questions | 5, 6, 12 | 5, 6, 7, 13, 16 | 2, 3, 7, 12 | How many times Yugo had been reborn before 969 | 313 |
 | [[Cras]] | Peoples | facts not complete, open questions | - | 1, 2, 4, 5, 6 | 1, 2, 3, 4, 5 | Which official work dates the class (the wiki year -600 is unsourced).<br>Who leads them today (the wiki names a Cra Matriarch). | 16 |
 | [[Frigost Island]] | Places | facts not complete | - | 1, 2, 3, 10, 12, 13, 14 | 1, 2, 4, 7, 11 | - | 95 |
 | [[Grasmera]] | Characters | facts not complete, open questions | - | 1, 2, 3, 5, 6, 7 | 1, 2, 5, 6, 7 | Its true parentage. | 35 |
@@ -587,7 +587,7 @@ What is still open, one row per name, the biggest gaps first. The numbers under 
 | [[Arrival in the ruined Ingloriom]] | Events | no year in any source, facts not complete, open questions | 1 | 1 | - | Who wrecked Ingloriom: see [[Gods' fate]]. | 2 |
 | [[Arrival of the Ouginaks]] | Events | no year in any source, facts not complete, open questions | - | - | 1, 2 | No open question beyond the Unknown cells above. | 2 |
 | [[Ascent of Mount Zinit]] | Events | no year in any source, facts not complete, open questions | - | 2, 4 | - | Nothing more was found in the sources opened. | 4 |
-| [[Az]] | Characters | facts not complete, open questions | - | 3, 4, 5 | - | Who his own parents are. | 26 |
+| [[Az]] | Characters | facts not complete, open questions | - | 3, 4, 5 | - | Who his own parents are. | 27 |
 | [[Azael (game designer)]] | Creators | facts not complete, open questions | - | 1, 2 | 1 | Any lore writing. | 5 |
 | [[Battle of Astrub]] | Events | no year in any source, facts not complete | - | - | 1, 2, 3 | - | 4 |
 | [[Birth of Zabelle]] | Events | facts not complete, open questions | - | 1, 2 | 3 | No open question beyond the Unknown cells above. | 1 |
@@ -881,7 +881,7 @@ What is still open, one row per name, the biggest gaps first. The numbers under 
 | [[Solar]] | Characters | facts not complete, open questions | - | 1, 3 | - | Solar's life before year 0. | 48 |
 | [[Srambad]] | Places | facts not complete, open questions | - | 1, 4 | - | Nothing more was found in the sources opened. | 28 |
 | [[Start of the Era of Wakfu]] | Events | facts not complete, open questions | - | 1, 3 | - | What happens in detail, where no cell above says it. | 0 |
-| [[Studio Massket]] | Companies | facts not complete, open questions | - | 2, 3 | - | Which design choices are the studio's own. | 5 |
+| [[Studio Massket]] | Companies | facts not complete, open questions | - | 2, 3 | - | Which design choices are the studio's own. | 6 |
 | [[Tenebre becomes the Black Knight]] | Events | facts not complete, open questions | - | 1, 2 | - | No open question beyond the Unknown cells above. | 2 |
 | [[Theft of Orgonax's Heart]] | Events | facts not complete | - | 2, 3, 4 | - | - | 3 |
 | [[Thud Ymero]] | Characters | facts not complete, open questions | - | 1 | 1 | What happened to the clan after. | 3 |

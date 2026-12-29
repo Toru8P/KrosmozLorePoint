@@ -13,7 +13,9 @@ when: "No date given in the lore"
 precision: placed
 era: "Age of the Dofus"
 who: "[[Ouginaks]]"
-where: "[[Ohwymi]], [[Sidimote Moors]]"
+where:
+  - "[[Ohwymi]]"
+  - "[[Sidimote Moors]]"
 why: "Unknown in the lore"
 status: reported
 source: "[JeuxOnline: DOFUS over time](https://dofus.jeuxonline.info/article/8593/dofus-fil-temps)"

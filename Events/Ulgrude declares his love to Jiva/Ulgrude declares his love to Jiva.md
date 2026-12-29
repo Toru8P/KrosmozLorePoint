@@ -12,7 +12,9 @@ sort_year: 47
 when: "Year 47"
 precision: exact
 era: "Age of the Dofus"
-who: "[[Ulgrude]], [[Jiva]]"
+who:
+  - "[[Ulgrude]]"
+  - "[[Jiva]]"
 where: "Unknown"
 why: "He loves her"
 status: official

@@ -14,8 +14,14 @@ sort_year: 977.4
 when: "977"
 precision: exact
 era: "Era of Wakfu"
-who: "[[Last Voyager]], [[Pandora]], [[Otomai]], [[Aguabrial]]"
-where: "[[Shhhudoku Island]], [[Mount Zinit]]"
+who:
+  - "[[Last Voyager]]"
+  - "[[Pandora]]"
+  - "[[Otomai]]"
+  - "[[Aguabrial]]"
+where:
+  - "[[Shhhudoku Island]]"
+  - "[[Mount Zinit]]"
 why: "The Voyager wanted to erase the gods from history"
 status: official
 source: "WAKFU 1.80 game text, key content.75.5031 ([WAKFU](https://www.wakfu.com/))"

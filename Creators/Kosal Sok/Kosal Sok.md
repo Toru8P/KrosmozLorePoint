@@ -6,7 +6,11 @@ name_en: "Kosal Sok"
 kind: "animator, director"
 role: "Effects lead at Ankama Animations; co-director of the 2014 specials and Bestiale"
 companies: "[[Ankama]]"
-works: "[[Wakfu (TV series)]], [[Wakfu The Quest for the Six Eliatrope Dofus]], [[Dofus Book 1 - Julith]], [[Bestiale]]"
+works:
+  - "[[Wakfu (TV series)]]"
+  - "[[Wakfu The Quest for the Six Eliatrope Dofus]]"
+  - "[[Dofus Book 1 - Julith]]"
+  - "[[Bestiale]]"
 active: "At Ankama since 2007"
 summary: "Effects artist who became co-director of the 2014 specials and of Bestiale."
 ---

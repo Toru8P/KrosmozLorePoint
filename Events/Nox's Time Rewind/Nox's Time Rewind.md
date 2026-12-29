@@ -13,7 +13,9 @@ when: "981"
 precision: approx
 era: "Era of Wakfu"
 who: "[[Nox]]"
-where: "[[Mount Zinit]] and the [[Sadida Kingdom]]"
+where:
+  - "[[Mount Zinit]]"
+  - "[[Sadida Kingdom]]"
 why: "To save his family by going back 200 years"
 status: reported
 source: "[Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes)"

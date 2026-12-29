@@ -6,7 +6,10 @@ name_en: "Jean-Jacques Denis"
 kind: "director, writer"
 role: "Director of the Treasures of Kerubim; co-director of Julith and Princess Dragon"
 companies: "[[Ankama]]"
-works: "[[Dofus - The Treasures of Kerubim]], [[Dofus Book 1 - Julith]], [[Princess Dragon]]"
+works:
+  - "[[Dofus - The Treasures of Kerubim]]"
+  - "[[Dofus Book 1 - Julith]]"
+  - "[[Princess Dragon]]"
 active: "2013 to 2021 or later"
 summary: "Director of the Kerubim series and co-director of Ankama's two films with Tot."
 ---

@@ -12,7 +12,9 @@ sort_year: -9999.9
 when: "-10000"
 precision: exact
 era: Primitive Age
-who: "[[Orgonax]], [[Eliatropes]]"
+who:
+  - "[[Orgonax]]"
+  - "[[Eliatropes]]"
 where: "[[World of Twelve]]"
 why: "Orgonax hunted the Eliacube"
 status: official

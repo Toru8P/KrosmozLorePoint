@@ -13,7 +13,12 @@ release_end:
 in_world_from: 
 in_world_to: 
 in_world: "Goultard's childhood and youth, before the manga"
-makers: "[[Ankama]] Animations; Loic Roger, [[Fafah Togora]], [[Kim Etinoff]], [[Kuri (director)]]"
+makers:
+  - "[[Ankama]] Animations"
+  - "Loic Roger"
+  - "[[Fafah Togora]]"
+  - "[[Kim Etinoff]]"
+  - "[[Kuri (director)]]"
 languages: []
 official_url: ""
 status: reported

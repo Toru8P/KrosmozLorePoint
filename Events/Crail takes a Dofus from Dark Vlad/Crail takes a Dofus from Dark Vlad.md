@@ -12,7 +12,9 @@ sort_year: 310
 when: "About year 310"
 precision: approx
 era: "Age of the Dofus"
-who: "[[Crail]], [[Dark Vlad]]"
+who:
+  - "[[Crail]]"
+  - "[[Dark Vlad]]"
 where: "Unknown"
 why: "Unknown"
 status: official

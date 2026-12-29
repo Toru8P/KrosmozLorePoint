@@ -12,7 +12,9 @@ sort_year: 711
 when: "28 Novamaire 711 (date of the note that reports it)"
 precision: approx
 era: "Age of the Dofus"
-who: "[[Agony the Necromancer]], [[Raval]]"
+who:
+  - "[[Agony the Necromancer]]"
+  - "[[Raval]]"
 where: "[[World of Twelve]]"
 why: "To build an army for the Brotherhood"
 status: official

@@ -88,6 +88,10 @@ def check(notes, problems):
         for field in ["summary"] + NEEDED.get(kind, []):
             if props.get(field) in (None, "", []):
                 problems.append((rel, f"property {field} is empty"))
+        for field, value in props.items():
+            for item in value if isinstance(value, list) else [value]:
+                if isinstance(item, str) and re.match(r"\[\[.*\[\[.*\]\]$", item.strip(), re.S):
+                    problems.append((rel, f"property {field} has several links in one text, make it a list"))
         if kind == "event" and not isinstance(props.get("sort_year"), (int, float)):
             problems.append((rel, "sort_year must be a number"))
         if kind == "event" and props.get("precision") not in ("exact", "approx", "placed"):

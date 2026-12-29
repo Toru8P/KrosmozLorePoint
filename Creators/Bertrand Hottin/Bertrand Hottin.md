@@ -6,7 +6,9 @@ name_en: "Bertrand Hottin"
 kind: "comic artist, writer, illustrator"
 role: "Painter and author of the Pandala albums"
 companies: "[[Ankama]]"
-works: "[[Pandala (comic)]], [[The Chronicles of Ecaron]]"
+works:
+  - "[[Pandala (comic)]]"
+  - "[[The Chronicles of Ecaron]]"
 active: "2007 to 2009 or later"
 summary: "Painted the Pandala albums and made The Chronicles of Ecaron"
 ---

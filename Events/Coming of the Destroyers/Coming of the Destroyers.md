@@ -12,7 +12,9 @@ sort_year: 651
 when: "651"
 precision: exact
 era: "Age of the Dofus"
-who: "[[Destroyers]], [[Mother of the Destroyers]]"
+who:
+  - "[[Destroyers]]"
+  - "[[Mother of the Destroyers]]"
 where: "[[Amakna]], Huppermage Island"
 why: "To bring a demonic horde"
 status: official

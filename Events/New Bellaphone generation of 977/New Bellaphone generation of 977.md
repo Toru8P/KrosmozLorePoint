@@ -12,7 +12,9 @@ sort_year: 977
 when: "977"
 precision: exact
 era: "Era of Wakfu"
-who: "[[Bellaphones]], [[Primordial Dragons]]"
+who:
+  - "[[Bellaphones]]"
+  - "[[Primordial Dragons]]"
 where: "[[The Source]]"
 why: "An adventurer wounded Ogrest and the dragons regained a spark of sense"
 status: official

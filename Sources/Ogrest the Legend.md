@@ -13,7 +13,9 @@ release_end:
 in_world_from: 980
 in_world_to: 
 in_world: "Told in 980 by Alibert (Ankama timeline board)"
-makers: "[[Ankama]] Japan; written by [[Olivier Vannelle]]"
+makers:
+  - "[[Ankama]] Japan"
+  - "written by [[Olivier Vannelle]]"
 languages: ["fr", "en"]
 official_url: ""
 status: reported

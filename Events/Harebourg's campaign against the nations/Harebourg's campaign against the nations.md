@@ -15,7 +15,13 @@ when: "About 976"
 precision: approx
 era: "Era of Wakfu"
 who: "[[Count Harebourg]]"
-where: "[[Pandalucia]], [[Amakna]], [[Bonta]], [[Brakmar]], [[Sadida Kingdom]], [[Xelorium]]"
+where:
+  - "[[Pandalucia]]"
+  - "[[Amakna]]"
+  - "[[Bonta]]"
+  - "[[Brakmar]]"
+  - "[[Sadida Kingdom]]"
+  - "[[Xelorium]]"
 why: "To save the people of Frigost"
 status: official
 source: "WAKFU 1.80 game text, key quest.pandalousie.04.14, content.63.4703 ([WAKFU](https://www.wakfu.com/))"

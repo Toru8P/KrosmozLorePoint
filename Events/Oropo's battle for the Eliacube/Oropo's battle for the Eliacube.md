@@ -12,7 +12,10 @@ sort_year: 989
 when: "Between the specials and season 3"
 precision: "placed"
 era: "Era of Wakfu"
-who: "[[Oropo]], [[Grougaloragran]], [[Chibi]]"
+who:
+  - "[[Oropo]]"
+  - "[[Grougaloragran]]"
+  - "[[Chibi]]"
 where: "[[Oma Island]]"
 why: "Oropo wants the Eliacube"
 status: "reported"

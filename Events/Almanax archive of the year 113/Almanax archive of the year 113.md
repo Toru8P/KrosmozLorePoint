@@ -12,7 +12,10 @@ sort_year: 113
 when: "21 Martalo, year 113"
 precision: exact
 era: "Age of the Dofus"
-who: "[[Cebeyon]], [[Ulgrude]], [[Crocabulia]]"
+who:
+  - "[[Cebeyon]]"
+  - "[[Ulgrude]]"
+  - "[[Crocabulia]]"
 where: "Unknown"
 why: "The Almanax records each day"
 status: official

@@ -12,7 +12,12 @@ sort_year: 350
 when: "Year 350"
 precision: exact
 era: "Age of the Dofus"
-who: "[[Crail]], [[Vil Smisse]], [[Djaul]], [[Ignemikhal|Arty]], [[Goultard|Vald]]"
+who:
+  - "[[Crail]]"
+  - "[[Vil Smisse]]"
+  - "[[Djaul]]"
+  - "[[Ignemikhal|Arty]]"
+  - "[[Goultard|Vald]]"
 where: "Unknown"
 why: "Guardians keep the Dofus apart"
 status: official

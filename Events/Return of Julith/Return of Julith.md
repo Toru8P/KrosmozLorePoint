@@ -12,7 +12,11 @@ sort_year: 400.1
 when: "400"
 precision: exact
 era: Age of the Dofus
-who: "[[Julith Jurgen]], [[Jahash Jurgen]], [[Joris Jurgen]], [[Bakara Jurgen]]"
+who:
+  - "[[Julith Jurgen]]"
+  - "[[Jahash Jurgen]]"
+  - "[[Joris Jurgen]]"
+  - "[[Bakara Jurgen]]"
 where: "[[Bonta]]"
 why: "To revive Jahash"
 status: reported

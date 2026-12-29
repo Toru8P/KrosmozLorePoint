@@ -6,7 +6,10 @@ name_en: "Animation Digital Network"
 kind: "broadcaster, distributor"
 country: "France"
 role: "Streaming service that first showed Lance Dur and Bestiale"
-works: "[[Lance Dur (series)]], [[Bestiale]], [[Wakfu (TV series)]]"
+works:
+  - "[[Lance Dur (series)]]"
+  - "[[Bestiale]]"
+  - "[[Wakfu (TV series)]]"
 active: "Unknown"
 summary: "French streaming service that premiered Lance Dur and carries Bestiale."
 ---

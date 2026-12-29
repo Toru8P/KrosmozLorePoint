@@ -13,7 +13,12 @@ release_end:
 in_world_from: 430
 in_world_to: 430
 in_world: "About 30 years after Julith (400), so about 430; the year is computed"
-makers: "[[Ankama]] Animations, Studio Dream Catcher, Studio Massket; [[Tot]], [[Pierre-Jean Beaudoin]]"
+makers:
+  - "[[Ankama]] Animations"
+  - "Studio Dream Catcher"
+  - "[[Studio Massket]]"
+  - "[[Tot]]"
+  - "[[Pierre-Jean Beaudoin]]"
 languages: ["fr", "ja"]
 official_url: "https://www.ankama.com/fr/animations/welsh-shedar"
 status: official

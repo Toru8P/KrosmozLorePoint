@@ -13,7 +13,9 @@ when: "End of year 639 (Descendre)"
 precision: exact
 era: "Age of the Dofus"
 who: "Harry and Mary Kwismas"
-where: "[[Amakna]], [[Kwismas Island]]"
+where:
+  - "[[Amakna]]"
+  - "[[Kwismas Island]]"
 why: "The island's influence on the weather"
 status: official
 source: "[DOFUS book: Second Kwismas Carol](https://api.dofusdb.fr/documents/304) (DOFUS book, via DofusDB)"

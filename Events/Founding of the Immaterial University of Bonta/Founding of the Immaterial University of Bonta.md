@@ -12,7 +12,9 @@ sort_year: 840
 when: "About 130 years before the MMO present"
 precision: placed
 era: "Era of Wakfu"
-who: "[[Huppermages]], [[Bonta]]"
+who:
+  - "[[Huppermages]]"
+  - "[[Bonta]]"
 where: "[[Bonta]]"
 why: "Unknown"
 status: official

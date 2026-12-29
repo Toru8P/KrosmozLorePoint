@@ -12,8 +12,12 @@ sort_year: 649
 when: "649"
 precision: exact
 era: "Age of the Dofus"
-who: "[[Grozilla]], [[Grasmera]]"
-where: "[[Dreggon Peninsula]], [[Kwismas Island]]"
+who:
+  - "[[Grozilla]]"
+  - "[[Grasmera]]"
+where:
+  - "[[Dreggon Peninsula]]"
+  - "[[Kwismas Island]]"
 why: "Unknown"
 status: official
 source: "[DOFUS devblog: A Guide to the Wonders of Vulkania](https://www.dofus.com/en/mmorpg/news/devblog/tickets/160316-guide-wonders-vulkania)"

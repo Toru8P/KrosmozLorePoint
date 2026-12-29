@@ -6,7 +6,10 @@ name_en: "Christophe Lambert"
 kind: "writer"
 role: "Novelist of the Wakfu, Kerubim and Julith books"
 companies: "[[Ankama]]"
-works: "[[Wakfu (novels)]], [[Dofus The Treasures of Kerubim (novels)]], [[Dofus Book 1 Julith (novel)]]"
+works:
+  - "[[Wakfu (novels)]]"
+  - "[[Dofus The Treasures of Kerubim (novels)]]"
+  - "[[Dofus Book 1 Julith (novel)]]"
 active: "2013 to 2016"
 summary: "French novelist who put the Krosmoz series and film into youth novels"
 ---

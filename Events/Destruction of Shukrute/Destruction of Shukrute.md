@@ -12,7 +12,9 @@ sort_year: 989
 when: "No year given; after 988"
 precision: "placed"
 era: "Era of Wakfu"
-who: "[[Yugo]], [[Rushu]]"
+who:
+  - "[[Yugo]]"
+  - "[[Rushu]]"
 where: "[[Shustuft Crust]]"
 why: "Yugo sent Mount Zinit into the demon plane"
 status: "reported"

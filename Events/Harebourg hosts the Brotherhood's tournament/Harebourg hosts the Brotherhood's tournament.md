@@ -12,7 +12,9 @@ sort_year: 666
 when: "Year 666"
 precision: "exact"
 era: "Age of the Dofus"
-who: "[[Count Harebourg]], [[Echo]]"
+who:
+  - "[[Count Harebourg]]"
+  - "[[Echo]]"
 where: "[[Frigost Island|Chillberg Island]]"
 why: "To choose a new head of the Brotherhood"
 status: "reported"

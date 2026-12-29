@@ -12,7 +12,10 @@ sort_year: 652
 when: "No date given"
 precision: placed
 era: "Age of the Dofus"
-who: "[[Joris Jurgen]], [[Hero of the Twelve]], [[Tiama]]"
+who:
+  - "[[Joris Jurgen]]"
+  - "[[Hero of the Twelve]]"
+  - "[[Tiama]]"
 where: "[[The Source]]"
 why: "To explore it"
 status: reported

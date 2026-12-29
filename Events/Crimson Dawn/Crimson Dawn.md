@@ -12,7 +12,13 @@ sort_year: 26.69
 when: "12 Septange 26"
 precision: exact
 era: Age of the Dofus
-who: "[[Jiva]], [[Menalt]], [[Pouchecot]], [[Hyrkul]], [[Raval]], [[Djaul]]"
+who:
+  - "[[Jiva]]"
+  - "[[Menalt]]"
+  - "[[Pouchecot]]"
+  - "[[Hyrkul]]"
+  - "[[Raval]]"
+  - "[[Djaul]]"
 where: "[[Bonta]]"
 why: "Rushu's side attacked the young white city"
 status: official

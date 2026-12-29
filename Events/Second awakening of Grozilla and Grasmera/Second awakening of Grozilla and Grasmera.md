@@ -12,7 +12,9 @@ sort_year: 639
 when: "Year 639"
 precision: exact
 era: "Age of the Dofus"
-who: "[[Grozilla]], [[Grasmera]]"
+who:
+  - "[[Grozilla]]"
+  - "[[Grasmera]]"
 where: "[[Dreggon Peninsula]]"
 why: "Sauroshells had appeared in numbers and were destroyed"
 status: official

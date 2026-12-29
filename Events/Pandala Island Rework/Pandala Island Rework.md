@@ -12,7 +12,10 @@ sort_year: 650
 when: "650 (summer), after the Eliocalypse"
 precision: approx
 era: "Age of the Dofus"
-who: "[[Imagirorukam]], [[Imagiro]], [[Orukam]]"
+who:
+  - "[[Imagirorukam]]"
+  - "[[Imagiro]]"
+  - "[[Orukam]]"
 where: "[[Pandala]]"
 why: "The dragon went back in time to save Pandala and was split"
 status: official

@@ -12,7 +12,9 @@ sort_year: 990.9
 when: "End of season 4"
 precision: "placed"
 era: "Era of Wakfu"
-who: "[[Yugo]], [[Amalia Sheran Sharm]]"
+who:
+  - "[[Yugo]]"
+  - "[[Amalia Sheran Sharm]]"
 where: "[[Sadida Kingdom]]"
 why: "Unknown"
 status: "reported"

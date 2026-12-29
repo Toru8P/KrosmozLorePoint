@@ -12,7 +12,10 @@ sort_year: 350.0
 when: "350"
 precision: exact
 era: Age of the Dofus
-who: "[[Crail]], [[Djaul]], [[Many]]"
+who:
+  - "[[Crail]]"
+  - "[[Djaul]]"
+  - "[[Many]]"
 where: "[[Brakmar]]"
 why: "Djaul wanted the Crimson Dofus"
 status: reported

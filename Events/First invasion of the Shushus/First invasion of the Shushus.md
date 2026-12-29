@@ -12,7 +12,11 @@ sort_year: 24
 when: "Year 24"
 precision: "exact"
 era: "Age of the Dofus"
-who: "[[Rushu]], [[Karibd]], [[Silar]], [[Goultard]]"
+who:
+  - "[[Rushu]]"
+  - "[[Karibd]]"
+  - "[[Silar]]"
+  - "[[Goultard]]"
 where: "[[World of Twelve]]"
 why: "A portal to the demon plane opened for Rushu"
 status: "official"

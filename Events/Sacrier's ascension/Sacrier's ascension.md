@@ -12,7 +12,10 @@ sort_year: 11
 when: "Year 11; winter after Djaul killed Solar"
 precision: exact
 era: "Age of the Dofus"
-who: "[[Sacrier (god)|Sacrier]], [[Djaul]], [[Solar]]"
+who:
+  - "[[Sacrier (god)|Sacrier]]"
+  - "[[Djaul]]"
+  - "[[Solar]]"
 where: "[[World of Twelve]]"
 why: "Famine drove people to a goddess who turns pain into strength"
 status: "official"

@@ -12,7 +12,11 @@ sort_year: 981.07
 when: "981"
 precision: approx
 era: "Era of Wakfu"
-who: "[[Nox]], [[XII Razortime]], [[Amalia Sheran Sharm]], [[Oakheart Sheran Sharm]]"
+who:
+  - "[[Nox]]"
+  - "[[XII Razortime]]"
+  - "[[Amalia Sheran Sharm]]"
+  - "[[Oakheart Sheran Sharm]]"
 where: "[[Sadida Kingdom]]"
 why: "To drain the [[Tree of Life]]"
 status: reported

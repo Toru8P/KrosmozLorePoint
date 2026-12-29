@@ -14,7 +14,9 @@ sort_year: 935
 when: "935"
 precision: exact
 era: "Era of Wakfu"
-who: "[[Zulnara]], [[Bworkana]]"
+who:
+  - "[[Zulnara]]"
+  - "[[Bworkana]]"
 where: "[[Misty Isle]]"
 why: "Unknown"
 status: official

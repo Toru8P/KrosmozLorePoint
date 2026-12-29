@@ -12,7 +12,10 @@ sort_year: 983
 when: "Year 983"
 precision: "approx"
 era: "Era of Wakfu"
-who: "[[Jiva]], [[Echo]], [[Brotherhood of the Tofu]]"
+who:
+  - "[[Jiva]]"
+  - "[[Echo]]"
+  - "[[Brotherhood of the Tofu]]"
 where: "[[Frigost Island|Chillberg Island]]"
 why: "Echo used Jiva, promising to revive Ulgrude"
 status: "reported"

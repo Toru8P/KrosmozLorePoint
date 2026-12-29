@@ -6,7 +6,9 @@ name_en:
 kind:                       # writer | director | illustrator | comic artist | animator | composer | game designer | developer | producer | voice (several: separate with commas)
 role: "Job on the works, in one line"
 companies: "[[Ankama]]"
-works: "[[Work]], [[Work]]"
+works:
+  - "[[Work]]"
+  - "[[Work]]"
 active: "2004 to today, or Unknown"
 summary: "One line: who they are for the World of Twelve"
 ---

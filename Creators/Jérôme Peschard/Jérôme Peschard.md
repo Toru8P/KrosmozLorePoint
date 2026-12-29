@@ -6,7 +6,9 @@ name_en: "Jérôme Peschard"
 kind: "producer, art director"
 role: "Head and art director of Ankama Products; Krosmaster"
 companies: "[[Ankama]]"
-works: "[[Krosmaster]], [[Dofus 2]]"
+works:
+  - "[[Krosmaster]]"
+  - "[[Dofus 2]]"
 active: "2008 to 2015"
 summary: "Head of Ankama Products who built the Krosmaster figure line"
 ---

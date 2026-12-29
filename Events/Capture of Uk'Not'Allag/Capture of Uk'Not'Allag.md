@@ -12,7 +12,9 @@ sort_year: 513
 when: "Guild and plan in 512, capture in 513"
 precision: exact
 era: "Age of the Dofus"
-who: "[[Allister]], [[Esra'Ruoy'Dnim|Uk'Not'Allag]]"
+who:
+  - "[[Allister]]"
+  - "[[Esra'Ruoy'Dnim|Uk'Not'Allag]]"
 where: "[[Amakna]]"
 why: "To end seven years of slavery"
 status: official

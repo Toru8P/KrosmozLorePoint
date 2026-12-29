@@ -12,7 +12,9 @@ sort_year: -10100
 when: "-10100"
 precision: exact
 era: Primitive Age
-who: "[[Yugo]], [[Chibi]]"
+who:
+  - "[[Yugo]]"
+  - "[[Chibi]]"
 where: "[[Vili Colony]]"
 why: "Chibi was tired and Yugo best placed to guide the people"
 status: official

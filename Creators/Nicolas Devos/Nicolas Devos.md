@@ -6,7 +6,12 @@ name_en: "Nicolas Devos"
 kind: "writer"
 role: "Lead script writer for the Dofus and Wakfu backgrounds; pen name Fullcanelli"
 companies: "[[Ankama]]"
-works: "[[Dofus Arena (manga)]], [[Dofus Quest]], [[Goultard Bazar]], [[Dofus (manga)]], [[Hyrkul le tendancieux]]"
+works:
+  - "[[Dofus Arena (manga)]]"
+  - "[[Dofus Quest]]"
+  - "[[Goultard Bazar]]"
+  - "[[Dofus (manga)]]"
+  - "[[Hyrkul le tendancieux]]"
 active: "2008 to 2018"
 summary: "Ankama lead writer in charge of lore consistency, also signing as Fullcanelli"
 ---

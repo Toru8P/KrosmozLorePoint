@@ -12,7 +12,9 @@ sort_year: 983
 when: "983"
 precision: exact
 era: Era of Wakfu
-who: "[[Phaeris]], [[Jiva]]"
+who:
+  - "[[Phaeris]]"
+  - "[[Jiva]]"
 where: "Unknown"
 why: "Phaeris protected the brothers"
 status: reported

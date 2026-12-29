@@ -12,7 +12,9 @@ sort_year: -20000
 when: "No date given"
 precision: "placed"
 era: "Creation"
-who: "[[Great Goddess]], [[Great Dragon]]"
+who:
+  - "[[Great Goddess]]"
+  - "[[Great Dragon]]"
 where: "[[Krosmoz]]"
 why: "The two first beings were bored"
 status: "official"

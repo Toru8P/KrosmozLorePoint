@@ -12,7 +12,10 @@ sort_year: 20
 when: "Year 20"
 precision: exact
 era: "Age of the Dofus"
-who: "[[Karibd]], [[Silar]], [[Rushu]]"
+who:
+  - "[[Karibd]]"
+  - "[[Silar]]"
+  - "[[Rushu]]"
 where: "[[Shustuft Crust|Shukrute]]"
 why: "Their experiments with Eliatrope science"
 status: official

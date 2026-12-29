@@ -12,7 +12,10 @@ sort_year: -10000
 when: "-10000 (wiki year page)"
 precision: exact
 era: "Primitive Age"
-who: "[[Great Goddess]], [[Nora]], [[Orgonax]]"
+who:
+  - "[[Great Goddess]]"
+  - "[[Nora]]"
+  - "[[Orgonax]]"
 where: "[[World of Twelve]]"
 why: "To end the war with the Mechasms"
 status: "official"

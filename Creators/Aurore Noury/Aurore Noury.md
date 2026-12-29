@@ -6,7 +6,9 @@ name_en: "Aurore Noury"
 kind: "writer"
 role: "Narrative designer of Waven; writer on the game and the series"
 companies: "[[Ankama]]"
-works: "[[Waven]], [[Waven (TV series)]]"
+works:
+  - "[[Waven]]"
+  - "[[Waven (TV series)]]"
 active: "about 2023 to today"
 summary: "Narrative designer who writes Waven and presented its lore"
 ---

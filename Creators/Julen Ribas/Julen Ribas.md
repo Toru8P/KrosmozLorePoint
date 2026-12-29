@@ -6,7 +6,9 @@ name_en: "Julen Ribas"
 kind: "comic artist"
 role: "Artist of Dofus Heroes and part of Remington"
 companies: "[[Ankama]]"
-works: "[[Dofus Heroes]], [[Remington (comic)]]"
+works:
+  - "[[Dofus Heroes]]"
+  - "[[Remington (comic)]]"
 active: "2012 to 2013"
 summary: "Drew the Kerubim albums"
 ---

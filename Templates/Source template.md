@@ -11,7 +11,7 @@ release_end:
 in_world_from:            # number: first in-world year shown, empty when unknown
 in_world_to: 
 in_world: "Years as the source says them, or Unknown"
-makers: ""
+makers: []
 languages: []
 official_url: ""
 status: reported

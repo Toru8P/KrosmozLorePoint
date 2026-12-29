@@ -13,7 +13,9 @@ release_end:
 in_world_from: 
 in_world_to: 
 in_world: "Age of the Dofus or unknown; the page only says the World of Twelve"
-makers: "[[Ankama]] Animations, [[Malec]]"
+makers:
+  - "[[Ankama]] Animations"
+  - "[[Malec]]"
 languages: []
 official_url: "https://www.ankama.com/en/animations/project-morshiken"
 status: official

@@ -12,8 +12,14 @@ sort_year: 988
 when: "988 (Krosmoz wiki), 989 (same wiki, other page), 988/989 (WAKFU wiki)"
 precision: approx
 era: "Era of Wakfu"
-who: "[[Yugo]], [[Percedal]], [[Otomai]], [[Ogrest]]"
-where: "[[Mount Zinit]], then space and the [[Shustuft Crust]]"
+who:
+  - "[[Yugo]]"
+  - "[[Percedal]]"
+  - "[[Otomai]]"
+  - "[[Ogrest]]"
+where:
+  - "[[Mount Zinit]]"
+  - "then space and the [[Shustuft Crust]]"
 why: "Save the Sadida Kingdom"
 status: reported
 source: "[Krosmoz wiki FR: Chaos d'Ogrest](https://krosmoz.fandom.com/fr/wiki/Chaos_d%27Ogrest)"

@@ -13,7 +13,11 @@ release_end: 2014-11-29
 in_world_from: 988
 in_world_to: 988
 in_world: "988 (Krosmoz wiki)"
-makers: "[[Ankama]], [[Kuri (director)]], [[Kosal Sok]], [[Guillaume Houzé]]"
+makers:
+  - "[[Ankama]]"
+  - "[[Kuri (director)]]"
+  - "[[Kosal Sok]]"
+  - "[[Guillaume Houzé]]"
 languages: ["fr", "en"]
 official_url: ""
 status: reported

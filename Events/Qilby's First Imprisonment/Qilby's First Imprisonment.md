@@ -12,7 +12,10 @@ sort_year: -9999.8
 when: "-10000"
 precision: exact
 era: Primitive Age
-who: "[[Yugo]], [[Adamai]], [[Phaeris]]"
+who:
+  - "[[Yugo]]"
+  - "[[Adamai]]"
+  - "[[Phaeris]]"
 where: "[[White Dimension]]"
 why: "Qilby betrayed his people"
 status: official

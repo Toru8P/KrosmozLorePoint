@@ -12,7 +12,9 @@ sort_year: 961
 when: "Year 961"
 precision: exact
 era: "Era of Wakfu"
-who: "[[Kabrok]], [[Miranda]]"
+who:
+  - "[[Kabrok]]"
+  - "[[Miranda]]"
 where: "Unknown"
 why: "He beat an old rival"
 status: official

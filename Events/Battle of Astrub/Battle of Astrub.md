@@ -12,7 +12,11 @@ sort_year: -212
 when: "Before the six Primordial Dofus were created; no year"
 precision: "placed"
 era: "Primitive Age"
-who: "[[Jade Bloodlord]], [[Tressa Yerg]], [[Autumn Knight]], [[Ratathrosk]]"
+who:
+  - "[[Jade Bloodlord]]"
+  - "[[Tressa Yerg]]"
+  - "[[Autumn Knight]]"
+  - "[[Ratathrosk]]"
 where: "[[Astrub]]"
 why: "The Crocodyls wanted to widen their empire"
 status: "official"

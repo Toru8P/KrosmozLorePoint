@@ -12,8 +12,14 @@ sort_year: 430.0
 when: "Some years into Zabelle's reign"
 precision: placed
 era: Age of the Dofus
-who: "[[Zabelle]], [[Joris Jurgen]], [[Kerubim Crepin]], [[Grougalorasalar]]"
-where: "[[Amakna]], [[Bonta]]"
+who:
+  - "[[Zabelle]]"
+  - "[[Joris Jurgen]]"
+  - "[[Kerubim Crepin]]"
+  - "[[Grougalorasalar]]"
+where:
+  - "[[Amakna]]"
+  - "[[Bonta]]"
 why: "The black dragon and the Ebony Dofus fed her ambition"
 status: official
 source: "[Zabelle's Tale, chapter 4](https://api.dofusdb.fr/documents/777) (DOFUS book, via DofusDB)"

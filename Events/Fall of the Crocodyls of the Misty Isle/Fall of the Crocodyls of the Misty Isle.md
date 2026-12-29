@@ -14,7 +14,10 @@ sort_year: 905.5
 when: "During the war that began in 905; no year given"
 precision: placed
 era: "Era of Wakfu"
-who: "[[Crocatzin]], a demon he does not name, [[Bworkana Clan]]"
+who:
+  - "[[Crocatzin]]"
+  - "a demon he does not name"
+  - "[[Bworkana Clan]]"
 where: "[[Misty Isle]]"
 why: "Crocatzin let the demon in to save his people from the invaders"
 status: official

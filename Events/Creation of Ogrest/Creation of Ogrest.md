@@ -12,7 +12,9 @@ sort_year: 630
 when: "626 (Krosmoz wiki) or 635 (WAKFU wiki)"
 precision: approx
 era: "Age of the Dofus"
-who: "[[Otomai]], [[Ogrest]]"
+who:
+  - "[[Otomai]]"
+  - "[[Ogrest]]"
 where: "[[Otomai Island]]"
 why: "Accident, or a failed attempt to save his wife"
 status: reported

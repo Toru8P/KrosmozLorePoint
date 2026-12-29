@@ -6,7 +6,10 @@ name_en: "Malec"
 kind: "director, animator"
 role: "Director of Wakfu season 4, co-director of Lance Dur and Morshiken"
 companies: "[[Ankama]]"
-works: "[[Lance Dur (series)]], [[Wakfu (TV series)]], [[Morshiken]]"
+works:
+  - "[[Lance Dur (series)]]"
+  - "[[Wakfu (TV series)]]"
+  - "[[Morshiken]]"
 active: "2023 to 2025 or later"
 summary: "Director of Wakfu season 4, also on Lance Dur and Morshiken."
 ---

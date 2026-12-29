@@ -12,7 +12,10 @@ sort_year: 647
 when: "647"
 precision: exact
 era:
-who: "[[Rogues]], [[Raval]], [[Brotherhood of the Forgotten]]"
+who:
+  - "[[Rogues]]"
+  - "[[Raval]]"
+  - "[[Brotherhood of the Forgotten]]"
 where: "Unknown"
 why: "Rogues loyal to Raval, allied with the Brotherhood of the Forgotten"
 status: reported

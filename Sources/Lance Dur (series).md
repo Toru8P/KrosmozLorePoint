@@ -13,7 +13,12 @@ release_end: 2023-04-12
 in_world_from: 1023
 in_world_to: 1023
 in_world: "1023 (Krosmoz wiki: his 70th birthday)"
-makers: "[[Ankama]] Animations, Planet Nemo; [[Tot]], [[Malec]], [[Pierre-Jean Beaudoin]]"
+makers:
+  - "[[Ankama]] Animations"
+  - "Planet Nemo"
+  - "[[Tot]]"
+  - "[[Malec]]"
+  - "[[Pierre-Jean Beaudoin]]"
 languages: ["fr"]
 official_url: "https://www.ankama.com/en/animations/project-lance-dur"
 status: official

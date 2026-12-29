@@ -12,7 +12,9 @@ sort_year: 134
 when: "Year 134"
 precision: exact
 era: "Age of the Dofus"
-who: "[[Raval]], [[Rogues]]"
+who:
+  - "[[Raval]]"
+  - "[[Rogues]]"
 where: "[[Rogue Den]]"
 why: "Unknown"
 status: official

@@ -12,7 +12,10 @@ sort_year: 990.7
 when: "During season 4"
 precision: "placed"
 era: "Era of Wakfu"
-who: "[[Toross Mordal]], [[Efrim]], [[Nora]]"
+who:
+  - "[[Toross Mordal]]"
+  - "[[Efrim]]"
+  - "[[Nora]]"
 where: "[[Sadida Kingdom]]"
 why: "Necromes are starved of Wakfu"
 status: "reported"

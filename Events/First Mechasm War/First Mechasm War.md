@@ -12,7 +12,9 @@ sort_year: -10200.5
 when: "-10201 to -10200"
 precision: approx
 era: Primitive Age
-who: "[[Mechasms]], [[Eliatropes]]"
+who:
+  - "[[Mechasms]]"
+  - "[[Eliatropes]]"
 where: "Eliatrope home world"
 why: "The stolen heart of Orgonax"
 status: reported

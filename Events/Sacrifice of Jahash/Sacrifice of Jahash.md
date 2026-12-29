@@ -12,7 +12,10 @@ sort_year: 390.99
 when: "390"
 precision: exact
 era: Age of the Dofus
-who: "[[Jahash Jurgen]], [[Julith Jurgen]], [[Grougalorasalar]]"
+who:
+  - "[[Jahash Jurgen]]"
+  - "[[Julith Jurgen]]"
+  - "[[Grougalorasalar]]"
 where: "[[Bonta]]"
 why: "The Ebony Dofus ran wild over the city"
 status: reported

@@ -12,7 +12,11 @@ sort_year: 988.5
 when: "Year 988"
 precision: "exact"
 era: "Era of Wakfu"
-who: "[[Yugo]], [[Percedal]], [[Ogrest]], [[Otomai]]"
+who:
+  - "[[Yugo]]"
+  - "[[Percedal]]"
+  - "[[Ogrest]]"
+  - "[[Otomai]]"
 where: "[[Mount Zinit]]"
 why: "To end the flood that threatened the Sadida Kingdom"
 status: "reported"

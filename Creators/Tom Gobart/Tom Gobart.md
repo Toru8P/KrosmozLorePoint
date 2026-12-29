@@ -6,7 +6,12 @@ name_en: "Tom Gobart"
 kind: "writer, comic artist"
 role: "Writer and transmedia referent of the Background team; also drew one Wakfu album"
 companies: "[[Ankama]]"
-works: "[[Wakfu (manga)]], [[Dofus Arena (manga)]], [[Dofus Monster]], [[Goultard Bazar]], [[Wakfu The Series (comic)]]"
+works:
+  - "[[Wakfu (manga)]]"
+  - "[[Dofus Arena (manga)]]"
+  - "[[Dofus Monster]]"
+  - "[[Goultard Bazar]]"
+  - "[[Wakfu The Series (comic)]]"
 active: "2010 to 2019"
 summary: "Ankama background writer who finished the Dofus Arena and Wakfu mangas"
 ---

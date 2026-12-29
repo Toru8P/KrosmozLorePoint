@@ -6,7 +6,9 @@ name_en: "Cynthia Leman"
 kind: "comic artist, illustrator"
 role: "Artist of Wakfu manga volume 5 and of The Great Wave"
 companies: "[[Ankama]]"
-works: "[[Wakfu (manga)]], [[Wakfu The Great Wave]]"
+works:
+  - "[[Wakfu (manga)]]"
+  - "[[Wakfu The Great Wave]]"
 active: "2019 to 2026"
 summary: "Drew the last Wakfu manga volume and works on The Great Wave with Tot"
 ---

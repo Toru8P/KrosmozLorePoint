@@ -13,7 +13,9 @@ when: "Martalo, year 645"
 precision: exact
 era: "Age of the Dofus"
 who: "An unnamed observer"
-where: "[[World of Twelve]], [[Externam]]"
+where:
+  - "[[World of Twelve]]"
+  - "[[Externam]]"
 why: "Unknown"
 status: official
 source: "WAKFU 1.63 game text, key content.67.964"

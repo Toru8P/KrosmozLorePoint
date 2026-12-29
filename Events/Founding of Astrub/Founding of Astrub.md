@@ -12,7 +12,9 @@ sort_year: -500
 when: "No date given"
 precision: "placed"
 era: "Primitive Age"
-who: "[[Brutas]], [[Band of Brutas]]"
+who:
+  - "[[Brutas]]"
+  - "[[Band of Brutas]]"
 where: "[[Astrub]]"
 why: "A safe place for plans and outlaws"
 status: "official"

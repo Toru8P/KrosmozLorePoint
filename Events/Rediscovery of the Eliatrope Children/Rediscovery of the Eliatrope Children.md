@@ -12,7 +12,9 @@ sort_year: 982.05
 when: "982"
 precision: approx
 era: "Era of Wakfu"
-who: "[[Yugo]], [[Balthazar|Baltazar]]"
+who:
+  - "[[Yugo]]"
+  - "[[Balthazar|Baltazar]]"
 where: "A timeless dimension"
 why: "Yugo's quest for his people"
 status: reported

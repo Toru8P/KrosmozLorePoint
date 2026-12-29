@@ -12,7 +12,9 @@ sort_year: 100
 when: "No date given"
 precision: "placed"
 era: "Age of the Dofus"
-who: "[[Oropo]], [[Echo]]"
+who:
+  - "[[Oropo]]"
+  - "[[Echo]]"
 where: "Unknown"
 why: "The gods did not answer the Eliotropes and had left their children"
 status: "reported"

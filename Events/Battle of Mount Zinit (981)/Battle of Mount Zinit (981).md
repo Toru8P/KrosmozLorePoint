@@ -12,9 +12,13 @@ sort_year: 981.09
 when: "981"
 precision: approx
 era: "Era of Wakfu"
-who: "[[Yugo]], [[Adamai]], [[Nox]], [[Ogrest]]"
+who:
+  - "[[Yugo]]"
+  - "[[Adamai]]"
+  - "[[Nox]]"
+  - "[[Ogrest]]"
 where: "[[Mount Zinit]]"
-why: "[[Nox]] and the twins fought over the [[Eliacube]]"
+why: "The twins and [[Nox]] fought over the [[Eliacube]]"
 status: reported
 source: "[Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes)"
 summary: "Touching the Eliacube teleports the three to the mountain, where Ogrest interrupts and Nox drains Yugo."

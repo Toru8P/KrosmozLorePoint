@@ -6,7 +6,10 @@ name_en: "Mojojojo"
 kind: "comic artist"
 role: "Studio artist of the Dofus manga (grey tones, inking)"
 companies: "[[Ankama]]"
-works: "[[Dofus (manga)]], [[Dofus Monster]], [[Dofus Arena (manga)]]"
+works:
+  - "[[Dofus (manga)]]"
+  - "[[Dofus Monster]]"
+  - "[[Dofus Arena (manga)]]"
 active: "2007 to 2014 or later"
 summary: "Long-time art partner of Ancestral Z on the Dofus manga"
 ---

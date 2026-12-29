@@ -12,7 +12,9 @@ sort_year: 649
 when: "649 for the prelude (wiki); the worst of it is in a future"
 precision: approx
 era: "Age of the Dofus"
-who: "[[Four Horsemen of the Eliocalypse]], [[Draconiros]]"
+who:
+  - "[[Four Horsemen of the Eliocalypse]]"
+  - "[[Draconiros]]"
 where: "World of Twelve, Ingloriom"
 why: "The four Horsemen joined in a pact"
 status: reported

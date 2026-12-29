@@ -6,7 +6,9 @@ name_en: "Gilles Aris"
 kind: "comic artist, writer"
 role: "Author of Dofus Monster 2 and an artist of Goultard Bazar"
 companies: "[[Ankama]]"
-works: "[[Dofus Monster]], [[Goultard Bazar]]"
+works:
+  - "[[Dofus Monster]]"
+  - "[[Goultard Bazar]]"
 active: "Unknown to 2010"
 summary: "Told the Dragon Pig volume of Dofus Monster"
 ---

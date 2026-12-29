@@ -12,7 +12,10 @@ sort_year: 397.9
 when: "End of the Treasures series, set in 397"
 precision: placed
 era: Age of the Dofus
-who: "[[Simone]], [[Kerubim Crepin]], [[Luis]]"
+who:
+  - "[[Simone]]"
+  - "[[Kerubim Crepin]]"
+  - "[[Luis]]"
 where: "[[Astrub]]"
 why: "To start a matchmaking agency in Bonta"
 status: reported

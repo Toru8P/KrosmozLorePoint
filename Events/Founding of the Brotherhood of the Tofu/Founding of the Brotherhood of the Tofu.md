@@ -12,7 +12,13 @@ sort_year: 981.04
 when: "981"
 precision: approx
 era: "Era of Wakfu"
-who: "[[Yugo]], [[Amalia Sheran Sharm]], [[Evangelyne]], [[Percedal]], [[Ruel Stroud]], [[Az]]"
+who:
+  - "[[Yugo]]"
+  - "[[Amalia Sheran Sharm]]"
+  - "[[Evangelyne]]"
+  - "[[Percedal]]"
+  - "[[Ruel Stroud]]"
+  - "[[Az]]"
 where: "On the road after [[Oma Island]]"
 why: "A shared quest"
 status: reported

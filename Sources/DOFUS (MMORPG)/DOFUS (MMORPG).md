@@ -13,7 +13,13 @@ release_end: ""
 in_world_from: 0
 in_world_to: 650
 in_world: "Age of the Dofus; years 0 to about 650"
-makers: "[[Ankama]]; [[Camille Chafer]], [[Emmanuel Darras]], [[Tot]], [[Guillaume Pladys]], [[Mail.Ru Group]]"
+makers:
+  - "[[Ankama]]"
+  - "[[Camille Chafer]]"
+  - "[[Emmanuel Darras]]"
+  - "[[Tot]]"
+  - "[[Guillaume Pladys]]"
+  - "[[Mail.Ru Group]]"
 languages: ["fr", "en", "es", "de", "pt"]
 official_url: "https://www.dofus.com"
 status: "reported"

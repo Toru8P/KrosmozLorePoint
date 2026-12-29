@@ -12,7 +12,9 @@ sort_year: 988.1
 when: "Year 988"
 precision: "exact"
 era: "Era of Wakfu"
-who: "[[Brotherhood of the Forgotten]], [[Joris Jurgen]]"
+who:
+  - "[[Brotherhood of the Forgotten]]"
+  - "[[Joris Jurgen]]"
 where: "Unknown"
 why: "So they could not be set against Ogrest's six"
 status: "reported"

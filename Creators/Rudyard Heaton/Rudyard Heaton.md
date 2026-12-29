@@ -6,7 +6,10 @@ name_en: "Rudyard Heaton"
 kind: "illustrator"
 role: "Background and graphic design on Kerubim, Julith and the Waven series"
 companies: "[[Ankama]]"
-works: "[[Dofus - The Treasures of Kerubim]], [[Dofus Book 1 - Julith]], [[Waven (TV series)]]"
+works:
+  - "[[Dofus - The Treasures of Kerubim]]"
+  - "[[Dofus Book 1 - Julith]]"
+  - "[[Waven (TV series)]]"
 active: "2013 to 2026 or later"
 summary: "Background and graphic designer on Kerubim, Julith and the Waven series."
 ---

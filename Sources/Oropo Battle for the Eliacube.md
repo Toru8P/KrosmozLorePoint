@@ -13,7 +13,9 @@ release_end:
 in_world_from: 
 in_world_to: 
 in_world: "Unknown"
-makers: "[[Ankama]], [[Malec]]"
+makers:
+  - "[[Ankama]]"
+  - "[[Malec]]"
 languages: ["fr", "en"]
 official_url: ""
 status: reported

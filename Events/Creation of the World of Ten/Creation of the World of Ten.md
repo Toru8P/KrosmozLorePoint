@@ -12,7 +12,9 @@ sort_year: -8000
 when: "About -8000 (wiki)"
 precision: exact
 era: "Primitive Age"
-who: "[[Osamodas (god)|Osamodas]] and the other nine [[Gods]]"
+who:
+  - "[[Osamodas (god)|Osamodas]]"
+  - "the other nine [[Gods]]"
 where: "[[World of Twelve]]"
 why: "Osamodas found the dead planet lovely"
 status: "official"

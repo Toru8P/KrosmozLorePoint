@@ -12,7 +12,9 @@ sort_year: 24
 when: "Year 24"
 precision: exact
 era: "Age of the Dofus"
-who: "[[Hyrkul|Lukryh Leuk]], [[Hyrkul]]"
+who:
+  - "[[Hyrkul|Lukryh Leuk]]"
+  - "[[Hyrkul]]"
 where: "Unknown"
 why: "Unknown"
 status: official

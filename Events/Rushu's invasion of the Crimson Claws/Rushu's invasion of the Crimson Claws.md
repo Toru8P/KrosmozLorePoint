@@ -12,7 +12,11 @@ sort_year: 982.035
 when: "982 (season 2)"
 precision: "approx"
 era: "Era of Wakfu"
-who: "[[Rushu]], [[Qilby]], Brotherhood of the Tofu, [[Goultard]]"
+who:
+  - "[[Rushu]]"
+  - "[[Qilby]]"
+  - "Brotherhood of the Tofu"
+  - "[[Goultard]]"
 where: "Crimson Claws Archipelago"
 why: "Qilby offered a way back to conquer the world"
 status: official

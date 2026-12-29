@@ -12,7 +12,9 @@ sort_year: 12
 when: "Year 12"
 precision: exact
 era: "Age of the Dofus"
-who: "[[Karibd]], [[Silar]]"
+who:
+  - "[[Karibd]]"
+  - "[[Silar]]"
 where: "Unknown"
 why: "They found it by chance"
 status: official

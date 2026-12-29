@@ -12,7 +12,10 @@ sort_year: 634
 when: "A morning of the year 634, the Cursed Day"
 precision: exact
 era: "Age of the Dofus"
-who: "[[Dragon Pig]], [[Minotoror]], [[Dark Vlad]]"
+who:
+  - "[[Dragon Pig]]"
+  - "[[Minotoror]]"
+  - "[[Dark Vlad]]"
 where: "[[World of Twelve]]"
 why: "Unknown"
 status: official

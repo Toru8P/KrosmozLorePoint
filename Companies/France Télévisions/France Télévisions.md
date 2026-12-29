@@ -6,7 +6,10 @@ name_en: "France Télévisions"
 kind: "broadcaster, producer"
 country: "France"
 role: "Co-producer and first broadcaster of Ankama's main animated works"
-works: "[[Wakfu (TV series)]], [[Dofus - The Treasures of Kerubim]], [[Dofus Book 1 - Julith]]"
+works:
+  - "[[Wakfu (TV series)]]"
+  - "[[Dofus - The Treasures of Kerubim]]"
+  - "[[Dofus Book 1 - Julith]]"
 active: "2008 to today"
 summary: "French public broadcaster that co-produced and aired Wakfu, Kerubim and co-produced the Julith film."
 ---

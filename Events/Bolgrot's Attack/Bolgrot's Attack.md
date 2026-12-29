@@ -12,7 +12,9 @@ sort_year: 129
 when: "Before 130; no year"
 precision: "placed"
 era: "Age of the Dofus"
-who: "[[Bolgrot]], [[Rykke Errel]]"
+who:
+  - "[[Bolgrot]]"
+  - "[[Rykke Errel]]"
 where: "[[Amakna]]"
 why: "Jealousy, says the wiki"
 status: "reported"

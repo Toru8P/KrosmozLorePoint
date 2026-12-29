@@ -6,7 +6,9 @@ name_en: "Damien Levaufre"
 kind: "3D artist"
 role: "Sculptor of Krosmaster figures (3D modelling)"
 companies: "[[Ankama]]"
-works: "[[Krosmaster]], [[Krosmaster Blast]]"
+works:
+  - "[[Krosmaster]]"
+  - "[[Krosmaster Blast]]"
 active: "Unknown"
 summary: "3D sculptor of Krosmaster figures"
 ---

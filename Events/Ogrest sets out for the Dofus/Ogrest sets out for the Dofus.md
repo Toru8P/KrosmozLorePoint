@@ -12,7 +12,9 @@ sort_year: 788
 when: "788"
 precision: exact
 era: "Age of the Dofus"
-who: "[[Ogrest]], [[Dathura]]"
+who:
+  - "[[Ogrest]]"
+  - "[[Dathura]]"
 where: "Unknown"
 why: "For love of [[Dathura]]"
 status: official

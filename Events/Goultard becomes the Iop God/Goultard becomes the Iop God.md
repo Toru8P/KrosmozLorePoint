@@ -12,7 +12,10 @@ sort_year: 982.04
 when: "982"
 precision: approx
 era: "Era of Wakfu"
-who: "[[Goultard]], [[Rushu]], [[Percedal]]"
+who:
+  - "[[Goultard]]"
+  - "[[Rushu]]"
+  - "[[Percedal]]"
 where: "[[Crimson Claw Archipelago]]"
 why: "Unknown"
 status: reported

@@ -12,7 +12,11 @@ sort_year: 970
 when: "No date given; the MMO's present"
 precision: placed
 era: "Era of Wakfu"
-who: "[[Ogrest]], [[Otomai]], [[Ullu]], [[Mishell]]"
+who:
+  - "[[Ogrest]]"
+  - "[[Otomai]]"
+  - "[[Ullu]]"
+  - "[[Mishell]]"
 where: "[[Mount Zinit]]"
 why: "To calm the Chaos"
 status: official

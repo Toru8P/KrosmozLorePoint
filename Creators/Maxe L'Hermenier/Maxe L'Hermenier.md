@@ -6,7 +6,9 @@ name_en: "Maxe L'Hermenier"
 kind: "writer"
 role: "Writer of the Boufbowl comic and of Percimol"
 companies: "[[Ankama]]"
-works: "[[Boufbowl (comic)]], [[Wakfu Heroes]]"
+works:
+  - "[[Boufbowl (comic)]]"
+  - "[[Wakfu Heroes]]"
 active: "2010 to 2011"
 summary: "Wrote the Percimol origin and the Kriss Krass comic"
 ---

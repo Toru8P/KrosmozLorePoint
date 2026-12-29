@@ -12,7 +12,9 @@ sort_year: 551.95
 when: "No year in the game text; wiki says after 551"
 precision: "approx"
 era: "Age of the Dofus"
-who: "[[Djaul]], [[Count Harebourg]]"
+who:
+  - "[[Djaul]]"
+  - "[[Count Harebourg]]"
 where: "[[Frigost Island]]"
 why: "Djaul took revenge on the clock project"
 status: "official"

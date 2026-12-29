@@ -12,7 +12,9 @@ sort_year: 127
 when: "Year 127"
 precision: exact
 era: "Age of the Dofus"
-who: "[[Rosal]], [[Silouate]]"
+who:
+  - "[[Rosal]]"
+  - "[[Silouate]]"
 where: "Unknown"
 why: "To save the crops"
 status: official

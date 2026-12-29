@@ -6,7 +6,9 @@ name_en: "Sonia Demichelis"
 kind: "illustrator"
 role: "Character designer of the Treasures of Kerubim; graphic development of the Waven series"
 companies: "[[Ankama]]"
-works: "[[Dofus - The Treasures of Kerubim]], [[Waven (TV series)]]"
+works:
+  - "[[Dofus - The Treasures of Kerubim]]"
+  - "[[Waven (TV series)]]"
 active: "2013 to 2026 or later"
 summary: "Designer of the Kerubim series characters and of the Waven series look."
 ---

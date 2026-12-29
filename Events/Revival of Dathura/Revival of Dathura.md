@@ -12,7 +12,9 @@ sort_year: 634.5
 when: "634 (wiki), no official year"
 precision: approx
 era: "Age of the Dofus"
-who: "[[Ogrest]], [[Dathura]]"
+who:
+  - "[[Ogrest]]"
+  - "[[Dathura]]"
 where: "[[Otomai Island]]"
 why: "Love"
 status: official

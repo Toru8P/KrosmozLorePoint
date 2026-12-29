@@ -12,7 +12,9 @@ sort_year: 983.2
 when: "983"
 precision: exact
 era: "Era of Wakfu"
-who: "[[Black Ink]], [[Elaine]]"
+who:
+  - "[[Black Ink]]"
+  - "[[Elaine]]"
 where: "Unknown"
 why: "Unknown"
 status: reported

@@ -6,7 +6,11 @@ name_en: "Guillaume Pladys"
 kind: "composer"
 role: "Main composer of the DOFUS and WAKFU game music"
 companies: "[[Ankama]]"
-works: "[[DOFUS soundtracks]], [[DOFUS (MMORPG)]], [[WAKFU (MMORPG)]], [[Waven]]"
+works:
+  - "[[DOFUS soundtracks]]"
+  - "[[DOFUS (MMORPG)]]"
+  - "[[WAKFU (MMORPG)]]"
+  - "[[Waven]]"
 active: "2007 to today"
 summary: "Composer of the music of DOFUS and WAKFU"
 ---

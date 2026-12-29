@@ -12,7 +12,10 @@ sort_year: 981.01
 when: "981"
 precision: approx
 era: "Era of Wakfu"
-who: "[[Nox]], [[Alibert]], [[Yugo]]"
+who:
+  - "[[Nox]]"
+  - "[[Alibert]]"
+  - "[[Yugo]]"
 where: "[[Emelka]]"
 why: "[[Nox]] wanted the Eliatrope boy's wakfu"
 status: reported

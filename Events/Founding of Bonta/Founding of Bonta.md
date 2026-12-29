@@ -12,7 +12,10 @@ sort_year: 25
 when: "3 Frauguctor 25 (Pouchecot, interview); the DOFUS book puts it about a year before 26"
 precision: "exact"
 era: "Age of the Dofus"
-who: "[[Jiva]], [[Menalt]], [[Pouchecot]]"
+who:
+  - "[[Jiva]]"
+  - "[[Menalt]]"
+  - "[[Pouchecot]]"
 where: "North-west of the Cania Plains"
 why: "To counter Brakmar and Rushu's cult"
 status: "official"
