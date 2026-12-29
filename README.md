@@ -2,6 +2,8 @@
 
 **[Open the guide](https://toru8p.github.io/KrosmozLorePoint/)**: learn how to read, check and improve the vault, with animated examples.
 
+**English** · [Français](README.fr.md) · [Русский](README.ru.md)
+
 > We are not using AI to create new art or anything like that. The point of this project is lore, lore, lore and lore again, nothing else.
 >
 > As the creator, I want a space where people can see connections, search for information, make sure and find their knowledge. It's about help. It's not about politics, conflicts or disagreements on any theme, except lore of course :D
@@ -174,6 +176,7 @@ Open the **Issues** tab, check that nobody has reported it yet, then press **New
 | **Report a mistake** | A wrong fact, a typo, a dead link or a bad translation |
 | **Share new lore or a source** | Something the vault does not have yet |
 | **Suggest something to research** | An open question, a missing note, or two sources that disagree |
+| **En français**, **На русском** | Any of these, in French or Russian |
 
 A good report is short. For example: *"Nox, fact 5, says he was born about 750. Episode X gives another age."*
 
@@ -239,7 +242,7 @@ Rebuild the pages:
 python _tools/build_vault.py
 ```
 
-Fix any line that starts with `PROBLEM`. "Names without a note" are fine: they are notes nobody has written yet. If you can't run the script, mention it in your pull request.
+Fix any line that starts with `PROBLEM`. "Names without a note" are fine: they are notes nobody has written yet. A line that starts with `OUTDATED` means the French or Russian version of a page is behind the English one. You don't have to translate it yourself. If you can't run the script, mention it in your pull request.
 
 </details>
 
@@ -249,7 +252,7 @@ Fix any line that starts with `PROBLEM`. "Names without a note" are fine: they a
 No. This is a fan project, not made or approved by Ankama. WAKFU, DOFUS and their worlds belong to Ankama.
 
 **Which language should I write in?**
-Notes are in English. Sources can be in any language, and many of the best ones are French.
+Notes are in English. You can write to us in English, French or Russian. Sources can be in any language, and many of the best ones are French.
 
 **Can I add my own theory?**
 Yes, in `Community/Theories`, marked as a theory. It can't be used as a fact in other notes.

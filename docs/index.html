@@ -5,6 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>KrosmozLorePoint: guides</title>
 <meta name="description" content="Short guides to reading, checking and improving a sourced collection of WAKFU and DOFUS lore.">
+<link rel="alternate" hreflang="en" href="https://toru8p.github.io/KrosmozLorePoint/">
+<link rel="alternate" hreflang="fr" href="https://toru8p.github.io/KrosmozLorePoint/fr.html">
+<link rel="alternate" hreflang="ru" href="https://toru8p.github.io/KrosmozLorePoint/ru.html">
+<link rel="alternate" hreflang="x-default" href="https://toru8p.github.io/KrosmozLorePoint/">
 <style>
 :root{
   color-scheme:light;
@@ -35,6 +39,9 @@ code{font-family:ui-monospace,Consolas,monospace;font-size:.92em}
 .hero .wrap{padding-block:1.4rem 3.5rem}
 nav{display:flex;flex-wrap:wrap;gap:.4rem 1.5rem;align-items:baseline;margin-bottom:3rem}
 nav strong{font-family:var(--head);margin-right:auto}
+.langs{display:flex;gap:.9rem}
+.langs [aria-current]{font-weight:700;text-decoration:none}
+.lead>div>.langnote{font-size:.95rem;border-left:4px solid var(--deep-soft);padding-left:.9rem;color:var(--on-deep)}
 .lead{display:grid;grid-template-columns:1fr 1.05fr;gap:3rem;align-items:center}
 h1{font-size:clamp(2.1rem,4.6vw,3.3rem);letter-spacing:-.02em}
 .lead>div>p{margin-top:1.2rem;color:var(--deep-soft)}
@@ -261,6 +268,7 @@ try { const theme = localStorage.getItem("theme"); if (theme) document.documentE
   <nav aria-label="On this page">
     <strong>KrosmozLorePoint</strong>
     <a href="#explore">Explore</a><a href="#guides">Guides</a><a href="#trust">Trust</a><a href="#help">Help out</a>
+    <span class="langs" role="group" aria-label="Language"><a href="index.html" lang="en" hreflang="en" aria-current="page">English</a> <a href="fr.html" lang="fr" hreflang="fr">Français</a> <a href="ru.html" lang="ru" hreflang="ru">Русский</a></span>
     <span class="themes" role="group" aria-label="Page colors"><button type="button" data-pick="light">Light</button><button type="button" data-pick="dark">Dark</button><button type="button" data-pick="wakfu">Wakfu</button><button type="button" data-pick="stasis">Stasis</button></span>
   </nav>
   <div class="lead">

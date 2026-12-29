@@ -1,0 +1,48 @@
+name: На русском
+description: Сообщить об ошибке, поделиться лором или предложить тему на русском языке.
+title: "[RU] "
+body:
+  - type: markdown
+    attributes:
+      value: Спасибо за помощь! Пишите по-русски, можно совсем коротко. Заполните то, что знаете.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: О чём вы пишете?
+      options:
+        - "Ошибка в заметке (неверный факт, опечатка, мёртвая ссылка)"
+        - "Плохой перевод"
+        - "Лор или источник, которого нет в базе"
+        - "Вопрос для изучения или источники расходятся"
+        - "Другое"
+    validations:
+      required: true
+  - type: input
+    id: about
+    attributes:
+      label: О ком или о чём речь?
+      description: Достаточно русского имени. Если знаете, добавьте название заметки и номер факта.
+      placeholder: Нокс, факт 5
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Что вы хотите рассказать?
+      description: Своими словами. Цитата должна быть короче 15 слов.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Где это можно проверить?
+      description: Ссылка или произведение с серией, главой или страницей. Нет источника? Оставьте пустым. Пожалуйста, не прикрепляйте сканы и серии.
+      placeholder: Wakfu (сериал), сезон 1, серия 26
+  - type: dropdown
+    id: checked
+    attributes:
+      label: Вы сами видели оригинал?
+      options:
+        - "Да"
+        - "Нет, прочитано в другом месте"
+        - "Не знаю или не подходит"

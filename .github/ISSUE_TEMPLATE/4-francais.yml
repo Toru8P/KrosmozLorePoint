@@ -1,0 +1,48 @@
+name: En français
+description: Signaler une erreur, partager du lore ou proposer une recherche, en français.
+title: "[FR] "
+body:
+  - type: markdown
+    attributes:
+      value: Merci de votre aide ! Écrivez en français, même en quelques mots. Remplissez ce que vous savez.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: De quoi s'agit-il ?
+      options:
+        - "Une erreur dans une note (fait faux, faute, lien mort)"
+        - "Une mauvaise traduction"
+        - "Du lore ou une source que la base n'a pas"
+        - "Une question à creuser, ou des sources qui se contredisent"
+        - "Autre chose"
+    validations:
+      required: true
+  - type: input
+    id: about
+    attributes:
+      label: De qui ou de quoi parlez-vous ?
+      description: Le nom français suffit. Ajoutez la note et le numéro du fait si vous les connaissez.
+      placeholder: Nox, fait 5
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Que voulez-vous nous dire ?
+      description: Avec vos propres mots. Une citation doit rester sous 15 mots.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Où peut-on le vérifier ?
+      description: Un lien, ou l'œuvre avec l'épisode, le chapitre ou la page. Sans source, laissez vide. Merci de ne pas joindre de scans ni d'épisodes.
+      placeholder: Wakfu (série), saison 1, épisode 26
+  - type: dropdown
+    id: checked
+    attributes:
+      label: Avez-vous vu l'original vous-même ?
+      options:
+        - "Oui"
+        - "Non, je l'ai lu ailleurs"
+        - "Je ne sais pas, ou cela ne s'applique pas"

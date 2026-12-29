@@ -5,6 +5,7 @@ Run in the vault folder: python _tools/build_vault.py [--check]
 """
 import collections
 import datetime
+import hashlib
 import os
 import re
 import sys
@@ -425,6 +426,21 @@ def links_page(notes):
     return len(pages), len(rest)
 
 
+def outdated():
+    """Translated pages whose English page has changed since. Each one names the English version it was made from."""
+    late = []
+    for lang in ("fr", "ru"):
+        for english, page_name in (("README.md", f"README.{lang}.md"), ("docs/index.html", f"docs/{lang}.html")):
+            texts = []
+            for rel in (english, page_name):
+                with open(os.path.join(VAULT, rel), encoding="utf-8-sig") as handle:
+                    texts.append(handle.read())
+            now = hashlib.sha256(texts[0].encode("utf-8")).hexdigest()[:12]
+            if f"<!-- translated from {english} {now} -->" not in texts[1]:
+                late.append((page_name, english, now))
+    return late
+
+
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     notes, problems = load()
@@ -442,6 +458,8 @@ def main():
         print(f"ALIAS [[{target}]] should be [[{owner}|{target}]]")
     for rel, text in sorted(problems):
         print(f"PROBLEM {rel}: {text}")
+    for page_name, english, now in outdated():
+        print(f"OUTDATED {page_name}: {english} has changed. Update the translation, then write {now} in its 'translated from' line")
     print(f"{len(problems)} problems, {len(missing)} names without a note, {len(alias_hits)} links by alias")
 
 
