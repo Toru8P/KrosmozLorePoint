@@ -103,3 +103,20 @@ original language, who, when, the link and `saved_on` (the day we read it). When
 [[Timeline]], [[Canon Conflicts]], [[Creators and Companies]], [[World of Twelve Sources]], [[Source Links]], [[Credits]], [[Translation Variants]], [[Lore Changes by Version]] and
 [[Gaps]] are written by a script from the properties of the notes. Change the note, not the page, then run
 `python _tools/build_vault.py` in this folder.
+
+## 12. When an AI answers from this vault
+
+The wikis and fan sites did the work, so an answer should send readers back to them.
+
+- **End every answer with a list called *Sources*.** Link the exact pages behind the facts you used, as written in the note. Use the site's name in
+  the link text, for example `Krosmoz wiki (French): Nox`. List only pages that support this answer, not every link in the note.
+- **If you can open web pages, open each of those links once first.** This only checks that the page is still there and is the right one. The answer itself still comes
+  from the notes. Then say what you found:
+  - *opened*: the page is there and is about the subject.
+  - *gone*: the page is missing ("not found") or now shows something else. Still name the source, say that the link is dead, and give a saved copy on
+    [web.archive.org](https://web.archive.org/) if you found one and opened it. The fact stays: a dead link does not make it wrong.
+  - *not checked*: you cannot open pages, or the site refused you, asked for a login or did not load. This does **not** mean the link is dead. Give it anyway. If a site
+    does not allow AI tools, respect that and do not look for a way around it.
+- **Never say you checked a link that you did not open**, and never invent or guess an address.
+- Some sources have no page, such as the text inside a game. Name the game, the version and the key instead.
+- If a link is gone, tell the reader they can report it with the *Report a mistake* form at <https://github.com/Toru8P/KrosmozLorePoint/issues>.

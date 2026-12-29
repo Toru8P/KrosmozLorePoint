@@ -116,7 +116,10 @@ Open Rules.md and Home.md first, then the notes you need.
 - Name the note, the source and the status behind each answer.
 - If a note in Conflicts/ covers the topic and its ruling is "open", give both versions.
 - Present anything from Community/ as fan opinion, never as fact.
-- If you can't open a page, or the notes don't answer the question, say so. Do not guess.
+- End with a "Sources" list: links to the exact wiki or web pages behind the facts you used.
+- If you can open web pages, check those links first. Mark each one opened, gone or not checked.
+- If you can't open the project's notes, or they don't answer the question, say so. Do not guess.
+- If only a source link doesn't open, still answer from the notes and mark that link.
 ```
 
 It usually opens only a few pages, not every note. If your question is about one character or place, add the link to that note too.
@@ -132,12 +135,20 @@ Read Rules.md first, then use Home.md to find your way around.
 - Name the note, the source and the status behind each answer.
 - If a note in Conflicts/ covers the topic and its ruling is "open", give both versions.
 - Present anything from Community/ as fan opinion, never as fact.
+- End with a "Sources" list: links to the exact wiki or web pages behind the facts you used.
+- If you can open web pages, check those links first. Mark each one opened, gone or not checked.
 - If the notes do not answer the question, say so. Do not guess.
 ```
 
 Then ask, for example: *"What happened to Nox's family, and how sure are we?"*
 
 If your assistant accepts only a few files, give it `Rules.md` and the notes about your topic. Skip `Source Links.md`: it is very long.
+
+### Links back to the sources
+
+Both texts ask the AI to end with links to the pages its facts came from, and to check first that they still open. Please visit them: the wikis are the work of volunteers. A link marked *not checked* may work fine, because some sites don't let AI tools in. If one is really gone, [tell us](#report-a-problem-or-share-a-find).
+
+Assistants that read `AGENTS.md` find the same instructions there by themselves.
 
 ## Help out
 
