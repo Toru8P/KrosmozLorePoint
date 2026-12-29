@@ -1,7 +1,7 @@
 name: Report a mistake
 description: A wrong fact, a typo, a dead link or a bad translation.
 title: "Mistake: "
-labels: ["bug"]
+labels: ["mistake"]
 body:
   - type: markdown
     attributes:

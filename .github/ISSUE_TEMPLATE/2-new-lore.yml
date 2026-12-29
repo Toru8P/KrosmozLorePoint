@@ -1,7 +1,7 @@
 name: Share new lore or a source
 description: Something the vault does not have yet, such as a fact, a name, an interview or a book.
 title: "New: "
-labels: ["enhancement"]
+labels: ["new lore"]
 body:
   - type: input
     id: about

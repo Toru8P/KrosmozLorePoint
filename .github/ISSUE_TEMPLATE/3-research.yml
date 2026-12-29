@@ -1,7 +1,7 @@
 name: Suggest something to research
 description: An open question, a missing note, or two sources that disagree.
 title: "Research: "
-labels: ["help wanted"]
+labels: ["research"]
 body:
   - type: textarea
     id: question
