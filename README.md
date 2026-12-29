@@ -14,7 +14,7 @@ You can read it like a wiki, open it as an [Obsidian](https://obsidian.md) vault
 
 > **Spoilers everywhere.** The notes cover the full story of the series, games, comics and films.
 
-**Jump to:** [What's inside](#whats-inside) · [Read it](#read-it) · [How far to trust a fact](#how-far-to-trust-a-fact) · [Use it with an AI](#use-it-with-an-ai) · [Help out](#help-out) · [Questions](#common-questions)
+**Jump to:** [What's inside](#whats-inside) · [Read it](#read-it) · [Lore Timeline](#explore-the-lore-timeline) · [Lore Mysteries](#discover-the-lore-mysteries) · [How far to trust a fact](#how-far-to-trust-a-fact) · [Use it with an AI](#use-it-with-an-ai) · [Help out](#help-out) · [Questions](#common-questions)
 
 ## What's inside
 
@@ -24,6 +24,7 @@ More than 1,400 notes and 4,600 facts, as of December 2026. Good places to start
 |---|---|
 | Follow the story in order | [Timeline](Timeline.md) |
 | Explore the story as a map you can click | [Lore Timeline](#explore-the-lore-timeline), in Obsidian |
+| Discover what nobody has solved yet | [Lore Mysteries](#discover-the-lore-mysteries), in Obsidian |
 | Look up a character | [Characters](Characters/), for example [Nox](Characters/Nox/Nox.md) |
 | Look up a place, people or object | [Places](Places/), [Peoples](Peoples/), [Objects](Objects/) |
 | See where sources contradict each other | [Canon Conflicts](Canon%20Conflicts.md) |
@@ -43,12 +44,12 @@ More than 1,400 notes and 4,600 facts, as of December 2026. Good places to start
 1. On the GitHub page, press **Code**, then **Download ZIP**, and unzip it. If you use Git, clone it instead.
 2. Install the free [Obsidian](https://obsidian.md) app, and keep it up to date: some tables need a recent version.
 3. In Obsidian, choose **Open folder as vault** and pick the unzipped folder.
-4. Obsidian asks if you trust the plugins of this vault. There is one, the Lore Timeline described below. The rest of the vault works without it too.
+4. Obsidian asks if you trust the plugins of this vault. There are two, the Lore Timeline and Lore Mysteries described below. The rest of the vault works without them too.
 5. Open the note called **Home**.
 
 ### Explore the Lore Timeline
 
-The vault comes with its own Obsidian plugin. Click the **signpost** icon on the left, then **Show me around** for a short tour. [See it move in the guide](https://toru8p.github.io/KrosmozLorePoint/#guide-timeline).
+The vault comes with its own Obsidian plugins, and this is the first. Click the **signpost** icon on the left, then **Show me around** for a short tour. [See it move in the guide](https://toru8p.github.io/KrosmozLorePoint/#guide-timeline).
 
 - **Lore map:** the whole history on one line. Click a dot to read what happened, or a name to follow it through time.
 - **Walk the story:** one event at a time, with paths to what came before, after, and beside it.
@@ -58,6 +59,20 @@ The vault comes with its own Obsidian plugin. Click the **signpost** icon on the
 **To turn it on**, choose *Trust author and enable plugins* when Obsidian asks. If you said no before: **Settings > Community plugins > Turn on community plugins**, then switch on **Lore Timeline**.
 
 It only reads the notes of this vault. It never changes them and never goes online, and [its code](.obsidian/plugins/lore-timeline/main.js) is there for anyone to read.
+
+### Discover the Lore Mysteries
+
+The second plugin shows what is still unsolved. Click the **telescope** icon on the left, then **Show me around** for a short tour. [See how it works in the guide](https://toru8p.github.io/KrosmozLorePoint/#guide-mysteries).
+
+- **Four shelves of problems:** sources that disagree, questions nobody has answered, names without a note, and events without a year.
+- **Random problem**, for when you just want something to puzzle over.
+- **A shelf to discover:** facts that others tell and we have not checked yet. Nothing is wrong with them.
+
+Each case shows what is known and where it comes from. You decide what to believe: the plugin never picks a winner. If you know more, **I know something about this** opens our form on GitHub in your browser, and nothing is sent until you send it there.
+
+At the bottom of the board, **On GitHub** leads to the open issues, and **Report a problem** opens our forms.
+
+You turn it on the same way as the timeline, as **Lore Mysteries**. It also only reads the notes and never goes online by itself, and [its code](.obsidian/plugins/lore-mysteries/main.js) is open too.
 
 ## How far to trust a fact
 
@@ -135,7 +150,7 @@ You do not need to know Git or be a lore expert. One corrected date with a good 
 | 5 minutes | Report a mistake, a typo or a dead link |
 | A book, comic or episode at hand | Check a `reported` fact against the original |
 | Good French | Compare the French original with the English version |
-| Time to research | Pick a name from [Gaps](Research%20help/Gaps.md), or find evidence for a [conflict](Canon%20Conflicts.md) |
+| Time to research | Press **Random problem** in [Lore Mysteries](#discover-the-lore-mysteries), pick a name from [Gaps](Research%20help/Gaps.md), or find evidence for a [conflict](Canon%20Conflicts.md) |
 
 ### Report a problem or share a find
 
@@ -152,6 +167,17 @@ Open the **Issues** tab, check that nobody has reported it yet, then press **New
 A good report is short. For example: *"Nox, fact 5, says he was born about 750. Episode X gives another age."*
 
 No source yet? Use the research form. It becomes a question someone can look into.
+
+Labels show what an issue needs. The form adds the first one, and we add the others. Click a label to see its open issues:
+
+| Label | Meaning |
+|---|---|
+| [`mistake`](https://github.com/Toru8P/KrosmozLorePoint/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22mistake%22) | A wrong fact, a typo, a dead link or a bad translation |
+| [`new lore`](https://github.com/Toru8P/KrosmozLorePoint/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22new%20lore%22) | A fact or source the vault doesn't have yet |
+| [`research`](https://github.com/Toru8P/KrosmozLorePoint/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22research%22) | An open question or a missing note |
+| [`needs source`](https://github.com/Toru8P/KrosmozLorePoint/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22needs%20source%22) | We can't check it yet. A link or a page number helps |
+| [`sources disagree`](https://github.com/Toru8P/KrosmozLorePoint/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22sources%20disagree%22) | Two sources tell it differently |
+| [`translation`](https://github.com/Toru8P/KrosmozLorePoint/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22translation%22) | French and English don't match |
 
 ### Fix it yourself
 

@@ -192,6 +192,7 @@ html:not(.js) button.again{display:none}
 @keyframes thud{35%{transform:translateY(4px) rotate(-.35deg)}70%{transform:translateY(-1px)}}
 @keyframes hop{0%,100%{transform:none}10%{transform:scale(1.2,.76)}28%{transform:translateY(-15px) scale(.94,1.1)}52%{transform:translateY(-24px)}76%{transform:translateY(-12px) scale(.94,1.1)}90%{transform:scale(1.2,.76)}}
 @keyframes hop-side{0%,100%{transform:none}12%,88%{transform:scale(1.18,.8)}50%{transform:translateX(9px) scale(.95,1.08)}}
+@keyframes point-random{0%{opacity:0;transform:translate(90px,150px)}15%{opacity:1}70%{transform:none}80%{transform:scale(1.12,.8)}100%{opacity:1;transform:none}}
 @keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
 @keyframes grow{from{transform:scaleX(0)}to{transform:none}}
 @keyframes stamp{0%{opacity:0;transform:translateY(-14px) rotate(6deg) scale(1.5)}40%{opacity:1;transform:translateY(-20px) rotate(9deg) scale(1.75)}58%{transform:rotate(-4deg) scale(1.12,.8)}78%{transform:rotate(-4deg) scale(.97,1.06)}100%{opacity:1;transform:rotate(-4deg)}}
@@ -297,6 +298,7 @@ try { const theme = localStorage.getItem("theme"); if (theme) document.documentE
     <li><a href="../World of Twelve Sources.md">Sources</a>: every series, game and comic</li>
     <li><a href="../Statements/">Statements</a>: what the creators said</li>
     <li><a href="../Canon Conflicts.md">Canon conflicts</a>: where sources disagree</li>
+    <li><a href="#guide-mysteries">Lore mysteries</a>: what nobody has solved yet</li>
     <li><a href="../Translation Variants.md">Translations</a>: names in each language</li>
   </ul>
 </div></section>
@@ -312,7 +314,7 @@ try { const theme = localStorage.getItem("theme"); if (theme) document.documentE
       <ol>
         <li>Open <a href="../README.md" data-repo-home>the project on GitHub</a>. Press <b>Code</b>, then <b>Download ZIP</b>, and unzip it.</li>
         <li>Install <a href="https://obsidian.md">Obsidian</a>, a free app for linked notes.</li>
-        <li>Choose <b>Open folder as vault</b> and pick the unzipped folder. It asks about plugins because the vault has one, the <a href="#guide-timeline">lore timeline</a>.</li>
+        <li>Choose <b>Open folder as vault</b> and pick the unzipped folder. It asks about plugins because the vault has two, the <a href="#guide-timeline">lore timeline</a> and the <a href="#guide-mysteries">lore mysteries</a>.</li>
         <li>Open the note called <b>Home</b>.</li>
       </ol>
       <div class="example"><p><b>Try it:</b> press <kbd>Ctrl</kbd>+<kbd>O</kbd> (<kbd>Cmd</kbd>+<kbd>O</kbd> on a Mac), type <code>Nox</code> and press Enter. From his note, click <b>Eliacube</b> to read about the object behind his downfall.</p></div>
@@ -358,7 +360,7 @@ try { const theme = localStorage.getItem("theme"); if (theme) document.documentE
   </article>
 
   <article class="guide" id="guide-timeline">
-    <header><h3>Explore the lore timeline</h3><p>The vault has its own Obsidian plugin. It shows the whole history as a line of dots, and you wander from event to event.</p></header>
+    <header><h3>Explore the lore timeline</h3><p>The vault has its own Obsidian plugins. This one shows the whole history as a line of dots, and you wander from event to event.</p></header>
     <div class="scene"><div class="stage"><svg viewBox="0 0 400 260" role="img" aria-label="A line of dots, one for each event. A pointer clicks a dot and a card opens. It then clicks the name Qilby on the card, and three events with Qilby light up along the line.">
 <path d="M12 62H388" stroke="var(--line)" stroke-width="4" stroke-linecap="round"/><path class="line draw" style="--d:4.9s;--t:.7s" pathLength="1" d="M75 62H330"/><circle cx="28" cy="62" r="8" fill="var(--bg)" stroke="var(--soft)" stroke-width="2.5"/><circle cx="75" cy="62" r="8" fill="var(--bg)" stroke="var(--soft)" stroke-width="2.5"/><circle cx="120" cy="62" r="8" fill="var(--bg)" stroke="var(--soft)" stroke-width="2.5"/><circle cx="165" cy="62" r="8" fill="var(--bg)" stroke="var(--soft)" stroke-width="2.5"/><circle cx="210" cy="62" r="8" fill="var(--bg)" stroke="var(--soft)" stroke-width="2.5"/><circle cx="250" cy="62" r="8" fill="var(--bg)" stroke="var(--soft)" stroke-width="2.5"/><circle cx="290" cy="62" r="8" fill="var(--bg)" stroke="var(--soft)" stroke-width="2.5"/><circle cx="330" cy="62" r="8" fill="var(--bg)" stroke="var(--soft)" stroke-width="2.5"/><circle cx="372" cy="62" r="8" fill="var(--bg)" stroke="var(--soft)" stroke-width="2.5"/>
 
@@ -393,6 +395,46 @@ try { const theme = localStorage.getItem("theme"); if (theme) document.documentE
           <h4>Don't know where to start?</h4>
           <p>Press <b>Show me around</b>. The timeline points at one thing at a time, in ten short steps, and you can skip it whenever you like.</p>
           <p>Then try <b>Fun fact</b>. Each fact comes from a note in the vault, and <b>Open note</b> takes you to the rest of it.</p>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article class="guide" id="guide-mysteries">
+    <header><h3>Discover what nobody has solved</h3><p>The second plugin, Lore Mysteries, collects the open problems of the lore. You see the evidence and make up your own mind.</p></header>
+    <div class="scene"><div class="stage"><svg viewBox="0 0 400 260" role="img" aria-label="A pointer presses the button Random problem. A question drops in: how long before season 1 did Alibert retire? Two versions appear side by side, ten years and twelve years, and below them the words: you decide.">
+<rect class="box" x="120" y="10" width="160" height="38" rx="8"/><text x="200" y="34" class="on-btn">Random problem</text><g class="pop" style="--d:1.3s"><rect x="120" y="10" width="160" height="38" rx="8" fill="var(--accent)" stroke="var(--edge)" stroke-width="2"/><text x="200" y="34" class="on-btn" style="fill:var(--on-accent)">Random problem</text></g>
+<g class="pop" style="--d:1.8s"><rect class="box" x="30" y="66" width="340" height="150" rx="12"/><text x="200" y="94">How long before season 1</text><text x="200" y="114">did Alibert retire?</text></g>
+<g class="in" style="--d:2.8s"><rect x="50" y="132" width="140" height="66" rx="10" fill="var(--bg)" stroke="var(--line)" stroke-width="2"/><text class="sub" x="120" y="156">Version A</text><text x="120" y="182">Ten years</text></g>
+<g class="in" style="--d:2.8s"><rect x="210" y="132" width="140" height="66" rx="10" fill="var(--bg)" stroke="var(--line)" stroke-width="2"/><text class="sub" x="280" y="156">Version B</text><text x="280" y="182">Twelve years</text></g>
+<g class="in" style="--d:3.9s"><text x="200" y="246">You decide</text></g>
+<g transform="translate(262 34)"><g class="move" style="--go:point-random;--d:.3s;--t:1.3s"><path fill="var(--hit)" stroke="var(--edge)" stroke-width="2" stroke-linejoin="round" d="M0 0V23L6 18L10 27L15 25L11 16H18Z"/></g></g></svg></div><button type="button" class="again">Play again</button></div>
+    <div>
+      <ol>
+        <li>Click the <b>telescope</b> icon on the left side. The board opens, and <b>Show me around</b> gives you a short tour.</li>
+        <li>Pick a shelf, search a name, or press <b>Random problem</b>.</li>
+        <li>Read what each source says. The plugin never tells you who is right.</li>
+        <li>Follow <b>Where this could lead</b> to other cases about the same name.</li>
+      </ol>
+      <div class="example"><p><b>Do you know more?</b> Press <b>I know something about this</b>. It opens our form on GitHub, already filled in. Nothing is sent until you send it there. At the bottom of the board, <b>On GitHub</b> shows the open issues, and <b>Report a problem</b> opens all our forms.</p><p>It only reads the notes of this vault, and <a href="../.obsidian/plugins/lore-mysteries/main.js">its code</a> is open to read. If you don't see the icon, switch on <b>Lore Mysteries</b> in <b>Community plugins</b>.</p></div>
+    </div>
+    <div class="wide">
+      <h4>What is on the board</h4>
+      <dl class="uses">
+        <div><dt>Problems</dt><dd>Sources that disagree, questions nobody has answered, names without a note, and events without a year.</dd></div>
+        <div><dt>Just to discover</dt><dd>Facts that a wiki or the press tells and we have not checked yet. Nothing is wrong with them.</dd></div>
+      </dl>
+      <div class="names">
+        <div class="scene"><div class="stage"><svg viewBox="0 0 420 215" role="img" aria-label="A pointer moves down the four shelves and each one is explained. Sources disagree: two versions, one story. Nobody knows yet: questions without an answer. No note yet: names to write about. Year unknown: it happened, but when?">
+<rect class="box" x="8" y="10" width="150" height="36" rx="8"/><text x="83" y="33" class="on-btn">Sources disagree</text><g class="pop" style="--d:0.9s"><rect x="8" y="10" width="150" height="36" rx="8" fill="var(--accent)" stroke="var(--edge)" stroke-width="2"/><text x="83" y="33" class="on-btn" style="fill:var(--on-accent)">Sources disagree</text></g><g class="in" style="--d:1.05s"><text class="sub left" x="182" y="33">two versions, one story</text></g>
+<rect class="box" x="8" y="60" width="150" height="36" rx="8"/><text x="83" y="83" class="on-btn">Nobody knows yet</text><g class="pop" style="--d:2.0s"><rect x="8" y="60" width="150" height="36" rx="8" fill="var(--accent)" stroke="var(--edge)" stroke-width="2"/><text x="83" y="83" class="on-btn" style="fill:var(--on-accent)">Nobody knows yet</text></g><g class="in" style="--d:2.15s"><text class="sub left" x="182" y="83">questions without an answer</text></g>
+<rect class="box" x="8" y="110" width="150" height="36" rx="8"/><text x="83" y="133" class="on-btn">No note yet</text><g class="pop" style="--d:3.1s"><rect x="8" y="110" width="150" height="36" rx="8" fill="var(--accent)" stroke="var(--edge)" stroke-width="2"/><text x="83" y="133" class="on-btn" style="fill:var(--on-accent)">No note yet</text></g><g class="in" style="--d:3.25s"><text class="sub left" x="182" y="133">names to write about</text></g>
+<rect class="box" x="8" y="160" width="150" height="36" rx="8"/><text x="83" y="183" class="on-btn">Year unknown</text><g class="pop" style="--d:4.2s"><rect x="8" y="160" width="150" height="36" rx="8" fill="var(--accent)" stroke="var(--edge)" stroke-width="2"/><text x="83" y="183" class="on-btn" style="fill:var(--on-accent)">Year unknown</text></g><g class="in" style="--d:4.35s"><text class="sub left" x="182" y="183">it happened, but when?</text></g>
+<g transform="translate(142 182)"><g class="move" style="--go:point-buttons;--d:.3s;--t:4s"><path fill="var(--hit)" stroke="var(--edge)" stroke-width="2" stroke-linejoin="round" d="M0 0V23L6 18L10 27L15 25L11 16H18Z"/></g></g></svg></div><button type="button" class="again">Play again</button></div>
+        <div>
+          <h4>First time here?</h4>
+          <p>Press <b>Show me around</b> on the board. It points at one thing at a time, in eight short steps, and you can skip it whenever you like.</p>
+          <p>Then press <b>Random problem</b> and see where it leads you.</p>
         </div>
       </div>
     </div>
@@ -495,6 +537,18 @@ Read Rules.md first, then use Home.md to find your way around.
       <p>You don't have to fix anything yourself. Everyone can read issues, so don't put private things in them.</p>
       <p><a href="#help">Pick a form</a></p>
     </div>
+    <div class="wide">
+      <h4>What the labels mean</h4>
+      <p>A label shows what an issue needs. The form adds the first one, and we add the others. Click one to see its open issues.</p>
+      <dl class="uses">
+        <div><dt><a href="../README.md#help-out" data-label="mistake">mistake</a></dt><dd>A wrong fact, a typo, a dead link or a bad translation.</dd></div>
+        <div><dt><a href="../README.md#help-out" data-label="new lore">new lore</a></dt><dd>A fact or source the vault doesn't have yet.</dd></div>
+        <div><dt><a href="../README.md#help-out" data-label="research">research</a></dt><dd>An open question or a missing note.</dd></div>
+        <div><dt><a href="../README.md#help-out" data-label="needs source">needs source</a></dt><dd>We can't check it yet. A link or a page number helps.</dd></div>
+        <div><dt><a href="../README.md#help-out" data-label="sources disagree">sources disagree</a></dt><dd>Two sources tell it differently.</dd></div>
+        <div><dt><a href="../README.md#help-out" data-label="translation">translation</a></dt><dd>French and English don't match.</dd></div>
+      </dl>
+    </div>
   </article>
 
   <article class="guide" id="guide-edit">
@@ -531,7 +585,7 @@ Read Rules.md first, then use Home.md to find your way around.
     <a href="../README.md#help-out" data-issue="2-new-lore.yml"><strong>Share new lore</strong>A fact, a name or a source the vault is missing.</a>
     <a href="../README.md#help-out" data-issue="3-research.yml"><strong>Suggest research</strong>An open question for someone to look into.</a>
   </div>
-  <p>Looking for a task? <a href="../Research help/Gaps.md">Gaps</a> lists what is still missing, and <a href="../Rules.md">Rules</a> explains how notes are written.</p>
+  <p>Looking for a task? Press <b>Random problem</b> in the <a href="#guide-mysteries">lore mysteries</a>, or open <a href="../Research help/Gaps.md">Gaps</a>, the list of what is still missing. On GitHub, look for issues with the label <a href="../README.md#help-out" data-label="research">research</a> or <a href="../README.md#help-out" data-label="needs source">needs source</a>. <a href="../Rules.md">Rules</a> explains how notes are written.</p>
 </div></section>
 </main>
 
@@ -558,6 +612,7 @@ if (repo) {
   for (const a of document.querySelectorAll('a[href^="../"]')) {
     const path = a.getAttribute("href").slice(3);
     if (a.dataset.issue) a.href = base + "/issues/new?template=" + a.dataset.issue;
+    else if (a.dataset.label) a.href = base + "/issues?q=" + encodeURIComponent(`is:issue is:open label:"${a.dataset.label}"`);
     else if ("repoHome" in a.dataset) a.href = base;
     else a.href = base + (path.endsWith("/") ? "/tree/HEAD/" : "/blob/HEAD/") + path;
   }

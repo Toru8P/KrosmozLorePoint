@@ -1,0 +1,9 @@
+{
+  "id": "lore-mysteries",
+  "name": "Lore Mysteries",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Discover what is still unsolved in the lore of the Krosmoz and weigh the evidence yourself. Reads the notes of this vault and never changes them.",
+  "author": "KrosmozLorePoint",
+  "isDesktopOnly": false
+}

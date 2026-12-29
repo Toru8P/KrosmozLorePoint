@@ -1,0 +1,111 @@
+/* Colours follow the guide page of the vault (docs/index.html) and the Lore Timeline. */
+.lore-mysteries {
+  --lm-bg: #edf5f3; --lm-panel: #fff; --lm-ink: #12302f; --lm-soft: #48625f; --lm-line: #c3d8d3;
+  --lm-accent: #08756b; --lm-on: #fff; --lm-edge: #0f3b39; --lm-focus: #8a5300;
+  --lm-conflict: #8a5300; --lm-unknown: #6b4aa5; --lm-missing: #2b69a8; --lm-year: #08756b;
+}
+.theme-dark .lore-mysteries {
+  --lm-bg: #0c1d1d; --lm-panel: #142a2a; --lm-ink: #e2f0ec; --lm-soft: #a3bfb9; --lm-line: #2b4745;
+  --lm-accent: #5fd3c1; --lm-on: #06201e; --lm-edge: #030c0c; --lm-focus: #f0b45c;
+  --lm-conflict: #f0b45c; --lm-unknown: #b59be6; --lm-missing: #79b2ee; --lm-year: #5fd3c1;
+}
+.lore-mysteries .is-conflict { --kind: var(--lm-conflict); }
+.lore-mysteries .is-unknown { --kind: var(--lm-unknown); }
+.lore-mysteries .is-missing { --kind: var(--lm-missing); }
+.lore-mysteries .is-year { --kind: var(--lm-year); }
+.lore-mysteries .is-discover { --kind: var(--lm-soft); }
+
+.workspace-leaf-content[data-type="lore-mysteries"] .view-content.lore-mysteries { position: relative; display: flex; flex-direction: column; padding: 0; overflow: hidden; background: var(--lm-bg); color: var(--lm-ink); container-type: inline-size; }
+.lore-mysteries h2, .lore-mysteries h3 { font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif; color: var(--lm-ink); line-height: 1.25; }
+.lore-mysteries h2 { font-size: 1.55em; margin: 0 0 .4em; text-wrap: balance; }
+.lore-mysteries h2:focus { outline: none; }
+.lore-mysteries h3 { font-size: 1.05em; margin: 1.4em 0 .4em; }
+.lore-mysteries p { margin: 0 0 .7em; }
+.lore-mysteries ul { margin: 0 0 .7em; padding-inline-start: 1.3em; }
+.lore-mysteries li { margin-bottom: .5em; }
+.lore-mysteries blockquote { margin: 0 0 .7em; padding-inline-start: 1em; border-inline-start: 4px solid var(--lm-line); }
+.lore-mysteries a { color: var(--lm-accent); overflow-wrap: anywhere; }
+.lm-soft { color: var(--lm-soft); }
+
+.lore-mysteries button { height: auto; padding: 6px 14px; background: var(--lm-panel); color: var(--lm-ink); border: 1px solid var(--lm-edge); border-radius: 8px; box-shadow: none; font-size: 1em; cursor: pointer; }
+.theme-dark .lore-mysteries button { border-color: var(--lm-line); }
+.lore-mysteries button:disabled { opacity: .5; cursor: default; }
+.lore-mysteries button.lm-main { background: var(--lm-accent); color: var(--lm-on); border-color: var(--lm-edge); font-weight: 600; box-shadow: 2px 3px 0 var(--lm-edge); }
+.lore-mysteries button.lm-main:active { transform: translate(2px, 3px); box-shadow: none; }
+.lore-mysteries button.lm-name { display: inline; padding: 0; background: none; border: 0; border-radius: 2px; color: var(--lm-accent); font: inherit; white-space: normal; text-align: start; text-decoration: underline; text-underline-offset: .18em; }
+.lore-mysteries :is(button, a, input, select, summary):focus-visible { outline: 3px solid var(--lm-focus); outline-offset: 2px; }
+
+.lm-bar { flex: none; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; padding: 10px 14px; background: var(--lm-panel); border-bottom: 1px solid var(--lm-line); }
+.lm-search { position: relative; flex: 1 1 180px; max-width: 420px; margin-inline-end: auto; }
+.lm-search input { width: 100%; }
+.lm-results { position: absolute; z-index: 5; top: calc(100% + 4px); inset-inline: 0; max-height: 340px; overflow: auto; background: var(--lm-panel); border: 1px solid var(--lm-edge); border-radius: 8px; box-shadow: 3px 4px 0 var(--lm-edge); }
+.lm-hear { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.lm-result, .lm-none { padding: 6px 10px; }
+.lm-result { cursor: pointer; }
+.lm-result small { color: var(--lm-soft); }
+.lm-result.is-on, .lm-result:hover { background: var(--lm-bg); }
+
+.lm-page { flex: 1; min-height: 0; overflow: auto; }
+.lm-inner { max-width: 860px; margin: 0 auto; padding: 26px 20px 60px; }
+.lm-shape { flex: none; width: 30px; height: 30px; fill: none; stroke: var(--kind); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+.lm-shelves { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; margin-top: 20px; }
+.lore-mysteries button.lm-shelf { display: grid; grid-template-columns: auto 1fr; align-items: center; justify-content: start; gap: 4px 12px; width: 100%; padding: 16px 18px; text-align: start; white-space: normal; border: 2px solid var(--lm-edge); border-radius: 12px; box-shadow: 4px 5px 0 var(--lm-edge); transition: transform .15s ease-out, box-shadow .15s ease-out; }
+.theme-dark .lore-mysteries button.lm-shelf { border-color: var(--lm-line); }
+.lore-mysteries button.lm-shelf:hover:enabled { transform: translate(-2px, -3px); box-shadow: 6px 8px 0 var(--lm-edge); }
+.lm-shelf .lm-shape { width: 38px; height: 38px; }
+.lm-count { font: 700 1.9em "Trebuchet MS", "Segoe UI", sans-serif; line-height: 1; }
+.lm-shelf-name { grid-column: 1 / -1; margin-top: 6px; font-weight: 700; font-size: 1.1em; }
+.lm-shelf .lm-soft { grid-column: 1 / -1; line-height: 1.4; }
+.lore-mysteries h3.lm-apart { margin-top: 2.2em; }
+.lore-mysteries button.lm-shelf.is-discover { background: transparent; border: 1px solid var(--lm-line); box-shadow: none; }
+.lm-shelf.is-discover .lm-count { font-size: 1.3em; font-weight: 400; }
+
+.lm-filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 8px; }
+.lm-filters input { flex: 1 1 200px; }
+.lm-rows { display: flex; flex-direction: column; gap: 8px; margin-top: 10px; }
+.lore-mysteries button.lm-row { display: flex; flex-direction: column; align-items: flex-start; justify-content: flex-start; gap: 2px; width: 100%; padding: 9px 14px; text-align: start; white-space: normal; line-height: 1.4; border-color: var(--lm-line); border-inline-start: 5px solid var(--kind); }
+.lore-mysteries button.lm-row:hover { border-color: var(--lm-accent); border-inline-start-color: var(--kind); }
+.lore-mysteries button.lm-row.is-discover { background: transparent; border-inline-start-width: 1px; }
+.lm-row-title { font-weight: 600; }
+.is-discover .lm-row-title { font-weight: 400; }
+.lm-row .lm-soft, .lm-tag { font-size: .92em; }
+.lm-tag { color: var(--lm-soft); }
+.lore-mysteries button.lm-more { align-self: center; }
+
+.lm-case { padding: 22px 24px; background: var(--lm-panel); border: 2px solid var(--lm-edge); border-radius: 14px; box-shadow: 4px 5px 0 var(--lm-edge); }
+.theme-dark .lm-case { border-color: var(--lm-line); }
+.lm-case.is-discover { border: 1px solid var(--lm-line); box-shadow: none; }
+.lm-case.is-new { animation: lm-drop .38s cubic-bezier(.3, 1.4, .5, 1); }
+@keyframes lm-drop { from { transform: translateY(-22px); opacity: 0; } }
+.lm-kind { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; color: var(--kind); font-weight: 600; }
+.lm-calm { color: var(--lm-soft); }
+.lm-versions { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; margin: 14px 0; }
+.lm-version { display: flex; flex-direction: column; padding: 14px 16px; background: var(--lm-bg); border: 1px solid var(--lm-line); border-radius: 10px; }
+.lore-mysteries .lm-version h3 { margin-top: 0; }
+.lm-version .lm-source { margin-top: auto; }
+.lm-source { color: var(--lm-soft); font-size: .92em; }
+.lore-mysteries dl { display: grid; grid-template-columns: minmax(90px, auto) 1fr; gap: 6px 18px; margin: 12px 0; }
+.lore-mysteries dt { color: var(--lm-soft); }
+.lore-mysteries dd { margin: 0; overflow-wrap: anywhere; }
+.lore-mysteries summary { cursor: pointer; font-weight: 600; margin-bottom: 8px; }
+.lm-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-top: 18px; }
+.lm-issues { margin-top: 0; }
+.lm-steps { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 16px; }
+
+.lm-tour { position: absolute; inset: 0; z-index: 8; overflow: hidden; }
+.lm-spot { position: absolute; border-radius: 10px; outline: 3px solid var(--lm-accent); box-shadow: 0 0 0 9999px rgba(3, 12, 12, .62); }
+.lm-bubble { position: absolute; width: min(360px, calc(100% - 16px)); padding: 16px 18px; background: var(--lm-panel); border: 2px solid var(--lm-edge); border-radius: 12px; box-shadow: 4px 5px 0 var(--lm-edge); }
+.theme-dark .lm-bubble { border-color: var(--lm-accent); }
+.lore-mysteries .lm-bubble h2 { font-size: 1.2em; margin: 2px 0 .3em; }
+
+@container (max-width: 480px) {
+  .lm-inner { padding: 18px 12px 40px; }
+  .lm-case { padding: 16px; }
+  .lore-mysteries dl { grid-template-columns: 1fr; gap: 2px; }
+  .lore-mysteries dd { margin-bottom: 8px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lore-mysteries *, .lm-case.is-new { animation: none; transition: none; }
+  .lore-mysteries button.lm-shelf:hover:enabled { transform: none; }
+}

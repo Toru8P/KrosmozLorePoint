@@ -3,8 +3,9 @@
 .obsidian/graph.json
 .obsidian/cache
 .obsidian/plugins/*
-# The one plugin that belongs to the vault. Its data.json only holds your own view settings.
+# The two plugins that belong to the vault. The timeline's data.json only holds your own view settings.
 !.obsidian/plugins/lore-timeline/
+!.obsidian/plugins/lore-mysteries/
 .obsidian/plugins/lore-timeline/data.json
 .trash/
 
