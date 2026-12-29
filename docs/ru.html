@@ -14,7 +14,7 @@
 :root{
   color-scheme:light;
   --bg:#edf5f3;--panel:#fff;--ink:#12302f;--soft:#48625f;--line:#c3d8d3;--accent:#08756b;--on-accent:#fff;--deep:#103c3a;--on-deep:#e9f7f3;--deep-soft:#a9cdc5;--edge:#0f3b39;--official:#08756b;--staff:#5746a8;--reported:#8a5300;--community:#a5325c;--wave:#1a6660;--wave2:#1f756d;--main:#7fe3d2;--on-main:#06201e;--hit:#b5f5e6;--on-hit:#0f3b39;
-  --head:"Trebuchet MS","Segoe UI",system-ui,sans-serif;
+  --head:"Segoe UI Variable Display","Segoe UI",system-ui,Roboto,sans-serif;
 }
 /* Without a picked theme the page follows the device. */
 @media (prefers-color-scheme:dark){:root:not([data-theme]){color-scheme:dark;--bg:#0c1d1d;--panel:#142a2a;--ink:#e2f0ec;--soft:#a3bfb9;--line:#2b4745;--accent:#5fd3c1;--on-accent:#06201e;--deep:#143836;--edge:#030c0c;--official:#5fd3c1;--staff:#b6a8ff;--reported:#f0b45c;--community:#f593b5;}}
@@ -298,7 +298,7 @@ try { const theme = localStorage.getItem("theme"); if (theme) document.documentE
 
 <main>
 <section id="about"><div class="wrap"><blockquote class="creator">
-  <p>Мы не используем ИИ, чтобы создавать новые рисунки или что-то подобное. Смысл этого проекта: лор, лор, лор и ещё раз лор, больше ничего.</p>
+  <p>ИИ здесь не создаёт новые рисунки и ничего подобного. Смысл этого проекта: лор, лор, лор и ещё раз лор, больше ничего.</p>
   <p>Как создатель, я хочу, чтобы было место, где люди могут видеть связи, искать информацию, проверять и находить нужные знания. Это про помощь. Это не про политику, конфликты или споры на любые темы, кроме лора, конечно :D</p>
   <p class="by">Создатель KrosmozLorePoint</p>
 </blockquote></div></section>
@@ -331,7 +331,7 @@ try { const theme = localStorage.getItem("theme"); if (theme) document.documentE
 
 <section id="guides"><div class="wrap">
   <h2>Гайды</h2>
-  <p>В каждом есть настоящий пример из базы. Кнопки названы по-английски. Если ваш Obsidian на русском, в нём они будут переведены.</p>
+  <p>В каждом есть настоящий пример из базы. Кнопки Obsidian и GitHub названы по-английски. Если ваш Obsidian на русском, в нём они будут переведены. Два наших плагина говорят по-русски.</p>
 
   <article class="guide" id="guide-obsidian">
     <header><h3>Откройте базу на компьютере</h3><p>Так удобнее всего читать. Каждое имя становится ссылкой, на которую можно нажать.</p></header>
@@ -401,26 +401,26 @@ try { const theme = localStorage.getItem("theme"); if (theme) document.documentE
         <li>Нажмите на точку, чтобы прочитать, что случилось. В точке с числом несколько событий: нажмите, чтобы приблизить.</li>
         <li>Нажмите на имя в карточке. Подсветится всё, в чём оно участвовало.</li>
       </ol>
-      <div class="example"><p><b>Отказались от плагинов раньше?</b> Откройте <b>Settings</b>, затем <b>Community plugins</b> и включите их. Потом включите <b>Lore Timeline</b>.</p><p>Плагин только читает заметки этой базы. Он никогда их не меняет и не выходит в интернет, а <a href="../.obsidian/plugins/lore-timeline/main.js">его код</a> открыт для всех.</p></div>
+      <div class="example"><p><b>Отказались от плагинов раньше?</b> Откройте <b>Settings</b>, затем <b>Community plugins</b> и включите их. Потом включите <b>Lore Timeline</b>.</p><p>Плагин только читает заметки этой базы. Он никогда их не меняет и не выходит в интернет. Язык меняют кнопки EN · FR · RU вверху. Исходный <a href="../.obsidian/plugins/lore-timeline/main.js">код плагина</a> открыт для всех.</p></div>
     </div>
     <div class="wide">
       <h4>Три способа смотреть</h4>
       <dl class="uses">
-        <div><dt>Lore map</dt><dd>Карта лора: вся история на одной линии. Пунктирная точка значит, что ни один источник не называет год, а <b>!</b> значит, что источники расходятся.</dd></div>
-        <div><dt>Walk the story</dt><dd>Прогулка по истории: одно событие за раз и пути к тому, что было до, что было после и кто ещё там был.</dd></div>
-        <div><dt>Games, series and books</dt><dd>Игры, сериалы и книги: что и когда вышло в реальном мире. Нажмите на автора, чтобы подсветить все его работы.</dd></div>
+        <div><dt>Карта лора</dt><dd>Вся история на одной линии. Пунктирная точка значит, что ни один источник не называет год, а <b>!</b> значит, что источники расходятся.</dd></div>
+        <div><dt>Прогулка по истории</dt><dd>Одно событие за раз и пути к тому, что было до, что было после и кто ещё там был.</dd></div>
+        <div><dt>Игры, сериалы и книги</dt><dd>Что и когда вышло в реальном мире. Нажмите на автора, чтобы подсветить все его работы.</dd></div>
       </dl>
       <div class="names">
-        <div class="scene"><div class="stage"><svg viewBox="0 0 420 215" role="img" aria-label="Указатель проходит по четырём кнопкам: Lore map, выбрать вид. Surprise me, событие, которого вы не видели. Fun fact, факт с источником. Show me around, короткая экскурсия.">
-<rect class="box" x="8" y="10" width="140" height="36" rx="8"/><text x="78" y="33" class="on-btn">Lore map</text><g class="pop" style="--d:0.9s"><rect x="8" y="10" width="140" height="36" rx="8" fill="var(--accent)" stroke="var(--edge)" stroke-width="2"/><text x="78" y="33" class="on-btn" style="fill:var(--on-accent)">Lore map</text></g><g class="in" style="--d:1.05s"><text class="sub left" x="176" y="33">выберите один из трёх видов</text></g>
-<rect class="box" x="8" y="60" width="140" height="36" rx="8"/><text x="78" y="83" class="on-btn">Surprise me</text><g class="pop" style="--d:2.0s"><rect x="8" y="60" width="140" height="36" rx="8" fill="var(--accent)" stroke="var(--edge)" stroke-width="2"/><text x="78" y="83" class="on-btn" style="fill:var(--on-accent)">Surprise me</text></g><g class="in" style="--d:2.15s"><text class="sub left" x="176" y="83">событие, которого вы не видели</text></g>
-<rect class="box" x="8" y="110" width="140" height="36" rx="8"/><text x="78" y="133" class="on-btn">Fun fact</text><g class="pop" style="--d:3.1s"><rect x="8" y="110" width="140" height="36" rx="8" fill="var(--accent)" stroke="var(--edge)" stroke-width="2"/><text x="78" y="133" class="on-btn" style="fill:var(--on-accent)">Fun fact</text></g><g class="in" style="--d:3.25s"><text class="sub left" x="176" y="133">один факт, всегда с источником</text></g>
-<rect class="box" x="8" y="160" width="140" height="36" rx="8"/><text x="78" y="183" class="on-btn">Show me around</text><g class="pop" style="--d:4.2s"><rect x="8" y="160" width="140" height="36" rx="8" fill="var(--accent)" stroke="var(--edge)" stroke-width="2"/><text x="78" y="183" class="on-btn" style="fill:var(--on-accent)">Show me around</text></g><g class="in" style="--d:4.35s"><text class="sub left" x="176" y="183">короткая экскурсия, начните тут</text></g>
+        <div class="scene"><div class="stage"><svg viewBox="0 0 420 215" role="img" aria-label="Указатель проходит по четырём кнопкам: Карта лора, выбрать вид. Удиви меня, событие, которого вы не видели. Интересный факт, факт с источником. Экскурсия, короткая экскурсия.">
+<rect class="box" x="8" y="10" width="140" height="36" rx="8"/><text x="78" y="33" class="on-btn">Карта лора</text><g class="pop" style="--d:0.9s"><rect x="8" y="10" width="140" height="36" rx="8" fill="var(--accent)" stroke="var(--edge)" stroke-width="2"/><text x="78" y="33" class="on-btn" style="fill:var(--on-accent)">Карта лора</text></g><g class="in" style="--d:1.05s"><text class="sub left" x="176" y="33">выберите один из трёх видов</text></g>
+<rect class="box" x="8" y="60" width="140" height="36" rx="8"/><text x="78" y="83" class="on-btn">Удиви меня</text><g class="pop" style="--d:2.0s"><rect x="8" y="60" width="140" height="36" rx="8" fill="var(--accent)" stroke="var(--edge)" stroke-width="2"/><text x="78" y="83" class="on-btn" style="fill:var(--on-accent)">Удиви меня</text></g><g class="in" style="--d:2.15s"><text class="sub left" x="176" y="83">событие, которого вы не видели</text></g>
+<rect class="box" x="8" y="110" width="140" height="36" rx="8"/><text x="78" y="133" class="on-btn">Интересный факт</text><g class="pop" style="--d:3.1s"><rect x="8" y="110" width="140" height="36" rx="8" fill="var(--accent)" stroke="var(--edge)" stroke-width="2"/><text x="78" y="133" class="on-btn" style="fill:var(--on-accent)">Интересный факт</text></g><g class="in" style="--d:3.25s"><text class="sub left" x="176" y="133">один факт, всегда с источником</text></g>
+<rect class="box" x="8" y="160" width="140" height="36" rx="8"/><text x="78" y="183" class="on-btn">Экскурсия</text><g class="pop" style="--d:4.2s"><rect x="8" y="160" width="140" height="36" rx="8" fill="var(--accent)" stroke="var(--edge)" stroke-width="2"/><text x="78" y="183" class="on-btn" style="fill:var(--on-accent)">Экскурсия</text></g><g class="in" style="--d:4.35s"><text class="sub left" x="176" y="183">короткая экскурсия, начните тут</text></g>
 <g transform="translate(132 182)"><g class="move" style="--go:point-buttons;--d:.3s;--t:4s"><path fill="var(--hit)" stroke="var(--edge)" stroke-width="2" stroke-linejoin="round" d="M0 0V23L6 18L10 27L15 25L11 16H18Z"/></g></g></svg></div><button type="button" class="again">Ещё раз</button></div>
         <div>
           <h4>Не знаете, с чего начать?</h4>
-          <p>Нажмите <b>Show me around</b> (покажите мне всё). Хронология покажет всё по очереди за десять коротких шагов. Пропустить можно в любой момент.</p>
-          <p>Потом попробуйте <b>Fun fact</b> (интересный факт). Каждый факт взят из заметки базы, а <b>Open note</b> откроет её целиком.</p>
+          <p>Нажмите <b>Экскурсия</b>. Хронология покажет всё по очереди за десять коротких шагов. Пропустить можно в любой момент.</p>
+          <p>Потом попробуйте <b>Интересный факт</b>. Каждый факт взят из заметки базы, а <b>Открыть заметку</b> откроет её целиком.</p>
         </div>
       </div>
     </div>
@@ -428,13 +428,13 @@ try { const theme = localStorage.getItem("theme"); if (theme) document.documentE
 
   <article class="guide" id="guide-mysteries">
     <header><h3>Узнайте, что ещё никто не разгадал</h3><p>Второй плагин, Lore Mysteries, собирает открытые вопросы лора. Вы видите доводы и решаете сами.</p></header>
-    <div class="scene"><div class="stage"><svg viewBox="0 0 400 354" role="img" aria-label="Четыре полки. Указатель нажимает Random problem, и огонёк останавливается на Sources disagree. Появляется загадка: за сколько лет до 1 сезона Алибер ушёл на покой? Сталкиваются две версии, 10 и 12 лет. Печать: решать вам. Ниже две похожие загадки: фамилия Алибера и год, когда нашли Юго.">
+    <div class="scene"><div class="stage"><svg viewBox="0 0 400 354" role="img" aria-label="Четыре полки. Указатель нажимает Случайная загадка, и огонёк останавливается на Источники спорят. Появляется загадка: за сколько лет до 1 сезона Алибер ушёл на покой? Сталкиваются две версии, 10 и 12 лет. Печать: решать вам. Ниже две похожие загадки: фамилия Алибера и год, когда нашли Юго.">
 <g class="in" style="--d:0.0s"><g class="act" style="--go:hop;--d:3.05s;--t:0.55s"><rect class="box" x="24" y="8" width="82" height="52" rx="10"/><g transform="translate(50 19) scale(1.25)"><path class="icon" style="stroke:var(--reported);stroke-width:2" d="M10 3A9 9 0 0 0 10 21ZM14 3A9 9 0 0 1 14 21Z"/></g></g></g>
 <g class="in" style="--d:0.1s"><rect class="box" x="114" y="8" width="82" height="52" rx="10"/><g transform="translate(140 19) scale(1.25)"><path class="icon" style="stroke:var(--staff);stroke-width:2" d="M12 3C16.4 3 19.4 9.5 19.4 14.1C19.4 18.2 16.2 21 12 21C7.8 21 4.6 18.2 4.6 14.1C4.6 9.5 7.6 3 12 3ZM9.5 11.5A2.5 2.5 0 1 1 12 14V15.2M12 17.6V17.8"/></g></g>
 <g class="in" style="--d:0.2s"><rect class="box" x="204" y="8" width="82" height="52" rx="10"/><g transform="translate(230 19) scale(1.25)"><path class="icon" style="stroke:var(--community);stroke-width:2" d="M5 3H15L19 7V21H5ZM15 3V7H19M9 14H15M12 11V17"/></g></g>
 <g class="in" style="--d:0.3s"><rect class="box" x="294" y="8" width="82" height="52" rx="10"/><g transform="translate(320 19) scale(1.25)"><path class="icon" style="stroke:var(--accent);stroke-width:2" d="M6 3H18M6 21H18M7.5 3C7.5 9 16.5 15 16.5 21M16.5 3C16.5 9 7.5 15 7.5 21"/></g></g>
 <g class="move flat" style="--go:luck;--d:1.4s;--t:1.65s"><rect x="21" y="5" width="88" height="58" rx="12" fill="none" stroke="var(--accent)" stroke-width="4"/></g>
-<g class="act" style="--go:push;--d:1.15s;--t:0.4s"><rect x="120" y="76" width="160" height="36" rx="8" fill="var(--accent)" stroke="var(--edge)" stroke-width="2"/><text x="200" y="99" class="on-btn" style="fill:var(--on-accent)">Random problem</text></g>
+<g class="act" style="--go:push;--d:1.15s;--t:0.4s"><rect x="120" y="76" width="160" height="36" rx="8" fill="var(--accent)" stroke="var(--edge)" stroke-width="2"/><text x="200" y="99" class="on-btn" style="fill:var(--on-accent)">Случайная загадка</text></g>
 <path class="line draw" pathLength="1" style="--d:8.8s;--t:.45s;stroke:var(--staff);stroke-width:4" d="M106 262V296"/><g class="pop" style="--d:9.200000000000001s"><rect class="box" x="24" y="296" width="164" height="50" rx="10"/><g transform="translate(34.8 307.8) scale(1.1)"><path class="icon" style="stroke:var(--staff);stroke-width:2" d="M12 3C16.4 3 19.4 9.5 19.4 14.1C19.4 18.2 16.2 21 12 21C7.8 21 4.6 18.2 4.6 14.1C4.6 9.5 7.6 3 12 3ZM9.5 11.5A2.5 2.5 0 1 1 12 14V15.2M12 17.6V17.8"/></g><text class="sub left" x="70" y="317">Какая фамилия</text><text class="sub left" x="70" y="335">у Алибера?</text></g>
 <path class="line draw" pathLength="1" style="--d:9.2s;--t:.45s;stroke:var(--reported);stroke-width:4" d="M294 262V296"/><g class="pop" style="--d:9.6s"><rect class="box" x="212" y="296" width="164" height="50" rx="10"/><g transform="translate(222.8 307.8) scale(1.1)"><path class="icon" style="stroke:var(--reported);stroke-width:2" d="M10 3A9 9 0 0 0 10 21ZM14 3A9 9 0 0 1 14 21Z"/></g><text class="sub left" x="258" y="317">В каком году</text><text class="sub left" x="258" y="335">нашли Юго?</text></g>
 <g class="pop" style="--d:3.95s"><rect class="box" x="24" y="126" width="352" height="134" rx="12"/><text x="200" y="152">За сколько до 1 сезона</text><text x="200" y="172">Алибер ушёл на покой?</text></g>
@@ -444,34 +444,34 @@ try { const theme = localStorage.getItem("theme"); if (theme) document.documentE
 <g transform="translate(262 92)"><g class="move" style="--go:ponder;--d:0.3s;--t:7.7s"><path fill="var(--hit)" stroke="var(--edge)" stroke-width="2" stroke-linejoin="round" d="M0 0V23L6 18L10 27L15 25L11 16H18Z"/></g></g></svg></div><button type="button" class="again">Ещё раз</button></div>
     <div>
       <ol>
-        <li>Нажмите на значок <b>телескопа</b> слева. Откроется доска, а <b>Show me around</b> проведёт короткую экскурсию.</li>
-        <li>Выберите полку, найдите имя или нажмите <b>Random problem</b>.</li>
+        <li>Нажмите на значок <b>телескопа</b> слева. Откроется доска, а <b>Экскурсия</b> коротко всё покажет.</li>
+        <li>Выберите полку, найдите имя или нажмите <b>Случайная загадка</b>.</li>
         <li>Прочитайте, что говорит каждый источник. Плагин никогда не решает, кто прав.</li>
-        <li>Загляните в <b>Where this could lead</b> (куда это может привести): там другие загадки о том же имени.</li>
+        <li>Загляните в раздел <b>Куда это может привести</b>: там другие загадки о том же имени.</li>
       </ol>
-      <div class="example"><p><b>Знаете больше?</b> Нажмите <b>I know something about this</b>. На GitHub откроется наша английская форма, уже частично заполненная. Ничего не отправится, пока вы сами не отправите, и отвечать можно по-русски. Внизу доски <b>On GitHub</b> показывает открытые обращения, а <b>Report a problem</b> открывает все наши формы.</p><p>Плагин только читает заметки этой базы, а <a href="../.obsidian/plugins/lore-mysteries/main.js">его код</a> открыт для всех. Если значка нет, включите <b>Lore Mysteries</b> в разделе <b>Community plugins</b>.</p></div>
+      <div class="example"><p><b>Знаете больше?</b> Нажмите <b>Я знаю больше</b>. На GitHub откроется наша форма на русском, уже частично заполненная. Ничего не отправится, пока вы сами не отправите. Внизу доски раздел <b>На GitHub</b> показывает открытые обращения, а <b>Сообщить о проблеме</b> открывает все наши формы.</p><p>Плагин только читает заметки этой базы, а <a href="../.obsidian/plugins/lore-mysteries/main.js">его код</a> открыт для всех. Если значка нет, включите <b>Lore Mysteries</b> в разделе <b>Community plugins</b>.</p></div>
     </div>
     <div class="wide">
       <h4>Что есть на доске</h4>
       <dl class="uses">
-        <div><dt>Problems</dt><dd>Проблемы: источники расходятся, на вопрос нет ответа, об имени нет заметки, у события нет года.</dd></div>
-        <div><dt>Just to discover</dt><dd>Просто интересное: факты из вики или прессы, которые мы ещё не проверили. Это не значит, что они неверны.</dd></div>
+        <div><dt>Загадки</dt><dd>Источники расходятся, на вопрос нет ответа, об имени нет заметки, у события нет года.</dd></div>
+        <div><dt>Просто интересное</dt><dd>Факты из вики или прессы, которые мы ещё не проверили. Это не значит, что они неверны.</dd></div>
       </dl>
       <div class="names">
-        <div class="scene"><div class="stage"><svg viewBox="0 0 430 206" role="img" aria-label="Указатель нажимает на четыре полки. Sources disagree: A и B сталкиваются. Nobody knows yet: яйцо качается и показывает вопросительный знак. No note yet: рисуется пустая страница. Year unknown: переворачиваются песочные часы.">
-<rect class="box" x="8" y="10" width="150" height="36" rx="8"/><text x="83" y="33" class="on-btn">Sources disagree</text><g class="pop" style="--d:0.9s"><rect x="8" y="10" width="150" height="36" rx="8" fill="var(--accent)" stroke="var(--edge)" stroke-width="2"/><text x="83" y="33" class="on-btn" style="fill:var(--on-accent)">Sources disagree</text></g><g class="in" style="--d:1.05s"><text class="sub left" x="174" y="33">две версии, одна история</text></g>
+        <div class="scene"><div class="stage"><svg viewBox="0 0 430 206" role="img" aria-label="Указатель нажимает на четыре полки. Источники спорят: A и B сталкиваются. Никто пока не знает: яйцо качается и показывает вопросительный знак. Заметки ещё нет: рисуется пустая страница. Год неизвестен: переворачиваются песочные часы.">
+<rect class="box" x="8" y="10" width="150" height="36" rx="8"/><text x="83" y="33" class="on-btn">Источники спорят</text><g class="pop" style="--d:0.9s"><rect x="8" y="10" width="150" height="36" rx="8" fill="var(--accent)" stroke="var(--edge)" stroke-width="2"/><text x="83" y="33" class="on-btn" style="fill:var(--on-accent)">Источники спорят</text></g><g class="in" style="--d:1.05s"><text class="sub left" x="174" y="33">две версии, одна история</text></g>
 <g class="act" style="--go:clash-a;--d:1.2s;--t:2.2s"><rect x="362" y="15" width="26" height="26" rx="6" fill="var(--bg)" stroke="var(--reported)" stroke-width="2.5"/><text x="375" y="33.5" class="on-btn">A</text></g><g class="act" style="--go:clash-b;--d:1.2s;--t:2.2s"><rect x="396" y="15" width="26" height="26" rx="6" fill="var(--bg)" stroke="var(--reported)" stroke-width="2.5"/><text x="409" y="33.5" class="on-btn">B</text></g>
-<rect class="box" x="8" y="60" width="150" height="36" rx="8"/><text x="83" y="83" class="on-btn">Nobody knows yet</text><g class="pop" style="--d:2.0s"><rect x="8" y="60" width="150" height="36" rx="8" fill="var(--accent)" stroke="var(--edge)" stroke-width="2"/><text x="83" y="83" class="on-btn" style="fill:var(--on-accent)">Nobody knows yet</text></g><g class="in" style="--d:2.15s"><text class="sub left" x="174" y="83">вопросы без ответов</text></g>
+<rect class="box" x="8" y="60" width="150" height="36" rx="8"/><text x="83" y="83" class="on-btn">Никто пока не знает</text><g class="pop" style="--d:2.0s"><rect x="8" y="60" width="150" height="36" rx="8" fill="var(--accent)" stroke="var(--edge)" stroke-width="2"/><text x="83" y="83" class="on-btn" style="fill:var(--on-accent)">Никто пока не знает</text></g><g class="in" style="--d:2.15s"><text class="sub left" x="174" y="83">вопросы без ответов</text></g>
 <g class="act" style="--go:wobble;--d:2.3s;--t:1.6s"><g transform="translate(374 60) scale(1.5)"><path class="icon" style="stroke:var(--staff);stroke-width:2" d="M12 3C16.4 3 19.4 9.5 19.4 14.1C19.4 18.2 16.2 21 12 21C7.8 21 4.6 18.2 4.6 14.1C4.6 9.5 7.6 3 12 3Z"/></g><g class="pop" style="--d:2.9s"><text x="392" y="85" style="fill:var(--staff)">?</text></g></g>
-<rect class="box" x="8" y="110" width="150" height="36" rx="8"/><text x="83" y="133" class="on-btn">No note yet</text><g class="pop" style="--d:3.1s"><rect x="8" y="110" width="150" height="36" rx="8" fill="var(--accent)" stroke="var(--edge)" stroke-width="2"/><text x="83" y="133" class="on-btn" style="fill:var(--on-accent)">No note yet</text></g><g class="in" style="--d:3.25s"><text class="sub left" x="174" y="133">о ком ещё написать</text></g>
+<rect class="box" x="8" y="110" width="150" height="36" rx="8"/><text x="83" y="133" class="on-btn">Заметки ещё нет</text><g class="pop" style="--d:3.1s"><rect x="8" y="110" width="150" height="36" rx="8" fill="var(--accent)" stroke="var(--edge)" stroke-width="2"/><text x="83" y="133" class="on-btn" style="fill:var(--on-accent)">Заметки ещё нет</text></g><g class="in" style="--d:3.25s"><text class="sub left" x="174" y="133">о ком ещё написать</text></g>
 <g transform="translate(374 110) scale(1.5)"><path class="icon" style="stroke:var(--line);stroke-width:1.6;stroke-dasharray:2 2.4" d="M5 3H15L19 7V21H5Z"/><path class="icon draw" pathLength="1" style="--d:3.4s;--t:.9s;stroke:var(--community);stroke-width:2" d="M5 3H15L19 7V21H5Z"/></g><g class="pop" style="--d:4.2s"><path class="icon" style="stroke:var(--community);stroke-width:3" d="M392 123V137M385 130H399"/></g>
-<rect class="box" x="8" y="160" width="150" height="36" rx="8"/><text x="83" y="183" class="on-btn">Year unknown</text><g class="pop" style="--d:4.2s"><rect x="8" y="160" width="150" height="36" rx="8" fill="var(--accent)" stroke="var(--edge)" stroke-width="2"/><text x="83" y="183" class="on-btn" style="fill:var(--on-accent)">Year unknown</text></g><g class="in" style="--d:4.35s"><text class="sub left" x="174" y="183">это было, но когда?</text></g>
+<rect class="box" x="8" y="160" width="150" height="36" rx="8"/><text x="83" y="183" class="on-btn">Год неизвестен</text><g class="pop" style="--d:4.2s"><rect x="8" y="160" width="150" height="36" rx="8" fill="var(--accent)" stroke="var(--edge)" stroke-width="2"/><text x="83" y="183" class="on-btn" style="fill:var(--on-accent)">Год неизвестен</text></g><g class="in" style="--d:4.35s"><text class="sub left" x="174" y="183">это было, но когда?</text></g>
 <g class="act" style="--go:turn;--d:4.5s;--t:1.7s;--at:50% 50%"><g transform="translate(374 160) scale(1.5)"><path class="icon" style="stroke:var(--accent);stroke-width:2" d="M6 3H18M6 21H18M7.5 3C7.5 9 16.5 15 16.5 21M16.5 3C16.5 9 7.5 15 7.5 21"/></g></g>
 <g transform="translate(142 182)"><g class="move" style="--go:point-buttons;--d:.3s;--t:4s"><path fill="var(--hit)" stroke="var(--edge)" stroke-width="2" stroke-linejoin="round" d="M0 0V23L6 18L10 27L15 25L11 16H18Z"/></g></g></svg></div><button type="button" class="again">Ещё раз</button></div>
         <div>
           <h4>Вы здесь впервые?</h4>
-          <p>Нажмите <b>Show me around</b> на доске. Она покажет всё по очереди за восемь коротких шагов. Пропустить можно в любой момент.</p>
-          <p>Потом нажмите <b>Random problem</b> (случайная загадка) и посмотрите, куда это приведёт.</p>
+          <p>Нажмите <b>Экскурсия</b> на доске. Она покажет всё по очереди за восемь коротких шагов. Пропустить можно в любой момент.</p>
+          <p>Потом нажмите <b>Случайная загадка</b> и посмотрите, куда это приведёт.</p>
         </div>
       </div>
     </div>
@@ -630,7 +630,7 @@ https://github.com/Toru8P/KrosmozLorePoint
     <a href="../README.ru.md#помочь" data-issue="5-russian.yml"><strong>Поделиться лором</strong>Факт, имя или источник, которого нет в базе.</a>
     <a href="../README.ru.md#помочь" data-issue="5-russian.yml"><strong>Предложить тему</strong>Открытый вопрос, который стоит изучить.</a>
   </div>
-  <p>Ищете, чем заняться? Нажмите <b>Random problem</b> в <a href="#guide-mysteries">загадках лора</a> или откройте <a href="../Research help/Gaps.md">Gaps</a>, список того, чего ещё не хватает. На GitHub ищите обращения с меткой <a href="../README.ru.md#помочь" data-label="research">research</a> или <a href="../README.ru.md#помочь" data-label="needs source">needs source</a>. <a href="../Rules.md">Rules</a> объясняет (на английском), как пишутся заметки.</p>
+  <p>Ищете, чем заняться? Нажмите <b>Случайная загадка</b> в <a href="#guide-mysteries">загадках лора</a> или откройте <a href="../Research help/Gaps.md">Gaps</a>, список того, чего ещё не хватает. На GitHub ищите обращения с меткой <a href="../README.ru.md#помочь" data-label="research">research</a> или <a href="../README.ru.md#помочь" data-label="needs source">needs source</a>. <a href="../Rules.md">Rules</a> объясняет (на английском), как пишутся заметки.</p>
 </div></section>
 </main>
 

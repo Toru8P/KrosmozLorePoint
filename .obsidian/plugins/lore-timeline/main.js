@@ -3,11 +3,221 @@
  * Lore Timeline for the KrosmozLorePoint vault.
  *
  * Everything shown is read live from the notes. This plugin holds no lore, never changes a note and never
- * goes online. The only thing it saves is which view you used last (data.json, next to this file).
+ * goes online. It saves only which view you used last (data.json, next to this file) and the language you picked.
  *
  * Part 1: logic, without any screen. Part 2: the screen.
  */
-const { Plugin, ItemView, setIcon, debounce } = require('obsidian');
+const obsidian = require('obsidian');
+const { Plugin, ItemView, setIcon, debounce } = obsidian;
+
+/* ------------------------------------------------------------------ Languages */
+
+const LANGS = { en: 'English', fr: 'Français', ru: 'Русский' };
+let lang = 'en';
+
+/** Text in the reader's language. The English text is the key; {0}, {1} are filled in. A list holds plural forms, chosen by {0}. */
+function tr(key, ...values) {
+  const found = WORDS[key];
+  let text = lang === 'en' ? PLURALS[key] || key : found ? found[lang === 'fr' ? 0 : 1] : key;
+  if (Array.isArray(text)) {
+    const form = new Intl.PluralRules(lang).select(Number(values[0]));
+    text = form === 'one' ? text[0] : form === 'few' ? text[1] : text[text.length - 1];
+  }
+  return text.replace(/\{(\d)\}/g, (all, i) => typeof values[i] === 'number' ? values[i].toLocaleString(lang) : values[i] ?? '');
+}
+
+/** The language picked in one of the two lore plugins, or else the one of Obsidian. Only this choice is saved, on this device. */
+function readLang(app) {
+  const own = obsidian.getLanguage ? obsidian.getLanguage() : window.localStorage.getItem('language');
+  const code = String((app.loadLocalStorage && app.loadLocalStorage('lore-language')) || own || 'en').slice(0, 2);
+  lang = LANGS[code] ? code : 'en';
+}
+
+function langButtons(parent, app, cls) {
+  const box = parent.createDiv({ cls, attr: { role: 'group', 'aria-label': tr('Language') } });
+  for (const code in LANGS) {
+    const b = box.createEl('button', { text: code.toUpperCase(), attr: { 'aria-label': LANGS[code], 'aria-pressed': String(code === lang), lang: code } });
+    b.onclick = () => {
+      if (app.saveLocalStorage) app.saveLocalStorage('lore-language', code);
+      app.workspace.trigger('lore-language', code); // the other lore plugin listens too
+    };
+  }
+}
+
+/** A cell or date that holds only a fixed word, such as "Unknown", in the reader's language. */
+const said = text => WORDS[text] ? tr(text) : text;
+
+/** The name of a note in the reader's language, if its properties have one: "Алибер / Альберт" gives the first. */
+const localName = fm => lang === 'en' ? '' : asText(fm['name_' + lang]).split(' / ')[0].trim();
+
+/** 2008-10-30 becomes "30 October 2008". Anything else stays as it is. */
+function sayDate(text) {
+  return asText(text).replace(/\b(\d{4})-(\d{2})(?:-(\d{2}))?\b/g, (all, y, m, d) => {
+    if (m < 1 || m > 12 || (d && (d < 1 || d > 31))) return all;
+    return new Intl.DateTimeFormat(lang === 'en' ? 'en-GB' : lang, { year: 'numeric', month: 'long', ...(d && { day: 'numeric' }), timeZone: 'UTC' })
+      .format(new Date(Date.UTC(y, m - 1, d || 1))).replace(/\s?г\.$/, '');
+  });
+}
+
+// The languages an English text has: [French, Russian]. Unreviewed translations: corrections are welcome.
+const WORDS = {
+  'Language': ['Langue', 'Язык'],
+  'Back': ['Retour', 'Назад'],
+  'Next': ['Suivant', 'Далее'],
+  'Previous': ['Précédent', 'Предыдущее'],
+  'Skip': ['Passer', 'Пропустить'],
+  'Close': ['Fermer', 'Закрыть'],
+  'Clear': ['Effacer', 'Сбросить'],
+  'Open note': ['Ouvrir la note', 'Открыть заметку'],
+  'Show me around': ['Visite guidée', 'Экскурсия'],
+  'Start exploring': ['Commencer à explorer', 'Начать исследовать'],
+  '{0} of {1}': ['{0} sur {1}', '{0} из {1}'],
+  'Unknown': ['Inconnu', 'Неизвестно'],
+  'Who': ['Qui', 'Кто'],
+  'Where': ['Où', 'Где'],
+  'Why': ['Pourquoi', 'Почему'],
+  'When': ['Quand', 'Когда'],
+  'Source': ['Source', 'Источник'],
+  'Or let luck decide': ['Ou laissez faire le hasard', 'Или доверьтесь случаю'],
+  'The notes themselves are in English.': ['Les notes elles-mêmes sont en anglais.', 'Сами заметки на английском.'],
+  'Sources disagree': ['Sources en désaccord', 'Источники спорят'],
+  'Year unknown': ['Année inconnue', 'Год неизвестен'],
+  'official': ['officiel', 'официально'],
+  'staff': ['équipe d\'Ankama', 'сотрудник Ankama'],
+  'reported': ['rapporté', 'с чужих слов'],
+  'Lore timeline': ['Chronologie du lore', 'Хронология лора'],
+  'Open lore timeline': ['Ouvrir la chronologie du lore', 'Открыть хронологию лора'],
+  'View': ['Vue', 'Вид'],
+  'Lore map': ['Carte du lore', 'Карта лора'],
+  'Walk the story': ['Suivre l\'histoire', 'Прогулка по истории'],
+  'Games, series and books': ['Jeux, séries et livres', 'Игры, сериалы и книги'],
+  'Surprise me': ['Surprise !', 'Удиви меня'],
+  'Fun fact': ['Anecdote', 'Интересный факт'],
+  'Got it': ['Compris', 'Понятно'],
+  'Find a character, place, event, game or creator': ['Personnage, lieu, événement, jeu ou auteur', 'Персонаж, место, событие, игра или автор'],
+  'Search events, people, places, works and makers': ['Chercher des événements, personnages, lieux, œuvres et auteurs', 'Поиск событий, персонажей, мест, произведений и авторов'],
+  'Nothing found': ['Rien trouvé', 'Ничего не найдено'],
+  'No event notes were found in the Events folder of this vault.': ['Aucune note d\'événement dans le dossier Events de cette base.', 'В папке Events этой базы нет заметок о событиях.'],
+  'No date given': ['Pas de date', 'Дата не указана'],
+  'Era': ['Ère', 'Эпоха'],
+  '(explained)': ['(expliqué)', '(объяснено)'],
+  'Still unknown': ['Encore inconnu', 'Пока неизвестно'],
+  'Lore map. Left and right arrows go from event to event, Enter opens the note.': ['Carte du lore. Les flèches gauche et droite passent d\'un événement à l\'autre, Entrée ouvre la note.', 'Карта лора. Стрелки влево и вправо ведут от события к событию, Enter открывает заметку.'],
+  'Zoom in': ['Zoomer', 'Приблизить'],
+  'Zoom out': ['Dézoomer', 'Отдалить'],
+  'Show all': ['Tout afficher', 'Показать всё'],
+  'What the marks mean': ['Légende', 'Что значат знаки'],
+  'A source gives the year': ['Une source donne l\'année', 'Год назван в источнике'],
+  'Rough date from a source': ['Date approximative selon une source', 'Примерная дата из источника'],
+  'No source gives a year; its place is our best guess': ['Aucune source ne donne l\'année ; sa place est notre estimation', 'Год не назван ни в одном источнике, место на линии наша оценка'],
+  'Sources disagree on something': ['Les sources se contredisent sur un point', 'Источники в чём-то расходятся'],
+  'A dot with a number holds several events: click it to zoom in. Its title is the event with the most connections. Distances are not to scale. The dial only shows how far along the map you are. The era names are this vault\'s own labels, and the small shapes beside them are only decoration.': ['Un point avec un nombre regroupe plusieurs événements : cliquez pour zoomer. Son titre est l\'événement qui a le plus de liens. Les distances ne sont pas à l\'échelle. Le cadran montre seulement où vous êtes sur la carte. Les noms des ères sont propres à cette base, et les petites formes à côté sont juste décoratives.', 'В точке с числом несколько событий: нажмите, чтобы приблизить. Её подпись — событие, у которого больше всего связей. Расстояния не в масштабе. Циферблат показывает только ваше место на карте. Названия эпох придуманы для этой базы, а фигурки рядом с ними просто украшение.'],
+  'Around year {0}': ['Vers l\'an {0}', 'Около {0} года'],
+  '{0} events': [['{0} événement', '{0} événements'], ['{0} событие', '{0} события', '{0} событий']],
+  'and {0} more': ['et {0} de plus', 'и ещё {0}'],
+  'about {0} years': [['environ {0} an', 'environ {0} ans'], ['около {0} года', 'около {0} лет', 'около {0} лет']],
+  'unknown length': ['durée inconnue', 'сколько прошло, неизвестно'],
+  'Follow through {0} events': [['Suivre dans {0} événement', 'Suivre dans {0} événements'], ['Проследить через {0} событие', 'Проследить через {0} события', 'Проследить через {0} событий']],
+  'Made {0} works': [['A fait {0} œuvre', 'A fait {0} œuvres'], ['Участие в {0} произведении', 'Участие в {0} произведениях', 'Участие в {0} произведениях']],
+  'worked on {0} works': [[': {0} œuvre', ': {0} œuvres'], [': {0} произведение', ': {0} произведения', ': {0} произведений']],
+  'in {0} events': [[': {0} événement', ': {0} événements'], [': {0} событие', ': {0} события', ': {0} событий']],
+  '{0} events have no usable sort_year and cannot be shown.': [['{0} événement n\'a pas de sort_year valable et ne peut pas être affiché.', '{0} événements n\'ont pas de sort_year valable et ne peuvent pas être affichés.'], ['У {0} события нет верного sort_year, показать его нельзя.', 'У {0} событий нет верного sort_year, показать их нельзя.', 'У {0} событий нет верного sort_year, показать их нельзя.']],
+  'Follow {0}': ['Suivre : {0}', 'Проследить: {0}'],
+  'Open {0}': ['Ouvrir : {0}', 'Открыть: {0}'],
+  'Your walk:': ['Votre parcours :', 'Ваш путь:'],
+  'Before': ['Avant', 'До'],
+  'After': ['Après', 'После'],
+  'Other paths': ['Autres chemins', 'Другие пути'],
+  'Leads here': ['Mène ici', 'Ведёт сюда'],
+  'Previous in time': ['Juste avant', 'Раньше по времени'],
+  'What follows': ['Ce qui suit', 'Что было дальше'],
+  'Next in time': ['Juste après', 'Позже по времени'],
+  'Also with {0}': ['Aussi avec : {0}', 'Тоже здесь: {0}'],
+  'Also in {0}': ['Même lieu : {0}', 'То же место: {0}'],
+  'No notes about games, series or books were found in the Sources folder of this vault.': ['Aucune note sur des jeux, séries ou livres dans le dossier Sources de cette base.', 'В папке Sources этой базы нет заметок об играх, сериалах и книгах.'],
+  'A bar runs from the first to the last known release. A dashed bar means that only the year is known.': ['Une barre va de la première à la dernière sortie connue. Une barre en pointillé signifie que seule l\'année est connue.', 'Полоса тянется от первого до последнего известного выпуска. Пунктир значит, что известен только год.'],
+  'No release date in the vault': ['Pas de date de sortie dans la base', 'Даты выхода в базе нет'],
+  'Release: {0}': ['Sortie : {0}', 'Выход: {0}'],
+  'Kind': ['Type', 'Вид'],
+  'Made by': ['Fait par', 'Создатели'],
+  'Set in': ['Époque', 'Время действия'],
+  'Canon': ['Canon', 'Канон'],
+  'Site': ['Site', 'Сайт'],
+  'Official page': ['Page officielle', 'Официальная страница'],
+  'Who did what': ['Qui a fait quoi', 'Кто что делал'],
+  'Story in short': ['L\'histoire en bref', 'Сюжет коротко'],
+  'No new fact was found this time. Try once more.': ['Pas de nouvelle anecdote cette fois. Réessayez.', 'Нового факта в этот раз не нашлось. Попробуйте ещё раз.'],
+  'Did you know? About': ['Le saviez-vous ? À propos de', 'А вы знали? Тема:'],
+  'Sources disagree on something in this note, so open it for the whole story.': ['Les sources se contredisent sur un point de cette note : ouvrez-la pour tout savoir.', 'В этой заметке источники в чём-то расходятся. Откройте её, чтобы узнать всё.'],
+  'Another one': ['Une autre', 'Ещё один'],
+  'Show on the map': ['Voir sur la carte', 'Показать на карте'],
+  'Follow through history': ['Suivre dans l\'histoire', 'Проследить в истории'],
+  'The whole story at once': ['Toute l\'histoire d\'un coup', 'Вся история сразу'],
+  'This line is the history of the Krosmoz, from its creation on the left to the latest events on the right.': ['Cette ligne est l\'histoire du Krosmoz, de sa création à gauche aux derniers événements à droite.', 'Эта линия — история Кросмоза: от сотворения слева до последних событий справа.'],
+  'Every dot is an event': ['Chaque point est un événement', 'Каждая точка — событие'],
+  'This one is "{0}". A dot with a number holds several events: click it to look closer.': ['Celui-ci est « {0} ». Un point avec un nombre regroupe plusieurs événements : cliquez pour voir de plus près.', 'Эта точка — «{0}». В точке с числом несколько событий: нажмите, чтобы рассмотреть ближе.'],
+  'Read what happened': ['Lisez ce qui s\'est passé', 'Читайте, что случилось'],
+  'Click a dot and its card opens: who, where, why, and which source says so.': ['Cliquez sur un point et sa fiche s\'ouvre : qui, où, pourquoi, et quelle source le dit.', 'Нажмите на точку, и откроется карточка: кто, где, почему и какой источник так говорит.'],
+  'How sure is the date?': ['La date est-elle sûre ?', 'Насколько точна дата?'],
+  'A full dot has a year from a source. A dashed one is our best guess. An exclamation mark means that sources disagree.': ['Un point plein a une année donnée par une source. En pointillé, c\'est notre estimation. Un point d\'exclamation signifie que les sources se contredisent.', 'У сплошной точки год взят из источника. Пунктирная — наша оценка. Восклицательный знак значит, что источники расходятся.'],
+  'Follow a name': ['Suivez un nom', 'Проследите за именем'],
+  'Click any name on a card and everything with it lights up. Here it is {0}. Previous and Next go through those events.': ['Cliquez sur un nom d\'une fiche et tout ce qui le concerne s\'éclaire. Ici : {0}. Précédent et Suivant parcourent ces événements.', 'Нажмите на имя в карточке, и подсветится всё, что с ним связано. Здесь это {0}. «Предыдущее» и «Далее» ведут по этим событиям.'],
+  'Move around': ['Déplacez-vous', 'Двигайтесь по карте'],
+  'Drag to move, and scroll or pinch to zoom. The last button brings the whole story back.': ['Faites glisser pour vous déplacer, et utilisez la molette ou deux doigts pour zoomer. Le dernier bouton réaffiche toute l\'histoire.', 'Тяните, чтобы двигаться, крутите колесо или сводите пальцы, чтобы менять масштаб. Последняя кнопка снова покажет всю историю.'],
+  'Prefer one event at a time? Choose this view, then pick a path: before, after, or something with the same people or place.': ['Vous préférez un événement à la fois ? Choisissez cette vue, puis un chemin : avant, après, ou avec les mêmes personnes ou le même lieu.', 'Удобнее по одному событию? Выберите этот вид, а затем путь: до, после или событие с теми же героями или местом.'],
+  'This view shows when each work came out in the real world. Click one to see who made it.': ['Cette vue montre quand chaque œuvre est sortie dans le monde réel. Cliquez sur l\'une d\'elles pour voir qui l\'a faite.', 'Этот вид показывает, когда каждое произведение вышло в реальном мире. Нажмите на него, чтобы узнать создателей.'],
+  'Looking for something?': ['Vous cherchez quelque chose ?', 'Что-то ищете?'],
+  'Type a character, place, game or creator. Names in other languages work too.': ['Tapez un personnage, un lieu, un jeu ou un auteur. Les noms français marchent aussi.', 'Введите персонажа, место, игру или автора. Русские имена тоже подходят.'],
+  'Surprise me jumps to something new. Fun fact tells you one thing from the vault, with its source. That is all: enjoy exploring!': ['Surprise ! vous emmène vers du nouveau. Anecdote vous raconte un fait de la base, avec sa source. C\'est tout : bonne exploration !', '«Удиви меня» ведёт к чему-то новому. «Интересный факт» расскажет что-нибудь из базы и назовёт источник. Вот и всё: приятного путешествия!'],
+  'A source gives this year': ['Une source donne cette année', 'Этот год назван в источнике'],
+  'A source gives a rough date': ['Une source donne une date approximative', 'Источник называет примерную дату'],
+  'No source gives a year; its place here is our best guess': ['Aucune source ne donne l\'année ; sa place ici est notre estimation', 'Год не назван ни в одном источнике, место здесь — наша оценка'],
+  'Official: from Ankama itself': ['Officiel : vient d\'Ankama', 'Официально: от самой Ankama'],
+  'Said by someone at Ankama': ['Dit par quelqu\'un d\'Ankama', 'Сказал кто-то из Ankama'],
+  'Told by a wiki or the press': ['Dit par un wiki ou la presse', 'Так пишет вики или пресса'],
+  'Main story': ['Histoire principale', 'Основная история'],
+  'Side story': ['Histoire annexe', 'Побочная история'],
+  'Parody': ['Parodie', 'Пародия'],
+  'Unclear': ['Pas clair', 'Неясно'],
+  'Online game (MMORPG)': ['Jeu en ligne (MMORPG)', 'Онлайн-игра (MMORPG)'],
+  'Every dot is something that happened. Click one to read it, or click a name to follow it through history. No idea where to start? Press Surprise me.': ['Chaque point est un événement. Cliquez dessus pour le lire, ou cliquez sur un nom pour le suivre dans l\'histoire. Vous ne savez pas où commencer ? Cliquez sur Surprise !', 'Каждая точка — событие. Нажмите на неё, чтобы прочитать, или на имя, чтобы проследить его в истории. Не знаете, с чего начать? Нажмите «Удиви меня».'],
+  'Pick any path to keep walking. You can always go back through the names at the top.': ['Choisissez un chemin pour continuer. Vous pouvez toujours revenir grâce aux noms en haut.', 'Выберите любой путь и идите дальше. Вернуться всегда можно по именам вверху.'],
+  'Every game, series, comic and book by its real release date. Click one to see who made it, then click a maker to light up everything else they worked on.': ['Chaque jeu, série, BD et livre à sa vraie date de sortie. Cliquez dessus pour voir qui l\'a fait, puis cliquez sur un auteur pour éclairer tout ce qu\'il a fait d\'autre.', 'Все игры, сериалы, комиксы и книги по дате выхода. Нажмите, чтобы узнать создателей, а потом на автора, чтобы подсветить все его работы.'],
+  'Games': ['Jeux', 'Игры'],
+  'Series and films': ['Séries et films', 'Сериалы и фильмы'],
+  'Comics and manga': ['BD et mangas', 'Комиксы и манга'],
+  'Books': ['Livres', 'Книги'],
+  'Magazines, sites, music and more': ['Magazines, sites, musique et autres', 'Журналы, сайты, музыка и другое'],
+  'Creation': ['Création', 'Сотворение'],
+  'Primitive Age': ['Âge primitif', 'Первобытная эпоха'],
+  'Age of the Dofus': ['Âge des Dofus', 'Эпоха Дофусов'],
+  'Era of Wakfu': ['Ère du Wakfu', 'Эра Вакфу'],
+  'mmorpg': ['MMORPG', 'MMORPG'],
+  'video game': ['jeu vidéo', 'видеоигра'],
+  'board game': ['jeu de société', 'настольная игра'],
+  'series': ['série', 'сериал'],
+  'special': ['épisode spécial', 'спецвыпуск'],
+  'film': ['film', 'фильм'],
+  'short film': ['court métrage', 'короткометражка'],
+  'web series': ['websérie', 'веб-сериал'],
+  'comic': ['BD', 'комикс'],
+  'manga': ['manga', 'манга'],
+  'artbook': ['artbook', 'артбук'],
+  'novel': ['roman', 'роман'],
+  'short story': ['nouvelle', 'рассказ'],
+  'website': ['site web', 'сайт'],
+  'music': ['musique', 'музыка'],
+  'timeline board': ['frise chronologique', 'лента времени'],
+};
+const PLURALS = {
+  '{0} events': ['{0} event', '{0} events'],
+  'about {0} years': ['about {0} year', 'about {0} years'],
+  'Follow through {0} events': ['Follow through {0} event', 'Follow through {0} events'],
+  'Made {0} works': ['Made {0} work', 'Made {0} works'],
+  'worked on {0} works': ['worked on {0} work', 'worked on {0} works'],
+  'in {0} events': ['in {0} event', 'in {0} events'],
+  '{0} events have no usable sort_year and cannot be shown.': ['{0} event has no usable sort_year and cannot be shown.', '{0} events have no usable sort_year and cannot be shown.'],
+};
 
 /* ------------------------------------------------------------------ 1. Logic */
 
@@ -184,7 +394,7 @@ function layout(list) {
       if (years >= LONG_GAP) {
         // A placed year is ours, not a source's: never turn it into a number of years.
         const known = prev.precision !== 'placed' && e.precision !== 'placed';
-        gaps.push({ from: prev.x, to: x, text: known ? `about ${Math.round(years).toLocaleString('en-US')} years` : 'unknown length' });
+        gaps.push({ from: prev.x, to: x, text: known ? tr('about {0} years', Math.round(years)) : tr('unknown length') });
       }
     }
     e.x = x;
@@ -309,7 +519,7 @@ function search(index, query, max = 12) {
   return hits.sort((a, b) => a.score - b.score || a.title.length - b.title.length).slice(0, max);
 }
 
-const logic = { MIN_GAP, MAX_GAP, MAX_ZOOM, asText, readYear, parseLinks, tokens, rowLinks, stillUnknown, readEvent, layout, clusters, labelRows, compactRows, headline, walkPaths, surprise, search, LANES, section, tableRows, readDate, readWork, packWorks, readFacts };
+const logic = { WORDS, PLURALS, tr, sayDate, localName, speak: code => { lang = code; }, MIN_GAP, MAX_GAP, MAX_ZOOM, asText, readYear, parseLinks, tokens, rowLinks, stillUnknown, readEvent, layout, clusters, labelRows, compactRows, headline, walkPaths, surprise, search, LANES, section, tableRows, readDate, readWork, packWorks, readFacts };
 
 /* ----------------------------------------------------------------- 2. Screen */
 
@@ -327,6 +537,7 @@ const STATUS = {
 };
 const CANON = { main: 'Main story', side: 'Side story', parody: 'Parody', unclear: 'Unclear' };
 const KIND = { mmorpg: 'Online game (MMORPG)' };
+const sayMedium = w => WORDS[w.medium] ? tr(w.medium) : w.medium;
 const HINTS = {
   map: 'Every dot is something that happened. Click one to read it, or click a name to follow it through history. No idea where to start? Press Surprise me.',
   walk: 'Pick any path to keep walking. You can always go back through the names at the top.',
@@ -341,12 +552,8 @@ const ERA_SHAPES = [
   EGG + 'M-3.4 1.2A1.4 1.4 0 1 0 -.6 1.2A1.4 1.4 0 1 0 -3.4 1.2M1.2 -3A1.1 1.1 0 1 0 3.4 -3A1.1 1.1 0 1 0 1.2 -3', // Dofus
   'M0 0C1.5 -2 4 -.5 3.4 2C2.6 5 -2.6 5.4 -4.4 2C-6.4 -2.4 -3 -7 1.6 -7C5.6 -7 8 -4 8 -.5', // a curl of Wakfu
 ];
-const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
-
-/** 2008-10-30 becomes "30 October 2008". Anything else stays as it is. */
-function sayDate(text) {
-  return text.replace(/\b(\d{4})-(\d{2})(?:-(\d{2}))?\b/g, (all, y, m, d) => MONTHS[m - 1] ? `${d ? +d + ' ' : ''}${MONTHS[m - 1]} ${y}` : all);
-}
+/** A release, or the first and last of several. */
+const sayRelease = text => text.split(' to ').map(s => s === 'Unknown' ? tr('Unknown') : sayDate(s)).join(lang === 'en' ? ' to ' : ' – ');
 
 const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
 
@@ -385,6 +592,7 @@ class TimelineView extends ItemView {
     this.work = null;       // chosen game, series, book...
     this.maker = null;      // { key, works }
     this.seenWorks = new Set();
+    this.called = new Map(); // names in the reader's language
     this.seenFacts = new Set();
     this.tour = null;       // { steps, at } while the reader is shown around
     this.reveal = 'open';   // what the next drawing brings in with an animation
@@ -396,7 +604,7 @@ class TimelineView extends ItemView {
   }
 
   getViewType() { return VIEW; }
-  getDisplayText() { return 'Lore timeline'; }
+  getDisplayText() { return tr('Lore timeline'); }
   getIcon() { return 'milestone'; }
 
   async onOpen() {
@@ -455,6 +663,7 @@ class TimelineView extends ItemView {
     // Keep the same event in the middle of the screen when notes change.
     const mid = this.zoom ? (this.width / 2 - this.tx) / this.zoom : 0;
     const anchor = this.events.reduce((a, e) => !a || Math.abs(e.x - mid) < Math.abs(a.x - mid) ? e : a, null);
+    this.called = new Map();
     Object.assign(this, layout(read));
     this.left = left;
     const links = new Map();
@@ -475,6 +684,26 @@ class TimelineView extends ItemView {
     this.render();
   }
 
+  /** What a note is called in the reader's language. */
+  call(name) {
+    if (lang === 'en') return name;
+    if (!this.called.has(name)) this.called.set(name, localName(this.infoOf(name).fm) || name);
+    return this.called.get(name);
+  }
+
+  /** Draws everything again in the language that was picked. */
+  async speak() {
+    const had = this.barEl.contains(this.barEl.ownerDocument.activeElement);
+    if (this.tour) this.endTour();
+    this.observer.disconnect();
+    this.stopFlight();
+    this.build();
+    await this.load_();
+    if (this.leaf.updateHeader) this.leaf.updateHeader(); // the title of the tab
+    if (this.titleEl) this.titleEl.setText(this.getDisplayText());
+    if (had) { const b = this.contentEl.querySelector('[aria-pressed="true"]'); if (b) b.focus(); }
+  }
+
   noteOf(name) { return this.app.metadataCache.getFirstLinkpathDest(name, ''); }
 
   infoOf(name) {
@@ -493,12 +722,12 @@ class TimelineView extends ItemView {
       return [...new Set(out)].filter(n => n && n !== name);
     };
     this.index = [
-      ...[...count].map(([key, n]) => ({ kind: 'thread', title: key, names: names(key), note: `${n} ${n === 1 ? 'event' : 'events'}` })),
-      ...this.events.map(e => ({ kind: 'event', title: e.name, names: names(e.name), note: e.when })),
-      ...this.works.map(w => ({ kind: 'work', title: w.name, names: names(w.name), note: `${w.medium}, ${sayDate(w.released)}` })),
+      ...[...count].map(([key, n]) => ({ kind: 'thread', title: key, names: names(key), note: tr('Follow through {0} events', n) })),
+      ...this.events.map(e => ({ kind: 'event', title: e.name, names: names(e.name), note: said(e.when) })),
+      ...this.works.map(w => ({ kind: 'work', title: w.name, names: names(w.name), note: `${sayMedium(w)}, ${sayRelease(w.released)}` })),
       ...[...new Set(this.works.flatMap(w => w.makers))].map(key => {
         const n = this.makeMaker(key).works.length;
-        return { kind: 'maker', title: key, names: names(key), note: `Made ${n} ${n === 1 ? 'work' : 'works'}` };
+        return { kind: 'maker', title: key, names: names(key), note: tr('Made {0} works', n) };
       }),
     ];
   }
@@ -532,7 +761,7 @@ class TimelineView extends ItemView {
     if (this.mode !== 'works') { this.setMode('works'); return; }
     this.renderWorkCard();
     this.drawWorks();
-    if (w) this.live.setText(`${w.name}. ${w.released}`);
+    if (w) this.live.setText(`${this.call(w.name)}. ${sayRelease(w.released)}`);
   }
 
   startMaker(key) {
@@ -560,7 +789,7 @@ class TimelineView extends ItemView {
       this.drawMap();
       if (e && fly) this.flyTo(e);
     }
-    if (e) this.live.setText(`${e.name}. ${e.when}`);
+    if (e) this.live.setText(`${this.call(e.name)}. ${e.when}`);
   }
 
   startThread(key) {
@@ -625,26 +854,29 @@ class TimelineView extends ItemView {
     root.empty();
     root.addClass('lore-timeline');
 
-    const bar = root.createDiv('lt-bar');
-    const label = bar.createEl('label', { text: 'View ' });
+    root.toggleClass('is-ru', lang === 'ru');
+    const bar = this.barEl = root.createDiv('lt-bar');
+    const label = bar.createEl('label', { text: tr('View') + ' ' });
     this.modeEl = label.createEl('select', { cls: 'dropdown' });
-    this.modeEl.createEl('option', { text: 'Lore map', value: 'map' });
-    this.modeEl.createEl('option', { text: 'Walk the story', value: 'walk' });
-    this.modeEl.createEl('option', { text: 'Games, series and books', value: 'works' });
+    this.modeEl.createEl('option', { text: tr('Lore map'), value: 'map' });
+    this.modeEl.createEl('option', { text: tr('Walk the story'), value: 'walk' });
+    this.modeEl.createEl('option', { text: tr('Games, series and books'), value: 'works' });
     this.modeEl.onchange = () => this.setMode(this.modeEl.value);
     this.buildSearch(bar);
     const lucky = bar.createDiv('lt-lucky');
     const dice = lucky.createEl('button', { cls: 'lt-main' });
     const egg = svg(dice, 'svg', { viewBox: '-10 -11 20 21', width: 18, height: 19, class: 'lt-surprise-egg', 'aria-hidden': 'true' });
     svg(egg, 'path', { d: ERA_SHAPES[2] });
-    dice.createSpan({ text: 'Surprise me' });
+    dice.createSpan({ text: tr('Surprise me') });
     dice.onclick = () => {
       if (!this.calm()) egg.animate([{ transform: 'rotate(0)' }, { transform: 'rotate(-18deg)' }, { transform: 'translateY(-7px) rotate(14deg)' }, { transform: 'scale(1.15,.8)' }, { transform: 'none' }], { duration: 420, easing: 'ease-out' });
       this.surpriseMe();
     };
 
-    lucky.createEl('button', { text: 'Fun fact' }).onclick = () => this.funFact();
-    bar.createEl('button', { text: 'Show me around' }).onclick = () => this.startTour();
+    lucky.createEl('button', { text: tr('Fun fact') }).onclick = () => this.funFact();
+    bar.createEl('button', { text: tr('Show me around') }).onclick = () => this.startTour();
+
+    langButtons(bar, this.app, 'lt-langs');
 
     this.threadEl = root.createDiv('lt-thread');
     this.hintEl = root.createDiv('lt-hint');
@@ -686,9 +918,9 @@ class TimelineView extends ItemView {
     const show = !this.tour && !settings.known.includes(this.mode);
     el.toggle(show);
     if (!show) return;
-    el.createSpan({ text: HINTS[this.mode] });
-    el.createEl('button', { text: 'Show me around', cls: 'lt-main' }).onclick = () => this.startTour();
-    el.createEl('button', { text: 'Got it' }).onclick = () => {
+    el.createSpan({ text: tr(HINTS[this.mode]) + (lang === 'en' ? '' : ' ' + tr('The notes themselves are in English.')) });
+    el.createEl('button', { text: tr('Show me around'), cls: 'lt-main' }).onclick = () => this.startTour();
+    el.createEl('button', { text: tr('Got it') }).onclick = () => {
       settings.known = [...settings.known, this.mode];
       this.plugin.saveData(settings);
       this.renderHint();
@@ -697,7 +929,7 @@ class TimelineView extends ItemView {
 
   buildSearch(bar) {
     const box = bar.createDiv('lt-search');
-    const input = box.createEl('input', { type: 'search', placeholder: 'Find a character, place, event, game or creator', attr: { 'aria-label': 'Search events, people, places, works and makers' } });
+    const input = box.createEl('input', { type: 'search', placeholder: tr('Find a character, place, event, game or creator'), attr: { 'aria-label': tr('Search events, people, places, works and makers') } });
     const list = box.createDiv('lt-results');
     let hits = [];
     let at = 0;
@@ -713,11 +945,11 @@ class TimelineView extends ItemView {
     const show = () => {
       list.empty();
       list.toggle(!!input.value.trim());
-      if (!hits.length) list.createDiv({ cls: 'lt-none', text: 'Nothing found' });
+      if (!hits.length) list.createDiv({ cls: 'lt-none', text: tr('Nothing found') });
       hits.forEach((hit, i) => {
         const row = list.createDiv({ cls: 'lt-result' + (i === at ? ' is-on' : '') });
-        row.createDiv({ text: hit.title + (hit.other ? ` (${hit.other})` : '') });
-        row.createEl('small', { text: hit.kind === 'thread' ? `Follow through ${hit.note}` : hit.note });
+        row.createDiv({ text: this.call(hit.title) + (this.call(hit.title) !== hit.title ? ` (${hit.title})` : hit.other ? ` (${hit.other})` : '') });
+        row.createEl('small', { text: hit.note });
         row.onmousedown = ev => { ev.preventDefault(); choose(hit); };
       });
     };
@@ -741,7 +973,7 @@ class TimelineView extends ItemView {
     this.bodyEl.empty();
     this.mapEl = null;
     this.worksEl = null;
-    if (this.left && this.mode !== 'works') this.noticeEl.setText(`${this.left} ${this.left === 1 ? 'event has' : 'events have'} no usable sort_year and cannot be shown.`);
+    if (this.left && this.mode !== 'works') this.noticeEl.setText(tr('{0} events have no usable sort_year and cannot be shown.', this.left));
     this.renderThread();
     this.renderHint();
     if (this.tour) this.contentEl.win.setTimeout(() => { if (this.tour) this.placeTour(); }, 0);
@@ -751,7 +983,7 @@ class TimelineView extends ItemView {
       return;
     }
     if (!this.events.length) {
-      this.bodyEl.createDiv({ cls: 'lt-empty', text: 'No event notes were found in the Events folder of this vault.' });
+      this.bodyEl.createDiv({ cls: 'lt-empty', text: tr('No event notes were found in the Events folder of this vault.') });
       return;
     }
     this.bodyEl.toggleClass('is-walk', this.mode === 'walk');
@@ -770,53 +1002,57 @@ class TimelineView extends ItemView {
     const n = (works ? now.works : now.events).length;
     const { file, fm } = this.infoOf(key);
     const text = el.createDiv('lt-thread-text');
-    text.createEl('strong', { text: key });
-    text.createSpan({ cls: 'lt-soft', text: works ? ` worked on ${n} ${n === 1 ? 'work' : 'works'}` : ` in ${n} ${n === 1 ? 'event' : 'events'}` });
+    text.createEl('strong', { text: this.call(key) });
+    text.createSpan({ cls: 'lt-soft', text: (lang === 'en' ? ' ' : '') + (works ? tr('worked on {0} works', n) : tr('in {0} events', n)) });
     if (fm.summary) this.rich(text.createDiv('lt-soft'), fm.summary);
     const button = (label, run) => { el.createEl('button', { text: label }).onclick = run; };
-    button('Previous', () => this.step(-1));
-    button('Next', () => this.step(1));
-    if (file) button('Open note', () => this.openNote(file.path));
-    button('Clear', () => this.clearThread());
+    button(tr('Previous'), () => this.step(-1));
+    button(tr('Next'), () => this.step(1));
+    if (file) button(tr('Open note'), () => this.openNote(file.path));
+    button(tr('Clear'), () => this.clearThread());
   }
 
   /** Writes text with working links. With `follow`, names start a thread (or show a maker's works) instead of opening their note. */
   rich(el, text, follow, from = '') {
-    for (const t of tokens(text)) {
+    const all = tokens(said(asText(text)));
+    // A bare list of names is shown in the reader's language; inside an English sentence they stay as written.
+    const bare = all.every(t => t.t === 'note' || t.t === 'text' && /^[\s,;.·]*$/.test(t.text));
+    for (const t of all) {
       if (t.t === 'text') el.appendText(t.text);
       else if (t.t === 'web') el.createEl('a', { text: t.text, href: t.to, cls: 'external-link', attr: { target: '_blank', rel: 'noopener' } });
       else {
         const file = this.app.metadataCache.getFirstLinkpathDest(t.to, from);
         const key = file ? file.basename : t.to;
-        if (follow) el.createEl('button', { cls: 'lt-name', text: t.text, attr: { title: `Follow ${key}` } }).onclick = () => follow === 'maker' ? this.startMaker(key) : this.startThread(key);
-        else if (file) el.createEl('button', { cls: 'lt-name', text: t.text, attr: { title: `Open ${key}` } }).onclick = () => this.openNote(file.path);
+        const words = bare && t.text === t.to ? this.call(key) : t.text;
+        if (follow) el.createEl('button', { cls: 'lt-name', text: words, attr: { title: tr('Follow {0}', this.call(key)) } }).onclick = () => follow === 'maker' ? this.startMaker(key) : this.startThread(key);
+        else if (file) el.createEl('button', { cls: 'lt-name', text: words, attr: { title: tr('Open {0}', this.call(key)) } }).onclick = () => this.openNote(file.path);
         else el.appendText(t.text);
       }
     }
   }
 
   fillCard(el, e) {
-    el.createEl('h2', { text: e.name });
+    el.createEl('h2', { text: this.call(e.name) });
     const meta = el.createDiv('lt-meta');
-    meta.createSpan({ cls: 'lt-when', text: e.when || 'No date given' });
-    if (e.status) meta.createSpan({ cls: `lt-status is-${e.status}`, text: STATUS[e.status] || e.status });
-    el.createDiv({ cls: 'lt-soft', text: (CERTAINTY[e.precision] || e.precision) + '.' });
+    meta.createSpan({ cls: 'lt-when', text: said(e.when) || tr('No date given') });
+    if (e.status) meta.createSpan({ cls: `lt-status is-${e.status}`, text: STATUS[e.status] ? tr(STATUS[e.status]) : e.status });
+    el.createDiv({ cls: 'lt-soft', text: (CERTAINTY[e.precision] ? tr(CERTAINTY[e.precision]) : e.precision) + '.' });
     if (e.summary) this.rich(el.createEl('p', { cls: 'lt-summary' }), e.summary, false, e.path);
 
     const fact = this.factList(el, e.path);
-    fact('Who', e.who, true);
-    fact('Where', e.where, true);
-    fact('Why', e.why, false);
-    fact('Era', e.era, false);
-    fact('Source', e.source, false);
+    fact(tr('Who'), e.who, true);
+    fact(tr('Where'), e.where, true);
+    fact(tr('Why'), e.why, false);
+    fact(tr('Era'), WORDS[e.era] ? tr(e.era) : e.era, false);
+    fact(tr('Source'), e.source, false);
 
     if (e.conflicts.length) {
       const box = el.createDiv('lt-box is-conflict');
-      box.createEl('h3', { text: 'Sources disagree' });
+      box.createEl('h3', { text: tr('Sources disagree') });
       for (const c of e.conflicts) {
         const row = box.createDiv();
         row.createEl('button', { cls: 'lt-name', text: c.name }).onclick = () => this.openNote(c.path);
-        if (c.explained) row.appendText(' (explained)');
+        if (c.explained) row.appendText(' ' + tr('(explained)'));
         if (c.summary) this.rich(row.createDiv('lt-soft'), c.summary, false, c.path);
       }
     }
@@ -835,11 +1071,11 @@ class TimelineView extends ItemView {
   cardEnd(el, item) {
     if (item.unknown.length) {
       const box = el.createDiv('lt-box');
-      box.createEl('h3', { text: 'Still unknown' });
+      box.createEl('h3', { text: tr('Still unknown') });
       const ul = box.createEl('ul');
       for (const line of item.unknown) this.rich(ul.createEl('li'), line, false, item.path);
     }
-    el.createEl('button', { cls: 'lt-main lt-open', text: 'Open note' }).onclick = () => this.openNote(item.path);
+    el.createEl('button', { cls: 'lt-main lt-open', text: tr('Open note') }).onclick = () => this.openNote(item.path);
   }
 
   /* ---- Lore map ---- */
@@ -847,7 +1083,7 @@ class TimelineView extends ItemView {
   renderMap() {
     this.mapEl = this.bodyEl.createDiv({ cls: 'lt-map', attr: { tabindex: '0', role: 'group', 'aria-labelledby': 'lt-map-help' } });
     // Not an aria-label: Obsidian would show it as a tooltip all the time.
-    this.mapEl.createDiv({ cls: 'lt-live', text: 'Lore map. Left and right arrows go from event to event, Enter opens the note.', attr: { id: 'lt-map-help' } });
+    this.mapEl.createDiv({ cls: 'lt-live', text: tr('Lore map. Left and right arrows go from event to event, Enter opens the note.'), attr: { id: 'lt-map-help' } });
     this.cardEl = this.bodyEl.createDiv('lt-card lt-side');
     this.svgEl = svg(this.mapEl, 'svg');
     this.tipEl = this.mapEl.createDiv('lt-tip');
@@ -859,9 +1095,9 @@ class TimelineView extends ItemView {
       setIcon(b, icon);
       b.onclick = run;
     };
-    tool('plus', 'Zoom in', () => this.zoomAt(this.width / 2, 1.6));
-    tool('minus', 'Zoom out', () => this.zoomAt(this.width / 2, 1 / 1.6));
-    tool('maximize', 'Show all', () => this.showAll());
+    tool('plus', tr('Zoom in'), () => this.zoomAt(this.width / 2, 1.6));
+    tool('minus', tr('Zoom out'), () => this.zoomAt(this.width / 2, 1 / 1.6));
+    tool('maximize', tr('Show all'), () => this.showAll());
 
     this.dialEl = this.mapEl.createDiv('lt-dial');
     const dial = svg(this.dialEl, 'svg', { viewBox: '-20 -20 40 40', width: 38, height: 38, 'aria-hidden': 'true' });
@@ -872,17 +1108,17 @@ class TimelineView extends ItemView {
     this.dialText = this.dialEl.createDiv();
 
     const legend = this.mapEl.createEl('details', { cls: 'lt-legend' });
-    legend.createEl('summary', { text: 'What the marks mean' });
+    legend.createEl('summary', { text: tr('What the marks mean') });
     const mark = (e, text) => {
       const row = legend.createDiv();
       drawDot(svg(row, 'svg', { viewBox: '-13 -13 28 26', width: 28, height: 26 }), e, 0, 0);
       row.appendText(text);
     };
-    mark({ band: 2, precision: 'exact' }, 'A source gives the year');
-    mark({ band: 2, precision: 'approx' }, 'Rough date from a source');
-    mark({ band: 2, precision: 'placed' }, 'No source gives a year; its place is our best guess');
-    mark({ band: 2, precision: 'exact', conflicts: [1] }, 'Sources disagree on something');
-    legend.createDiv({ cls: 'lt-soft', text: 'A dot with a number holds several events: click it to zoom in. Its title is the event with the most connections. Distances are not to scale. The dial only shows how far along the map you are. The era names are this vault\'s own labels, and the small shapes beside them are only decoration.' });
+    mark({ band: 2, precision: 'exact' }, tr('A source gives the year'));
+    mark({ band: 2, precision: 'approx' }, tr('Rough date from a source'));
+    mark({ band: 2, precision: 'placed' }, tr('No source gives a year; its place is our best guess'));
+    mark({ band: 2, precision: 'exact', conflicts: [1] }, tr('Sources disagree on something'));
+    legend.createDiv({ cls: 'lt-soft', text: tr('A dot with a number holds several events: click it to zoom in. Its title is the event with the most connections. Distances are not to scale. The dial only shows how far along the map you are. The era names are this vault\'s own labels, and the small shapes beside them are only decoration.') });
 
     this.bindMap();
     this.renderCard();
@@ -900,7 +1136,7 @@ class TimelineView extends ItemView {
   }
 
   closeButton(run) {
-    const close = this.cardEl.createEl('button', { cls: 'lt-close clickable-icon', attr: { 'aria-label': 'Close' } });
+    const close = this.cardEl.createEl('button', { cls: 'lt-close clickable-icon', attr: { 'aria-label': tr('Close') } });
     setIcon(close, 'x');
     close.onclick = run;
   }
@@ -1005,7 +1241,7 @@ class TimelineView extends ItemView {
     this.bandEls = this.bands.map(b => ({ b,
       rect: svg(root, 'rect', { y: 0, height: H, class: `lt-area lt-band-${b.band}` }),
       shape: svg(root, 'path', { d: ERA_SHAPES[b.band], class: `lt-era-shape lt-band-${b.band}` }),
-      name: svg(root, 'text', { y: 26, class: 'lt-era' }, b.name),
+      name: svg(root, 'text', { y: 26, class: 'lt-era' }, WORDS[b.name] ? tr(b.name) : b.name),
       size: 0,
     }));
     const g = this.moveEl = svg(root, 'g');
@@ -1076,7 +1312,7 @@ class TimelineView extends ItemView {
     // Titles under the line, where there is room
     const first = axis + 34;
     const rows = Math.max(0, Math.floor((H - 84 - first) / 20) + 1);
-    const items = named.map(n => ({ ...n, text: n.e.name + (n.more ? ` +${n.more}` : '') })).map(n => ({ ...n, w: this.textWidth(n.text) + 14 }));
+    const items = named.map(n => ({ ...n, text: this.call(n.e.name) + (n.more ? ` +${n.more}` : '') })).map(n => ({ ...n, w: this.textWidth(n.text) + 14 }));
     const under = svg(root, 'g');
     g.insertBefore(under, g.firstChild);
     compactRows(items, rows).forEach((r, i) => {
@@ -1117,7 +1353,7 @@ class TimelineView extends ItemView {
     const near = this.events.reduce((a, e) => Math.abs(e.x - mid) < Math.abs(a.x - mid) ? e : a);
     const end = this.events[this.events.length - 1].x || 1;
     this.handEl.setAttribute('transform', `rotate(${clamp(mid / end, 0, 1) * 360})`);
-    this.dialText.setText(near.precision === 'placed' ? 'Year unknown' : `Around year ${Math.trunc(near.year)}`);
+    this.dialText.setText(near.precision === 'placed' ? tr('Year unknown') : tr('Around year {0}', String(Math.trunc(near.year))));
   }
 
   hitOf(ev) {
@@ -1208,13 +1444,13 @@ class TimelineView extends ItemView {
     if (!hit) return;
     tip.empty();
     if (hit.events.length === 1) {
-      tip.createEl('strong', { text: hit.events[0].name });
-      tip.createDiv({ text: hit.events[0].when });
+      tip.createEl('strong', { text: this.call(hit.events[0].name) });
+      tip.createDiv({ text: said(hit.events[0].when) });
       tip.createDiv({ text: hit.events[0].summary });
     } else {
-      tip.createEl('strong', { text: `${hit.events.length} events` });
-      hit.events.slice(0, 4).forEach(e => tip.createDiv({ text: e.name }));
-      if (hit.events.length > 4) tip.createDiv({ text: `and ${hit.events.length - 4} more` });
+      tip.createEl('strong', { text: tr('{0} events', hit.events.length) });
+      hit.events.slice(0, 4).forEach(e => tip.createDiv({ text: this.call(e.name) }));
+      if (hit.events.length > 4) tip.createDiv({ text: tr('and {0} more', hit.events.length - 4) });
     }
     tip.style.left = `${clamp(hit.x + this.tx - tip.offsetWidth / 2, 8, Math.max(8, this.width - tip.offsetWidth - 8))}px`;
     const above = hit.y - tip.offsetHeight - 20;
@@ -1235,11 +1471,11 @@ class TimelineView extends ItemView {
     root.empty();
     root.scrollTop = 0;
     const trail = root.createDiv('lt-trail');
-    trail.createSpan({ cls: 'lt-soft', text: 'Your walk:' });
+    trail.createSpan({ cls: 'lt-soft', text: tr('Your walk:') });
     this.trail.forEach((name, i) => {
       if (i) trail.createSpan({ cls: 'lt-soft', text: '\u203a' });
-      if (name === e.name) trail.createEl('strong', { text: name });
-      else trail.createEl('button', { cls: 'lt-name', text: name }).onclick = () => this.select(this.events.find(q => q.name === name));
+      if (name === e.name) trail.createEl('strong', { text: this.call(name) });
+      else trail.createEl('button', { cls: 'lt-name', text: this.call(name) }).onclick = () => this.select(this.events.find(q => q.name === name));
     });
     trail.scrollLeft = trail.scrollWidth;
 
@@ -1253,18 +1489,18 @@ class TimelineView extends ItemView {
       for (const p of list) {
         const b = items.createEl('button', { cls: `lt-path lt-band-${p.event.band}` });
         b.createEl('small', { text: reason(p) });
-        b.createEl('strong', { text: p.event.name });
+        b.createEl('strong', { text: this.call(p.event.name) });
         b.createSpan({ text: p.event.summary });
-        b.createEl('small', { text: p.event.when });
+        b.createEl('small', { text: said(p.event.when) });
         b.onclick = () => { this.cameFrom = cls; this.select(p.event); this.bodyEl.querySelector('.lt-step').focus(); };
       }
     };
-    column('is-before', 'Before', paths.before, p => p.stated ? 'Leads here' : 'Previous in time');
+    column('is-before', tr('Before'), paths.before, p => p.stated ? tr('Leads here') : tr('Previous in time'));
     const card = walk.createDiv({ cls: `lt-card lt-step ${this.cameFrom ? 'from-' + this.cameFrom : ''}`, attr: { tabindex: '-1' } });
     this.cameFrom = '';
     this.fillCard(card, e);
-    column('is-after', 'After', paths.after, p => p.stated ? 'What follows' : 'Next in time');
-    column('is-also', 'Other paths', paths.also, p => `${p.kind === 'who' ? 'Also with' : 'Also in'} ${p.key}`);
+    column('is-after', tr('After'), paths.after, p => p.stated ? tr('What follows') : tr('Next in time'));
+    column('is-also', tr('Other paths'), paths.also, p => p.kind === 'who' ? tr('Also with {0}', this.call(p.key)) : tr('Also in {0}', this.call(p.key)));
   }
 }
 
@@ -1273,7 +1509,7 @@ class TimelineView extends ItemView {
 Object.assign(TimelineView.prototype, {
   renderWorks() {
     if (!this.works.length) {
-      this.bodyEl.createDiv({ cls: 'lt-empty', text: 'No notes about games, series or books were found in the Sources folder of this vault.' });
+      this.bodyEl.createDiv({ cls: 'lt-empty', text: tr('No notes about games, series or books were found in the Sources folder of this vault.') });
       return;
     }
     this.worksEl = this.bodyEl.createDiv('lt-works');
@@ -1296,7 +1532,7 @@ Object.assign(TimelineView.prototype, {
     const xOf = y => 16 + (y - first) * (width - 206) / Math.max(1, last - first);
     const lit = this.maker && new Set(this.maker.works);
     const button = (parent, w, cls) => {
-      const b = parent.createEl('button', { cls: `lt-work ${cls} lt-lane-${w.lane}`, attr: { 'data-work': w.name, title: `${w.name}: ${w.medium}, ${sayDate(w.released)}` } });
+      const b = parent.createEl('button', { cls: `lt-work ${cls} lt-lane-${w.lane}`, attr: { 'data-work': w.name, title: `${this.call(w.name)}: ${sayMedium(w)}, ${sayRelease(w.released)}` } });
       if (lit && !lit.has(w)) b.addClass('is-dim');
       if (w === this.work) b.addClass('is-selected');
       b.onclick = () => this.selectWork(w);
@@ -1313,11 +1549,11 @@ Object.assign(TimelineView.prototype, {
         mark.style.left = `${xOf(y)}px`;
         plot.createDiv('lt-year-line').style.left = `${xOf(y)}px`;
       }
-      const { placed, rows } = packWorks(dated, xOf, name => this.textWidth(name) * 1.1);
+      const { placed, rows } = packWorks(dated, xOf, name => this.textWidth(this.call(name)) * 1.1);
       LANES.forEach(([title], i) => {
         if (!rows[i]) return;
         const lane = plot.createDiv(`lt-lane lt-lane-${i}`);
-        lane.createEl('h3', { text: title });
+        lane.createEl('h3', { text: tr(title) });
         const area = lane.createDiv('lt-lane-area');
         area.style.height = `${rows[i] * 27}px`;
         for (const p of placed.filter(q => q.work.lane === i)) {
@@ -1325,18 +1561,18 @@ Object.assign(TimelineView.prototype, {
           b.style.left = `${p.x}px`;
           b.style.top = `${p.row * 27}px`;
           b.createSpan({ cls: 'lt-span' + (p.work.start.rough ? ' is-rough' : '') }).style.width = `${p.width}px`;
-          b.createSpan({ text: p.work.name });
+          b.createSpan({ text: this.call(p.work.name) });
         }
       });
-      plot.createDiv({ cls: 'lt-soft lt-note', text: 'A bar runs from the first to the last known release. A dashed bar means that only the year is known.' });
+      plot.createDiv({ cls: 'lt-soft lt-note', text: tr('A bar runs from the first to the last known release. A dashed bar means that only the year is known.') });
     }
 
     const undated = this.works.filter(w => !w.start);
     if (undated.length) {
       const box = root.createDiv('lt-undated');
-      box.createEl('h3', { text: 'No release date in the vault' });
+      box.createEl('h3', { text: tr('No release date in the vault') });
       const list = box.createDiv('lt-chips');
-      for (const w of undated) button(list, w, 'is-chip').setText(w.name);
+      for (const w of undated) button(list, w, 'is-chip').setText(this.call(w.name));
     }
 
     root.scrollTop = scrollTop;
@@ -1355,20 +1591,20 @@ Object.assign(TimelineView.prototype, {
     el.toggle(!!w);
     if (!w) return;
     this.closeButton(() => this.selectWork(null));
-    el.createEl('h2', { text: w.name });
+    el.createEl('h2', { text: this.call(w.name) });
     const meta = el.createDiv('lt-meta');
-    meta.createSpan({ cls: 'lt-when', text: w.start ? sayDate(w.released) : `Release: ${w.released || 'Unknown'}` });
-    if (w.status) meta.createSpan({ cls: `lt-status is-${w.status}`, text: STATUS[w.status] || w.status });
+    meta.createSpan({ cls: 'lt-when', text: w.start ? sayRelease(w.released) : tr('Release: {0}', sayRelease(w.released || tr('Unknown'))) });
+    if (w.status) meta.createSpan({ cls: `lt-status is-${w.status}`, text: STATUS[w.status] ? tr(STATUS[w.status]) : w.status });
     if (w.summary) this.rich(el.createEl('p', { cls: 'lt-summary' }), w.summary, false, w.path);
     const fact = this.factList(el, w.path);
-    fact('Kind', KIND[w.medium] || w.medium.charAt(0).toUpperCase() + w.medium.slice(1));
-    fact('Made by', w.madeBy, 'maker');
-    fact('Set in', w.inWorld);
-    fact('Canon', CANON[w.canon] || w.canon);
-    if (w.site) fact('Site', `[Official page](${w.site})`);
+    fact(tr('Kind'), KIND[w.medium] ? tr(KIND[w.medium]) : sayMedium(w).charAt(0).toUpperCase() + sayMedium(w).slice(1));
+    fact(tr('Made by'), w.madeBy, 'maker');
+    fact(tr('Set in'), w.inWorld);
+    fact(tr('Canon'), CANON[w.canon] ? tr(CANON[w.canon]) : w.canon);
+    if (w.site) fact(tr('Site'), `[${tr('Official page')}](${w.site})`);
     if (w.credits.length) {
       const box = el.createDiv('lt-box');
-      box.createEl('h3', { text: 'Who did what' });
+      box.createEl('h3', { text: tr('Who did what') });
       for (const c of w.credits) {
         const row = box.createDiv('lt-credit');
         this.rich(row.createEl('strong'), c.who, 'maker', w.path);
@@ -1376,7 +1612,7 @@ Object.assign(TimelineView.prototype, {
       }
     }
     if (w.story && !FILLER.test(w.story)) {
-      el.createEl('h3', { cls: 'lt-story', text: 'Story in short' });
+      el.createEl('h3', { cls: 'lt-story', text: tr('Story in short') });
       for (const part of w.story.split(/\n+/)) this.rich(el.createEl('p'), part.replace(/^[-*] /, ''), false, w.path);
     }
     this.cardEnd(el, w);
@@ -1398,38 +1634,38 @@ Object.assign(TimelineView.prototype, {
     const el = this.factEl;
     el.empty();
     el.show();
-    const close = el.createEl('button', { cls: 'lt-close clickable-icon', attr: { 'aria-label': 'Close' } });
+    const close = el.createEl('button', { cls: 'lt-close clickable-icon', attr: { 'aria-label': tr('Close') } });
     setIcon(close, 'x');
     close.onclick = () => el.hide();
     if (!pick) {
       this.seenFacts.clear();
-      el.createEl('p', { text: 'No new fact was found this time. Try once more.' });
+      el.createEl('p', { text: tr('No new fact was found this time. Try once more.') });
       return;
     }
     const { file, fact } = pick;
     this.seenFacts.add(file.path + fact.what);
     const name = file.basename;
-    el.createDiv({ cls: 'lt-soft', text: 'Did you know? About' });
-    el.createEl('h2', { text: name });
+    el.createDiv({ cls: 'lt-soft', text: tr('Did you know? About') });
+    el.createEl('h2', { text: this.call(name) });
     this.rich(el.createEl('p', { cls: 'lt-summary' }), fact.what, false, file.path);
     const row = this.factList(el, file.path);
-    row('Why', fact.why);
-    row('When', fact.when);
-    row('Source', fact.source);
-    el.createDiv({ cls: `lt-status is-${fact.status}`, text: STATUS[fact.status] });
+    row(tr('Why'), fact.why);
+    row(tr('When'), fact.when);
+    row(tr('Source'), fact.source);
+    el.createDiv({ cls: `lt-status is-${fact.status}`, text: tr(STATUS[fact.status]) });
     const open = ((mc.getFileCache(file) || {}).links || []).some(l => {
       const to = mc.getFirstLinkpathDest(l.link.split('#')[0], file.path);
       return to && to.path.startsWith('Conflicts/') && asText(((mc.getFileCache(to) || {}).frontmatter || {}).ruling) !== 'explained';
     });
-    if (open) el.createDiv({ cls: 'lt-soft', text: 'Sources disagree on something in this note, so open it for the whole story.' });
+    if (open) el.createDiv({ cls: 'lt-soft', text: tr('Sources disagree on something in this note, so open it for the whole story.') });
 
     const buttons = el.createDiv('lt-buttons');
     const button = (text, run, cls = '') => { buttons.createEl('button', { text, cls }).onclick = run; };
-    button('Another one', () => this.funFact(), 'lt-main');
-    button('Open note', () => this.openNote(file.path));
+    button(tr('Another one'), () => this.funFact(), 'lt-main');
+    button(tr('Open note'), () => this.openNote(file.path));
     const event = this.events.find(e => e.name === name);
-    if (event) button('Show on the map', () => { el.hide(); this.setMode('map'); this.select(event); });
-    else if (this.makeThread(name)) button('Follow through history', () => { el.hide(); this.startThread(name); });
+    if (event) button(tr('Show on the map'), () => { el.hide(); this.setMode('map'); this.select(event); });
+    else if (this.makeThread(name)) button(tr('Follow through history'), () => { el.hide(); this.startThread(name); });
   },
 
   /* ---- Show me around: ten short steps ---- */
@@ -1445,16 +1681,16 @@ Object.assign(TimelineView.prototype, {
     const clean = () => { this.thread = null; this.selected = null; this.setMode('map'); this.render(); this.showAll(); };
     const picked = () => { this.thread = null; this.setMode('map'); this.render(); this.select(best); };
     const steps = [
-      [clean, $('.lt-map'), 'The whole story at once', 'This line is the history of the Krosmoz, from its creation on the left to the latest events on the right.'],
-      [picked, $('.lt-dot.is-selected'), 'Every dot is an event', `This one is "${best.name}". A dot with a number holds several events: click it to look closer.`],
-      [picked, $('.lt-side'), 'Read what happened', 'Click a dot and its card opens: who, where, why, and which source says so.'],
-      [() => { picked(); this.contentEl.querySelector('.lt-legend').open = true; }, $('.lt-legend'), 'How sure is the date?', 'A full dot has a year from a source. A dashed one is our best guess. An exclamation mark means that sources disagree.'],
-      star && [() => { picked(); this.startThread(star.key); }, $('.lt-thread'), 'Follow a name', `Click any name on a card and everything with it lights up. Here it is ${star.key}. Previous and Next go through those events.`],
-      [clean, $('.lt-tools'), 'Move around', 'Drag to move, and scroll or pinch to zoom. The last button brings the whole story back.'],
-      [() => { this.thread = null; this.selected = best; this.setMode('walk'); this.render(); }, $('.lt-walk'), 'Walk the story', 'Prefer one event at a time? Choose this view, then pick a path: before, after, or something with the same people or place.'],
-      [() => { this.maker = null; this.work = null; this.setMode('works'); this.render(); }, $('.lt-works'), 'Games, series and books', 'This view shows when each work came out in the real world. Click one to see who made it.'],
-      [null, $('.lt-search'), 'Looking for something?', 'Type a character, place, game or creator. Names in other languages work too.'],
-      [clean, $('.lt-lucky'), 'Or let luck decide', 'Surprise me jumps to something new. Fun fact tells you one thing from the vault, with its source. That is all: enjoy exploring!'],
+      [clean, $('.lt-map'), tr('The whole story at once'), tr('This line is the history of the Krosmoz, from its creation on the left to the latest events on the right.')],
+      [picked, $('.lt-dot.is-selected'), tr('Every dot is an event'), tr('This one is "{0}". A dot with a number holds several events: click it to look closer.', this.call(best.name))],
+      [picked, $('.lt-side'), tr('Read what happened'), tr('Click a dot and its card opens: who, where, why, and which source says so.')],
+      [() => { picked(); this.contentEl.querySelector('.lt-legend').open = true; }, $('.lt-legend'), tr('How sure is the date?'), tr('A full dot has a year from a source. A dashed one is our best guess. An exclamation mark means that sources disagree.')],
+      star && [() => { picked(); this.startThread(star.key); }, $('.lt-thread'), tr('Follow a name'), tr('Click any name on a card and everything with it lights up. Here it is {0}. Previous and Next go through those events.', this.call(star.key))],
+      [clean, $('.lt-tools'), tr('Move around'), tr('Drag to move, and scroll or pinch to zoom. The last button brings the whole story back.')],
+      [() => { this.thread = null; this.selected = best; this.setMode('walk'); this.render(); }, $('.lt-walk'), tr('Walk the story'), tr('Prefer one event at a time? Choose this view, then pick a path: before, after, or something with the same people or place.')],
+      [() => { this.maker = null; this.work = null; this.setMode('works'); this.render(); }, $('.lt-works'), tr('Games, series and books'), tr('This view shows when each work came out in the real world. Click one to see who made it.')],
+      [null, $('.lt-search'), tr('Looking for something?'), tr('Type a character, place, game or creator. Names in other languages work too.')],
+      [clean, $('.lt-lucky'), tr('Or let luck decide'), tr('Surprise me jumps to something new. Fun fact tells you one thing from the vault, with its source. That is all: enjoy exploring!')],
     ].filter(Boolean);
     this.tour = { steps, at: 0 };
     this.showStep();
@@ -1469,16 +1705,16 @@ Object.assign(TimelineView.prototype, {
     el.show();
     this.spotEl = el.createDiv('lt-spot');
     this.bubbleEl = el.createDiv({ cls: 'lt-bubble', attr: { 'aria-live': 'polite' } });
-    this.bubbleEl.createDiv({ cls: 'lt-soft', text: `${at + 1} of ${steps.length}` });
+    this.bubbleEl.createDiv({ cls: 'lt-soft', text: tr('{0} of {1}', at + 1, steps.length) });
     this.bubbleEl.createEl('h2', { text: title });
     this.bubbleEl.createEl('p', { text });
     const buttons = this.bubbleEl.createDiv('lt-buttons');
     const go = by => { this.tour.at += by; this.showStep(); };
     const last = at === steps.length - 1;
-    const next = buttons.createEl('button', { cls: 'lt-main', text: last ? 'Start exploring' : 'Next' });
+    const next = buttons.createEl('button', { cls: 'lt-main', text: last ? tr('Start exploring') : tr('Next') });
     next.onclick = () => last ? this.endTour() : go(1);
-    if (at) buttons.createEl('button', { text: 'Back' }).onclick = () => go(-1);
-    if (!last) buttons.createEl('button', { text: 'Skip' }).onclick = () => this.endTour();
+    if (at) buttons.createEl('button', { text: tr('Back') }).onclick = () => go(-1);
+    if (!last) buttons.createEl('button', { text: tr('Skip') }).onclick = () => this.endTour();
     this.placeTour();
     next.focus({ preventScroll: true });
     // The map may still be flying to the place this step points at.
@@ -1528,11 +1764,19 @@ Object.assign(TimelineView.prototype, {
 
 class LoreTimeline extends Plugin {
   async onload() {
+    readLang(this.app);
     this.settings = Object.assign({ mode: 'map', known: [] }, await this.loadData());
     if (!['walk', 'works'].includes(this.settings.mode)) this.settings.mode = 'map';
     this.registerView(VIEW, leaf => new TimelineView(leaf, this));
-    this.addRibbonIcon('milestone', 'Open lore timeline', () => this.open());
-    this.addCommand({ id: 'open', name: 'Open lore timeline', callback: () => this.open() });
+    this.registerEvent(this.app.workspace.on('lore-language', code => this.speak(code)));
+    this.addRibbonIcon('milestone', tr('Open lore timeline'), () => this.open());
+    this.addCommand({ id: 'open', name: tr('Open lore timeline'), callback: () => this.open() });
+  }
+
+  /** Another language was picked, here or in the other lore plugin. */
+  speak(code) {
+    lang = LANGS[code] ? code : 'en';
+    for (const leaf of this.app.workspace.getLeavesOfType(VIEW)) if (leaf.view.speak) leaf.view.speak();
   }
 
   async open() {

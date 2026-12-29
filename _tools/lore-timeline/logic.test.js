@@ -195,3 +195,56 @@ test('all real event notes can be read and laid out', () => {
   for (const e of events) L.walkPaths(e, events, new Set());
   console.log(events.length, 'events,', Math.round(events.at(-1).x), 'units wide,', events.filter(e => e.unknown.length).length, 'with open questions');
 });
+
+/* Languages */
+const SOURCE = fs.readFileSync(path.join(VAULT, '.obsidian/plugins/lore-timeline/main.js'), 'utf8');
+
+test('languages: every text the code asks for is translated', () => {
+  const asked = [...SOURCE.matchAll(/\btr\((?:[^'()]*\? )?'((?:[^'\\]|\\.)*)'/g)].map(m => m[1].replace(/\\(.)/g, '$1'));
+  assert.ok(asked.length > 50);
+  for (const key of asked) assert.ok(L.WORDS[key], key);
+  // a text with {0} always gets its value
+  assert.deepEqual([...SOURCE.matchAll(/\btr\('(?:[^'\\]|\\.)*\{\d\}(?:[^'\\]|\\.)*'\)/g)].map(m => m[0]), []);
+});
+
+test('languages: no text on the screen goes around the translation', () => {
+  const screen = SOURCE.slice(SOURCE.indexOf('extends ItemView'));
+  const loose = [...screen.matchAll(/(?:\b(?:text|placeholder|title)|'aria-label'): ['`]([A-Z][a-z]+[^'`]*)['`]|(?:setText|appendText)\(['`]([^'`$]*[A-Za-z]{2}[^'`]*)['`]\)/g)].map(m => m[0]);
+  assert.deepEqual(loose, []);
+  const code = screen.split('\n').filter(l => !/^\s*(\/\/|\/?\*)/.test(l)).join('\n');
+  const bare = [...code.matchAll(/'((?:[^'\\\n]|\\.)*)'/g)].filter(m => L.WORDS[m[1].replace(/\\(.)/g, '$1')] && !/(\btr\(|=== )$/.test(code.slice(0, m.index))
+    && !/\btr\([^()]*\? (?:'[^']*' : )?$/.test(code.slice(Math.max(0, m.index - 80), m.index))).map(m => m[0]);
+  assert.deepEqual(bare, []);
+});
+
+test('languages: same values in every language, and the right number of plural forms', () => {
+  const holes = s => [...new Set(s.match(/\{\d\}/g) || [])].sort().join();
+  for (const [key, [fr, ru]] of Object.entries(L.WORDS)) {
+    for (const text of [fr, ru, L.PLURALS[key] || key].flat()) {
+      assert.ok(text && text.trim() === text, key);
+      assert.equal(holes(text), holes(key), `${key} -> ${text}`);
+    }
+    assert.equal(Array.isArray(fr) && fr.length, !!L.PLURALS[key] && 2, key);
+    assert.equal(Array.isArray(ru) && ru.length, !!L.PLURALS[key] && 3, key);
+  }
+});
+
+test('languages: plurals, dates and names', () => {
+  const [key, forms] = Object.entries(L.WORDS).find(([k]) => k === '{0} events');
+  const which = n => forms[1].findIndex(f => f.replace('{0}', n) === L.tr(key, n));
+  L.speak('ru');
+  assert.deepEqual([1, 21, 101].map(which), [0, 0, 0]);
+  assert.deepEqual([2, 4, 22, 104].map(which), [1, 1, 1, 1]);
+  assert.deepEqual([0, 5, 11, 12, 14, 111].map(which), [2, 2, 2, 2, 2, 2]);
+  assert.equal(L.sayDate('2008-10-30'), '30 октября 2008');
+  assert.equal(L.localName({ name_ru: 'Алибер / Альберт' }), 'Алибер');
+  assert.equal(L.localName({ name_fr: 'Alibert' }), '');
+  L.speak('fr');
+  assert.equal(L.tr(key, 1), forms[0][0].replace('{0}', 1));
+  assert.equal(L.tr(key, 0), forms[0][0].replace('{0}', 0));
+  assert.equal(L.sayDate('2008-10'), 'octobre 2008');
+  assert.equal(L.sayDate('2008-13-40'), '2008-13-40');
+  L.speak('en');
+  assert.equal(L.tr(key, 1), L.PLURALS[key][0].replace('{0}', 1));
+  assert.equal(L.sayDate('2008-10-30'), '30 October 2008');
+});

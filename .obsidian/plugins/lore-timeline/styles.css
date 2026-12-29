@@ -180,3 +180,10 @@
 @media (prefers-reduced-motion: reduce) {
   .lore-timeline * { animation: none !important; transition: none !important; }
 }
+
+/* Language switch */
+.lt-langs { display: flex; gap: 2px; margin-inline-start: auto; }
+.lore-timeline .lt-langs button:not(.lt-name, .lt-work) { padding: 4px 8px; font-size: .8em; border-color: var(--lt-line); }
+.lore-timeline .lt-langs button[aria-pressed="true"]:not(.lt-name, .lt-work) { background: var(--lt-accent); color: var(--lt-on); font-weight: 600; }
+/* Trebuchet MS has weak Cyrillic letters */
+.lore-timeline.is-ru :is(h2, h3, .lt-count) { font-family: "Segoe UI Variable Display", "Segoe UI", system-ui, Roboto, sans-serif; }

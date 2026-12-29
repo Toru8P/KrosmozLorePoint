@@ -3,11 +3,194 @@
  * Lore Mysteries for the KrosmozLorePoint vault.
  *
  * Shows what is still unsolved in the lore. Everything is read live from the notes. This plugin holds no lore,
- * never changes a note, saves nothing and never goes online. Links open in your browser, only when you click them.
+ * never changes a note and never goes online. The only thing it saves is the language you picked. Links open in your browser, only when you click them.
  *
  * Part 1: logic, without any screen. Part 2: the screen.
  */
-const { Plugin, ItemView, debounce } = require('obsidian');
+const obsidian = require('obsidian');
+const { Plugin, ItemView, debounce } = obsidian;
+
+/* ------------------------------------------------------------------ Languages */
+
+const LANGS = { en: 'English', fr: 'Français', ru: 'Русский' };
+let lang = 'en';
+
+/** Text in the reader's language. The English text is the key; {0}, {1} are filled in. A list holds plural forms, chosen by {0}. */
+function tr(key, ...values) {
+  const found = WORDS[key];
+  let text = lang === 'en' ? PLURALS[key] || key : found ? found[lang === 'fr' ? 0 : 1] : key;
+  if (Array.isArray(text)) {
+    const form = new Intl.PluralRules(lang).select(Number(values[0]));
+    text = form === 'one' ? text[0] : form === 'few' ? text[1] : text[text.length - 1];
+  }
+  return text.replace(/\{(\d)\}/g, (all, i) => typeof values[i] === 'number' ? values[i].toLocaleString(lang) : values[i] ?? '');
+}
+
+/** The language picked in one of the two lore plugins, or else the one of Obsidian. Only this choice is saved, on this device. */
+function readLang(app) {
+  const own = obsidian.getLanguage ? obsidian.getLanguage() : window.localStorage.getItem('language');
+  const code = String((app.loadLocalStorage && app.loadLocalStorage('lore-language')) || own || 'en').slice(0, 2);
+  lang = LANGS[code] ? code : 'en';
+}
+
+function langButtons(parent, app, cls) {
+  const box = parent.createDiv({ cls, attr: { role: 'group', 'aria-label': tr('Language') } });
+  for (const code in LANGS) {
+    const b = box.createEl('button', { text: code.toUpperCase(), attr: { 'aria-label': LANGS[code], 'aria-pressed': String(code === lang), lang: code } });
+    b.onclick = () => {
+      if (app.saveLocalStorage) app.saveLocalStorage('lore-language', code);
+      app.workspace.trigger('lore-language', code); // the other lore plugin listens too
+    };
+  }
+}
+
+/** A cell or date that holds only a fixed word, such as "Unknown", in the reader's language. */
+const said = text => WORDS[text] ? tr(text) : text;
+
+/** The name of a note in the reader's language, if its properties have one: "Алибер / Альберт" gives the first. */
+const localName = fm => lang === 'en' ? '' : asText(fm['name_' + lang]).split(' / ')[0].trim();
+
+/** 2008-10-30 becomes "30 October 2008". Anything else stays as it is. */
+function sayDate(text) {
+  return asText(text).replace(/\b(\d{4})-(\d{2})(?:-(\d{2}))?\b/g, (all, y, m, d) => {
+    if (m < 1 || m > 12 || (d && (d < 1 || d > 31))) return all;
+    return new Intl.DateTimeFormat(lang === 'en' ? 'en-GB' : lang, { year: 'numeric', month: 'long', ...(d && { day: 'numeric' }), timeZone: 'UTC' })
+      .format(new Date(Date.UTC(y, m - 1, d || 1))).replace(/\s?г\.$/, '');
+  });
+}
+
+// The languages an English text has: [French, Russian]. Unreviewed translations: corrections are welcome.
+const WORDS = {
+  'Language': ['Langue', 'Язык'],
+  'Back': ['Retour', 'Назад'],
+  'Next': ['Suivant', 'Далее'],
+  'Previous': ['Précédent', 'Предыдущее'],
+  'Skip': ['Passer', 'Пропустить'],
+  'Open note': ['Ouvrir la note', 'Открыть заметку'],
+  'Show me around': ['Visite guidée', 'Экскурсия'],
+  'Start exploring': ['Commencer à explorer', 'Начать исследовать'],
+  '{0} of {1}': ['{0} sur {1}', '{0} из {1}'],
+  'Unknown': ['Inconnu', 'Неизвестно'],
+  'Who': ['Qui', 'Кто'],
+  'Where': ['Où', 'Где'],
+  'Why': ['Pourquoi', 'Почему'],
+  'When': ['Quand', 'Когда'],
+  'Source': ['Source', 'Источник'],
+  'Or let luck decide': ['Ou laissez faire le hasard', 'Или доверьтесь случаю'],
+  'The notes themselves are in English.': ['Les notes elles-mêmes sont en anglais.', 'Сами заметки на английском.'],
+  'Sources disagree': ['Sources en désaccord', 'Источники спорят'],
+  'Year unknown': ['Année inconnue', 'Год неизвестен'],
+  'Lore mysteries': ['Mystères du lore', 'Загадки лора'],
+  'Open lore mysteries': ['Ouvrir les mystères du lore', 'Открыть загадки лора'],
+  'Board': ['Tableau', 'Доска'],
+  'Search a name': ['Chercher un nom', 'Найти имя'],
+  '{0} open': ['{0} à résoudre', 'открыто: {0}'],
+  '{0} to discover': ['{0} à découvrir', 'интересно: {0}'],
+  'nothing open': ['rien à résoudre', 'ничего открытого'],
+  'No name like this': ['Aucun nom de ce genre', 'Такого имени нет'],
+  'Random from this list': ['Au hasard dans cette liste', 'Случайное из списка'],
+  'Random problem': ['Mystère au hasard', 'Случайная загадка'],
+  'What is still unsolved?': ['Qu\'est-ce qui n\'est pas encore résolu ?', 'Что ещё не разгадано?'],
+  'Pick a shelf, search a name or press Random problem. You see the evidence and decide for yourself what to believe.': ['Choisissez une étagère, cherchez un nom ou cliquez sur Mystère au hasard. Vous voyez les indices et décidez vous-même quoi croire.', 'Выберите полку, найдите имя или нажмите «Случайная загадка». Вы видите доводы и сами решаете, чему верить.'],
+  'Nothing open here.': ['Rien à résoudre ici.', 'Здесь ничего открытого.'],
+  'Just to discover': ['À découvrir', 'Просто интересное'],
+  'On GitHub': ['Sur GitHub', 'На GitHub'],
+  'See what people are working on, or tell us about a problem. These links open in your browser.': ['Voyez sur quoi on travaille, ou signalez-nous un problème. Ces liens s\'ouvrent dans votre navigateur.', 'Посмотрите, над чем идёт работа, или сообщите о проблеме. Эти ссылки откроются в браузере.'],
+  'All open issues': ['Tous les signalements ouverts', 'Все открытые обращения'],
+  'Open questions': ['Questions ouvertes', 'Открытые вопросы'],
+  'Needs a source': ['Source à trouver', 'Нужен источник'],
+  'Report a problem': ['Signaler un problème', 'Сообщить о проблеме'],
+  'Opens the forms of the project on GitHub in your browser. Nothing is sent until you send it there.': ['Ouvre les formulaires du projet sur GitHub dans votre navigateur. Rien n\'est envoyé tant que vous ne l\'envoyez pas là-bas.', 'Откроет формы проекта на GitHub в браузере. Ничего не отправится, пока вы сами не отправите.'],
+  'Opens a form of the project on GitHub in your browser. Nothing is sent until you send it there.': ['Ouvre un formulaire du projet sur GitHub dans votre navigateur. Rien n\'est envoyé tant que vous ne l\'envoyez pas là-bas.', 'Откроет форму проекта на GitHub в браузере. Ничего не отправится, пока вы сами не отправите.'],
+  '{0} in total': ['{0} en tout', 'Всего: {0}'],
+  'Nothing matches. Try fewer words.': ['Aucun résultat. Essayez avec moins de mots.', 'Ничего не нашлось. Попробуйте меньше слов.'],
+  'Show {0} more': ['En afficher {0} de plus', 'Показать ещё {0}'],
+  'Narrow this list': ['Filtrer cette liste', 'Сузить список'],
+  'All folders': ['Tous les dossiers', 'Все папки'],
+  'All kinds': ['Tous les types', 'Все виды'],
+  'Major and minor': ['Majeurs et mineurs', 'Важные и мелкие'],
+  'Major': ['Majeur', 'Важное'],
+  'Minor': ['Mineur', 'Мелкое'],
+  'through {0}': ['via {0}', 'связь: {0}'],
+  'The vault has nothing open about this name.': ['La base n\'a rien à résoudre sur ce nom.', 'Об этом имени в базе нет ничего открытого.'],
+  'This one is no longer open': ['Ce mystère n\'est plus ouvert', 'Эта загадка больше не открыта'],
+  'The notes have changed, and "{0}" is not on a shelf any more.': ['Les notes ont changé, et « {0} » n\'est plus sur une étagère.', 'Заметки изменились, и «{0}» больше нет на полке.'],
+  'Go to the board': ['Aller au tableau', 'К доске'],
+  'I know something about this': ['J\'en sais plus', 'Я знаю больше'],
+  'Where this could lead': ['Où cela peut mener', 'Куда это может привести'],
+  'Version A': ['Version A', 'Версия A'],
+  'Version B': ['Version B', 'Версия B'],
+  'Source: {0}': ['Source : {0}', 'Источник: {0}'],
+  'Official answer': ['Réponse officielle', 'Официальный ответ'],
+  'Possible explanations': ['Explications possibles', 'Возможные объяснения'],
+  'What could settle it': ['Ce qui pourrait trancher', 'Что могло бы решить вопрос'],
+  'What we do know: {0} facts': [['Ce qu\'on sait : {0} fait', 'Ce qu\'on sait : {0} faits'], ['Что известно: {0} факт', 'Что известно: {0} факта', 'Что известно: {0} фактов']],
+  '{0} notes mention this name:': [['{0} note mentionne ce nom :', '{0} notes mentionnent ce nom :'], ['{0} заметка упоминает это имя:', '{0} заметки упоминают это имя:', '{0} заметок упоминают это имя:']],
+  'Mentioned in {0} notes': [['Mentionné dans {0} note', 'Mentionné dans {0} notes'], ['Упоминается в {0} заметке', 'Упоминается в {0} заметках', 'Упоминается в {0} заметках']],
+  'What sources say about when': ['Ce que les sources disent de la date', 'Что источники говорят о дате'],
+  'Why the vault puts it where it is': ['Pourquoi la base le place ici', 'Почему в базе он стоит именно здесь'],
+  'The vault marks this as reported: mostly a wiki or the press tells it, and we have not checked the original.': ['La base marque ceci comme rapporté (reported) : le plus souvent, un wiki ou la presse le dit, et nous n\'avons pas vérifié l\'original.', 'В базе это отмечено как «по чужим словам» (reported): обычно так пишет вики или пресса, а оригинал мы не проверяли.'],
+  'We know these words only through somebody else. We have not read or heard the original.': ['Nous ne connaissons ces propos que par quelqu\'un d\'autre. Nous n\'avons ni lu ni entendu l\'original.', 'Эти слова известны нам только с чужих слов. Оригинал мы не читали и не слышали.'],
+  'Who said it': ['Qui l\'a dit', 'Кто это сказал'],
+  'What was said': ['Ce qui a été dit', 'Что было сказано'],
+  'How sure we are': ['À quel point on en est sûr', 'Насколько мы уверены'],
+  'Where we read it': ['Où nous l\'avons lu', 'Где мы это прочитали'],
+  'About': ['À propos de :', 'Заметка:'],
+  'Four shelves of problems': ['Quatre étagères de mystères', 'Четыре полки загадок'],
+  'Everything here is still unsolved. The number says how many cases a shelf holds.': ['Rien n\'est encore résolu ici. Le nombre indique combien de cas contient une étagère.', 'Здесь всё ещё не разгадано. Число показывает, сколько загадок на полке.'],
+  'Nothing is wrong with these. Others tell them, and we have not checked the original yet.': ['Ces faits ne sont pas faux pour autant. D\'autres les racontent, et nous n\'avons pas encore vérifié l\'original.', 'Это не значит, что они неверны. Так говорят другие, а оригинал мы ещё не проверили.'],
+  'Inside a shelf': ['Dans une étagère', 'Что на полке'],
+  'Type a word or choose a kind to make the list shorter. Click a row to open its case.': ['Tapez un mot ou choisissez un type pour raccourcir la liste. Cliquez sur une ligne pour ouvrir le cas.', 'Введите слово или выберите вид, чтобы сократить список. Нажмите на строку, чтобы открыть загадку.'],
+  'Weigh the evidence': ['Pesez les indices', 'Взвесьте доводы'],
+  'Each side is shown with its source. Nobody tells you who is right: you decide.': ['Chaque version est donnée avec sa source. Personne ne vous dit qui a raison : à vous de voir.', 'У каждой версии указан источник. Никто не скажет, кто прав: решать вам.'],
+  'Read more, or tell us': ['Lisez la suite, ou écrivez-nous', 'Читайте дальше или напишите нам'],
+  'Open note shows all we have. If you know more, the link opens our form on GitHub, and nothing is sent until you send it there.': ['Ouvrir la note montre tout ce que nous avons. Si vous en savez plus, le lien ouvre notre formulaire sur GitHub, et rien n\'est envoyé tant que vous ne l\'envoyez pas là-bas.', '«Открыть заметку» покажет всё, что у нас есть. Если вы знаете больше, ссылка откроет нашу форму на GitHub. Ничего не отправится, пока вы сами не отправите.'],
+  'Other cases about the same names. Follow them as far as you like: Back brings you home.': ['D\'autres cas sur les mêmes noms. Suivez-les aussi loin que vous voulez : Retour vous ramène.', 'Другие загадки о тех же именах. Идите по ним сколько угодно: «Назад» вернёт вас обратно.'],
+  'Looking for someone?': ['Vous cherchez quelqu\'un ?', 'Ищете кого-то?'],
+  'Type a character, place or event to see all that is open about it. Names in other languages work too.': ['Tapez un personnage, un lieu ou un événement pour voir tout ce qui reste à résoudre. Les noms français marchent aussi.', 'Введите персонажа, место или событие, чтобы увидеть всё, что о нём не решено. Русские имена тоже подходят.'],
+  'Random problem picks a case you have not seen yet. That is all: enjoy the mysteries!': ['Mystère au hasard choisit un cas que vous n\'avez pas encore vu. C\'est tout : bonne exploration !', '«Случайная загадка» выберет то, чего вы ещё не видели. Вот и всё: приятных загадок!'],
+  'Two versions of the same story. Weigh them yourself.': ['Deux versions de la même histoire. À vous de les peser.', 'Две версии одной истории. Взвесьте их сами.'],
+  'Nobody knows yet': ['Personne ne sait', 'Никто пока не знает'],
+  'Questions that no source we read has answered.': ['Des questions auxquelles aucune source lue n\'a répondu.', 'Вопросы, на которые не ответил ни один прочитанный источник.'],
+  'No note yet': ['Pas encore de note', 'Заметки ещё нет'],
+  'Names that turn up in the notes, but have no note of their own.': ['Des noms qui apparaissent dans les notes, mais n\'ont pas la leur.', 'Имена, которые встречаются в заметках, но своей заметки не имеют.'],
+  'We know that it happened, but no source says when.': ['On sait que c\'est arrivé, mais aucune source ne dit quand.', 'Мы знаем, что это было, но ни один источник не говорит когда.'],
+  'Seen by others, not checked by us yet': ['Vu par d\'autres, pas encore vérifié par nous', 'Известно от других, нами ещё не проверено'],
+  'Nothing is wrong with these. A wiki, the press or a fan tells it, and you can look at the original yourself.': ['Ces faits ne sont pas faux pour autant. Un wiki, la presse ou un fan le dit, et vous pouvez voir l\'original vous-même.', 'Это не значит, что они неверны. Так пишет вики, пресса или фанат, и вы можете сами заглянуть в оригинал.'],
+  'Told by others': ['Dit par d\'autres', 'С чужих слов'],
+  'Date': ['Date', 'Дата'],
+  'Name': ['Nom', 'Имя'],
+  'Story': ['Histoire', 'Сюжет'],
+  'Translation': ['Traduction', 'Перевод'],
+  'Game version': ['Version du jeu', 'Версия игры'],
+  'Characters': ['Personnages', 'Персонажи'],
+  'Peoples': ['Peuples', 'Народы'],
+  'Groups': ['Groupes', 'Группы'],
+  'Places': ['Lieux', 'Места'],
+  'Events': ['Événements', 'События'],
+  'Objects': ['Objets', 'Предметы'],
+  'Phenomena': ['Phénomènes', 'Явления'],
+  'Statements': ['Déclarations', 'Высказывания'],
+  'official': ['officiel', 'официально'],
+  'staff': ['équipe d\'Ankama', 'сотрудник Ankama'],
+  'reported': ['rapporté', 'с чужих слов'],
+  'Which is right? {0}': ['Quelle version est la bonne ? {0}', 'Какая версия верна? {0}'],
+  'Version A: {0} ({1})': ['Version A : {0} ({1})', 'Версия A: {0} ({1})'],
+  'Version B: {0} ({1})': ['Version B : {0} ({1})', 'Версия B: {0} ({1})'],
+  'Who or what is {0}?': ['Qui est ou qu\'est-ce que {0} ?', 'Кто это или что это: {0}?'],
+  'In which year did this happen: {0}?': ['En quelle année est-ce arrivé : {0} ?', 'В каком году это случилось: {0}?'],
+  'Known so far: {0}': ['Ce qu\'on sait : {0}', 'Что известно: {0}'],
+  'Can this quote be confirmed? {0}': ['Peut-on confirmer cette citation ? {0}', 'Можно ли подтвердить эти слова? {0}'],
+  'Does the original show this? {0}': ['L\'original montre-t-il cela ? {0}', 'Есть ли это в оригинале? {0}'],
+  'Source so far: {0}': ['Source actuelle : {0}', 'Источник сейчас: {0}'],
+  'Note: {0}': ['Note : {0}', 'Заметка: {0}'],
+  'No date given': ['Pas de date', 'Дата не указана'],
+};
+const PLURALS = {
+  'What we do know: {0} facts': ['What we do know: {0} fact', 'What we do know: {0} facts'],
+  '{0} notes mention this name:': ['{0} note mentions this name:', '{0} notes mention this name:'],
+  'Mentioned in {0} notes': ['Mentioned in {0} note', 'Mentioned in {0} notes'],
+};
 
 /* ------------------------------------------------------------------ 1. Logic */
 
@@ -170,7 +353,7 @@ function finish(parts, notes, find) {
     const folder = path.split('/')[0];
     if (MENTIONS.includes(folder)) {
       const names = Object.keys(fm).filter(k => /^name_[a-z]{2}$/.test(k)).map(k => asText(fm[k]));
-      info.set(baseName(path), { path, folder, summary: asText(fm.summary), facts: part.facts,
+      info.set(baseName(path), { path, folder, local: { name_fr: asText(fm.name_fr), name_ru: asText(fm.name_ru) }, summary: asText(fm.summary), facts: part.facts,
         other: [...(Array.isArray(fm.aliases) ? fm.aliases.map(asText) : [asText(fm.aliases)]), ...names].filter(Boolean) });
     }
     for (const c of part.cases) {
@@ -274,13 +457,13 @@ function narrow(list, { text = '', folder = '', kind = '', severity = '' } = {})
 function issueUrl(c) {
   const d = c.data;
   const lines = {
-    conflict: () => [`Which is right? ${d.summary}`, [`Version A: ${d.version_a} (${d.source_a})`, `Version B: ${d.version_b} (${d.source_b})`]],
+    conflict: () => [tr('Which is right? {0}', d.summary), [tr('Version A: {0} ({1})', d.version_a, d.source_a), tr('Version B: {0} ({1})', d.version_b, d.source_b)]],
     unknown: () => [d.question, []],
-    missing: () => [`Who or what is ${c.title}?`, d.mentions.slice(0, 5).map(m => `${m.note}: ${m.text}`)],
-    year: () => [`In which year did this happen: ${c.title}?`, [`Known so far: ${d.when}`, d.why]],
+    missing: () => [tr('Who or what is {0}?', c.title), d.mentions.slice(0, 5).map(m => `${m.note}: ${m.text}`)],
+    year: () => [tr('In which year did this happen: {0}?', c.title), [tr('Known so far: {0}', d.when), d.why]],
     discover: () => d.person !== undefined
-      ? [`Can this quote be confirmed? ${d.summary}`, [`${d.person}, ${d.date}, ${d.where}`, d.url]]
-      : [`Does the original show this? ${d.what}`, [`Source so far: ${d.source}`]],
+      ? [tr('Can this quote be confirmed? {0}', d.summary), [`${d.person}, ${d.date}, ${d.where}`, d.url]]
+      : [tr('Does the original show this? {0}', d.what), [tr('Source so far: {0}', d.source)]],
   }[c.shelf]();
   const withWeb = s => tokens(s).map(t => t.t === 'web' ? `${t.text} ${t.to}` : t.text).join('');
   const field = (s, room) => { // cuts whole characters, by their length in the address
@@ -294,8 +477,12 @@ function issueUrl(c) {
     return out;
   };
   const about = c.note && c.note !== c.title ? `${c.note}: ${c.title}` : c.title;
-  let url = `${PROJECT}/issues/new?template=3-research.yml&title=${field('Research: ' + about, 600)}&question=${field(withWeb(lines[0]), 1500)}&known=`;
-  const known = [c.note && `Note: ${c.note}`, ...lines[1].filter(Boolean).map(withWeb)].filter(Boolean).join('\n');
+  const known = [c.note && tr('Note: {0}', c.note), ...lines[1].filter(Boolean).map(withWeb)].filter(Boolean).join('\n');
+  if (lang !== 'en') { // the one form in the reader's language
+    const own = `${PROJECT}/issues/new?template=${lang === 'fr' ? '4-francais' : '5-russian'}.yml&title=${field(`[${lang.toUpperCase()}] ${about}`, 600)}&about=${field(about, 600)}&details=`;
+    return own + field(withWeb(lines[0]) + '\n\n' + known, MAX_URL - own.length);
+  }
+  const url = `${PROJECT}/issues/new?template=3-research.yml&title=${field('Research: ' + about, 600)}&question=${field(withWeb(lines[0]), 1500)}&known=`;
   return url + field(known, MAX_URL - url.length);
 }
 
@@ -309,7 +496,7 @@ const LABELS = [
 /** The page with the open issues on GitHub: all of them, or those with one label. */
 const issuesUrl = (label = '') => `${PROJECT}/issues?q=${encodeURIComponent('is:issue is:open' + (label && ` label:"${label}"`))}`;
 
-const logic = { LABELS, issuesUrl, asText, parseLinks, tokens, plainText, section, openQuestions, facts, buildIndex, related, pick, randomProblem, search, narrow, issueUrl };
+const logic = { WORDS, PLURALS, tr, sayDate, localName, speak: code => { lang = code; }, LABELS, issuesUrl, asText, parseLinks, tokens, plainText, section, openQuestions, facts, buildIndex, related, pick, randomProblem, search, narrow, issueUrl };
 
 /* ------------------------------------------------------------------ 2. The screen */
 
@@ -329,8 +516,6 @@ const SHELF = {
     shape: 'M2 12C5 6.5 8.5 5 12 5S19 6.5 22 12C19 17.5 15.5 19 12 19S5 17.5 2 12ZM12 9A3 3 0 1 0 12 15A3 3 0 1 0 12 9' },
 };
 const KIND = { date: 'Date', name: 'Name', story: 'Story', translation: 'Translation', version: 'Game version' };
-const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
-const sayDate = text => asText(text).replace(/\b(\d{4})-(\d{2})(?:-(\d{2}))?\b/g, (all, y, m, d) => MONTHS[m - 1] ? `${d ? +d + ' ' : ''}${MONTHS[m - 1]} ${y}` : all);
 const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
 const pause = () => new Promise(done => setTimeout(done, 0));
 
@@ -357,7 +542,7 @@ class MysteriesView extends ItemView {
   }
 
   getViewType() { return VIEW; }
-  getDisplayText() { return 'Lore mysteries'; }
+  getDisplayText() { return tr('Lore mysteries'); }
   getIcon() { return 'telescope'; }
 
   async onOpen() {
@@ -452,22 +637,43 @@ class MysteriesView extends ItemView {
     root.empty();
     root.addClass('lore-mysteries');
     const bar = this.bar = root.createDiv({ cls: 'lm-bar' });
-    this.backBtn = bar.createEl('button', { text: 'Back' });
+    this.backBtn = bar.createEl('button', { text: tr('Back') });
     this.backBtn.onclick = () => this.back();
-    this.homeBtn = bar.createEl('button', { text: 'Board' });
+    this.homeBtn = bar.createEl('button', { text: tr('Board') });
     this.homeBtn.onclick = () => this.home();
+    root.toggleClass('is-ru', lang === 'ru');
     this.buildSearch(bar.createDiv({ cls: 'lm-search' }));
     this.randomBtn = bar.createEl('button', { cls: 'lm-main' });
     this.randomBtn.onclick = () => this.random();
+    langButtons(bar, this.app, 'lm-langs');
     this.main = root.createDiv({ cls: 'lm-page' });
     this.tourEl = root.createDiv({ cls: 'lm-tour' });
     this.tourEl.hide();
     this.tourEl.onkeydown = ev => { if (ev.key === 'Escape') { ev.preventDefault(); this.endTour(); } };
   }
 
+  /** Draws everything again in the language that was picked. */
+  speak() {
+    const had = this.bar.contains(this.bar.ownerDocument.activeElement);
+    if (this.tour) { this.screen = this.tour.home; this.tour = null; }
+    const top = this.main.scrollTop;
+    this.build();
+    this.draw();
+    this.main.scrollTop = top;
+    if (this.leaf.updateHeader) this.leaf.updateHeader(); // the title of the tab
+    if (this.titleEl) this.titleEl.setText(this.getDisplayText());
+    if (had) { const b = this.contentEl.querySelector('[aria-pressed="true"]'); if (b) b.focus(); }
+  }
+
+  /** What a note is called in the reader's language. */
+  call(name) {
+    const note = this.index && this.index.notes.get(name);
+    return note && localName(note.local) || name;
+  }
+
   buildSearch(box) {
-    const input = box.createEl('input', { type: 'search', placeholder: 'Search a name', attr: {
-      'aria-label': 'Search a name', role: 'combobox', 'aria-expanded': 'false', 'aria-autocomplete': 'list', 'aria-controls': 'lm-results' } });
+    const input = box.createEl('input', { type: 'search', placeholder: tr('Search a name'), attr: {
+      'aria-label': tr('Search a name'), role: 'combobox', 'aria-expanded': 'false', 'aria-autocomplete': 'list', 'aria-controls': 'lm-results' } });
     const list = box.createDiv({ cls: 'lm-results', attr: { role: 'listbox', id: 'lm-results' } });
     const say = box.createDiv({ cls: 'lm-hear', attr: { role: 'status' } }); // for screen readers
     list.hide();
@@ -479,13 +685,13 @@ class MysteriesView extends ItemView {
       list.empty();
       found.forEach((n, i) => {
         const row = list.createDiv({ cls: 'lm-result' + (i === on ? ' is-on' : ''), attr: { role: 'option', id: 'lm-result-' + i, 'aria-selected': String(i === on) } });
-        row.createSpan({ text: n.name });
-        row.createEl('small', { text: ' ' + ([n.open && `${n.open} open`, n.told && `${n.told} to discover`].filter(Boolean).join(', ') || 'nothing open') });
+        row.createSpan({ text: this.call(n.name) + (this.call(n.name) === n.name ? '' : ` (${n.name})`) });
+        row.createEl('small', { text: ' ' + ([n.open && tr('{0} open', n.open), n.told && tr('{0} to discover', n.told)].filter(Boolean).join(', ') || tr('nothing open')) });
         row.onmousedown = ev => { ev.preventDefault(); choose(n); };
       });
-      if (!found.length) list.createDiv({ cls: 'lm-none', text: 'No name like this' });
+      if (!found.length) list.createDiv({ cls: 'lm-none', text: tr('No name like this') });
       else input.setAttr('aria-activedescendant', 'lm-result-' + on);
-      say.setText(found.length ? '' : 'No name like this');
+      say.setText(found.length ? '' : tr('No name like this'));
       list.show();
       if (found.length) list.children[on].scrollIntoView({ block: 'nearest' });
       input.setAttr('aria-expanded', 'true');
@@ -531,7 +737,7 @@ class MysteriesView extends ItemView {
     this.backBtn.disabled = !this.past.length;
     this.homeBtn.disabled = s.type === 'board';
     this.randomBtn.disabled = !this.index;
-    this.randomBtn.setText(s.type === 'list' || s.list ? 'Random from this list' : 'Random problem');
+    this.randomBtn.setText(s.type === 'list' || s.list ? tr('Random from this list') : tr('Random problem'));
     const inner = this.main.createDiv({ cls: 'lm-inner' });
     if (s.type === 'board') this.drawBoard(inner);
     else if (s.type === 'list') this.drawList(inner, s);
@@ -543,50 +749,51 @@ class MysteriesView extends ItemView {
   }
 
   drawBoard(root) {
-    root.createEl('h2', { text: 'What is still unsolved?' });
-    root.createEl('p', { cls: 'lm-soft', text: 'Pick a shelf, search a name or press Random problem. You see the evidence and decide for yourself what to believe.' });
+    root.createEl('h2', { text: tr('What is still unsolved?') });
+    root.createEl('p', { cls: 'lm-soft', text: tr('Pick a shelf, search a name or press Random problem. You see the evidence and decide for yourself what to believe.') });
+    if (lang !== 'en') root.createEl('p', { cls: 'lm-soft', text: tr('The notes themselves are in English.') });
     const shelf = (parent, key) => {
       const count = this.index ? this.index.shelves[key].length : null;
       const b = parent.createEl('button', { cls: `lm-shelf is-${key}` });
       shape(b, SHELF[key].shape);
-      b.createSpan({ cls: 'lm-count', text: count === null ? '…' : count.toLocaleString('en') });
-      b.createSpan({ cls: 'lm-shelf-name', text: SHELF[key].name });
-      b.createSpan({ cls: 'lm-soft', text: count === 0 ? 'Nothing open here.' : SHELF[key].say });
+      b.createSpan({ cls: 'lm-count', text: count === null ? '…' : count.toLocaleString(lang) });
+      b.createSpan({ cls: 'lm-shelf-name', text: tr(SHELF[key].name) });
+      b.createSpan({ cls: 'lm-soft', text: count === 0 ? tr('Nothing open here.') : tr(SHELF[key].say) });
       b.disabled = !count;
       b.onclick = () => this.go({ type: 'list', shelf: key, filters: {}, shown: PAGE });
     };
-    const around = root.createEl('button', { cls: 'lm-around', text: 'Show me around' });
+    const around = root.createEl('button', { cls: 'lm-around', text: tr('Show me around') });
     around.disabled = !this.index;
     around.onclick = () => this.startTour();
     const problems = root.createDiv({ cls: 'lm-shelves' });
     for (const key of PROBLEMS) shelf(problems, key);
-    root.createEl('h3', { cls: 'lm-apart', text: 'Just to discover' });
+    root.createEl('h3', { cls: 'lm-apart', text: tr('Just to discover') });
     shelf(root.createDiv(), 'discover');
-    root.createEl('h3', { cls: 'lm-apart', text: 'On GitHub' });
-    root.createEl('p', { cls: 'lm-soft', text: 'See what people are working on, or tell us about a problem. These links open in your browser.' });
+    root.createEl('h3', { cls: 'lm-apart', text: tr('On GitHub') });
+    root.createEl('p', { cls: 'lm-soft', text: tr('See what people are working on, or tell us about a problem. These links open in your browser.') });
     const issues = root.createDiv({ cls: 'lm-actions lm-issues' });
-    this.web(issues, 'All open issues', issuesUrl());
-    for (const [label, text] of LABELS) this.web(issues, text, issuesUrl(label));
-    const report = root.createDiv({ cls: 'lm-actions' }).createEl('button', { text: 'Report a problem' });
-    report.title = 'Opens the forms of the project on GitHub in your browser. Nothing is sent until you send it there.';
+    this.web(issues, tr('All open issues'), issuesUrl());
+    for (const [label, text] of LABELS) this.web(issues, tr(text), issuesUrl(label));
+    const report = root.createDiv({ cls: 'lm-actions' }).createEl('button', { text: tr('Report a problem') });
+    report.title = tr('Opens the forms of the project on GitHub in your browser. Nothing is sent until you send it there.');
     report.onclick = () => window.open(`${PROJECT}/issues/new/choose`);
   }
 
   drawList(root, s) {
     const all = this.index.shelves[s.shelf];
-    root.createEl('h2', { text: SHELF[s.shelf].name });
-    root.createEl('p', { cls: 'lm-soft', text: SHELF[s.shelf].say });
+    root.createEl('h2', { text: tr(SHELF[s.shelf].name) });
+    root.createEl('p', { cls: 'lm-soft', text: tr(SHELF[s.shelf].say) });
     const tools = root.createDiv({ cls: 'lm-filters' });
     const count = root.createDiv({ cls: 'lm-soft', attr: { 'aria-live': 'polite' } });
     const rows = root.createDiv({ cls: 'lm-rows' });
     const fill = () => {
       const list = narrow(all, s.filters);
       rows.empty();
-      count.setText(list.length === all.length ? `${all.length} in total` : `${list.length} of ${all.length}`);
+      count.setText(list.length === all.length ? tr('{0} in total', all.length) : tr('{0} of {1}', list.length, all.length));
       for (const c of list.slice(0, s.shown)) this.row(rows, c, () => this.openCase(c, s));
-      if (!list.length) rows.createEl('p', { text: all.length ? 'Nothing matches. Try fewer words.' : 'Nothing open here.' });
+      if (!list.length) rows.createEl('p', { text: all.length ? tr('Nothing matches. Try fewer words.') : tr('Nothing open here.') });
       if (list.length > s.shown) {
-        const more = rows.createEl('button', { cls: 'lm-more', text: `Show ${Math.min(PAGE, list.length - s.shown)} more` });
+        const more = rows.createEl('button', { cls: 'lm-more', text: tr('Show {0} more', Math.min(PAGE, list.length - s.shown)) });
         more.onclick = () => {
           const first = s.shown;
           s.shown += PAGE;
@@ -596,7 +803,7 @@ class MysteriesView extends ItemView {
       }
     };
     const change = (key, value) => { s.filters = { ...s.filters, [key]: value }; s.shown = PAGE; fill(); };
-    const input = tools.createEl('input', { type: 'search', placeholder: 'Narrow this list', value: s.filters.text || '', attr: { 'aria-label': 'Narrow this list' } });
+    const input = tools.createEl('input', { type: 'search', placeholder: tr('Narrow this list'), value: s.filters.text || '', attr: { 'aria-label': tr('Narrow this list') } });
     input.oninput = () => change('text', input.value);
     const choice = (key, label, name = v => v) => {
       const values = [...new Set(all.map(c => c[key]).filter(Boolean))].sort();
@@ -607,17 +814,18 @@ class MysteriesView extends ItemView {
       el.value = s.filters[key] || '';
       el.onchange = () => change(key, el.value);
     };
-    choice('folder', 'All folders');
-    choice('kind', 'All kinds', v => KIND[v] || v);
-    choice('severity', 'Major and minor', v => v === 'major' ? 'Major' : 'Minor');
+    choice('folder', tr('All folders'), v => tr(v));
+    choice('kind', tr('All kinds'), v => tr(KIND[v] || v));
+    choice('severity', tr('Major and minor'), v => v === 'major' ? tr('Major') : tr('Minor'));
     fill();
   }
 
   row(parent, c, onclick, why = '') {
     const b = parent.createEl('button', { cls: `lm-row is-${c.shelf}` });
-    b.createSpan({ cls: 'lm-row-title', text: c.title });
-    if (c.sub) b.createSpan({ cls: 'lm-soft', text: c.sub });
-    const small = [why && SHELF[c.shelf].one, c.severity === 'major' && 'Major', why && `through ${why}`].filter(Boolean).join(' · ');
+    b.createSpan({ cls: 'lm-row-title', text: c.shelf === 'year' ? this.call(c.title) : c.title });
+    const sub = c.shelf === 'missing' ? tr('Mentioned in {0} notes', c.data.mentions.length) : c.sub === c.note ? this.call(c.note) : said(c.sub);
+    if (sub) b.createSpan({ cls: 'lm-soft', text: sub });
+    const small = [why && tr(SHELF[c.shelf].one), c.severity === 'major' && tr('Major'), why && tr('through {0}', this.call(why))].filter(Boolean).join(' · ');
     if (small) b.createSpan({ cls: 'lm-tag', text: small });
     b.onclick = onclick;
   }
@@ -625,23 +833,24 @@ class MysteriesView extends ItemView {
   drawName(root, s) {
     const { name } = s;
     s.shown = s.shown || {}; // how much of each shelf is open, for coming back
-    root.createEl('h2', { text: name });
+    root.createEl('h2', { text: this.call(name) });
+    if (this.call(name) !== name) root.createEl('p', { cls: 'lm-soft', text: name });
     const note = this.index.notes.get(name);
     if (note && note.summary) this.rich(root.createEl('p'), note.summary);
     if (note) this.noteButton(root.createDiv({ cls: 'lm-actions' }), note.path);
     const cases = this.index.byName.get(name) || [];
-    if (!cases.length) root.createEl('p', { text: 'The vault has nothing open about this name.' });
+    if (!cases.length) root.createEl('p', { text: tr('The vault has nothing open about this name.') });
     for (const key of [...PROBLEMS, 'discover']) {
       const list = cases.filter(c => c.shelf === key);
       if (!list.length) continue;
-      root.createEl('h3', { text: `${SHELF[key].name} (${list.length})` });
+      root.createEl('h3', { text: `${tr(SHELF[key].name)} (${list.length})` });
       const rows = root.createDiv({ cls: 'lm-rows' });
       const fill = () => {
         const shown = s.shown[key] || PAGE;
         rows.empty();
         for (const c of list.slice(0, shown)) this.row(rows, c, () => this.openCase(c));
         if (list.length <= shown) return;
-        const more = rows.createEl('button', { cls: 'lm-more', text: `Show ${Math.min(PAGE, list.length - shown)} more` });
+        const more = rows.createEl('button', { cls: 'lm-more', text: tr('Show {0} more', Math.min(PAGE, list.length - shown)) });
         more.onclick = () => { s.shown[key] = shown + PAGE; fill(); rows.children[shown].focus(); };
       };
       fill();
@@ -651,9 +860,9 @@ class MysteriesView extends ItemView {
   drawCase(root, s) {
     const c = this.index.cases.find(x => x.id === s.id);
     if (!c) {
-      root.createEl('h2', { text: 'This one is no longer open' });
-      root.createEl('p', { text: `The notes have changed, and "${s.title}" is not on a shelf any more.` });
-      const b = root.createEl('button', { cls: 'lm-main', text: 'Go to the board' });
+      root.createEl('h2', { text: tr('This one is no longer open') });
+      root.createEl('p', { text: tr('The notes have changed, and "{0}" is not on a shelf any more.', s.title) });
+      const b = root.createEl('button', { cls: 'lm-main', text: tr('Go to the board') });
       b.onclick = () => this.home();
       return;
     }
@@ -661,21 +870,21 @@ class MysteriesView extends ItemView {
     const card = root.createDiv({ cls: `lm-case is-${c.shelf}` + (this.dropIn ? ' is-new' : '') });
     const kind = card.createDiv({ cls: 'lm-kind' });
     shape(kind, SHELF[c.shelf].shape);
-    kind.createSpan({ text: [SHELF[c.shelf].one, c.shelf === 'unknown' && c.note, KIND[c.kind], c.severity === 'major' && 'Major'].filter(Boolean).join(' · ') });
+    kind.createSpan({ text: [tr(SHELF[c.shelf].one), c.shelf === 'unknown' && this.call(c.note), KIND[c.kind] && tr(KIND[c.kind]), c.severity === 'major' && tr('Major')].filter(Boolean).join(' · ') });
     const d = c.data;
     if (d.what) this.rich(card.createEl('h2'), d.what); // facts and questions can hold links to names
     else if (d.question) this.rich(card.createEl('h2'), d.question);
-    else card.createEl('h2', { text: c.title });
+    else card.createEl('h2', { text: c.shelf === 'year' ? this.call(c.title) : c.title });
     this[{ conflict: 'caseConflict', unknown: 'caseUnknown', missing: 'caseMissing', year: 'caseYear', discover: d.person !== undefined ? 'caseQuote' : 'caseFact' }[c.shelf]](card, c, d);
 
     const actions = card.createDiv({ cls: 'lm-actions' });
     if (c.path) this.noteButton(actions, c.path);
-    this.web(actions, 'I know something about this', issueUrl(c)).title = 'Opens a form of the project on GitHub in your browser. Nothing is sent until you send it there.';
+    this.web(actions, tr('I know something about this'), issueUrl(c)).title = tr('Opens a form of the project on GitHub in your browser. Nothing is sent until you send it there.');
     this.steps(root, c, s);
 
     const near = related(this.index, c);
     if (near.length) {
-      root.createEl('h3', { text: 'Where this could lead' });
+      root.createEl('h3', { text: tr('Where this could lead') });
       const rows = root.createDiv({ cls: 'lm-rows lm-near' });
       for (const r of near) this.row(rows, r.item, () => this.openCase(r.item), r.name);
     }
@@ -691,23 +900,23 @@ class MysteriesView extends ItemView {
       b.disabled = !to;
       b.onclick = () => this.openCase(to, s.list);
     };
-    step('Previous', list[at - 1]);
-    nav.createSpan({ cls: 'lm-soft', text: `${at + 1} of ${list.length}` });
-    step('Next', list[at + 1]);
+    step(tr('Previous'), list[at - 1]);
+    nav.createSpan({ cls: 'lm-soft', text: tr('{0} of {1}', at + 1, list.length) });
+    step(tr('Next'), list[at + 1]);
   }
 
   caseConflict(card, c, d) {
     this.rich(card.createEl('p'), d.summary);
     const both = card.createDiv({ cls: 'lm-versions' });
-    for (const [name, text, source] of [['Version A', d.version_a, d.source_a], ['Version B', d.version_b, d.source_b]]) {
+    for (const [name, text, source] of [[tr('Version A'), d.version_a, d.source_a], [tr('Version B'), d.version_b, d.source_b]]) {
       const v = both.createDiv({ cls: 'lm-version' });
       v.createEl('h3', { text: name });
       this.rich(v.createEl('p'), text);
-      if (source) this.rich(v.createDiv({ cls: 'lm-source' }), 'Source: ' + source);
+      if (source) this.rich(v.createDiv({ cls: 'lm-source' }), tr('Source: {0}', source));
     }
-    this.part(card, 'Official answer', d.official);
-    this.part(card, 'Possible explanations', d.explanations);
-    this.part(card, 'What could settle it', d.suggestion);
+    this.part(card, tr('Official answer'), d.official);
+    this.part(card, tr('Possible explanations'), d.explanations);
+    this.part(card, tr('What could settle it'), d.suggestion);
   }
 
   caseUnknown(card, c, d) {
@@ -715,22 +924,22 @@ class MysteriesView extends ItemView {
     const known = ((this.index.notes.get(c.note) || {}).facts || []);
     if (!known.length) return;
     const box = card.createEl('details');
-    box.createEl('summary', { text: known.length === 1 ? 'What we do know: 1 fact' : `What we do know: ${known.length} facts` });
+    box.createEl('summary', { text: tr('What we do know: {0} facts', known.length) });
     const list = box.createEl('ul');
     for (const f of known) {
       const li = list.createEl('li');
       this.rich(li, f.what);
-      li.createSpan({ cls: 'lm-soft', text: ` (${f.status}) ` });
+      li.createSpan({ cls: 'lm-soft', text: ` (${WORDS[f.status] ? tr(f.status) : f.status}) ` });
       if (f.source) this.rich(li.createDiv({ cls: 'lm-source' }), f.source);
     }
   }
 
   caseMissing(card, c, d) {
-    card.createEl('p', { text: d.mentions.length === 1 ? 'One note mentions this name:' : `${d.mentions.length} notes mention this name:` });
+    card.createEl('p', { text: tr('{0} notes mention this name:', d.mentions.length) });
     const list = card.createEl('ul');
     const add = m => {
       const li = list.createEl('li');
-      const b = li.createEl('button', { cls: 'lm-name', text: m.note });
+      const b = li.createEl('button', { cls: 'lm-name', text: this.call(m.note) });
       b.onclick = () => this.openNote(m.path);
       this.rich(li.createDiv(), m.text);
     };
@@ -739,22 +948,22 @@ class MysteriesView extends ItemView {
 
   caseYear(card, c, d) {
     this.rich(card.createEl('p'), d.summary);
-    this.table(card, [['What sources say about when', d.when], ['Who', d.who], ['Where', d.where], ['Source', d.source]]);
-    this.part(card, 'Why the vault puts it where it is', d.why);
+    this.table(card, [[tr('What sources say about when'), d.when], [tr('Who'), d.who], [tr('Where'), d.where], [tr('Source'), d.source]]);
+    this.part(card, tr('Why the vault puts it where it is'), d.why);
   }
 
   caseFact(card, c, d) {
-    card.createEl('p', { cls: 'lm-calm', text: 'The vault marks this as reported: mostly a wiki or the press tells it, and we have not checked the original.' });
+    card.createEl('p', { cls: 'lm-calm', text: tr('The vault marks this as reported: mostly a wiki or the press tells it, and we have not checked the original.') });
     this.aboutNote(card, c, (this.index.notes.get(c.note) || {}).summary);
-    this.table(card, [['Who', d.who], ['Why', d.why], ['When', d.when], ['Source', d.source]]);
+    this.table(card, [[tr('Who'), d.who], [tr('Why'), d.why], [tr('When'), d.when], [tr('Source'), d.source]]);
   }
 
   caseQuote(card, c, d) {
-    card.createEl('p', { cls: 'lm-calm', text: 'We know these words only through somebody else. We have not read or heard the original.' });
-    this.table(card, [['Who said it', d.person], ['When', sayDate(d.date)], ['Where', d.where]]);
-    this.part(card, 'What was said', d.said);
-    this.part(card, 'How sure we are', d.sure);
-    if (/^https?:\/\//i.test(d.url)) this.web(card.createDiv({ cls: 'lm-source' }), 'Where we read it', d.url);
+    card.createEl('p', { cls: 'lm-calm', text: tr('We know these words only through somebody else. We have not read or heard the original.') });
+    this.table(card, [[tr('Who said it'), d.person], [tr('When'), sayDate(d.date)], [tr('Where'), d.where]]);
+    this.part(card, tr('What was said'), d.said);
+    this.part(card, tr('How sure we are'), d.sure);
+    if (/^https?:\/\//i.test(d.url)) this.web(card.createDiv({ cls: 'lm-source' }), tr('Where we read it'), d.url);
   }
 
   /* ---- Show me around: a few short steps ---- */
@@ -769,14 +978,14 @@ class MysteriesView extends ItemView {
     const list = { type: 'list', shelf: 'conflict', filters: {}, shown: PAGE };
     const open = star && show({ type: 'case', id: star.id, title: star.title, list });
     const steps = [
-      [board, $('.lm-shelves'), 'Four shelves of problems', 'Everything here is still unsolved. The number says how many cases a shelf holds.'],
-      [board, $('.lm-shelf.is-discover'), 'Just to discover', 'Nothing is wrong with these. Others tell them, and we have not checked the original yet.'],
-      star && [show(list), $('.lm-filters'), 'Inside a shelf', 'Type a word or choose a kind to make the list shorter. Click a row to open its case.'],
-      star && [open, $('.lm-versions'), 'Weigh the evidence', 'Each side is shown with its source. Nobody tells you who is right: you decide.'],
-      star && [open, $('.lm-actions'), 'Read more, or tell us', 'Open note shows all we have. If you know more, the link opens our form on GitHub, and nothing is sent until you send it there.'],
-      star && [open, $('.lm-near'), 'Where this could lead', 'Other cases about the same names. Follow them as far as you like: Back brings you home.'],
-      [board, $('.lm-search'), 'Looking for someone?', 'Type a character, place or event to see all that is open about it. Names in other languages work too.'],
-      [board, () => this.randomBtn, 'Or let luck decide', 'Random problem picks a case you have not seen yet. That is all: enjoy the mysteries!'],
+      [board, $('.lm-shelves'), tr('Four shelves of problems'), tr('Everything here is still unsolved. The number says how many cases a shelf holds.')],
+      [board, $('.lm-shelf.is-discover'), tr('Just to discover'), tr('Nothing is wrong with these. Others tell them, and we have not checked the original yet.')],
+      star && [show(list), $('.lm-filters'), tr('Inside a shelf'), tr('Type a word or choose a kind to make the list shorter. Click a row to open its case.')],
+      star && [open, $('.lm-versions'), tr('Weigh the evidence'), tr('Each side is shown with its source. Nobody tells you who is right: you decide.')],
+      star && [open, $('.lm-actions'), tr('Read more, or tell us'), tr('Open note shows all we have. If you know more, the link opens our form on GitHub, and nothing is sent until you send it there.')],
+      star && [open, $('.lm-near'), tr('Where this could lead'), tr('Other cases about the same names. Follow them as far as you like: Back brings you home.')],
+      [board, $('.lm-search'), tr('Looking for someone?'), tr('Type a character, place or event to see all that is open about it. Names in other languages work too.')],
+      [board, () => this.randomBtn, tr('Or let luck decide'), tr('Random problem picks a case you have not seen yet. That is all: enjoy the mysteries!')],
     ].filter(Boolean);
     this.tour = { steps, at: 0, home: this.screen };
     this.bar.inert = this.main.inert = true; // the keyboard stays with the tour
@@ -794,16 +1003,16 @@ class MysteriesView extends ItemView {
     el.show();
     this.spotEl = el.createDiv({ cls: 'lm-spot' });
     this.bubbleEl = el.createDiv({ cls: 'lm-bubble', attr: { role: 'dialog', 'aria-label': title, 'aria-describedby': 'lm-tour-text' } });
-    this.bubbleEl.createDiv({ cls: 'lm-soft', text: `${at + 1} of ${steps.length}` });
+    this.bubbleEl.createDiv({ cls: 'lm-soft', text: tr('{0} of {1}', at + 1, steps.length) });
     this.bubbleEl.createEl('h2', { text: title });
     this.bubbleEl.createEl('p', { text, attr: { id: 'lm-tour-text' } });
     const buttons = this.bubbleEl.createDiv({ cls: 'lm-actions' });
     const go = by => { this.tour.at += by; this.showStep(); };
     const last = at === steps.length - 1;
-    const next = buttons.createEl('button', { cls: 'lm-main', text: last ? 'Start exploring' : 'Next' });
+    const next = buttons.createEl('button', { cls: 'lm-main', text: last ? tr('Start exploring') : tr('Next') });
     next.onclick = () => last ? this.endTour() : go(1);
-    if (at) buttons.createEl('button', { text: 'Back' }).onclick = () => go(-1);
-    if (!last) buttons.createEl('button', { text: 'Skip' }).onclick = () => this.endTour();
+    if (at) buttons.createEl('button', { text: tr('Back') }).onclick = () => go(-1);
+    if (!last) buttons.createEl('button', { text: tr('Skip') }).onclick = () => this.endTour();
     this.placeTour();
     next.focus({ preventScroll: true });
   }
@@ -840,13 +1049,13 @@ class MysteriesView extends ItemView {
 
   aboutNote(card, c, summary) {
     const p = card.createEl('p');
-    p.appendText('About ');
-    this.name(p, c.note, c.note);
+    p.appendText(tr('About') + ' ');
+    this.name(p, this.call(c.note), c.note);
     if (summary && plainText(summary) !== c.title) this.rich(p.createSpan(), ': ' + summary);
   }
 
   noteButton(parent, path) {
-    const b = parent.createEl('button', { cls: 'lm-main', text: 'Open note' });
+    const b = parent.createEl('button', { cls: 'lm-main', text: tr('Open note') });
     b.onclick = () => this.openNote(path);
   }
 
@@ -877,10 +1086,13 @@ class MysteriesView extends ItemView {
   }
 
   rich(parent, text) {
-    for (const t of tokens(text)) {
+    const all = tokens(said(asText(text)));
+    // A bare list of names is shown in the reader's language; inside an English sentence they stay as written.
+    const bare = all.every(t => t.t === 'note' || t.t === 'text' && /^[\s,;.·]*$/.test(t.text));
+    for (const t of all) {
       if (t.t === 'text') parent.appendText(t.text);
       else if (t.t === 'web') this.web(parent, t.text, t.to);
-      else this.name(parent, t.text, t.to);
+      else this.name(parent, bare && t.text === t.to ? this.call(t.to) : t.text, t.to);
     }
     return parent;
   }
@@ -903,9 +1115,17 @@ class MysteriesView extends ItemView {
 
 class LoreMysteries extends Plugin {
   async onload() {
+    readLang(this.app);
     this.registerView(VIEW, leaf => new MysteriesView(leaf, this));
-    this.addRibbonIcon('telescope', 'Open lore mysteries', () => this.open());
-    this.addCommand({ id: 'open', name: 'Open lore mysteries', callback: () => this.open() });
+    this.registerEvent(this.app.workspace.on('lore-language', code => this.speak(code)));
+    this.addRibbonIcon('telescope', tr('Open lore mysteries'), () => this.open());
+    this.addCommand({ id: 'open', name: tr('Open lore mysteries'), callback: () => this.open() });
+  }
+
+  /** Another language was picked, here or in the other lore plugin. */
+  speak(code) {
+    lang = LANGS[code] ? code : 'en';
+    for (const leaf of this.app.workspace.getLeavesOfType(VIEW)) if (leaf.view.speak) leaf.view.speak();
   }
 
   async open() {

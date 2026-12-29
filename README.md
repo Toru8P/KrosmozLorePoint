@@ -60,6 +60,8 @@ The vault comes with its own Obsidian plugins, and this is the first. Click the 
 
 **To turn it on**, choose *Trust author and enable plugins* when Obsidian asks. If you said no before: **Settings > Community plugins > Turn on community plugins**, then switch on **Lore Timeline**.
 
+Its menus speak English, French and Russian. It follows the language of Obsidian, and **EN · FR · RU** at the top changes it for both plugins. The notes stay in English.
+
 It only reads the notes of this vault. It never changes them and never goes online, and [its code](.obsidian/plugins/lore-timeline/main.js) is there for anyone to read.
 
 ### Discover the Lore Mysteries

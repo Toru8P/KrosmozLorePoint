@@ -193,3 +193,72 @@ test('the real vault', t => {
   t.diagnostic('in Gaps, not here: ' + [...gaps.matchAll(/^\| \[\[([^\]]+)\]\] \| - \|/gm)].map(m => m[1]).filter(x => !real.shelves.missing.some(c => c.title === x)).join('; '));
   for (const c of real.cases) assert.ok(L.issueUrl(c).length < 6000, c.id);
 });
+
+/* Languages */
+const SOURCE = fs.readFileSync(path.join(VAULT, '.obsidian/plugins/lore-mysteries/main.js'), 'utf8');
+
+test('languages: every text the code asks for is translated', () => {
+  const asked = [...SOURCE.matchAll(/\btr\((?:[^'()]*\? )?'((?:[^'\\]|\\.)*)'/g)].map(m => m[1].replace(/\\(.)/g, '$1'));
+  assert.ok(asked.length > 50);
+  for (const key of asked) assert.ok(L.WORDS[key], key);
+  // a text with {0} always gets its value
+  assert.deepEqual([...SOURCE.matchAll(/\btr\('(?:[^'\\]|\\.)*\{\d\}(?:[^'\\]|\\.)*'\)/g)].map(m => m[0]), []);
+});
+
+test('languages: no text on the screen goes around the translation', () => {
+  const screen = SOURCE.slice(SOURCE.indexOf('extends ItemView'));
+  const loose = [...screen.matchAll(/(?:\b(?:text|placeholder|title)|'aria-label'): ['`]([A-Z][a-z]+[^'`]*)['`]|(?:setText|appendText)\(['`]([^'`$]*[A-Za-z]{2}[^'`]*)['`]\)/g)].map(m => m[0]);
+  assert.deepEqual(loose, []);
+  const code = screen.split('\n').filter(l => !/^\s*(\/\/|\/?\*)/.test(l)).join('\n');
+  const bare = [...code.matchAll(/'((?:[^'\\\n]|\\.)*)'/g)].filter(m => L.WORDS[m[1].replace(/\\(.)/g, '$1')] && !/(\btr\(|=== )$/.test(code.slice(0, m.index))
+    && !/\btr\([^()]*\? (?:'[^']*' : )?$/.test(code.slice(Math.max(0, m.index - 80), m.index))).map(m => m[0]);
+  assert.deepEqual(bare, []);
+});
+
+test('languages: same values in every language, and the right number of plural forms', () => {
+  const holes = s => [...new Set(s.match(/\{\d\}/g) || [])].sort().join();
+  for (const [key, [fr, ru]] of Object.entries(L.WORDS)) {
+    for (const text of [fr, ru, L.PLURALS[key] || key].flat()) {
+      assert.ok(text && text.trim() === text, key);
+      assert.equal(holes(text), holes(key), `${key} -> ${text}`);
+    }
+    assert.equal(Array.isArray(fr) && fr.length, !!L.PLURALS[key] && 2, key);
+    assert.equal(Array.isArray(ru) && ru.length, !!L.PLURALS[key] && 3, key);
+  }
+});
+
+test('languages: plurals, dates and names', () => {
+  const [key, forms] = Object.entries(L.WORDS).find(([k]) => k === '{0} notes mention this name:');
+  const which = n => forms[1].findIndex(f => f.replace('{0}', n) === L.tr(key, n));
+  L.speak('ru');
+  assert.deepEqual([1, 21, 101].map(which), [0, 0, 0]);
+  assert.deepEqual([2, 4, 22, 104].map(which), [1, 1, 1, 1]);
+  assert.deepEqual([0, 5, 11, 12, 14, 111].map(which), [2, 2, 2, 2, 2, 2]);
+  assert.equal(L.sayDate('2008-10-30'), '30 октября 2008');
+  assert.equal(L.localName({ name_ru: 'Алибер / Альберт' }), 'Алибер');
+  assert.equal(L.localName({ name_fr: 'Alibert' }), '');
+  L.speak('fr');
+  assert.equal(L.tr(key, 1), forms[0][0].replace('{0}', 1));
+  assert.equal(L.tr(key, 0), forms[0][0].replace('{0}', 0));
+  assert.equal(L.sayDate('2008-10'), 'octobre 2008');
+  assert.equal(L.sayDate('2008-13-40'), '2008-13-40');
+  L.speak('en');
+  assert.equal(L.tr(key, 1), L.PLURALS[key][0].replace('{0}', 1));
+  assert.equal(L.sayDate('2008-10-30'), '30 October 2008');
+});
+
+test('languages: the GitHub address uses the form of the language', () => {
+  for (const [code, form] of [['fr', '4-francais.yml'], ['ru', '5-russian.yml']]) {
+    L.speak(code);
+    for (const c of index.cases) {
+      const u = new URL(L.issueUrl(c));
+      assert.equal(u.searchParams.get('template'), form);
+      assert.ok(fs.existsSync(path.join(VAULT, '.github/ISSUE_TEMPLATE', form)));
+      for (const field of ['title', 'about', 'details']) assert.ok(u.searchParams.get(field), field);
+      assert.ok(!decodeURIComponent(u.search).includes('[['));
+    }
+    const long = { ...index.shelves.conflict[1], title: 'ы'.repeat(3000) };
+    assert.ok(L.issueUrl(long).length < 6000);
+  }
+  L.speak('en');
+});

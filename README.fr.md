@@ -51,16 +51,16 @@ Plus de 1 400 notes et 4 600 faits, en décembre 2026. De bons points de départ
 4. Obsidian demande si vous faites confiance aux plugins de la base. Il y en a deux, décrits ci-dessous. Tout le reste fonctionne sans eux.
 5. Ouvrez la note nommée **Home**.
 
-Les boutons portent ici leur nom anglais. Si votre Obsidian est en français, les siens seront traduits.
+Les boutons d'Obsidian portent ici leur nom anglais. Si votre Obsidian est en français, les siens seront traduits.
 
 ### Les deux plugins
 
-Leurs textes sont en anglais. Le [guide en français](https://toru8p.github.io/KrosmozLorePoint/fr.html#guide-timeline) explique chaque bouton.
+Leurs menus existent en français. Ils suivent la langue d'Obsidian, et les boutons **EN · FR · RU**, en haut, permettent d'en changer. Le texte des notes reste en anglais. Le [guide en français](https://toru8p.github.io/KrosmozLorePoint/fr.html#guide-timeline) explique chaque bouton.
 
 - **Lore Timeline** (icône de **panneau indicateur**, à gauche) : toute l'histoire sur une ligne. Cliquez sur un point pour lire l'événement, ou sur un nom pour le suivre dans le temps. On peut aussi avancer un événement à la fois, ou voir la sortie des jeux, séries et livres.
 - **Lore Mysteries** (icône de **télescope**, à gauche) : ce qui n'est pas résolu. Sources qui se contredisent, questions sans réponse, noms sans note, événements sans année. Le plugin ne choisit jamais de gagnant.
 
-Dans les deux, **Show me around** lance une courte visite.
+Dans les deux, **Visite guidée** lance une courte visite.
 
 **Pour les activer**, choisissez *Trust author and enable plugins* quand Obsidian pose la question. Si vous aviez refusé : **Settings > Community plugins > Turn on community plugins**, puis activez **Lore Timeline** et **Lore Mysteries**.
 
@@ -151,7 +151,7 @@ Pas besoin de connaître Git, de parler anglais ou d'être expert du lore. Une s
 | 5 minutes | Signaler une erreur, une faute ou un lien mort |
 | Un livre, une BD ou un épisode sous la main | Vérifier un fait `reported` dans l'original |
 | Un bon français et un peu d'anglais | Comparer l'original français et la version anglaise, ou relire cette traduction |
-| Du temps pour chercher | Ouvrir **Random problem** dans [Lore Mysteries](#les-deux-plugins), choisir un nom dans [Gaps](Research%20help/Gaps.md) ou trouver des preuves pour une [contradiction](Canon%20Conflicts.md) |
+| Du temps pour chercher | Cliquer sur **Mystère au hasard** dans [Lore Mysteries](#les-deux-plugins), choisir un nom dans [Gaps](Research%20help/Gaps.md) ou trouver des preuves pour une [contradiction](Canon%20Conflicts.md) |
 
 ### Nous écrire en français
 
@@ -226,4 +226,4 @@ Vous pouvez copier cette ligne : *Tiré de [KrosmozLorePoint](https://github.com
 
 En contribuant, vous acceptez de partager votre texte de la même façon. Les textes des wikis restent sous [leurs licences](Credits.md). Les noms, personnages, illustrations et citations des œuvres appartiennent toujours à Ankama ou à leurs autres propriétaires.
 
-<!-- translated from README.md da4c9ccec7b6 -->
+<!-- translated from README.md 8397070114f3 -->
