@@ -979,7 +979,7 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[Nightmarish Dofus]] | ? | Кошмарный Дофус | ours | - | - |
 | [[Noa]] | Noa | Ноа | ours | - | - |
 | [[Nox's Clock]] | Horloge de Nox | Часы Нокса | ours | - | - |
-| [[Noxines]] | Noxines | Ноксины | ours | - | - |
+| [[Noxines]] | Noxines | Ноксины | ours | - | yes |
 | [[Ochre Dofus]] | Dofus Ocre | Охровый Дофус | game | - | - |
 | [[Ograrina]] | ? | Ограрина | game | - | - |
 | [[Ogrines]] | Ogrine | Огрины | game | - | - |

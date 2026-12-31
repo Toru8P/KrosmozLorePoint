@@ -50,6 +50,7 @@ He destroyed the [[Masqueraiders|Zobals]] village to build a Rogue city, tried t
 | 2 | He sent bounty hunters after [[Maskemane]] to take the masks | [[Kouto Smisse]], [[Maskemane]] | He wanted the three masks | 979 | reported | [Krosmoz wiki FR: Maskemane](https://krosmoz.fandom.com/fr/wiki/Maskemane) |
 | 3 | A second release put [[Cornu Mollu]] inside the mind of [[Maskemane]] | [[Kouto Smisse]], [[Cornu Mollu]] | The masks were stacked on a living being | 979 | reported | [Wakfu wiki.gg: Cornu Mollu](https://wakfu.wiki.gg/wiki/Cornu_Mollu) |
 | 4 | He died; the [[Maskemane]] page says [[Goultard]] killed him | [[Goultard]], [[Kouto Smisse]] | Unknown | Unknown | reported | [Krosmoz wiki FR: Maskemane](https://krosmoz.fandom.com/fr/wiki/Maskemane) |
+| 5 | Is named in the family tree of the Smisses. The book gives only the first name | [[Kouto Smisse]] | Unknown | 981 | official | [Wakfu novel 3, L'affaire est dans le sac](https://archive.org/details/wakfu-romans) |
 
 ## Names and translations
 
@@ -76,3 +77,4 @@ None found.
 - [Krosmoz wiki FR: Roublards](https://krosmoz.fandom.com/fr/wiki/Roublards)
 - [Krosmoz wiki FR: Maskemane](https://krosmoz.fandom.com/fr/wiki/Maskemane)
 - [Wakfu wiki.gg: Cornu Mollu](https://wakfu.wiki.gg/wiki/Cornu_Mollu)
+- [Wakfu novel 3, L'affaire est dans le sac](https://archive.org/details/wakfu-romans)

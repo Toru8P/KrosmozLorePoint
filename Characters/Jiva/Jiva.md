@@ -61,6 +61,7 @@ in_dofus: named
 | 14 | [[Djaul]] passes himself off as [[Xelor (god)]] to capture [[Jiva]] | [[Djaul]], [[Jiva]] | Unknown | 132 | official | [krosmoz.com: Jiva](http://web.archive.org/web/20161225183615/http://www.krosmoz.com/fr/4-dofus/7-apogee-brakmar/7-apogee-brakmar/123-jiva) |
 | 15 | A tale says Djaul once flung Jiva into the southern seas; a Seadragon saved her and Jiva made its constellation from seawater drops | [[Jiva]], [[Djaul]] | To thank the Seadragon | Unknown | official | [DOFUS book: Seadragon](https://api.dofusdb.fr/documents/331) (DOFUS book, via DofusDB) |
 | 16 | Thomahon, Meridia of the North, says he stands up to Djaul and can count on Jiva when the Protector of Descendre comes threatening | Thomahon, [[Jiva]], [[Djaul]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Offering for Thomahon](https://dofuswiki.fandom.com/wiki/Offering_for_Thomahon) (game text copied on the Dofus Wiki) |
+| 17 | Fought [[Djaul]] in a forest of [[Frigost Island]]. Blue veins of ice in the frozen plants still show that she was there | [[Jiva]], [[Djaul]] | Unknown | Before the forest froze | official | [DOFUS 2.0 Artbook](https://archive.org/details/artbook-wakfu-01-1) (photos of the pages) |
 
 ## Documents
 
@@ -110,3 +111,4 @@ None found.
 - [krosmoz.com: Jiva](http://web.archive.org/web/20161225183615/http://www.krosmoz.com/fr/4-dofus/7-apogee-brakmar/7-apogee-brakmar/123-jiva): read in the saved copy
 - [DOFUS book: Seadragon](https://api.dofusdb.fr/documents/331) (DOFUS book, via DofusDB)
 - [DOFUS quest dialogue: Offering for Thomahon](https://dofuswiki.fandom.com/wiki/Offering_for_Thomahon) (game text copied on the Dofus Wiki)
+- [DOFUS 2.0 Artbook](https://archive.org/details/artbook-wakfu-01-1) (photos of the pages)

@@ -66,7 +66,7 @@ Books, diaries and other papers in the games.
 
 ## Names and translations
 
-None found.
+The name is made from [[Nox]] and toxin, says [Making Of Wakfu, book 1 (2009)](https://archive.org/details/artbook-wakfu-01-1).
 
 ## Changes by version
 

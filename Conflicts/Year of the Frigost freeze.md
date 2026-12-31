@@ -39,3 +39,7 @@ DOFUS books 189, 359; wiki page Comte Harebourg.
 ## Added from Ankama's timeline board
 
 The board separates two events: [[Djaul]] curses the island in 552, and [[Count Harebourg]] stops time in 555. Source: [[Ankama timeline board]], photo 4.
+
+## Added from the DOFUS 2.0 Artbook
+
+The book says that cold air has blown through the castle of [[Count Harebourg]] since the famous month of Descendre 552. This supports 552 and gives the month. Source: [DOFUS 2.0 Artbook](https://archive.org/details/artbook-wakfu-01-1) (photos of the pages)

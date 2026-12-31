@@ -22,6 +22,7 @@ Every work set in the World of Twelve, with a link to its specification. Canon l
 | 2008-10-30 | [[Mini-Wakfu]] | Mini Wakfu | web series | parody | 981 (follows season 1) | Comic two-minute shorts with puppet-like figures that echo the episodes of season 1. | Unknown |
 | 2008-10-30 | [[Wakfu (TV series)]] | Wakfu | series | main | 981 with a prologue in 969 (S1); 982 (S2); 988 (OVAs); about 990 (S3); no year read for S4 | The animated series that follows Yugo and the Brotherhood of the Tofu over four seasons. | https://www.ankama.com/fr/animations |
 | 2009 | [[Hyrkul le tendancieux]] | Hyrkul le tendancieux | manga | side | 24 (Ankama timeline board); From before year 23 to the reign of Hyrkul; the manga changes the official background | Special volume of the Dofus manga on Hyrkul, sold at an Ankama convention | Unknown |
+| 2009 | [[Making Of Wakfu]] | Making Of Wakfu - Saison 1 | artbook | side | 981 (season 1) | Making-of books of the Wakfu series, nine editions and one special. | Unknown |
 | 2009 | [[The Chronicles of Ecaron]] | Les Chroniques d'Ecaron | comic | unclear | Unknown | Comic by Bertrand Hottin first run in Dofus Mag, in four volumes. | Unknown |
 | 2009 | [[Wakfu Nebulae and Chronicles]] | Wakfu - Nébuleuses et Chroniques | comic | unclear | Unknown | Toshy's comic about a group of adventurers in the Wakfu setting. | Unknown |
 | 2009-06 | [[The Chronicles of Wakfu]] | Les Chroniques de Wakfu | comic | side | Era of Wakfu | A collective comic that follows one metal washer through six destinies; only one volume came out. | Unknown |
@@ -30,7 +31,6 @@ Every work set in the World of Twelve, with a link to its specification. Canon l
 | 2009-10 | [[Wakfu TCG]] | Wakfu TCG | board game | unclear | Unknown | Trading card game drawn from the Dofus and Wakfu universes, stopped in December 2011. | Unknown |
 | 2009-12-02 | [[Dofus 2]] | Dofus 2.0 | mmorpg | main | Age of the Dofus (no single year read for this work) | The 2.0 rework of DOFUS with new graphics and a changing storyline through 2.x patches. | Unknown |
 | 2010 | [[Dofus Mini]] | Dofus Mini | short film | parody | Unknown | A 2010 Ankama short listed next to the reworked Goultard short. | Unknown |
-| 2010 | [[Making Of Wakfu]] | Making Of Wakfu - Saison 1 | artbook | side | 981 (season 1) | Making-of books of the Wakfu series, nine editions and one special. | Unknown |
 | 2010-04 | [[Mini-Wakfu Mag]] | Mini-Wakfu Mag | website | side | Era of Wakfu | Children's magazine with comics adapting the series, 16 issues and 2 specials. | Unknown |
 | 2010-04-08 | [[Dofus Hors-Serie]] | Dofus Hors-Série : Goultard Bazar | manga | side | -1111 to 971 (Krosmoz wiki infobox) | Goultard Bazar, a special volume of five short stories about Goultard. | Unknown |
 | 2010-04-08 | [[Goultard Bazar]] | Dofus Hors-Série : Goultard Bazar | comic | side | -1111 to 971 | Five short stories about Goultard | Unknown |
@@ -55,7 +55,7 @@ Every work set in the World of Twelve, with a link to its specification. Canon l
 | 2012-06-14 | [[Wakfu (manga)]] | Wakfu | manga | main | After season 2: about 982-983 (computed from 'six months after' and 'within a year') | Five-volume manga after season 2: Jiva demands the Eliatrope Dofus. | Unknown |
 | 2013 | [[Krosmaster Frigost]] | Krosmaster Frigost | board game | unclear | Unknown | Expansion of Krosmaster Arena in which the demons build arenas on Frigost and catch Count Harebourg. | Unknown |
 | 2013 | [[Planete Wakfu]] | Planète Wakfu | website | unclear | Unknown | A magazine of the Wakfu line listed from 2013, with no end date. | Unknown |
-| 2013 | [[Wakfu (novels)]] | Wakfu (romans) | novel | side | Era of Wakfu | Nine youth novels by Christophe Lambert in the Wakfu setting. | Unknown |
+| 2013 | [[Wakfu (novels)]] | Wakfu (romans) | novel | side | 981, between episodes 13 and 14 of season 1 | Nine youth novels by Christophe Lambert in the Wakfu setting. | Unknown |
 | 2013-01-05 | [[Dofus - The Treasures of Kerubim]] | Dofus : Aux trésors de Kerubim | series | main | 397, with flashbacks to Kerubim's youth | 52 episodes: Kerubim tells Joris the stories behind his treasures | http://www.dofus-la-serie.com/fr |
 | 2013-05-16 | [[Dofus Heroes]] | Dofus Heroes | comic | side | Age of the Dofus | Two volumes about the young Kerubim | Unknown |
 | 2013-10-13 | [[Dofus Gamebooks]] | Dofus (livres-jeux) | novel | side | Age of the Dofus | Six choose-your-path books by Halden with Tot in which the reader hunts the six Dofus. | Unknown |

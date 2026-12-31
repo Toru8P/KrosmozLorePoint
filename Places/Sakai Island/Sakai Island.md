@@ -46,6 +46,7 @@ Part of the donations for [[Count Harebourg]]'s workers was meant for people sen
 | 5 | [[Count Harebourg]] sent an unnamed writer from [[Emrub]] to wait in its old mine | [[Count Harebourg]], an unnamed writer | He said that others would want to use the powers of the writer | Unknown | official | [Dofus Touch book 154, unsigned note](https://github.com/NelsonJQ/d3-library/blob/main/data/touch/en.json) (via [[Dofus Ingame Library]]) |
 | 6 | The writer had jumped into a whirlwind of mist in [[Emrub]] and come out in the ice of [[Frigost Island]] | An unnamed writer | To reach the real world | Unknown | official | [Dofus Touch book 154, unsigned note](https://github.com/NelsonJQ/d3-library/blob/main/data/touch/en.json) (via [[Dofus Ingame Library]]); [Dofus Touch book 156, unsigned note](https://github.com/NelsonJQ/d3-library/blob/main/data/touch/en.json) (via [[Dofus Ingame Library]]) |
 | 7 | When mining on Sakai was abandoned, Doctor Gobotnegg went mad and set out to turn all living creatures into mechanical ones | Doctor Gobotnegg | Unknown | After the Sakai mines were abandoned | official | [DOFUS book: Wanted: Doctor Gobotnegg](https://api.dofusdb.fr/documents/352) (DOFUS book, via DofusDB) |
+| 8 | It was rich in ore, and [[Count Harebourg]] took from it what he needed for his Water Clock. Now only Goblins live there | [[Count Harebourg]], Goblins | To build the Water Clock | Before the freeze, and the DOFUS era | official | [DOFUS 2.0 Artbook](https://archive.org/details/artbook-wakfu-01-1) (photos of the pages) |
 
 ## Names and translations
 
@@ -79,3 +80,4 @@ None found.
 - [Dofus Touch book 154, unsigned note](https://github.com/NelsonJQ/d3-library/blob/main/data/touch/en.json) (via [[Dofus Ingame Library]])
 - [Dofus Touch book 154, unsigned note](https://github.com/NelsonJQ/d3-library/blob/main/data/touch/en.json) (via [[Dofus Ingame Library]]); [Dofus Touch book 156, unsigned note](https://github.com/NelsonJQ/d3-library/blob/main/data/touch/en.json) (via [[Dofus Ingame Library]])
 - [DOFUS book: Wanted: Doctor Gobotnegg](https://api.dofusdb.fr/documents/352) (DOFUS book, via DofusDB)
+- [DOFUS 2.0 Artbook](https://archive.org/details/artbook-wakfu-01-1) (photos of the pages)

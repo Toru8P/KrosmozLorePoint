@@ -35,3 +35,7 @@ Unknown.
 ## What the owner could check
 
 Look for a third text that dates the flood, or for a second flooded village.
+
+## Added from the DOFUS 2.0 Artbook
+
+The book says that the Frigostians flooded the village themselves when they tried to use the hot springs. It gives no year and does not name [[Hazieff Taroun]]. Source: [DOFUS 2.0 Artbook](https://archive.org/details/artbook-wakfu-01-1) (photos of the pages)

@@ -113,6 +113,7 @@ This character is also a figure of the game [[Krosmaster]].
 | 18 | He is taken in the tunnels under [[Brakmar]] and nearly becomes an offering to the Chest-King. His grandmother saves him | [[Ruel Stroud]], [[Moumoune Stroud]] | Unknown | Waven era, about 1010 | official | Waven game text, the scene [[Waven - Moumoune and the cult of the Chest-King]] ([Waven](https://www.waven-game.com)) |
 | 19 | In a special fight [[Goultard]] calls [[Ruel Stroud]] to help him against [[Ignemikhal]] | [[Goultard]], [[Ruel Stroud]], [[Ignemikhal]] | The dragon is a very strong opponent | MMO present | official | WAKFU 1.94 game text, help page about the fight against Ignemikhal ([WAKFU](https://www.wakfu.com/)) |
 | 20 | Can fuse with [[Kamasu-Tar Junior\|Junior]] by an old technique that his grandmother taught him | [[Ruel Stroud]], [[Moumoune Stroud]], [[Kamasu-Tar Junior]] | To become stronger | Unknown | official | [Krosmaster card: Ruel - Drhellzerker](https://krosarchive.es/EN/profile/s6-botf-14) (Ankama, 2018, shown on the fan site KrosArchive) |
+| 21 | Has a home village with houses cut into the rock of a cliff. Nobody seems to live there now. His tiny dog stays there and can grow into a giant | [[Ruel Stroud]] | Unknown | 981 | official | [Wakfu novel 3, L'affaire est dans le sac](https://archive.org/details/wakfu-romans) |
 
 ## Documents
 
@@ -163,3 +164,4 @@ None found.
 - WAKFU 1.94 game text: talks, scenes, items and quests, in English and French ([WAKFU](https://www.wakfu.com/))
 - [Krosmaster card: Ruel - Drhellzerker](https://krosarchive.es/EN/profile/s6-botf-14) (Ankama, 2018, shown on the fan site KrosArchive)
 - KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))
+- [Wakfu novel 3, L'affaire est dans le sac](https://archive.org/details/wakfu-romans)

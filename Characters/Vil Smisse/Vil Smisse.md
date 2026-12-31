@@ -67,6 +67,7 @@ Too impatient to finish his training, he joined [[Djaul]] and later attacked the
 | 7 | [[Vil Smisse]] cannot use the poisoned plant, falls back on a frontal attack and needs money to hire assassins | [[Vil Smisse]] | He cannot use the poisoned blopysier | MMO present | official | DOFUS 1.24 (July 2008) game text, quest “Hiring Hitmen” ([DOFUS](https://www.dofus.com/)) |
 | 8 | One of six master Rogues says [[Vil Smisse]] is the Master of them all | [[Vil Smisse]] | Unknown | MMO present | official | DOFUS 1.24 (July 2008) game text, talk of an unnamed master Rogue ([DOFUS](https://www.dofus.com/)) |
 | 9 | Is said to have shared a feast with the hunter [[Karn]] | [[Vil Smisse]], [[Karn]] | Unknown | Unknown | official | [Karn, Founder of the Guild of Hunters](https://api.dofusdb.fr/documents/539) (DOFUS book, via DofusDB) |
+| 10 | Is named in the family tree of the Smisses. The book gives only the first name | [[Vil Smisse]] | Unknown | 981 | official | [Wakfu novel 3, L'affaire est dans le sac](https://archive.org/details/wakfu-romans) |
 
 ## Names and translations
 
@@ -95,3 +96,4 @@ None found.
 - [Krosmoz FR: Ignemikhal](https://krosmoz.fandom.com/fr/wiki/Ignemikhal): attack
 - [DOFUS quest dialogue: Time Theft](https://dofuswiki.fandom.com/wiki/Time_Theft_%28Quest%29) (game text copied on the Dofus Wiki)
 - [Karn, Founder of the Guild of Hunters](https://api.dofusdb.fr/documents/539) (DOFUS book, via DofusDB)
+- [Wakfu novel 3, L'affaire est dans le sac](https://archive.org/details/wakfu-romans)

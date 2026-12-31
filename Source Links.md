@@ -4,7 +4,7 @@ type: generated
 ---
 # Source Links
 
-Every web page that the notes cite: 2828 pages on 159 sites. Click a page to open it, or a note to see what was taken from it. Look here first to see whether a site was used before. *Kind*: `Ankama` = a site of the publisher, `staff blog` = Tot's own blog, `fan site` = has a note in `Community/`, `not used` = a site we chose not to use, `other` = not sorted by us. For the works themselves see [[World of Twelve Sources]].
+Every web page that the notes cite: 2830 pages on 160 sites. Click a page to open it, or a note to see what was taken from it. Look here first to see whether a site was used before. *Kind*: `Ankama` = a site of the publisher, `staff blog` = Tot's own blog, `fan site` = has a note in `Community/`, `not used` = a site we chose not to use, `other` = not sorted by us. For the works themselves see [[World of Twelve Sources]].
 
 *Written by `_tools/build_vault.py`. Change the notes, not this page.*
 
@@ -60,6 +60,7 @@ Every web page that the notes cite: 2828 pages on 159 sites. Click a page to ope
 | [prnewswire.com](https://www.prnewswire.com/) | other | - | [[#prnewswire.com\|3]] | 1 | - |
 | [wakfu.jeuxonline.info](https://wakfu.jeuxonline.info/) | fan site | [[JeuxOnLine Dofus and Wakfu portals]] | [[#wakfu.jeuxonline.info\|3]] | 3 | French press-style portals with old news and articles on both games. |
 | [wakfulesgardiens.fandom.com](https://wakfulesgardiens.fandom.com/) | other | - | [[#wakfulesgardiens.fandom.com\|3]] | 1 | - |
+| [archive.org](https://archive.org/) | other | - | [[#archive.org\|2]] | 17 | - |
 | [engadget.com](https://www.engadget.com/) | other | - | [[#engadget.com\|2]] | 1 | - |
 | [gamedeveloper.com](https://www.gamedeveloper.com/) | other | - | [[#gamedeveloper.com\|2]] | 2 | - |
 | [jeuvideo.afjv.com](https://jeuvideo.afjv.com/) | other | - | [[#jeuvideo.afjv.com\|2]] | 1 | - |
@@ -3119,6 +3120,13 @@ Every web page that the notes cite: 2828 pages on 159 sites. Click a page to ope
 | [Coeur de glace](https://wakfulesgardiens.fandom.com/wiki/Coeur_de_glace) | [[Wakfu The Guardians]] |
 | [La Destruction d'Emrub](https://wakfulesgardiens.fandom.com/wiki/La_Destruction_d%27Emrub) | [[Wakfu The Guardians]] |
 | [Requiem](https://wakfulesgardiens.fandom.com/wiki/Requiem) | [[Wakfu The Guardians]] |
+
+## archive.org
+
+| Page | Cited in |
+|---|---|
+| [DOFUS 2.0 Artbook](https://archive.org/details/artbook-wakfu-01-1) | [[Dofus Artbooks]], [[Frigost Island]], [[Goss on Grougaloragran, Az and Alibert]], [[Jiva]], [[Kuri on Ogrines and the Zaaps]], [[Making Of Wakfu]], [[Noxines]], [[Sakai Island]], [[Tot on the model for Kabrok]], [[When the first village of Frigost was flooded]], [[Year of the Frigost freeze]] |
+| [Wakfu novel 3, L'affaire est dans le sac](https://archive.org/details/wakfu-romans) | [[Kouto Smisse]], [[Nox]], [[Rogues]], [[Ruel Stroud]], [[Vil Smisse]], [[Wakfu (novels)]] |
 
 ## engadget.com
 

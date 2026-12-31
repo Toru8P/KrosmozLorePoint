@@ -125,6 +125,7 @@ For about two centuries he gathered wakfu with [[Noxines]] and machines, drained
 | 44 | Perhaps a father collected the toys in the Timeless Theatre for his lost children | [[Nox]] | Unknown | Unknown | reported | WAKFU 1.94 game text, description of the item “Cube Cloak” ([WAKFU](https://www.wakfu.com/)) |
 | 45 | Made a cape with many small compasses in it and called it Complication | [[Nox]] | He liked to make his life complicated with watches | Unknown | official | WAKFU 1.94 game text, description of the item “The Complication” ([WAKFU](https://www.wakfu.com/)) |
 | 46 | A helmet with a screen for the face may be his first try at a jellyvision | [[Nox]] | Unknown | Unknown | reported | WAKFU 1.94 game text, description of the item “Cathode-Ray Helmet” ([WAKFU](https://www.wakfu.com/)) |
+| 47 | Follows [[Yugo]] and his friends on their way to [[Oma Island]] in a flying fortress that looks like a crab of metal, and helps them in secret | [[Nox]], [[Yugo]] | They shall lead him to the island and to the Wakfu of [[Grougaloragran]] | 981 | official | [Wakfu novel 4, L'Eau et la Glace](https://archive.org/details/wakfu-romans) |
 
 ## Documents
 
@@ -176,3 +177,4 @@ None found.
 - [WAKFU book 431, journal of the Bworkana clan, page 1249](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]])
 - WAKFU 1.94 game text: talks, scenes, quests and books of this story, in English and French ([WAKFU](https://www.wakfu.com/))
 - KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))
+- [Wakfu novel 4, L'Eau et la Glace](https://archive.org/details/wakfu-romans)
