@@ -526,7 +526,23 @@ test('One fact at a time: a wrong name opens a fact and costs points, a right on
   assert.equal(L.sameGuess(round, 'WAKFU', new Set()), null);
 });
 
-test('six figures go from a laugh to tears, and another one plays each time', () => {
+test('each new character brings another figure, guessed or not, and it stays until the next one', () => {
+  const hints = Array.from({ length: L.GUESS.facts }, (_, i) => 'fact ' + i);
+  let round = { ...L.newGuess('WAKFU'), figure: L.FIGURES[0].code };
+  for (let i = 0; i < L.GUESS.people; i++) {
+    const { figure } = round;
+    round = L.askGuess(round, 'p' + i, hints);
+    round = i % 2 ? L.leaveGuess(round) : L.tellGuess(L.tellGuess(round, 'x'), 'p' + i);
+    assert.equal(round.figure, figure, 'the same one until the turn is over');
+    round = L.nextTurn(round);
+    assert.equal(round.now, null);
+    if (i < L.GUESS.people - 1) { assert.notEqual(round.figure, figure); assert.ok(L.FIGURES.some(f => f.code === round.figure)); }
+    else assert.equal(round.figure, figure, 'the result shows the last one');
+  }
+  assert.ok(L.isOver(round));
+});
+
+test('six figures go from a laugh to tears, and never the same one twice in a row', () => {
   assert.equal(L.MOODS, L.GUESS.facts + 1); // one for each fact, and the tears at the end
   assert.equal(L.FIGURES.length, 6);
   for (const { code, draw } of L.FIGURES) {

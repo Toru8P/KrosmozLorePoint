@@ -1406,6 +1406,8 @@ function leaveGuess(round) {
   return round;
 }
 const sumOf = round => round.done.reduce((sum, d) => sum + d.points, 0);
+/** On to the next character with another figure. The result after the last character keeps the figure. */
+const nextTurn = round => ({ ...round, now: null, figure: round.done.length >= GUESS.people ? round.figure : pickFigure(round.figure).code });
 const isOver = round => round.done.length >= GUESS.people && !round.now;
 
 /** A game from an earlier visit, if it is whole, of this game, and all its characters still have a note. */
@@ -1653,7 +1655,7 @@ function wrapWords(text, width, measure) {
 const SITE = 'https://toru8p.github.io/KrosmozLorePoint/explore/';
 const spotOf = ({ view, key, path }) => view === VIEW || view === NOTE ? (path ? 'note/' + path : '') : key ? `${view.slice(5)}/${key}` : '';
 
-const logic = { LORE, placeOf, nextLife, OWN, ownOf, ownPlace, WISHES, KNOW, TRUST, stageOfText, stageOfEvent, stageOfNote, spoilersIn, spoilerOf, watchedOf, TELLS, factRows, workOf, indexFacts, searchFacts, marked, factUrl, factSpot, figureOf, sureOf, shareText, wrapWords, FORM, isGap, fairQuestion, tellsApart, newRound, choose, runsOf, fewNames, signOf, packChoices, unpackChoices, sameRound, GUESS, worthOf, hintsOf, newGuess, askGuess, tellGuess, leaveGuess, MOODS, moodOf, moodAfter, FIGURES, pickFigure, sumOf, isOver, sameGuess, cluesOf, hideName, othersFor, reach, spotOf, GAMES, WORLDS, gamesNamed, gamesOf, newest, SHELVES, shelve, factsOf, pictureOf, speakersOf, saidAbout, toFind, searchable, buildPlaces, hasDay, readMarks, SHORT, WORDS, tr, speak: code => { lang = code; }, placeOf, readSettings, search, today, LORE, SPARE, SUBJECTS, LISTS, HELP };
+const logic = { LORE, placeOf, nextLife, OWN, ownOf, ownPlace, WISHES, KNOW, TRUST, stageOfText, stageOfEvent, stageOfNote, spoilersIn, spoilerOf, watchedOf, TELLS, factRows, workOf, indexFacts, searchFacts, marked, factUrl, factSpot, figureOf, sureOf, shareText, wrapWords, FORM, isGap, fairQuestion, tellsApart, newRound, choose, runsOf, fewNames, signOf, packChoices, unpackChoices, sameRound, GUESS, worthOf, hintsOf, newGuess, askGuess, tellGuess, leaveGuess, MOODS, moodOf, moodAfter, FIGURES, pickFigure, sumOf, isOver, nextTurn, sameGuess, cluesOf, hideName, othersFor, reach, spotOf, GAMES, WORLDS, gamesNamed, gamesOf, newest, SHELVES, shelve, factsOf, pictureOf, speakersOf, saidAbout, toFind, searchable, buildPlaces, hasDay, readMarks, SHORT, WORDS, tr, speak: code => { lang = code; }, placeOf, readSettings, search, today, LORE, SPARE, SUBJECTS, LISTS, HELP };
 
 /* ------------------------------------------------------------------ The screen */
 
@@ -1954,7 +1956,7 @@ class View extends LoreView {
   }
 
   drawPage(inner) {
-    if (this.play !== 'guess') this.figure = this.mood = undefined; // the next time the game opens, another figure plays
+    if (this.play !== 'guess') this.mood = undefined; // no movement when the game opens again
     this.field.placeholder = this.play === 'facts' ? tr('A word in a fact, such as immortal') : tr('Find any note, such as Yugo');
     this.field.setAttribute('aria-label', this.field.placeholder);
     if (this.play === 'facts') return this.drawFacts(inner);
@@ -2520,13 +2522,13 @@ class View extends LoreView {
     if (this.play === 'guess' && this.data && !this.query.trim()) { this.draw(); const field = this.main.querySelector('.lh-guess .lh-picker-field'); if (field && !matchMedia('(pointer: coarse)').matches) field.focus({ preventScroll: true }); } // on a phone the keyboard would cover the facts
   }
 
-  /** The figure beside the title: another one each time the game opens. */
-  drawFigure(box, mood) {
-    if (!this.figure) this.figure = this.lastFigure = pickFigure(this.lastFigure && this.lastFigure.code);
-    const { box: [width, height], draw } = this.figure, moved = this.mood !== undefined && this.mood !== mood && !isCalm(document);
+  /** The figure beside the title: another one for each character. The round keeps it, so a reload does not change it. */
+  drawFigure(box, code, mood) {
+    const { box: [width, height], draw } = FIGURES.find(f => f.code === code), moved = this.mood !== undefined && (this.mood !== mood || this.figure !== code) && !isCalm(document);
     const drawn = new DOMParser().parseFromString(`<svg xmlns="http://www.w3.org/2000/svg">${draw(mood)}</svg>`, 'image/svg+xml').documentElement; // our own drawing, no text from outside
     const svg = box.createSvg('svg', { cls: ['lh-figure', width > 100 ? 'is-fine' : 'is-small', ...moved ? ['is-moved'] : []], attr: { viewBox: `0 0 ${width} ${height}`, preserveAspectRatio: 'xMidYMax meet', 'aria-hidden': 'true' } });
     for (const part of [...drawn.childNodes]) svg.appendChild(document.importNode(part, true));
+    this.figure = code;
     this.mood = mood;
   }
 
@@ -2544,7 +2546,8 @@ class View extends LoreView {
     }
     let round = sameGuess(this.app.loadLocalStorage('lore-guess'), game, new Set(people.map(n => n.path)));
     if (!round) { if (this.guessing && this.guessing.game === game) round = this.guessing; else keep(round = newGuess(game)); }
-    this.drawFigure(top, isOver(round) ? moodAfter(sumOf(round) / all) : round.now ? moodOf(round.now.wrong.length, round.now.given) : 0);
+    if (!FIGURES.some(f => f.code === round.figure)) keep(round = { ...round, figure: pickFigure(this.figure).code }); // a new game, or one from before
+    this.drawFigure(top, round.figure, isOver(round) ? moodAfter(sumOf(round) / all) : round.now ? moodOf(round.now.wrong.length, round.now.given) : 0);
     if (isOver(round)) return this.drawResult(inner, round, all);
     const { now } = round, count = top.createEl('p', { cls: 'lh-streak' });
     count.createEl('strong', { text: tr('Points: {0}', sumOf(round)) });
@@ -2597,7 +2600,7 @@ class View extends LoreView {
     text.createEl('p', { text: plainText(note.fm.summary) });
     text.createEl('p', { cls: 'lh-soft', text: tr('Points for this character: {0}', round.done[round.done.length - 1].points) });
     const go = text.createDiv({ cls: 'lh-actions' }), end = round.done.length >= GUESS.people;
-    go.createEl('button', { cls: 'lh-main', text: end ? tr('See the result') : tr('Next character') }).onclick = () => { keep({ ...round, now: null }); this.draw(); this.main.querySelector('h1').focus({ preventScroll: true }); };
+    go.createEl('button', { cls: 'lh-main', text: end ? tr('See the result') : tr('Next character') }).onclick = () => { keep(nextTurn(round)); this.draw(); this.main.querySelector('h1').focus({ preventScroll: true }); };
     go.createEl('button', { text: tr('Open the note') }).onclick = () => this.openNote(path);
   }
 
