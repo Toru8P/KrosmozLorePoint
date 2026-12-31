@@ -36,7 +36,21 @@ in_dofus: not checked
 | Born | Unknown |
 | Died | Unknown |
 | Powers | Unknown |
-| Appears in | [[Welsh & Shedar]] |
+| Appears in | [[Welsh & Shedar]], [[Krosmaga]] |
+
+## In the games
+
+| The model in KROSMAGA |
+|---|
+| ![Welsh in KROSMAGA](<Welsh - KROSMAGA model.webp>) |
+
+*Picture: KROSMAGA, © Ankama. Not under the vault's license. The model comes from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “Welsh” |
+|---|
+| ![Welsh on the KROSMAGA card “Welsh”](<Welsh - KROSMAGA card.webp>) |
+
+*Drawing on the card: KROSMAGA, © Ankama. Not under the vault's license.*
 
 ## Story
 
@@ -76,3 +90,4 @@ None found.
 
 - [The Ivory Dofus](https://api.dofusdb.fr/documents/754)
 - [French Wikipedia: Welsh & Shedar](https://fr.wikipedia.org/wiki/Welsh_%26_Shedar)
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

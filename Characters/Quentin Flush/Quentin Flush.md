@@ -64,6 +64,16 @@ Books, diaries and other papers in the games.
 |---|---|---|
 | [[Details of the Agricultural Competition, by Hugo Frost]] | Thirteen strange ideas for a better harvest, and the one that froze Frigost | No |
 
+## As a Krosmaster figure
+
+This character is also a figure of the game [[Krosmaster]].
+
+| Figure | Season | What its text tells |
+|---|---|---|
+| [Quentin Flush](https://krosarchive.es/EN/profile/s1-dks1-22) | 1 | He comes from Frigost, fishes with teeth and claws, and stakes everything as in a game of cards |
+
+*Each name opens the figure on KrosArchive, a site of fans. The texts come from the mobile game Krosmaster Arena 1.9.4 (2016) for the seasons 1 to 3, © Ankama, told here in our own words.*
+
 ## Story
 
 In 550 Quentin offers the jury of the agricultural competition a bet instead of a plan, and does not say what the idea is. The jury answers with a joke about a coin. He is still alive when [[Ogrest's Chaos]] reaches the village. The notes of [[Father Deepboar]] carry the hero back to that time, and Quentin is one of the ten survivors to treat, next to mayor [[Cantile]]. The text of the [[Krosmaster (game in the World of Twelve)|Krosmaster]] figurine says that Quentin goes where danger waits and always gets out in time.

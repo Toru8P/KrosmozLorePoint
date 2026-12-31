@@ -37,7 +37,7 @@ monster: true
 | Born | Unknown |
 | Died | Unknown |
 | Powers | Unknown |
-| Appears in | [[DOFUS (MMORPG)]], Dofus Monster manga, Dofus manga |
+| Appears in | [[DOFUS (MMORPG)]], Dofus Monster manga, Dofus manga, [[Krosmaga]] |
 
 ## In the games
 
@@ -47,9 +47,31 @@ monster: true
 
 *Picture: DOFUS 1.24, July 2008, © Ankama. Not under the vault’s license. Drawn from the game’s own file.*
 
+| The model in KROSMAGA |
+|---|
+| ![Sphincter Cell in KROSMAGA](<Sphincter Cell - KROSMAGA model.webp>) |
+
+*Picture: KROSMAGA, © Ankama. Not under the vault's license. The model comes from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “Sphincter Cell” |
+|---|
+| ![Sphincter Cell on the KROSMAGA card “Sphincter Cell”](<Sphincter Cell - KROSMAGA card.webp>) |
+
+*Drawing on the card: KROSMAGA, © Ankama. Not under the vault's license.*
+
 | Game and version | Name in the game | Where |
 |---|---|---|
 | DOFUS 1.24 | Sphincter Cell | The game files do not say |
+
+## As a Krosmaster figure
+
+This character is also a figure of the game [[Krosmaster]].
+
+| Figure | Season | What its text tells |
+|---|---|---|
+| [Sphincter Cell](https://krosarchive.es/EN/profile/s4-cpk-2) | 4 | No text |
+
+*Each name opens the figure on KrosArchive, a site of fans. “No text” means that we found none.*
 
 ## Story
 
@@ -98,3 +120,4 @@ None found.
 - WAKFU 1.63 game text, description of the item “Fhenrat's Pizz'larva”: facts above
 - [Krosmoz wiki FR: Sphincter Cell](https://krosmoz.fandom.com/fr/wiki/Sphincter_Cell): facts above
 - [DOFUS quest dialogue: The Pact of the Depths](https://dofuswiki.fandom.com/wiki/The_Pact_of_the_Depths) (game text copied on the Dofus Wiki)
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

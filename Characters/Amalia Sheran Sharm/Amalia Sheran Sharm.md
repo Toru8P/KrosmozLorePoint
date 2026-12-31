@@ -36,7 +36,7 @@ in_dofus: not checked
 | Born | 968 |
 | Died | 981, undone by [[Nox's Time Rewind]] |
 | Powers | Plant control, Sadida dolls, help from the [[Tree of Life]] |
-| Appears in | [[Wakfu (TV series)]], [[Wakfu (manga)]] |
+| Appears in | [[Wakfu (TV series)]], [[Wakfu (manga)]], [[Krosmaga]] |
 
 ## In the games
 
@@ -52,9 +52,31 @@ in_dofus: not checked
 
 *Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files. In Waven, the hero of the player can summon this character in a fight, as a companion. You do not play as them.*
 
+| The model in KROSMAGA | Another look | Another look |
+|---|---|---|
+| ![Amalia Sheran Sharm in KROSMAGA](<Amalia Sheran Sharm - KROSMAGA model.webp>) | ![Amalia Sheran Sharm in KROSMAGA, another look](<Amalia Sheran Sharm - KROSMAGA look 2.webp>) | ![Amalia Sheran Sharm in KROSMAGA, another look](<Amalia Sheran Sharm - KROSMAGA look 3.webp>) |
+
+*Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “Amalia” | Card “Amalia” | Card “Amalia” |
+|---|---|---|
+| ![Amalia Sheran Sharm on the KROSMAGA card “Amalia”](<Amalia Sheran Sharm - KROSMAGA card.webp>) | ![Amalia Sheran Sharm on the KROSMAGA card “Amalia”](<Amalia Sheran Sharm - KROSMAGA card 2.webp>) | ![Amalia Sheran Sharm on the KROSMAGA card “Amalia”](<Amalia Sheran Sharm - KROSMAGA card 3.webp>) |
+
+*Drawings on the cards: KROSMAGA, © Ankama. Not under the vault's license.*
+
 | Game and version | Where you meet them | Name of the map | What they do there | What they tell you |
 |---|---|---|---|---|
 | WAKFU 1.80 | Unknown | Unknown | Is one of the characters of the series in the game | She has made a crown of flowers and plans a whole collection with her name |
+
+## As a Krosmaster figure
+
+This character is also a figure of the game [[Krosmaster]].
+
+| Figure | Season | What its text tells |
+|---|---|---|
+| [Amalia](https://krosarchive.es/EN/profile/s1-exf-2) | 1 | She wants to live her dream and loves adventure. Whoever holds her back meets her brambles |
+
+*Each name opens the figure on KrosArchive, a site of fans. The texts come from the mobile game Krosmaster Arena 1.9.4 (2016) for the seasons 1 to 3, © Ankama, told here in our own words.*
 
 ## Story
 
@@ -115,3 +137,4 @@ None found.
 - [Krosmoz FR wiki: Amalia Sheran Sharm](https://krosmoz.fandom.com/fr/wiki/Amalia_Sheran_Sharm): flight from court
 - [Wakfu wiki: Timeline](https://wakfu.fandom.com/wiki/Timeline): born 968
 - WAKFU 1.94 game text: talks, scenes and quests, in English and French ([WAKFU](https://www.wakfu.com/))
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

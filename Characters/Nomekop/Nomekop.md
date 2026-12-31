@@ -36,7 +36,7 @@ in_dofus: met
 | Born | Unknown |
 | Died | Unknown |
 | Powers | Unknown |
-| Appears in | Unknown |
+| Appears in | [[Krosmaga]] |
 
 ## In the games
 
@@ -45,6 +45,18 @@ in_dofus: met
 | ![Nomekop in DOFUS](<Nomekop - DOFUS picture.webp>) |
 
 *Picture: DOFUS 1.24, July 2008, © Ankama. Not under the vault’s license. Drawn from the game’s own file.*
+
+| The model in KROSMAGA, on the card “Nomekop Wodly” |
+|---|
+| ![Nomekop in KROSMAGA](<Nomekop - KROSMAGA model.webp>) |
+
+*Picture: KROSMAGA, © Ankama. Not under the vault's license. The model comes from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “Nomekop Wodly” |
+|---|
+| ![Nomekop on the KROSMAGA card “Nomekop Wodly”](<Nomekop - KROSMAGA card.webp>) |
+
+*Drawing on the card: KROSMAGA, © Ankama. Not under the vault's license.*
 
 | Game and version | Name in the game | Where |
 |---|---|---|
@@ -91,3 +103,4 @@ None found.
 - [DOFUS quest: The Cania Bandits](https://api.dofusdb.fr/quest-steps/2089) (via DofusDB)
 - [DOFUS book: The Emerald Dofus](https://api.dofusdb.fr/documents/750) (DOFUS book, via DofusDB)
 - [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline)
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

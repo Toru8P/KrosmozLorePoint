@@ -52,7 +52,7 @@ The real people and companies behind the World of Twelve: public work only. *Own
 | [[Lorko]] | art director | Art director of DOFUS on Unity | [[Dofus 3]], [[DOFUS (MMORPG)]] | [[Ankama]] | 2022 to 2024 (dates of the sources) | - |
 | [[Malec]] | director, animator | Director of Wakfu season 4, co-director of Lance Dur and Morshiken | [[Lance Dur (series)]], [[Wakfu (TV series)]], [[Morshiken]] | [[Ankama]] | 2023 to 2025 or later | - |
 | [[Masaaki Yuasa]] | animator, illustrator | Character designer of Noximilien the Watchmaker | [[Noximilien the Watchmaker (special)]] | [[Ankama]] | 2010 | - |
-| [[Matthieu Berthier]] | game designer | Designer of Krosmaster Arena 2.0 and Blast | [[Krosmaster Arena]], [[Krosmaster Blast]] | [[Ankama]] | 2016 to about 2020 | - |
+| [[Matthieu Berthier]] | game designer | Designer of Krosmaster Arena 2.0 and Blast | [[Krosmaster Arena]], [[Krosmaster Arena 2.0]], [[Krosmaster Blast]] | [[Ankama]] | 2016 to about 2020 | - |
 | [[Maxe L'Hermenier]] | writer | Writer of the Boufbowl comic and of Percimol | [[Boufbowl (comic)]], [[Wakfu Heroes]] | [[Ankama]] | 2010 to 2011 | - |
 | [[Mig]] | comic artist, writer, animator | Author of the Ogrest manga and artist on Wakfu comics | [[Ogrest (manga)]], [[Wakfu The Series (comic)]], [[Shak Shaka]], [[Dofus Pets]], [[Dofus Monster]], [[Maskemane (comic)]], [[Wakfu (manga)]] | [[Ankama]] | 2008 to 2025 or later | 1 |
 | [[Mojojojo]] | comic artist | Studio artist of the Dofus manga (grey tones, inking) | [[Dofus (manga)]], [[Dofus Monster]], [[Dofus Arena (manga)]] | [[Ankama]] | 2007 to 2014 or later | 1 |

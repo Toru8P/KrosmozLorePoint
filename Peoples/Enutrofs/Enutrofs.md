@@ -82,6 +82,15 @@ The game also counts [[Ruel Stroud]], [[Moumoune Stroud]], [[Alibert]] and [[Cre
 | 13 | Lulu Bay is named after Lulu, a treasure huntress of the [[Enutrofs]] who stammered so much that she never managed to say her whole first name | Lulu the Enutrofette | People mocked her stammer when she came by | Unknown | official | WAKFU beta 0.107 (January 2009) game text, sign about Lulu Bay ([WAKFU](https://www.wakfu.com/)) |
 | 14 | It is common among the [[Enutrofs]] to keep the very first kama they ever earned, as a memento of the good old days | [[Enutrofs]] | A memory of the good old days | MMO present | official | WAKFU beta 0.107 (January 2009) game text, description of the spell Lucky Kama ([WAKFU](https://www.wakfu.com/)) |
 | 15 | The fortunes of the Enutrofs are in danger | [[Enutrofs]] | Since the [[Great Wave]], wealth means raw materials for houses, food and clothes | 1010 | official | Waven game text, the text about the god Enutrof in the Temple of Scriptures ([Waven](https://www.waven-game.com)) |
+| 16 | Only in [[Krosmaga]], not canon: the miners of Bernadetta Racci dig almost to the centre of the world and set the [[Necromes]] free | [[Enutrofs]], Bernadetta Racci, [[Necromes]] | She always wants more treasure | Unknown | official | [Ankama: La pelle des profondeurs, parts 1](https://web.archive.org/web/20170525134806/https://www.krosmaga.com/fr/actualites/news/694425-pelle-profondeurs) and [2](https://web.archive.org/web/20170617060106/https://www.krosmaga.com/fr/actualites/news/694841-pelle-profondeurs-libere-delivre) (krosmaga.com, 2017, archived) |
+
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[The Deep Shovel - How the Necromes Were Freed]] | KROSMAGA's own story, not canon: greedy Enutrofs dig up a book and free the Necromes | No |
 
 ## Names and translations
 
@@ -111,3 +120,4 @@ None found.
 - [French Krosmoz wiki: Phorrors](https://krosmoz.fandom.com/fr/wiki/Phorreurs): used in the facts table
 - [French Krosmoz wiki: Enutrofs](https://krosmoz.fandom.com/fr/wiki/Enutrofs): used for names and context
 - Waven game text, the text about the god Enutrof in the Temple of Scriptures ([Waven](https://www.waven-game.com))
+- [Ankama: La pelle des profondeurs, parts 1](https://web.archive.org/web/20170525134806/https://www.krosmaga.com/fr/actualites/news/694425-pelle-profondeurs) and [2](https://web.archive.org/web/20170617060106/https://www.krosmaga.com/fr/actualites/news/694841-pelle-profondeurs-libere-delivre) (krosmaga.com, 2017, archived)

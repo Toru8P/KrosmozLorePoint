@@ -64,6 +64,20 @@ In [[One More Gate]] you meet them here: a lair in the [[Royal Necropolis (Kardi
 
 *Pictures: One More Gate, © Ankama. Not under the vault's license. Put together from the game's files.*
 
+### In KROSMAGA
+
+In [[Krosmaga]] the player is a god and summons them with cards.
+
+| Alpha Boowolf | Boowerewolf | Boowolf | Boowolfine |
+|---|---|---|---|
+| ![Alpha Boowolf in KROSMAGA](<Alpha Boowolf - KROSMAGA model.webp>) | ![Boowerewolf in KROSMAGA](<Boowerewolf - KROSMAGA model.webp>) | ![Boowolf in KROSMAGA](<Boowolf - KROSMAGA model.webp>) | ![Boowolfine in KROSMAGA](<Boowolfine - KROSMAGA model.webp>) |
+
+| Miliboowerewolf | Miliboowolf | Milkar |
+|---|---|---|
+| ![Miliboowerewolf in KROSMAGA](<Miliboowerewolf - KROSMAGA model.webp>) | ![Miliboowolf in KROSMAGA](<Miliboowolf - KROSMAGA model.webp>) | ![Milkar in KROSMAGA](<Milkar - KROSMAGA model.webp>) |
+
+*Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files.*
+
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
@@ -118,3 +132,4 @@ None found.
 - [WAKFU book 380, A Treatise on Boowolves, by Milkar, page 1041](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]])
 - [WAKFU book 381, Mining Expedition, page 1043-1044](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]])
 - [DOFUS quest: Start the Fire](https://api.dofusdb.fr/quest-steps/2512) (DOFUS quest, via DofusDB)
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

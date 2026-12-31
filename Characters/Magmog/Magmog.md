@@ -37,7 +37,7 @@ monster: true
 | Born | Unknown |
 | Died | Unknown |
 | Powers | Unknown |
-| Appears in | [[WAKFU (MMORPG)]] |
+| Appears in | [[WAKFU (MMORPG)]], [[Krosmaga]] |
 
 ## In the games
 
@@ -46,6 +46,18 @@ monster: true
 | ![Magmog in WAKFU](<Magmog - WAKFU model.webp>) |
 
 *Picture: WAKFU 1.80, © Ankama. Not under the vault's license. Put together from the game's files.*
+
+| The model in KROSMAGA, on the card “Magmog the Gobbalrog” |
+|---|
+| ![Magmog in KROSMAGA](<Magmog - KROSMAGA model.webp>) |
+
+*Picture: KROSMAGA, © Ankama. Not under the vault's license. The model comes from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “Magmog the Gobbalrog” |
+|---|
+| ![Magmog on the KROSMAGA card “Magmog the Gobbalrog”](<Magmog - KROSMAGA card.webp>) |
+
+*Drawing on the card: KROSMAGA, © Ankama. Not under the vault's license.*
 
 | Game and version | Name in the game | Name of the map |
 |---|---|---|
@@ -100,3 +112,4 @@ None found.
 - [WAKFU book 413, note of a descendant of Karibd, page 1200](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]])
 - WAKFU 1.63 game text, name of the character “Magmog the Gobbalrog” and news message about a new dungeon
 - WAKFU 1.55 game text, an old quest about Magmog ([WAKFU](https://www.wakfu.com/))
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

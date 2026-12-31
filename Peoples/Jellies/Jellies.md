@@ -59,6 +59,20 @@ Royal Jelly is a secretion of the head of King Jellix. He appears in Astrub book
 | Emperor Jellix | Jelly Dungeon |
 | Blue Raspberry Jelly | Jelly Dungeon |
 
+### In KROSMAGA
+
+In [[Krosmaga]] the player is a god and summons them with cards.
+
+| Blue Raspberry Jelly | Emperor Jellix | Gelatine | Ink Jelly |
+|---|---|---|---|
+| ![Blue Raspberry Jelly in KROSMAGA](<Blue Raspberry Jelly - KROSMAGA model.webp>) | ![Emperor Jellix in KROSMAGA](<Emperor Jellix - KROSMAGA model.webp>) | ![Gelatine in KROSMAGA](<Gelatine - KROSMAGA model.webp>) | ![Ink Jelly in KROSMAGA](<Ink Jelly - KROSMAGA model.webp>) |
+
+| Lemon Jelly | Mint Jelly | Strawberry Jelly | Sugary Jelly |
+|---|---|---|---|
+| ![Lemon Jelly in KROSMAGA](<Lemon Jelly - KROSMAGA model.webp>) | ![Mint Jelly in KROSMAGA](<Mint Jelly - KROSMAGA model.webp>) | ![Strawberry Jelly in KROSMAGA](<Strawberry Jelly - KROSMAGA model.webp>) | ![Sugary Jelly in KROSMAGA](<Sugary Jelly - KROSMAGA model.webp>) |
+
+*Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files.*
+
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
@@ -93,3 +107,4 @@ None found.
 - WAKFU 1.63 game text, description of the item “Royal Jelly”: used in the facts table
 - [The Legend of Jeff Stobbs](https://api.dofusdb.fr/documents/307) (DOFUS book, via DofusDB): used in the facts table
 - WAKFU 1.63 game text, news message about a new dungeon: used in the facts table
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

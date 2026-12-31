@@ -36,7 +36,7 @@ in_dofus: not checked
 | Born | Unknown |
 | Died | Unknown |
 | Powers | Unknown |
-| Appears in | [[Dofus Book 1 - Julith]], [[Julith & Jahash]] (as a child), [[Welsh & Shedar\|Welsh and Shedar]] |
+| Appears in | [[Dofus Book 1 - Julith]], [[Julith & Jahash]] (as a child), [[Welsh & Shedar\|Welsh and Shedar]], [[Krosmaga]] |
 
 ## In the games
 
@@ -45,6 +45,36 @@ in_dofus: not checked
 | ![Bakara Jurgen in Waven](<Bakara Jurgen - Waven model.webp>) | ![Bakara Jurgen's portrait in Waven](<Bakara Jurgen - Waven dialogue.webp>) |
 
 *Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files. In Waven, the hero of the player can summon this character in a fight, as a companion. You do not play as them.*
+
+| The model in KROSMAGA | Another look | Another look |
+|---|---|---|
+| ![Bakara Jurgen in KROSMAGA](<Bakara Jurgen - KROSMAGA model.webp>) | ![Bakara Jurgen in KROSMAGA, another look](<Bakara Jurgen - KROSMAGA look 2.webp>) | ![Bakara Jurgen in KROSMAGA, another look](<Bakara Jurgen - KROSMAGA look 3.webp>) |
+
+*Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “Bakara” | Card “Bakara” | Card “Bakara” |
+|---|---|---|
+| ![Bakara Jurgen on the KROSMAGA card “Bakara”](<Bakara Jurgen - KROSMAGA card.webp>) | ![Bakara Jurgen on the KROSMAGA card “Bakara”](<Bakara Jurgen - KROSMAGA card 2.webp>) | ![Bakara Jurgen on the KROSMAGA card “Bakara”](<Bakara Jurgen - KROSMAGA card 3.webp>) |
+
+*Drawings on the cards: KROSMAGA, © Ankama. Not under the vault's license.*
+
+## On the cards
+
+| The card “Bakara” |
+|---|
+| ![The card “Bakara” of Krosmaster](<Bakara Jurgen - Krosmaster card.webp>) |
+
+*Picture: [[Krosmaster]], [card “Bakara”](https://krosarchive.es/EN/profile/s4-ks4-8) of the box [[Krosmaster Arena 2.0]], 2015, drawn by Nicola Saviori. The picture comes from the fan site KrosArchive. © Ankama. Not under the vault's license.*
+
+## As a Krosmaster figure
+
+This character is also a figure of the game [[Krosmaster]].
+
+| Figure | Season | What its text tells |
+|---|---|---|
+| [Bakara](https://krosarchive.es/EN/profile/s4-ks4-8) | 4 | It is hard to be the sister of a great hero. She always felt that she had to become a Huppermage, and one of the best. Blowing up training dummies with balls of energy helps her to calm down |
+
+*Each name opens the figure on KrosArchive, a site of fans. The texts come from the printed cards for the seasons 4 to 7, © Ankama, told here in our own words.*
 
 ## Story
 
@@ -59,6 +89,7 @@ She earns her Huppermage robe in the year [[Julith Jurgen]] returns, warns [[Ker
 | 3 | Tells Joris who his parents are | [[Bakara Jurgen]], [[Joris Jurgen]] | He had to know | 400 | reported | [Krosmoz FR: Dofus, livre I : Julith](https://krosmoz.fandom.com/fr/wiki/Dofus,_livre_I_:_Julith) |
 | 4 | Loses control with the Ivory Dofus and kills Atcham | [[Bakara Jurgen]], [[Atcham Crepin]] | Anger over her brother | 400 | reported | [Wakfu Wiki: Bakara Jurgen](https://wakfu.wiki.gg/wiki/Bakara_Jurgen) |
 | 5 | Cancels a date with Khan Karkass after the battle | [[Bakara Jurgen]], [[Khan Karkass]] | She thought it over | 400 | reported | [Krosmoz FR: Dofus, livre I : Julith](https://krosmoz.fandom.com/fr/wiki/Dofus,_livre_I_:_Julith) |
+| 6 | Always felt pushed to become a [[Huppermages\|Huppermage]], and one of the best. She blows up training dummies to let off steam | [[Bakara Jurgen]] | She is the sister of a great hero | Unknown | official | [Krosmaster card: Bakara](https://krosarchive.es/EN/profile/s4-ks4-8) (Ankama, 2015, shown on the fan site KrosArchive) |
 
 ## Names and translations
 
@@ -85,3 +116,5 @@ None found.
 - [Krosmoz FR: Dofus, livre I : Julith](https://krosmoz.fandom.com/fr/wiki/Dofus,_livre_I_:_Julith): film
 - [Wakfu Wiki: Bakara Jurgen](https://wakfu.wiki.gg/wiki/Bakara_Jurgen): profile
 - [Krosmoz FR: Khan Karkass](https://krosmoz.fandom.com/fr/wiki/Khan_Karkass): marriage
+- [Krosmaster card: Bakara](https://krosarchive.es/EN/profile/s4-ks4-8) (Ankama, 2015, shown on the fan site KrosArchive)
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

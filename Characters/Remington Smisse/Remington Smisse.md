@@ -36,7 +36,7 @@ in_dofus: not checked
 | Born | Unknown |
 | Died | Unknown |
 | Powers | Shushu guns and sword |
-| Appears in | [[Wakfu (TV series)]] season 2 and specials, [[MaxiMini]] (a joke series) |
+| Appears in | [[Wakfu (TV series)]] season 2 and specials, [[MaxiMini]] (a joke series), [[Krosmaga]] |
 
 ## In the games
 
@@ -58,6 +58,18 @@ in_dofus: not checked
 
 *Pictures: first browser game of [[MaxiMini]] (2011), © Ankama. Not under the vault's license. Drawn from the game's files.* [[MaxiMini]] is a joke series: it proves nothing about the story.
 
+| The model in KROSMAGA | Another look | Another look |
+|---|---|---|
+| ![Remington Smisse in KROSMAGA](<Remington Smisse - KROSMAGA model.webp>) | ![Remington Smisse in KROSMAGA, another look](<Remington Smisse - KROSMAGA look 2.webp>) | ![Remington Smisse in KROSMAGA, another look](<Remington Smisse - KROSMAGA look 3.webp>) |
+
+*Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “Remington Smisse” | Card “Remington Smisse” | Card “Remington Smisse” |
+|---|---|---|
+| ![Remington Smisse on the KROSMAGA card “Remington Smisse”](<Remington Smisse - KROSMAGA card.webp>) | ![Remington Smisse on the KROSMAGA card “Remington Smisse”](<Remington Smisse - KROSMAGA card 2.webp>) | ![Remington Smisse on the KROSMAGA card “Remington Smisse”](<Remington Smisse - KROSMAGA card 3.webp>) |
+
+*Drawings on the cards: KROSMAGA, © Ankama. Not under the vault's license.*
+
 | Game and version | Where you meet them | Name of the map | What they do there | What they tell you |
 |---|---|---|---|---|
 | WAKFU 1.80 | The Bistrogue, near [[Sufokia]] | Bistrogue | Fights the hero, and asks for help | A very powerful [[Ecaflips\|Ecaflip]] turned his brother into a Bow Meow. He wants the Ecaflip spell book to save him |
@@ -73,6 +85,17 @@ in_dofus: not checked
 | Quest | The reason | What you are asked to do | What you get |
 |---|---|---|---|
 | [[Getting Even (quest)\|Getting Even]] | The Cartel wants its treasures back from the [[Rogues]], and Remington needs one of them for his brother | Get the treasures back, decide what happens to Tibia-Thrasher and his men, and choose whether to help Remington | 8 Exquisite Token, 47,333,238 experience |
+
+## As a Krosmaster figure
+
+This character is also a figure of the game [[Krosmaster]].
+
+| Figure | Season | What its text tells |
+|---|---|---|
+| [Remington Smisse](https://krosarchive.es/EN/profile/s1-dks1-3) | 1 | He collects Shushus and tries everything to turn his brother Grany back from a Bow Meow. He says that he has principles, but has none |
+| [Remington Smisse - Mercenary](https://krosarchive.es/EN/profile/s4-oav-3) | 4 | He takes priceless things as payment too |
+
+*Each name opens the figure on KrosArchive, a site of fans. The texts come from the mobile game Krosmaster Arena 1.9.4 (2016) for the seasons 1 to 3 and the printed cards for the seasons 4 to 7, © Ankama, told here in our own words.*
 
 ## Story
 
@@ -127,3 +150,4 @@ None found.
 - [Wakfu wiki: Timeline](https://wakfu.fandom.com/wiki/Timeline)
 - [krosmaster.com (Ankama, archived): Remington Smisse](https://web.archive.org/web/20151122080436/http://www.krosmaster.com/fr/figurines/24-remington-smis)
 - WAKFU 1.94 game text: talks, scenes and quests, in English and French ([WAKFU](https://www.wakfu.com/))
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

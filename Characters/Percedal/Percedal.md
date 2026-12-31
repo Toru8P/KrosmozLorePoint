@@ -36,7 +36,7 @@ in_dofus: not checked
 | Born | 965 |
 | Died | 981 (seemingly; [[Rubilax]] saved his soul) |
 | Powers | Strength, swordsmanship, fusion with [[Rubilax]] |
-| Appears in | [[Wakfu (TV series)]], [[Wakfu (manga)]], [[Waven]] |
+| Appears in | [[Wakfu (TV series)]], [[Wakfu (manga)]], [[Waven]], [[Krosmaga]] |
 
 ## In the games
 
@@ -52,6 +52,22 @@ in_dofus: not checked
 
 *Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files. In Waven, the hero of the player can summon this character in a fight, as a companion. You do not play as them.*
 
+| The model in KROSMAGA | Another look | Another look | Another look, on the card “Baby Sadlygrove” |
+|---|---|---|---|
+| ![Percedal in KROSMAGA](<Percedal - KROSMAGA model.webp>) | ![Percedal in KROSMAGA, another look](<Percedal - KROSMAGA look 2.webp>) | ![Percedal in KROSMAGA, another look](<Percedal - KROSMAGA look 3.webp>) | ![Percedal in KROSMAGA, another look](<Percedal - KROSMAGA look 4.webp>) |
+
+*Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “Percedal” | Card “Dally” | Card “Percedal” |
+|---|---|---|
+| ![Percedal on the KROSMAGA card “Percedal”](<Percedal - KROSMAGA card.webp>) | ![Percedal on the KROSMAGA card “Dally”](<Percedal - KROSMAGA card 2.webp>) | ![Percedal on the KROSMAGA card “Percedal”](<Percedal - KROSMAGA card 3.webp>) |
+
+| Card “Percedal” | Card “Baby Sadlygrove” |
+|---|---|
+| ![Percedal on the KROSMAGA card “Percedal”](<Percedal - KROSMAGA card 4.webp>) | ![Percedal on the KROSMAGA card “Baby Sadlygrove”](<Percedal - KROSMAGA card 5.webp>) |
+
+*Drawings on the cards: KROSMAGA, © Ankama. Not under the vault's license.*
+
 | Game and version | Where you meet them | Name of the map | What they do there | What they tell you |
 |---|---|---|---|---|
 | WAKFU 1.80 | Around [[Astrub]]. The hero calls him with a whistle from [[Goultard]] | Astrub | Fights beside the hero as [[Goultard]]'s young pupil | Unknown |
@@ -61,6 +77,19 @@ in_dofus: not checked
 | Quest | The reason | What you are asked to do | What you get |
 |---|---|---|---|
 | [[Percedal's Training (quest)\|Percedal's Training]] | Goultard wants help with his pupil | Go and fight a given monster beside Percedal | 1 Almoken and up to 8,164 experience for each monster |
+
+## As a Krosmaster figure
+
+This character is also a figure of the game [[Krosmaster]].
+
+| Figure | Season | What its text tells |
+|---|---|---|
+| [Percedal](https://krosarchive.es/EN/profile/s1-exf-6) | 1 | For him everyone is good or bad, with nothing between. He lives each fight as if it were his last |
+| [Percedal - Percylax](https://krosarchive.es/EN/profile/s2-exf2-6) | 2 | He takes the big enemies and leaves the others to his friends |
+| [Percedal - Protector](https://krosarchive.es/EN/profile/s7-ks7-7) | 7 | No text |
+| [Percedal - Divine](https://krosarchive.es/EN/profile/s7-ks7-8) | 7 | No text |
+
+*Each name opens the figure on KrosArchive, a site of fans. The texts come from the mobile game Krosmaster Arena 1.9.4 (2016) for the seasons 1 to 3, © Ankama, told here in our own words. “No text” means that we found none.*
 
 ## Story
 
@@ -142,3 +171,4 @@ None found.
 - [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, description card of Percedal
 - [Wikipedia: Wakfu (TV series)](https://en.wikipedia.org/wiki/Wakfu_(TV_series))
 - WAKFU 1.94 game text: talks, scenes and quests, in English and French ([WAKFU](https://www.wakfu.com/))
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

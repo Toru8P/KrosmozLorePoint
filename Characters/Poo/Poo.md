@@ -38,6 +38,20 @@ in_dofus: not checked
 | Powers | Unknown |
 | Appears in | [[Ogrest (manga)]], [[Wakfu (manga)]], [[Wakfu (TV series)]], [[Krosmaga]] |
 
+## In the games
+
+| The model in KROSMAGA | Another look | Another look |
+|---|---|---|
+| ![Poo in KROSMAGA](<Poo - KROSMAGA model.webp>) | ![Poo in KROSMAGA, another look](<Poo - KROSMAGA look 2.webp>) | ![Poo in KROSMAGA, another look](<Poo - KROSMAGA look 3.webp>) |
+
+*Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “Poo” | Card “Poo” | Card “Poo” |
+|---|---|---|
+| ![Poo on the KROSMAGA card “Poo”](<Poo - KROSMAGA card.webp>) | ![Poo on the KROSMAGA card “Poo”](<Poo - KROSMAGA card 2.webp>) | ![Poo on the KROSMAGA card “Poo”](<Poo - KROSMAGA card 3.webp>) |
+
+*Drawings on the cards: KROSMAGA, © Ankama. Not under the vault's license.*
+
 ## Story
 
 He poses as a traveller, attacks the family with [[Toxine]] and [[Adamai]] and is beaten by [[Elely]]. Left alone, he repairs the house and cooks, and wins the family over when they return.
@@ -87,3 +101,4 @@ None found.
 - [Krosmoz wiki (FR): Poo](https://krosmoz.fandom.com/fr/wiki/Poo): used for the facts above
 - [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes): used for the facts above
 - KROSMAGA game text in English and French, the lines of the gods and Rushu ([KROSMAGA](https://store.steampowered.com/app/609940/))
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

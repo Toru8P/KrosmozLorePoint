@@ -36,7 +36,7 @@ in_dofus: not checked
 | Born | 955 |
 | Died | Unknown |
 | Powers | Unknown |
-| Appears in | [[Wakfu (TV series)]] S1E10-12 and season 2 |
+| Appears in | [[Wakfu (TV series)]] S1E10-12 and season 2, [[Krosmaga]] |
 
 ## In the games
 
@@ -45,6 +45,28 @@ in_dofus: not checked
 | ![Kriss Krass in Waven](<Kriss Krass - Waven model.webp>) | ![Kriss Krass's portrait in Waven](<Kriss Krass - Waven dialogue.webp>) |
 
 *Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files. In Waven, the hero of the player can summon this character in a fight, as a companion. You do not play as them.*
+
+| The model in KROSMAGA | Another look | Another look |
+|---|---|---|
+| ![Kriss Krass in KROSMAGA](<Kriss Krass - KROSMAGA model.webp>) | ![Kriss Krass in KROSMAGA, another look](<Kriss Krass - KROSMAGA look 2.webp>) | ![Kriss Krass in KROSMAGA, another look](<Kriss Krass - KROSMAGA look 3.webp>) |
+
+*Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “Kriss Krass” | Card “Kriss Krass” | Card “Kriss Krass” |
+|---|---|---|
+| ![Kriss Krass on the KROSMAGA card “Kriss Krass”](<Kriss Krass - KROSMAGA card.webp>) | ![Kriss Krass on the KROSMAGA card “Kriss Krass”](<Kriss Krass - KROSMAGA card 2.webp>) | ![Kriss Krass on the KROSMAGA card “Kriss Krass”](<Kriss Krass - KROSMAGA card 3.webp>) |
+
+*Drawings on the cards: KROSMAGA, © Ankama. Not under the vault's license.*
+
+## As a Krosmaster figure
+
+This character is also a figure of the game [[Krosmaster]].
+
+| Figure | Season | What its text tells |
+|---|---|---|
+| [Kriss Krass](https://krosarchive.es/EN/profile/s3-dark-3) | 3 | He is a brutal Gobbowl player: fast blocks, tackles that miss on purpose and strong punches |
+
+*Each name opens the figure on KrosArchive, a site of fans. The texts come from the mobile game Krosmaster Arena 1.9.4 (2016) for the seasons 1 to 3, © Ankama, told here in our own words.*
 
 ## Story
 
@@ -85,3 +107,4 @@ None found.
 - [Wakfu wiki: Kriss Krass](https://wakfu.fandom.com/wiki/Kriss_Krass)
 - [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes)
 - [Wakfu wiki: Timeline](https://wakfu.fandom.com/wiki/Timeline)
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

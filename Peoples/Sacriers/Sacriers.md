@@ -67,6 +67,16 @@ The game also counts [[Kriss Krass]] and [[Katar]] among the Sacriers. The hero 
 
 *Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files.*
 
+### In KROSMAGA
+
+In [[Krosmaga]] the player is a god and summons them with cards.
+
+| Martyred Hero | Offended Oracle |
+|---|---|
+| ![Martyred Hero in KROSMAGA](<Martyred Hero - KROSMAGA model.webp>) | ![Offended Oracle in KROSMAGA](<Offended Oracle - KROSMAGA model.webp>) |
+
+*Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files.*
+
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
@@ -108,3 +118,4 @@ None found.
 - [English WAKFU wiki: Sacriers](https://wakfu.fandom.com/wiki/Sacrier): used in the facts table
 - [French Krosmoz wiki: Sacriers](https://krosmoz.fandom.com/fr/wiki/Sacrieurs): used for names and context
 - Waven game text, the text about the goddess Sacrier in the Temple of Scriptures ([Waven](https://www.waven-game.com))
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

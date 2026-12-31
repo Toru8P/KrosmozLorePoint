@@ -36,7 +36,7 @@ in_dofus: named
 | Born | Before 290; reborn between 290 and 318, and in 400 (wiki) |
 | Died | Twice by the wiki, the second time in 400; he was reborn |
 | Powers | Divine luck, nine lives |
-| Appears in | [[Dofus - The Treasures of Kerubim]], [[Dofus Book 1 - Julith]], [[Dofus (manga)]] vol. 25, [[Wakfu (TV series)]] |
+| Appears in | [[Dofus - The Treasures of Kerubim]], [[Dofus Book 1 - Julith]], [[Dofus (manga)]] vol. 25, [[Wakfu (TV series)]], [[Krosmaga]] |
 
 ## In the games
 
@@ -45,6 +45,31 @@ in_dofus: named
 | ![Kerubim Crepin in Waven](<Kerubim Crepin - Waven model.webp>) | ![Kerubim Crepin speaks in Waven](<Kerubim Crepin - Waven dialogue.webp>) |
 
 *Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files. In Waven, the hero of the player can summon this character in a fight, as a companion. You do not play as them.*
+
+| The model in KROSMAGA, on the card “Kerub the Adventurer” | Another look, on the card “Kerub the Broker” | Another look, on the card “Kerub the Nunchakuer” |
+|---|---|---|
+| ![Kerubim Crepin in KROSMAGA](<Kerubim Crepin - KROSMAGA model.webp>) | ![Kerubim Crepin in KROSMAGA, another look](<Kerubim Crepin - KROSMAGA look 2.webp>) | ![Kerubim Crepin in KROSMAGA, another look](<Kerubim Crepin - KROSMAGA look 3.webp>) |
+
+*Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “Kerub the Adventurer” | Card “Kerub the Broker” | Card “Kerub the Nunchakuer” |
+|---|---|---|
+| ![Kerubim Crepin on the KROSMAGA card “Kerub the Adventurer”](<Kerubim Crepin - KROSMAGA card.webp>) | ![Kerubim Crepin on the KROSMAGA card “Kerub the Broker”](<Kerubim Crepin - KROSMAGA card 2.webp>) | ![Kerubim Crepin on the KROSMAGA card “Kerub the Nunchakuer”](<Kerubim Crepin - KROSMAGA card 3.webp>) |
+
+*Drawings on the cards: KROSMAGA, © Ankama. Not under the vault's license.*
+
+## As a Krosmaster figure
+
+This character is also a figure of the game [[Krosmaster]].
+
+| Figure | Season | What its text tells |
+|---|---|---|
+| [Grampy](https://krosarchive.es/EN/profile/s2-kerub-1) | 2 | He looks after his adopted son Joris and his antique shop in Astrub, and nobody tells stories like him |
+| [Kerub Crepin](https://krosarchive.es/EN/profile/s2-kerub-3) | 2 | As a young Ecaflip he is a painter, a dancer and a treasure hunter, and dreams of a quiet life with Lou |
+| [Grampy - Shopkeeper](https://krosarchive.es/EN/profile/s3-exf3-7) | 3 | The French text jokes that a kick in the behind is on sale today |
+| [Grampy - Protector](https://krosarchive.es/EN/profile/s4-ks4-4) | 4 | Behind the harmless old merchant hides a legendary warrior in the golden armour of a Thousand Claws |
+
+*Each name opens the figure on KrosArchive, a site of fans. The texts come from the mobile game Krosmaster Arena 1.9.4 (2016) for the seasons 1 to 3 and the printed cards for the seasons 4 to 7, © Ankama, told here in our own words.*
 
 ## Story
 
@@ -74,6 +99,7 @@ As an old [[Ecaflips|Ecaflip]] he ran a curio shop inside [[Luis]] with [[Joris 
 | 17 | Mishell says that Kerub Crepin is wary of the Brotherhood and does not get along with Ush or Ashante | [[Kerubim Crepin]], [[Ush Galesh\|Ush]], Ashante | Unknown | Unknown | reported | [DOFUS quest dialogue: Magypus Rescue](https://dofuswiki.fandom.com/wiki/Magypus_Rescue) (game text copied on the Dofus Wiki) |
 | 18 | Kerub says he served in the celestial militia in his youth, was one of the most popular heroes in Incarnam, and that one of his greatest armed attacks gave the militia its name | [[Kerubim Crepin]] | Unknown | In his youth | reported | [DOFUS quest dialogue: Domestic Matter](https://dofuswiki.fandom.com/wiki/Domestic_Matter) (game text copied on the Dofus Wiki) |
 | 19 | Charlie Endstown-Smisse says the hunt for a pact between demons and gods was a staged attraction, helped by the advice of Kerub Crepin, whom Charlie calls a renowned mythomaniac | [[Kerubim Crepin]], Charlie Endstown-Smisse, Charlie's Agents | To exploit the rivalry of Bonta and Brakmar | Unknown | reported | [DOFUS quest dialogue: Don't Be Taken In By Appearances](https://dofuswiki.fandom.com/wiki/Don%27t_Be_Taken_In_By_Appearances) (game text copied on the Dofus Wiki) |
+| 20 | Behind the harmless retired merchant hides a legendary warrior in the golden armour of a Thousand Claws (French: Mille Griffes) | [[Kerubim Crepin]] | Unknown | In his old age, as a merchant | official | [Krosmaster card: Grampy - Protector](https://krosarchive.es/EN/profile/s4-ks4-4) (Ankama, 2015, shown on the fan site KrosArchive) |
 
 ## Names and translations
 
@@ -106,3 +132,5 @@ None found.
 - [DOFUS quest dialogue: Magypus Rescue](https://dofuswiki.fandom.com/wiki/Magypus_Rescue) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: Domestic Matter](https://dofuswiki.fandom.com/wiki/Domestic_Matter) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: Don't Be Taken In By Appearances](https://dofuswiki.fandom.com/wiki/Don%27t_Be_Taken_In_By_Appearances) (game text copied on the Dofus Wiki)
+- [Krosmaster card: Grampy - Protector](https://krosarchive.es/EN/profile/s4-ks4-4) (Ankama, 2015, shown on the fan site KrosArchive)
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

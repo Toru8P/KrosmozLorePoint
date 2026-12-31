@@ -57,6 +57,20 @@ In [[Waven]] most of them live on or around [[Pig Island]]. Many also exist in o
 
 *Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files.*
 
+### In KROSMAGA
+
+In [[Krosmaga]] the player is a god and summons them with cards.
+
+| Chorizo the Chump | Grouchy Warrior | Parma Knight | Piggy Disciple |
+|---|---|---|---|
+| ![Chorizo the Chump in KROSMAGA](<Chorizo the Chump - KROSMAGA model.webp>) | ![Grouchy Warrior in KROSMAGA](<Grouchy Warrior - KROSMAGA model.webp>) | ![Parma Knight in KROSMAGA](<Parma Knight - KROSMAGA model.webp>) | ![Piggy Disciple in KROSMAGA](<Piggy Disciple - KROSMAGA model.webp>) |
+
+| Smoked Meat |
+|---|
+| ![Smoked Meat in KROSMAGA](<Smoked Meat - KROSMAGA model.webp>) |
+
+*Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files.*
+
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
@@ -99,3 +113,4 @@ None found.
 - [DOFUS quest: Painting the Town Bread](https://api.dofusdb.fr/quest-steps/2031) (via DofusDB)
 - [DOFUS quest: Wanted: Boothe Baybe](https://api.dofusdb.fr/quest-steps/2318) (via DofusDB)
 - [DOFUS quest: The Black and Pink Knight](https://api.dofusdb.fr/quest-steps/438) (via DofusDB)
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

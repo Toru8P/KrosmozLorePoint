@@ -37,7 +37,7 @@ monster: true
 | Born | Unknown |
 | Died | Unknown |
 | Powers | Steals shadows, commands ghouls |
-| Appears in | [[Wakfu (TV series)]] S1E6 and season 2 |
+| Appears in | [[Wakfu (TV series)]] S1E6 and season 2, [[Krosmaga]] |
 
 ## In the games
 
@@ -47,9 +47,31 @@ monster: true
 
 *Picture: WAKFU 1.80, © Ankama. Not under the vault's license. Put together from the game's files.*
 
+| The model in KROSMAGA, on the card “Wagnar” | Another look | Another look |
+|---|---|---|
+| ![Vampyro in KROSMAGA](<Vampyro - KROSMAGA model.webp>) | ![Vampyro in KROSMAGA, another look](<Vampyro - KROSMAGA look 2.webp>) | ![Vampyro in KROSMAGA, another look](<Vampyro - KROSMAGA look 3.webp>) |
+
+*Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “Wagnar” | Card “Vampyro” | Card “Vampyro” |
+|---|---|---|
+| ![Vampyro on the KROSMAGA card “Wagnar”](<Vampyro - KROSMAGA card.webp>) | ![Vampyro on the KROSMAGA card “Vampyro”](<Vampyro - KROSMAGA card 2.webp>) | ![Vampyro on the KROSMAGA card “Vampyro”](<Vampyro - KROSMAGA card 3.webp>) |
+
+*Drawings on the cards: KROSMAGA, © Ankama. Not under the vault's license.*
+
 | Game and version | Name in the game | Name of the map |
 |---|---|---|
 | WAKFU 1.80 | Vampyro | Wagnar's Castle |
+
+## As a Krosmaster figure
+
+This character is also a figure of the game [[Krosmaster]].
+
+| Figure | Season | What its text tells |
+|---|---|---|
+| [Vampyro](https://krosarchive.es/EN/profile/s3-dark-5) | 3 | No text |
+
+*Each name opens the figure on KrosArchive, a site of fans. “No text” means that we found none.*
 
 ## Story
 
@@ -93,3 +115,4 @@ None found.
 - [Wakfu wiki: Vampyro (TV Series)](https://wakfu.fandom.com/wiki/Vampyro_%28TV_Series%29)
 - [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes)
 - [Krosmoz FR wiki: Vampyro](https://krosmoz.fandom.com/fr/wiki/Vampyro)
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

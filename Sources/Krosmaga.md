@@ -45,6 +45,7 @@ The game is mostly a mix of people and monsters from the other works. Its cards 
 
 - [[KROSMAGA - Ecaflip invents a game for the gods]]: why the gods play a game instead of fighting each other.
 - [[Lines of the Gods and Rushu in KROSMAGA]]: how they tease each other.
+- [[The Deep Shovel - How the Necromes Were Freed]]: a story on the site of the game, about the coming of the [[Necromes]]. It is the game's own lore, and we do not count it as canon.
 - [[Cancane]], a Gobgob, and the [[Silos|Silo]] among the cards of the [[Brotherhood of the Forgotten]].
 
 In October 2019 [[Tot]] said it was not profitable enough; a last card update was planned.
@@ -52,7 +53,8 @@ In October 2019 [[Tot]] said it was not profitable enough; a last card update wa
 ## Not known
 
 - If its story belongs to the history of the world. No text gives a year.
-- Where the profile of [[Katar]] stands that the Krosmoz wiki cites. It is not in the files of the game.
+- What the character stories said. Players could unlock a story for 45 characters. The files of the game hold only the pictures, and the archived site does not have the texts.
+- Where the profile of [[Katar]] stands that the Krosmoz wiki cites. It may have been one of these stories.
 
 ## Parts
 
@@ -77,3 +79,5 @@ None found.
 - [French Wikipedia, Krosmaga](https://fr.wikipedia.org/wiki/Krosmaga)
 - [web page](https://dofus.jeuxonline.info/actualite/56937/projets-ankama-anthony-roux-prend-parole)
 - KROSMAGA, the texts and pictures in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))
+- [Ankama: La pelle des profondeurs, parts 1](https://web.archive.org/web/20170525134806/https://www.krosmaga.com/fr/actualites/news/694425-pelle-profondeurs) and [2](https://web.archive.org/web/20170617060106/https://www.krosmaga.com/fr/actualites/news/694841-pelle-profondeurs-libere-delivre) (krosmaga.com, 2017, archived)
+- [Ankama: Nécromes et Paladirs, 28 June 2017](https://web.archive.org/web/20170703111711/https://www.krosmaga.com/fr/actualites/news/714663-necromes-paladirs-ligne) (krosmaga.com, archived)

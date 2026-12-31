@@ -37,7 +37,7 @@ monster: true
 | Born | Unknown |
 | Died | Unknown |
 | Powers | Unknown |
-| Appears in | [[WAKFU (MMORPG)]], [[DOFUS (MMORPG)]] |
+| Appears in | [[WAKFU (MMORPG)]], [[DOFUS (MMORPG)]], [[Krosmaga]] |
 
 ## In the games
 
@@ -52,6 +52,18 @@ monster: true
 | ![Gobball War Chief in DOFUS](<Gobball War Chief - DOFUS picture.webp>) |
 
 *Picture: DOFUS 1.24, July 2008, © Ankama. Not under the vault’s license. Drawn from the game’s own file.*
+
+| The model in KROSMAGA |
+|---|
+| ![Gobball War Chief in KROSMAGA](<Gobball War Chief - KROSMAGA model.webp>) |
+
+*Picture: KROSMAGA, © Ankama. Not under the vault's license. The model comes from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “Gobball War Chief” |
+|---|
+| ![Gobball War Chief on the KROSMAGA card “Gobball War Chief”](<Gobball War Chief - KROSMAGA card.webp>) |
+
+*Drawing on the card: KROSMAGA, © Ankama. Not under the vault's license.*
 
 | Game and version | Name in the game | Name of the map |
 |---|---|---|
@@ -98,3 +110,4 @@ None found.
 - [Ingredients to Make a Bootlicker Potion](https://api.dofusdb.fr/quest-steps/240) (DOFUS quest, via DofusDB)
 - WAKFU 1.63 game text, description of the item “Amaknian Harness” ([WAKFU](https://www.wakfu.com/))
 - [WAKFU wiki (wiki.gg): Gobball War Chief](https://wakfu.wiki.gg/wiki/Gobball_War_Chief)
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

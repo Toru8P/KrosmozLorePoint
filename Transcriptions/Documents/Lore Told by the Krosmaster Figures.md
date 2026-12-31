@@ -15,7 +15,7 @@ url: "https://web.archive.org/web/20170423045149/http://www.krosmaster.com/fr/fi
 saved_on: 2026-12-31
 source_state:
 mark: []
-summary: "Small facts about people from the descriptions of the Krosmaster figures on Ankama's old website"
+summary: "Small facts about people from the descriptions and cards of the Krosmaster figures"
 ---
 # Lore Told by the Krosmaster Figures
 
@@ -23,7 +23,7 @@ summary: "Small facts about people from the descriptions of the Krosmaster figur
 
 ## What it is
 
-We read the saved French pages of 145 figures, and the English page where the French one had no text. About 120 have a text, and the others only have the values for the game. That is so for the figures of the film, such as [[Joris Jurgen|Joris]] as a master, [[Julith Jurgen|Julith]] and [[Khan Karkass]].
+We read the saved French pages of 145 figures, and the English page where the French one had no text. About 120 have a text. The others only have the values for the game, among them the figures of the film. Their texts stand on the printed cards, and in the mobile game [[Krosmaster Arena]] of 2016. We read all 146 figures of that game, and the cards of the seasons 4 to 7 on the fan site KrosArchive.
 
 Most texts play with words. These 24 say something about the person. The figures come from many eras, and the texts seldom say when something happened. A joke is no proof against a text of the games.
 
@@ -56,6 +56,38 @@ Most texts play with words. These 24 say something about the person. The figures
 | [Bill Tell](https://web.archive.org/web/20160806021931/http://www.krosmaster.com/fr/figurines/8-bill-tell) | Guy Yomtella | [[Bill Tell]] started the first festival of archers | fact |
 | [Globule la Crapule](https://web.archive.org/web/20181113081918/http://www.krosmaster.com/fr/figurines/27-clot-crapulous) | Globule la Crapule | This [[Sacriers\|Sacrier]] and her twin brother are a gang of criminals | fact |
 
+## Cards of the seasons 4 to 7
+
+The later cards were printed from 2015 to 2019, and most have a short text. We read all 109 of them on KrosArchive, a site of fans that shows Ankama's cards. These say something about a person or a group.
+
+| Card | What it tells | Told as |
+|---|---|---|
+| [Julith](https://krosarchive.es/EN/profile/s4-ks4-1) | [[Julith Jurgen\|Julith]], the Butcher of [[Brakmar]], holds the [[Ebony Dofus]]. She loved [[Jahash Jurgen\|Jahash]], or perhaps she only played it | rumour |
+| [Lilotte](https://krosarchive.es/EN/profile/s4-ks4-2) | [[Lilotte]] is a stray [[Ouginaks\|Ouginak]] whom all of [[Bonta]] adores, except the militia | fact |
+| [Marline](https://krosarchive.es/EN/profile/s4-ks4-3) | Marline, an [[Osamodas]] of Bonta, longs to play [[Gobbowl]], but is thin, weak and cannot aim | joke |
+| [Grampy - Protector](https://krosarchive.es/EN/profile/s4-ks4-4) | [[Kerubim Crepin]], the harmless old merchant, is a legendary warrior in the golden armour of a Thousand Claws | fact |
+| [Joris - Swashbuckler](https://krosarchive.es/EN/profile/s4-ks4-5) | The card puts [[Joris Jurgen\|Joris]] with [[Bonta]] and shows him with a sword. It warns never to upset a strange little boy, let him take a sword and then fight him with your back to a column. It names no place, no time and no opponent | joke |
+| [Jahash](https://krosarchive.es/EN/profile/s4-ks4-6) | [[Jahash Jurgen\|Jahash]], the greatest Huppermage of all time, was defeated by love | fact |
+| [Khan Karkass](https://krosarchive.es/EN/profile/s4-ks4-7) | [[Khan Karkass]] is adored for his looks, and also plays Gobbowl well | fact |
+| [Bakara](https://krosarchive.es/EN/profile/s4-ks4-8) | [[Bakara Jurgen\|Bakara]] suffers from being the sister of a great hero | fact |
+| [Justice Knight Jr](https://krosarchive.es/EN/profile/s4-duel3-2) | The youngest son of the family of the [[Justice Knight]] hunts [[Shushus]] in a locomotive | fact |
+| [Percimol - Controlled](https://krosarchive.es/EN/profile/s4-oav-1) | A water flea of [[Ush Galesh\|Ush]] under the hat of [[Percimol]] controls him | fact |
+| [Maskemane - Psychopath](https://krosarchive.es/EN/profile/s4-oav-5) | [[Maskemane]] hears three voices, and a flea makes him obey a fourth | fact |
+| [Atcham](https://krosarchive.es/EN/profile/s4-oav-6) | [[Atcham Crepin]] was born without fur | fact |
+| [Skidmonk](https://krosarchive.es/EN/profile/s4-cpk-14) | The monk races down the slopes in a wheelchair with the express mail of the Messaround Monastery. Three more cards tell of this monastery: Grim Preacher looks after the children, Friar Tubs guards the door of the nightclub, and Felonious Monk leads a dance club with no other member | joke |
+| [Groarg Gamel](https://krosarchive.es/EN/profile/s5-wild-8) | The Ouginak Groarg Gamel and the Ecaflip Naz Rael fight each other every day, and join forces out of hatred for Blue Jellies | joke |
+| [Grougalorasalar](https://krosarchive.es/EN/profile/s5-wild-15) | [[Grougalorasalar]] destroyed the city of Bonta and became the prisoner of the son of the greatest Huppermage | fact |
+| [Dragon Pig](https://krosarchive.es/EN/profile/s5-wild-16) | A dark story of secrets and forbidden loves lies behind the birth of the [[Dragon Pig]] | rumour |
+| [Arno Kelse](https://krosarchive.es/EN/profile/s5-bouf-10) | Ten cards show players of [[Gobbowl]]. Arno Kelse and Jason Nik are friends and rivals | fact |
+| [Anesthesia](https://krosarchive.es/EN/profile/s6-botf-4) | [[Toxine]] passed herself off as a nurse and swapped the medicines. The cards Hemorrhage and Necrosis are Toxine too | fact |
+| [Arpagone - Old](https://krosarchive.es/EN/profile/s6-exf6-1) | [[Arpagone]] turns every admirer away, because her heart belongs to someone | fact |
+| [Ruel - Drhellzerker](https://krosarchive.es/EN/profile/s6-botf-14) | [[Ruel Stroud\|Ruel]] fuses with [[Kamasu-Tar Junior\|Junior]] by a technique of his grandmother | fact |
+| [Flopin](https://krosarchive.es/EN/profile/s6-botf-15) | [[Flopin]] takes after his mother, to the sorrow of his father | joke |
+| [Anathar](https://krosarchive.es/EN/profile/s7-ks7-2) | [[Anathar]] is the right hand of [[Rushu]] and steals powers by touch | fact |
+| [Dardondakal](https://krosarchive.es/EN/profile/s7-ks7-6) | [[Dardondakal]] lets every intruder try to take the [[Ivory Dofus]]. Nobody has managed it | fact |
+
+The mobile game adds one more in French: Master [[Joris Jurgen|Joris]] is so fast that he hurts the pride of athletes.
+
 ## Drawings of figures without a page here
 
 | Shak Shaka | Argon Gass | Dani O'Shun | Globule la Crapule |
@@ -72,3 +104,6 @@ Most texts play with words. These 24 say something about the person. The figures
 ## Sources
 
 - krosmaster.com (Ankama), saved by the Internet Archive between 2015 and 2018. Each line of the table links its page
+- [Krosmaster Arena tournament rules 2.7](https://staticns.ankama.com/comm/news/ankama/www/01_2018/cr2-7-en-1.pdf) (Ankama, 27 November 2017, English): shows the card of Joris as an example
+- [KrosArchive](https://krosarchive.es/EN/seasons), site of fans: pictures of the cards of the seasons 4 to 7 (© Ankama, 2015 to 2019). Each line of the table links its card
+- Krosmaster Arena 1.9.4, the mobile game of 2016: French and English texts of the figures

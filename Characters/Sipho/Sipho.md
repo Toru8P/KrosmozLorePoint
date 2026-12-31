@@ -36,7 +36,21 @@ in_dofus: not checked
 | Born | Unknown |
 | Died | Unknown |
 | Powers | Takes the look (not the power) of others |
-| Appears in | [[Wakfu (TV series)]] specials and season 3 |
+| Appears in | [[Wakfu (TV series)]] specials and season 3, [[Krosmaga]] |
+
+## In the games
+
+| The model in KROSMAGA | Another look, on the card “Transformed Sipho” |
+|---|---|
+| ![Sipho in KROSMAGA](<Sipho - KROSMAGA model.webp>) | ![Sipho in KROSMAGA, another look](<Sipho - KROSMAGA look 2.webp>) |
+
+*Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “Sipho” | Card “Transformed Sipho” |
+|---|---|
+| ![Sipho on the KROSMAGA card “Sipho”](<Sipho - KROSMAGA card.webp>) | ![Sipho on the KROSMAGA card “Transformed Sipho”](<Sipho - KROSMAGA card 2.webp>) |
+
+*Drawings on the cards: KROSMAGA, © Ankama. Not under the vault's license.*
 
 ## Story
 
@@ -75,3 +89,4 @@ None found.
 ## Sources
 
 - [Krosmoz FR wiki: Sipho](https://krosmoz.fandom.com/fr/wiki/Sipho)
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

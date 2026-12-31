@@ -36,7 +36,7 @@ in_dofus: named
 | Born | Descendre 32, 390 (official timeline, as cited by wiki) |
 | Died | Unknown |
 | Powers | Speed and strength; soul of the black dragon [[Grougalorasalar]] inside him |
-| Appears in | [[Dofus - The Treasures of Kerubim]], [[Dofus Book 1 - Julith]], [[Wakfu (TV series)]] seasons 1, 2 and 4, [[Remington Smisse\|Remington]], [[Waven]] |
+| Appears in | [[Dofus - The Treasures of Kerubim]], [[Dofus Book 1 - Julith]], [[Wakfu (TV series)]] seasons 1, 2 and 4, [[Remington Smisse\|Remington]], [[Waven]], [[Krosmaga]] |
 
 ## In the games
 
@@ -45,6 +45,30 @@ in_dofus: named
 | ![Joris Jurgen in Waven](<Joris Jurgen - Waven model.webp>) | ![Joris Jurgen speaks in Waven](<Joris Jurgen - Waven dialogue.webp>) |
 
 *Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files. In Waven, the hero of the player can summon this character in a fight, as a companion. You do not play as them.*
+
+| The model in KROSMAGA | Another look | Another look, on the card “Master Joris” |
+|---|---|---|
+| ![Joris Jurgen in KROSMAGA](<Joris Jurgen - KROSMAGA model.webp>) | ![Joris Jurgen in KROSMAGA, another look](<Joris Jurgen - KROSMAGA look 2.webp>) | ![Joris Jurgen in KROSMAGA, another look](<Joris Jurgen - KROSMAGA look 3.webp>) |
+
+*Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “Joris” | Card “Joris” | Card “Master Joris” |
+|---|---|---|
+| ![Joris Jurgen on the KROSMAGA card “Joris”](<Joris Jurgen - KROSMAGA card.webp>) | ![Joris Jurgen on the KROSMAGA card “Joris”](<Joris Jurgen - KROSMAGA card 2.webp>) | ![Joris Jurgen on the KROSMAGA card “Master Joris”](<Joris Jurgen - KROSMAGA card 3.webp>) |
+
+*Drawings on the cards: KROSMAGA, © Ankama. Not under the vault's license.*
+
+## As a Krosmaster figure
+
+This character is also a figure of the game [[Krosmaster]].
+
+| Figure | Season | What its text tells |
+|---|---|---|
+| [Joris](https://krosarchive.es/EN/profile/s2-kerub-2) | 2 | He is seven, wants to know everything and listens to the tales of his Grampy. He is sure that he will be a great adventurer one day |
+| [Joris - Master](https://krosarchive.es/EN/profile/s3-exf3-5) | 3 | He is so fast that he hurts the pride of athletes and makes Tofus jealous |
+| [Joris - Swashbuckler](https://krosarchive.es/EN/profile/s4-ks4-5) | 4 | A joke: never let the strange little boy get hold of a sword |
+
+*Each name opens the figure on KrosArchive, a site of fans. The texts come from the mobile game Krosmaster Arena 1.9.4 (2016) for the seasons 1 to 3 and the printed cards for the seasons 4 to 7, © Ankama, told here in our own words.*
 
 ## Story
 
@@ -73,6 +97,7 @@ Born to [[Julith Jurgen]] and [[Jahash Jurgen]], he took the soul of the black d
 | 17 | He rules [[Bonta]] as its regent and has protected it since the Great Wave | [[Joris Jurgen]] | The survivors called for their former hero | Since the [[Great Wave]], about 1000 | official | Waven game text, text about Bonta, talk of Joris ([Waven](https://www.waven-game.com)) |
 | 18 | He hides an island where hundreds of Bontarians have slept for ten years | [[Joris Jurgen]], [[Count Harebourg]] | There was too little food and room for all | Waven era, about 1010 | official | Waven game text, the scene [[Waven - Joris shows the sleeping Bontarians]] ([Waven](https://www.waven-game.com)) |
 | 19 | [[Joris Jurgen]] tells the hero that the master of the Obscurati is after them, and offers free help: black fire on the Astral Veil will stop the creatures of the dark from tracking the hero | [[Joris Jurgen]] | Unknown | Unknown | reported | [DOFUS quest dialogue: South It Seems](https://dofuswiki.fandom.com/wiki/South_It_Seems) (game text copied on the Dofus Wiki) |
+| 20 | As Master Joris he is so fast that it hurts the pride of many athletes, and he does it without any effort | [[Joris Jurgen]] | Unknown | Unknown | official | Krosmaster Arena 1.9.4, the mobile game of 2016, French text of the figure Joris - Maître |
 
 ## Dialogues
 
@@ -111,3 +136,5 @@ None found.
 - [DOFUS quest dialogue: The White Dragon](https://dofuswiki.fandom.com/wiki/The_White_Dragon) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: A Painful Separation](https://dofuswiki.fandom.com/wiki/A_Painful_Separation) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: South It Seems](https://dofuswiki.fandom.com/wiki/South_It_Seems) (game text copied on the Dofus Wiki)
+- Krosmaster Arena 1.9.4, the mobile game of 2016, French text of the figure Joris - Maître
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

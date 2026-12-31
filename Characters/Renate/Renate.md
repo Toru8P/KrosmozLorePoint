@@ -36,7 +36,7 @@ in_dofus: not checked
 | Born | Unknown |
 | Died | Unknown |
 | Powers | Unknown |
-| Appears in | [[Wakfu (TV series)]] |
+| Appears in | [[Wakfu (TV series)]], [[Krosmaga]] |
 
 ## In the games
 
@@ -45,6 +45,12 @@ in_dofus: not checked
 | ![Renate in WAKFU](<Renate - WAKFU model.webp>) | ![Renate's portrait in WAKFU](<Renate - WAKFU dialogue.webp>) |
 
 *Pictures: WAKFU 1.80, © Ankama. Not under the vault's license. The model was put together from the game's files, and the portrait is the one kept there for dialogues.*
+
+| Card “Renata” |
+|---|
+| ![Renate on the KROSMAGA card “Renata”](<Renate - KROSMAGA card.webp>) |
+
+*Drawing on the card: KROSMAGA, © Ankama. Not under the vault's license.*
 
 | Game and version | Where you meet them | Name of the map | What they do there | What they tell you |
 |---|---|---|---|---|
@@ -87,3 +93,4 @@ None found.
 ## Sources
 
 - [Krosmoz FR wiki: Renate](https://krosmoz.fandom.com/fr/wiki/Renate)
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

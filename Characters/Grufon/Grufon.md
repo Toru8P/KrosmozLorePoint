@@ -36,7 +36,7 @@ in_dofus: not checked
 | Born | Unknown |
 | Died | Unknown |
 | Powers | Unknown |
-| Appears in | [[Wakfu (TV series)]] S1E3 onwards |
+| Appears in | [[Wakfu (TV series)]] S1E3 onwards, [[Krosmaga]] |
 
 ## In the games
 
@@ -45,6 +45,18 @@ in_dofus: not checked
 | ![Grufon in Waven](<Grufon - Waven model.webp>) | ![Grufon's portrait in Waven](<Grufon - Waven dialogue.webp>) |
 
 *Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files. In Waven, the hero of the player can summon this character in a fight, as a companion. You do not play as them.*
+
+| The model in KROSMAGA |
+|---|
+| ![Grufon in KROSMAGA](<Grufon - KROSMAGA model.webp>) |
+
+*Picture: KROSMAGA, © Ankama. Not under the vault's license. The model comes from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “Grufon” |
+|---|
+| ![Grufon on the KROSMAGA card “Grufon”](<Grufon - KROSMAGA card.webp>) |
+
+*Drawing on the card: KROSMAGA, © Ankama. Not under the vault's license.*
 
 ## Story
 
@@ -83,3 +95,4 @@ None found.
 
 - [Wikipedia: Wakfu (TV series)](https://en.wikipedia.org/wiki/Wakfu_(TV_series))
 - [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes)
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

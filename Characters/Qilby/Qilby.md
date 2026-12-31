@@ -36,7 +36,7 @@ in_dofus: not checked
 | Born | Primitive Age |
 | Died | Returned to his Dofus, 991 (season 4) |
 | Powers | Total memory, portals, Eliacube |
-| Appears in | [[Wakfu (TV series)]] seasons 2 to 4 |
+| Appears in | [[Wakfu (TV series)]] seasons 2 to 4, [[Krosmaga]] |
 
 ## In the games
 
@@ -45,6 +45,29 @@ in_dofus: not checked
 | ![Qilby in Waven](<Qilby - Waven model.webp>) | ![Qilby's portrait in Waven](<Qilby - Waven dialogue.webp>) | ![Qilby in Waven, another look](<Qilby - Waven look 2.webp>) |
 
 *Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files. In Waven, the hero of the player can summon this character in a fight, as a companion. You do not play as them.*
+
+| The model in KROSMAGA | Another look | Another look |
+|---|---|---|
+| ![Qilby in KROSMAGA](<Qilby - KROSMAGA model.webp>) | ![Qilby in KROSMAGA, another look](<Qilby - KROSMAGA look 2.webp>) | ![Qilby in KROSMAGA, another look](<Qilby - KROSMAGA look 3.webp>) |
+
+*Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “Qilby” | Card “Qilby” | Card “Qilby” |
+|---|---|---|
+| ![Qilby on the KROSMAGA card “Qilby”](<Qilby - KROSMAGA card.webp>) | ![Qilby on the KROSMAGA card “Qilby”](<Qilby - KROSMAGA card 2.webp>) | ![Qilby on the KROSMAGA card “Qilby”](<Qilby - KROSMAGA card 3.webp>) |
+
+*Drawings on the cards: KROSMAGA, © Ankama. Not under the vault's license.*
+
+## As a Krosmaster figure
+
+This character is also a figure of the game [[Krosmaster]].
+
+| Figure | Season | What its text tells |
+|---|---|---|
+| [Qilby](https://krosarchive.es/EN/profile/s2-dks2-27) | 2 | No text |
+| [Qilby - Traitor](https://krosarchive.es/EN/profile/s2-exf2-1) | 2 | No text |
+
+*Each name opens the figure on KrosArchive, a site of fans. “No text” means that we found none.*
 
 ## Story
 
@@ -145,3 +168,4 @@ None found.
 - [WAKFU book 428, last document of Qilby, page 1234-1235](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]])
 - [WAKFU book 428, last document of Qilby, page 1235](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]])
 - WAKFU 1.94 game text: talks, scenes, quests and books of this story, in English and French ([WAKFU](https://www.wakfu.com/))
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

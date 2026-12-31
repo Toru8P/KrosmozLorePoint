@@ -36,7 +36,7 @@ in_dofus: not checked
 | Born | About 750 |
 | Died | 981, at the graves of his family: [[Death of Nox]] |
 | Powers | Time magic drawn from the [[Eliacube]] |
-| Appears in | [[Wakfu (TV series)]], [[Noximilien the Watchmaker (special)]] |
+| Appears in | [[Wakfu (TV series)]], [[Noximilien the Watchmaker (special)]], [[Krosmaga]] |
 
 ## In the games
 
@@ -45,6 +45,28 @@ in_dofus: not checked
 | ![Nox in Waven](<Nox - Waven model.webp>) | ![Nox's portrait in Waven](<Nox - Waven dialogue.webp>) |
 
 *Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files. In Waven, the hero of the player can summon this character in a fight, as a companion. You do not play as them.*
+
+| The model in KROSMAGA, on the card “Noximilian the Clockmaker” | Another look | Another look |
+|---|---|---|
+| ![Nox in KROSMAGA](<Nox - KROSMAGA model.webp>) | ![Nox in KROSMAGA, another look](<Nox - KROSMAGA look 2.webp>) | ![Nox in KROSMAGA, another look](<Nox - KROSMAGA look 3.webp>) |
+
+*Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “Noximilian the Clockmaker” | Card “Nox” | Card “Nox” |
+|---|---|---|
+| ![Nox on the KROSMAGA card “Noximilian the Clockmaker”](<Nox - KROSMAGA card.webp>) | ![Nox on the KROSMAGA card “Nox”](<Nox - KROSMAGA card 2.webp>) | ![Nox on the KROSMAGA card “Nox”](<Nox - KROSMAGA card 3.webp>) |
+
+*Drawings on the cards: KROSMAGA, © Ankama. Not under the vault's license.*
+
+## As a Krosmaster figure
+
+This character is also a figure of the game [[Krosmaster]].
+
+| Figure | Season | What its text tells |
+|---|---|---|
+| [Nox](https://krosarchive.es/EN/profile/s1-exf-4) | 1 | Only one thing matters to him: to control the flow of time and go back to the past |
+
+*Each name opens the figure on KrosArchive, a site of fans. The texts come from the mobile game Krosmaster Arena 1.9.4 (2016) for the seasons 1 to 3, © Ankama, told here in our own words.*
 
 ## Story
 
@@ -153,3 +175,4 @@ None found.
 - [TV Tropes: Mount Zinit recap](https://tvtropes.org/pmwiki/pmwiki.php/Recap/WakfuS1E26MountZinit), [Wikipedia: Wakfu (TV series)](https://en.wikipedia.org/wiki/Wakfu_(TV_series)): his death
 - [WAKFU book 431, journal of the Bworkana clan, page 1249](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]])
 - WAKFU 1.94 game text: talks, scenes, quests and books of this story, in English and French ([WAKFU](https://www.wakfu.com/))
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

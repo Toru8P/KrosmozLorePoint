@@ -60,6 +60,20 @@ A legend says Rushu slipped slimy larvae into the cracks of the Divine Clock to 
 | Dominant Larva | Larventura |
 | Explosive Larvawork | Larventura |
 
+### In KROSMAGA
+
+In [[Krosmaga]] the player is a god and summons them with cards.
+
+| Blue Larva | Green Larva | Orange Larva | Purple Larva |
+|---|---|---|---|
+| ![Blue Larva in KROSMAGA](<Blue Larva - KROSMAGA model.webp>) | ![Green Larva in KROSMAGA](<Green Larva - KROSMAGA model.webp>) | ![Orange Larva in KROSMAGA](<Orange Larva - KROSMAGA model.webp>) | ![Purple Larva in KROSMAGA](<Purple Larva - KROSMAGA model.webp>) |
+
+| Shin Larva | White Larva |
+|---|---|
+| ![Shin Larva in KROSMAGA](<Shin Larva - KROSMAGA model.webp>) | ![White Larva in KROSMAGA](<White Larva - KROSMAGA model.webp>) |
+
+*Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files.*
+
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
@@ -92,3 +106,4 @@ None found.
 
 - [Xelor's Divine Clock](https://api.dofusdb.fr/documents/105) (DOFUS book, via DofusDB): used in the facts table
 - [Hearts for Cuspular](https://api.dofusdb.fr/documents/296) (DOFUS book, via DofusDB): used in the facts table
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

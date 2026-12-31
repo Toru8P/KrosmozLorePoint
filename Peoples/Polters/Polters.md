@@ -46,6 +46,16 @@ A French wiki says they are born from the torments and doubts of Twelvians in th
 | Evil Polter | Bonta |
 | Pernicious Polter | Bonta |
 
+### In KROSMAGA
+
+In [[Krosmaga]] the player is a god and summons them with cards.
+
+| Polter | Tofu Polter |
+|---|---|
+| ![Polter in KROSMAGA](<Polter - KROSMAGA model.webp>) | ![Tofu Polter in KROSMAGA](<Tofu Polter - KROSMAGA model.webp>) |
+
+*Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files.*
+
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
@@ -78,3 +88,4 @@ None found.
 
 - [French Krosmoz wiki: Polters](https://krosmoz.fandom.com/fr/wiki/Polters): used in the facts table
 - WAKFU 1.63 game text, name of the spell effect “Polterization”: used in the facts table
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

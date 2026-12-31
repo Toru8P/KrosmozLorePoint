@@ -36,7 +36,7 @@ in_dofus: not checked
 | Born | About 770 |
 | Died | Unknown |
 | Powers | Fights with a shovel |
-| Appears in | [[Wakfu (TV series)]] |
+| Appears in | [[Wakfu (TV series)]], [[Krosmaga]] |
 
 ## In the games
 
@@ -51,6 +51,18 @@ in_dofus: not checked
 | ![Alibert in Waven](<Alibert - Waven model.webp>) | ![Alibert speaks in Waven](<Alibert - Waven dialogue.webp>) |
 
 *Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files. In Waven, the hero of the player can summon this character in a fight, as a companion. You do not play as them.*
+
+| The model in KROSMAGA | Another look | Another look |
+|---|---|---|
+| ![Alibert in KROSMAGA](<Alibert - KROSMAGA model.webp>) | ![Alibert in KROSMAGA, another look](<Alibert - KROSMAGA look 2.webp>) | ![Alibert in KROSMAGA, another look](<Alibert - KROSMAGA look 3.webp>) |
+
+*Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “Alibert” | Card “Alibert” | Card “Alibert” |
+|---|---|---|
+| ![Alibert on the KROSMAGA card “Alibert”](<Alibert - KROSMAGA card.webp>) | ![Alibert on the KROSMAGA card “Alibert”](<Alibert - KROSMAGA card 2.webp>) | ![Alibert on the KROSMAGA card “Alibert”](<Alibert - KROSMAGA card 3.webp>) |
+
+*Drawings on the cards: KROSMAGA, © Ankama. Not under the vault's license.*
 
 | Game and version | Where you meet them | Name of the map | What they do there | What they tell you |
 |---|---|---|---|---|
@@ -120,3 +132,4 @@ None found.
 - [Krosmoz FR wiki: Alibert](https://krosmoz.fandom.com/fr/wiki/Alibert): biography
 - [Wakfu wiki: Alibert](https://wakfu.fandom.com/wiki/Alibert): biography
 - [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes): episodes
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

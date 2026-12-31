@@ -60,6 +60,9 @@ The [[Demons of the Hours]] and Minutes leave their work as watchers of time to 
 | [[Matthieu Berthier]] | Game design | [Krosmaster Arena 2.0 rulebook](https://cdn.1j1ju.com/medias/51/dd/6b-krosmaster-arena-2-0-rulebook.pdf) |
 | [[Tot]] | Original idea | [Krosmaster Arena 2.0 rulebook](https://cdn.1j1ju.com/medias/51/dd/6b-krosmaster-arena-2-0-rulebook.pdf) |
 | [[Édouard Guiton]] | Character design | [Krosmaster Arena 2.0 rulebook](https://cdn.1j1ju.com/medias/51/dd/6b-krosmaster-arena-2-0-rulebook.pdf) |
+| Matthieu Durand-Gobert, [[Matthieu Berthier]], Pierre-François Fiasse | Tournament rules, version of November 2017 | [Krosmaster Arena tournament rules 2.7](https://staticns.ankama.com/comm/news/ankama/www/01_2018/cr2-7-en-1.pdf) |
+| Dominique Gaboriaud | Proofreading of the tournament rules | [Krosmaster Arena tournament rules 2.7](https://staticns.ankama.com/comm/news/ankama/www/01_2018/cr2-7-en-1.pdf) |
+| Nicola Saviori | Picture on the card "Joris - Swashbuckler" | [Krosmaster Arena tournament rules 2.7](https://staticns.ankama.com/comm/news/ankama/www/01_2018/cr2-7-en-1.pdf) |
 
 ## Canon conflicts
 
@@ -73,3 +76,4 @@ The exact day of release. The book bears the year 2015, and its files are from F
 
 - [Krosmaster Arena 2.0 rulebook](https://cdn.1j1ju.com/medias/51/dd/6b-krosmaster-arena-2-0-rulebook.pdf): story and credits
 - [1jour-1jeu: Krosmaster Saison 04 Arena 2.0](https://en.1jour-1jeu.com/table-game/2016-krosmaster-saison-04-arena-2-0) (read as a search excerpt): year
+- [Krosmaster Arena tournament rules 2.7](https://staticns.ankama.com/comm/news/ankama/www/01_2018/cr2-7-en-1.pdf) (Ankama, 27 November 2017): credits, and the card of Joris

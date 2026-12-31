@@ -78,6 +78,20 @@ These come from the files of [[Waven]]. The texts that we read do not say where 
 
 *Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files.*
 
+### In KROSMAGA
+
+In [[Krosmaga]] the player is a god and summons them with cards.
+
+| Bernardo dia Reya | Black Zordfish | Don Puffnando | Sergeant Izungry |
+|---|---|---|---|
+| ![Bernardo dia Reya in KROSMAGA](<Bernardo dia Reya - KROSMAGA model.webp>) | ![Black Zordfish in KROSMAGA](<Black Zordfish - KROSMAGA model.webp>) | ![Don Puffnando in KROSMAGA](<Don Puffnando - KROSMAGA model.webp>) | ![Sergeant Izungry in KROSMAGA](<Sergeant Izungry - KROSMAGA model.webp>) |
+
+| Zordfish |
+|---|
+| ![Zordfish in KROSMAGA](<Zordfish - KROSMAGA model.webp>) |
+
+*Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files.*
+
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
@@ -109,3 +123,4 @@ None found.
 
 - [Snappers](https://api.dofusdb.fr/documents/333) (DOFUS book, via DofusDB): used in the facts table
 - WAKFU 1.94 item 25681: used in the facts table
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

@@ -36,7 +36,7 @@ in_dofus: named
 | Born | Before 646, reborn in 979 |
 | Died | Unknown |
 | Powers | Chacha form, twin swords, card curses |
-| Appears in | [[Remington (comic)]], [[WAKFU (MMORPG)]], [[Wakfu The Quest for the Six Eliatrope Dofus]], [[Wakfu (TV series)]] |
+| Appears in | [[Remington (comic)]], [[WAKFU (MMORPG)]], [[Wakfu The Quest for the Six Eliatrope Dofus]], [[Wakfu (TV series)]], [[Krosmaga]] |
 
 ## In the games
 
@@ -52,6 +52,18 @@ in_dofus: named
 
 *Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files. In Waven, the hero of the player can summon this character in a fight, as a companion. You do not play as them.*
 
+| The model in KROSMAGA | Another look |
+|---|---|
+| ![Ush Galesh in KROSMAGA](<Ush Galesh - KROSMAGA model.webp>) | ![Ush Galesh in KROSMAGA, another look](<Ush Galesh - KROSMAGA look 2.webp>) |
+
+*Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “Ush” | Card “Ush” | Card “Ush” |
+|---|---|---|
+| ![Ush Galesh on the KROSMAGA card “Ush”](<Ush Galesh - KROSMAGA card.webp>) | ![Ush Galesh on the KROSMAGA card “Ush”](<Ush Galesh - KROSMAGA card 2.webp>) | ![Ush Galesh on the KROSMAGA card “Ush”](<Ush Galesh - KROSMAGA card 3.webp>) |
+
+*Drawings on the cards: KROSMAGA, © Ankama. Not under the vault's license.*
+
 | Game and version | Where you meet them | Name of the map | What they do there | What they tell you |
 |---|---|---|---|---|
 | WAKFU 1.80 | The peaks of [[Kelba]] | Kelba Peaks | Steals an artifact and controls the [[Raskaws]] | The hero may keep the artifact, because he has found something far more precious |
@@ -62,6 +74,16 @@ in_dofus: named
 |---|---|---|---|
 | [[Lair of Evil (quest)\|Lair of Evil]] | He may leave the island with the artifact at any moment | Follow him into the mountains | 325,000 experience |
 | [[Face to Face (quest)\|Face to Face]] | It is now or never for the artifact | Confront him in his hideout, with the Black Crow at your side | 1 Paws of Ecaflip, 3,000 kamas, 700,000 experience |
+
+## As a Krosmaster figure
+
+This character is also a figure of the game [[Krosmaster]].
+
+| Figure | Season | What its text tells |
+|---|---|---|
+| [Ush](https://krosarchive.es/EN/profile/s4-oav-2) | 4 | He wants less talk, and to strike at the heart of the problem |
+
+*Each name opens the figure on KrosArchive, a site of fans. The texts come from the printed cards for the seasons 4 to 7, © Ankama, told here in our own words.*
 
 ## Story
 
@@ -121,3 +143,4 @@ None found.
 - [Krosmoz wiki (FR): Livre II : Ush](https://krosmoz.fandom.com/fr/wiki/Livre_II_:_Ush): used for the facts above
 - [Krosmoz wiki (FR): Ush Galesh](https://krosmoz.fandom.com/fr/wiki/Ush_Galesh): used for the facts above
 - [DOFUS quest dialogue: The Trap Closes](https://dofuswiki.fandom.com/wiki/The_Trap_Closes) (game text copied on the Dofus Wiki)
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

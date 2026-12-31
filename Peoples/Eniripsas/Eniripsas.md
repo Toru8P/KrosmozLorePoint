@@ -67,6 +67,16 @@ The game also counts [[Echo]] and [[Dr. Frances Tinea]] among the Eniripsas.
 
 *Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files.*
 
+### In KROSMAGA
+
+In [[Krosmaga]] the player is a god and summons them with cards.
+
+| Angela | Cheerful Peacemaker | Dargon | Soothing Hero |
+|---|---|---|---|
+| ![Angela in KROSMAGA](<Angela - KROSMAGA model.webp>) | ![Cheerful Peacemaker in KROSMAGA](<Cheerful Peacemaker - KROSMAGA model.webp>) | ![Dargon in KROSMAGA](<Dargon - KROSMAGA model.webp>) | ![Soothing Hero in KROSMAGA](<Soothing Hero - KROSMAGA model.webp>) |
+
+*Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files.*
+
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
@@ -111,3 +121,4 @@ None found.
 - [English WAKFU wiki: Eniripsas](https://wakfu.fandom.com/wiki/Eniripsa): used in the facts table
 - Waven game text, the text about the goddess Eniripsa in the Temple of Scriptures ([Waven](https://www.waven-game.com))
 - Dofus Pets 1.10.2 game text, in French and English ([Dofus Pets](https://www.apk4fun.com/apk/151580/))
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

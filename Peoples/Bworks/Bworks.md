@@ -104,6 +104,16 @@ In [[Waven]] most of them live on or around [[Bwork Island]]. Many also exist in
 
 *Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files.*
 
+### In KROSMAGA
+
+In [[Krosmaga]] the player is a god and summons them with cards.
+
+| Rider Bwork |
+|---|
+| ![Rider Bwork in KROSMAGA](<Rider Bwork - KROSMAGA model.webp>) |
+
+*Picture: KROSMAGA, © Ankama. Not under the vault's license. The model comes from the game's files.*
+
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
@@ -168,3 +178,4 @@ None found.
 - [The Seven Clans](https://api.dofusdb.fr/documents/563) (DOFUS book, via DofusDB): used in the facts table
 - [WAKFU book 431, journal of the Bworkana clan, page 1247](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]])
 - WAKFU 1.94 game text: talks, scenes and quests, in English and French ([WAKFU](https://www.wakfu.com/))
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

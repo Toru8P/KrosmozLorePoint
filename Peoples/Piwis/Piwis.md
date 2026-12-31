@@ -68,6 +68,20 @@ Roast Crown of Piwi was a dish of King Clustus Sheran Sharm. A story has the gua
 | Dominant Piwi | Hoola Hoopiwi |
 | Gunner Pewpew | Hoola Hoopiwi |
 
+### In KROSMAGA
+
+In [[Krosmaga]] the player is a god and summons them with cards.
+
+| Blue Piwi | Golden Egg Piwi | Green Piwi | Lilpiwi |
+|---|---|---|---|
+| ![Blue Piwi in KROSMAGA](<Blue Piwi - KROSMAGA model.webp>) | ![Golden Egg Piwi in KROSMAGA](<Golden Egg Piwi - KROSMAGA model.webp>) | ![Green Piwi in KROSMAGA](<Green Piwi - KROSMAGA model.webp>) | ![Lilpiwi in KROSMAGA](<Lilpiwi - KROSMAGA model.webp>) |
+
+| Purple Piwi | Red Piwi | Royal Piwi |
+|---|---|---|
+| ![Purple Piwi in KROSMAGA](<Purple Piwi - KROSMAGA model.webp>) | ![Red Piwi in KROSMAGA](<Red Piwi - KROSMAGA model.webp>) | ![Royal Piwi in KROSMAGA](<Royal Piwi - KROSMAGA model.webp>) |
+
+*Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files.*
+
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
@@ -101,3 +115,4 @@ None found.
 - WAKFU 1.63 game text, description of the item “Roast Crown of Piwi”: used in the facts table
 - WAKFU 1.63 game text, zodiac page of Centoror: used in the facts table
 - [English DOFUS wiki: Piwis](https://dofuswiki.fandom.com/wiki/Piwi): used in the facts table
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

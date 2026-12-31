@@ -46,6 +46,16 @@ in_dofus: named
 
 *Picture: DOFUS 1.24, July 2008, © Ankama. Not under the vault’s license. Drawn from the game’s own file. The file has only a number: players told us the name.*
 
+## As a Krosmaster figure
+
+This character is also a figure of the game [[Krosmaster]].
+
+| Figure | Season | What its text tells |
+|---|---|---|
+| [Djaul](https://krosarchive.es/EN/profile/s3-dark-1) | 3 | He is a demon with a cruel sense of humour, who plays tricks with the senses of his victims |
+
+*Each name opens the figure on KrosArchive, a site of fans. The texts come from the mobile game Krosmaster Arena 1.9.4 (2016) for the seasons 1 to 3, © Ankama, told here in our own words.*
+
 ## Story
 
 [[Djaul]] killed [[Solar]] to keep Javian, built [[Brakmar]] for [[Rushu]] and cursed [[Frigost Island|Frigost]] with endless winter. Each year they fight [[Jiva]].

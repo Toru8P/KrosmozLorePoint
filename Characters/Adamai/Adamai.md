@@ -36,7 +36,7 @@ in_dofus: not checked
 | Born | Reborn 969 |
 | Died | -10000, then reborn |
 | Powers | Wakfu, Stasis, shapeshifting |
-| Appears in | [[Wakfu (TV series)]], [[Wakfu (manga)]] |
+| Appears in | [[Wakfu (TV series)]], [[Wakfu (manga)]], [[Krosmaga]] |
 
 ## In the games
 
@@ -45,6 +45,29 @@ in_dofus: not checked
 | ![Adamai in Waven](<Adamai - Waven model.webp>) | ![Adamai's portrait in Waven](<Adamai - Waven dialogue.webp>) | ![Adamai in Waven, another look](<Adamai - Waven look 2.webp>) |
 
 *Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files. In Waven, the hero of the player can summon this character in a fight, as a companion. You do not play as them.*
+
+| The model in KROSMAGA | Another look | Another look |
+|---|---|---|
+| ![Adamai in KROSMAGA](<Adamai - KROSMAGA model.webp>) | ![Adamai in KROSMAGA, another look](<Adamai - KROSMAGA look 2.webp>) | ![Adamai in KROSMAGA, another look](<Adamai - KROSMAGA look 3.webp>) |
+
+*Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “Adamai” | Card “Adamai” | Card “Adamai” |
+|---|---|---|
+| ![Adamai on the KROSMAGA card “Adamai”](<Adamai - KROSMAGA card.webp>) | ![Adamai on the KROSMAGA card “Adamai”](<Adamai - KROSMAGA card 2.webp>) | ![Adamai on the KROSMAGA card “Adamai”](<Adamai - KROSMAGA card 3.webp>) |
+
+*Drawings on the cards: KROSMAGA, © Ankama. Not under the vault's license.*
+
+## As a Krosmaster figure
+
+This character is also a figure of the game [[Krosmaster]].
+
+| Figure | Season | What its text tells |
+|---|---|---|
+| [Adamai](https://krosarchive.es/EN/profile/s2-dks2-26) | 2 | The brother of Yugo is a precious ally |
+| [Adamai - Dragon](https://krosarchive.es/EN/profile/s2-exf2-3) | 2 | The text wonders where his hat goes when he turns into a dragon |
+
+*Each name opens the figure on KrosArchive, a site of fans. The texts come from the mobile game Krosmaster Arena 1.9.4 (2016) for the seasons 1 to 3, © Ankama, told here in our own words.*
 
 ## Story
 
@@ -91,3 +114,4 @@ None found.
 - [Krosmoz wiki FR: Adamaï](https://krosmoz.fandom.com/fr/wiki/Adama%C3%AF)
 - [WAKFU wiki.gg: Timeline](https://wakfu.wiki.gg/wiki/Timeline)
 - WAKFU 1.63 game text, archives of the Eliatropes
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

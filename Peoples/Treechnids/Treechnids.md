@@ -85,6 +85,16 @@ In [[One More Gate]] you meet them here: [[Spectral Woods]]. The parasitized one
 
 *Pictures: One More Gate, © Ankama. Not under the vault's license. Put together from the game's files.*
 
+### In KROSMAGA
+
+In [[Krosmaga]] the player is a god and summons them with cards.
+
+| Ancestral Treechnid | Treechnid | Treechorn | Trunknid |
+|---|---|---|---|
+| ![Ancestral Treechnid in KROSMAGA](<Ancestral Treechnid - KROSMAGA model.webp>) | ![Treechnid in KROSMAGA](<Treechnid - KROSMAGA model.webp>) | ![Treechorn in KROSMAGA](<Treechorn - KROSMAGA model.webp>) | ![Trunknid in KROSMAGA](<Trunknid - KROSMAGA model.webp>) |
+
+*Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files.*
+
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
@@ -138,3 +148,4 @@ None found.
 - [The Treechnid Forest](https://api.dofusdb.fr/documents/23) (DOFUS book, via DofusDB): used in the facts table
 - [How to Travel Without Ever Losing Your Way](https://api.dofusdb.fr/documents/128) (DOFUS book, via DofusDB): used in the facts table
 - [French Krosmoz wiki: Polters](https://krosmoz.fandom.com/fr/wiki/Polters): used in the facts table
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

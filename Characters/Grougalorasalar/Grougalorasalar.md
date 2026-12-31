@@ -38,6 +38,16 @@ in_dofus: named
 | Powers | Dark magic |
 | Appears in | DOFUS books, game, [[Wakfu (TV series)\|Wakfu OVAs]] |
 
+## As a Krosmaster figure
+
+This character is also a figure of the game [[Krosmaster]].
+
+| Figure | Season | What its text tells |
+|---|---|---|
+| [Grougalorasalar](https://krosarchive.es/EN/profile/s5-wild-15) | 5 | He guards the Ebony Dofus, destroyed the city of Bonta and is the prisoner of the son of the greatest Huppermage. The card jokes that people avoid his name because they cannot pronounce it |
+
+*Each name opens the figure on KrosArchive, a site of fans. The texts come from the printed cards for the seasons 4 to 7, © Ankama, told here in our own words.*
+
 ## Story
 
 The first of the black dragons to be named, he made the [[Ebony Dofus]] and fathered Crocoburio with [[Crocabulia]]. The white dragon Croulaklakoss killed him during an attack on Bonta. He was later reborn.
@@ -59,6 +69,7 @@ The first of the black dragons to be named, he made the [[Ebony Dofus]] and fath
 | 11 | Made a belt from the bones of his strongest beaten enemies | [[Grougalorasalar]], [[Crocoburio]] | Affection for Crocoburio | Unknown | official | WAKFU 0.107 beta of 2009, game text, description of the item “Puissance de Crocoburio”; gone in 1.80. See [[Lore Told by Removed Items]] ([WAKFU](https://www.wakfu.com/)) |
 | 12 | A spirit that is only an echo of the former power and character of Grougalorasalar appears before the hero and speaks in the hero’s thoughts. It says that the hero has forgotten everything about themselves | [[Grougalorasalar]], the hero | Unknown | MMO present | official | WAKFU 1.94 game text, talk of the spirit of Grougalorasalar ([WAKFU](https://www.wakfu.com/)) |
 | 13 | The spirit of Grougalorasalar sets three trials for [[Bellaphones]] of the Ebony lineage | [[Grougalorasalar]], [[Bellaphones]] | To make the lineage stronger | MMO present | official | WAKFU 1.94 game text, quests “Ebony Lineage I” to “Ebony Lineage III” ([WAKFU](https://www.wakfu.com/)) |
+| 14 | The card calls him the guardian of the [[Ebony Dofus]], the destroyer of the city of [[Bonta]] and the prisoner of the son of the greatest Huppermage | [[Grougalorasalar]], [[Joris Jurgen]] | Unknown | Unknown | official | [Krosmaster card: Grougalorasalar](https://krosarchive.es/EN/profile/s5-wild-15) (Ankama, 2017, shown on the fan site KrosArchive) |
 
 ## Documents
 
@@ -98,3 +109,4 @@ None found.
 - [DOFUS quest dialogue: A Painful Separation](https://dofuswiki.fandom.com/wiki/A_Painful_Separation) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: The Black Dragon](https://dofuswiki.fandom.com/wiki/The_Black_Dragon) (game text copied on the Dofus Wiki)
 - WAKFU 1.94 game text, talk of the spirit of Grougalorasalar and quests of the Ebony lineage ([WAKFU](https://www.wakfu.com/))
+- [Krosmaster card: Grougalorasalar](https://krosarchive.es/EN/profile/s5-wild-15) (Ankama, 2017, shown on the fan site KrosArchive)

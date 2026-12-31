@@ -62,6 +62,20 @@ In [[Waven]] they come through rifts and tunnels.
 
 *Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files.*
 
+### In KROSMAGA
+
+In [[Krosmaga]] the player is a god and summons them with cards.
+
+| Creeping Shushu | Devastating Shushu | Flying Shushu | Furious Shushu |
+|---|---|---|---|
+| ![Creeping Shushu in KROSMAGA](<Creeping Shushu - KROSMAGA model.webp>) | ![Devastating Shushu in KROSMAGA](<Devastating Shushu - KROSMAGA model.webp>) | ![Flying Shushu in KROSMAGA](<Flying Shushu - KROSMAGA model.webp>) | ![Furious Shushu in KROSMAGA](<Furious Shushu - KROSMAGA model.webp>) |
+
+| Glutton Shushu | Prowling Shushu |
+|---|---|
+| ![Glutton Shushu in KROSMAGA](<Glutton Shushu - KROSMAGA model.webp>) | ![Prowling Shushu in KROSMAGA](<Prowling Shushu - KROSMAGA model.webp>) |
+
+*Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files.*
+
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
@@ -117,3 +131,4 @@ None found.
 - [krosmoz.com: L'invasion des Shushus de Rushu](http://web.archive.org/web/2016/http://www.krosmoz.com/fr/4-dofus/6-confrontation-bien-mal/79-invasion-shushus-rushu)
 - [Krosmoz wiki FR: Shushus](https://krosmoz.fandom.com/fr/wiki/Shushus)
 - [DOFUS quest dialogue: Holbaid's Fury](https://dofuswiki.fandom.com/wiki/Holbaid%27s_Fury) (game text copied on the Dofus Wiki)
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

@@ -36,7 +36,31 @@ in_dofus: not checked
 | Born | Unknown |
 | Died | Unknown |
 | Powers | Homing hands, ice smithing |
-| Appears in | [[DOFUS (MMORPG)]], [[WAKFU (MMORPG)]] |
+| Appears in | [[DOFUS (MMORPG)]], [[WAKFU (MMORPG)]], [[Krosmaga]] |
+
+## As a Krosmaster figure
+
+This character is also a figure of the game [[Krosmaster]].
+
+| Figure | Season | What its text tells |
+|---|---|---|
+| [Missiz Freezz](https://krosarchive.es/EN/profile/s5-wild-14) | 5 | No text |
+
+*Each name opens the figure on KrosArchive, a site of fans. “No text” means that we found none.*
+
+## In the games
+
+| The model in KROSMAGA |
+|---|
+| ![Missiz Freezz in KROSMAGA](<Missiz Freezz - KROSMAGA model.webp>) |
+
+*Picture: KROSMAGA, © Ankama. Not under the vault's license. The model comes from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “Missiz Freezz” |
+|---|
+| ![Missiz Freezz on the KROSMAGA card “Missiz Freezz”](<Missiz Freezz - KROSMAGA card.webp>) |
+
+*Drawing on the card: KROSMAGA, © Ankama. Not under the vault's license.*
 
 ## Story
 
@@ -100,3 +124,4 @@ None found.
 - [DOFUS book: King Dazahk's Bible](https://api.dofusdb.fr/documents/565) (DOFUS book, via DofusDB)
 - [DOFUS quest dialogue: Spine-Chilling](https://dofuswiki.fandom.com/wiki/Spine-Chilling) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: Time to Die](https://dofuswiki.fandom.com/wiki/Time_to_Die) (game text copied on the Dofus Wiki)
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

@@ -52,6 +52,16 @@ In WAKFU 1.80 some Grambos serve [[Ogrest's Cult]] in [[Astrub]].
 | Grambodo | Grouillard | Unknown |
 | Grambo Rogue | Roublard Grouilleux | Unknown |
 
+### In KROSMAGA
+
+In [[Krosmaga]] the player is a god and summons them with cards.
+
+| Grambo | Grambo Chief |
+|---|---|
+| ![Grambo in KROSMAGA](<Grambo - KROSMAGA model.webp>) | ![Grambo Chief in KROSMAGA](<Grambo Chief - KROSMAGA model.webp>) |
+
+*Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files.*
+
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
@@ -89,3 +99,4 @@ None found.
 
 - WAKFU 1.94 game text: talks, scenes and quests, in English and French ([WAKFU](https://www.wakfu.com/))
 - WAKFU 1.80 game text, talks and quests with this name, in English and French ([WAKFU](https://www.wakfu.com/))
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

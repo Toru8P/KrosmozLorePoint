@@ -58,6 +58,16 @@ monster: true
 | WAKFU 1.80 | Milkar the Moowolf | Moowolf's Lair |
 | DOFUS 1.24 | Moowolf | The game files do not say |
 
+## As a Krosmaster figure
+
+This character is also a figure of the game [[Krosmaster]].
+
+| Figure | Season | What its text tells |
+|---|---|---|
+| [Moowolf](https://krosarchive.es/EN/profile/s5-wild-6) | 5 | No text |
+
+*Each name opens the figure on KrosArchive, a site of fans. “No text” means that we found none.*
+
 ## Story
 
 It appears as a dungeon keeper and fights with its pack.

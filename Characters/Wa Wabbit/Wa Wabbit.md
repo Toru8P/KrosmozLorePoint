@@ -37,7 +37,7 @@ monster: true
 | Born | Unknown |
 | Died | Unknown |
 | Powers | Robot bodyguards (Wobots) |
-| Appears in | [[DOFUS (MMORPG)]] |
+| Appears in | [[DOFUS (MMORPG)]], [[Krosmaga]] |
 
 ## In the games
 
@@ -52,6 +52,18 @@ monster: true
 | ![Wa Wabbit in DOFUS](<Wa Wabbit - DOFUS picture.webp>) |
 
 *Picture: DOFUS 1.24, July 2008, © Ankama. Not under the vault’s license. Drawn from the game’s own file.*
+
+| The model in KROSMAGA |
+|---|
+| ![Wa Wabbit in KROSMAGA](<Wa Wabbit - KROSMAGA model.webp>) |
+
+*Picture: KROSMAGA, © Ankama. Not under the vault's license. The model comes from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “Wa Wabbit” |
+|---|
+| ![Wa Wabbit on the KROSMAGA card “Wa Wabbit”](<Wa Wabbit - KROSMAGA card.webp>) |
+
+*Drawing on the card: KROSMAGA, © Ankama. Not under the vault's license.*
 
 | Game and version | Where you meet them | Name of the map | What they do there | What they tell you |
 |---|---|---|---|---|
@@ -139,3 +151,4 @@ None found.
 - WAKFU 1.94 game text: talks, scenes, quests and books of this story, in English and French ([WAKFU](https://www.wakfu.com/))
 - [DOFUS quest dialogue: Grease Is the Word](https://dofuswiki.fandom.com/wiki/Grease_Is_the_Word) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: A Gift Worthy of a Turtle](https://dofuswiki.fandom.com/wiki/A_Gift_Worthy_of_a_Turtle) (game text copied on the Dofus Wiki)
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

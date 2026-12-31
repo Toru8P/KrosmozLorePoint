@@ -46,13 +46,35 @@ in_dofus: not checked
 
 *Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files. In Waven, the hero of the player can summon this character in a fight, as a companion. You do not play as them.*
 
+| The model in KROSMAGA | Another look | Another look |
+|---|---|---|
+| ![Oropo in KROSMAGA](<Oropo - KROSMAGA model.webp>) | ![Oropo in KROSMAGA, another look](<Oropo - KROSMAGA look 2.webp>) | ![Oropo in KROSMAGA, another look](<Oropo - KROSMAGA look 3.webp>) |
+
+*Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “Oropo” | Card “Oropo” | Card “Oropo” |
+|---|---|---|
+| ![Oropo on the KROSMAGA card “Oropo”](<Oropo - KROSMAGA card.webp>) | ![Oropo on the KROSMAGA card “Oropo”](<Oropo - KROSMAGA card 2.webp>) | ![Oropo on the KROSMAGA card “Oropo”](<Oropo - KROSMAGA card 3.webp>) |
+
+*Drawings on the cards: KROSMAGA, © Ankama. Not under the vault's license.*
+
 ### In One More Gate
 
-| Oropo |
-|---|
-| ![Oropo in One More Gate](<Oropo - One More Gate model.webp>) |
+| Oropo | Another look |
+|---|---|
+| ![Oropo in One More Gate](<Oropo - One More Gate model.webp>) | ![Oropo in One More Gate, another look](<Oropo - One More Gate look 2.webp>) |
 
-*Pictures: One More Gate, © Ankama. Not under the vault's license. Put together from the game's files.*
+*Pictures: One More Gate, © Ankama. Not under the vault's license. Put together from the game's files. The other look is a skin: the game says that Oropo can change his appearance, and you choose it at the inn. We found no text that tells what the black suit and the mask mean.*
+
+## As a Krosmaster figure
+
+This character is also a figure of the game [[Krosmaster]].
+
+| Figure | Season | What its text tells |
+|---|---|---|
+| [Oropo](https://krosarchive.es/EN/profile/s6-botf-11) | 6 | No text |
+
+*Each name opens the figure on KrosArchive, a site of fans. “No text” means that we found none.*
 
 ## Story
 
@@ -122,3 +144,4 @@ None found.
 - WAKFU 1.63 game text, letter to Oropo: game data
 - KROSMAGA game text in English and French, the lines of the gods and Rushu ([KROSMAGA](https://store.steampowered.com/app/609940/))
 - [DOFUS quest dialogue: The Trap Closes](https://dofuswiki.fandom.com/wiki/The_Trap_Closes) (game text copied on the Dofus Wiki)
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

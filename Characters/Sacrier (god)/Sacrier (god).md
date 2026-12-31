@@ -68,6 +68,7 @@ Sacrier was not one of the first ten [[Gods]]; she was a lesser goddess who ente
 | 11 | An old book says that before the long winter the goddess Sacrier lived only on the faith of about a hundred disciples | [[Sacrier (god)]] | Unknown | Before the winter after Solar’s death | official | DOFUS 1.24 (July 2008) game text, book “Fragments Retrouvés, Tome VII: Tears of a Goddess” by Acidrik Fenlapanse ([DOFUS](https://www.dofus.com/)) |
 | 12 | Nothing is known about her state since the disaster | [[Sacrier (god)]] | Unknown | 1010 | official | Waven game text, the text about the goddess Sacrier in the Temple of Scriptures ([Waven](https://www.waven-game.com)) |
 | 13 | A speaker without a name says the goddess Sacrier profited most from the influence of Lorko, Meridia of Willpower, to carve a place among the Twelve | [[Sacrier (god)\|Sacrier]], Lorko | Unknown | Unknown | reported | [DOFUS quest dialogue: Offering for Lorko](https://dofuswiki.fandom.com/wiki/Offering_for_Lorko) (game text copied on the Dofus Wiki) |
+| 14 | Sometimes appears on battlefields when everyone has left, and sheds a tear on the ground soaked with the blood of the defeated | [[Sacrier (god)\|Sacrier]] | Compassion | Unknown | official | [Ankama: Focus Dieu Sacrieur, 9 September 2016](https://web.archive.org/web/20161017221400/https://www.krosmaga.com/fr/actualites/news/586529-focus-dieu-sacrieur) (krosmaga.com, archived) |
 
 ## Documents
 
@@ -111,3 +112,4 @@ None found.
 - [DOFUS quest dialogue: The Dawn Shard](https://dofuswiki.fandom.com/wiki/The_Dawn_Shard) (game text copied on the Dofus Wiki)
 - KROSMAGA game text in English and French, the lines of the gods and Rushu ([KROSMAGA](https://store.steampowered.com/app/609940/))
 - [DOFUS quest dialogue: Offering for Lorko](https://dofuswiki.fandom.com/wiki/Offering_for_Lorko) (game text copied on the Dofus Wiki)
+- [Ankama: Focus Dieu Sacrieur, 9 September 2016](https://web.archive.org/web/20161017221400/https://www.krosmaga.com/fr/actualites/news/586529-focus-dieu-sacrieur) (krosmaga.com, archived)

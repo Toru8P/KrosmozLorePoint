@@ -36,7 +36,7 @@ in_dofus: met
 | Born | Unknown |
 | Died | Unknown |
 | Powers | Flying throne |
-| Appears in | [[DOFUS (MMORPG)]] |
+| Appears in | [[DOFUS (MMORPG)]], [[Krosmaga]] |
 
 ## In the games
 
@@ -45,6 +45,18 @@ in_dofus: met
 | ![Ogivol Scalarcin in DOFUS](<Ogivol Scalarcin - DOFUS picture.webp>) |
 
 *Picture: DOFUS 1.24, July 2008, © Ankama. Not under the vault’s license. Drawn from the game’s own file.*
+
+| The model in KROSMAGA |
+|---|
+| ![Ogivol Scalarcin in KROSMAGA](<Ogivol Scalarcin - KROSMAGA model.webp>) |
+
+*Picture: KROSMAGA, © Ankama. Not under the vault's license. The model comes from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “Ogivol Scalarcin” |
+|---|
+| ![Ogivol Scalarcin on the KROSMAGA card “Ogivol Scalarcin”](<Ogivol Scalarcin - KROSMAGA card.webp>) |
+
+*Drawing on the card: KROSMAGA, © Ankama. Not under the vault's license.*
 
 | Game and version | Name in the game | Where |
 |---|---|---|
@@ -95,3 +107,4 @@ None found.
 - DOFUS 1.24 (July 2008), the list of the people and monsters of the game ([DOFUS](https://www.dofus.com/))
 - [Wanted: Ogivol Scalarcin](https://api.dofusdb.fr/documents/69): facts above
 - [Confidential Note](https://api.dofusdb.fr/documents/564): facts above
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

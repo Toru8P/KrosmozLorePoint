@@ -36,7 +36,7 @@ in_dofus: met
 | Born | Unknown |
 | Died | Alive |
 | Powers | Alchemy, science-magic; guardian of the Ochre Dofus |
-| Appears in | [[WAKFU (MMORPG)]], [[Ogrest (manga)]], [[Wakfu (TV series)]], [[Waven]], [[Dofus Pets (game)\|Dofus Pets]] |
+| Appears in | [[WAKFU (MMORPG)]], [[Ogrest (manga)]], [[Wakfu (TV series)]], [[Waven]], [[Dofus Pets (game)\|Dofus Pets]], [[Krosmaga]] |
 
 ## In the games
 
@@ -64,6 +64,18 @@ in_dofus: met
 
 *Picture: DOFUS 1.24, July 2008, © Ankama. Not under the vault’s license. Drawn from the game’s own file. The file has only a number: players told us the name.*
 
+| The model in KROSMAGA | Another look | Another look |
+|---|---|---|
+| ![Otomai in KROSMAGA](<Otomai - KROSMAGA model.webp>) | ![Otomai in KROSMAGA, another look](<Otomai - KROSMAGA look 2.webp>) | ![Otomai in KROSMAGA, another look](<Otomai - KROSMAGA look 3.webp>) |
+
+*Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “Otomai” | Card “Otomai” | Card “Otomai” |
+|---|---|---|
+| ![Otomai on the KROSMAGA card “Otomai”](<Otomai - KROSMAGA card.webp>) | ![Otomai on the KROSMAGA card “Otomai”](<Otomai - KROSMAGA card 2.webp>) | ![Otomai on the KROSMAGA card “Otomai”](<Otomai - KROSMAGA card 3.webp>) |
+
+*Drawings on the cards: KROSMAGA, © Ankama. Not under the vault's license.*
+
 | Game and version | Where you meet them | Name of the map | What they do there | What they tell you |
 |---|---|---|---|---|
 | WAKFU 1.80 | [[Mount Zinit]], chapter 1 | Wild Beach, Lower Slope, Summit, Celestial Island | Warns the hero, then helps with an antidote | The summit is deadly, and [[Ogrest]] there is his son |
@@ -80,6 +92,16 @@ in_dofus: met
 | [[Another Missive from Otomai (quest)\|Another Missive from Otomai]] | The hero must grow stronger before Ogrest | Defeat the [[Drhellers]] and Rascal, then go back to Otomai | 2,500 kamas, 47,560,000 experience |
 | [[This Letter Needs to Be Mulled Over (quest)\|This Letter Needs to Be Mulled Over]] | Otomai has a very important letter | Take it to [[Oakheart Sheran Sharm\|the Sadida king]] | 10,000 kamas, 200,000,000 experience |
 | [[Otomai's Wisdom Potion (quest)\|Otomai's Wisdom Potion]] | He is sure that his potion helps to control the Turquoise Dofus | Bring him the ingredients | Nothing listed |
+
+## As a Krosmaster figure
+
+This character is also a figure of the game [[Krosmaster]].
+
+| Figure | Season | What its text tells |
+|---|---|---|
+| [Otomai](https://krosarchive.es/EN/profile/s3-dks3-16) | 3 | No text |
+
+*Each name opens the figure on KrosArchive, a site of fans. “No text” means that we found none.*
 
 ## Story
 
@@ -195,3 +217,4 @@ None found.
 - [DOFUS quest dialogue: Magypus Rescue](https://dofuswiki.fandom.com/wiki/Magypus_Rescue) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: Plotter Against His Will](https://dofuswiki.fandom.com/wiki/Plotter_Against_His_Will) (game text copied on the Dofus Wiki)
 - Dofus Pets 1.10.2 game text, in French and English ([Dofus Pets](https://www.apk4fun.com/apk/151580/))
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

@@ -48,6 +48,9 @@ summary: "The World of Twelve's brutal ball sport, called Gobbowl in English"
 | 10 | The Codex names a Gobbowl champion of the Dofus era, [[Khan Karkass]], as last owner of a cup holding a strange metal ball | [[Khan Karkass]] | The ball is supposed to be an Orichalcum relic | Dofus era | official | WAKFU 1.63 game text, quest “The Best 30% of Archaosology - II - En Route for the Cup” |
 | 11 | [[Gobbowl]] was very popular in [[Amakna]] long ago; after a Gobball protection society protested, a player now usually plays the Gobball | Gobball protection society | Protest at how Gobballs were treated | Long ago | official | DOFUS 1.24 (July 2008) game text, talk of an unnamed trainer at the Gobbowl ground ([DOFUS](https://www.dofus.com/)) |
 | 12 | Gobwalina, a well-known [[Gobbowl]] player of [[Amakna]], says they even trained the official team of King [[Allister]] | Gobwalina, [[Allister]] | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, talk of Gobwalina ([DOFUS](https://www.dofus.com/)) |
+| 13 | The players Jason Nik and Arno Kelse are friends and rivals. Arno hides a banned studded glove behind his shield, and only two players in history were sent off more often | Jason Nik, Arno Kelse | He wants to hurt his opponents | Unknown | official | [Krosmaster card: Arno Kelse](https://krosarchive.es/EN/profile/s5-bouf-10) (Ankama, 2017, shown on the fan site KrosArchive) |
+| 14 | The Pandawa Simon Jean began with the Brutes of [[Brakmar]] and left them in the middle of a season to sing. After every defeat of the team Simon paints a new face | Simon Jean | Unknown | Unknown | official | [Krosmaster card: Simon Jean](https://krosarchive.es/EN/profile/s5-bouf-5) (Ankama, 2017, shown on the fan site KrosArchive) |
+| 15 | The Pandawa Marty Nee holds the record for broken ribs in one season: 17 in 11 matches, 6 of them on the other team | Marty Nee | Unknown | Unknown | official | [Krosmaster card: Marty Nee](https://krosarchive.es/EN/profile/s5-bouf-8) (Ankama, 2017, shown on the fan site KrosArchive) |
 
 ## Names and translations
 
@@ -77,3 +80,6 @@ None found.
 - [Zabelle's Tale – Chapter 2](https://api.dofusdb.fr/documents/775)
 - WAKFU 1.63 game text, quest “The Best 30% of Archaosology - Start” and quest “The Best 30% of Archaosology - I - A Codex to Covet”
 - WAKFU 1.63 game text, quest “The Best 30% of Archaosology - II - En Route for the Cup”
+- [Krosmaster card: Arno Kelse](https://krosarchive.es/EN/profile/s5-bouf-10) (Ankama, 2017, shown on the fan site KrosArchive)
+- [Krosmaster card: Simon Jean](https://krosarchive.es/EN/profile/s5-bouf-5) (Ankama, 2017, shown on the fan site KrosArchive)
+- [Krosmaster card: Marty Nee](https://krosarchive.es/EN/profile/s5-bouf-8) (Ankama, 2017, shown on the fan site KrosArchive)

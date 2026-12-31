@@ -116,6 +116,20 @@ In [[One More Gate]] you meet them here: [[Horned Peaks (Kardia)|Horned Peaks]].
 
 *Pictures: One More Gate, © Ankama. Not under the vault's license. Put together from the game's files.*
 
+### In KROSMAGA
+
+In [[Krosmaga]] the player is a god and summons them with cards.
+
+| Ancestral Crackler | Crackler | Crackrock | Golden Crackrock |
+|---|---|---|---|
+| ![Ancestral Crackler in KROSMAGA](<Ancestral Crackler - KROSMAGA model.webp>) | ![Crackler in KROSMAGA](<Crackler - KROSMAGA model.webp>) | ![Crackrock in KROSMAGA](<Crackrock - KROSMAGA model.webp>) | ![Golden Crackrock in KROSMAGA](<Golden Crackrock - KROSMAGA model.webp>) |
+
+| Magmatic Crackrock | Royal Crackler |
+|---|---|
+| ![Magmatic Crackrock in KROSMAGA](<Magmatic Crackrock - KROSMAGA model.webp>) | ![Royal Crackler in KROSMAGA](<Royal Crackler - KROSMAGA model.webp>) |
+
+*Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files.*
+
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
@@ -171,3 +185,4 @@ None found.
 - [English WAKFU wiki: Cracklers](https://wakfu.fandom.com/wiki/Crackler): used in the facts table
 - [DOFUS quest dialogue: Offering for Tasmalin](https://dofuswiki.fandom.com/wiki/Offering_for_Tasmalin) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: Offering for Nufrank](https://dofuswiki.fandom.com/wiki/Offering_for_Nufrank) (game text copied on the Dofus Wiki)
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

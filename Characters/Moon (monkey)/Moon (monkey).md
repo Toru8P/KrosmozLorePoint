@@ -36,7 +36,7 @@ in_dofus: met
 | Born | Unknown |
 | Died | Unknown |
 | Powers | A hammer that raises totem towers |
-| Appears in | [[Wakfu (TV series)]] S1E14 |
+| Appears in | [[Wakfu (TV series)]] S1E14, [[Krosmaga]] |
 
 ## In the games
 
@@ -52,10 +52,33 @@ in_dofus: met
 
 *Picture: DOFUS 1.24, July 2008, © Ankama. Not under the vault’s license. Drawn from the game’s own file. The file has only a number: players told us the name.*
 
+| The model in KROSMAGA | Another look, on the card “Darkli Moon” | Another look, on the card “Sham Moon” |
+|---|---|---|
+| ![Moon (monkey) in KROSMAGA](<Moon (monkey) - KROSMAGA model.webp>) | ![Moon (monkey) in KROSMAGA, another look](<Moon (monkey) - KROSMAGA look 2.webp>) | ![Moon (monkey) in KROSMAGA, another look](<Moon (monkey) - KROSMAGA look 3.webp>) |
+
+*Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “Moon” | Card “Darkli Moon” | Card “Sham Moon” |
+|---|---|---|
+| ![Moon (monkey) on the KROSMAGA card “Moon”](<Moon (monkey) - KROSMAGA card.webp>) | ![Moon (monkey) on the KROSMAGA card “Darkli Moon”](<Moon (monkey) - KROSMAGA card 2.webp>) | ![Moon (monkey) on the KROSMAGA card “Sham Moon”](<Moon (monkey) - KROSMAGA card 3.webp>) |
+
+*Drawings on the cards: KROSMAGA, © Ankama. Not under the vault's license.*
+
 | Game and version | Where you meet them | Name of the map | What they do there | What they tell you |
 |---|---|---|---|---|
 | WAKFU 1.80 | [[Moon Island]] | Top of Giant Totem | Fights his own shadow, together with the hero | He has beaten his shadow once, protects the land from it and asks the hero for help |
 | DOFUS 1.24 | [[Moon Island]] | Unknown | You can talk to them | Unknown |
+
+## As a Krosmaster figure
+
+This character is also a figure of the game [[Krosmaster]].
+
+| Figure | Season | What its text tells |
+|---|---|---|
+| [Moon](https://krosarchive.es/EN/profile/s3-dks3-6) | 3 | The text says that one expected him to be bigger |
+| [Darkli Moon](https://krosarchive.es/EN/profile/s3-exf3-8) | 3 | No text |
+
+*Each name opens the figure on KrosArchive, a site of fans. The texts come from the mobile game Krosmaster Arena 1.9.4 (2016) for the seasons 1 to 3, © Ankama, told here in our own words. “No text” means that we found none.*
 
 ## Story
 
@@ -101,3 +124,4 @@ None found.
 - [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes)
 - [Krosmoz FR wiki: Île de Moon](https://krosmoz.fandom.com/fr/wiki/Île_de_Moon)
 - [DOFUS quest dialogue: Moon Meeting](https://dofuswiki.fandom.com/wiki/Moon_Meeting) (game text copied on the Dofus Wiki)
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

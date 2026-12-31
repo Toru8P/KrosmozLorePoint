@@ -36,7 +36,7 @@ in_dofus: not checked
 | Born | About 965 |
 | Died | Unknown |
 | Powers | Unknown |
-| Appears in | [[Wakfu (TV series)]] S2E18 onwards, specials |
+| Appears in | [[Wakfu (TV series)]] S2E18 onwards, specials, [[Krosmaga]] |
 
 ## As a Krosmaster figure
 
@@ -46,6 +46,12 @@ in_dofus: not checked
 
 *Drawing: the pages of the [[Krosmaster]] figures on krosmaster.com, saved by the Internet Archive: [Cleophee](https://web.archive.org/web/20151025130413/http://www.krosmaster.com/fr/figurines/95-cleo). © Ankama. The pages do not name who drew them. Not under the vault's license.*
 
+| Figure | Season | What its text tells |
+|---|---|---|
+| [Cleophee](https://krosarchive.es/EN/profile/s2-exf2-5) | 2 | She copies everything her older sister Evangelyne does, out of jealousy |
+
+*Each name opens the figure on KrosArchive, a site of fans. The texts come from the mobile game Krosmaster Arena 1.9.4 (2016) for the seasons 1 to 3, © Ankama, told here in our own words.*
+
 ## In the games
 
 | The model in Waven | The portrait |
@@ -53,6 +59,18 @@ in_dofus: not checked
 | ![Cleophee in Waven](<Cleophee - Waven model.webp>) | ![Cleophee's portrait in Waven](<Cleophee - Waven dialogue.webp>) |
 
 *Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files. In Waven, the hero of the player can summon this character in a fight, as a companion. You do not play as them.*
+
+| The model in KROSMAGA, on the card “Cleome” | Another look | Another look |
+|---|---|---|
+| ![Cleophee in KROSMAGA](<Cleophee - KROSMAGA model.webp>) | ![Cleophee in KROSMAGA, another look](<Cleophee - KROSMAGA look 2.webp>) | ![Cleophee in KROSMAGA, another look](<Cleophee - KROSMAGA look 3.webp>) |
+
+*Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “Cleome” | Card “Cleome” | Card “Cleome” |
+|---|---|---|
+| ![Cleophee on the KROSMAGA card “Cleome”](<Cleophee - KROSMAGA card.webp>) | ![Cleophee on the KROSMAGA card “Cleome”](<Cleophee - KROSMAGA card 2.webp>) | ![Cleophee on the KROSMAGA card “Cleome”](<Cleophee - KROSMAGA card 3.webp>) |
+
+*Drawings on the cards: KROSMAGA, © Ankama. Not under the vault's license.*
 
 ## Story
 
@@ -104,3 +122,4 @@ None found.
 - [Wakfu wiki: Cleophee](https://wakfu.fandom.com/wiki/Cleophee)
 - [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes)
 - [krosmaster.com (Ankama, archived): Cleophee](https://web.archive.org/web/20151025130413/http://www.krosmaster.com/fr/figurines/95-cleo)
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

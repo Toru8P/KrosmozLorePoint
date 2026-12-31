@@ -36,7 +36,7 @@ in_dofus: not checked
 | Born | 969 |
 | Died | Unknown |
 | Powers | Carried a message in a feather |
-| Appears in | [[Wakfu (TV series)]] |
+| Appears in | [[Wakfu (TV series)]], [[Krosmaga]] |
 
 ## In the games
 
@@ -45,6 +45,18 @@ in_dofus: not checked
 | ![Az in Waven](<Az - Waven model.webp>) | ![Az's portrait in Waven](<Az - Waven dialogue.webp>) |
 
 *Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files. In Waven, the hero of the player can summon this character in a fight, as a companion. You do not play as them.*
+
+| The model in KROSMAGA |
+|---|
+| ![Az in KROSMAGA](<Az - KROSMAGA model.webp>) |
+
+*Picture: KROSMAGA, © Ankama. Not under the vault's license. The model comes from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “Az” |
+|---|
+| ![Az on the KROSMAGA card “Az”](<Az - KROSMAGA card.webp>) |
+
+*Drawing on the card: KROSMAGA, © Ankama. Not under the vault's license.*
 
 ## Story
 
@@ -85,3 +97,4 @@ None found.
 - [Krosmoz FR wiki: Az](https://krosmoz.fandom.com/fr/wiki/Az): profile
 - [Wakfu wiki: Alibert](https://wakfu.fandom.com/wiki/Alibert): arrival
 - [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes): episodes
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

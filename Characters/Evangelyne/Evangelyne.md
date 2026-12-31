@@ -36,7 +36,7 @@ in_dofus: not checked
 | Born | 964 |
 | Died | Unknown |
 | Powers | Archery with a bow that shoots [[Wakfu (TV series)\|wakfu]] arrows, enhanced sight |
-| Appears in | [[Wakfu (TV series)]], [[Wakfu (manga)]], [[Waven]] |
+| Appears in | [[Wakfu (TV series)]], [[Wakfu (manga)]], [[Waven]], [[Krosmaga]] |
 
 ## In the games
 
@@ -52,6 +52,18 @@ in_dofus: not checked
 
 *Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files. In Waven, the hero of the player can summon this character in a fight, as a companion. You do not play as them.*
 
+| The model in KROSMAGA | Another look |
+|---|---|
+| ![Evangelyne in KROSMAGA](<Evangelyne - KROSMAGA model.webp>) | ![Evangelyne in KROSMAGA, another look](<Evangelyne - KROSMAGA look 2.webp>) |
+
+*Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “Evangelyne” | Card “Evangelyne” | Card “Evangelyne” |
+|---|---|---|
+| ![Evangelyne on the KROSMAGA card “Evangelyne”](<Evangelyne - KROSMAGA card.webp>) | ![Evangelyne on the KROSMAGA card “Evangelyne”](<Evangelyne - KROSMAGA card 2.webp>) | ![Evangelyne on the KROSMAGA card “Evangelyne”](<Evangelyne - KROSMAGA card 3.webp>) |
+
+*Drawings on the cards: KROSMAGA, © Ankama. Not under the vault's license.*
+
 | Game and version | Where you meet them | Name of the map | What they do there | What they tell you |
 |---|---|---|---|---|
 | WAKFU 1.80 | Unknown | Unknown | Looks at the crown of flowers that [[Amalia Sheran Sharm\|Amalia]] made, and is not impressed | Nothing, she stays silent |
@@ -63,6 +75,16 @@ in_dofus: not checked
 | Quest | The reason | What you are asked to do | What you get |
 |---|---|---|---|
 | [[Shushupernatural Events (quest)\|Shushupernatural Events]] | The villagers have told [[Evangelyne]] what happened to them. Things do not come to life for no reason, she says | Go back to the villagers with her | The texts name no reward |
+
+## As a Krosmaster figure
+
+This character is also a figure of the game [[Krosmaster]].
+
+| Figure | Season | What its text tells |
+|---|---|---|
+| [Evangelyne](https://krosarchive.es/EN/profile/s1-exf-3) | 1 | She guards Amalia and mothers the whole Brotherhood. She seems to have no weakness, but Percedal has reached her heart |
+
+*Each name opens the figure on KrosArchive, a site of fans. The texts come from the mobile game Krosmaster Arena 1.9.4 (2016) for the seasons 1 to 3, © Ankama, told here in our own words.*
 
 ## Story
 
@@ -139,3 +161,4 @@ None found.
 - [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes): episodes
 - [Wakfu wiki: Timeline](https://wakfu.fandom.com/wiki/Timeline): birth year 964
 - [krosmoz.com: Evangelyne](http://web.archive.org/web/20130124020954/http://www.krosmoz.com/fr/5-wakfu/12-confrerie-tofu/92-devoreur-wakfu/59-evangelyne)
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

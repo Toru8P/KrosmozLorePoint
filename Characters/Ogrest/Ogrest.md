@@ -36,7 +36,7 @@ in_dofus: not checked
 | Born | 626 or 635 (sources disagree) |
 | Died | Alive |
 | Powers | Tears that raise floods; a bottomless stomach; with the six Dofus, more than the gods |
-| Appears in | [[WAKFU (MMORPG)]], [[Wakfu (TV series)]], [[Ogrest (manga)]], [[Waven]] |
+| Appears in | [[WAKFU (MMORPG)]], [[Wakfu (TV series)]], [[Ogrest (manga)]], [[Waven]], [[Krosmaga]] |
 
 ## In the games
 
@@ -52,9 +52,32 @@ in_dofus: not checked
 
 *Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files.*
 
+| The model in KROSMAGA, on the card “Little Ogrest” | Another look | Another look |
+|---|---|---|
+| ![Ogrest in KROSMAGA](<Ogrest - KROSMAGA model.webp>) | ![Ogrest in KROSMAGA, another look](<Ogrest - KROSMAGA look 2.webp>) | ![Ogrest in KROSMAGA, another look](<Ogrest - KROSMAGA look 3.webp>) |
+
+*Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “Little Ogrest” | Card “Little Ogrest” | Card “Little Ogrest” |
+|---|---|---|
+| ![Ogrest on the KROSMAGA card “Little Ogrest”](<Ogrest - KROSMAGA card.webp>) | ![Ogrest on the KROSMAGA card “Little Ogrest”](<Ogrest - KROSMAGA card 2.webp>) | ![Ogrest on the KROSMAGA card “Little Ogrest”](<Ogrest - KROSMAGA card 3.webp>) |
+
+*Drawings on the cards: KROSMAGA, © Ankama. Not under the vault's license.*
+
 | Game and version | Name in the game | Name of the map |
 |---|---|---|
 | WAKFU 1.80 | Ogrest | Mount Zinit Peak, Astrub Sewers, Temple of Ogrest's Cult |
+
+## As a Krosmaster figure
+
+This character is also a figure of the game [[Krosmaster]].
+
+| Figure | Season | What its text tells |
+|---|---|---|
+| [Ogrest - Child](https://krosarchive.es/EN/profile/s3-exf3-3) | 3 | Love for Dathura made him brave. When she disappeared, his tears flooded the world |
+| [Ogrest](https://krosarchive.es/EN/profile/s7-ks7-5) | 7 | No dam holds back his tears and no kind word calms his anger |
+
+*Each name opens the figure on KrosArchive, a site of fans. The texts come from the mobile game Krosmaster Arena 1.9.4 (2016) for the seasons 1 to 3 and the printed cards for the seasons 4 to 7, © Ankama, told here in our own words.*
 
 ## Story
 
@@ -133,3 +156,4 @@ None found.
 - [WAKFU wiki: Ogrest](https://wakfu.fandom.com/wiki/Ogrest)
 - Ankama's WAKFU 1.63 game text (official statements in the facts)
 - WAKFU 1.94 game text: talks, scenes and quests, in English and French ([WAKFU](https://www.wakfu.com/))
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

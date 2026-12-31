@@ -36,7 +36,7 @@ in_dofus: named
 | Born | Unknown |
 | Died | Unknown; buried, ghost met in the Wakfu era |
 | Powers | Gobbowl play |
-| Appears in | [[Dofus Book 1 - Julith]], [[WAKFU (MMORPG)]] |
+| Appears in | [[Dofus Book 1 - Julith]], [[WAKFU (MMORPG)]], [[Krosmaga]] |
 
 ## In the games
 
@@ -52,6 +52,18 @@ in_dofus: named
 
 *Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files. In Waven, the hero of the player can summon this character in a fight, as a companion. You do not play as them.*
 
+| The model in KROSMAGA |
+|---|
+| ![Khan Karkass in KROSMAGA](<Khan Karkass - KROSMAGA model.webp>) |
+
+*Picture: KROSMAGA, © Ankama. Not under the vault's license. The model comes from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “Khan Karkass” | Card “Khan Karkass” | Card “Khan Karkass” |
+|---|---|---|
+| ![Khan Karkass on the KROSMAGA card “Khan Karkass”](<Khan Karkass - KROSMAGA card.webp>) | ![Khan Karkass on the KROSMAGA card “Khan Karkass”](<Khan Karkass - KROSMAGA card 2.webp>) | ![Khan Karkass on the KROSMAGA card “Khan Karkass”](<Khan Karkass - KROSMAGA card 3.webp>) |
+
+*Drawings on the cards: KROSMAGA, © Ankama. Not under the vault's license.*
+
 The client keeps both looks under his name. No text says why they differ.
 
 | Game and version | Where you meet them | Name of the map | What they do there | What they tell you |
@@ -64,6 +76,16 @@ The client keeps both looks under his name. No text says why they differ.
 |---|---|---|---|
 | [[Beyond-the-Grave Champion - Venerable Spirit (quest)\|Beyond-the-Grave Champion - Venerable Spirit]] | The hero needs the cup, because its metal ball is said to be the second Orichalcum | Talk to his ghost | 1,850 experience |
 | [[Beyond-the-Grave Champion - Khaaaaaaan! (quest)\|Beyond-the-Grave Champion - Khaaaaaaan!]] | He goes back on his word, and it is his cup after all | Beat his ghost team at Gobbowl and take the Orichalcum from the cup | 1 Unidentified Ancient Object, 8,100 experience |
+
+## As a Krosmaster figure
+
+This character is also a figure of the game [[Krosmaster]].
+
+| Figure | Season | What its text tells |
+|---|---|---|
+| [Khan Karkass](https://krosarchive.es/EN/profile/s4-ks4-7) | 4 | Women fall at his feet, and no hairdresser dares to touch his hair. He also plays Gobbowl well |
+
+*Each name opens the figure on KrosArchive, a site of fans. The texts come from the printed cards for the seasons 4 to 7, © Ankama, told here in our own words.*
 
 ## Story
 
@@ -83,6 +105,7 @@ In [[Dofus Book 1 - Julith]] he recruits a new passer at [[Bonta]]'s stadium, ta
 | 8 | Pursues Bakara during the adventure | [[Khan Karkass]], [[Bakara Jurgen]] | Love at first sight | 400 | reported | [Wikipédia FR: Dofus, livre 1 : Julith](https://fr.wikipedia.org/wiki/Dofus,_livre_1_:_Julith) |
 | 9 | Was first a character of the abandoned series Welsh & Shedar | [[Khan Karkass]] | The project was dropped | Unknown | reported | [Wikipédia FR: Dofus, livre 1 : Julith](https://fr.wikipedia.org/wiki/Dofus,_livre_1_:_Julith) |
 | 10 | Was a champion more than 300 years ago | [[Khan Karkass]] | Unknown | [[Age of the Dofus]] | official | WAKFU 1.80 game text, talk about the Codex of Gobbowl ([WAKFU](https://www.wakfu.com/)) |
+| 11 | Is adored for his looks, and the card says only in passing that he also plays [[Gobbowl]] well | [[Khan Karkass]] | His looks | Unknown | official | [Krosmaster card: Khan Karkass](https://krosarchive.es/EN/profile/s4-ks4-7) (Ankama, 2015, shown on the fan site KrosArchive) |
 
 ## Names and translations
 
@@ -110,3 +133,5 @@ None found.
 - WAKFU 1.63 game text, talk of Khan Karkass: his own account
 - [Krosmoz FR: Dofus, livre I : Julith](https://krosmoz.fandom.com/fr/wiki/Dofus,_livre_I_:_Julith): film
 - [Krosmoz FR: Khan Karkass](https://krosmoz.fandom.com/fr/wiki/Khan_Karkass): family
+- [Krosmaster card: Khan Karkass](https://krosarchive.es/EN/profile/s4-ks4-7) (Ankama, 2015, shown on the fan site KrosArchive)
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

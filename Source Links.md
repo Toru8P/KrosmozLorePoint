@@ -4,7 +4,7 @@ type: generated
 ---
 # Source Links
 
-Every web page that the notes cite: 2688 pages on 151 sites. Click a page to open it, or a note to see what was taken from it. Look here first to see whether a site was used before. *Kind*: `Ankama` = a site of the publisher, `staff blog` = Tot's own blog, `fan site` = has a note in `Community/`, `not used` = a site we chose not to use, `other` = not sorted by us. For the works themselves see [[World of Twelve Sources]].
+Every web page that the notes cite: 2804 pages on 153 sites. Click a page to open it, or a note to see what was taken from it. Look here first to see whether a site was used before. *Kind*: `Ankama` = a site of the publisher, `staff blog` = Tot's own blog, `fan site` = has a note in `Community/`, `not used` = a site we chose not to use, `other` = not sorted by us. For the works themselves see [[World of Twelve Sources]].
 
 *Written by `_tools/build_vault.py`. Change the notes, not this page.*
 
@@ -12,10 +12,11 @@ Every web page that the notes cite: 2688 pages on 151 sites. Click a page to ope
 
 | Site | Kind | Our note | Pages cited | Notes that cite it | What we know |
 |---|---|---|---|---|---|
-| [api.dofusdb.fr](https://dofusdb.fr/) | fan site | [[DofusDB]] | [[#api.dofusdb.fr\|857]] | 523 | A fan database of Dofus game data, used by this vault to read Ankama's in-game books and quests. |
+| [api.dofusdb.fr](https://dofusdb.fr/) | fan site | [[DofusDB]] | [[#api.dofusdb.fr\|858]] | 523 | A fan database of Dofus game data, used by this vault to read Ankama's in-game books and quests. |
 | [krosmoz.com](https://www.krosmoz.com/) | Ankama | - | [[#krosmoz.com\|433]] | 109 | - |
-| [dofuswiki.fandom.com](https://dofuswiki.fandom.com/) | fan site | [[Dofus wiki (English)]], [[Dofus wiki (French)]] | [[#dofuswiki.fandom.com\|379]] | 273 | The biggest Dofus wiki, good for quests and in-game books.; A small French Dofus wiki. |
+| [dofuswiki.fandom.com](https://dofuswiki.fandom.com/) | fan site | [[Dofus wiki (English)]], [[Dofus wiki (French)]] | [[#dofuswiki.fandom.com\|380]] | 273 | The biggest Dofus wiki, good for quests and in-game books.; A small French Dofus wiki. |
 | [krosmoz.fandom.com](https://krosmoz.fandom.com/) | fan site | [[Krosmoz wiki (English)]], [[Krosmoz wiki (French)]] | [[#krosmoz.fandom.com\|250]] | 633 | A small but well sourced English wiki with a referenced timeline.; The richest fan wiki for story and years; some pages were removed in 2026. |
+| [krosarchive.es](https://krosarchive.es/) | other | - | [[#krosarchive.es\|104]] | 71 | - |
 | [wakfu.fandom.com](https://wakfu.fandom.com/) | fan site | [[Wakfu wiki (Fandom English)]], [[Wakfu wiki (Fandom French)]], [[Wakfu wiki (Fandom German)]], [[Wakfu wiki (Fandom Spanish)]] | [[#wakfu.fandom.com\|77]] | 265 | The older Wakfu wiki, kept on Fandom after wiki.gg appeared.; A small French Wakfu wiki.; A small German Wakfu wiki.; A Spanish Wakfu wiki. |
 | [wakfu.wiki.gg](https://wakfu.wiki.gg/) | fan site | [[Wakfu wiki (wiki.gg)]] | [[#wakfu.wiki.gg\|73]] | 147 | The largest and most active English Wakfu wiki. |
 | [fr.wikipedia.org](https://fr.wikipedia.org/) | other | - | [[#fr.wikipedia.org\|60]] | 196 | - |
@@ -35,8 +36,9 @@ Every web page that the notes cite: 2688 pages on 151 sites. Click a page to ope
 | [ashes.wakfulesgardiens.com](https://ashes.wakfulesgardiens.com/en/home) | fan site | [[ASHES]] | [[#ashes.wakfulesgardiens.com\|8]] | 3 | A fan project that rebuilt the closed game Wakfu The Guardians, with a wiki about its story. |
 | [en.wikipedia.org](https://en.wikipedia.org/) | other | - | [[#en.wikipedia.org\|8]] | 110 | - |
 | [gamosaurus.com](https://www.gamosaurus.com/) | other | - | [[#gamosaurus.com\|8]] | 27 | - |
+| [krosmaga.com](http://www.krosmaga.com/) | other | - | [[#krosmaga.com\|8]] | 6 | - |
 | [otakia.com](https://www.otakia.com/) | other | - | [[#otakia.com\|7]] | 18 | - |
-| [store.steampowered.com](https://store.steampowered.com/) | other | - | [[#store.steampowered.com\|5]] | 99 | - |
+| [store.steampowered.com](https://store.steampowered.com/) | other | - | [[#store.steampowered.com\|5]] | 221 | - |
 | [cdn.1j1ju.com](https://cdn.1j1ju.com/) | other | - | [[#cdn.1j1ju.com\|4]] | 7 | - |
 | [dofus-rp.fandom.com](https://dofus-rp.fandom.com/fr/wiki/Wiki_Role_Play_Dofus) | fan site | [[Dofus RP wiki (French)]] | [[#dofus-rp.fandom.com\|4]] | 4 | A French wiki on the lore of DOFUS, made for role play. |
 | [en.1jour-1jeu.com](https://en.1jour-1jeu.com/) | other | - | [[#en.1jour-1jeu.com\|4]] | 6 | - |
@@ -47,6 +49,7 @@ Every web page that the notes cite: 2688 pages on 151 sites. Click a page to ope
 | [boardgamegeek.com](https://boardgamegeek.com/) | other | - | [[#boardgamegeek.com\|3]] | 7 | - |
 | [breakflip.com](https://www.breakflip.com/) | other | - | [[#breakflip.com\|3]] | 4 | - |
 | [dl.ak.ankama.com](http://www.dl.ak.ankama.com/) | Ankama | - | [[#dl.ak.ankama.com\|3]] | 2 | - |
+| [dofuspourlesnoobs.com](https://www.dofuspourlesnoobs.com/) | fan site | [[Dofus pour les Noobs]] | [[#dofuspourlesnoobs.com\|3]] | 2 | A French Dofus guide site with almost all quests; no lore section. |
 | [everybodywiki.com](https://everybodywiki.com/) | other | - | [[#everybodywiki.com\|3]] | 4 | - |
 | [gamebiz.jp](https://gamebiz.jp/) | other | - | [[#gamebiz.jp\|3]] | 2 | - |
 | [github.com](https://github.com/) | other | - | [[#github.com\|3]] | 47 | - |
@@ -96,7 +99,6 @@ Every web page that the notes cite: 2688 pages on 151 sites. Click a page to ope
 | [dixiesunnews.com](https://dixiesunnews.com/) | other | - | [[#dixiesunnews.com\|1]] | 2 | - |
 | [dlh.net](https://www.dlh.net/) | other | - | [[#dlh.net\|1]] | 3 | - |
 | [dofus-la-serie.com](http://www.dofus-la-serie.com/) | other | - | [[#dofus-la-serie.com\|1]] | 1 | - |
-| [dofuspourlesnoobs.com](https://www.dofuspourlesnoobs.com/) | fan site | [[Dofus pour les Noobs]] | [[#dofuspourlesnoobs.com\|1]] | 1 | A French Dofus guide site with almost all quests; no lore section. |
 | [eurogamer.de](https://www.eurogamer.de/) | other | - | [[#eurogamer.de\|1]] | 2 | - |
 | [ewdn.com](https://www.ewdn.com/) | other | - | [[#ewdn.com\|1]] | 1 | - |
 | [fictionalcrossover.fandom.com](https://fictionalcrossover.fandom.com/) | other | - | [[#fictionalcrossover.fandom.com\|1]] | 1 | - |
@@ -125,7 +127,6 @@ Every web page that the notes cite: 2688 pages on 151 sites. Click a page to ope
 | [jeuxvideo.com](https://www.jeuxvideo.com/) | other | - | [[#jeuxvideo.com\|1]] | 2 | - |
 | [journaldujapon.com](https://www.journaldujapon.com/) | other | - | [[#journaldujapon.com\|1]] | 3 | - |
 | [journalventilo.fr](https://www.journalventilo.fr/) | other | - | [[#journalventilo.fr\|1]] | 3 | - |
-| [krosmaga.com](http://www.krosmaga.com/) | other | - | [[#krosmaga.com\|1]] | 1 | - |
 | [liberdistri.com](https://www.liberdistri.com/) | other | - | [[#liberdistri.com\|1]] | 3 | - |
 | [littlebiganimation.eu](https://littlebiganimation.eu/) | other | - | [[#littlebiganimation.eu\|1]] | 3 | - |
 | [mangaupdates.com](https://www.mangaupdates.com/) | other | - | [[#mangaupdates.com\|1]] | 2 | - |
@@ -148,6 +149,7 @@ Every web page that the notes cite: 2688 pages on 151 sites. Click a page to ope
 | [senscritique.com](https://www.senscritique.com/) | other | - | [[#senscritique.com\|1]] | 1 | - |
 | [sfmag.net](https://www.sfmag.net/) | other | - | [[#sfmag.net\|1]] | 3 | - |
 | [simonandschuster.com](https://www.simonandschuster.com/) | other | - | [[#simonandschuster.com\|1]] | 1 | - |
+| [staticns.ankama.com](https://staticns.ankama.com/) | Ankama | - | [[#staticns.ankama.com\|1]] | 3 | - |
 | [support.na.square-enix.com](https://support.na.square-enix.com/) | other | - | [[#support.na.square-enix.com\|1]] | 1 | - |
 | [tentonhammer.com](https://www.tentonhammer.com/) | other | - | [[#tentonhammer.com\|1]] | 1 | - |
 | [terminalgamer.com](https://terminalgamer.com/) | other | - | [[#terminalgamer.com\|1]] | 1 | - |
@@ -239,6 +241,7 @@ Every web page that the notes cite: 2688 pages on 151 sites. Click a page to ope
 | [CRA](https://api.dofusdb.fr/documents/229) | [[Cras]] |
 | [The Treechnid Forest](https://api.dofusdb.fr/documents/23) | [[Arachnees]], [[Soft Oak]], [[Treechnid Forest]], [[Treechnids]] |
 | [ECAFLIP](https://api.dofusdb.fr/documents/231) | [[Ecaflips]] |
+| [Pandawa](https://api.dofusdb.fr/documents/237) | [[Pandawa (god)]] |
 | [SADIDA](https://api.dofusdb.fr/documents/239) | [[Masqueraiders]] |
 | [EUGOR (alias SRAM)](https://api.dofusdb.fr/documents/240) | [[Rogue god alias in Portuguese]], [[Translation notes]] |
 | [DOFUS book: The Protectors of the Months](https://api.dofusdb.fr/documents/241) | [[Hecate]], [[Jiva]], [[Maimane]], [[Maimane seals the wicked emotions]], [[Menalt]], [[Pouchecot]], [[Protectors of the Months]], [[Raval]], [[Rosal]], [[Silouate]], [[Silvosse]], [[Silvosse turns lumberjacks into Treechnids]], [[Soft Oak]], [[Sumens]], [[Ulgrude]], [[Ulgrude declares his love to Jiva]], [[What Hecate was before her month]] |
@@ -1723,6 +1726,7 @@ Every web page that the notes cite: 2688 pages on 151 sites. Click a page to ope
 | [DOFUS quest dialogue: One Fogornleg Without Salt, Please](https://dofuswiki.fandom.com/wiki/One_Fogornleg_Without_Salt%2C_Please) | [[Elturt]] |
 | [DOFUS quest dialogue: Opposing the Opposition](https://dofuswiki.fandom.com/wiki/Opposing_the_Opposition) | [[Oto Mustam]] |
 | [DOFUS quest dialogue: Painting the Town Bread](https://dofuswiki.fandom.com/wiki/Painting_the_Town_Bread) | [[Founding of Bonta]] |
+| [DOFUS quest: Pandala: Its Goddess](https://dofuswiki.fandom.com/wiki/Pandala:_Its_Goddess) | [[Pandawa (god)]] |
 | [DOFUS quest dialogue: Pandala Awakens](https://dofuswiki.fandom.com/wiki/Pandala_Awakens) | [[Doukwang]] |
 | [DOFUS quest dialogue: Passing Test](https://dofuswiki.fandom.com/wiki/Passing_Test) | [[Beldarion]], [[Dardondakal]], [[Dofus of Kings]], [[Externam]] |
 | [English DOFUS wiki: Piwis](https://dofuswiki.fandom.com/wiki/Piwi) | [[Piwis]] |
@@ -2109,6 +2113,115 @@ Every web page that the notes cite: 2688 pages on 151 sites. Click a page to ope
 | [Krosmoz wiki: Ewesson Smisse](https://krosmoz.fandom.com/wiki/Ewesson_Smisse) | [[Birthdays]] |
 | [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline) | [[Adoption of Homar Cherif]], [[Adventure of Nomekop]], [[Age of the Dofus]], [[Alibert tells the Ogrest legend]], [[Allister's Guild]], [[Anathar journal of 17 Javian 960]], [[Arrival of the first adventurers]], [[Arrival of the gods in the Krosmoz]], [[Arrival of the Mechasms]], [[Battle of Mount Zinit]], [[Beginning of the Waven era]], [[Birth of Amalia]], [[Birth of Bolgrot]], [[Birth of Cleophee]], [[Birth of Evangelyne]], [[Birth of Goultard]], [[Birth of Joris Jurgen]], [[Birth of Kriss la Krass]], [[Birth of Noximilien]], [[Birth of Percedal]], [[Birth of the Six Eliatrope Dofus]], [[Births of Ruel and Alibert]], [[Black Ink and Elaine start pirating]], [[Black Knight]], [[Capture of Uk'Not'Allag]], [[Coronation of Allister]], [[Coronation of the Queen of Thieves]], [[Crail joins the Guardians]], [[Crail receives the Crimson Dofus]], [[Crail takes a Dofus from Dark Vlad]], [[Creation of Ogrest]], [[Creation of the kama]], [[Creation of the Krosmoz]], [[Creation of the Primordial Dofus]], [[Creation of the Tormentor]], [[Creation of the World of Ten]], [[Crimson Dawn]], [[Crocosec]], [[Dathura leaves Aguabrial]], [[Death of Allister]], [[Death of Dardondakal]], [[Death of Solar]], [[Deaths of Bolgrot and Rykke Errel]], [[Disappearance of Bonta and Brakmar]], [[Disappearance of Lethaline Sigisbul]], [[Discovery of Pandala Island]], [[Djaul captures Jiva]], [[Dreggon invasion of Amakna]], [[Eliatrope children at the flight from the home planet]], [[Eliatrope Exodus]], [[End of the Long Descendre]], [[Enutrof (god)]], [[Era of Wakfu]], [[Events of Lance Dur]], [[Events of Remington and Maskemane]], [[Events of Wakfu season 3]], [[Exile of the Porkass]], [[Fallanster]], [[Fallanster carries the shackles to Astrub]], [[Feuille]], [[Firefoux]], [[Firefoux's adventure]], [[First invasion of the Shushus]], [[Foggernauts discover Stasis]], [[Founding of Bonta]], [[Founding of Boundwons]], [[Founding of Brakmar]], [[Founding of the Brotherhood of the Tofu]], [[Founding of the Guardians Brotherhood]], [[Founding of the Vili Colony]], [[Freezing of Frigost]], [[Frigost Agricultural Competition]], [[Gods and demons pact]], [[Great disturbance of the Black Fire]], [[Great Wave]], [[Hands of Eniripsa quest]], [[Harebourg stops time on Frigost]], [[He Who Must Not Be Named]], [[Helsephine]], [[Homar Cherif]], [[Homar Cherif turns evil]], [[Hormonde]], [[Issering kills Count Saverne]], [[Issering the Handyman]], [[Javian]], [[Jiva]], [[Jiva succeeds Solar]], [[Jiva's ransom for the Eliatrope Dofus]], [[Justice Knight story in WAKFU Heroes]], [[Kabrok becomes the Black Crow]], [[Karibd]], [[Karibd and Silar find an Eliatrope book]], [[Karibd and Silar open a portal to Shukrute]], [[Katar]], [[Kerubim saves King Abrazif]], [[Kerubim tells Joris his adventures]], [[Kriss Krass starts in Gobbowl]], [[Lethaline Sigisbul]], [[Maimane seals the wicked emotions]], [[N arrives on Sakai Island]], [[Nao]], [[Nomekop]], [[Nox's Discovery of the Eliacube]], [[Ogrest reunites the six Dofus]], [[Ogrest sets out for the Dofus]], [[One More Gate events]], [[Oropo's battle for the Eliacube]], [[Pandhravan's adventure in Pandala]], [[Penal code of the year 911]], [[Percimol's adventure]], [[Porkass]], [[Possession of Lukryh Leuk]], [[Poupo becomes Governor of Nao]], [[Poupo Mogrovejo]], [[Primitive Age]], [[Qilby's Release]], [[Raval founds the Rogue clan]], [[Reactivation of the Eliacube]], [[Rebirth of Grougaloragran and Chibi]], [[Rebirth of Yugo and Adamai]], [[Rediscovery of Frigost]], [[Resurrection of Katar]], [[Return of Julith]], [[Revival of Dathura]], [[Rosal cures Silouate]], [[Rushu's fratricide]], [[Rykke Errel befriends Bolgrot]], [[Sacrier's ascension]], [[Sakai Island]], [[Second Crimson Dawn]], [[Shadofang reaches Forfut Village]], [[Shakapark adventure on Oma Island]], [[Shushu Invasion of Amakna]], [[Silar]], [[Silas and the Tears of Blood]], [[Silouate]], [[Silouate ravages the fields]], [[Silvosse]], [[Silvosse turns lumberjacks into Treechnids]], [[Soft Oak saves Feuille]], [[Start of the DOFUS MMORPG]], [[Start of the Era of Wakfu]], [[Start of the WAKFU MMORPG]], [[Story of Brumen Tinctorias]], [[Story of Les Kamas de la soif]], [[Tangomango Howl of the Monkey story]], [[Tenebre]], [[Tenebre becomes the Black Knight]], [[Theft of Orgonax's Heart]], [[Theft of the Primordial Dofus]], [[Tormentor]], [[Uk'Not'Allag escapes Amakna prison]], [[Ulgrude declares his love to Jiva]], [[Ulgrude succeeds Menalt]], [[Vald or Dark Vlad as Arty's friend]], [[Wabbit invasion of Lenald Island]], [[Wakfu Raiders parallel story]], [[Warm Seas]], [[Was the World of Twelve empty when the gods came]], [[When the Oropo battle for the Eliacube happens]], [[Who loved Helsephine]], [[Xelor's Clock]], [[Year 0]], [[Year Allister became king]], [[Year Ogrest began gathering the Dofus]], [[Yugo's Coronation]], [[Zatoishwan]], [[Zatoishwan's adventure]] |
 | [Krosmoz wiki, Wakfu: Les Gardiens](https://krosmoz.fandom.com/wiki/Wakfu:_Les_Gardiens) | [[N]], [[Wakfu The Guardians]] |
+
+## krosarchive.es
+
+| Page | Cited in |
+|---|---|
+| [Quentin Flush](https://krosarchive.es/EN/profile/s1-dks1-22) | [[Quentin Flush]] |
+| [Percimol](https://krosarchive.es/EN/profile/s1-dks1-25) | [[Percimol]] |
+| [Goultard](https://krosarchive.es/EN/profile/s1-dks1-27) | [[Goultard]] |
+| [Remington Smisse](https://krosarchive.es/EN/profile/s1-dks1-3) | [[Remington Smisse]] |
+| [Bill Tell](https://krosarchive.es/EN/profile/s1-dks1-7) | [[Bill Tell]] |
+| [Jems Blond](https://krosarchive.es/EN/profile/s1-dks1-8) | [[Jems Blond]] |
+| [Captain Amakna](https://krosarchive.es/EN/profile/s1-duel-1) | [[Captain Amakna]] |
+| [Merkator](https://krosarchive.es/EN/profile/s1-duel-2) | [[Merkator]] |
+| [Amalia](https://krosarchive.es/EN/profile/s1-exf-2) | [[Amalia Sheran Sharm]] |
+| [Evangelyne](https://krosarchive.es/EN/profile/s1-exf-3) | [[Evangelyne]] |
+| [Nox](https://krosarchive.es/EN/profile/s1-exf-4) | [[Nox]] |
+| [Ruel Stroud](https://krosarchive.es/EN/profile/s1-exf-5) | [[Ruel Stroud]] |
+| [Percedal](https://krosarchive.es/EN/profile/s1-exf-6) | [[Percedal]] |
+| [Yugo](https://krosarchive.es/EN/profile/s1-exf-7) | [[Yugo]] |
+| [Goultard the Barbarian](https://krosarchive.es/EN/profile/s1-exf-8) | [[Goultard]] |
+| [Count Harebourg](https://krosarchive.es/EN/profile/s1-frig-1) | [[Count Harebourg]] |
+| [Lumino](https://krosarchive.es/EN/profile/s1-multi-1) | [[Lumino]] |
+| [Krobax](https://krosarchive.es/EN/profile/s1-multi-2) | [[Krobax]] |
+| [Skale](https://krosarchive.es/EN/profile/s1-multi-3) | [[Skale]] |
+| [Trank](https://krosarchive.es/EN/profile/s1-multi-4) | [[Trank]] |
+| [Beelzebug](https://krosarchive.es/EN/profile/s1-multi-5) | [[Beelzebug]] |
+| [Shadow](https://krosarchive.es/EN/profile/s1-multi-6) | [[Shadow]] |
+| [Gein](https://krosarchive.es/EN/profile/s2-dks2-25) | [[Gein]] |
+| [Adamai](https://krosarchive.es/EN/profile/s2-dks2-26) | [[Adamai]] |
+| [Qilby](https://krosarchive.es/EN/profile/s2-dks2-27) | [[Qilby]] |
+| [Queen of Thieves](https://krosarchive.es/EN/profile/s2-duel2-1) | [[Queen of Thieves]] |
+| [King Nidas](https://krosarchive.es/EN/profile/s2-duel2-2) | [[Nidas]] |
+| [Qilby - Traitor](https://krosarchive.es/EN/profile/s2-exf2-1) | [[Qilby]] |
+| [Yugo - Young King](https://krosarchive.es/EN/profile/s2-exf2-2) | [[Yugo]] |
+| [Adamai - Dragon](https://krosarchive.es/EN/profile/s2-exf2-3) | [[Adamai]] |
+| [Phaeris - Devastated](https://krosarchive.es/EN/profile/s2-exf2-4) | [[Phaeris]] |
+| [Cleophee](https://krosarchive.es/EN/profile/s2-exf2-5) | [[Cleophee]] |
+| [Percedal - Percylax](https://krosarchive.es/EN/profile/s2-exf2-6) | [[Percedal]] |
+| [Grampy](https://krosarchive.es/EN/profile/s2-kerub-1) | [[Kerubim Crepin]] |
+| [Joris](https://krosarchive.es/EN/profile/s2-kerub-2) | [[Joris Jurgen]] |
+| [Kerub Crepin](https://krosarchive.es/EN/profile/s2-kerub-3) | [[Kerubim Crepin]] |
+| [Lou](https://krosarchive.es/EN/profile/s2-kerub-4) | [[Lou]] |
+| [Djaul](https://krosarchive.es/EN/profile/s3-dark-1) | [[Djaul]] |
+| [Dark Vlad](https://krosarchive.es/EN/profile/s3-dark-2) | [[Dark Vlad]] |
+| [Kriss Krass](https://krosarchive.es/EN/profile/s3-dark-3) | [[Kriss Krass]] |
+| [Black Crow](https://krosarchive.es/EN/profile/s3-dark-4) | [[Kabrok]] |
+| [Vampyro](https://krosarchive.es/EN/profile/s3-dark-5) | [[Vampyro]] |
+| [Katar](https://krosarchive.es/EN/profile/s3-dark-6) | [[Katar]] |
+| [Crocabulia](https://krosarchive.es/EN/profile/s3-dks3-10) | [[Crocabulia]] |
+| [Minotoror](https://krosarchive.es/EN/profile/s3-dks3-15) | [[Minotoror]] |
+| [Otomai](https://krosarchive.es/EN/profile/s3-dks3-16) | [[Otomai]] |
+| [Moon](https://krosarchive.es/EN/profile/s3-dks3-6) | [[Moon (monkey)]] |
+| [Dark Vlad - Karnated](https://krosarchive.es/EN/profile/s3-exf3-1) | [[Dark Vlad]] |
+| [Yugo - Unleashed](https://krosarchive.es/EN/profile/s3-exf3-2) | [[Yugo]] |
+| [Ogrest - Child](https://krosarchive.es/EN/profile/s3-exf3-3) | [[Ogrest]] |
+| [Joris - Master](https://krosarchive.es/EN/profile/s3-exf3-5) | [[Joris Jurgen]] |
+| [Grougaloragran - Old](https://krosarchive.es/EN/profile/s3-exf3-6) | [[Grougaloragran]] |
+| [Grampy - Shopkeeper](https://krosarchive.es/EN/profile/s3-exf3-7) | [[Kerubim Crepin]] |
+| [Darkli Moon](https://krosarchive.es/EN/profile/s3-exf3-8) | [[Moon (monkey)]] |
+| [Le Chouque](https://krosarchive.es/EN/profile/s3-piwate-1) | [[LeChouque]] |
+| [Royal Tofu](https://krosarchive.es/EN/profile/s3-qst-1) | [[Royal Tofu]] |
+| [Royal Gobball](https://krosarchive.es/EN/profile/s3-qst-2) | [[Royal Gobball]] |
+| [Skidmonk](https://krosarchive.es/EN/profile/s4-cpk-14) | [[Lore Told by the Krosmaster Figures]] |
+| [Sphincter Cell](https://krosarchive.es/EN/profile/s4-cpk-2) | [[Sphincter Cell]] |
+| [Anathar](https://krosarchive.es/EN/profile/s4-duel3-1) | [[Anathar]] |
+| [Krosmaster card: Justice Knight Jr](https://krosarchive.es/EN/profile/s4-duel3-2) | [[Justice Knight]], [[Lore Told by the Krosmaster Figures]] |
+| [Maskemane - Classic](https://krosarchive.es/EN/profile/s4-exf4-1) | [[Maskemane]] |
+| [Maskemane - Coward](https://krosarchive.es/EN/profile/s4-exf4-2) | [[Maskemane]] |
+| [Krosmaster card: Julith](https://krosarchive.es/EN/profile/s4-ks4-1) | [[Julith Jurgen]], [[Lore Told by the Krosmaster Figures]] |
+| [Krosmaster card: Lilotte](https://krosarchive.es/EN/profile/s4-ks4-2) | [[Lilotte]], [[Lore Told by the Krosmaster Figures]] |
+| [Marline](https://krosarchive.es/EN/profile/s4-ks4-3) | [[Lore Told by the Krosmaster Figures]] |
+| [Krosmaster card: Grampy - Protector](https://krosarchive.es/EN/profile/s4-ks4-4) | [[Kerubim Crepin]], [[Lore Told by the Krosmaster Figures]] |
+| [Joris - Swashbuckler](https://krosarchive.es/EN/profile/s4-ks4-5) | [[Joris Jurgen]], [[Lore Told by the Krosmaster Figures]] |
+| [Krosmaster card: Jahash](https://krosarchive.es/EN/profile/s4-ks4-6) | [[Jahash Jurgen]], [[Lore Told by the Krosmaster Figures]] |
+| [Krosmaster card: Khan Karkass](https://krosarchive.es/EN/profile/s4-ks4-7) | [[Khan Karkass]], [[Lore Told by the Krosmaster Figures]] |
+| [Krosmaster card: Bakara](https://krosarchive.es/EN/profile/s4-ks4-8) | [[Bakara Jurgen]], [[Lore Told by the Krosmaster Figures]] |
+| [Krosmaster card: Percimol - Controlled](https://krosarchive.es/EN/profile/s4-oav-1) | [[Lore Told by the Krosmaster Figures]], [[Percimol]] |
+| [Ush](https://krosarchive.es/EN/profile/s4-oav-2) | [[Ush Galesh]] |
+| [Remington Smisse - Mercenary](https://krosarchive.es/EN/profile/s4-oav-3) | [[Remington Smisse]] |
+| [Yugo - Exalted](https://krosarchive.es/EN/profile/s4-oav-4) | [[Yugo]] |
+| [Krosmaster card: Maskemane - Psychopath](https://krosarchive.es/EN/profile/s4-oav-5) | [[Lore Told by the Krosmaster Figures]], [[Maskemane]] |
+| [Krosmaster card: Atcham](https://krosarchive.es/EN/profile/s4-oav-6) | [[Atcham Crepin]], [[Lore Told by the Krosmaster Figures]] |
+| [Krosmaster card: Arno Kelse](https://krosarchive.es/EN/profile/s5-bouf-10) | [[Gobbowl]], [[Lore Told by the Krosmaster Figures]] |
+| [Krosmaster card: Simon Jean](https://krosarchive.es/EN/profile/s5-bouf-5) | [[Gobbowl]] |
+| [Krosmaster card: Marty Nee](https://krosarchive.es/EN/profile/s5-bouf-8) | [[Gobbowl]] |
+| [Missiz Freezz](https://krosarchive.es/EN/profile/s5-wild-14) | [[Missiz Freezz]] |
+| [Krosmaster card: Grougalorasalar](https://krosarchive.es/EN/profile/s5-wild-15) | [[Grougalorasalar]], [[Lore Told by the Krosmaster Figures]] |
+| [Krosmaster card: Dragon Pig](https://krosarchive.es/EN/profile/s5-wild-16) | [[Dragon Pig]], [[Lore Told by the Krosmaster Figures]] |
+| [Moowolf](https://krosarchive.es/EN/profile/s5-wild-6) | [[Moowolf]] |
+| [Groarg Gamel](https://krosarchive.es/EN/profile/s5-wild-8) | [[Lore Told by the Krosmaster Figures]] |
+| [Mishell](https://krosarchive.es/EN/profile/s6-botf-10) | [[Mishell]] |
+| [Oropo](https://krosarchive.es/EN/profile/s6-botf-11) | [[Oropo]] |
+| [Krosmaster card: Ruel - Drhellzerker](https://krosarchive.es/EN/profile/s6-botf-14) | [[Lore Told by the Krosmaster Figures]], [[Ruel Stroud]] |
+| [Krosmaster card: Flopin](https://krosarchive.es/EN/profile/s6-botf-15) | [[Flopin]], [[Lore Told by the Krosmaster Figures]] |
+| [Elely](https://krosarchive.es/EN/profile/s6-botf-16) | [[Elely]] |
+| [Arpagone - Young](https://krosarchive.es/EN/profile/s6-botf-2) | [[Arpagone]] |
+| [Krosmaster card: Anesthesia](https://krosarchive.es/EN/profile/s6-botf-4) | [[Lore Told by the Krosmaster Figures]], [[Toxine]] |
+| [Krosmaster card: Hemorrhage](https://krosarchive.es/EN/profile/s6-botf-5) | [[Toxine]] |
+| [Krosmaster card: Necrosis](https://krosarchive.es/EN/profile/s6-botf-6) | [[Toxine]] |
+| [Toxine](https://krosarchive.es/EN/profile/s6-botf-7) | [[Toxine]] |
+| [Krosmaster card: Arpagone - Old](https://krosarchive.es/EN/profile/s6-exf6-1) | [[Arpagone]], [[Lore Told by the Krosmaster Figures]] |
+| [Soft Oak - Young](https://krosarchive.es/EN/profile/s7-gg-5) | [[Soft Oak]] |
+| [Justice Knight](https://krosarchive.es/EN/profile/s7-ks7-1) | [[Justice Knight]] |
+| [Krosmaster card: Anathar](https://krosarchive.es/EN/profile/s7-ks7-2) | [[Anathar]], [[Lore Told by the Krosmaster Figures]] |
+| [Ogrest](https://krosarchive.es/EN/profile/s7-ks7-5) | [[Ogrest]] |
+| [Krosmaster card: Dardondakal](https://krosarchive.es/EN/profile/s7-ks7-6) | [[Dardondakal]], [[Lore Told by the Krosmaster Figures]] |
+| [Percedal - Protector](https://krosarchive.es/EN/profile/s7-ks7-7) | [[Percedal]] |
+| [Percedal - Divine](https://krosarchive.es/EN/profile/s7-ks7-8) | [[Percedal]] |
+| [KrosArchive](https://krosarchive.es/EN/seasons) | [[Lore Told by the Krosmaster Figures]] |
 
 ## wakfu.fandom.com
 
@@ -2779,6 +2892,19 @@ Every web page that the notes cite: 2688 pages on 151 sites. Click a page to ope
 | [Gamosaurus: interview of Kewl, 2022](https://www.gamosaurus.com/jeux/dofus/un-nouveau-jeu-a-linterieur-de-dofus-kewl-game-designer-ankama) | [[DOFUS (MMORPG)]], [[Krosmaga]], [[Lorko]] |
 | [Gamosaurus, 2021-04-14](https://www.gamosaurus.com/jeux/dofus/wakfu-les-gardiens-le-mmorpg-est-de-retour) | [[Wakfu The Guardians]] |
 
+## krosmaga.com
+
+| Page | Cited in |
+|---|---|
+| [http://www.krosmaga.com](http://www.krosmaga.com) | [[Krosmaga]] |
+| [Ankama: Focus Dieu Sadida, 16 September 2016](https://web.archive.org/web/20161017221314/https://www.krosmaga.com/fr/actualites/news/586677-focus-dieu-sadida) (archived copy) | [[Sadida (god)]] |
+| [Ankama: Focus Dieu Sacrieur, 9 September 2016](https://web.archive.org/web/20161017221400/https://www.krosmaga.com/fr/actualites/news/586529-focus-dieu-sacrieur) (archived copy) | [[Sacrier (god)]] |
+| [Ankama: La pelle des profondeurs, parts 1](https://web.archive.org/web/20170525134806/https://www.krosmaga.com/fr/actualites/news/694425-pelle-profondeurs) (archived copy) | [[Enutrofs]], [[Krosmaga]], [[Necromes]], [[The Deep Shovel - How the Necromes Were Freed]] |
+| [Ankama: Deep Shovel, part 1 (English, archived)](https://web.archive.org/web/20170611024935/https://www.krosmaga.com/fr/actualites/news/694433-deep-shovel) (archived copy) | [[The Deep Shovel - How the Necromes Were Freed]] |
+| [2](https://web.archive.org/web/20170617060106/https://www.krosmaga.com/fr/actualites/news/694841-pelle-profondeurs-libere-delivre) (archived copy) | [[Enutrofs]], [[Krosmaga]], [[Necromes]], [[The Deep Shovel - How the Necromes Were Freed]] |
+| [Ankama: Deep Shovel, part 2 (English, archived)](https://web.archive.org/web/20170702182537/https://www.krosmaga.com/fr/actualites/news/694840-deep-shovel-released-delivered) (archived copy) | [[The Deep Shovel - How the Necromes Were Freed]] |
+| [Ankama: Nécromes et Paladirs, 28 June 2017](https://web.archive.org/web/20170703111711/https://www.krosmaga.com/fr/actualites/news/714663-necromes-paladirs-ligne) (archived copy) | [[Krosmaga]], [[Necromes]], [[The Deep Shovel - How the Necromes Were Freed]] |
+
 ## otakia.com
 
 | Page | Cited in |
@@ -2799,7 +2925,7 @@ Every web page that the notes cite: 2688 pages on 151 sites. Click a page to ope
 | [Steam: Waven](https://store.steampowered.com/app/2343650/) | [[New Tales]] |
 | [Steam: Krosfighter](https://store.steampowered.com/app/2635820/Krosfighter/) | [[Krosfighter]] |
 | [Savara](https://store.steampowered.com/app/3021630/) | [[Astrub]], [[Black Dofus]], [[Bonk]], [[Bonta]], [[Brakmar]], [[Cabotine]], [[Demigods]], [[Dimension of Iop]], [[Dofus]], [[Dragons (people)]], [[Dragoturkeys]], [[Dualine]], [[Frigost Island]], [[Gargoylar]], [[Gods]], [[Iop (god)]], [[Karn]], [[Moowolf]], [[Okarus]], [[Osamodas (god)]], [[Poultragons]], [[Puginokos]], [[Rhinobutos]], [[Ryusalars]], [[Savara]], [[Savara (video game)]], [[Savara - Talks with Bonk]], [[Savara - Talks with Dualine]], [[Savara - Talks with Karn]], [[Savara - Talks with Tim]], [[Savara - The heir of the god Iop]], [[Scaraleaves]], [[Stories of the Badges in Savara]], [[Tim Vik]] |
-| [KROSMAGA](https://store.steampowered.com/app/609940/) | [[Arpagone]], [[Black Bump]], [[Brotherhood of the Forgotten]], [[Cancane]], [[Cra (god)]], [[Dathura]], [[Ecaflip (god)]], [[Echo]], [[Eniripsa (god)]], [[Enutrof (god)]], [[Feca (god)]], [[Gods]], [[Ingloriom]], [[Iop (god)]], [[Krosmaga]], [[KROSMAGA - Ecaflip invents a game for the gods]], [[Lines of the Gods and Rushu in KROSMAGA]], [[Mishell]], [[Oropo]], [[Poo]], [[Rushu]], [[Sacrier (god)]], [[Sadida (god)]], [[Silos]], [[Sram (god)]], [[Toxine]], [[Xelor (god)]] |
+| [KROSMAGA](https://store.steampowered.com/app/609940/) | [[Adamai]], [[Alibert]], [[Amalia Sheran Sharm]], [[Anathar]], [[Arachnees]], [[Arpagone]], [[Atcham Crepin]], [[Az]], [[Bakara Jurgen]], [[Beelzebug]], [[Bellaphones]], [[Bill Tell]], [[Black Bump]], [[Boowolves]], [[Boris Eca]], [[Bow Meows]], [[Brotherhood of the Forgotten]], [[Bworks]], [[Cancane]], [[Chafers]], [[Cleophee]], [[Count Harebourg]], [[Cra (god)]], [[Cracklers]], [[Crail]], [[Cras]], [[Dark Vlad]], [[Dathura]], [[Dragon Pig]], [[Drhellers]], [[Ecaflip (god)]], [[Ecaflips]], [[Echo]], [[Ejipe]], [[Elely]], [[Empress Galantine]], [[Eniripsa (god)]], [[Eniripsas]], [[Enutrof (god)]], [[Eratz]], [[Evangelyne]], [[Excarnus]], [[Feca (god)]], [[Fecas]], [[Flopin]], [[Gobball War Chief]], [[Gobballs]], [[Gods]], [[Goultard]], [[Grambos]], [[Grany Smisse]], [[Grougaloragran]], [[Grufon]], [[Ignemikhal]], [[Indie]], [[Ingloriom]], [[Iop (god)]], [[Iops]], [[Jahash Jurgen]], [[Jellies]], [[Jems Blond]], [[Joris Jurgen]], [[Julith Jurgen]], [[Justice Knight]], [[Kabrok]], [[Katar]], [[Kerubim Crepin]], [[Khan Karkass]], [[King Jellix]], [[Kokokos]], [[Kraloves]], [[Kriss Krass]], [[Krobax]], [[Krosmaga]], [[KROSMAGA - Ecaflip invents a game for the gods]], [[Larvae]], [[Lilotte]], [[Lines of the Gods and Rushu in KROSMAGA]], [[Lou]], [[Lumino]], [[Magmog]], [[Mandhal]], [[Many]], [[Maskemane]], [[Maude]], [[Merkator]], [[Miranda]], [[Mishell]], [[Misses Ugly]], [[Missiz Freezz]], [[Moogrrs]], [[Moon (monkey)]], [[Moskitos]], [[Moumoune Stroud]], [[Necromes]], [[Nomekop]], [[Nox]], [[Noxines]], [[Ogivol Scalarcin]], [[Ogrest]], [[Oropo]], [[Otomai]], [[Percedal]], [[Phaeris]], [[Piwis]], [[Polters]], [[Poo]], [[Porkass]], [[Prespics]], [[Protoflex]], [[Puddlies]], [[Pupuce]], [[Qilby]], [[Rats]], [[Remington Smisse]], [[Renate]], [[Royal Gobball]], [[Royal Tofu]], [[Ruel Stroud]], [[Rushu]], [[Sacrier (god)]], [[Sacriers]], [[Sadida (god)]], [[Sadidas]], [[Scaraleaves]], [[Shadow]], [[Shushus]], [[Sigrun]], [[Silos]], [[Sipho]], [[Skale]], [[Snappers]], [[Sphincter Cell]], [[Sram (god)]], [[Srams]], [[Taurs]], [[Tofus]], [[Toxine]], [[Trank]], [[Treechnids]], [[Trools]], [[Ush Galesh]], [[Vampyro]], [[Wa Wabbit]], [[Wabbits]], [[Welsh]], [[Whisperers]], [[Xelor (god)]], [[Xelors]], [[XII Razortime]], [[Yugo]] |
 
 ## cdn.1j1ju.com
 
@@ -2886,6 +3012,14 @@ Every web page that the notes cite: 2688 pages on 151 sites. Click a page to ope
 | [game 1](https://web.archive.org/web/20170110id_/http://dl.ak.ankama.com/games/maximini/assets/game/MaxiMini.swf) (archived copy) | [[MaxiMini]] |
 | [game 2](https://web.archive.org/web/20180319id_/http://dl.ak.ankama.com/games/maximini/maximini2.swf) (archived copy) | [[MaxiMini]] |
 | [game 3](https://web.archive.org/web/20180319id_/http://dl.ak.ankama.com/games/maximini/maximini3/bin/maximini3.swf) (archived copy) | [[MaxiMini]], [[MaxiMini - Vinz challenges the riders]] |
+
+## dofuspourlesnoobs.com
+
+| Page | Cited in |
+|---|---|
+| [Dofus pour les noobs: Calendrier de l'Avent 656](https://www.dofuspourlesnoobs.com/calendrier-de-lavent-656.html) | [[Calendar of the Twelve]] |
+| [Dofus pour les Noobs: Dévotion à Pandawa](https://www.dofuspourlesnoobs.com/devotion-a-pandawa.html) | [[Pandawa (god)]] |
+| [Dofus pour les Noobs: Pandala : sa déesse...](https://www.dofuspourlesnoobs.com/pandala--sa-deacuteesse.html) | [[Pandawa (god)]] |
 
 ## everybodywiki.com
 
@@ -3212,12 +3346,6 @@ Every web page that the notes cite: 2688 pages on 151 sites. Click a page to ope
 |---|---|
 | [http://www.dofus-la-serie.com/fr](http://www.dofus-la-serie.com/fr) | [[Dofus - The Treasures of Kerubim]] |
 
-## dofuspourlesnoobs.com
-
-| Page | Cited in |
-|---|---|
-| [Dofus pour les noobs: Calendrier de l'Avent 656](https://www.dofuspourlesnoobs.com/calendrier-de-lavent-656.html) | [[Calendar of the Twelve]] |
-
 ## eurogamer.de
 
 | Page | Cited in |
@@ -3386,12 +3514,6 @@ Every web page that the notes cite: 2688 pages on 151 sites. Click a page to ope
 |---|---|
 | [Ventilo: interview of Guillaume Pervieux, 2011-06-14](https://www.journalventilo.fr/linterview-guillaume-pervieux/) | [[David Calvo]], [[Guillaume Pervieux]], [[Islands of Wakfu]] |
 
-## krosmaga.com
-
-| Page | Cited in |
-|---|---|
-| [http://www.krosmaga.com](http://www.krosmaga.com) | [[Krosmaga]] |
-
 ## liberdistri.com
 
 | Page | Cited in |
@@ -3523,6 +3645,12 @@ Every web page that the notes cite: 2688 pages on 151 sites. Click a page to ope
 | Page | Cited in |
 |---|---|
 | [Simon & Schuster: Wakfu Manga Vol. 1-2 (read as a search excerpt)](https://www.simonandschuster.com/books/WAKFU-MANGA-VOL-1-2-COLLECTED-SET/Azra-Azra/9781684973651) | [[Ablaze]] |
+
+## staticns.ankama.com
+
+| Page | Cited in |
+|---|---|
+| [Krosmaster Arena tournament rules 2.7](https://staticns.ankama.com/comm/news/ankama/www/01_2018/cr2-7-en-1.pdf) | [[Krosmaster Arena 2.0]], [[Lore Told by the Krosmaster Figures]], [[Matthieu Berthier]] |
 
 ## support.na.square-enix.com
 
@@ -3712,6 +3840,9 @@ Mostly texts from the game files, which have no web page of their own. `through 
 | DOFUS book “Eliotrope's Portal”, the class guide in their temple, in English and French | **missing** | [[Eliotropes]] |
 | DOFUS game text, “The God-King” | **missing** | [[Eliotropes]] |
 | King Tongue 1.2.4 for Android, game files | **missing** | [[King Tongue]] |
+| Krosmaster Arena 1.9.4 for Android (March 2016), game text and names of its scenes | **missing** | [[Krosmaster Arena]] |
+| Krosmaster Arena 1.9.4, the mobile game of 2016 | **missing** | [[Lore Told by the Krosmaster Figures]] |
+| Krosmaster Arena 1.9.4, the mobile game of 2016, French text of the figure Joris - Maître | **missing** | [[Joris Jurgen]] |
 | krosmaster.com (Ankama), saved by the Internet Archive between 2015 and 2018. Each line of the table links its page | **missing** | [[Lore Told by the Krosmaster Figures]] |
 | The game itself (Xbox 360, 2011) | **missing** | [[Islands of Wakfu]] |
 | The picture | **missing** | [[Djaul]], [[Hecate]], [[Silouate]] |

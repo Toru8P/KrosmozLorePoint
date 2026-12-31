@@ -54,6 +54,20 @@ Their milk, called Mimilk, is gathered in the pastures of Amakna and put to many
 | Royal Moogrr | The Royal Pasturizer, Amakna |
 | Dominant Moogrroon | The Royal Pasturizer |
 
+### In KROSMAGA
+
+In [[Krosmaga]] the player is a god and summons them with cards.
+
+| Celestial Moogrr | Dominant Moogrr | Moogrr | Moogrroon |
+|---|---|---|---|
+| ![Celestial Moogrr in KROSMAGA](<Celestial Moogrr - KROSMAGA model.webp>) | ![Dominant Moogrr in KROSMAGA](<Dominant Moogrr - KROSMAGA model.webp>) | ![Moogrr in KROSMAGA](<Moogrr - KROSMAGA model.webp>) | ![Moogrroon in KROSMAGA](<Moogrroon - KROSMAGA model.webp>) |
+
+| Royal Moogrr |
+|---|
+| ![Royal Moogrr in KROSMAGA](<Royal Moogrr - KROSMAGA model.webp>) |
+
+*Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files.*
+
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
@@ -91,3 +105,4 @@ None found.
 - WAKFU 1.94 item text, item 9470, Munster Shovel ([WAKFU](https://www.wakfu.com/))
 - WAKFU 1.94 item text, item 19889, Ring Utan ([WAKFU](https://www.wakfu.com/))
 - [WAKFU wiki (wiki.gg): Moogrr](https://wakfu.wiki.gg/wiki/Moogrr)
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

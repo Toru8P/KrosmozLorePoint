@@ -89,6 +89,24 @@ In [[Dofus Pets (game)|Dofus Pets]], a light game, [[Otomai]] gives you an egg t
 
 *Pictures: [[Dofus Pets (game)|Dofus Pets]] 1.10.2, © Ankama. Not under the vault's license. From left to right the grown forms Measured, Charming, Paunchy, Icky, Bontarian and Brakmarian.*
 
+### In KROSMAGA
+
+In [[Krosmaga]] the player is a god and summons them with cards.
+
+| Baby Tofu | Black Tofu | Celestial Tofu | Dominant Tofu |
+|---|---|---|---|
+| ![Baby Tofu in KROSMAGA](<Baby Tofu - KROSMAGA model.webp>) | ![Black Tofu in KROSMAGA](<Black Tofu - KROSMAGA model.webp>) | ![Celestial Tofu in KROSMAGA](<Celestial Tofu - KROSMAGA model.webp>) | ![Dominant Tofu in KROSMAGA](<Dominant Tofu - KROSMAGA model.webp>) |
+
+| Enraged Tofu | Explosive Tofu | Male Tofu | Mutant Tofu |
+|---|---|---|---|
+| ![Enraged Tofu in KROSMAGA](<Enraged Tofu - KROSMAGA model.webp>) | ![Explosive Tofu in KROSMAGA](<Explosive Tofu - KROSMAGA model.webp>) | ![Male Tofu in KROSMAGA](<Male Tofu - KROSMAGA model.webp>) | ![Mutant Tofu in KROSMAGA](<Mutant Tofu - KROSMAGA model.webp>) |
+
+| Tofoone | Tofukaz | Tofurby |
+|---|---|---|
+| ![Tofoone in KROSMAGA](<Tofoone - KROSMAGA model.webp>) | ![Tofukaz in KROSMAGA](<Tofukaz - KROSMAGA model.webp>) | ![Tofurby in KROSMAGA](<Tofurby - KROSMAGA model.webp>) |
+
+*Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files.*
+
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
@@ -127,3 +145,4 @@ None found.
 - [French Krosmoz wiki: Tofus](https://krosmoz.fandom.com/fr/wiki/Tofus): used in the facts table
 - WAKFU 1.80 game text, descriptions of the pets called Tofu ([WAKFU](https://www.wakfu.com/))
 - Dofus Pets 1.10.2 game text, in French and English ([Dofus Pets](https://www.apk4fun.com/apk/151580/))
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

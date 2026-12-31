@@ -63,6 +63,16 @@ The game also counts [[Nox]] and [[Count Harebourg]] among the Xelors.
 
 *Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files.*
 
+### In KROSMAGA
+
+In [[Krosmaga]] the player is a god and summons them with cards.
+
+| Meticulous Synchronizer |
+|---|
+| ![Meticulous Synchronizer in KROSMAGA](<Meticulous Synchronizer - KROSMAGA model.webp>) |
+
+*Picture: KROSMAGA, © Ankama. Not under the vault's license. The model comes from the game's files.*
+
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
@@ -111,3 +121,4 @@ None found.
 - [French Krosmoz wiki: Xelors](https://krosmoz.fandom.com/fr/wiki/X%C3%A9lors): used for names and context
 - WAKFU 1.94 game text: talks, scenes, items and quests, in English and French ([WAKFU](https://www.wakfu.com/))
 - Waven game text, the text about the god Xelor in the Temple of Scriptures ([Waven](https://www.waven-game.com))
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

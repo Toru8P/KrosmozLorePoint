@@ -38,6 +38,20 @@ in_dofus: not checked
 | Powers | Force field |
 | Appears in | [[Wakfu (manga)]] vol. 5, [[Wakfu (TV series)]], [[Krosmaga]] |
 
+## In the games
+
+| The model in KROSMAGA | Another look | Another look |
+|---|---|---|
+| ![Black Bump in KROSMAGA](<Black Bump - KROSMAGA model.webp>) | ![Black Bump in KROSMAGA, another look](<Black Bump - KROSMAGA look 2.webp>) | ![Black Bump in KROSMAGA, another look](<Black Bump - KROSMAGA look 3.webp>) |
+
+*Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “Bump” | Card “Bump” | Card “Bump” |
+|---|---|---|
+| ![Black Bump on the KROSMAGA card “Bump”](<Black Bump - KROSMAGA card.webp>) | ![Black Bump on the KROSMAGA card “Bump”](<Black Bump - KROSMAGA card 2.webp>) | ![Black Bump on the KROSMAGA card “Bump”](<Black Bump - KROSMAGA card 3.webp>) |
+
+*Drawings on the cards: KROSMAGA, © Ankama. Not under the vault's license.*
+
 ## Story
 
 [[Oropo]] asked [[Otomai]] several times before choosing him. In season 3 he fights in a pinball arena and is beaten by [[Yugo]] and [[Amalia Sheran Sharm]]. He ends in [[Ingloriom]].
@@ -86,3 +100,4 @@ None found.
 - [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes): used for the facts above
 - [Krosmoz wiki (FR): Wakfu Saison 3](https://krosmoz.fandom.com/fr/wiki/Wakfu_Saison_3): used for the facts above
 - KROSMAGA game text in English and French, the lines of the gods and Rushu ([KROSMAGA](https://store.steampowered.com/app/609940/))
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

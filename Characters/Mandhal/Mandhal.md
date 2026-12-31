@@ -37,7 +37,7 @@ monster: true
 | Born | Unknown |
 | Died | Unknown |
 | Powers | A beam attack |
-| Appears in | [[Goultard the Barbarian]], [[Wakfu (TV series)]] S1E5, [[Waven]] |
+| Appears in | [[Goultard the Barbarian]], [[Wakfu (TV series)]] S1E5, [[Waven]], [[Krosmaga]] |
 
 ## In the games
 
@@ -52,6 +52,18 @@ monster: true
 | ![Mandhal in Waven](<Mandhal - Waven model.webp>) | ![Mandhal's portrait in Waven](<Mandhal - Waven dialogue.webp>) |
 
 *Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files.*
+
+| The model in KROSMAGA |
+|---|
+| ![Mandhal in KROSMAGA](<Mandhal - KROSMAGA model.webp>) |
+
+*Picture: KROSMAGA, © Ankama. Not under the vault's license. The model comes from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “Mandhal” |
+|---|
+| ![Mandhal on the KROSMAGA card “Mandhal”](<Mandhal - KROSMAGA card.webp>) |
+
+*Drawing on the card: KROSMAGA, © Ankama. Not under the vault's license.*
 
 | Game and version | Where you meet them | Name of the map | What they do there | What they tell you |
 |---|---|---|---|---|
@@ -102,3 +114,4 @@ None found.
 ## Sources
 
 - [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes)
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

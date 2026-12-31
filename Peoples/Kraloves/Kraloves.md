@@ -46,6 +46,16 @@ Sadida dressed seductive dolls in Kralove cloth, their males fall for love rods.
 | Kralove | Mollusky Dungeon |
 | Kralaboss | Mollusky Dungeon, Wild Beach |
 
+### In KROSMAGA
+
+In [[Krosmaga]] the player is a god and summons them with cards.
+
+| Kralove |
+|---|
+| ![Kralove in KROSMAGA](<Kralove - KROSMAGA model.webp>) |
+
+*Picture: KROSMAGA, © Ankama. Not under the vault's license. The model comes from the game's files.*
+
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
@@ -89,3 +99,4 @@ None found.
 
 - [DOFUS book: Foggernauts' Steam](https://api.dofusdb.fr/documents/317) (DOFUS book, via DofusDB)
 - [DOFUS book: Oktapodas](https://api.dofusdb.fr/documents/318) (DOFUS book, via DofusDB)
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

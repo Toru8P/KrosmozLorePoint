@@ -36,7 +36,7 @@ in_dofus: not checked
 | Born | First on the home world; reborn 969 |
 | Died | -10000, then reborn |
 | Powers | Portals, Wakfu beams and weapons |
-| Appears in | [[Wakfu (TV series)]], [[Wakfu (manga)]], [[Wakfu (MMORPG)\|later works]] |
+| Appears in | [[Wakfu (TV series)]], [[Wakfu (manga)]], [[Wakfu (MMORPG)\|later works]], [[Krosmaga]] |
 
 ## In the games
 
@@ -52,6 +52,18 @@ in_dofus: not checked
 
 *Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files. In Waven, the hero of the player can summon this character in a fight, as a companion. You do not play as them.*
 
+| The model in KROSMAGA | Another look | Another look |
+|---|---|---|
+| ![Yugo in KROSMAGA](<Yugo - KROSMAGA model.webp>) | ![Yugo in KROSMAGA, another look](<Yugo - KROSMAGA look 2.webp>) | ![Yugo in KROSMAGA, another look](<Yugo - KROSMAGA look 3.webp>) |
+
+*Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “Yugo” | Card “Yugo” | Card “Yugo” |
+|---|---|---|
+| ![Yugo on the KROSMAGA card “Yugo”](<Yugo - KROSMAGA card.webp>) | ![Yugo on the KROSMAGA card “Yugo”](<Yugo - KROSMAGA card 2.webp>) | ![Yugo on the KROSMAGA card “Yugo”](<Yugo - KROSMAGA card 3.webp>) |
+
+*Drawings on the cards: KROSMAGA, © Ankama. Not under the vault's license.*
+
 | Game and version | Where you meet them | Name of the map | What they do there | What they tell you |
 |---|---|---|---|---|
 | WAKFU 1.80 | [[Amakna]] | Amakna | Is one of the characters of the series in the game | He is learning to make Gobball stew from his father's book, to help at the inn |
@@ -61,6 +73,19 @@ in_dofus: not checked
 | Quest | The reason | What you are asked to do | What you get |
 |---|---|---|---|
 | [[The Brotherhood of the Tofu (quest)\|The Brotherhood of the Tofu?]] | [[Pandalucia]] seems stuck in another time, and its story does not fit reality | Follow the rumours from [[Ruel Stroud\|Ruel]] to [[Alibert]], then talk to Yugo | 15,070,421 experience |
+
+## As a Krosmaster figure
+
+This character is also a figure of the game [[Krosmaster]].
+
+| Figure | Season | What its text tells |
+|---|---|---|
+| [Yugo](https://krosarchive.es/EN/profile/s1-exf-7) | 1 | He makes portals, cannot look away from injustice and still has to find out where he comes from |
+| [Yugo - Young King](https://krosarchive.es/EN/profile/s2-exf2-2) | 2 | The true king is back, and he is not happy |
+| [Yugo - Unleashed](https://krosarchive.es/EN/profile/s3-exf3-2) | 3 | He says that he knows about low blows |
+| [Yugo - Exalted](https://krosarchive.es/EN/profile/s4-oav-4) | 4 | He strengthens himself with the power of a dragon. Some would call it cheating, but with so much Wakfu he does not care |
+
+*Each name opens the figure on KrosArchive, a site of fans. The texts come from the mobile game Krosmaster Arena 1.9.4 (2016) for the seasons 1 to 3 and the printed cards for the seasons 4 to 7, © Ankama, told here in our own words.*
 
 ## Story
 
@@ -145,3 +170,4 @@ None found.
 - [Krosmoz wiki FR: Le Peuple Eliatrope](https://krosmoz.fandom.com/fr/wiki/Le_Peuple_Eliatrope)
 - [krosmoz.com: Yugo (Age Primitif)](http://web.archive.org/web/20170915083953/http://www.krosmoz.com/fr/3-primitive/1-genese/11-premiers-nes/26-yugo-age-primitif)
 - [krosmoz.com: La Re-Naissance de Yugo et Adamaï](http://web.archive.org/web/20161002182729/http://www.krosmoz.com/fr/5-wakfu/11-cataclysme-renouveau/91-re-naissance-yugo-adamai): read in the saved copy
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

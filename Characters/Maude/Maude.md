@@ -36,7 +36,21 @@ in_dofus: not checked
 | Born | Unknown |
 | Died | Unknown |
 | Powers | Unknown |
-| Appears in | [[Wakfu (TV series)]] season 2, [[Wakfu (manga)]] |
+| Appears in | [[Wakfu (TV series)]] season 2, [[Wakfu (manga)]], [[Krosmaga]] |
+
+## In the games
+
+| The model in KROSMAGA |
+|---|
+| ![Maude in KROSMAGA](<Maude - KROSMAGA model.webp>) |
+
+*Picture: KROSMAGA, © Ankama. Not under the vault's license. The model comes from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “Maude” |
+|---|
+| ![Maude on the KROSMAGA card “Maude”](<Maude - KROSMAGA card.webp>) |
+
+*Drawing on the card: KROSMAGA, © Ankama. Not under the vault's license.*
 
 ## Story
 
@@ -75,3 +89,4 @@ None found.
 
 - [Krosmoz FR wiki: Maude](https://krosmoz.fandom.com/fr/wiki/Maude)
 - [Wakfu wiki: Maude](https://wakfu.fandom.com/wiki/Maude)
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

@@ -63,6 +63,16 @@ The game also counts [[Amalia Sheran Sharm]] among the Sadidas.
 
 *Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files.*
 
+### In KROSMAGA
+
+In [[Krosmaga]] the player is a god and summons them with cards.
+
+| Chestnutter Hero |
+|---|
+| ![Chestnutter Hero in KROSMAGA](<Chestnutter Hero - KROSMAGA model.webp>) |
+
+*Picture: KROSMAGA, © Ankama. Not under the vault's license. The model comes from the game's files.*
+
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
@@ -105,3 +115,4 @@ None found.
 - [French Krosmoz wiki: Sadidas](https://krosmoz.fandom.com/fr/wiki/Sadidas): used in the facts table
 - [English WAKFU wiki: Sadidas](https://wakfu.fandom.com/wiki/Sadida): used for names and context
 - Waven game text, the text about the god Sadida in the Temple of Scriptures ([Waven](https://www.waven-game.com))
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

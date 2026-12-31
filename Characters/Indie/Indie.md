@@ -36,7 +36,21 @@ in_dofus: not checked
 | Born | Unknown |
 | Died | Unknown |
 | Powers | Unknown |
-| Appears in | [[Dofus - The Treasures of Kerubim]] |
+| Appears in | [[Dofus - The Treasures of Kerubim]], [[Krosmaga]] |
+
+## In the games
+
+| The model in KROSMAGA | Another look | Another look |
+|---|---|---|
+| ![Indie in KROSMAGA](<Indie - KROSMAGA model.webp>) | ![Indie in KROSMAGA, another look](<Indie - KROSMAGA look 2.webp>) | ![Indie in KROSMAGA, another look](<Indie - KROSMAGA look 3.webp>) |
+
+*Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “Indie” | Card “Indie” | Card “Indie” |
+|---|---|---|
+| ![Indie on the KROSMAGA card “Indie”](<Indie - KROSMAGA card.webp>) | ![Indie on the KROSMAGA card “Indie”](<Indie - KROSMAGA card 2.webp>) | ![Indie on the KROSMAGA card “Indie”](<Indie - KROSMAGA card 3.webp>) |
+
+*Drawings on the cards: KROSMAGA, © Ankama. Not under the vault's license.*
 
 ## Story
 
@@ -76,3 +90,4 @@ None found.
 
 - [Krosmoz FR: Dofus : Aux trésors de Kerubim](https://krosmoz.fandom.com/fr/wiki/Dofus_:_Aux_tr%C3%A9sors_de_Kerubim): episodes
 - [Krosmoz FR: Lilotte](https://krosmoz.fandom.com/fr/wiki/Lilotte): Lilotte
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

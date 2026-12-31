@@ -46,6 +46,12 @@ in_dofus: named
 
 *Drawing: the pages of the [[Krosmaster]] figures on krosmaster.com, saved by the Internet Archive: [Captain Amakna](https://web.archive.org/web/20160710215450/http://www.krosmaster.com/fr/figurines/45-capitan-amakna). © Ankama. The pages do not name who drew them. Not under the vault's license.*
 
+| Figure | Season | What its text tells |
+|---|---|---|
+| [Captain Amakna](https://krosarchive.es/EN/profile/s1-duel-1) | 1 | The militia of Bonta found him too weak. The potion of an alchemist made him a strong soldier |
+
+*Each name opens the figure on KrosArchive, a site of fans. The texts come from the mobile game Krosmaster Arena 1.9.4 (2016) for the seasons 1 to 3, © Ankama, told here in our own words.*
+
 ## Story
 
 He arrested the Pink Skull, investigated the theft of robot parts in the [[Imp Village]] after a note signed [[Sylargh]], and later asked heroes for help.

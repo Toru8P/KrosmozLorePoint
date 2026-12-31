@@ -50,6 +50,16 @@ in_dofus: met
 |---|---|---|
 | DOFUS 1.24 | Crocabulia | The game files do not say |
 
+## As a Krosmaster figure
+
+This character is also a figure of the game [[Krosmaster]].
+
+| Figure | Season | What its text tells |
+|---|---|---|
+| [Crocabulia](https://krosarchive.es/EN/profile/s3-dks3-10) | 3 | She is a minor dragon and a major pain. Her title is Mother of Dreggons |
+
+*Each name opens the figure on KrosArchive, a site of fans. The texts come from the mobile game Krosmaster Arena 1.9.4 (2016) for the seasons 1 to 3, © Ankama, told here in our own words.*
+
 ## Story
 
 She served [[Osamodas (god)]] as guardian of the new Dreggon race and was lured by [[Grougalorasalar]] and Croulaklakoss. [[Ogrest's Chaos]] froze her on Chillberg Island; a saved egg threatens to hatch.

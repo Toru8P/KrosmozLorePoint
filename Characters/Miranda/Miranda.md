@@ -36,7 +36,7 @@ in_dofus: not checked
 | Born | Unknown |
 | Died | Unknown |
 | Powers | Unknown |
-| Appears in | [[Wakfu (TV series)]] S1E3, S1E10-12, S1E26, [[Waven]] |
+| Appears in | [[Wakfu (TV series)]] S1E3, S1E10-12, S1E26, [[Waven]], [[Krosmaga]] |
 
 ## In the games
 
@@ -51,6 +51,18 @@ in_dofus: not checked
 | ![Miranda in Waven](<Miranda - Waven model.webp>) | ![Miranda speaks in Waven](<Miranda - Waven dialogue.webp>) |
 
 *Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files.*
+
+| The model in KROSMAGA |
+|---|
+| ![Miranda in KROSMAGA](<Miranda - KROSMAGA model.webp>) |
+
+*Picture: KROSMAGA, © Ankama. Not under the vault's license. The model comes from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “Miranda” |
+|---|
+| ![Miranda on the KROSMAGA card “Miranda”](<Miranda - KROSMAGA card.webp>) |
+
+*Drawing on the card: KROSMAGA, © Ankama. Not under the vault's license.*
 
 | Game and version | Where you meet them | Name of the map | What they do there | What they tell you |
 |---|---|---|---|---|
@@ -112,3 +124,4 @@ None found.
 - [Krosmoz FR wiki: Miranda](https://krosmoz.fandom.com/fr/wiki/Miranda)
 - [Krosmoz FR wiki: Kabrok](https://krosmoz.fandom.com/fr/wiki/Kabrok)
 - [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes)
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

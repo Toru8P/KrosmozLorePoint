@@ -36,7 +36,7 @@ in_dofus: not checked
 | Born | 984 by the wiki, see [[Birth year of the Percedal twins]] |
 | Died | Unknown |
 | Powers | Golden aura of the [[Iop (god)\|Iop god]], great strength |
-| Appears in | [[Wakfu The Quest for the Six Eliatrope Dofus]], [[Wakfu (TV series)]], [[Wakfu (manga)]] |
+| Appears in | [[Wakfu The Quest for the Six Eliatrope Dofus]], [[Wakfu (TV series)]], [[Wakfu (manga)]], [[Krosmaga]] |
 
 ## In the games
 
@@ -45,6 +45,28 @@ in_dofus: not checked
 | ![Elely in Waven](<Elely - Waven model.webp>) | ![Elely's portrait in Waven](<Elely - Waven dialogue.webp>) |
 
 *Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files. In Waven, the hero of the player can summon this character in a fight, as a companion. You do not play as them.*
+
+| The model in KROSMAGA |
+|---|
+| ![Elely in KROSMAGA](<Elely - KROSMAGA model.webp>) |
+
+*Picture: KROSMAGA, © Ankama. Not under the vault's license. The model comes from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “Elely” |
+|---|
+| ![Elely on the KROSMAGA card “Elely”](<Elely - KROSMAGA card.webp>) |
+
+*Drawing on the card: KROSMAGA, © Ankama. Not under the vault's license.*
+
+## As a Krosmaster figure
+
+This character is also a figure of the game [[Krosmaster]].
+
+| Figure | Season | What its text tells |
+|---|---|---|
+| [Elely](https://krosarchive.es/EN/profile/s6-botf-16) | 6 | The card jokes that each generation of Iops is stronger and more thoughtless than the last. Her father was a master of it already, so her future makes everyone tremble |
+
+*Each name opens the figure on KrosArchive, a site of fans. The texts come from the printed cards for the seasons 4 to 7, © Ankama, told here in our own words.*
 
 ## Story
 
@@ -88,3 +110,4 @@ None found.
 - [Krosmoz wiki (FR): Wakfu Saison 3](https://krosmoz.fandom.com/fr/wiki/Wakfu_Saison_3): used for the facts above
 - [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes): used for the facts above
 - [Krosmoz wiki (FR): Oropo](https://krosmoz.fandom.com/fr/wiki/Oropo): used for the facts above
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

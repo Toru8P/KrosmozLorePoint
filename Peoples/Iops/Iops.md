@@ -71,6 +71,16 @@ The game also counts [[Goultard]], [[Percedal]], [[Elely]], [[Pin]], [[Khan Kark
 
 *Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files.*
 
+### In KROSMAGA
+
+In [[Krosmaga]] the player is a god and summons them with cards.
+
+| Abigail | Impartial Hero | Unyielding Guardian | Zorine |
+|---|---|---|---|
+| ![Abigail in KROSMAGA](<Abigail - KROSMAGA model.webp>) | ![Impartial Hero in KROSMAGA](<Impartial Hero - KROSMAGA model.webp>) | ![Unyielding Guardian in KROSMAGA](<Unyielding Guardian - KROSMAGA model.webp>) | ![Zorine in KROSMAGA](<Zorine - KROSMAGA model.webp>) |
+
+*Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files.*
+
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
@@ -115,3 +125,4 @@ None found.
 - [French Krosmoz wiki: Iops](https://krosmoz.fandom.com/fr/wiki/Iops): used for names and context
 - Waven game text, class description of the Iops ([Waven](https://www.waven-game.com))
 - [DOFUS quest dialogue: Holbaid's Fury](https://dofuswiki.fandom.com/wiki/Holbaid%27s_Fury) (game text copied on the Dofus Wiki)
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

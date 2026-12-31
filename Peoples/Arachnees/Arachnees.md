@@ -69,6 +69,20 @@ In [[One More Gate]] you meet them here: [[Spectral Woods]] and the lair where [
 
 *Pictures: One More Gate, © Ankama. Not under the vault's license. Put together from the game's files.*
 
+### In KROSMAGA
+
+In [[Krosmaga]] the player is a god and summons them with cards.
+
+| Albinarachnee | Arachnee | Arachnee Embroiderer | Black Widow |
+|---|---|---|---|
+| ![Albinarachnee in KROSMAGA](<Albinarachnee - KROSMAGA model.webp>) | ![Arachnee in KROSMAGA](<Arachnee - KROSMAGA model.webp>) | ![Arachnee Embroiderer in KROSMAGA](<Arachnee Embroiderer - KROSMAGA model.webp>) | ![Black Widow in KROSMAGA](<Black Widow - KROSMAGA model.webp>) |
+
+| Major Arachnee | Spectral Arachnee | Toothy Arachnee |
+|---|---|---|
+| ![Major Arachnee in KROSMAGA](<Major Arachnee - KROSMAGA model.webp>) | ![Spectral Arachnee in KROSMAGA](<Spectral Arachnee - KROSMAGA model.webp>) | ![Toothy Arachnee in KROSMAGA](<Toothy Arachnee - KROSMAGA model.webp>) |
+
+*Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files.*
+
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
@@ -102,3 +116,4 @@ None found.
 - [How to Travel Without Ever Losing Your Way](https://api.dofusdb.fr/documents/128) (DOFUS book, via DofusDB): used in the facts table
 - [The Treechnid Forest](https://api.dofusdb.fr/documents/23) (DOFUS book, via DofusDB): used in the facts table
 - [Tales and Legends of the Bayou](https://api.dofusdb.fr/documents/583) (DOFUS book, via DofusDB): used in the facts table
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

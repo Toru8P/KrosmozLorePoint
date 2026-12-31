@@ -46,6 +46,18 @@ in_dofus: not checked
 
 *Pictures: WAKFU 1.80, © Ankama. Not under the vault's license. The model was put together from the game's files, and the portrait is the one kept there for dialogues.*
 
+| The model in KROSMAGA | Another look | Another look |
+|---|---|---|
+| ![Arpagone in KROSMAGA](<Arpagone - KROSMAGA model.webp>) | ![Arpagone in KROSMAGA, another look](<Arpagone - KROSMAGA look 2.webp>) | ![Arpagone in KROSMAGA, another look](<Arpagone - KROSMAGA look 3.webp>) |
+
+*Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “Arpagone” | Card “Arpagone” | Card “Arpagone” |
+|---|---|---|
+| ![Arpagone on the KROSMAGA card “Arpagone”](<Arpagone - KROSMAGA card.webp>) | ![Arpagone on the KROSMAGA card “Arpagone”](<Arpagone - KROSMAGA card 2.webp>) | ![Arpagone on the KROSMAGA card “Arpagone”](<Arpagone - KROSMAGA card 3.webp>) |
+
+*Drawings on the cards: KROSMAGA, © Ankama. Not under the vault's license.*
+
 | Game and version | Where you meet them | Name of the map | What they do there | What they tell you |
 |---|---|---|---|---|
 | WAKFU 1.80 | The entrance to the [[Mineral Tower]] | Mineral Tower | Meets everyone who reaches the tower | The monsters in the tower always get up again, and something down there can swallow a soul. She sells Feca incantations against it |
@@ -55,6 +67,17 @@ in_dofus: not checked
 | Quest | The reason | What you are asked to do | What you get |
 |---|---|---|---|
 | [[Nice Tower You've Got Here (quest)\|Nice Tower You've Got Here]] | The hero reaches the tower and sees green crystals and a very well-preserved [[Enutrofs\|Enutrof]] | Talk to her at the entrance | a travel point |
+
+## As a Krosmaster figure
+
+This character is also a figure of the game [[Krosmaster]].
+
+| Figure | Season | What its text tells |
+|---|---|---|
+| [Arpagone - Young](https://krosarchive.es/EN/profile/s6-botf-2) | 6 | She begs politely for a kama for her collection, which is huge |
+| [Arpagone - Old](https://krosarchive.es/EN/profile/s6-exf6-1) | 6 | She still turns heads, but her heart belongs to someone |
+
+*Each name opens the figure on KrosArchive, a site of fans. The texts come from the printed cards for the seasons 4 to 7, © Ankama, told here in our own words.*
 
 ## Story
 
@@ -70,6 +93,7 @@ She and Ruel met as rival treasure hunters and married, meeting once a year in [
 | 4 | Frees Ruel when Oropo's plan is exposed | [[Arpagone]] | Oropo lied | 990 | reported | [Krosmoz wiki (FR): Arpagone](https://krosmoz.fandom.com/fr/wiki/Arpagone) |
 | 5 | Gives away Ruel's treasure and credits him | [[Arpagone]] | To change his greed | Season 4 | reported | [Krosmoz wiki (FR): Arpagone](https://krosmoz.fandom.com/fr/wiki/Arpagone) |
 | 6 | An [[Arpagone]] line in the WAKFU game invites players to the Mineral Tower, where ancient treasures are buried | [[Arpagone]] | Unknown | Treasures buried since the Dofus Era | official | WAKFU 1.63 game text, words of Arpagone at the Mineral Tower |
+| 7 | Still turns heads at her age, but sends every admirer away. The card does not name the one she loves | [[Arpagone]] | Her heart already belongs to someone | In her old age | official | [Krosmaster card: Arpagone - Old](https://krosarchive.es/EN/profile/s6-exf6-1) (Ankama, 2018, shown on the fan site KrosArchive) |
 
 ## Documents
 
@@ -106,3 +130,5 @@ None found.
 - WAKFU 1.63 game text: used for the facts above
 -  WAKFU game text, words of Arpagone at the Mineral Tower: used for the facts above
 - KROSMAGA game text in English and French, the lines of the gods and Rushu ([KROSMAGA](https://store.steampowered.com/app/609940/))
+- [Krosmaster card: Arpagone - Old](https://krosarchive.es/EN/profile/s6-exf6-1) (Ankama, 2018, shown on the fan site KrosArchive)
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

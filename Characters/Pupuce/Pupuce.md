@@ -36,7 +36,21 @@ in_dofus: not checked
 | Born | Unknown |
 | Died | Unknown |
 | Powers | Unknown |
-| Appears in | [[Dofus - The Treasures of Kerubim]], [[Dofus Book 1 - Julith]] |
+| Appears in | [[Dofus - The Treasures of Kerubim]], [[Dofus Book 1 - Julith]], [[Krosmaga]] |
+
+## In the games
+
+| The model in KROSMAGA, on the card “Fleeflee” |
+|---|
+| ![Pupuce in KROSMAGA](<Pupuce - KROSMAGA model.webp>) |
+
+*Picture: KROSMAGA, © Ankama. Not under the vault's license. The model comes from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “Fleeflee” |
+|---|
+| ![Pupuce on the KROSMAGA card “Fleeflee”](<Pupuce - KROSMAGA card.webp>) |
+
+*Drawing on the card: KROSMAGA, © Ankama. Not under the vault's license.*
 
 ## Story
 
@@ -75,3 +89,4 @@ None found.
 
 - [Wikipédia FR: Dofus : Aux trésors de Kerubim](https://fr.wikipedia.org/wiki/Dofus_:_Aux_tr%C3%A9sors_de_Kerubim): nature
 - [Krosmoz FR: Dofus : Aux trésors de Kerubim](https://krosmoz.fandom.com/fr/wiki/Dofus_:_Aux_tr%C3%A9sors_de_Kerubim): episodes
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

@@ -38,6 +38,24 @@ in_dofus: named
 | Powers | White fire |
 | Appears in | DOFUS books, manga, [[Wakfu (TV series)\|Wakfu OVAs]] |
 
+## On the cards
+
+| The card “Dardondakal” |
+|---|
+| ![The card “Dardondakal” of Krosmaster](<Dardondakal - Krosmaster card.webp>) |
+
+*Picture: [[Krosmaster]], [card “Dardondakal”](https://krosarchive.es/EN/profile/s7-ks7-6) of the Kickstarter set, 2019, the card names only Ankama for the drawing. The picture comes from the fan site KrosArchive. © Ankama. Not under the vault's license.*
+
+## As a Krosmaster figure
+
+This character is also a figure of the game [[Krosmaster]].
+
+| Figure | Season | What its text tells |
+|---|---|---|
+| [Dardondakal](https://krosarchive.es/EN/profile/s7-ks7-6) | 7 | He gives every intruder a chance to take the Ivory Dofus, and nobody has ever managed it |
+
+*Each name opens the figure on KrosArchive, a site of fans. The texts come from the printed cards for the seasons 4 to 7, © Ankama, told here in our own words.*
+
 ## Story
 
 Seduced by the doll Ibago he laid the [[Ivory Dofus]]. In 132 Hyrkul hunted and killed him; his soul stayed in the egg for five centuries. He was reborn in 647. Later he guards the Ivory Dofus and joins [[Grougalorasalar]] against [[Yugo]] over the [[Eliatrope Dofus]].
@@ -65,6 +83,7 @@ Seduced by the doll Ibago he laid the [[Ivory Dofus]]. In 132 Hyrkul hunted and 
 | 17 | Thanatena says a Twelvian finally broke the chains on the Ivory Dofus with the help of Ilyzaelle, but the egg stayed cut off from the world for decades | [[Dardondakal]], [[Ilyzaelle]], [[Thanatena]] | Unknown | Decades | reported | [DOFUS quest dialogue: Break-In Enurado](https://dofuswiki.fandom.com/wiki/Break-In_Enurado) (game text copied on the Dofus Wiki) |
 | 18 | A speaker who overheard King Leorictus and Ilyzaelle says it seems Dardondakal had several Wyrmwells, a key to his deep wisdom, and that they were scattered after he died | [[Dardondakal]], [[Leorictus]], [[Ilyzaelle]] | Unknown | After Dardondakal died | reported | [DOFUS quest dialogue: My Memory's Gone to Pieces](https://dofuswiki.fandom.com/wiki/My_Memory%27s_Gone_to_Pieces) (game text copied on the Dofus Wiki) |
 | 19 | Dardondakal says Thanatena, queen of Externam, wants to keep him in her kingdom for a reason that escapes him | [[Dardondakal]], [[Thanatena]] | Unknown to Dardondakal | After more than five centuries of death | reported | [DOFUS quest dialogue: Passing Test](https://dofuswiki.fandom.com/wiki/Passing_Test) (game text copied on the Dofus Wiki) |
+| 20 | Gives every intruder the chance to take the [[Ivory Dofus]] from him, and the card says that nobody has ever managed it | [[Dardondakal]] | Unknown | Unknown | official | [Krosmaster card: Dardondakal](https://krosarchive.es/EN/profile/s7-ks7-6) (Ankama, 2019, shown on the fan site KrosArchive) |
 
 ## Names and translations
 
@@ -100,3 +119,4 @@ None found.
 - [DOFUS quest dialogue: Break-In Enurado](https://dofuswiki.fandom.com/wiki/Break-In_Enurado) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: My Memory's Gone to Pieces](https://dofuswiki.fandom.com/wiki/My_Memory%27s_Gone_to_Pieces) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: Passing Test](https://dofuswiki.fandom.com/wiki/Passing_Test) (game text copied on the Dofus Wiki)
+- [Krosmaster card: Dardondakal](https://krosarchive.es/EN/profile/s7-ks7-6) (Ankama, 2019, shown on the fan site KrosArchive)

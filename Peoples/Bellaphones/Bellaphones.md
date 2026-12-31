@@ -66,6 +66,16 @@ WAKFU 1.94 tells of two generations. The old Bellaphones rose against [[Ogrest]]
 | [[WAKFU - The Bellaphone sisters and Convolvula]] | Old Bellaphones enslave the hero, and one of them helps |
 | [[Spells of the Bellaphones]] | What their spells do |
 
+### In KROSMAGA
+
+In [[Krosmaga]] the player is a god and summons them with cards.
+
+| Bellaphone |
+|---|
+| ![Bellaphone in KROSMAGA](<Bellaphone - KROSMAGA model.webp>) |
+
+*Picture: KROSMAGA, © Ankama. Not under the vault's license. The model comes from the game's files.*
+
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
@@ -130,3 +140,4 @@ None found.
 - [DOFUS book: Buodica the Untameable](https://api.dofusdb.fr/documents/806) (DOFUS book, via DofusDB)
 - [DOFUS book: Nadehuena the Word Weaver](https://api.dofusdb.fr/documents/808) (DOFUS book, via DofusDB)
 - WAKFU 1.94 game text, class description, in-game help, talks and quests, in English and French ([WAKFU](https://www.wakfu.com/))
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

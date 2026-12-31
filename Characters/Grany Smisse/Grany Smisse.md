@@ -36,7 +36,7 @@ in_dofus: not checked
 | Born | Unknown |
 | Died | Unknown |
 | Powers | Unknown |
-| Appears in | [[Wakfu (TV series)]] season 2 and specials, [[Waven]], [[MaxiMini]] (a joke series) |
+| Appears in | [[Wakfu (TV series)]] season 2 and specials, [[Waven]], [[MaxiMini]] (a joke series), [[Krosmaga]] |
 
 ## In the games
 
@@ -45,6 +45,18 @@ in_dofus: not checked
 | ![Grany Smisse in Waven](<Grany Smisse - Waven model.webp>) | ![Grany Smisse's portrait in Waven](<Grany Smisse - Waven dialogue.webp>) |
 
 *Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files. In Waven, the hero of the player can summon this character in a fight, as a companion. You do not play as them.*
+
+| The model in KROSMAGA |
+|---|
+| ![Grany Smisse in KROSMAGA](<Grany Smisse - KROSMAGA model.webp>) |
+
+*Picture: KROSMAGA, © Ankama. Not under the vault's license. The model comes from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “Grany” |
+|---|
+| ![Grany Smisse on the KROSMAGA card “Grany”](<Grany Smisse - KROSMAGA card.webp>) |
+
+*Drawing on the card: KROSMAGA, © Ankama. Not under the vault's license.*
 
 ## Story
 
@@ -97,3 +109,4 @@ None found.
 - [Wakfu wiki: Timeline](https://wakfu.fandom.com/wiki/Timeline)
 - [krosmaster.com (Ankama, archived): Remington Smisse](https://web.archive.org/web/20151122080436/http://www.krosmaster.com/fr/figurines/24-remington-smis)
 - Waven game files: the class family of Grany Smisse ([Waven](https://www.waven-game.com))
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

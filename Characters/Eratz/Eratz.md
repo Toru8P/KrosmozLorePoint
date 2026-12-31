@@ -36,7 +36,7 @@ in_dofus: met
 | Born | Unknown |
 | Died | Unknown |
 | Powers | Unknown |
-| Appears in | Unknown |
+| Appears in | [[Krosmaga]] |
 
 ## In the games
 
@@ -45,6 +45,18 @@ in_dofus: met
 | ![Eratz in DOFUS](<Eratz - DOFUS picture.webp>) |
 
 *Picture: DOFUS 1.24, July 2008, © Ankama. Not under the vault’s license. Drawn from the game’s own file.*
+
+| The model in KROSMAGA, on the card “Eratz the Protester” |
+|---|
+| ![Eratz in KROSMAGA](<Eratz - KROSMAGA model.webp>) |
+
+*Picture: KROSMAGA, © Ankama. Not under the vault's license. The model comes from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “Eratz the Protester” |
+|---|
+| ![Eratz on the KROSMAGA card “Eratz the Protester”](<Eratz - KROSMAGA card.webp>) |
+
+*Drawing on the card: KROSMAGA, © Ankama. Not under the vault's license.*
 
 | Game and version | Name in the game | Where |
 |---|---|---|
@@ -88,3 +100,4 @@ None found.
 - [Iop's Heart](https://api.dofusdb.fr/documents/218) (DOFUS book, via DofusDB)
 - [How to Travel Without Ever Losing Your Way](https://api.dofusdb.fr/documents/128) (DOFUS book, via DofusDB)
 - [DOFUS quest step 2089](https://api.dofusdb.fr/quest-steps/2089) (DOFUS quest, via DofusDB)
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

@@ -36,13 +36,37 @@ in_dofus: not checked
 | Born | Unknown |
 | Died | Unknown |
 | Powers | Carries a demon curse |
-| Appears in | [[Dofus (manga)]], [[Waven]] |
+| Appears in | [[Dofus (manga)]], [[Waven]], [[Krosmaga]] |
 
 | The model in Waven | The portrait |
 |---|---|
 | ![Katar in Waven](<Katar - Waven model.webp>) | ![Katar's portrait in Waven](<Katar - Waven dialogue.webp>) |
 
 *Pictures: Waven, © Ankama. Not under the vault's license. The model was put together from the game's files. In Waven, the hero of the player can summon this character in a fight, as a companion. You do not play as them. That this is the Katar of the manga is our reading: the game only gives the same name.*
+
+## As a Krosmaster figure
+
+This character is also a figure of the game [[Krosmaster]].
+
+| Figure | Season | What its text tells |
+|---|---|---|
+| [Katar](https://krosarchive.es/EN/profile/s3-dark-6) | 3 | No text |
+
+*Each name opens the figure on KrosArchive, a site of fans. “No text” means that we found none.*
+
+## In the games
+
+| The model in KROSMAGA |
+|---|
+| ![Katar in KROSMAGA](<Katar - KROSMAGA model.webp>) |
+
+*Picture: KROSMAGA, © Ankama. Not under the vault's license. The model comes from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “Katar” | Card “Katar” | Card “Katar” |
+|---|---|---|
+| ![Katar on the KROSMAGA card “Katar”](<Katar - KROSMAGA card.webp>) | ![Katar on the KROSMAGA card “Katar”](<Katar - KROSMAGA card 2.webp>) | ![Katar on the KROSMAGA card “Katar”](<Katar - KROSMAGA card 3.webp>) |
+
+*Drawings on the cards: KROSMAGA, © Ankama. Not under the vault's license.*
 
 ## Story
 
@@ -96,3 +120,4 @@ None found.
 - [DOFUS book: Hyrkul's Demise](https://api.dofusdb.fr/documents/503) (DOFUS book, via DofusDB)
 - [Wakfu wiki.gg: Cornu Mollu](https://wakfu.wiki.gg/wiki/Cornu_Mollu)
 - Waven game files: the companion Katar ([Waven](https://www.waven-game.com))
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

@@ -36,7 +36,7 @@ in_dofus: not checked
 | Born | Unknown |
 | Died | Unknown |
 | Powers | Unknown |
-| Appears in | [[Wakfu (TV series)]] season 2, [[Waven]] |
+| Appears in | [[Wakfu (TV series)]] season 2, [[Waven]], [[Krosmaga]] |
 
 ## In the games
 
@@ -45,6 +45,18 @@ in_dofus: not checked
 | ![Moumoune Stroud in Waven](<Moumoune Stroud - Waven model.webp>) | ![Moumoune Stroud speaks in Waven](<Moumoune Stroud - Waven dialogue.webp>) | ![Moumoune Stroud in Waven, in disguise](<Moumoune Stroud - Waven look 2.webp>) |
 
 *Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files.*
+
+| The model in KROSMAGA |
+|---|
+| ![Moumoune Stroud in KROSMAGA](<Moumoune Stroud - KROSMAGA model.webp>) |
+
+*Picture: KROSMAGA, © Ankama. Not under the vault's license. The model comes from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “Moumoune” |
+|---|
+| ![Moumoune Stroud on the KROSMAGA card “Moumoune”](<Moumoune Stroud - KROSMAGA card.webp>) |
+
+*Drawing on the card: KROSMAGA, © Ankama. Not under the vault's license.*
 
 ## Story
 
@@ -90,3 +102,4 @@ None found.
 
 - [Krosmoz wiki FR: Ruel Stroud](https://krosmoz.fandom.com/fr/wiki/Ruel_Stroud)
 - [Krosmoz wiki FR: Wakfu Saison 2](https://krosmoz.fandom.com/fr/wiki/Wakfu_Saison_2)
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

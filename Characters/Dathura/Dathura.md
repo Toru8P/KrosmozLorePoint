@@ -46,6 +46,18 @@ in_dofus: not checked
 
 *Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files.*
 
+| The model in KROSMAGA | Another look | Another look |
+|---|---|---|
+| ![Dathura in KROSMAGA](<Dathura - KROSMAGA model.webp>) | ![Dathura in KROSMAGA, another look](<Dathura - KROSMAGA look 2.webp>) | ![Dathura in KROSMAGA, another look](<Dathura - KROSMAGA look 3.webp>) |
+
+*Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “Dathura” | Card “Dathura” | Card “Dathura” |
+|---|---|---|
+| ![Dathura on the KROSMAGA card “Dathura”](<Dathura - KROSMAGA card.webp>) | ![Dathura on the KROSMAGA card “Dathura”](<Dathura - KROSMAGA card 2.webp>) | ![Dathura on the KROSMAGA card “Dathura”](<Dathura - KROSMAGA card 3.webp>) |
+
+*Drawings on the cards: KROSMAGA, © Ankama. Not under the vault's license.*
+
 ## Story
 
 Sadida made ten dolls to seduce the elemental dragons; she won [[Aguabrial]], who laid the Turquoise Dofus. Her jealous sister [[Lacrima]] struck her and her ogrine heart broke. [[Ogrest]] repaired it with his tears. Whether she fell, was thrown or left of her own will is disputed.
@@ -100,3 +112,4 @@ None found.
 - [WAKFU wiki: Dathura (Sadida)](https://wakfu.fandom.com/wiki/Dathura_(Sadida))
 - [krosmoz.com: Dathura](http://web.archive.org/web/20170714041510/http://www.krosmoz.com/fr/4-dofus/10-geste-ogrest/86-quete-6-dofus/106-dathura): read in the saved copy
 - KROSMAGA game text in English and French, the lines of the gods and Rushu ([KROSMAGA](https://store.steampowered.com/app/609940/))
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

@@ -67,6 +67,16 @@ The game also counts [[Evangelyne]], [[Flopin]] and [[Cleophee]] among the Cras.
 
 *Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files.*
 
+### In KROSMAGA
+
+In [[Krosmaga]] the player is a god and summons them with cards.
+
+| Argolio | Elite Scout |
+|---|---|
+| ![Argolio in KROSMAGA](<Argolio - KROSMAGA model.webp>) | ![Elite Scout in KROSMAGA](<Elite Scout - KROSMAGA model.webp>) |
+
+*Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files.*
+
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
@@ -109,3 +119,4 @@ None found.
 - [English WAKFU wiki: Cras](https://wakfu.fandom.com/wiki/Cra): used in the facts table
 - [French Krosmoz wiki: Cras](https://krosmoz.fandom.com/fr/wiki/Cr%C3%A2s): used in the facts table
 - Waven game text, the text about the goddess Cra in the Temple of Scriptures ([Waven](https://www.waven-game.com))
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

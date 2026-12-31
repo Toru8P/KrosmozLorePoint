@@ -36,7 +36,7 @@ in_dofus: met
 | Born | Unknown |
 | Died | Unknown |
 | Powers | Unknown |
-| Appears in | [[DOFUS (MMORPG)]], [[Waven]] |
+| Appears in | [[DOFUS (MMORPG)]], [[Waven]], [[Krosmaga]] |
 
 ## In the games
 
@@ -52,9 +52,32 @@ in_dofus: met
 
 *Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files. In Waven, the hero of the player can summon this character in a fight, as a companion. You do not play as them.*
 
+| The model in KROSMAGA |
+|---|
+| ![Dark Vlad in KROSMAGA](<Dark Vlad - KROSMAGA model.webp>) |
+
+*Picture: KROSMAGA, © Ankama. Not under the vault's license. The model comes from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “Dark Vlad” |
+|---|
+| ![Dark Vlad on the KROSMAGA card “Dark Vlad”](<Dark Vlad - KROSMAGA card.webp>) |
+
+*Drawing on the card: KROSMAGA, © Ankama. Not under the vault's license.*
+
 | Game and version | Name in the game | Where |
 |---|---|---|
 | DOFUS 1.24 | Dark Vlad | A clearing in the forest, says a talk |
+
+## As a Krosmaster figure
+
+This character is also a figure of the game [[Krosmaster]].
+
+| Figure | Season | What its text tells |
+|---|---|---|
+| [Dark Vlad](https://krosarchive.es/EN/profile/s3-dark-2) | 3 | A fire of rage burns in his labyrinth and turns every victim to ash. Nobody knows what lit it |
+| [Dark Vlad - Karnated](https://krosarchive.es/EN/profile/s3-exf3-1) | 3 | You may be crushed or burnt by him, or both |
+
+*Each name opens the figure on KrosArchive, a site of fans. The texts come from the mobile game Krosmaster Arena 1.9.4 (2016) for the seasons 1 to 3, © Ankama, told here in our own words.*
 
 ## Story
 
@@ -120,3 +143,4 @@ None found.
 - [DOFUS quest dialogue: See Dark Vlad and Die... or Not](https://dofuswiki.fandom.com/wiki/See_Dark_Vlad_and_Die..._or_Not) (game text copied on the Dofus Wiki)
 - Waven game files: the class family of Dark Vlad ([Waven](https://www.waven-game.com))
 - [DOFUS quest dialogue: Catch Her If You Can](https://dofuswiki.fandom.com/wiki/Catch_Her_If_You_Can) (game text copied on the Dofus Wiki)
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

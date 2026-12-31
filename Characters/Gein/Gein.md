@@ -38,6 +38,16 @@ in_dofus: named
 | Powers | Unknown |
 | Appears in | [[DOFUS (MMORPG)]] |
 
+## As a Krosmaster figure
+
+This character is also a figure of the game [[Krosmaster]].
+
+| Figure | Season | What its text tells |
+|---|---|---|
+| [Gein](https://krosarchive.es/EN/profile/s2-dks2-25) | 2 | No text |
+
+*Each name opens the figure on KrosArchive, a site of fans. “No text” means that we found none.*
+
 ## Story
 
 He fights alone, with several strong doubles. He tried to assassinate the Explorancient of the [[Dimensional Travellers]] and hid in [[Srambad]], his father's dimension. His lack of a voice is left open: stolen, or not wanted.

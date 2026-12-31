@@ -36,7 +36,7 @@ in_dofus: not checked
 | Born | Unknown |
 | Died | Unknown |
 | Powers | Unknown |
-| Appears in | [[WAKFU (MMORPG)]], as a [[Krosmaster]] figurine |
+| Appears in | [[WAKFU (MMORPG)]], as a [[Krosmaster]] figurine, [[Krosmaga]] |
 
 ## In the games
 
@@ -45,6 +45,28 @@ in_dofus: not checked
 | ![Jems Blond as a figurine in WAKFU](<Jems Blond - WAKFU figurine.webp>) |
 
 *Picture: the figurine as an item in WAKFU 1.80, © Ankama. Not under the vault's license. The client has no model of Jems as a person.*
+
+| The model in KROSMAGA |
+|---|
+| ![Jems Blond in KROSMAGA](<Jems Blond - KROSMAGA model.webp>) |
+
+*Picture: KROSMAGA, © Ankama. Not under the vault's license. The model comes from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “Jems Blond” |
+|---|
+| ![Jems Blond on the KROSMAGA card “Jems Blond”](<Jems Blond - KROSMAGA card.webp>) |
+
+*Drawing on the card: KROSMAGA, © Ankama. Not under the vault's license.*
+
+## As a Krosmaster figure
+
+This character is also a figure of the game [[Krosmaster]].
+
+| Figure | Season | What its text tells |
+|---|---|---|
+| [Jems Blond](https://krosarchive.es/EN/profile/s1-dks1-8) | 1 | He serves King Allister with a golden bow and has a licence to kill. The text is a joke about a famous spy |
+
+*Each name opens the figure on KrosArchive, a site of fans. The texts come from the mobile game Krosmaster Arena 1.9.4 (2016) for the seasons 1 to 3, © Ankama, told here in our own words.*
 
 ## Story
 
@@ -80,3 +102,4 @@ None found.
 ## Sources
 
 - WAKFU 1.80 game text ([WAKFU](https://www.wakfu.com/)): text of the Krosmaster figurine
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

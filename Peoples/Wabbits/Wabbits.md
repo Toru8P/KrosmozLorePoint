@@ -102,6 +102,28 @@ A DOFUS guide says the Wa rules with an iron paw, guarded by Wobots, and loathes
 | Igow the Whipping Boy | Abandoned Cawwot Stowewoom |
 | The Dawk Knight | Wa Wabbit's Castle |
 
+### In KROSMAGA
+
+In [[Krosmaga]] the player is a god and summons them with cards.
+
+| Black Tiwabbit | Black Wabbit | Boney Tiwabbit | Boney Wabbit |
+|---|---|---|---|
+| ![Black Tiwabbit in KROSMAGA](<Black Tiwabbit - KROSMAGA model.webp>) | ![Black Wabbit in KROSMAGA](<Black Wabbit - KROSMAGA model.webp>) | ![Boney Tiwabbit in KROSMAGA](<Boney Tiwabbit - KROSMAGA model.webp>) | ![Boney Wabbit in KROSMAGA](<Boney Wabbit - KROSMAGA model.webp>) |
+
+| Chocolate Wabbit | GM Wabbit | Gwandpa Wabbit | Infernal Wabbit |
+|---|---|---|---|
+| ![Chocolate Wabbit in KROSMAGA](<Chocolate Wabbit - KROSMAGA model.webp>) | ![GM Wabbit in KROSMAGA](<GM Wabbit - KROSMAGA model.webp>) | ![Gwandpa Wabbit in KROSMAGA](<Gwandpa Wabbit - KROSMAGA model.webp>) | ![Infernal Wabbit in KROSMAGA](<Infernal Wabbit - KROSMAGA model.webp>) |
+
+| Tiwabbit Wosungwee | Wabbit | Wo Wabbit | Wobot 01 |
+|---|---|---|---|
+| ![Tiwabbit Wosungwee in KROSMAGA](<Tiwabbit Wosungwee - KROSMAGA model.webp>) | ![Wabbit in KROSMAGA](<Wabbit - KROSMAGA model.webp>) | ![Wo Wabbit in KROSMAGA](<Wo Wabbit - KROSMAGA model.webp>) | ![Wobot 01 in KROSMAGA](<Wobot 01 - KROSMAGA model.webp>) |
+
+| Wobot 02 |
+|---|
+| ![Wobot 02 in KROSMAGA](<Wobot 02 - KROSMAGA model.webp>) |
+
+*Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files.*
+
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
@@ -182,3 +204,4 @@ None found.
 - [DOFUS quest dialogue: A Gift Worthy of a Turtle](https://dofuswiki.fandom.com/wiki/A_Gift_Worthy_of_a_Turtle) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: The Thwee Kings' Star](https://dofuswiki.fandom.com/wiki/The_Thwee_Kings%27_Star) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: Waw and Peace](https://dofuswiki.fandom.com/wiki/Waw_and_Peace) (game text copied on the Dofus Wiki)
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

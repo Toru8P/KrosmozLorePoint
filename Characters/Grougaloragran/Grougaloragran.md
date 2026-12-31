@@ -36,7 +36,7 @@ in_dofus: not checked
 | Born | Primitive Age; reborn 982 |
 | Died | 981, then reborn |
 | Powers | Great size, fire, shapeshifting |
-| Appears in | [[Wakfu (TV series)]], [[Wakfu (manga)]] |
+| Appears in | [[Wakfu (TV series)]], [[Wakfu (manga)]], [[Krosmaga]] |
 
 ## In the games
 
@@ -52,6 +52,18 @@ in_dofus: not checked
 
 *Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files. In Waven, the hero of the player can summon this character in a fight, as a companion. You do not play as them.*
 
+| The model in KROSMAGA | Another look | Another look |
+|---|---|---|
+| ![Grougaloragran in KROSMAGA](<Grougaloragran - KROSMAGA model.webp>) | ![Grougaloragran in KROSMAGA, another look](<Grougaloragran - KROSMAGA look 2.webp>) | ![Grougaloragran in KROSMAGA, another look](<Grougaloragran - KROSMAGA look 3.webp>) |
+
+*Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “Grougaloragran” | Card “Grougaloragran” | Card “Grougaloragran” |
+|---|---|---|
+| ![Grougaloragran on the KROSMAGA card “Grougaloragran”](<Grougaloragran - KROSMAGA card.webp>) | ![Grougaloragran on the KROSMAGA card “Grougaloragran”](<Grougaloragran - KROSMAGA card 2.webp>) | ![Grougaloragran on the KROSMAGA card “Grougaloragran”](<Grougaloragran - KROSMAGA card 3.webp>) |
+
+*Drawings on the cards: KROSMAGA, © Ankama. Not under the vault's license.*
+
 | Game and version | Where you meet them | Name of the map | What they do there | What they tell you |
 |---|---|---|---|---|
 | WAKFU 1.80 | The sanctuary of Rii, the celestial island where new heroes start | Celestial Sanctuary | Tests new heroes in a fight | The hero is not ready yet and needs much more experience |
@@ -61,6 +73,16 @@ in_dofus: not checked
 | Quest | The reason | What you are asked to do | What you get |
 |---|---|---|---|
 | [[Facing a Boss (quest)\|Facing a Boss]] | The hero has explored the island and finished the lessons | Enter the sanctuary, talk to him and fight him, or at least try | an emote |
+
+## As a Krosmaster figure
+
+This character is also a figure of the game [[Krosmaster]].
+
+| Figure | Season | What its text tells |
+|---|---|---|
+| [Grougaloragran - Old](https://krosarchive.es/EN/profile/s3-exf3-6) | 3 | No text |
+
+*Each name opens the figure on KrosArchive, a site of fans. “No text” means that we found none.*
 
 ## Story
 
@@ -119,3 +141,4 @@ None found.
 - [WAKFU wiki.gg: Timeline](https://wakfu.wiki.gg/wiki/Timeline)
 - [Krosmoz wiki FR: Phaéris](https://krosmoz.fandom.com/fr/wiki/Pha%C3%A9ris)
 - [krosmoz.com: Grougaloragran](http://web.archive.org/web/20161024185202/http://www.krosmoz.com/fr/3-primitive/1-genese/11-premiers-nes/27-grougaloragran): read in the saved copy
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

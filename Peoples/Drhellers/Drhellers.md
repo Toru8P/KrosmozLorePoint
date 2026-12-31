@@ -66,6 +66,28 @@ A French wiki classes them as moles. WAKFU warns that Drhellers attracted by Bwo
 | Mature Drheller | Unknown |
 | Drheller | Unknown |
 
+### In KROSMAGA
+
+In [[Krosmaga]] the player is a god and summons them with cards.
+
+| Ancestral Drheller | Armored Young Drheller | Corrupted Drheller | Corrupted Young Drheller |
+|---|---|---|---|
+| ![Ancestral Drheller in KROSMAGA](<Ancestral Drheller - KROSMAGA model.webp>) | ![Armored Young Drheller in KROSMAGA](<Armored Young Drheller - KROSMAGA model.webp>) | ![Corrupted Drheller in KROSMAGA](<Corrupted Drheller - KROSMAGA model.webp>) | ![Corrupted Young Drheller in KROSMAGA](<Corrupted Young Drheller - KROSMAGA model.webp>) |
+
+| Drheller | Drhellerstein | Elite Drheller | Elite Young Drheller |
+|---|---|---|---|
+| ![Drheller in KROSMAGA](<Drheller - KROSMAGA model.webp>) | ![Drhellerstein in KROSMAGA](<Drhellerstein - KROSMAGA model.webp>) | ![Elite Drheller in KROSMAGA](<Elite Drheller - KROSMAGA model.webp>) | ![Elite Young Drheller in KROSMAGA](<Elite Young Drheller - KROSMAGA model.webp>) |
+
+| Necro Drheller | Pet Drheller | Raging Drheller | Royal Drheller |
+|---|---|---|---|
+| ![Necro Drheller in KROSMAGA](<Necro Drheller - KROSMAGA model.webp>) | ![Pet Drheller in KROSMAGA](<Pet Drheller - KROSMAGA model.webp>) | ![Raging Drheller in KROSMAGA](<Raging Drheller - KROSMAGA model.webp>) | ![Royal Drheller in KROSMAGA](<Royal Drheller - KROSMAGA model.webp>) |
+
+| Young Drheller |
+|---|
+| ![Young Drheller in KROSMAGA](<Young Drheller - KROSMAGA model.webp>) |
+
+*Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files.*
+
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
@@ -102,3 +124,4 @@ None found.
 - WAKFU 1.63 game text, description of the item “Black Drheller Hat”: used in the facts table
 - WAKFU 1.94 item 21534: used in the facts table
 - [French Krosmoz wiki: Phorrors](https://krosmoz.fandom.com/fr/wiki/Phorreurs): used in the facts table
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

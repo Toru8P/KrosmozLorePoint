@@ -121,6 +121,28 @@ In [[One More Gate]] you meet them here: [[Royal Necropolis (Kardia)|Royal Necro
 
 *Pictures: One More Gate, © Ankama. Not under the vault's license. Put together from the game's files.*
 
+### In KROSMAGA
+
+In [[Krosmaga]] the player is a god and summons them with cards.
+
+| Chafer Archer | Chafer Bow Meow | Chafer Foot Soldier | Chafer Gobball |
+|---|---|---|---|
+| ![Chafer Archer in KROSMAGA](<Chafer Archer - KROSMAGA model.webp>) | ![Chafer Bow Meow in KROSMAGA](<Chafer Bow Meow - KROSMAGA model.webp>) | ![Chafer Foot Soldier in KROSMAGA](<Chafer Foot Soldier - KROSMAGA model.webp>) | ![Chafer Gobball in KROSMAGA](<Chafer Gobball - KROSMAGA model.webp>) |
+
+| Chafer Halberdier | Chafer King | Chafer Lancer | Chaferfu |
+|---|---|---|---|
+| ![Chafer Halberdier in KROSMAGA](<Chafer Halberdier - KROSMAGA model.webp>) | ![Chafer King in KROSMAGA](<Chafer King - KROSMAGA model.webp>) | ![Chafer Lancer in KROSMAGA](<Chafer Lancer - KROSMAGA model.webp>) | ![Chaferfu in KROSMAGA](<Chaferfu - KROSMAGA model.webp>) |
+
+| Decrepit Chafer | Elite Chafer | Reaper Chafer | Tracker Chafer |
+|---|---|---|---|
+| ![Decrepit Chafer in KROSMAGA](<Decrepit Chafer - KROSMAGA model.webp>) | ![Elite Chafer in KROSMAGA](<Elite Chafer - KROSMAGA model.webp>) | ![Reaper Chafer in KROSMAGA](<Reaper Chafer - KROSMAGA model.webp>) | ![Tracker Chafer in KROSMAGA](<Tracker Chafer - KROSMAGA model.webp>) |
+
+| Translucent Chafer |
+|---|
+| ![Translucent Chafer in KROSMAGA](<Translucent Chafer - KROSMAGA model.webp>) |
+
+*Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files.*
+
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
@@ -170,3 +192,4 @@ None found.
 - [DOFUS quest dialogue: More Torched](https://dofuswiki.fandom.com/wiki/More_Torched) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: Dawn of the Walking Dead](https://dofuswiki.fandom.com/wiki/Dawn_of_the_Walking_Dead) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: March of the Chafers](https://dofuswiki.fandom.com/wiki/March_of_the_Chafers) (game text copied on the Dofus Wiki)
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

@@ -36,7 +36,21 @@ in_dofus: not checked
 | Born | Unknown |
 | Died | 350 |
 | Powers | Beheading, time portals |
-| Appears in | [[Dofus (manga)]] vols. 2 to 7, 9, 10 and 12 |
+| Appears in | [[Dofus (manga)]] vols. 2 to 7, 9, 10 and 12, [[Krosmaga]] |
+
+## In the games
+
+| The model in KROSMAGA, on the card “Many of Brakmar” |
+|---|
+| ![Many in KROSMAGA](<Many - KROSMAGA model.webp>) |
+
+*Picture: KROSMAGA, © Ankama. Not under the vault's license. The model comes from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “Many of Brakmar” |
+|---|
+| ![Many on the KROSMAGA card “Many of Brakmar”](<Many - KROSMAGA card.webp>) |
+
+*Drawing on the card: KROSMAGA, © Ankama. Not under the vault's license.*
 
 ## Story
 
@@ -76,3 +90,4 @@ None found.
 
 - [Krosmoz FR: Many](https://krosmoz.fandom.com/fr/wiki/Many): profile
 - [Wikipédia FR: Dofus (manfra)](https://fr.wikipedia.org/wiki/Dofus_(manfra)): manga
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

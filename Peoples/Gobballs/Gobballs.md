@@ -119,6 +119,24 @@ In [[One More Gate]] you meet them here: [[Strawmerry Fields]]. Those with the n
 
 *Pictures: One More Gate, © Ankama. Not under the vault's license. Put together from the game's files.*
 
+### In KROSMAGA
+
+In [[Krosmaga]] the player is a god and summons them with cards.
+
+| Black Gobball | Black Gobbly | Celestial Gobball | Dominant Gobball |
+|---|---|---|---|
+| ![Black Gobball in KROSMAGA](<Black Gobball - KROSMAGA model.webp>) | ![Black Gobbly in KROSMAGA](<Black Gobbly - KROSMAGA model.webp>) | ![Celestial Gobball in KROSMAGA](<Celestial Gobball - KROSMAGA model.webp>) | ![Dominant Gobball in KROSMAGA](<Dominant Gobball - KROSMAGA model.webp>) |
+
+| Gobbette | Male Gobball | Pumpkin Gobball | Spring Gobball |
+|---|---|---|---|
+| ![Gobbette in KROSMAGA](<Gobbette - KROSMAGA model.webp>) | ![Male Gobball in KROSMAGA](<Male Gobball - KROSMAGA model.webp>) | ![Pumpkin Gobball in KROSMAGA](<Pumpkin Gobball - KROSMAGA model.webp>) | ![Spring Gobball in KROSMAGA](<Spring Gobball - KROSMAGA model.webp>) |
+
+| White Gobbly | Wild Gobball |
+|---|---|
+| ![White Gobbly in KROSMAGA](<White Gobbly - KROSMAGA model.webp>) | ![Wild Gobball in KROSMAGA](<Wild Gobball - KROSMAGA model.webp>) |
+
+*Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files.*
+
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
@@ -156,3 +174,4 @@ None found.
 - [Gobball](https://api.dofusdb.fr/documents/322) (DOFUS book, via DofusDB): used in the facts table
 - WAKFU 1.63 game text, description of a fight effect about Gobballs: used in the facts table
 - WAKFU 1.63 game text, message of a Clan Member about Gobballs: used in the facts table
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

@@ -36,7 +36,7 @@ in_dofus: named
 | Born | Unknown |
 | Died | Presumed dead with Oropo's dimension, then announced for season 5 |
 | Powers | Indestructible ice, strong time control |
-| Appears in | [[DOFUS (MMORPG)]], [[Ogrest (manga)]], [[WAKFU (MMORPG)]], [[Wakfu (manga)]], [[Wakfu The Quest for the Six Eliatrope Dofus]], [[Wakfu (TV series)]], [[Waven]] |
+| Appears in | [[DOFUS (MMORPG)]], [[Ogrest (manga)]], [[WAKFU (MMORPG)]], [[Wakfu (manga)]], [[Wakfu The Quest for the Six Eliatrope Dofus]], [[Wakfu (TV series)]], [[Waven]], [[Krosmaga]] |
 
 ## In the games
 
@@ -52,6 +52,18 @@ in_dofus: named
 
 *Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files. In Waven, the hero of the player can summon this character in a fight, as a companion. You do not play as them.*
 
+| The model in KROSMAGA | Another look |
+|---|---|
+| ![Count Harebourg in KROSMAGA](<Count Harebourg - KROSMAGA model.webp>) | ![Count Harebourg in KROSMAGA, another look](<Count Harebourg - KROSMAGA look 2.webp>) |
+
+*Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “Count Harebourg” | Card “Count Harebourg” | Card “Count Harebourg” |
+|---|---|---|
+| ![Count Harebourg on the KROSMAGA card “Count Harebourg”](<Count Harebourg - KROSMAGA card.webp>) | ![Count Harebourg on the KROSMAGA card “Count Harebourg”](<Count Harebourg - KROSMAGA card 2.webp>) | ![Count Harebourg on the KROSMAGA card “Count Harebourg”](<Count Harebourg - KROSMAGA card 3.webp>) |
+
+*Drawings on the cards: KROSMAGA, © Ankama. Not under the vault's license.*
+
 | Game and version | Name in the game | Name of the map |
 |---|---|---|
 | WAKFU 1.80 | Count Harebourg | Harebourg Tower, Pandalucia Valley, Xelorium - Past |
@@ -63,6 +75,12 @@ in_dofus: named
 | ![Drawing of the Krosmaster figure Count Harebourg](<Count Harebourg - Krosmaster drawing.webp>) |
 
 *Drawing: the pages of the [[Krosmaster]] figures on krosmaster.com, saved by the Internet Archive: [Count Harebourg](https://web.archive.org/web/20150426105505/http://www.krosmaster.com/fr/figurines/43-comte-harebourg). © Ankama. The pages do not name who drew them. Not under the vault's license.*
+
+| Figure | Season | What its text tells |
+|---|---|---|
+| [Count Harebourg](https://krosarchive.es/EN/profile/s1-frig-1) | 1 | He is a genius of clocks and invented a water clock that can change the length of the day |
+
+*Each name opens the figure on KrosArchive, a site of fans. The texts come from the mobile game Krosmaster Arena 1.9.4 (2016) for the seasons 1 to 3, © Ankama, told here in our own words.*
 
 ## Story
 
@@ -182,3 +200,4 @@ The English DOFUS texts call him Jacquemart Astron Harebourg where the French on
 - [DOFUS quest dialogue: Castle in the Snow](https://dofuswiki.fandom.com/wiki/Castle_in_the_Snow) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: The Icefields](https://dofuswiki.fandom.com/wiki/The_Icefields) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: The Guard Does Not Surrender](https://dofuswiki.fandom.com/wiki/The_Guard_Does_Not_Surrender) (game text copied on the Dofus Wiki)
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

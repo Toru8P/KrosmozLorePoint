@@ -453,7 +453,7 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[Ouginak (god)]] | Ouginak | Угинак | game | es: Uginak, de: Ouginak, pt: Kilorf | yes |
 | [[Ouronigride]] | Ouronigride | Уронигрида | game | - | - |
 | [[Oyukipoca]] | Oyukipoca | ? | - | - | - |
-| [[Pandawa (god)]] | Pandawa | Пандава | game | - | - |
+| [[Pandawa (god)]] | Pandawa | Пандава | game | - | yes |
 | [[Pandhravan]] | Pandhravan | Пандраван | ours | - | - |
 | [[Pandiego de la Vega]] | Pandiego de la Vega | ? | - | - | yes |
 | [[Pandora]] | Pandora | Пандора | game | - | yes |

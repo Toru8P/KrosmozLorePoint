@@ -52,6 +52,18 @@ in_dofus: named
 
 *Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files. In Waven, the hero of the player can summon this character in a fight, as a companion. You do not play as them.*
 
+| The model in KROSMAGA | Another look | Another look |
+|---|---|---|
+| ![Mishell in KROSMAGA](<Mishell - KROSMAGA model.webp>) | ![Mishell in KROSMAGA, another look](<Mishell - KROSMAGA look 2.webp>) | ![Mishell in KROSMAGA, another look](<Mishell - KROSMAGA look 3.webp>) |
+
+*Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “Mishell” | Card “Mishell” | Card “Mishell” |
+|---|---|---|
+| ![Mishell on the KROSMAGA card “Mishell”](<Mishell - KROSMAGA card.webp>) | ![Mishell on the KROSMAGA card “Mishell”](<Mishell - KROSMAGA card 2.webp>) | ![Mishell on the KROSMAGA card “Mishell”](<Mishell - KROSMAGA card 3.webp>) |
+
+*Drawings on the cards: KROSMAGA, © Ankama. Not under the vault's license.*
+
 | Game and version | Where you meet them | Name of the map | What they do there | What they tell you |
 |---|---|---|---|---|
 | WAKFU 1.80 | The Wild Beach of [[Mount Zinit]] | Wild Beach, Schnek Cave | Asks for eggs and help, and sees who earns her trust | Her group collects Silos and has bigger plans than defeating [[Ogrest]] |
@@ -63,6 +75,16 @@ in_dofus: named
 | [[The Young Girl on the Beach (quest)\|The Young Girl on the Beach]] | The hero explores the beach on the way to [[Ogrest]] | Talk to her and bring her the Mollusky Egg from the Kralaboss | 1,000 kamas, 722,516 experience |
 | [[Mishell's Missive (quest)\|Mishell's Missive]] | She belongs to a mysterious group and will not say more yet | Bring her the Selachii Egg from the Royal Selachii | 1,000 kamas, 1,350,016 experience |
 | [[The Wild Camp (quest)\|The Wild Camp]] | She is looking for something, and helping her also helps the climb | Search the camp and the cave, then talk to her | 1,000 kamas, 1,250,000 experience |
+
+## As a Krosmaster figure
+
+This character is also a figure of the game [[Krosmaster]].
+
+| Figure | Season | What its text tells |
+|---|---|---|
+| [Mishell](https://krosarchive.es/EN/profile/s6-botf-10) | 6 | No text |
+
+*Each name opens the figure on KrosArchive, a site of fans. “No text” means that we found none.*
 
 ## Story
 
@@ -138,3 +160,4 @@ None found.
 - KROSMAGA game text in English and French, the lines of the gods and Rushu ([KROSMAGA](https://store.steampowered.com/app/609940/))
 - WAKFU 1.94 game text: talks, scenes and quests, in English and French ([WAKFU](https://www.wakfu.com/))
 - [DOFUS quest dialogue: Shyriiwook](https://dofuswiki.fandom.com/wiki/Shyriiwook) (game text copied on the Dofus Wiki)
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

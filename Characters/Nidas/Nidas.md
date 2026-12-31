@@ -38,6 +38,16 @@ in_dofus: named
 | Powers | Unknown |
 | Appears in | [[DOFUS (MMORPG)]] |
 
+## As a Krosmaster figure
+
+This character is also a figure of the game [[Krosmaster]].
+
+| Figure | Season | What its text tells |
+|---|---|---|
+| [King Nidas](https://krosarchive.es/EN/profile/s2-duel2-2) | 2 | No text |
+
+*Each name opens the figure on KrosArchive, a site of fans. “No text” means that we found none.*
+
 ## Story
 
 The [[Dimensional Travellers]] try to win his favour through Richard the Treasurer. He hates doctors, so the voyagers pull a hair from his nose to diagnose him. His blue nose hair even appears on a shopping list.

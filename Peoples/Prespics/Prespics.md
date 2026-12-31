@@ -45,6 +45,16 @@ A book says a soul may be born in a Prespic nest. Their tails are sought as luck
 |---|---|
 | Prespic | Boarthroom Estate |
 
+### In KROSMAGA
+
+In [[Krosmaga]] the player is a god and summons them with cards.
+
+| Prespic |
+|---|
+| ![Prespic in KROSMAGA](<Prespic - KROSMAGA model.webp>) |
+
+*Picture: KROSMAGA, © Ankama. Not under the vault's license. The model comes from the game's files.*
+
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
@@ -87,3 +97,4 @@ None found.
 - [The Hymn of the World](https://api.dofusdb.fr/documents/90) (DOFUS book, via DofusDB): used in the facts table
 - [Prophets, Cults and Faith](https://api.dofusdb.fr/documents/110) (DOFUS book, via DofusDB): used in the facts table
 - WAKFU 1.63 game text, description of the item “Prespic Tail”: used in the facts table
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

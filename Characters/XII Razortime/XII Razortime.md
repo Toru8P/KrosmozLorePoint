@@ -36,7 +36,7 @@ in_dofus: not checked
 | Born | Unknown |
 | Died | 981 |
 | Powers | Stasis cannons |
-| Appears in | [[Wakfu (TV series)]] S1E25 |
+| Appears in | [[Wakfu (TV series)]] S1E25, [[Krosmaga]] |
 
 ## On the cards
 
@@ -45,6 +45,20 @@ in_dofus: not checked
 | ![The card “Razortemps” of the Wakfu TCG](<XII Razortime - Wakfu TCG card.webp>) |
 
 *Picture: [[Wakfu TCG]], [card “Razortemps”](https://www.wtcg-return.fr/cartes/bonta-brakmar/razortemps) of the set Bonta & Brakmar, 2010, drawn by Ankama. © Ankama. Not under the vault's license.*
+
+## In the games
+
+| The model in KROSMAGA, on the card “Razetime” |
+|---|
+| ![XII Razortime in KROSMAGA](<XII Razortime - KROSMAGA model.webp>) |
+
+*Picture: KROSMAGA, © Ankama. Not under the vault's license. The model comes from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “Razetime” |
+|---|
+| ![XII Razortime on the KROSMAGA card “Razetime”](<XII Razortime - KROSMAGA card.webp>) |
+
+*Drawing on the card: KROSMAGA, © Ankama. Not under the vault's license.*
 
 ## Story
 
@@ -86,3 +100,4 @@ None found.
 - [Krosmoz FR wiki: Razortemps](https://krosmoz.fandom.com/fr/wiki/Razortemps)
 - [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes): S1E25
 - [Wakfu TCG, card “Razortemps” of the set Bonta & Brakmar](https://www.wtcg-return.fr/cartes/bonta-brakmar/razortemps)
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

@@ -37,7 +37,7 @@ monster: true
 | Born | Unknown |
 | Died | Unknown |
 | Powers | Unknown |
-| Appears in | Unknown |
+| Appears in | [[Krosmaga]] |
 
 ## In the games
 
@@ -53,10 +53,32 @@ monster: true
 
 *Picture: DOFUS 1.24, July 2008, © Ankama. Not under the vault’s license. Drawn from the game’s own file.*
 
+| The model in KROSMAGA |
+|---|
+| ![Royal Tofu in KROSMAGA](<Royal Tofu - KROSMAGA model.webp>) |
+
+*Picture: KROSMAGA, © Ankama. Not under the vault's license. The model comes from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “Royal Tofu” |
+|---|
+| ![Royal Tofu on the KROSMAGA card “Royal Tofu”](<Royal Tofu - KROSMAGA card.webp>) |
+
+*Drawing on the card: KROSMAGA, © Ankama. Not under the vault's license.*
+
 | Game and version | Name in the game | Name of the map |
 |---|---|---|
 | WAKFU 1.80 | Royal Tofu | The Tofuhouse |
 | DOFUS 1.24 | Royal Tofu | The game files do not say |
+
+## As a Krosmaster figure
+
+This character is also a figure of the game [[Krosmaster]].
+
+| Figure | Season | What its text tells |
+|---|---|---|
+| [Royal Tofu](https://krosarchive.es/EN/profile/s3-qst-1) | 3 | The text only says that the feathers are going to fly |
+
+*Each name opens the figure on KrosArchive, a site of fans. The texts come from the mobile game Krosmaster Arena 1.9.4 (2016) for the seasons 1 to 3, © Ankama, told here in our own words.*
 
 ## Story
 
@@ -99,3 +121,4 @@ None found.
 - WAKFU 1.63 game text, description of a spell about Royal Tofu
 - WAKFU 1.63 game text, message of a Clan Member
 - [DOFUS book: Hearts for Cuspular](https://api.dofusdb.fr/documents/296) (DOFUS book, via DofusDB)
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

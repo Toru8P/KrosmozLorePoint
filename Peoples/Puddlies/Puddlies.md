@@ -59,6 +59,16 @@ A legend: a lovestruck Puddly fought a Trool, was broken into drops and became a
 | Royal Puddly | Puddly Dungeon, Sufokia |
 | Dominant Puddly | Puddly Dungeon |
 
+### In KROSMAGA
+
+In [[Krosmaga]] the player is a god and summons them with cards.
+
+| Baby Puddly | Puddly |
+|---|---|
+| ![Baby Puddly in KROSMAGA](<Baby Puddly - KROSMAGA model.webp>) | ![Puddly in KROSMAGA](<Puddly - KROSMAGA model.webp>) |
+
+*Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files.*
+
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
@@ -106,3 +116,4 @@ None found.
 - WAKFU 1.63 game text, text about the Great Water of the Puddlies: used in the facts table
 - WAKFU 1.63 game text, scene of the Royal Puddly: used in the facts table
 - [French Krosmoz wiki: Puddlies](https://krosmoz.fandom.com/fr/wiki/Flaqueux): used in the facts table
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

@@ -36,7 +36,21 @@ in_dofus: named
 | Born | Unknown |
 | Died | Unknown |
 | Powers | Power of fire |
-| Appears in | DOFUS in-game books, [[Wakfu (TV series)\|Wakfu OVAs]] |
+| Appears in | DOFUS in-game books, [[Wakfu (TV series)\|Wakfu OVAs]], [[Krosmaga]] |
+
+## In the games
+
+| The model in KROSMAGA, on the card “Arty” |
+|---|
+| ![Ignemikhal in KROSMAGA](<Ignemikhal - KROSMAGA model.webp>) |
+
+*Picture: KROSMAGA, © Ankama. Not under the vault's license. The model comes from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “Arty” |
+|---|
+| ![Ignemikhal on the KROSMAGA card “Arty”](<Ignemikhal - KROSMAGA card.webp>) |
+
+*Drawing on the card: KROSMAGA, © Ankama. Not under the vault's license.*
 
 ## Story
 
@@ -100,3 +114,4 @@ None found.
 - WAKFU 1.94 game text, talk of the spirit of Ignemikhal and quests of the Crimson lineage ([WAKFU](https://www.wakfu.com/))
 - WAKFU 1.94 game text: talks, scenes, quests and books of this story, in English and French ([WAKFU](https://www.wakfu.com/))
 - [DOFUS quest dialogue: Flame Dragon](https://dofuswiki.fandom.com/wiki/Flame_Dragon) (game text copied on the Dofus Wiki)
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

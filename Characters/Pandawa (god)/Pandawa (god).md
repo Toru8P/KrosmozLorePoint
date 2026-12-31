@@ -39,6 +39,20 @@ in_dofus: named
 | Powers | Drunken martial arts |
 | Appears in | Unknown |
 
+## In the games
+
+| The goddess in WAKFU |
+|---|
+| ![The goddess Pandawa in WAKFU, with her parasol](<Pandawa (god) - WAKFU finisher.webp>) |
+
+*Picture: WAKFU 1.94, © Ankama. Not under the vault's license. The goddess appears like this in the “Goddess Pandawa Finisher”, a scene that can play at the end of a fight.*
+
+| The book in her temple | The statue of the goddess in Pandala |
+|---|---|
+| ![The page about Pandawa in the book of her temple in DOFUS, in French](<Pandawa (god) - DOFUS temple book.webp>) | ![The statue of the goddess in Pandala, in DOFUS](<Pandawa (god) - DOFUS statue.webp>) |
+
+*Pictures: DOFUS, © Ankama. Not under the vault's license. Screenshots from the French guide site Dofus pour les Noobs, which does not name the version of the game. The book draws her in another way than WAKFU does. No text says why.*
+
 ## Story
 
 Pandawa was not one of the first ten [[Gods]]; she was a lesser goddess who entered the pantheon after the [[Creation of the World of Ten]]. Once a minor goddess, she discovered fermentation by watching drunk crows and later became the twelfth goddess ([[Pandawa's ascension]]).
@@ -62,6 +76,8 @@ Pandawa was not one of the first ten [[Gods]]; she was a lesser goddess who ente
 | 13 | A speaker without a name says the goddess’s only drinking bout has lasted a thousand years, and that her vomit made magic springs near Terrdala and Akwadala | [[Pandawa (god)]], [[Pandala]] | Her divine drinking bout | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk about the cursed springs, speaker without a name ([DOFUS](https://www.dofus.com/)) |
 | 14 | A Pandawa without a name devotee says the goddess told them a flood of water would fall on the world and asked them to save two of every creature | [[Pandawa (god)]] | The goddess asked it | MMO present | official | DOFUS 1.24 (July 2008) game text, a talk of a Pandawa preparing for a flood, speaker without a name ([DOFUS](https://www.dofus.com/)) |
 | 15 | None of her disciples have been seen since the Great Wave | [[Pandawa (god)]], [[Pandawas]] | Unknown | 1010 | official | Waven game text, the text about the goddess Pandawa in the Temple of Scriptures ([Waven](https://www.waven-game.com)) |
+| 16 | The book about her calls her the Eternal Thirst, the Princess of Pints, the Bamboo Lady and the Big Foamy Bear. Her attributes are the pint and the fan | [[Pandawa (god)]] | Unknown | Unknown | official | [Pandawa](https://api.dofusdb.fr/documents/237) (DOFUS book, via DofusDB) |
+| 17 | A statue of the goddess stood in [[Pandala]]. The assistant of the shaman gave her a thank-you offering there, a flask of Pandneken | [[Pandawa (god)]], [[Pandawas]] | To thank the goddess | Unknown | official | [DOFUS quest: Pandala: Its Goddess](https://dofuswiki.fandom.com/wiki/Pandala:_Its_Goddess) (game text copied on the Dofus Wiki). The quest is no longer in the game |
 
 ## Documents
 
@@ -73,7 +89,12 @@ Books, diaries and other papers in the games.
 
 ## Names and translations
 
-None found.
+| English (DOFUS) | French (DOFUS) |
+|---|---|
+| The Eternal Thirst | La Soif Éternelle |
+| The Princess of Pints | La Reine des Chopes (the Queen of Mugs) |
+| The Bamboo Lady | La Dame aux Bambous |
+| The Big Foamy Bear | La Grande Ourse Qui Mousse |
 
 ## Changes by version
 
@@ -101,3 +122,7 @@ None found.
 - [Pandawa's Tankard](https://api.dofusdb.fr/documents/285) (DOFUS book, via DofusDB)
 - [krosmoz.com: L'avènement de deux nouvelles déesses](http://web.archive.org/web/2016/http://www.krosmoz.com/fr/4-dofus/5-monde-dix-monde-douze/21-avenement-deux-nouvelles-deesses)
 - [DOFUS quest dialogue: In this Garden that Unites Us](https://dofuswiki.fandom.com/wiki/In_this_Garden_that_Unites_Us) (game text copied on the Dofus Wiki)
+- [Pandawa](https://api.dofusdb.fr/documents/237) (DOFUS book, via DofusDB)
+- [DOFUS quest: Pandala: Its Goddess](https://dofuswiki.fandom.com/wiki/Pandala:_Its_Goddess) (game text copied on the Dofus Wiki)
+- [Dofus pour les Noobs: Dévotion à Pandawa](https://www.dofuspourlesnoobs.com/devotion-a-pandawa.html) (picture of the book)
+- [Dofus pour les Noobs: Pandala : sa déesse...](https://www.dofuspourlesnoobs.com/pandala--sa-deacuteesse.html) (picture of the statue)

@@ -63,6 +63,16 @@ The game also counts [[Dafnis Ruddy]] among the Fecas.
 
 *Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files.*
 
+### In KROSMAGA
+
+In [[Krosmaga]] the player is a god and summons them with cards.
+
+| Armored Alchemist | Hardened Hero |
+|---|---|
+| ![Armored Alchemist in KROSMAGA](<Armored Alchemist - KROSMAGA model.webp>) | ![Hardened Hero in KROSMAGA](<Hardened Hero - KROSMAGA model.webp>) |
+
+*Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files.*
+
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
@@ -109,3 +119,4 @@ None found.
 - [French Krosmoz wiki: Fecas](https://krosmoz.fandom.com/fr/wiki/F%C3%A9cas): used in the facts table
 - [English WAKFU wiki: Fecas](https://wakfu.fandom.com/wiki/Feca): used for names and context
 - Waven game text, the text about the goddess Feca in the Temple of Scriptures ([Waven](https://www.waven-game.com))
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

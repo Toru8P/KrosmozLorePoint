@@ -36,7 +36,7 @@ in_dofus: not checked
 | Born | Primitive Age |
 | Died | 983 |
 | Powers | Fire, huge strength, Wakfu blasts |
-| Appears in | [[Wakfu (TV series)]] season 2, [[Wakfu (manga)]] |
+| Appears in | [[Wakfu (TV series)]] season 2, [[Wakfu (manga)]], [[Krosmaga]] |
 
 ## In the games
 
@@ -45,6 +45,28 @@ in_dofus: not checked
 | ![Phaeris in Waven](<Phaeris - Waven model.webp>) | ![Phaeris's portrait in Waven](<Phaeris - Waven dialogue.webp>) |
 
 *Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files.*
+
+| The model in KROSMAGA, on the card “Phaerys” | Another look |
+|---|---|
+| ![Phaeris in KROSMAGA](<Phaeris - KROSMAGA model.webp>) | ![Phaeris in KROSMAGA, another look](<Phaeris - KROSMAGA look 2.webp>) |
+
+*Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “Phaerys” | Card “Phaerys” | Card “Phaerys” |
+|---|---|---|
+| ![Phaeris on the KROSMAGA card “Phaerys”](<Phaeris - KROSMAGA card.webp>) | ![Phaeris on the KROSMAGA card “Phaerys”](<Phaeris - KROSMAGA card 2.webp>) | ![Phaeris on the KROSMAGA card “Phaerys”](<Phaeris - KROSMAGA card 3.webp>) |
+
+*Drawings on the cards: KROSMAGA, © Ankama. Not under the vault's license.*
+
+## As a Krosmaster figure
+
+This character is also a figure of the game [[Krosmaster]].
+
+| Figure | Season | What its text tells |
+|---|---|---|
+| [Phaeris - Devastated](https://krosarchive.es/EN/profile/s2-exf2-4) | 2 | He held out alone against an army for more than a month in the Crimson Claw Archipelago. Worn out, he now protects Yugo and his friends |
+
+*Each name opens the figure on KrosArchive, a site of fans. The texts come from the mobile game Krosmaster Arena 1.9.4 (2016) for the seasons 1 to 3, © Ankama, told here in our own words.*
 
 ## Story
 
@@ -96,3 +118,4 @@ None found.
 - WAKFU 1.63 game text, description of Phaeris
 - [WAKFU wiki.gg: Phaeris](https://wakfu.wiki.gg/wiki/Phaeris)
 - [krosmaster.com (Ankama, archived): Phaeris](https://web.archive.org/web/20150512053911/http://www.krosmaster.com/fr/figurines/94-faeris-annientato)
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

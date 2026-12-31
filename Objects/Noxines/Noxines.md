@@ -33,6 +33,18 @@ summary: "Small machines Nox built to collect wakfu."
 
 In the series [[Nox]] sends them to harvest. In the game, years later, players find them and report them to the Sadida king.
 
+## In the games
+
+### In KROSMAGA
+
+In [[Krosmaga]] the player is a god and summons it with cards.
+
+| Noxine |
+|---|
+| ![Noxine in KROSMAGA](<Noxine - KROSMAGA model.webp>) |
+
+*Picture: KROSMAGA, © Ankama. Not under the vault's license. The model comes from the game's files.*
+
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
@@ -76,3 +88,4 @@ None found.
 
 - [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, a talk about Oakheart Sheran Sharm
 - [Krosmoz FR wiki: Noxines](https://krosmoz.fandom.com/fr/wiki/Noxines)
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

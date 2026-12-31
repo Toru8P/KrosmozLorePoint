@@ -95,6 +95,20 @@ In [[Waven]] most of them live on or around [[Whisperer Island]]. Many also exis
 
 *Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files.*
 
+### In KROSMAGA
+
+In [[Krosmaga]] the player is a god and summons them with cards.
+
+| Big Whispered Crackler | Crossbow Whisperers | Infantry Whisperers | Master Shhhudoku |
+|---|---|---|---|
+| ![Big Whispered Crackler in KROSMAGA](<Big Whispered Crackler - KROSMAGA model.webp>) | ![Crossbow Whisperers in KROSMAGA](<Crossbow Whisperers - KROSMAGA model.webp>) | ![Infantry Whisperers in KROSMAGA](<Infantry Whisperers - KROSMAGA model.webp>) | ![Master Shhhudoku in KROSMAGA](<Master Shhhudoku - KROSMAGA model.webp>) |
+
+| Standard-Bearing Whisperers | Whispered Crackler | Whispered Crackrock |
+|---|---|---|
+| ![Standard-Bearing Whisperers in KROSMAGA](<Standard-Bearing Whisperers - KROSMAGA model.webp>) | ![Whispered Crackler in KROSMAGA](<Whispered Crackler - KROSMAGA model.webp>) | ![Whispered Crackrock in KROSMAGA](<Whispered Crackrock - KROSMAGA model.webp>) |
+
+*Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files.*
+
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
@@ -149,3 +163,4 @@ None found.
 - WAKFU 1.94 item 14360: used in the facts table
 - [WAKFU book 384, The Last Melody, page 1065](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]])
 - [WAKFU book 384, The Last Melody, page 1065 and 1069](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]])
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

@@ -50,6 +50,16 @@ in_dofus: met
 |---|---|---|
 | DOFUS 1.24 | Chouque (French: Le Chouque) | The game files do not say |
 
+## As a Krosmaster figure
+
+This character is also a figure of the game [[Krosmaster]].
+
+| Figure | Season | What its text tells |
+|---|---|---|
+| [Le Chouque](https://krosarchive.es/EN/profile/s3-piwate-1) | 3 | The French text calls him a master of fear, whose fine art is dying out, and no friendly ghost |
+
+*Each name opens the figure on KrosArchive, a site of fans. The texts come from the mobile game Krosmaster Arena 1.9.4 (2016) for the seasons 1 to 3, © Ankama, told here in our own words.*
+
 ## Story
 
 [[LeChouque]] has a ship, the Dark Hurl, and cuts off the hands of thieves. In [[WAKFU (MMORPG)]] relics remain and someone swears to clear up the captain's death.

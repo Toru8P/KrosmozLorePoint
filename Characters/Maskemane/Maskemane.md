@@ -36,7 +36,7 @@ in_dofus: not checked
 | Born | About 963 |
 | Died | Unknown |
 | Powers | Three masks that change his personality |
-| Appears in | [[Maskemane (comic)]], [[MaxiMini]] (a joke series), [[Wakfu The Quest for the Six Eliatrope Dofus]] |
+| Appears in | [[Maskemane (comic)]], [[MaxiMini]] (a joke series), [[Wakfu The Quest for the Six Eliatrope Dofus]], [[Krosmaga]] |
 
 ## In the games
 
@@ -58,6 +58,30 @@ in_dofus: not checked
 
 *Picture: [[Wakfu The Guardians]], second version, © Ankama. Not under the vault's license. It is Ankama's drawing, taken from the version of the game that the fan project [[ASHES]] rebuilt, not from Ankama's own files.*
 
+| The model in KROSMAGA, on the card “Cowardly Maskemane” | Another look, on the card “Classy Maskemane” | Another look, on the card “Psychopath Maskemane” |
+|---|---|---|
+| ![Maskemane in KROSMAGA](<Maskemane - KROSMAGA model.webp>) | ![Maskemane in KROSMAGA, another look](<Maskemane - KROSMAGA look 2.webp>) | ![Maskemane in KROSMAGA, another look](<Maskemane - KROSMAGA look 3.webp>) |
+
+*Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “Cowardly Maskemane” | Card “Classy Maskemane” | Card “Psychopath Maskemane” |
+|---|---|---|
+| ![Maskemane on the KROSMAGA card “Cowardly Maskemane”](<Maskemane - KROSMAGA card.webp>) | ![Maskemane on the KROSMAGA card “Classy Maskemane”](<Maskemane - KROSMAGA card 2.webp>) | ![Maskemane on the KROSMAGA card “Psychopath Maskemane”](<Maskemane - KROSMAGA card 3.webp>) |
+
+*Drawings on the cards: KROSMAGA, © Ankama. Not under the vault's license.*
+
+## As a Krosmaster figure
+
+This character is also a figure of the game [[Krosmaster]].
+
+| Figure | Season | What its text tells |
+|---|---|---|
+| [Maskemane - Classic](https://krosarchive.es/EN/profile/s4-exf4-1) | 4 | With this mask he has a cold, still face and walks towards his target without stopping |
+| [Maskemane - Coward](https://krosarchive.es/EN/profile/s4-exf4-2) | 4 | This mask is made to survive. It runs away in panic, but one of its wild moves may beat an enemy by surprise |
+| [Maskemane - Psychopath](https://krosarchive.es/EN/profile/s4-oav-5) | 4 | He has three voices in his head, a flea adds a fourth, and the mask feeds his urge to destroy |
+
+*Each name opens the figure on KrosArchive, a site of fans. The texts come from the printed cards for the seasons 4 to 7, © Ankama, told here in our own words.*
+
 ## Story
 
 His clan is massacred by [[Kouto Smisse]]; hunters chase the masks. After Kouto is killed by [[Goultard]] he rebuilds the clan. In 988 [[Ush Galesh]] uses him against Yugo's team.
@@ -72,6 +96,7 @@ His clan is massacred by [[Kouto Smisse]]; hunters chase the masks. After Kouto 
 | 4 | Item text calls a WAKFU painting his self-portrait | [[Maskemane]] | Unknown | Unknown | official | WAKFU 1.63 game text, description of the item “Masqueraider Painting - Disciples Collection” |
 | 5 | Fled his village from Kouto Smisse and his [[Rogues]] with three masks: the Coward, the Classy and the Psychopath | [[Maskemane]] | An attack on the village | Unknown | official | [krosmoz.com: Maskemane](http://web.archive.org/web/20180321174134/http://www.krosmoz.com/fr/5-wakfu/12-confrerie-tofu/90-nouveau-monde-douze/46-maskemane) |
 | 6 | Remington steals a mask from Maskemane while he sleeps. The mask can smell [[Shushus]] from far away | [[Remington Smisse]], [[Maskemane]] | Remington collects strong Shushus | In [[Wakfu The Guardians]], second version | reported | [[Wakfu The Guardians]], second version, French game text in the files of [[ASHES]] |
+| 7 | Hears at least three voices in his head, and a flea makes him obey a fourth. The mask of the Psychopath makes his most destructive instincts stronger, until he falls down from exhaustion | [[Maskemane]] | The flea and the mask | 988 | official | [Krosmaster card: Maskemane - Psychopath](https://krosarchive.es/EN/profile/s4-oav-5) (Ankama, 2017, shown on the fan site KrosArchive) |
 
 ## Names and translations
 
@@ -100,3 +125,5 @@ None found.
 - WAKFU 1.63 game text: used for the facts above
 -  WAKFU game text, description of the item “Masqueraider Painting - Disciples Collection”: used for the facts above
 - [krosmoz.com: Maskemane](http://web.archive.org/web/20180321174134/http://www.krosmoz.com/fr/5-wakfu/12-confrerie-tofu/90-nouveau-monde-douze/46-maskemane): read in the saved copy
+- [Krosmaster card: Maskemane - Psychopath](https://krosarchive.es/EN/profile/s4-oav-5) (Ankama, 2017, shown on the fan site KrosArchive)
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

@@ -36,7 +36,7 @@ in_dofus: not checked
 | Born | 360 (wiki) |
 | Died | 400, sacrificing herself (wiki); revived much later in a later work |
 | Powers | [[Ebony Dofus]], a cloak used as shield and weapon, a long blade |
-| Appears in | [[Dofus Book 1 - Julith]], [[Julith & Jahash]], [[Dofus (manga)]] vol. 25, [[DOFUS (MMORPG)]] as a time anomaly, [[Wakfu The Great Wave\|Wakfu La Grande Vague]] |
+| Appears in | [[Dofus Book 1 - Julith]], [[Julith & Jahash]], [[Dofus (manga)]] vol. 25, [[DOFUS (MMORPG)]] as a time anomaly, [[Wakfu The Great Wave\|Wakfu La Grande Vague]], [[Krosmaga]] |
 
 ## In the games
 
@@ -45,6 +45,28 @@ in_dofus: not checked
 | ![Julith Jurgen in Waven](<Julith Jurgen - Waven model.webp>) | ![Julith Jurgen's portrait in Waven](<Julith Jurgen - Waven dialogue.webp>) |
 
 *Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files. In Waven, the hero of the player can summon this character in a fight, as a companion. You do not play as them.*
+
+| The model in KROSMAGA | Another look | Another look |
+|---|---|---|
+| ![Julith Jurgen in KROSMAGA](<Julith Jurgen - KROSMAGA model.webp>) | ![Julith Jurgen in KROSMAGA, another look](<Julith Jurgen - KROSMAGA look 2.webp>) | ![Julith Jurgen in KROSMAGA, another look](<Julith Jurgen - KROSMAGA look 3.webp>) |
+
+*Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “Julith Jurgen” | Card “Julith Jurgen” | Card “Julith Jurgen” |
+|---|---|---|
+| ![Julith Jurgen on the KROSMAGA card “Julith Jurgen”](<Julith Jurgen - KROSMAGA card.webp>) | ![Julith Jurgen on the KROSMAGA card “Julith Jurgen”](<Julith Jurgen - KROSMAGA card 2.webp>) | ![Julith Jurgen on the KROSMAGA card “Julith Jurgen”](<Julith Jurgen - KROSMAGA card 3.webp>) |
+
+*Drawings on the cards: KROSMAGA, © Ankama. Not under the vault's license.*
+
+## As a Krosmaster figure
+
+This character is also a figure of the game [[Krosmaster]].
+
+| Figure | Season | What its text tells |
+|---|---|---|
+| [Julith](https://krosarchive.es/EN/profile/s4-ks4-1) | 4 | She is the Butcher of Brakmar and holds the Ebony Dofus. She loved Jahash, but the card asks if she only played it |
+
+*Each name opens the figure on KrosArchive, a site of fans. The texts come from the printed cards for the seasons 4 to 7, © Ankama, told here in our own words.*
 
 ## Story
 
@@ -68,6 +90,7 @@ Born Abigor, she marched on [[Bonta]] to destroy it, met [[Jahash Jurgen]] in co
 | 12 | The hunter [[Karn]] had feelings for her, until he understood what the name Butcher of Brakmar meant | [[Julith Jurgen]], [[Karn]] | Unknown | Unknown | official | [Karn, Founder of the Guild of Hunters](https://api.dofusdb.fr/documents/539) (DOFUS book, via DofusDB) |
 | 13 | A speaker says the Cult of Julith is a small secret monastic order in Brakmar that worships Julith, the Butcher of Brakmar, and hides in the city's underground passages | [[Julith Jurgen]], Cult of Julith | Unknown | Unknown | reported | [DOFUS quest dialogue: If I Had a Hammer...](https://dofuswiki.fandom.com/wiki/If_I_Had_a_Hammer...) (game text copied on the Dofus Wiki) |
 | 14 | A speaker says Julith betrayed her own ideals, then tried to redeem herself by destroying Bonta from within, and was beaten by the other Huppermages | [[Julith Jurgen]], [[Huppermages]] | To redeem herself, says the speaker | Unknown | reported | [DOFUS quest dialogue: If I Had a Hammer...](https://dofuswiki.fandom.com/wiki/If_I_Had_a_Hammer...) (game text copied on the Dofus Wiki) |
+| 15 | The card names her as the holder of the [[Ebony Dofus]] and leaves open whether her love for [[Jahash Jurgen\|Jahash]] was real or played | [[Julith Jurgen]], [[Jahash Jurgen]] | Unknown | Unknown | official | [Krosmaster card: Julith](https://krosarchive.es/EN/profile/s4-ks4-1) (Ankama, 2015, shown on the fan site KrosArchive) |
 
 ## Names and translations
 
@@ -98,3 +121,5 @@ None found.
 - [The Ebony Dofus](https://api.dofusdb.fr/documents/755) (DOFUS book, via DofusDB): official owner list
 - [Karn, Founder of the Guild of Hunters](https://api.dofusdb.fr/documents/539) (DOFUS book, via DofusDB)
 - [DOFUS quest dialogue: If I Had a Hammer...](https://dofuswiki.fandom.com/wiki/If_I_Had_a_Hammer...) (game text copied on the Dofus Wiki)
+- [Krosmaster card: Julith](https://krosarchive.es/EN/profile/s4-ks4-1) (Ankama, 2015, shown on the fan site KrosArchive)
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

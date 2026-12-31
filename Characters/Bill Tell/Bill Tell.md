@@ -36,7 +36,7 @@ in_dofus: not checked
 | Born | Unknown |
 | Died | Unknown |
 | Powers | Unknown |
-| Appears in | [[DOFUS (MMORPG)]], [[WAKFU (MMORPG)]] |
+| Appears in | [[DOFUS (MMORPG)]], [[WAKFU (MMORPG)]], [[Krosmaga]] |
 
 ## As a Krosmaster figure
 
@@ -45,6 +45,26 @@ in_dofus: not checked
 | ![Drawing of the Krosmaster figure Bill Tell](<Bill Tell - Krosmaster drawing.webp>) |
 
 *Drawing: the pages of the [[Krosmaster]] figures on krosmaster.com, saved by the Internet Archive: [Bill Tell](https://web.archive.org/web/20160806021931/http://www.krosmaster.com/fr/figurines/8-bill-tell). © Ankama. The pages do not name who drew them. Not under the vault's license.*
+
+| Figure | Season | What its text tells |
+|---|---|---|
+| [Bill Tell](https://krosarchive.es/EN/profile/s1-dks1-7) | 1 | He is one of the best archers and thought up the first All Arrows Eve. He was teased as a child and wants to pay it back |
+
+*Each name opens the figure on KrosArchive, a site of fans. The texts come from the mobile game Krosmaster Arena 1.9.4 (2016) for the seasons 1 to 3, © Ankama, told here in our own words.*
+
+## In the games
+
+| The model in KROSMAGA |
+|---|
+| ![Bill Tell in KROSMAGA](<Bill Tell - KROSMAGA model.webp>) |
+
+*Picture: KROSMAGA, © Ankama. Not under the vault's license. The model comes from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “Bill Tell” |
+|---|
+| ![Bill Tell on the KROSMAGA card “Bill Tell”](<Bill Tell - KROSMAGA card.webp>) |
+
+*Drawing on the card: KROSMAGA, © Ankama. Not under the vault's license.*
 
 ## Story
 
@@ -87,3 +107,4 @@ None found.
 - [DOFUS book 678](https://api.dofusdb.fr/documents/678) (DOFUS book, via DofusDB): legend
 - WAKFU 1.63 game text, description card of Bill Tell: childhood
 - [krosmaster.com (Ankama, archived): Bill Tell](https://web.archive.org/web/20160806021931/http://www.krosmaster.com/fr/figurines/8-bill-tell)
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

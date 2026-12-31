@@ -45,6 +45,16 @@ A bow was used to wipe out Exotic Moskitos. A haiku names a Moskito king of the 
 |---|---|
 | Moskito | Tsu's Palace |
 
+### In KROSMAGA
+
+In [[Krosmaga]] the player is a god and summons them with cards.
+
+| Moskito |
+|---|
+| ![Moskito in KROSMAGA](<Moskito - KROSMAGA model.webp>) |
+
+*Picture: KROSMAGA, © Ankama. Not under the vault's license. The model comes from the game's files.*
+
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
@@ -77,3 +87,4 @@ None found.
 
 - WAKFU 1.63 game text, description of the item “Moski Bow”: used in the facts table
 - [Faded Leaves: An Anthology](https://api.dofusdb.fr/documents/647) (DOFUS book, via DofusDB): used in the facts table
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

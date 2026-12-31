@@ -57,6 +57,16 @@ monster: true
 |---|---|---|
 | DOFUS 1.24 | Minotoror | The game files do not say |
 
+## As a Krosmaster figure
+
+This character is also a figure of the game [[Krosmaster]].
+
+| Figure | Season | What its text tells |
+|---|---|---|
+| [Minotoror](https://krosarchive.es/EN/profile/s3-dks3-15) | 3 | The text jokes that hurting Tofus is forbidden, but great fun |
+
+*Each name opens the figure on KrosArchive, a site of fans. The texts come from the mobile game Krosmaster Arena 1.9.4 (2016) for the seasons 1 to 3, © Ankama, told here in our own words.*
+
 ## Story
 
 WAKFU game text tells that adventurers who came to take the Dofus he guarded never returned. The Aperirel Protector [[Silouate]] is also called the Minotoror: a different title for a guardian of the months, see [[Silouate]].

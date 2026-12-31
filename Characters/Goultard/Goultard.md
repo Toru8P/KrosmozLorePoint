@@ -36,7 +36,7 @@ in_dofus: named
 | Born | -1111 |
 | Died | Unknown |
 | Powers | Godly strength, a chain sword, the alternate personality Dark Vlad |
-| Appears in | [[Goultard the Barbarian]], [[Wakfu (TV series)]] S1E22 and S2E23-26, [[Waven]] |
+| Appears in | [[Goultard the Barbarian]], [[Wakfu (TV series)]] S1E22 and S2E23-26, [[Waven]], [[Krosmaga]] |
 
 ## In the games
 
@@ -52,6 +52,18 @@ in_dofus: named
 
 *Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files. In Waven, the hero of the player can summon this character in a fight, as a companion. You do not play as them.*
 
+| The model in KROSMAGA | Another look | Another look, on the card “Goultard the Barbarian” |
+|---|---|---|
+| ![Goultard in KROSMAGA](<Goultard - KROSMAGA model.webp>) | ![Goultard in KROSMAGA, another look](<Goultard - KROSMAGA look 2.webp>) | ![Goultard in KROSMAGA, another look](<Goultard - KROSMAGA look 3.webp>) |
+
+*Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “Goultard” | Card “Goultard” | Card “Goultard the Barbarian” |
+|---|---|---|
+| ![Goultard on the KROSMAGA card “Goultard”](<Goultard - KROSMAGA card.webp>) | ![Goultard on the KROSMAGA card “Goultard”](<Goultard - KROSMAGA card 2.webp>) | ![Goultard on the KROSMAGA card “Goultard the Barbarian”](<Goultard - KROSMAGA card 3.webp>) |
+
+*Drawings on the cards: KROSMAGA, © Ankama. Not under the vault's license.*
+
 | Game and version | Where you meet them | Name of the map | What they do there | What they tell you |
 |---|---|---|---|---|
 | WAKFU 1.80 | [[Dementya]], in the [[Shustuft Crust]] | Dementya | Trains the hero there | He guesses that the whole island is one single [[Shushus\|Shushu]] |
@@ -62,6 +74,17 @@ in_dofus: named
 |---|---|---|---|
 | [[Three Little Kitties I to III (quest)\|Three Little Kitties I to III]] | The hero looks for a piece of [[Rushu]]'s key, and nothing in Dementya is stable | Defeat ten Streyes, study the steles in strange places, defeat Dementya and talk to him again | 36 Infernal Token, 480,181,818 experience |
 | [[Percedal's Training (quest)\|Percedal's Training]] | Goultard has taken [[Percedal]] as a pupil | Go and fight a given monster beside Percedal | 1 Almoken and up to 8,164 experience for each monster |
+
+## As a Krosmaster figure
+
+This character is also a figure of the game [[Krosmaster]].
+
+| Figure | Season | What its text tells |
+|---|---|---|
+| [Goultard](https://krosarchive.es/EN/profile/s1-dks1-27) | 1 | He is the immortal son of the god Iop. His family is his greatest weakness, and his enemies know it |
+| [Goultard the Barbarian](https://krosarchive.es/EN/profile/s1-exf-8) | 1 | When the demon Mongrelamus possesses him he kills without knowing right from wrong |
+
+*Each name opens the figure on KrosArchive, a site of fans. The texts come from the mobile game Krosmaster Arena 1.9.4 (2016) for the seasons 1 to 3, © Ankama, told here in our own words.*
 
 ## Story
 
@@ -160,3 +183,4 @@ None found.
 - [krosmaster.com (Ankama, archived): Goultard, barbarian](https://web.archive.org/web/20151116222856/http://www.krosmaster.com/fr/figurines/42-goultard-barbare)
 - [Karn, Founder of the Guild of Hunters](https://api.dofusdb.fr/documents/539) (DOFUS book, via DofusDB)
 - WAKFU 1.94 game text: talks, scenes and quests, in English and French ([WAKFU](https://www.wakfu.com/))
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

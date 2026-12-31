@@ -37,6 +37,16 @@ summary: "Ancient Foggernaut machine from the sea near Sufokia"
 
 *Pictures: WAKFU 1.80, © Ankama. Not under the vault's license. The model was put together from the game's files, and the other picture is from the game's window for sidekicks.*
 
+### In KROSMAGA
+
+In [[Krosmaga]] the player is a god and summons it with cards.
+
+| Protoflex |
+|---|
+| ![Protoflex in KROSMAGA](<Protoflex - KROSMAGA model.webp>) |
+
+*Picture: KROSMAGA, © Ankama. Not under the vault's license. The model comes from the game's files.*
+
 ## History
 
 It comes from the time when the Foggernauts split. One side kept its faith in [[Oktapodas]] and its mortal bodies. The other learned to use Stasis and moved into mechanical bodies.
@@ -75,3 +85,4 @@ None found.
 ## Sources
 
 - WAKFU 1.80 game text in English and French: the sidekick's background text and spells ([WAKFU](https://www.wakfu.com/))
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

@@ -46,6 +46,18 @@ in_dofus: named
 
 *Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files. In Waven, the hero of the player can summon this character in a fight, as a companion. You do not play as them.*
 
+| The model in KROSMAGA | Another look | Another look |
+|---|---|---|
+| ![Echo in KROSMAGA](<Echo - KROSMAGA model.webp>) | ![Echo in KROSMAGA, another look](<Echo - KROSMAGA look 2.webp>) | ![Echo in KROSMAGA, another look](<Echo - KROSMAGA look 3.webp>) |
+
+*Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “Echo” | Card “Echo” | Card “Echo” |
+|---|---|---|
+| ![Echo on the KROSMAGA card “Echo”](<Echo - KROSMAGA card.webp>) | ![Echo on the KROSMAGA card “Echo”](<Echo - KROSMAGA card 2.webp>) | ![Echo on the KROSMAGA card “Echo”](<Echo - KROSMAGA card 3.webp>) |
+
+*Drawings on the cards: KROSMAGA, © Ankama. Not under the vault's license.*
+
 ## Story
 
 As the Explorancienne she founded an order of dimension travellers to steal god power. She recruited demigods, fought for the leadership at [[Harebourg hosts the Brotherhood's tournament]], used [[Jiva]] to get the Eliatrope Dofus and later drew [[Adamai]] in. Betrayed by Oropo's love for [[Amalia Sheran Sharm]], she turns on him and sends the others to safety before the blast.
@@ -111,3 +123,4 @@ None found.
 - KROSMAGA game text in English and French, the lines of the gods and Rushu ([KROSMAGA](https://store.steampowered.com/app/609940/))
 - [DOFUS quest dialogue: Identity Crisis](https://dofuswiki.fandom.com/wiki/Identity_Crisis) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: Magypus Rescue](https://dofuswiki.fandom.com/wiki/Magypus_Rescue) (game text copied on the Dofus Wiki)
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

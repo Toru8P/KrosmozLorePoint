@@ -45,6 +45,16 @@ summary: "Four princesses cursed by Osamodas"
 
 What the quest asks and gives is told in [[WAKFU - The Misses Ugly explain their curse]].
 
+### In KROSMAGA
+
+In [[Krosmaga]] the player is a god and summons them with cards.
+
+| Lela | Prancing Chimera |
+|---|---|
+| ![Lela in KROSMAGA](<Lela - KROSMAGA model.webp>) | ![Prancing Chimera in KROSMAGA](<Prancing Chimera - KROSMAGA model.webp>) |
+
+*Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files.*
+
 ## History
 
 [[Osamodas (god)|Osamodas]] comes to court the four princesses. Something goes wrong, and he curses them. Real knights run away from them, so they lure adventurers into the tower and steal kisses. Each time the knight turns into a Prancing Chimera.
@@ -85,3 +95,4 @@ None found.
 ## Sources
 
 - WAKFU 1.80 game text, [[WAKFU - The Misses Ugly explain their curse]] ([WAKFU](https://www.wakfu.com/)), in English and French
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

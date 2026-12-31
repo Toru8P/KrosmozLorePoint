@@ -70,6 +70,7 @@ Sadida is one of the gods who first took shape at [[Incarnam]] ([[Arrival of the
 | 13 | He is presumed to be much weaker since the Great Wave | [[Sadida (god)]] | His well-being and nature are closely tied | 1010 | official | Waven game text, the text about the god Sadida in the Temple of Scriptures ([Waven](https://www.waven-game.com)) |
 | 14 | Pol Dullbow says Sadida turned the Bwork Magus who cast the Grafioze curse into a doll and gave it to the first mama Bwork he met, as the Sadidas' revenge was not enough for him | [[Sadida (god)\|Sadida]], [[Bworks]] | The Sadidas' revenge was not enough for Sadida | A few centuries ago | reported | [DOFUS quest dialogue: Ambiguous Ambition](https://dofuswiki.fandom.com/wiki/Ambiguous_Ambition) (game text copied on the Dofus Wiki) |
 | 15 | Sadida himself blessed all the leaves of the Sadida Helmet | [[Sadida (god)\|Sadida]] | Unknown | Unknown | official | Dofus Pets 1.10.2 (October 2018) game text, description of the item “Sadida Helmet”. A light pet game ([Dofus Pets](https://www.apk4fun.com/apk/151580/)) |
+| 16 | Is seen now and then on spring nights with a full moon, dancing on the ridges with a trail of buds and flowers behind him | [[Sadida (god)\|Sadida]] | Unknown | Unknown | official | [Ankama: Focus Dieu Sadida, 16 September 2016](https://web.archive.org/web/20161017221314/https://www.krosmaga.com/fr/actualites/news/586677-focus-dieu-sadida) (krosmaga.com, archived) |
 
 ## Documents
 
@@ -115,3 +116,4 @@ None found.
 - KROSMAGA game text in English and French, the lines of the gods and Rushu ([KROSMAGA](https://store.steampowered.com/app/609940/))
 - [DOFUS quest dialogue: Ambiguous Ambition](https://dofuswiki.fandom.com/wiki/Ambiguous_Ambition) (game text copied on the Dofus Wiki)
 - Dofus Pets 1.10.2 game text, in French and English ([Dofus Pets](https://www.apk4fun.com/apk/151580/))
+- [Ankama: Focus Dieu Sadida, 16 September 2016](https://web.archive.org/web/20161017221314/https://www.krosmaga.com/fr/actualites/news/586677-focus-dieu-sadida) (krosmaga.com, archived)

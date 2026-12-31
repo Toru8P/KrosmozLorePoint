@@ -36,7 +36,7 @@ in_dofus: named
 | Born | Unknown |
 | Died | Unknown |
 | Powers | Unknown |
-| Appears in | [[DOFUS (MMORPG)]], [[WAKFU (MMORPG)]] |
+| Appears in | [[DOFUS (MMORPG)]], [[WAKFU (MMORPG)]], [[Krosmaga]] |
 
 ## In the games
 
@@ -45,6 +45,18 @@ in_dofus: named
 | ![Merkator in WAKFU](<Merkator - WAKFU model.webp>) | ![Merkator's portrait in WAKFU](<Merkator - WAKFU dialogue.webp>) |
 
 *Pictures: WAKFU 1.80, © Ankama. Not under the vault's license. The model was put together from the game's files, and the portrait is the one kept there for dialogues.*
+
+| The model in KROSMAGA |
+|---|
+| ![Merkator in KROSMAGA](<Merkator - KROSMAGA model.webp>) |
+
+*Picture: KROSMAGA, © Ankama. Not under the vault's license. The model comes from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “Merkator” |
+|---|
+| ![Merkator on the KROSMAGA card “Merkator”](<Merkator - KROSMAGA card.webp>) |
+
+*Drawing on the card: KROSMAGA, © Ankama. Not under the vault's license.*
 
 | Game and version | Where you meet them | Name of the map | What they do there | What they tell you |
 |---|---|---|---|---|
@@ -56,6 +68,16 @@ in_dofus: named
 |---|---|---|---|
 | [[A League Under the Sea (quest)\|A League Under the Sea]] | The hero needs a submersible to reach the temple | Explore the ship, talk to the captain, find a way out, defeat the Nekark and get passage to the temple | the title Takoyakitorist, 1,000 kamas, 180,000 experience |
 | [[The Legend of the Sunken Temple - The Heart (quest)\|The Legend of the Sunken Temple - The Heart]] | The captain was Merkator all along, and Gankr has the Ocarina of [[Mimi the Marvelous]] | Stop Gankr before the temple is looted | 750 kamas, 120,000 experience |
+
+## As a Krosmaster figure
+
+This character is also a figure of the game [[Krosmaster]].
+
+| Figure | Season | What its text tells |
+|---|---|---|
+| [Merkator](https://krosarchive.es/EN/profile/s1-duel-2) | 1 | He wanted to map the whole bottom of the sea, down to each grain of sand, and lost his mind over it |
+
+*Each name opens the figure on KrosArchive, a site of fans. The texts come from the mobile game Krosmaster Arena 1.9.4 (2016) for the seasons 1 to 3, © Ankama, told here in our own words.*
 
 ## Story
 
@@ -99,3 +121,4 @@ None found.
 - [DOFUS book: Ecce, Man](https://api.dofusdb.fr/documents/370) (DOFUS book, via DofusDB)
 - [DOFUS quest step: Don't Drink the Water](https://api.dofusdb.fr/quest-steps/2064) (DOFUS quest, via DofusDB)
 - [krosmaster.com (Ankama, archived): Rugerdas Merkator](https://web.archive.org/web/20171106005725/http://www.krosmaster.com/fr/figurines/46-kristombo)
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

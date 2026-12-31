@@ -36,7 +36,7 @@ in_dofus: named
 | Born | Unknown |
 | Died | Unknown |
 | Powers | Unknown |
-| Appears in | [[DOFUS (MMORPG)]], [[WAKFU (MMORPG)]] |
+| Appears in | [[DOFUS (MMORPG)]], [[WAKFU (MMORPG)]], [[Krosmaga]] |
 
 ## In the games
 
@@ -50,9 +50,31 @@ in_dofus: named
 
 *Picture: WAKFU 1.80, © Ankama. Not under the vault's license. Put together from the game's files.*
 
+| The model in KROSMAGA |
+|---|
+| ![Shadow in KROSMAGA](<Shadow - KROSMAGA model.webp>) |
+
+*Picture: KROSMAGA, © Ankama. Not under the vault's license. The model comes from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “Shadow” |
+|---|
+| ![Shadow on the KROSMAGA card “Shadow”](<Shadow - KROSMAGA card.webp>) |
+
+*Drawing on the card: KROSMAGA, © Ankama. Not under the vault's license.*
+
 | Game and version | Name in the game | Name of the map |
 |---|---|---|
 | WAKFU 1.80 | Shadow | Srambad |
+
+## As a Krosmaster figure
+
+This character is also a figure of the game [[Krosmaster]].
+
+| Figure | Season | What its text tells |
+|---|---|---|
+| [Shadow](https://krosarchive.es/EN/profile/s1-multi-6) | 1 | He feeds on evil wishes. The text guesses that the dark side seduced him |
+
+*Each name opens the figure on KrosArchive, a site of fans. The texts come from the mobile game Krosmaster Arena 1.9.4 (2016) for the seasons 1 to 3, © Ankama, told here in our own words.*
 
 ## Story
 
@@ -95,3 +117,4 @@ None found.
 - [DOFUS book: Alchemist's Journal](https://api.dofusdb.fr/documents/378) (DOFUS book, via DofusDB) 
 - [DOFUS quest dialogue: The Last Rock](https://dofuswiki.fandom.com/wiki/The_Last_Rock) (game text copied on the Dofus Wiki)
 - WAKFU 1.80 game text in English and French: the sidekick's background text ([WAKFU](https://www.wakfu.com/))
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

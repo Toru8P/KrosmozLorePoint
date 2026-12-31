@@ -53,6 +53,20 @@ In [[Dofus Pets (game)|Dofus Pets]], a light game, [[Otomai]] gives you an egg t
 
 *Pictures: [[Dofus Pets (game)|Dofus Pets]] 1.10.2, © Ankama. Not under the vault's license. From left to right the grown forms Measured, Charming, Paunchy, Icky, Bontarian and Brakmarian.*
 
+### In KROSMAGA
+
+In [[Krosmaga]] the player is a god and summons them with cards.
+
+| Attractive Bow Meow | Black Bow Meow | Chestnut Bow Meow | Golden Bow Meow |
+|---|---|---|---|
+| ![Attractive Bow Meow in KROSMAGA](<Attractive Bow Meow - KROSMAGA model.webp>) | ![Black Bow Meow in KROSMAGA](<Black Bow Meow - KROSMAGA model.webp>) | ![Chestnut Bow Meow in KROSMAGA](<Chestnut Bow Meow - KROSMAGA model.webp>) | ![Golden Bow Meow in KROSMAGA](<Golden Bow Meow - KROSMAGA model.webp>) |
+
+| Milk Bow Meow | Mumbow Meow Jumble | Serval Bow Meow | Wild Bow Meow |
+|---|---|---|---|
+| ![Milk Bow Meow in KROSMAGA](<Milk Bow Meow - KROSMAGA model.webp>) | ![Mumbow Meow Jumble in KROSMAGA](<Mumbow Meow Jumble - KROSMAGA model.webp>) | ![Serval Bow Meow in KROSMAGA](<Serval Bow Meow - KROSMAGA model.webp>) | ![Wild Bow Meow in KROSMAGA](<Wild Bow Meow - KROSMAGA model.webp>) |
+
+*Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files.*
+
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
@@ -107,3 +121,4 @@ None found.
 - WAKFU 1.80 game text, a study of the history of weapons, author not named ([WAKFU](https://www.wakfu.com/))
 - WAKFU 1.80 game text, descriptions of the pets called Bow Meow ([WAKFU](https://www.wakfu.com/))
 - Dofus Pets 1.10.2 game text, in French and English ([Dofus Pets](https://www.apk4fun.com/apk/151580/))
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

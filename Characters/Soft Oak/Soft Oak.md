@@ -58,6 +58,16 @@ monster: true
 | WAKFU 1.80 | Soft Oak | Treechnid Dungeon |
 | DOFUS 1.24 | Soft Oak | The game files do not say |
 
+## As a Krosmaster figure
+
+This character is also a figure of the game [[Krosmaster]].
+
+| Figure | Season | What its text tells |
+|---|---|---|
+| [Soft Oak - Young](https://krosarchive.es/EN/profile/s7-gg-5) | 7 | As a young tree he is wild and impatient. He would rather see the world and fight lumberjacks than take root beside his mossy ancestors |
+
+*Each name opens the figure on KrosArchive, a site of fans. The texts come from the printed cards for the seasons 4 to 7, © Ankama, told here in our own words.*
+
 ## Story
 
 When settlers burned the forests, one part north-west of Amakna could not be destroyed; people say the Soft Oak lives there and is the forest's conscience. [[Silvosse]] is its friend and [[Pouchecot]] could make it bend with laughter. It was a former owner of a Dofus. The wiki says it died fighting [[Nox]] in the series.

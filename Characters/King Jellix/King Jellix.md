@@ -37,7 +37,21 @@ monster: true
 | Born | Unknown |
 | Died | Unknown |
 | Powers | Unknown |
-| Appears in | Unknown |
+| Appears in | [[Krosmaga]] |
+
+## In the games
+
+| The model in KROSMAGA |
+|---|
+| ![King Jellix in KROSMAGA](<King Jellix - KROSMAGA model.webp>) |
+
+*Picture: KROSMAGA, © Ankama. Not under the vault's license. The model comes from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “King Jellix” |
+|---|
+| ![King Jellix on the KROSMAGA card “King Jellix”](<King Jellix - KROSMAGA card.webp>) |
+
+*Drawing on the card: KROSMAGA, © Ankama. Not under the vault's license.*
 
 ## Story
 
@@ -87,3 +101,4 @@ None found.
 - [DOFUS book: The Legend of Jeff Stobbs](https://api.dofusdb.fr/documents/307) (DOFUS book, via DofusDB)
 - [DOFUS book: Big days for little gods](https://api.dofusdb.fr/documents/674) (DOFUS book, via DofusDB)
 - [Wikipédia FR: Dofus (manfra)](https://fr.wikipedia.org/wiki/Dofus_(manfra))
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

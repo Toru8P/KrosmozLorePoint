@@ -36,7 +36,23 @@ in_dofus: not checked
 | Born | Unknown |
 | Died | Unknown |
 | Powers | Unknown |
-| Appears in | [[DOFUS (MMORPG)]] |
+| Appears in | [[DOFUS (MMORPG)]], [[Krosmaga]] |
+
+## In the games
+
+| The model in KROSMAGA |
+|---|
+| ![Sigrun in KROSMAGA](<Sigrun - KROSMAGA model.webp>) |
+
+*Picture: KROSMAGA, © Ankama. Not under the vault's license. The model comes from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “Sigrun” |
+|---|
+| ![Sigrun on the KROSMAGA card “Sigrun”](<Sigrun - KROSMAGA card.webp>) |
+
+*Drawing on the card: KROSMAGA, © Ankama. Not under the vault's license.*
+
+The game does not say that this is the same person. The name fits, and we count them as one.
 
 ## Story
 
@@ -75,3 +91,4 @@ None found.
 
 - [Krosmoz wiki FR: Lance Originelle](https://krosmoz.fandom.com/fr/wiki/Lance_Originelle)
 - [Gameblog: Forgelances](https://www.gameblog.fr/jeu-video/ed/news/dofus-accueille-une-nouvelle-classe-les-forgelances-412187)
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

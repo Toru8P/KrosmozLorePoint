@@ -67,6 +67,16 @@ The game also counts [[Toxine]] among the Srams.
 
 *Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files.*
 
+### In KROSMAGA
+
+In [[Krosmaga]] the player is a god and summons them with cards.
+
+| Grieving Executor | Skhul | Treacherous Heroine |
+|---|---|---|
+| ![Grieving Executor in KROSMAGA](<Grieving Executor - KROSMAGA model.webp>) | ![Skhul in KROSMAGA](<Skhul - KROSMAGA model.webp>) | ![Treacherous Heroine in KROSMAGA](<Treacherous Heroine - KROSMAGA model.webp>) |
+
+*Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files.*
+
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
@@ -116,3 +126,4 @@ None found.
 - [Rogue's Ruse](https://api.dofusdb.fr/documents/224) (DOFUS book, via DofusDB): used in the facts table
 - [French Krosmoz wiki: Srams](https://krosmoz.fandom.com/fr/wiki/Srams): used for names and context
 - Waven game text, the text about the god Sram in the Temple of Scriptures ([Waven](https://www.waven-game.com))
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

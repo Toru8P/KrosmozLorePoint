@@ -36,7 +36,7 @@ in_dofus: not checked
 | Born | About 770 |
 | Died | Unknown |
 | Powers | Shovel fighting, a Haven Bag with a huge room, earth magic |
-| Appears in | [[Wakfu (TV series)]], [[Wakfu (manga)]], [[Waven]] |
+| Appears in | [[Wakfu (TV series)]], [[Wakfu (manga)]], [[Waven]], [[Krosmaga]] |
 
 ## In the games
 
@@ -52,6 +52,18 @@ in_dofus: not checked
 
 *Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files. In Waven, the hero of the player can summon this character in a fight, as a companion. You do not play as them.*
 
+| The model in KROSMAGA | Another look |
+|---|---|
+| ![Ruel Stroud in KROSMAGA](<Ruel Stroud - KROSMAGA model.webp>) | ![Ruel Stroud in KROSMAGA, another look](<Ruel Stroud - KROSMAGA look 2.webp>) |
+
+*Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “Ruel Stroud” | Card “Ruel Stroud” | Card “Ruel Stroud” |
+|---|---|---|
+| ![Ruel Stroud on the KROSMAGA card “Ruel Stroud”](<Ruel Stroud - KROSMAGA card.webp>) | ![Ruel Stroud on the KROSMAGA card “Ruel Stroud”](<Ruel Stroud - KROSMAGA card 2.webp>) | ![Ruel Stroud on the KROSMAGA card “Ruel Stroud”](<Ruel Stroud - KROSMAGA card 3.webp>) |
+
+*Drawings on the cards: KROSMAGA, © Ankama. Not under the vault's license.*
+
 | Game and version | Where you meet them | Name of the map | What they do there | What they tell you |
 |---|---|---|---|---|
 | WAKFU 1.80 | [[Astrub]] | Astrub | Hunts a thief together with the hero | The hero could make a bounty hunter |
@@ -62,6 +74,17 @@ in_dofus: not checked
 |---|---|---|---|
 | [[The hunt for the kama thief (quest)\|The hunt for the kama thief]] | A thief lost kamas on the way, and there is a bounty | Follow the trail with Ruel to the hideout of [[Ogrest's Cult]] and find the guilty one of three | 10,808 experience |
 | [[First Bounty (quest)\|First Bounty]] | The thief is with the guard | Meet Ruel in front of the bounty board | the title Bounty Hunter, an emote, 3,000 kamas, 7,000 experience |
+
+## As a Krosmaster figure
+
+This character is also a figure of the game [[Krosmaster]].
+
+| Figure | Season | What its text tells |
+|---|---|---|
+| [Ruel Stroud](https://krosarchive.es/EN/profile/s1-exf-5) | 1 | The Strouds went from shovels to earning kamas and guarding them. He is stingy, but has a heart of gold |
+| [Ruel - Drhellzerker](https://krosarchive.es/EN/profile/s6-botf-14) | 6 | He fuses with Junior by a technique of his grandmother, and has the worst traits of Enutrofs and Drhellers together |
+
+*Each name opens the figure on KrosArchive, a site of fans. The texts come from the mobile game Krosmaster Arena 1.9.4 (2016) for the seasons 1 to 3 and the printed cards for the seasons 4 to 7, © Ankama, told here in our own words.*
 
 ## Story
 
@@ -89,6 +112,7 @@ in_dofus: not checked
 | 17 | He finds the god Enutrof in a chest on the beach of [[Astrub]] | [[Ruel Stroud]], [[Enutrof (god)\|Enutrof]], [[Kamasu-Tar Junior]] | [[Kamasu-Tar Junior]] smelled something and got lost | Waven era, about 1010 | official | Waven game text, the scene [[Waven - Ruel finds Enutrof in a chest]] ([Waven](https://www.waven-game.com)) |
 | 18 | He is taken in the tunnels under [[Brakmar]] and nearly becomes an offering to the Chest-King. His grandmother saves him | [[Ruel Stroud]], [[Moumoune Stroud]] | Unknown | Waven era, about 1010 | official | Waven game text, the scene [[Waven - Moumoune and the cult of the Chest-King]] ([Waven](https://www.waven-game.com)) |
 | 19 | In a special fight [[Goultard]] calls [[Ruel Stroud]] to help him against [[Ignemikhal]] | [[Goultard]], [[Ruel Stroud]], [[Ignemikhal]] | The dragon is a very strong opponent | MMO present | official | WAKFU 1.94 game text, help page about the fight against Ignemikhal ([WAKFU](https://www.wakfu.com/)) |
+| 20 | Can fuse with [[Kamasu-Tar Junior\|Junior]] by an old technique that his grandmother taught him | [[Ruel Stroud]], [[Moumoune Stroud]], [[Kamasu-Tar Junior]] | To become stronger | Unknown | official | [Krosmaster card: Ruel - Drhellzerker](https://krosarchive.es/EN/profile/s6-botf-14) (Ankama, 2018, shown on the fan site KrosArchive) |
 
 ## Documents
 
@@ -137,3 +161,5 @@ None found.
 - [Wakfu wiki: Ruel Stroud](https://wakfu.fandom.com/wiki/Ruel_Stroud): biography
 - [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes): episodes
 - WAKFU 1.94 game text: talks, scenes, items and quests, in English and French ([WAKFU](https://www.wakfu.com/))
+- [Krosmaster card: Ruel - Drhellzerker](https://krosarchive.es/EN/profile/s6-botf-14) (Ankama, 2018, shown on the fan site KrosArchive)
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

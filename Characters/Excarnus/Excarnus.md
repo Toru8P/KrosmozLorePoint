@@ -37,7 +37,7 @@ monster: true
 | Born | Unknown |
 | Died | Unknown |
 | Powers | Turns dead gobballs into heaps of bones (WAKFU 1.63 game text, description of a fight effect about Excarnus) |
-| Appears in | [[WAKFU (MMORPG)]] |
+| Appears in | [[WAKFU (MMORPG)]], [[Krosmaga]] |
 
 ## In the games
 
@@ -46,6 +46,18 @@ monster: true
 | ![Excarnus in WAKFU](<Excarnus - WAKFU model.webp>) |
 
 *Picture: WAKFU 1.80, © Ankama. Not under the vault's license. Put together from the game's files.*
+
+| The model in KROSMAGA |
+|---|
+| ![Excarnus in KROSMAGA](<Excarnus - KROSMAGA model.webp>) |
+
+*Picture: KROSMAGA, © Ankama. Not under the vault's license. The model comes from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “Excarnus” |
+|---|
+| ![Excarnus on the KROSMAGA card “Excarnus”](<Excarnus - KROSMAGA card.webp>) |
+
+*Drawing on the card: KROSMAGA, © Ankama. Not under the vault's license.*
 
 | Game and version | Name in the game | Name of the map |
 |---|---|---|
@@ -96,3 +108,4 @@ None found.
 - WAKFU 1.80 game text, description of the item “Tortured Soul” ([WAKFU](https://www.wakfu.com/))
 - WAKFU 1.80 game text, description of the item “Excarnal Potion” ([WAKFU](https://www.wakfu.com/))
 - WAKFU 1.80 game text, talk of the guard of Excarnus ([WAKFU](https://www.wakfu.com/))
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

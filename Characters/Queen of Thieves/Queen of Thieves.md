@@ -38,6 +38,16 @@ in_dofus: named
 | Powers | Unknown |
 | Appears in | [[DOFUS (MMORPG)]] |
 
+## As a Krosmaster figure
+
+This character is also a figure of the game [[Krosmaster]].
+
+| Figure | Season | What its text tells |
+|---|---|---|
+| [Queen of Thieves](https://krosarchive.es/EN/profile/s2-duel2-1) | 2 | No text |
+
+*Each name opens the figure on KrosArchive, a site of fans. “No text” means that we found none.*
+
 ## Story
 
 The French wiki makes her a Sram of the Dark Court. A quest sends the adventurer to report to her after the sacrifice of the Violet Arrow.

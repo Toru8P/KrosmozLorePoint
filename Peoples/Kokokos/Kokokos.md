@@ -55,6 +55,16 @@ When the ship Nyl Arena was wrecked on [[Moon Island]], the [[Crocodyls]] on boa
 | Lokoko | Kokokobana |
 | Kokoblong the Vertical | Unknown |
 
+### In KROSMAGA
+
+In [[Krosmaga]] the player is a god and summons them with cards.
+
+| Kokoko | Lokoko | Rokoko | Tikoko |
+|---|---|---|---|
+| ![Kokoko in KROSMAGA](<Kokoko - KROSMAGA model.webp>) | ![Lokoko in KROSMAGA](<Lokoko - KROSMAGA model.webp>) | ![Rokoko in KROSMAGA](<Rokoko - KROSMAGA model.webp>) | ![Tikoko in KROSMAGA](<Tikoko - KROSMAGA model.webp>) |
+
+*Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files.*
+
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
@@ -96,3 +106,4 @@ None found.
 
 - WAKFU 1.80 game text, contract Adventurers of Kokokobana ([WAKFU](https://www.wakfu.com/)), in English and French
 - WAKFU 1.80 game text, [[Logbook of the Nyl Arena]] ([WAKFU](https://www.wakfu.com/)), in English and French
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

@@ -36,7 +36,21 @@ in_dofus: named
 | Born | Unknown |
 | Died | 350, executed in [[Brakmar]] |
 | Powers | Great Feca warrior |
-| Appears in | [[Dofus (manga)]] |
+| Appears in | [[Dofus (manga)]], [[Krosmaga]] |
+
+## In the games
+
+| The model in KROSMAGA |
+|---|
+| ![Crail in KROSMAGA](<Crail - KROSMAGA model.webp>) |
+
+*Picture: KROSMAGA, © Ankama. Not under the vault's license. The model comes from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
+
+| Card “Crail” |
+|---|
+| ![Crail on the KROSMAGA card “Crail”](<Crail - KROSMAGA card.webp>) |
+
+*Drawing on the card: KROSMAGA, © Ankama. Not under the vault's license.*
 
 ## Story
 
@@ -79,3 +93,4 @@ None found.
 - [DOFUS book 128](https://api.dofusdb.fr/documents/128) (DOFUS book, via DofusDB): official
 - [Krosmoz FR: Many](https://krosmoz.fandom.com/fr/wiki/Many): years
 - [Wikipédia FR: Dofus (manfra)](https://fr.wikipedia.org/wiki/Dofus_(manfra)): manga
+- KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))
