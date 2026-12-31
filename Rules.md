@@ -86,6 +86,7 @@ dossier's *Names and translations* section.
 - **Maps have their real name**, as the game writes it, and there can be more than one. Write Unknown when the game does not say.
 - **Monsters** get a picture of the model in the note of their people, or in their own note. They need no picture of a talk.
 - Every work has a note in `Sources/`, also the short and funny ones. `canon: parody` marks jokes: they can hold real facts.
+  `canon: outside` marks works by Ankama that are not part of the lore, such as [[Princess Dragon]]. Never take a lore fact from them.
 
 ### Sites we do not use
 

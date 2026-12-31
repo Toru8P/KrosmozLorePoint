@@ -244,6 +244,7 @@ const WORDS = {
   'Main story': ['Histoire principale', 'Основная история'],
   'Side story': ['Histoire annexe', 'Побочная история'],
   'Parody': ['Parodie', 'Пародия'],
+  'Not canon': ['Non canonique', 'Не канон'],
   'Unclear': ['Pas clair', 'Неясно'],
   'Online game (MMORPG)': ['Jeu en ligne (MMORPG)', 'Онлайн-игра (MMORPG)'],
   'Every dot is something that happened. Click one to read it, or click a name to follow it through history. No idea where to start? Press Surprise me.': ['Chaque point est un événement. Cliquez dessus pour le lire, ou cliquez sur un nom pour le suivre dans l\'histoire. Vous ne savez pas où commencer ? Cliquez sur Surprise !', 'Каждая точка — событие. Нажмите на неё, чтобы прочитать, или на имя, чтобы проследить его в истории. Не знаете, с чего начать? Нажмите «Удиви меня».'],
@@ -810,7 +811,7 @@ const STATUS = {
   staff: 'Said by someone at Ankama',
   reported: 'Told by a wiki or the press',
 };
-const CANON = { main: 'Main story', side: 'Side story', parody: 'Parody', unclear: 'Unclear' };
+const CANON = { main: 'Main story', side: 'Side story', parody: 'Parody', unclear: 'Unclear', outside: 'Not canon' };
 const KIND = { mmorpg: 'Online game (MMORPG)' };
 const sayMedium = w => WORDS[w.medium] ? tr(w.medium) : w.medium;
 const HINTS = {

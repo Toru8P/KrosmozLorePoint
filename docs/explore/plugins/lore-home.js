@@ -978,7 +978,7 @@ const SAYS = {
   met: 'You can meet them', 'only named': 'Only named', named: 'Named, meeting not checked', 'not named': 'Not named in this game', 'not checked': 'Not checked',
   alive: 'Alive', dead: 'Dead', varies: 'It depends on the work', undead: 'Undead', unknown: '',
   official: 'Official', staff: 'Said by the staff', reported: 'Told by a wiki or the press',
-  main: 'Main story', side: 'Side story', unclear: 'Not clear', parody: 'Parody', open: 'Still open', explained: 'Explained',
+  main: 'Main story', side: 'Side story', unclear: 'Not clear', parody: 'Parody', outside: 'Not canon', open: 'Still open', explained: 'Explained',
   'era of wakfu': 'Era of Wakfu', 'age of the dofus': 'Age of the Dofus', 'primitive age': 'Primitive Age', creation: 'Creation',
 };
 const saySo = v => { const key = asText(v).toLowerCase(); return key in SAYS ? (SAYS[key] ? tr(SAYS[key]) : '') : /^(unknown|none)\.?$/i.test(key) ? '' : asText(v); };

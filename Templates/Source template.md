@@ -5,7 +5,7 @@ aliases: []
 name_en: 
 name_fr: 
 medium: series            # mmorpg | video game | board game | series | special | film | short | web series | manga | comic | novel | short story | artbook | website | music
-canon: main               # main | side | parody | unclear
+canon: main               # main | side | parody | unclear | outside (not part of the lore)
 release: YYYY-MM-DD       # or YYYY, or Unknown
 release_end: 
 in_world_from:            # number: first in-world year shown, empty when unknown

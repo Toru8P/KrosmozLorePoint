@@ -105,6 +105,7 @@ const WORDS = {
   'Side story': ['Histoire secondaire', 'Побочная история'],
   'Not clear': ['Pas clair', 'Неясно'],
   'Parody': ['Parodie', 'Пародия'],
+  'Not canon': ['Non canonique', 'Не канон'],
   'This is our reading. The note says why.': ['C\'est notre lecture. La note explique pourquoi.', 'Это наша оценка. В заметке объяснено почему.'],
   'Official page': ['Page officielle', 'Официальная страница'],
   'Notes that use it': ['Notes qui s\'en servent', 'Заметки, где это используется'],
@@ -371,7 +372,7 @@ const GROUPS = [
   ['Music, websites and more', /./],
 ];
 const groupOf = medium => (GROUPS.find(([, rule]) => rule.test(fold(medium))) || GROUPS[GROUPS.length - 1])[0];
-const CANON = { main: 'Main story', side: 'Side story', unclear: 'Not clear', parody: 'Parody' };
+const CANON = { main: 'Main story', side: 'Side story', unclear: 'Not clear', parody: 'Parody', outside: 'Not canon' };
 const TYPES = [
   ['Characters', 'user', ['character']], ['Peoples and groups', 'users', ['people', 'group']], ['Places', 'map-pin', ['place']],
   ['Events', 'flag', ['event']], ['Quests', 'scroll', ['quest']], ['Class spells', 'wand', ['spells']], ['Maps', 'map', ['map']], ['Game items', 'backpack', ['item']], ['Objects and phenomena', 'gem', ['object', 'phenomenon']],

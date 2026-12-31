@@ -55,7 +55,7 @@ The [[Krosmoz]] as a shared setting across games, series, films and comics: the 
 - [[Tot on the Siblings theme of 2017]] (2016-12-22): In 2017 all Krosmoz games would tell of the Brotherhood of the Forgotten, a group active for centuries.
 - [[Tot on unifying the games as eras of one game]] (2016-12-23): DOFUS and WAKFU should be eras within one game; a Unity platform was scheduled for 2018 to 2019.
 - [[Tot on the season 3 ending in his blog]] (2017-09-19): He dropped a planned finale and wanted seasons 4 and 5 to close the first arc.
-- [[Tot on Princess Dragon and the Krosmoz]] (2017-09-20): The film takes place in the Krosmoz universe but is linked to nothing known in it.
+- [[Tot on Princess Dragon and the Krosmoz]] (2017-09-20): In 2017, during production, he placed the film in the Krosmoz universe, linked to nothing known in it. The finished film is a tale of its own.
 - [[Tot on the time loop of Oropo]] (2017-09-20): Read the season 3 loop like the Terminator films; the Eliotropes Yugo made were scattered through time.
 - [[Tot on mortal heroes and the end of the DOFUS manga]] (2017-09-21): The DOFUS manga would stop at volume 30; apart from Goultard and Arty its cast is mortal.
 - [[Tot on what season 3 planted for a sequel]] (2017-09-21): A sequel would add about ten members to the Brotherhood; Qilby is not dead; Adamai never meant to kill Percedal.

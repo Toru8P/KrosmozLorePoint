@@ -350,12 +350,16 @@ def write_pages(notes, missing, unknown):
     order = {"main": 0, "side": 1, "unclear": 2, "parody": 3}
     works = sorted(of("source"), key=lambda s: (str(s[1].get("release") or "9999"), s[0]))
     rows = [[cell(p.get("release")), link(n), cell(p.get("name_fr")), cell(p.get("medium")), cell(p.get("canon")),
-             cell(p.get("in_world")), cell(p.get("summary")), cell(p.get("official_url"))] for n, p in works]
-    counts = collections.Counter(p.get("canon") for _, p in works)
+             cell(p.get("in_world")), cell(p.get("summary")), cell(p.get("official_url"))] for n, p in works if p.get("canon") != "outside"]
+    outside = [[cell(p.get("release")), link(n), cell(p.get("name_fr")), cell(p.get("medium")), cell(p.get("summary"))]
+               for n, p in works if p.get("canon") == "outside"]
+    counts = collections.Counter(p.get("canon") for _, p in works if p.get("canon") != "outside")
     page("World of Twelve Sources", "Every work set in the World of Twelve, with a link to its specification. Canon level: "
          + ", ".join(f"{k} {v}" for k, v in sorted(counts.items(), key=lambda x: order.get(x[0], 9)))
          + ". The canon level is our reading unless the note names an official statement.",
-         table(["Released", "Work", "French title", "Medium", "Canon level", "Set in", "What it is", "Official page"], rows))
+         table(["Released", "Work", "French title", "Medium", "Canon level", "Set in", "What it is", "Official page"], rows)
+         + ("\n\n## Not part of the lore\n\nWorks by Ankama that are not set in the World of Twelve. Never take a lore fact from them.\n\n"
+            + table(["Released", "Work", "French title", "Medium", "What it is"], outside) if outside else ""))
 
     parts = []
     for title, kind in (("Characters", "character"), ("Places", "place"), ("Peoples", "people"), ("Groups", "group"),

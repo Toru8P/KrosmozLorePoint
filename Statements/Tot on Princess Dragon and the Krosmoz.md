@@ -11,7 +11,7 @@ checked: true
 saved_on: 2026-12-28
 source_state: online
 about: ["[[Princess Dragon]]", "[[Krosmoz]]"]
-summary: "The film takes place in the Krosmoz universe but is linked to nothing known in it."
+summary: "In 2017, during production, he placed the film in the Krosmoz universe, linked to nothing known in it. The finished film is a tale of its own."
 ---
 # Tot on Princess Dragon and the Krosmoz
 
@@ -29,7 +29,7 @@ Tot, announcing the film four years before its release.
 
 ## What it means for the lore
 
-The clearest source found that places the film in the Krosmoz at all, and it was said during production.
+It tells what was planned in 2017, not what the film became. It is the only source found that places the film in the Krosmoz. The notes on the finished film say it did not start from an existing universe ([AlloCiné, Princesse Dragon](https://www.allocine.fr/film/fichefilm-254362/secrets-tournage/)), so [[Princess Dragon]] is not used as lore here.
 
 ## How sure we are
 

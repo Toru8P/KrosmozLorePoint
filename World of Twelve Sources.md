@@ -4,7 +4,7 @@ type: generated
 ---
 # World of Twelve Sources
 
-Every work set in the World of Twelve, with a link to its specification. Canon level: main 27, side 44, unclear 25, parody 7. The canon level is our reading unless the note names an official statement.
+Every work set in the World of Twelve, with a link to its specification. Canon level: main 27, side 44, unclear 24, parody 7. The canon level is our reading unless the note names an official statement.
 
 *Written by `_tools/build_vault.py`. Change the notes, not this page.*
 
@@ -85,7 +85,6 @@ Every work set in the World of Twelve, with a link to its specification. Canon l
 | 2019 | [[Krosmoz Artbook 15 Years]] | Artbook Krosmoz - 15 ans | artbook | side | Unknown | Art book for fifteen years of the Krosmoz. | Unknown |
 | 2019-09-24 | [[Dofus Retro]] | Dofus Rétro | mmorpg | main | Age of the Dofus (no single year read for this work) | Servers that keep DOFUS as it was in version 1.29, before the 2.0 rework. | Unknown |
 | 2019-10-24 | [[Eliocalypse - L'enfant lumiere]] | Eliocalypse : l'enfant lumière | short story | main | 649 (French wiki) | Two part web story on dofus.com that announces the Eliocalypse update | https://www.dofus.com |
-| 2021-12-15 | [[Princess Dragon]] | Princesse Dragon | film | unclear | Unknown | Ankama animated film about a girl raised by a dragon. | Unknown |
 | 2023 | [[The Art of Waven]] | The Art of Waven | artbook | side | Era of Waven | Art book of Waven. | Unknown |
 | 2023-03-01 | [[Lance Dur (series)]] | La Dernière Aventure du Comte Lance Dur | web series | main | 1023 (Krosmoz wiki: his 70th birthday) | Seven short episodes where an old hero goes on a last adventure to rescue his granddaughter. | https://www.ankama.com/en/animations/project-lance-dur |
 | 2023-07 | [[WAKFU Stories]] | WAKFU Stories | board game | unclear | Unknown | Card game in which heroes in a tavern retell their adventures and mix up their memories. | Unknown |
@@ -113,3 +112,11 @@ Every work set in the World of Twelve, with a link to its specification. Canon l
 | Unknown | [[Wakfu season 5]] | Saison 5 de Wakfu | series | main | After season 4 (no year given) | Fifth and final season of Wakfu, in development: 26 episodes | https://www.ankama.com/en/animations/project-wakfu-s5 |
 | Unknown | [[Waven (TV series)]] | Waven | series | main | After the great cataclysm (no year given) | Animated Waven series in development: 26 episodes | https://www.ankama.com/en/animations/project-waven |
 | Unknown (its last card is the WAKFU manga, year 983) | [[Ankama timeline board]] | Unknown | timeline board | main | Creation of the Krosmoz to 983 | Printed board of dated cards that puts Ankama's events and works on one line, from the creation to 983 | Unknown |
+
+## Not part of the lore
+
+Works by Ankama that are not set in the World of Twelve. Never take a lore fact from them.
+
+| Released | Work | French title | Medium | What it is |
+|---|---|---|---|---|
+| 2021-12-15 | [[Princess Dragon]] | Princesse Dragon | film | Ankama fairy-tale film about a girl raised by a dragon. Not part of the lore of the World of Twelve. |

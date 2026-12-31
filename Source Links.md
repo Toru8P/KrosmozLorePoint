@@ -4,7 +4,7 @@ type: generated
 ---
 # Source Links
 
-Every web page that the notes cite: 2636 pages on 143 sites. Click a page to open it, or a note to see what was taken from it. Look here first to see whether a site was used before. *Kind*: `Ankama` = a site of the publisher, `staff blog` = Tot's own blog, `fan site` = has a note in `Community/`, `not used` = a site we chose not to use, `other` = not sorted by us. For the works themselves see [[World of Twelve Sources]].
+Every web page that the notes cite: 2638 pages on 145 sites. Click a page to open it, or a note to see what was taken from it. Look here first to see whether a site was used before. *Kind*: `Ankama` = a site of the publisher, `staff blog` = Tot's own blog, `fan site` = has a note in `Community/`, `not used` = a site we chose not to use, `other` = not sorted by us. For the works themselves see [[World of Twelve Sources]].
 
 *Written by `_tools/build_vault.py`. Change the notes, not this page.*
 
@@ -70,6 +70,7 @@ Every web page that the notes cite: 2636 pages on 143 sites. Click a page to ope
 | [x.com](https://x.com/) | other | - | [[#x.com\|2]] | 2 | - |
 | [148apps.com](https://www.148apps.com/) | other | - | [[#148apps.com\|1]] | 2 | - |
 | [actugaming.net](https://www.actugaming.net/) | other | - | [[#actugaming.net\|1]] | 2 | - |
+| [allocine.fr](https://www.allocine.fr/) | other | - | [[#allocine.fr\|1]] | 2 | - |
 | [allthetropes.org](https://allthetropes.org/) | other | - | [[#allthetropes.org\|1]] | 1 | - |
 | [animenewsnetwork.com](https://www.animenewsnetwork.com/) | other | - | [[#animenewsnetwork.com\|1]] | 1 | - |
 | [apk4fun.com](https://www.apk4fun.com/) | other | - | [[#apk4fun.com\|1]] | 12 | - |
@@ -146,6 +147,7 @@ Every web page that the notes cite: 2636 pages on 143 sites. Click a page to ope
 | [terminalgamer.com](https://terminalgamer.com/) | other | - | [[#terminalgamer.com\|1]] | 1 | - |
 | [themovienerds.com](https://www.themovienerds.com/) | other | - | [[#themovienerds.com\|1]] | 4 | - |
 | [thetvdb.com](https://thetvdb.com/) | other | - | [[#thetvdb.com\|1]] | 1 | - |
+| [toonboom.com](https://www.toonboom.com/) | other | - | [[#toonboom.com\|1]] | 1 | - |
 | [trictrac.net](https://trictrac.net/) | other | - | [[#trictrac.net\|1]] | 1 | - |
 | [tumblr.com](https://www.tumblr.com/) | other | - | [[#tumblr.com\|1]] | 2 | - |
 | [vk.company](https://vk.company/) | other | - | [[#vk.company\|1]] | 1 | - |
@@ -3004,6 +3006,12 @@ Every web page that the notes cite: 2636 pages on 143 sites. Click a page to ope
 |---|---|
 | [ActuGaming, 2026](https://www.actugaming.net/ankama-25-ans-sans-renoncer-a-experimenter-nous-avons-ouvert-nos-chakras-au-maximum-814274/) | [[Tot]], [[Wakfu season 5]] |
 
+## allocine.fr
+
+| Page | Cited in |
+|---|---|
+| [AlloCiné, Princesse Dragon](https://www.allocine.fr/film/fichefilm-254362/secrets-tournage/) | [[Princess Dragon]], [[Tot on Princess Dragon and the Krosmoz]] |
+
 ## allthetropes.org
 
 | Page | Cited in |
@@ -3459,6 +3467,12 @@ Every web page that the notes cite: 2636 pages on 143 sites. Click a page to ope
 | Page | Cited in |
 |---|---|
 | [TheTVDB: Phaéris le Puissant](https://thetvdb.com/series/wakfu/episodes/4261762) | [[Adale]] |
+
+## toonboom.com
+
+| Page | Cited in |
+|---|---|
+| [Toon Boom, 2021-07-07](https://www.toonboom.com/fr/retour-aux-sources-du-conte-pour-ankama-avec-princesse-dragon-leur-3eme-long-metrage) | [[Princess Dragon]] |
 
 ## trictrac.net
 
