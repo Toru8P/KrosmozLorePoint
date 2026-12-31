@@ -1409,7 +1409,7 @@ const sumOf = round => round.done.reduce((sum, d) => sum + d.points, 0);
 const nextTurn = round => ({ ...round, now: null, figure: round.done.length >= GUESS.people ? round.figure : pickFigure(round.figure).code });
 const isOver = round => round.done.length >= GUESS.people && !round.now;
 
-/** A game from an earlier visit, if it is whole, of this game, and all its characters still have a note. */
+/** The game that was begun, if it is whole, of this game, and all its characters still have a note. */
 function sameGuess(saved, game, known) {
   if (!saved || saved.game !== game || !Array.isArray(saved.done) || !saved.done.every(d => d && known.has(d.path) && Number.isFinite(d.points))) return null;
   const { now } = saved;
@@ -2279,6 +2279,7 @@ class View extends LoreView {
 
   /** Opens a game, or goes back to the home page with ''. */
   setPlay(name, draw = true, shared = '') {
+    if (draw && name !== 'guess') this.plugin.guess = this.guessing = null; // who leaves "One fact at a time" starts anew next time; a look at a note or a search does not end it
     if (this.play === name && (this.shared || '') === shared) {
       if (draw && !name && (this.subject || this.query) && this.data) { this.subject = this.query = this.field.value = ''; this.draw(); this.main.scrollTop = 0; } // Home leads out of a list or a search too
       return;
@@ -2487,7 +2488,7 @@ class View extends LoreView {
     credit.setText(await this.photo(photo, note.path));
   }
 
-  /* ---- "One fact at a time": the game is kept on this device, so a visit to a note does not end it ---- */
+  /* ---- "One fact at a time": the game is kept until the page is left or loaded again, so only a visit to a note does not end it ---- */
 
   /** Picks the next character: known ones first, nobody twice in a while, and only with enough facts. */
   async nextGuess(round) {
@@ -2515,7 +2516,7 @@ class View extends LoreView {
     this.guessing = null;
     if (next) {
       this.app.saveLocalStorage('lore-guess-seen', [...seen, next.now.path]);
-      this.app.saveLocalStorage('lore-guess', next);
+      this.plugin.guess = next;
     }
     this.guessNone = !next && !this.guessFailed ? round.game || 'all' : '';
     if (this.play === 'guess' && this.data && !this.query.trim()) { this.draw(); const field = this.main.querySelector('.lh-guess .lh-picker-field'); if (field && !matchMedia('(pointer: coarse)').matches) field.focus({ preventScroll: true }); } // on a phone the keyboard would cover the facts
@@ -2536,14 +2537,14 @@ class View extends LoreView {
     const top = inner.createDiv({ cls: 'lh-top lh-guess-top' });
     top.createEl('h1', { text: tr('One fact at a time'), attr: { tabindex: '-1' } });
     const people = this.data.notes.filter(n => n.type === 'character'), all = GUESS.people * GUESS.full;
-    const keep = round => this.app.saveLocalStorage('lore-guess', round);
+    const keep = round => { this.plugin.guess = round; };
     if (this.guessNone === (game || 'all')) return inner.createEl('p', { text: tr('We do not have enough characters from {0} for this game yet.', game) });
     if (this.guessFailed) {
       inner.createEl('p', { text: tr('The notes could not be read. Check your connection, then try again.'), attr: { role: 'alert' } });
       inner.createEl('button', { cls: 'lh-main', text: tr('Try again') }).onclick = () => { this.guessFailed = false; this.draw(); };
       return;
     }
-    let round = sameGuess(this.app.loadLocalStorage('lore-guess'), game, new Set(people.map(n => n.path)));
+    let round = sameGuess(this.plugin.guess, game, new Set(people.map(n => n.path)));
     if (!round) { if (this.guessing && this.guessing.game === game) round = this.guessing; else keep(round = newGuess(game)); }
     if (!FIGURES.some(f => f.code === round.figure)) keep(round = { ...round, figure: pickFigure(this.figure).code }); // a new game, or one from before
     this.drawFigure(top, round.figure, isOver(round) ? moodAfter(sumOf(round) / all) : round.now ? moodOf(round.now.wrong.length, round.now.given) : 0);
@@ -2622,7 +2623,7 @@ class View extends LoreView {
       li.createEl('strong', { text: String(points) });
     }
     const go = box.createDiv({ cls: 'lh-actions' });
-    go.createEl('button', { cls: 'lh-main', text: tr('New game') }).onclick = () => { this.guessBest = false; this.app.saveLocalStorage('lore-guess', null); this.draw(); this.main.querySelector('h1').focus({ preventScroll: true }); };
+    go.createEl('button', { cls: 'lh-main', text: tr('New game') }).onclick = () => { this.guessBest = false; this.plugin.guess = null; this.draw(); this.main.querySelector('h1').focus({ preventScroll: true }); };
     go.createEl('button', { text: tr('Share my result') }).onclick = () => this.plugin.share(['home', round.game, 'guess'].filter(Boolean).join('/'), tr('One fact at a time'), { say: tr('My result in "One fact at a time" is {0} of {1}. Can you beat it?', sum, all) });
   }
 
