@@ -15,6 +15,8 @@ status: alive
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "One of the two guardians of the Dreggon Sanctuary, paired with Grozilla"
+in_wakfu: not named
+in_dofus: met
 ---
 # Grasmera
 
@@ -24,6 +26,8 @@ summary: "One of the two guardians of the Dreggon Sanctuary, paired with Grozill
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | You meet them, and can fight them |
 | Kind | Dragon, though some scholars reject this |
 | People or class | Unknown |
 | Family | Descendant of [[Crocabulia]], or summoned by [[Osamodas (god)]]: accounts differ |
@@ -33,6 +37,12 @@ summary: "One of the two guardians of the Dreggon Sanctuary, paired with Grozill
 | Died | Unknown |
 | Powers | Unknown |
 | Appears in | Unknown |
+
+## In the games
+
+| Game and version | Name in the game | Where |
+|---|---|---|
+| DOFUS 1.24 | Grasmera | The game files do not say |
 
 ## Story
 
@@ -72,5 +82,6 @@ None found.
 
 ## Sources
 
+- DOFUS 1.24 (July 2008), the list of the people and monsters of the game ([DOFUS](https://www.dofus.com/))
 - [DOFUS book: The Legend of Grozilla and Grasmera](https://api.dofusdb.fr/documents/243) (DOFUS book, via DofusDB)
 - [Krosmoz wiki FR: Crocabulia](https://krosmoz.fandom.com/fr/wiki/Crocabulia)

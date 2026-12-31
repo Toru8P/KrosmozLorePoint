@@ -55,7 +55,7 @@ None found.
 
 ## Canon conflicts
 
-None found.
+Notes in [[Dofus Touch]] say that he came out in the ice of [[Frigost Island]], and that [[Count Harebourg]] sent him to Sakai later. See [[N]].
 
 ## Community
 

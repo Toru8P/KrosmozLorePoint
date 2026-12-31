@@ -15,6 +15,8 @@ status: unknown
 era: "Era of Wakfu"
 first_seen: "[[Wakfu (TV series)]]"
 summary: "Ruel's old friend who runs an inn in Mashville."
+in_wakfu: only named
+in_dofus: not checked
 ---
 # Phil Harmonic
 
@@ -24,6 +26,8 @@ summary: "Ruel's old friend who runs an inn in Mashville."
 
 | | |
 |---|---|
+| In WAKFU | Named in texts. We found no place where you meet them |
+| In DOFUS | Not checked |
 | Kind | Unknown |
 | People or class | [[Enutrofs\|Enutrof]] |
 | Family | Nephew Albert |
@@ -45,6 +49,7 @@ summary: "Ruel's old friend who runs an inn in Mashville."
 | 1 | Formed a Precious Metal singing duo with Ruel and split over the name | [[Phil Harmonic\|Phil]], [[Ruel Stroud\|Ruel]] | A quarrel | Before 981 | reported | [Krosmoz FR wiki: Ruel Stroud](https://krosmoz.fandom.com/fr/wiki/Ruel_Stroud) |
 | 2 | Holds a talent show at his inn | [[Phil Harmonic\|Phil]] | A contest | 982 | reported | [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) |
 | 3 | His nephew Albert is the voice thief | [[Yugo]] | Tired of Phil's passive life | 982 | reported | [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) |
+| 4 | He is a renowned musician and holds a talent contest in the tavern of [[Gnashville]] every year, the Barde Academy | [[Phil Harmonic]] | Unknown | MMO present | official | WAKFU 1.55 game text, text of a mercenary contract in Gnashville. 1.80 no longer has this text ([WAKFU](https://www.wakfu.com/)) |
 
 ## Names and translations
 

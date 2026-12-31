@@ -15,6 +15,8 @@ status: alive
 era: "Age of the Dofus"
 first_seen: "[[Wakfu (TV series)]]"
 summary: "Shape-changing dragon child of the Brotherhood of the Forgotten."
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Sipho
 
@@ -24,6 +26,8 @@ summary: "Shape-changing dragon child of the Brotherhood of the Forgotten."
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | Dragon |
 | People or class | Unknown |
 | Family | Son of the primordial dragon Grougalorasalar |

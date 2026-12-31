@@ -15,6 +15,8 @@ status: alive
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Quest giver worried by the Brotherhood of the Forgotten and Toxine"
+in_wakfu: not named
+in_dofus: named
 ---
 # Jalcas
 
@@ -24,6 +26,8 @@ summary: "Quest giver worried by the Brotherhood of the Forgotten and Toxine"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Named in quests or books. Nobody has checked if you can meet them |
 | Kind | Unknown |
 | People or class | Unknown |
 | Family | Unknown |

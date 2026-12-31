@@ -1,0 +1,9 @@
+{
+  "id": "lore-calendar",
+  "name": "Lore Calendar",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "See what each day is in the World of Twelve: feasts, birthdays, old events, the Meridia and a small story. Reads the notes of this vault and never changes them.",
+  "author": "KrosmozLorePoint",
+  "isDesktopOnly": false
+}

@@ -5,7 +5,7 @@ about: ["[[Dathura]]", "[[Sadida (god)]]"]
 kind: story
 severity: minor
 version_a: "A few rags and a heart of Ogrines"
-source_a: "WAKFU 1.63 game text, key worldDescription.dathura ([WAKFU](https://www.wakfu.com/))"
+source_a: "WAKFU 1.63 game text, description of Dathura ([WAKFU](https://www.wakfu.com/))"
 version_b: "One of ten dolls dressed in Kralove fabric and given love rods, with no heart of Ogrines mentioned"
 source_b: "[DOFUS book: The Dofus Era](https://api.dofusdb.fr/documents/104)"
 official_answer: "None found"

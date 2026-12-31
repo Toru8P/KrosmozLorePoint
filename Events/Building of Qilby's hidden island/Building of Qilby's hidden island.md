@@ -49,6 +49,9 @@ The reports give no year. The island lies off the colony, so it comes after the 
 | 2 | The brother helps him to spread the flow of Wakfu on the island | [[Qilby]], his brother | Qilby could not solve it alone | In the time of the colony | official | [WAKFU book 426, reports of Qilby, page 1229](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]]) |
 | 3 | The island has a system of resonance pillars and a camouflage that even their twins cannot see through | [[Qilby]], his brother | To keep it secret | In the time of the colony | official | [WAKFU book 426, reports of Qilby, page 1230](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]]); [WAKFU book 427, reports of Qilby, page 1233](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]]) |
 | 4 | After the death of the brother Qilby goes on alone and studies the stele there | [[Qilby]] | Nobody else knows the place | After the new king was named | official | [WAKFU book 427, reports of Qilby, page 1233](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]]) |
+| 5 | Qilby notes repeated intrusions on the hidden island and says the patriarch seems to go there when he is away | [[Qilby]], the patriarch | Unknown | After the coronation | official | WAKFU 1.94 game text, reports of Qilby ([WAKFU](https://www.wakfu.com/)) |
+| 6 | A machine at the heart of the island holds research reports that all belong to Qilby; some are missing, and the hero thinks Nox took them | [[Qilby]], [[Nox]] | Unknown | MMO present | official | WAKFU 1.94 game text, scene at the heart of the island, the hero's words ([WAKFU](https://www.wakfu.com/)) |
+| 7 | Qilby writes that the king now watches him personally, so he must take double care when he comes to the island | [[Qilby]] | Unknown | Before the Eliacube is woken again | official | WAKFU 1.94 game text, Qilby's last document, book page ([WAKFU](https://www.wakfu.com/)) |
 
 ## Names and translations
 
@@ -69,7 +72,7 @@ None found.
 ## Not known
 
 - The name of the brother. A poet and patriarch who names the next king fits [[Chibi]], but the reports do not name him.
-- Whether the island is the [[Misty Isle]].
+- Whether the island is the [[Misty Isle]]. Reports of Qilby lie in its heart, but no text says it in plain words.
 
 ## Sources
 
@@ -77,3 +80,4 @@ None found.
 - [WAKFU book 426, reports of Qilby, page 1229](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]])
 - [WAKFU book 426, reports of Qilby, page 1230](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]]); [WAKFU book 427, reports of Qilby, page 1233](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]])
 - [WAKFU book 427, reports of Qilby, page 1233](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]])
+- WAKFU 1.94 game text: talks, scenes, quests and books of this story, in English and French ([WAKFU](https://www.wakfu.com/))

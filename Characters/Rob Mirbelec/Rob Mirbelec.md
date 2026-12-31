@@ -15,6 +15,8 @@ first_seen: "[[DOFUS (MMORPG)]]"
 kind: mortal
 status: unknown
 summary: "Huppermage believed dead who forged the Dawn Shard"
+in_wakfu: not named
+in_dofus: named
 ---
 # Rob Mirbelec
 
@@ -24,6 +26,8 @@ summary: "Huppermage believed dead who forged the Dawn Shard"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Named in quests or books. Nobody has checked if you can meet them |
 | Kind | Mortal |
 | People or class | [[Huppermages]] |
 | Family | Unknown |

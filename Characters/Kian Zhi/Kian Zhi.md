@@ -15,6 +15,8 @@ first_seen: "[[DOFUS (MMORPG)]]"
 kind: mortal
 status: unknown
 summary: "Pandawa who received the first words"
+in_wakfu: not named
+in_dofus: named
 ---
 # Kian Zhi
 
@@ -24,6 +26,8 @@ summary: "Pandawa who received the first words"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Named in quests or books. Nobody has checked if you can meet them |
 | Kind | Mortal |
 | People or class | [[Pandawas]] |
 | Family | Unknown |

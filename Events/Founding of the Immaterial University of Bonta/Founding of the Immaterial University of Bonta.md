@@ -18,7 +18,7 @@ who:
 where: "[[Bonta]]"
 why: "Unknown"
 status: official
-source: "WAKFU 1.63 game text, key content.75.3361"
+source: "WAKFU 1.63 game text, talk of Jang Offett"
 summary: "Huppermages help found the university"
 ---
 # Founding of the Immaterial University of Bonta
@@ -45,8 +45,8 @@ The MMO begins around 969 to 970 (wiki timeline and an in-game Gazette dated 970
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Founded almost 130 years before the MMO present | [[Huppermages]] | Unknown | About 130 years ago | official | WAKFU 1.63 game text, key content.75.3361 |
-| 2 | A Gazette dated Javian 970 speaks to new adventurers (used to date the game's present; it does not mention the university) | The Gazette | Unknown | 970 | official | WAKFU 1.63 game text, key content.67.421 |
+| 1 | Founded almost 130 years before the MMO present | [[Huppermages]] | Unknown | About 130 years ago | official | WAKFU 1.63 game text, talk of Jang Offett |
+| 2 | A Gazette dated Javian 970 speaks to new adventurers (used to date the game's present; it does not mention the university) | The Gazette | Unknown | 970 | official | WAKFU 1.63 game text, document “The Gazette - Javian 970” |
 
 ## Names and translations
 

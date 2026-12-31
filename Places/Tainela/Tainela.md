@@ -1,0 +1,67 @@
+---
+tags: [place]
+type: place
+aliases: ["Tainéla", "The Cradle"]
+name_en: "Tainela"
+name_fr: "Tainéla"
+name_es: 
+name_de: 
+name_pt: 
+name_ja: 
+name_ru: 
+name_ru_from: 
+kind: region
+era: "Age of the Dofus"
+first_seen: "[[DOFUS (MMORPG)]]"
+summary: "Remains of a very old village near Astrub, also called the Cradle"
+---
+# Tainela
+
+> Tainela, also called the Cradle, is what is left of a village far older than [[Astrub]].
+
+## Profile
+
+| | |
+|---|---|
+| Part of | Unknown |
+| Ruler | Unknown |
+| Inhabitants | Gobballs and Tofus |
+| Founded | Long before [[Astrub]] |
+| Fate | Unknown |
+| State in the Dofus era | Ruins of an old village |
+| State in the Wakfu era | Unknown |
+
+## Description and history
+
+The travel writer Wally Elconom passes on what the elders tell, and adds that time has wiped out the traces of that past.
+
+## Facts
+
+| # | What | Who | Why | When | Status | Source |
+|---|---|---|---|---|---|---|
+| 1 | Tainela, also called the Cradle, is what is left of a very old village, far older than [[Astrub]] | Tainela | Unknown | Long ago | official | DOFUS 1.24 (July 2008) game text, book “How to Travel Without Ever Losing Your Way” by Wally Elconom ([DOFUS](https://www.dofus.com/)) |
+| 2 | Elders say souls once incarnated at Tainela and not at [[Astrub]], though Wally Elconom doubts it and says time has erased the traces | Elders, Wally Elconom | Unknown | Long ago | official | DOFUS 1.24 (July 2008) game text, book “How to Travel Without Ever Losing Your Way” by Wally Elconom ([DOFUS](https://www.dofus.com/)) |
+
+## Names and translations
+
+The French text also calls it Berceau, which means cradle.
+
+## Changes by version
+
+None found.
+
+## Canon conflicts
+
+None found.
+
+## Community
+
+None found.
+
+## Not known
+
+- Who lived there, and why the village was left.
+
+## Sources
+
+- [DOFUS](https://www.dofus.com/): texts of the game client of version 1.24, July 2008

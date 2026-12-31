@@ -16,7 +16,7 @@ who: "[[Ogrest]]"
 where: "[[World of Twelve]]"
 why: "To make Dathura human"
 status: official
-source: "WAKFU 1.63 game text, key fresco.description.0.2"
+source: "WAKFU 1.63 game text, text of a mural"
 summary: "Ogrest gathers all six primordial Dofus"
 ---
 # Ogrest reunites the six Dofus
@@ -43,8 +43,8 @@ Wiki timeline year 789; the search was already on in 665 (official book).
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Ogrest reunites the six Dofus | [[Ogrest]] | For Dathura | Unknown | official | WAKFU 1.63 game text, key fresco.description.0.2, worldDescription.dathura |
-| 2 | In 665 he was already searching and the balance was upset | [[Ogrest]] | His quest and, some think, hidden schemers | 665 | official | WAKFU 1.63 game text, key content.67.835 |
+| 1 | Ogrest reunites the six Dofus | [[Ogrest]] | For Dathura | Unknown | official | WAKFU 1.63 game text, text of a mural and description of Dathura |
+| 2 | In 665 he was already searching and the balance was upset | [[Ogrest]] | His quest and, some think, hidden schemers | 665 | official | WAKFU 1.63 game text, extracts from a history of the world |
 | 3 | Gods came to fight him and lost | [[Ogrest]] | So much power worried them | 789 | reported | [WAKFU wiki: Timeline](https://wakfu.fandom.com/wiki/Timeline) |
 | 4 | Ogrest beats the gods, Dathura falls and his weeping starts the Chaos | [[Ogrest]], [[Gods]], [[Dathura]] | Grief | 789 | reported | [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline), citing Ankama's studio timeline (Dofus) |
 | 5 | The year 789 marks the start of [[Ogrest's Chaos]] | [[Ogrest]] | Unknown | 789 | official | [krosmoz.com (Ankama, archived): La réussite d’Ogrest](http://web.archive.org/web/20161021113937/http://www.krosmoz.com/fr/4-dofus/10-geste-ogrest/87-reussite-ogrest) |

@@ -42,6 +42,7 @@ summary: "Warrior order of Brakmar under Djaul"
 | 1 | It gathers Brakmarians with a fighter's soul | Kaffra Keeper | Unknown | Age of the Dofus | official | [Order of the Bleeding Heart](https://api.dofusdb.fr/documents/253) (DOFUS book, via DofusDB) |
 | 2 | Members rise from Disciple to Hero of the Apocalypse | Kaffra Keeper | Unknown | Age of the Dofus | official | [Order of the Bleeding Heart](https://api.dofusdb.fr/documents/253) (DOFUS book, via DofusDB) |
 | 3 | Djaul gives the powers of Guard and Weakening | [[Djaul]] | Battle | Age of the Dofus | official | [Order of the Bleeding Heart](https://api.dofusdb.fr/documents/253) (DOFUS book, via DofusDB) |
+| 4 | Kaffra wants two statues of the good and evil of humanity so the World sinks into despair and is easier to conquer. Divad's information on where they were hidden proves false | Kaffra, Divad Dleifrepok | To make the conquest easier | Unknown | reported | [DOFUS quest dialogue: Apprenticeship: Knight of Despair](https://dofuswiki.fandom.com/wiki/Apprenticeship%3A_Knight_of_Despair) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -66,3 +67,4 @@ None found.
 ## Sources
 
 - [Order of the Bleeding Heart](https://api.dofusdb.fr/documents/253): facts above
+- [DOFUS quest dialogue: Apprenticeship: Knight of Despair](https://dofuswiki.fandom.com/wiki/Apprenticeship%3A_Knight_of_Despair) (game text copied on the Dofus Wiki)

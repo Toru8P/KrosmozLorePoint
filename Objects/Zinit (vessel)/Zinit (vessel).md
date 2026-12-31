@@ -42,6 +42,8 @@ Built to escape the [[Mechasms]] and fed by the [[Eliacube]], it hopped from wor
 | 3 | The people painted their history on its walls | [[Eliatropes]] | To pass the time | Unknown | reported | [Krosmoz wiki FR: Phaéris](https://krosmoz.fandom.com/fr/wiki/Pha%C3%A9ris) |
 | 4 | Hidden under [[Mount Zinit]] | [[Eliatropes]] | To hide on arrival | -10170 | reported | [WAKFU wiki.gg: Timeline](https://wakfu.wiki.gg/wiki/Timeline) |
 | 5 | Destroyed with the mountain | [[Yugo]] | After [[Ogrest]]'s defeat | 988 | reported | [Krosmoz wiki FR: Zinit](https://krosmoz.fandom.com/fr/wiki/Zinit) |
+| 6 | The mind of [[Ullu]] lives inside its machines. Ullu understood from within that these ruins are a ship from another world, and thinks it may have travelled through the Krosmoz | [[Ullu]] | Ullu joined with the ship to survive | MMO present | official | WAKFU 1.80 game text, [[Ullu]]'s talks in the ship under [[Mount Zinit]] ([WAKFU](https://www.wakfu.com/)) |
+| 7 | In the past of the vessel under [[Mount Zinit]], the way to the Archive Room is held by [[Eliotropes\|Eliotrope]] Guardians | [[Zinit (vessel)]], [[Mount Zinit]], [[Eliotropes]] | Unknown | MMO present | official | WAKFU 1.80 game text, the quest “Mount Zinit - Chapter 2 - Secondary System” ([WAKFU](https://www.wakfu.com/)) |
 
 ## Names and translations
 

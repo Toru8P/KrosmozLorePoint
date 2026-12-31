@@ -15,6 +15,8 @@ status: dead
 era: "Era of Wakfu"
 first_seen: "[[Wakfu (TV series)]]"
 summary: "Nox's stasis-powered war robot that kills Percedal."
+in_wakfu: not named
+in_dofus: not checked
 ---
 # XII Razortime
 
@@ -24,6 +26,8 @@ summary: "Nox's stasis-powered war robot that kills Percedal."
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | War machine |
 | People or class | Unknown |
 | Family | Unknown |
@@ -33,6 +37,14 @@ summary: "Nox's stasis-powered war robot that kills Percedal."
 | Died | 981 |
 | Powers | Stasis cannons |
 | Appears in | [[Wakfu (TV series)]] S1E25 |
+
+## On the cards
+
+| “Razortemps” |
+|---|
+| ![The card “Razortemps” of the Wakfu TCG](<XII Razortime - Wakfu TCG card.webp>) |
+
+*Picture: [[Wakfu TCG]], [card “Razortemps”](https://www.wtcg-return.fr/cartes/bonta-brakmar/razortemps) of the set Bonta & Brakmar, 2010, drawn by Ankama. © Ankama. Not under the vault's license.*
 
 ## Story
 
@@ -47,6 +59,7 @@ summary: "Nox's stasis-powered war robot that kills Percedal."
 | 3 | Is destroyed, by one blow of [[Joris Jurgen\|Joris]] according to the French wiki | [[Joris Jurgen\|Joris]] | To save the others | 981 | reported | [Krosmoz FR wiki: Razortemps](https://krosmoz.fandom.com/fr/wiki/Razortemps) |
 | 4 | Is destroyed by [[Ruel Stroud\|Ruel]] and [[Joris Jurgen\|Joris]] according to the episode summary | [[Ruel Stroud\|Ruel]], [[Joris Jurgen\|Joris]] | Unknown | 981 | reported | [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) |
 | 5 | In the rewound time it collapses as the clock loses power | [[XII Razortime]] | [[Nox's Clock]] was destroyed | 981 | reported | [Krosmoz FR wiki: Razortemps](https://krosmoz.fandom.com/fr/wiki/Razortemps) |
+| 6 | Cut down the whole forest between [[Nox]] and the [[Tree of Life]] | [[XII Razortime]], [[Nox]] | Unknown | 981 | official | [Wakfu TCG, card “Razortemps” of the set Bonta & Brakmar](https://www.wtcg-return.fr/cartes/bonta-brakmar/razortemps) |
 
 ## Names and translations
 
@@ -72,3 +85,4 @@ None found.
 
 - [Krosmoz FR wiki: Razortemps](https://krosmoz.fandom.com/fr/wiki/Razortemps)
 - [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes): S1E25
+- [Wakfu TCG, card “Razortemps” of the set Bonta & Brakmar](https://www.wtcg-return.fr/cartes/bonta-brakmar/razortemps)

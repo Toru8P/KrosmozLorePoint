@@ -15,6 +15,8 @@ status: "alive"
 era: "Creation"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Huntress goddess whose arrows never miss"
+in_wakfu: only named
+in_dofus: named
 ---
 
 # Cra (god)
@@ -25,6 +27,8 @@ summary: "Huntress goddess whose arrows never miss"
 
 | | |
 |---|---|
+| In WAKFU | Named in texts. We found no place where you meet them |
+| In DOFUS | Named in quests or books. Nobody has checked if you can meet them |
 | Kind | Goddess |
 | People or class | [[Gods]]; patron of [[Cras]] |
 | Family | Unknown |
@@ -33,7 +37,21 @@ summary: "Huntress goddess whose arrows never miss"
 | Born | Unknown (see [[Births of the gods]]) |
 | Died | Unknown |
 | Powers | Bow and aim |
-| Appears in | Unknown |
+| Appears in | [[Waven]], [[Krosmaga]] |
+
+## In the games
+
+| The model in Waven | The portrait | As a floating head |
+|---|---|---|
+| ![Cra in Waven](<Cra (god) - Waven model.webp>) | ![Cra's portrait in Waven](<Cra (god) - Waven dialogue.webp>) | ![Cra in Waven, as a floating head](<Cra (god) - Waven look 2.webp>) |
+
+*Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files.*
+
+| Another look, in KROSMAGA |
+|---|
+| ![Cra in KROSMAGA, after winning a match](<Cra (god) - KROSMAGA.webp>) |
+
+*Picture: KROSMAGA, © Ankama. Not under the vault's license.*
 
 ## Story
 
@@ -53,6 +71,26 @@ Cra is one of the gods who first took shape at [[Incarnam]] ([[Arrival of the go
 | 8 | The wiki says she is one of the oldest goddesses, taken in with eleven others by the Great Goddess, then helped make [[Necromonde]] | [[Cra (god)\|Cra]], [[Great Goddess]] | Unknown | Primitive Age | reported | [Krosmoz wiki FR: Crâ](https://krosmoz.fandom.com/fr/wiki/Cr%C3%A2) |
 | 9 | The wiki says the gods banished the Great Goddess to [[Necromonde]], with Cra among them | [[Cra (god)\|Cra]], [[Great Goddess]] | Her affair with the Great Dragon and her own world | Unknown | reported | [Krosmoz wiki FR: Crâ](https://krosmoz.fandom.com/fr/wiki/Cr%C3%A2) |
 | 10 | Cra says that giving the blue api to the Venerable One threatened a pact between her and Osamodas | [[Cra (god)\|Cra]], [[Osamodas (god)\|Osamodas]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Prey to the Truths](https://dofuswiki.fandom.com/wiki/Prey_to_the_Truths) (game text copied on the Dofus Wiki) |
+| 11 | A challenge text says that at dawn the goddess Cra shot a burning arrow into the sky to chase the night away | [[Cra (god)]] | To chase the night away | At dawn | official | WAKFU beta 0.107 (January 2009) game text, challenge about the Cra temple of Astrub ([WAKFU](https://www.wakfu.com/)) |
+| 12 | Only an echo of her time in the World of Twelve is left. All contact has stopped, and her last message asks to find and protect the gods | [[Cra (god)\|Cra]] | Unknown | 1010 | official | Waven game text, the text about the goddess Cra in the Temple of Scriptures ([Waven](https://www.waven-game.com)) |
+| 13 | A giant head comes out of a rift in [[Astrub]]. [[Evangelyne]] recognises the goddess, or rather an echo of her | [[Cra (god)\|Cra]], [[Evangelyne]] | It sounds like a call for help, says Evangelyne | Waven era, about 1010 | official | Waven game text, the scene [[Waven - Cra is carried off]] ([Waven](https://www.waven-game.com)) |
+| 14 | She is shushued, which means that a Shushu controls her. A voice calls her a thief and a murderer who will not escape her sentence | [[Cra (god)\|Cra]], [[Shushus]] | Unknown | Waven era, about 1010 | official | Waven game text, the scene [[Waven - Cra is carried off]] ([Waven](https://www.waven-game.com)) |
+| 15 | A Shushu carries her off through an invisible rift. Her last words ask to help the others | [[Cra (god)\|Cra]], [[Evangelyne]], [[Percedal]] | Unknown | Waven era, about 1010 | official | Waven game text, the scene [[Waven - Cra is carried off]] ([Waven](https://www.waven-game.com)) |
+| 16 | Her giant head sings in [[Astrub]], with singing flowers, birds and butterflies around it. The real music is by Canine: [[Waven - The head of Cra sings in Astrub]] | [[Cra (god)\|Cra]] | Unknown | Waven era, about 1010 | official | Waven game files, the concert of Astrub ([Waven](https://www.waven-game.com)) |
+
+## Dialogues
+
+| Transcription | Work | With whom | What it is about |
+|---|---|---|---|
+| [[Waven - Cra is carried off]] | [[Waven]] | [[Evangelyne]], [[Percedal]], [[Goultard]] | The goddess Cra is found and lost |
+
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[Lines of the Gods and Rushu in KROSMAGA]] | What the gods and [[Rushu]] say to each other during a match, mostly jokes | No |
 
 ## Names and translations
 
@@ -84,3 +122,5 @@ None found.
 - [Cra's Api](https://api.dofusdb.fr/documents/278) (DOFUS book, via DofusDB)
 - [Xelor's Divine Clock](https://api.dofusdb.fr/documents/105) (DOFUS book, via DofusDB)
 - [DOFUS quest dialogue: Prey to the Truths](https://dofuswiki.fandom.com/wiki/Prey_to_the_Truths) (game text copied on the Dofus Wiki)
+- KROSMAGA game text in English and French, the lines of the gods and Rushu ([KROSMAGA](https://store.steampowered.com/app/609940/))
+- Waven game files, the concert of Astrub ([Waven](https://www.waven-game.com))

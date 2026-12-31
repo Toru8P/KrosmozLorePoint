@@ -41,6 +41,14 @@ summary: "Brakmar's first great assault on Bonta, opening the Wars of the Cities
 | Before it | [[Founding of Bonta]] |
 | After it | [[Birth of Joris Jurgen]] |
 
+## On the cards
+
+| “L'Aurore Pourpre” |
+|---|
+| ![The card “L'Aurore Pourpre” of the Wakfu TCG](<Crimson Dawn - Wakfu TCG card.webp>) |
+
+*Picture: [[Wakfu TCG]], [card “L'Aurore Pourpre”](https://www.wtcg-return.fr/cartes/bonta-brakmar/laurore-pourpre) of the set Bonta & Brakmar, 2010, drawn by Édouard Guiton. © Ankama. Not under the vault's license.*
+
 ## Why it is at this place in the timeline
 
 The wiki gives 12 Septange 26. Ankama books confirm the battle and its feast on the 12th, but the year was not read in them.
@@ -57,6 +65,19 @@ The wiki gives 12 Septange 26. Ankama books confirm the battle and its feast on 
 | 6 | [[Ulgrude]] beats Hyrkul; both cities are ruined, then restored by a fault of [[Xelor's Clock]] | [[Hyrkul]], [[Ulgrude]] | Unknown | 26 | reported | [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline), citing the archived krosmoz.com page |
 | 7 | The first battle of the Crimson Dawn is in 26; [[Hyrkul]] leads Brakmar and is killed by [[Ulgrude]] | [[Hyrkul]], [[Ulgrude]] | War between the two cities | 26 | official | [krosmoz.com (Ankama, archived): L’Aurore Pourpre](http://web.archive.org/web/20161110075115/http://www.krosmoz.com/fr/4-dofus/6-confrontation-bien-mal/80-aurore-pourpre) |
 | 8 | First Crimson Dawn, [[Bonta]] against [[Brakmar]] | [[Jiva]], [[Menalt]], [[Pouchecot]], [[Hyrkul]], [[Raval]], [[Djaul]] | Unknown | 26 | official | [Ankama timeline board, photo 2](https://wakfu.fandom.com/zh/wiki/Timeline) |
+| 9 | [[Ulgrude]], who fought in it, remembers it as pure horror | [[Ulgrude]] | Unknown | 26 | official | [Wakfu TCG, card “L'Aurore Pourpre” of the set Bonta & Brakmar](https://www.wtcg-return.fr/cartes/bonta-brakmar/laurore-pourpre) |
+| 10 | A speaker without a name calls on the spirits of warriors who fell in the battle of the [[Crimson Dawn]], saying something disturbs the sleep of those resting there | [[Crimson Dawn]] | Unknown | MMO present | official | DOFUS 1.24 (July 2008) game text, a talk of someone speaking to ghosts, speaker without a name ([DOFUS](https://www.dofus.com/)) |
+| 11 | Mobbib says warriors who fell in the Crimson Dawn think Raval deprives them of sleep and want a demonstration just outside Brakmar | Mobbib, [[Crimson Dawn]], [[Raval]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Offering for Mobbib](https://dofuswiki.fandom.com/wiki/Offering_for_Mobbib) (game text copied on the Dofus Wiki) |
+| 12 | [[Bonta]]'s Council holds ceremonies for the [[Crimson Dawn]]. A speaker says [[Oto Mustam]]'s henchmen come into Bonta to disturb and ruin them | [[Crimson Dawn]], [[Bonta]], [[Oto Mustam]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Trouble in Bonta](https://dofuswiki.fandom.com/wiki/Trouble_in_Bonta) (game text copied on the Dofus Wiki) |
+
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[Almanax - Every Day of the Year\|Almanax, 21 Martalo]] | The Xelor Many opened a portal to flee to [[Bonta]] and put the clock of [[Xelor (god)\|Xelor]] out of step. The city had to live the [[Crimson Dawn]] again and again | No |
+| [[Almanax - Every Day of the Year\|Almanax, 12 Septangel]] | [[Hyrkul]] beheaded [[Menalt]] in the [[Crimson Dawn]]. His strength is said to come from a black dragon in his body, whose name nobody says | No |
 
 ## Names and translations
 
@@ -86,3 +107,6 @@ None found.
 - [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline), citing the archived krosmoz.com page
 - [krosmoz.com (Ankama, archived): L’Aurore Pourpre](http://web.archive.org/web/20161110075115/http://www.krosmoz.com/fr/4-dofus/6-confrontation-bien-mal/80-aurore-pourpre)
 - [[Ankama timeline board]], photo 2: the year
+- [Wakfu TCG, card “L'Aurore Pourpre” of the set Bonta & Brakmar](https://www.wtcg-return.fr/cartes/bonta-brakmar/laurore-pourpre)
+- [DOFUS quest dialogue: Offering for Mobbib](https://dofuswiki.fandom.com/wiki/Offering_for_Mobbib) (game text copied on the Dofus Wiki)
+- [DOFUS quest dialogue: Trouble in Bonta](https://dofuswiki.fandom.com/wiki/Trouble_in_Bonta) (game text copied on the Dofus Wiki)

@@ -46,7 +46,7 @@ The year comes from the wiki.gg timeline; the act is in the Archives.
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
 | 1 | Chibi passes the throne to Yugo | [[Yugo]], [[Chibi]] | Chibi was tired and Yugo best placed to guide the people | -10100 | reported | [WAKFU wiki.gg: Timeline](https://wakfu.wiki.gg/wiki/Timeline) |
-| 2 | The council meeting was chaired by [[Chibi]] and [[Qilby]] stayed away | [[Chibi]] | Unknown | Unknown | official | WAKFU 1.63 game text, key content.67.898 |
+| 2 | The council meeting was chaired by [[Chibi]] and [[Qilby]] stayed away | [[Chibi]] | Unknown | Unknown | official | WAKFU 1.63 game text, document “Minutes of the Exceptional” |
 | 3 | [[Chibi]] names [[Yugo]] king | [[Chibi]], [[Yugo]] | Unknown | -10100 | reported | [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline), citing Ankama's studio timeline (Primordial) |
 | 4 | The patriarch [[Chibi]] leaves the power to the new king [[Yugo]] | [[Chibi]], [[Yugo]] | Unknown | -10100 | official | [Ankama timeline board, photo 1](https://wakfu.fandom.com/zh/wiki/Timeline) |
 
@@ -73,6 +73,6 @@ None found.
 ## Sources
 
 - [WAKFU wiki.gg: Timeline](https://wakfu.wiki.gg/wiki/Timeline)
-- WAKFU 1.63 game text, key content.67.898
+- WAKFU 1.63 game text, document “Minutes of the Exceptional”
 - [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline), citing Ankama's studio timeline (Primordial)
 - [[Ankama timeline board]], photo 1: the year

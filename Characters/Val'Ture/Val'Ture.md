@@ -15,6 +15,8 @@ status: dead
 era: "Era of Wakfu"
 first_seen: "[[WAKFU (MMORPG)]]"
 summary: "Drowned mortal who ferries souls over the Ch'Tyx for Helzbeth"
+in_wakfu: met
+in_dofus: not checked
 ---
 # Val'Ture
 
@@ -24,6 +26,8 @@ summary: "Drowned mortal who ferries souls over the Ch'Tyx for Helzbeth"
 
 | | |
 |---|---|
+| In WAKFU | You meet them |
+| In DOFUS | Not checked |
 | Kind | Demon |
 | People or class | Unknown |
 | Family | Unknown |
@@ -34,6 +38,24 @@ summary: "Drowned mortal who ferries souls over the Ch'Tyx for Helzbeth"
 | Powers | Unknown |
 | Appears in | [[WAKFU (MMORPG)]] |
 
+## In the games
+
+| The model | When you talk to them |
+|---|---|
+| ![Val'Ture in WAKFU](<Val'Ture - WAKFU model.webp>) | ![Val'Ture's portrait in WAKFU](<Val'Ture - WAKFU dialogue.webp>) |
+
+*Pictures: WAKFU 1.80, © Ankama. Not under the vault's license. The model was put together from the game's files, and the portrait is the one kept there for dialogues.*
+
+| Game and version | Where you meet them | Name of the map | What they do there | What they tell you |
+|---|---|---|---|---|
+| WAKFU 1.80 | The [[Route of the Dead]], in the [[Shustuft Crust]] | Route of the Dead | Carries souls across | He made a pact with [[Helzbeth]]: carry souls across until he drowns. But he is not able to drown, and she is gone |
+
+### Quests
+
+| Quest | The reason | What you are asked to do | What you get |
+|---|---|---|---|
+| [[With the End in Sight I to III (quest)\|With the End in Sight I to III]] | Unknown | Defeat Destroyers on the road and on a Kar'Drak, touch the tomb of [[Kabaal]], defeat K'Abah'Al and see him after each step | 36 Infernal Token, 480,181,818 experience |
+
 ## Story
 
 He drowned in a storm, escaped judgment in [[Externam]] and followed the [[Destroyers]], who lied to him. [[Helzbeth]] gave him a pact that cannot end: he must ferry souls until he drowns, and he cannot drown. He helps the adventurer against [[Kabaal]] so that the [[Ch'Tyx]] can go back to its old use.
@@ -42,10 +64,10 @@ He drowned in a storm, escaped judgment in [[Externam]] and followed the [[Destr
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Drowned when a storm caught his rowboat, and escaped his first judgment in Externam | [[Val'Ture]] | Unknown | Centuries before the MMO present | official | WAKFU 1.80 game text, key content.75.5426, content.75.5424 |
-| 2 | Must take souls across until he drowns, but is not able to drown | [[Val'Ture]], [[Helzbeth]] | A pact that would give him back a mortal life | MMO present | official | WAKFU 1.80 game text, key content.75.5415 |
-| 3 | Tells the adventurer that seeing the tomb of Kabaal breaks his power | [[Val'Ture]], [[Kabaal]] | He can end his pact once the [[Destroyers]] are gone | MMO present | official | WAKFU 1.80 game text, key content.75.5434, content.75.5436, content.75.5437 |
-| 4 | Admits that Kabaal took many souls for his rituals, and that this is his own fault | [[Val'Ture]], [[Kabaal]] | He ferried them | MMO present | official | WAKFU 1.80 game text, key content.75.5438 |
+| 1 | Drowned when a storm caught his rowboat, and escaped his first judgment in Externam | [[Val'Ture]] | Unknown | Centuries before the MMO present | official | WAKFU 1.80 game text, talk of Val'Ture |
+| 2 | Must take souls across until he drowns, but is not able to drown | [[Val'Ture]], [[Helzbeth]] | A pact that would give him back a mortal life | MMO present | official | WAKFU 1.80 game text, talk of Val'Ture |
+| 3 | Tells the adventurer that seeing the tomb of Kabaal breaks his power | [[Val'Ture]], [[Kabaal]] | He can end his pact once the [[Destroyers]] are gone | MMO present | official | WAKFU 1.80 game text, talk of Val'Ture |
+| 4 | Admits that Kabaal took many souls for his rituals, and that this is his own fault | [[Val'Ture]], [[Kabaal]] | He ferried them | MMO present | official | WAKFU 1.80 game text, talk of Val'Ture |
 
 ## Names and translations
 
@@ -69,7 +91,4 @@ None found.
 
 ## Sources
 
-- WAKFU 1.80 game text, key content.75.5426, content.75.5424 ([WAKFU](https://www.wakfu.com/))
-- WAKFU 1.80 game text, key content.75.5415 ([WAKFU](https://www.wakfu.com/))
-- WAKFU 1.80 game text, key content.75.5434, content.75.5436, content.75.5437 ([WAKFU](https://www.wakfu.com/))
-- WAKFU 1.80 game text, key content.75.5438 ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, talk of Val'Ture ([WAKFU](https://www.wakfu.com/))

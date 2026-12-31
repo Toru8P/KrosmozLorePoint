@@ -15,6 +15,8 @@ first_seen: "[[DOFUS (MMORPG)]]"
 kind: mortal
 status: unknown
 summary: "Master of many heroes who left his tomb"
+in_wakfu: not named
+in_dofus: named
 ---
 # Nabur
 
@@ -24,6 +26,8 @@ summary: "Master of many heroes who left his tomb"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Named in quests or books. Nobody has checked if you can meet them |
 | Kind | Mortal |
 | People or class | Unknown |
 | Family | Unknown |
@@ -49,6 +53,7 @@ See the facts below.
 | 5 | Nabur left a sweetheart, Dulcenia, and a daughter, Nabura, in the original Amakna village on today's Dreggon Peninsula | [[Nabur]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Nabur's Lost Love](https://dofuswiki.fandom.com/wiki/Nabur%27s_Lost_Love) (game text copied on the Dofus Wiki) |
 | 6 | A Dreggon tamer seems to recall that Nabura's granddaughter Unaberia was a healer who left to take refuge in Amakna Castle with her family | [[Nabur]] | The Dreggon invasion | Unknown | reported | [DOFUS quest dialogue: Nabur's Lost Love](https://dofuswiki.fandom.com/wiki/Nabur%27s_Lost_Love) (game text copied on the Dofus Wiki) |
 | 7 | Nabur is laid to rest in the family crypt beside Dulcenia, where a descendant named Oona still brings flowers | [[Nabur]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Nabur's Lost Love](https://dofuswiki.fandom.com/wiki/Nabur%27s_Lost_Love) (game text copied on the Dofus Wiki) |
+| 8 | Master Nabur’s helmet was handed down for generations and was even worn by [[Crail]] | [[Nabur]], [[Crail]] | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, description of the item “Master Nabur Helmet” ([DOFUS](https://www.dofus.com/)) |
 
 ## Names and translations
 

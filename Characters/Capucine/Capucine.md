@@ -15,6 +15,8 @@ status: alive
 era: "Unknown"
 first_seen: "[[Welsh & Shedar]]"
 summary: "Bellaphone sent by Dardondakal in Welsh & Shedar"
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Capucine
 
@@ -24,6 +26,8 @@ summary: "Bellaphone sent by Dardondakal in Welsh & Shedar"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | Unknown |
 | People or class | [[Bellaphones]] |
 | Family | Unknown |

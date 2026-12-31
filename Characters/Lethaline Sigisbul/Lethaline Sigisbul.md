@@ -15,6 +15,8 @@ status: unknown
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Osamodas mercenary who broke Uk'Not'Allag out of the Amakna jail"
+in_wakfu: not named
+in_dofus: named
 ---
 # Lethaline Sigisbul
 
@@ -24,6 +26,8 @@ summary: "Osamodas mercenary who broke Uk'Not'Allag out of the Amakna jail"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Named in quests, books or items. Nobody has checked if you can meet them |
 | Kind | Unknown |
 | People or class | [[Osamodas]] |
 | Family | Unknown |
@@ -47,6 +51,15 @@ She was recruited to free [[Esra'Ruoy'Dnim|Uk'Not'Allag]], trained Minotorors th
 | 3 | The escape is dated 636, with [[Vil Smisse]] helping | [[Vil Smisse]], [[Lethaline Sigisbul]] | Unknown | 636 | reported | [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline) |
 | 4 | She disappeared into the [[Hormonde]] | [[Lethaline Sigisbul]] | Unknown | 636 | reported | [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline) |
 | 5 | The French summary of the manga says she serves the demon Minuit as a spy | [[Lethaline Sigisbul]] | Unknown | Unknown | reported | [Wikipédia FR: Dofus (manfra)](https://fr.wikipedia.org/wiki/Dofus_(manfra)) |
+| 6 | An Astrub wanted notice says the missing mercenary Lethaline was seen with Brakmarian warriors on 26 Aperirel 636 | [[Lethaline Sigisbul]] | Unknown | 636 | official | DOFUS 1.24 (July 2008) game text, wanted notice “Missing: Lethaline Sigisbul”, no author named ([DOFUS](https://www.dofus.com/)) |
+
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[Almanax - Every Day of the Year\|Almanax, 27 Aperirel]] | [[Lethaline Sigisbul]] worked with [[Esra'Ruoy'Dnim]], [[Djaul]] and the demoness Midnight | No |
 
 ## Names and translations
 

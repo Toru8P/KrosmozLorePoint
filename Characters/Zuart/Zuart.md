@@ -15,6 +15,8 @@ first_seen: "[[DOFUS (MMORPG)]]"
 kind: god
 status: alive
 summary: "Meridia of Disobedience"
+in_wakfu: only named
+in_dofus: not checked
 ---
 # Zuart
 
@@ -24,6 +26,8 @@ summary: "Meridia of Disobedience"
 
 | | |
 |---|---|
+| In WAKFU | Named in texts. We found no place where you meet them |
+| In DOFUS | Not checked |
 | Kind | God |
 | People or class | Unknown |
 | Family | Unknown |

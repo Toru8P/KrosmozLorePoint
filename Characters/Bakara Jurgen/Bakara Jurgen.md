@@ -15,6 +15,8 @@ status: alive
 era: Age of the Dofus
 first_seen: "[[Dofus Book 1 - Julith]]"
 summary: "Jahash's sister, a young Huppermage who is Joris's aunt"
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Bakara Jurgen
 
@@ -24,6 +26,8 @@ summary: "Jahash's sister, a young Huppermage who is Joris's aunt"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | Mortal |
 | People or class | [[Huppermages]] |
 | Family | [[Jahash Jurgen]] (brother), Juvence Jurgen (father), [[Joris Jurgen]] (nephew); wiki names [[Khan Karkass]] as husband |
@@ -33,6 +37,14 @@ summary: "Jahash's sister, a young Huppermage who is Joris's aunt"
 | Died | Unknown |
 | Powers | Unknown |
 | Appears in | [[Dofus Book 1 - Julith]], [[Julith & Jahash]] (as a child), [[Welsh & Shedar\|Welsh and Shedar]] |
+
+## In the games
+
+| The model in Waven | The portrait |
+|---|---|
+| ![Bakara Jurgen in Waven](<Bakara Jurgen - Waven model.webp>) | ![Bakara Jurgen's portrait in Waven](<Bakara Jurgen - Waven dialogue.webp>) |
+
+*Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files. In Waven, the hero of the player can summon this character in a fight, as a companion. You do not play as them.*
 
 ## Story
 

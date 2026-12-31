@@ -37,7 +37,15 @@ A farmer's book says: a sigh before rain, a screech before a storm, and it reach
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Sighs before rain, screeches before storms, sounds to the gods before floods | The Ogre (not named further) | Warns of the Chaos | Unknown | official | WAKFU 1.63 game text, key content.67.82 |
+| 1 | Sighs before rain, screeches before storms, sounds to the gods before floods | The Ogre (not named further) | Warns of the Chaos | Unknown | official | WAKFU 1.63 game text, document “The Ograrina” |
+
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[Stones, Graves and Offerings]] | What is written on the graves, statues and temples of the World | No |
 
 ## Names and translations
 
@@ -61,5 +69,5 @@ None found.
 
 ## Sources
 
-- WAKFU 1.63 game text, key content.67.82
+- WAKFU 1.63 game text, document “The Ograrina”
 - Background on the Chaos (does not mention the flute): [Krosmoz wiki FR: Chaos d'Ogrest](https://krosmoz.fandom.com/fr/wiki/Chaos_d%27Ogrest)

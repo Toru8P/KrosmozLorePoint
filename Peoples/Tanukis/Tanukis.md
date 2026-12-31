@@ -33,6 +33,19 @@ summary: "Former Yokai; one of them invented calligraphy"
 
 See the facts below.
 
+## In the games
+
+| Tanuki-Chan | Tanukouï San |
+|---|---|
+| ![Tanuki-Chan in WAKFU](<Tanuki-Chan - WAKFU model.webp>) | ![Tanukouï San in WAKFU](<Tanukouï San - WAKFU model.webp>) |
+
+*Pictures: WAKFU 1.80, © Ankama. Not under the vault's license. Put together from the game's files.*
+
+| Monster | Name of the map (WAKFU 1.80) |
+|---|---|
+| Tanuki-Chan | Unknown |
+| Tanukouï San | Unknown |
+
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |

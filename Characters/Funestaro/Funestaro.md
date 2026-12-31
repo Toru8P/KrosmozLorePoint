@@ -15,6 +15,8 @@ first_seen: "[[DOFUS (MMORPG)]]"
 kind: other
 status: undead
 summary: "Vampire who refused to die eight hundred years ago"
+in_wakfu: not named
+in_dofus: named
 ---
 # Funestaro
 
@@ -24,6 +26,8 @@ summary: "Vampire who refused to die eight hundred years ago"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Named in quests or books. Nobody has checked if you can meet them |
 | Kind | Other |
 | People or class | Unknown |
 | Family | Unknown |

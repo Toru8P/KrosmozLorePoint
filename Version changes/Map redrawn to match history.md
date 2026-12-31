@@ -11,6 +11,7 @@ about: ["[[World of Twelve]]"]
 status: reported
 source: "[wiki.gg: Update 1.26](https://wakfu.wiki.gg/wiki/Update_1.26)"
 summary: "World map overhaul"
+big: true
 ---
 # Map redrawn to match history
 

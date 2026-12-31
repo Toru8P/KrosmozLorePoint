@@ -15,6 +15,8 @@ first_seen: "[[DOFUS (MMORPG)]]"
 kind: immortal
 status: unknown
 summary: "Kozaru grandmaster who stole immortality and was locked away"
+in_wakfu: not named
+in_dofus: named
 ---
 # Shun Gokong
 
@@ -24,6 +26,8 @@ summary: "Kozaru grandmaster who stole immortality and was locked away"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Named in quests or books. Nobody has checked if you can meet them |
 | Kind | Immortal |
 | People or class | [[Kozaru]] |
 | Family | Unknown |

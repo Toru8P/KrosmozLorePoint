@@ -14,7 +14,7 @@ in_world_from:
 in_world_to: 
 in_world: "Unknown"
 makers: "[[Ankama]]"
-languages: ["fr"]
+languages: ["fr", "en", "es", "pt", "ru"]
 official_url: "http://www.krosmaga.com"
 status: reported
 summary: "Tower-defence card game in which the player is a god and fights with creatures."
@@ -32,7 +32,7 @@ summary: "Tower-defence card game in which the player is a god and fights with c
 | Released | 2017-02-22 |
 | Parts (seasons, volumes, episodes) | One game, little updated after 2019 |
 | Set in | Unknown |
-| Languages | fr (only those seen in the sources) |
+| Languages | French, English, Spanish, Portuguese and Russian in the files of the game |
 | Why this canon level | A competitive game with no stated place in the history. |
 
 ## Story in short
@@ -41,7 +41,18 @@ The player takes the role of a [[Gods|god]], not a follower, and sends summons a
 
 ## What it adds to the lore
 
-Unknown in story terms. In October 2019 [[Tot]] said it was not profitable enough; a last card update was planned.
+The game is mostly a mix of people and monsters from the other works. Its cards have a name, a rule and a picture, and no story. These parts are its own:
+
+- [[KROSMAGA - Ecaflip invents a game for the gods]]: why the gods play a game instead of fighting each other.
+- [[Lines of the Gods and Rushu in KROSMAGA]]: how they tease each other.
+- [[Cancane]], a Gobgob, and the [[Silos|Silo]] among the cards of the [[Brotherhood of the Forgotten]].
+
+In October 2019 [[Tot]] said it was not profitable enough; a last card update was planned.
+
+## Not known
+
+- If its story belongs to the history of the world. No text gives a year.
+- Where the profile of [[Katar]] stands that the Krosmoz wiki cites. It is not in the files of the game.
 
 ## Parts
 
@@ -65,3 +76,4 @@ None found.
 
 - [French Wikipedia, Krosmaga](https://fr.wikipedia.org/wiki/Krosmaga)
 - [web page](https://dofus.jeuxonline.info/actualite/56937/projets-ankama-anthony-roux-prend-parole)
+- KROSMAGA, the texts and pictures in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

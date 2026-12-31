@@ -15,6 +15,8 @@ status: "alive"
 era: "Era of Wakfu"
 first_seen: "[[Wakfu The Quest for the Six Eliatrope Dofus]]"
 summary: "Daughter of Percedal and Evangelyne, a demigod Iop"
+in_wakfu: only named
+in_dofus: not checked
 ---
 # Elely
 
@@ -24,15 +26,25 @@ summary: "Daughter of Percedal and Evangelyne, a demigod Iop"
 
 | | |
 |---|---|
+| In WAKFU | Named in texts. We found no place where you meet them |
+| In DOFUS | Not checked |
 | Kind | [[Demigods\|Demigod]] |
 | People or class | [[Iops]] |
 | Family | [[Percedal]], [[Evangelyne]], [[Flopin]], [[Pin]] |
 | Groups | [[Brotherhood of the Tofu]] |
 | Home | Unknown |
-| Born | 984 by the wiki, see [[Birth year of the Percedal twins]] |
+| Born | 984 by the wiki, see [[Birth year of the Percedal twins]]; birthday 30 August |
 | Died | Unknown |
 | Powers | Golden aura of the [[Iop (god)\|Iop god]], great strength |
 | Appears in | [[Wakfu The Quest for the Six Eliatrope Dofus]], [[Wakfu (TV series)]], [[Wakfu (manga)]] |
+
+## In the games
+
+| The model in Waven | The portrait |
+|---|---|
+| ![Elely in Waven](<Elely - Waven model.webp>) | ![Elely's portrait in Waven](<Elely - Waven dialogue.webp>) |
+
+*Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files. In Waven, the hero of the player can summon this character in a fight, as a companion. You do not play as them.*
 
 ## Story
 
@@ -48,6 +60,7 @@ She is born at the end of the [[Wakfu (manga)]]. In [[Wakfu The Quest for the Si
 | 4 | Glows with god power like her father during the specials | [[Elely]] | She has divine blood | 988 | reported | [Krosmoz wiki (FR): Elely de Percedal](https://krosmoz.fandom.com/fr/wiki/Elely_de_Percedal) |
 | 5 | Beats the demigod [[Poo]] who had come to take her | [[Elely]], [[Poo]] | The Brotherhood wanted her | 990 | reported | [Krosmoz wiki (FR): Wakfu Saison 3](https://krosmoz.fandom.com/fr/wiki/Wakfu_Saison_3); [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) |
 | 6 | The Brotherhood wants her as the next Iop goddess | [[Oropo]] | He sensed she could be the Iop goddess | 990 | reported | [Krosmoz wiki (FR): Oropo](https://krosmoz.fandom.com/fr/wiki/Oropo); [Krosmoz wiki (FR): Elely de Percedal](https://krosmoz.fandom.com/fr/wiki/Elely_de_Percedal) |
+| 7 | Has a birthday on 30 August. The page names no source, see [[Birthdays]] | [[Elely]] | Unknown | Every year | reported | [WAKFU wiki (wiki.gg): Elely](https://wakfu.wiki.gg/wiki/Elely) |
 
 ## Names and translations
 
@@ -59,7 +72,7 @@ None found.
 
 ## Canon conflicts
 
-[[Birth year of the Percedal twins]], [[Ages in seasons 3 and 4]]
+[[Birth year of the Percedal twins]], [[Ages in seasons 3 and 4]], [[Birthdays on two fan pages]]
 
 ## Community
 
@@ -76,3 +89,4 @@ None found.
 - [Krosmoz wiki (FR): Wakfu Saison 3](https://krosmoz.fandom.com/fr/wiki/Wakfu_Saison_3): used for the facts above
 - [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes): used for the facts above
 - [Krosmoz wiki (FR): Oropo](https://krosmoz.fandom.com/fr/wiki/Oropo): used for the facts above
+- [WAKFU wiki (wiki.gg): Elely](https://wakfu.wiki.gg/wiki/Elely)

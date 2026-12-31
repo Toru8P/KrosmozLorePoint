@@ -15,6 +15,8 @@ status: "unknown"
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Steward of Bonta who signed the Edict of Velik"
+in_wakfu: not named
+in_dofus: met
 ---
 # Danathor
 
@@ -24,6 +26,8 @@ summary: "Steward of Bonta who signed the Edict of Velik"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | You meet them |
 | Kind | mortal |
 | People or class | Unknown |
 | Family | Unknown |
@@ -33,6 +37,12 @@ summary: "Steward of Bonta who signed the Edict of Velik"
 | Died | Unknown |
 | Powers | Unknown |
 | Appears in | [[DOFUS (MMORPG)]], Zabelle tale |
+
+## In the games
+
+| Game and version | Name in the game | Where |
+|---|---|---|
+| DOFUS 1.24 | Danathor | [[Bonta]] |
 
 ## Story
 
@@ -50,6 +60,10 @@ He appears as a quest giver with doubtful offers, and in 643 he signed the [[Edi
 | 6 | Danathor covers up the hero's theft from the Bonta Tower of Orders, saying culprits will be arrested and suffer a fatal accident | [[Danathor]], [[Amayiro]] | To close the investigation | Unknown | reported | [DOFUS quest dialogue: Time Theft](https://dofuswiki.fandom.com/wiki/Time_Theft_%28Quest%29) (game text copied on the Dofus Wiki) |
 | 7 | Danathor secretly made a non-aggression pact between Bonta's soldiers and the city's rats, led by the White Rat | [[Danathor]] | An all-out war would help nobody | Unknown | reported | [DOFUS quest dialogue: The Pact of the Depths](https://dofuswiki.fandom.com/wiki/The_Pact_of_the_Depths) (game text copied on the Dofus Wiki) |
 | 8 | Danathor has the adventurer take the White Rat a crate of weapons as a gift, with more promised; Captain Swindels then says he was paid to see that the adventurer does not leave the sewers alive | [[Danathor]] | To settle the incident; who paid the killer is not said | Unknown | reported | [DOFUS quest dialogue: The Pact of the Depths](https://dofuswiki.fandom.com/wiki/The_Pact_of_the_Depths) (game text copied on the Dofus Wiki) |
+| 9 | A fortune teller foresees that [[Danathor]] will stay steward of [[Bonta]] although a rival, Tédeor (French), is winning over Bontarians | [[Danathor]], Tédeor | An election is coming | MMO present | official | DOFUS 1.24 (July 2008) game text, a fortune told about the steward’s election, speaker without a name ([DOFUS](https://www.dofus.com/)) |
+| 10 | Danathor, steward of Bonta, offers 10,000 kamas to have the militiaman Rimaraf killed with a poisoned Rasputin Cake | [[Danathor]], Rimaraf | Rimaraf had been overshadowing him more and more | Unknown | reported | [DOFUS quest dialogue: At Danathor's Service](https://dofuswiki.fandom.com/wiki/At_Danathor%27s_Service) (game text copied on the Dofus Wiki) |
+| 11 | Danathor says he did not want to sign the Treaty of Six, which may endanger Bonta's influence, but Amayiro insisted | [[Danathor]], [[Amayiro]] | Amayiro insisted | Unknown | reported | [DOFUS quest dialogue: At Danathor's Service](https://dofuswiki.fandom.com/wiki/At_Danathor%27s_Service) (game text copied on the Dofus Wiki) |
+| 12 | Larry Poller says Steward Danathor has passed a law by which anyone caught talking about black magic, dark rites or other sorcery linked to demons can be jailed | [[Danathor]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Ambiguous Ambition](https://dofuswiki.fandom.com/wiki/Ambiguous_Ambition) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -73,9 +87,12 @@ None found.
 
 ## Sources
 
+- DOFUS 1.24 (July 2008), the list of the people and monsters of the game ([DOFUS](https://www.dofus.com/))
 - [Edict of Velik](https://api.dofusdb.fr/documents/364): facts above
 - [DOFUS quest step 508](https://api.dofusdb.fr/quest-steps/508): facts above
 - [DOFUS quest step 563](https://api.dofusdb.fr/quest-steps/563): facts above
 - [Zabelle's Tale – Chapter 4](https://api.dofusdb.fr/documents/777): facts above
 - [DOFUS quest dialogue: Time Theft](https://dofuswiki.fandom.com/wiki/Time_Theft_%28Quest%29) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: The Pact of the Depths](https://dofuswiki.fandom.com/wiki/The_Pact_of_the_Depths) (game text copied on the Dofus Wiki)
+- [DOFUS quest dialogue: At Danathor's Service](https://dofuswiki.fandom.com/wiki/At_Danathor%27s_Service) (game text copied on the Dofus Wiki)
+- [DOFUS quest dialogue: Ambiguous Ambition](https://dofuswiki.fandom.com/wiki/Ambiguous_Ambition) (game text copied on the Dofus Wiki)

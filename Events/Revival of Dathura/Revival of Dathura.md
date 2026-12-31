@@ -18,7 +18,7 @@ who:
 where: "[[Otomai Island]]"
 why: "Love"
 status: official
-source: "WAKFU 1.63 game text, key fresco.description.0.4"
+source: "WAKFU 1.63 game text, text of a mural"
 summary: "Ogrest revives Dathura with his tears"
 ---
 # Revival of Dathura
@@ -45,7 +45,7 @@ The Krosmoz wiki gives 634; it cannot fit a creation in 635, so it sits just aft
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Ogrest brought her back to life and she loved him | [[Ogrest]], [[Dathura]] | Unknown | Before the great flood | official | WAKFU 1.63 game text, key fresco.description.0.4 |
+| 1 | Ogrest brought her back to life and she loved him | [[Ogrest]], [[Dathura]] | Unknown | Before the great flood | official | WAKFU 1.63 game text, text of a mural |
 | 2 | Her broken heart was healed by his tears | [[Ogrest]] | His tears have magic | 634 | reported | [Krosmoz wiki FR: Dathura](https://krosmoz.fandom.com/fr/wiki/Dathura) |
 | 3 | Ogrest revives her and promises her the six Dofus | [[Ogrest]], [[Dathura]] | To make her human | Year unknown | reported | [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline), no source given |
 

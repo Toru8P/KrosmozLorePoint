@@ -15,6 +15,9 @@ status: unknown
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Ruler of the Jellies"
+in_wakfu: only named
+in_dofus: not checked
+monster: true
 ---
 # King Jellix
 
@@ -24,6 +27,8 @@ summary: "Ruler of the Jellies"
 
 | | |
 |---|---|
+| In WAKFU | Named in texts. We found no place where you meet them |
+| In DOFUS | Not checked |
 | Kind | Unknown |
 | People or class | [[Jellies]] |
 | Family | Unknown |
@@ -42,10 +47,19 @@ Books name him beside human kings. In [[Dofus (manga)|the manga]] he is a sensua
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Royal Jelly is a secretion of his glands | [[King Jellix]] | Unknown | Unknown | official | WAKFU 1.63 game text, key content.16.9722 |
+| 1 | Royal Jelly is a secretion of his glands | [[King Jellix]] | Unknown | Unknown | official | WAKFU 1.63 game text, description of the item “Royal Jelly” |
 | 2 | A legend of year 642 pictures a meeting with him | [[King Jellix]] | Unknown | 642 | official | [DOFUS book: The Legend of Jeff Stobbs](https://api.dofusdb.fr/documents/307) (DOFUS book, via DofusDB) |
 | 3 | [[Sebklav]], Meridia of Majesty, names him among the kings whose subjects they count on for loyalty | [[Sebklav]], [[King Jellix]] | Unknown | Unknown | official | [DOFUS book: Big days for little gods](https://api.dofusdb.fr/documents/674) (DOFUS book, via DofusDB) |
 | 4 | The French summary of the manga says some experts call him the first of his race | [[King Jellix]] | Unknown | Unknown | reported | [Wikipédia FR: Dofus (manfra)](https://fr.wikipedia.org/wiki/Dofus_(manfra)) |
+| 5 | People say [[King Jellix]] is more or less the father of all the Jellies of the [[Amakna]] region | [[King Jellix]] | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, description of the item “King Jellix's Crown” ([DOFUS](https://www.dofus.com/)) |
+
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[Almanax - Every Day of the Year\|Almanax, 5 Jullier]] | [[King Jellix]] is said to be the father of almost every jelly in [[Amakna]] | No |
 
 ## Names and translations
 
@@ -69,7 +83,7 @@ None found.
 
 ## Sources
 
-- WAKFU 1.63 game text, key content.16.9722
+- WAKFU 1.63 game text, description of the item “Royal Jelly”
 - [DOFUS book: The Legend of Jeff Stobbs](https://api.dofusdb.fr/documents/307) (DOFUS book, via DofusDB)
 - [DOFUS book: Big days for little gods](https://api.dofusdb.fr/documents/674) (DOFUS book, via DofusDB)
 - [Wikipédia FR: Dofus (manfra)](https://fr.wikipedia.org/wiki/Dofus_(manfra))

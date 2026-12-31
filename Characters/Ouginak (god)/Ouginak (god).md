@@ -15,6 +15,8 @@ status: "alive"
 era: "Creation"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Violent hunting god whom some call a face of Ecaflip"
+in_wakfu: only named
+in_dofus: not checked
 ---
 
 # Ouginak (god)
@@ -25,6 +27,8 @@ summary: "Violent hunting god whom some call a face of Ecaflip"
 
 | | |
 |---|---|
+| In WAKFU | Named in texts. We found no place where you meet them |
+| In DOFUS | Not checked |
 | Kind | God |
 | People or class | [[Gods]]; patron of [[Ouginaks]] |
 | Family | Demigoddess daughter [[Imaguni]] (wiki) |
@@ -47,7 +51,7 @@ Unlike the Ten, he is not among the gods who founded the World of Ten. His follo
 | 2 | A DOFUS book says everything suggests he and Ecaflip are two sides of one coin | [[Ouginak (god)]], [[Ecaflip (god)\|Ecaflip]] | A paradox that troubles Ingloriom | Unknown | official | [Ouginak class book](https://api.dofusdb.fr/documents/483) (DOFUS book, via DofusDB) |
 | 3 | His temple on [[Ohwymi\|Ohwymi Island]] holds the dead god's bone, whose marrow is said to show the future | [[Ouginaks]] | Unknown | Unknown | official | [Ouginak class book](https://api.dofusdb.fr/documents/483) (DOFUS book, via DofusDB) |
 | 4 | A statue text calls Ecaflip a ridiculous ploy that hides Ouginak | [[Ouginak (god)]] | Unknown | Unknown | official | [God Ouginak](https://api.dofusdb.fr/documents/485) (DOFUS book, via DofusDB) |
-| 5 | WAKFU game text gives the Marrow Bone as his symbol | [[Ouginaks]] | A reward for bravery | Unknown | official | WAKFU 1.63 game text, key content.75.4085 |
+| 5 | WAKFU game text gives the Marrow Bone as his symbol | [[Ouginaks]] | A reward for bravery | Unknown | official | WAKFU 1.63 game text, a talk about Ouginak |
 
 ## Names and translations
 

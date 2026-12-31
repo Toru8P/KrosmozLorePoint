@@ -39,8 +39,16 @@ Discreet radicals who raid rival temples and stores.
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Believe Dathura fell, wanders the abyss and will return | [[Sisters of Dathura]] | Power grown in exile | Era of Wakfu | official | WAKFU 1.63 game text, key content.67.90 |
-| 2 | Attack temples to convert recruits and steal supplies | [[Sisters of Dathura]] | Terrorism for their mistress | Era of Wakfu | official | WAKFU 1.63 game text, key content.67.91 |
+| 1 | Believe Dathura fell, wanders the abyss and will return | [[Sisters of Dathura]] | Power grown in exile | Era of Wakfu | official | WAKFU 1.63 game text, document “The Sisters of Dathura” |
+| 2 | Attack temples to convert recruits and steal supplies | [[Sisters of Dathura]] | Terrorism for their mistress | Era of Wakfu | official | WAKFU 1.63 game text, document “The Sisters of Dathura” |
+
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[Leaflets of the Factions after the Chaos]] | Five groups that explain Ogrest's Chaos in five ways | No |
 
 ## Names and translations
 

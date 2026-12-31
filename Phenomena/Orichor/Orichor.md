@@ -38,6 +38,8 @@ Unknown people carried it through a portal, and a collector asks for its concent
 |---|---|---|---|---|---|---|
 | 1 | Agent Bloude saw Orichor Conveyors travelling to [[Enurado]] by portal, not of Bloude's order | Agent Bloude | Unknown | Unknown | official | [DOFUS book: Agent Bloude's Journal](https://api.dofusdb.fr/documents/406) (DOFUS book, via DofusDB) |
 | 2 | [[Megistus]] asks the hero to measure its concentration at places in [[Enurado]] | [[Megistus]] | Unknown | Unknown | official | [DOFUS quest: Orichomania](https://api.dofusdb.fr/quest-steps/2106) (via DofusDB) |
+| 3 | A speaker says most Orichor the Voyagers collect is secretly rerouted to Enurado, and that huge amounts of raw Orichor make only a tiny amount of refined Orichor | [[Dimensional Travellers]] | Unknown | MMO present | reported | [DOFUS quest dialogue: Production Secret](https://dofuswiki.fandom.com/wiki/Production_Secret) (game text copied on the Dofus Wiki) |
+| 4 | A collector says nobody knows where Orichor comes from, that it is found only in the Divine Dimensions and that it powers the Voyagers' portal generators | [[Orichor]], [[Dimensional Travellers]] | Unknown | MMO present | reported | [DOFUS quest dialogue: Enjoy Your Trip](https://dofuswiki.fandom.com/wiki/Enjoy_Your_Trip) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -63,3 +65,5 @@ None found.
 
 - [DOFUS book: Agent Bloude's Journal](https://api.dofusdb.fr/documents/406) (DOFUS book, via DofusDB)
 - [DOFUS quest: Orichomania](https://api.dofusdb.fr/quest-steps/2106) (via DofusDB)
+- [DOFUS quest dialogue: Production Secret](https://dofuswiki.fandom.com/wiki/Production_Secret) (game text copied on the Dofus Wiki)
+- [DOFUS quest dialogue: Enjoy Your Trip](https://dofuswiki.fandom.com/wiki/Enjoy_Your_Trip) (game text copied on the Dofus Wiki)

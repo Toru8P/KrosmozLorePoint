@@ -15,6 +15,8 @@ status: "alive"
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Bwork bandit who could be put back together after quartering"
+in_wakfu: not named
+in_dofus: met
 ---
 # Qil Bil
 
@@ -24,6 +26,8 @@ summary: "Bwork bandit who could be put back together after quartering"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | You meet them |
 | Kind | mortal (rebuilt) |
 | People or class | [[Bworks]] |
 | Family | Band of Qal, Qel, Qol and Qul Bul |
@@ -33,6 +37,12 @@ summary: "Bwork bandit who could be put back together after quartering"
 | Died | Quartered, then rebuilt |
 | Powers | Scattered limbs crawl back together |
 | Appears in | [[DOFUS (MMORPG)]] |
+
+## In the games
+
+| Game and version | Name in the game | Where |
+|---|---|---|
+| DOFUS 1.24 | Qil Bil | Seen near the plains of Sidimote, says a quest |
 
 ## Story
 
@@ -68,4 +78,5 @@ None found.
 
 ## Sources
 
+- DOFUS 1.24 (July 2008), the list of the people and monsters of the game ([DOFUS](https://www.dofus.com/))
 - [Wanted: Qil Bil](https://api.dofusdb.fr/documents/67): facts above

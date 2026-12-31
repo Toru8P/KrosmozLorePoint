@@ -34,6 +34,21 @@ summary: "Beings of the lower plane, first born as ten souls, ruled by Rushu"
 
 Ten demons incarnated at [[Incarnam]] with the ten gods, then [[Rushu's fratricide]] left him nearly alone. His newer [[Shushus]] were made from stolen dark souls. Smaller demons live among the [[Demons]] of the Hours who serve [[Xelor (god)|Xelor]].
 
+## In the games
+
+| Bloodcensor | Dismembering Raptor | Condemner |
+|---|---|---|
+| ![Bloodcensor in WAKFU](<Bloodcensor - WAKFU model.webp>) | ![Dismembering Raptor in WAKFU](<Dismembering Raptor - WAKFU model.webp>) | ![Condemner in WAKFU](<Condemner - WAKFU model.webp>) |
+
+*Pictures: WAKFU 1.80, © Ankama. Not under the vault's license. Put together from the game's files.*
+
+| Monster | Name of the map (WAKFU 1.80) |
+|---|---|
+| Bloodcensor | Horridemon Dungeon |
+| Dismembering Raptor | Horridemon Dungeon |
+| Condemner | Horridemon Dungeon |
+| [[Crateros]] | Horridemon Dungeon |
+
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
@@ -43,6 +58,8 @@ Ten demons incarnated at [[Incarnam]] with the ten gods, then [[Rushu's fratrici
 | 3 | Rushu killed his brothers and sisters and ruled alone | [[Rushu]] | Unknown | Unknown | official | [krosmoz.com: Rushu](http://web.archive.org/web/2016/http://www.krosmoz.com/fr/3-primitive/1-genese/9-dieux-demons-dimensions/23-rushu) |
 | 4 | Some Hour demons served Xelor to escape Rushu's tyranny | [[Xelor (god)\|Xelor]] | To escape Rushu | Unknown | reported | [Krosmoz wiki FR: Rushu](https://krosmoz.fandom.com/fr/wiki/Rushu) |
 | 5 | A DOFUS book reports a saying that demons were created by Osamodas | [[Osamodas (god)\|Osamodas]] | Unknown | Unknown | official | [Six Dofus](https://api.dofusdb.fr/documents/113) (DOFUS book, via DofusDB) |
+| 6 | Yew was a bloodthirsty executioner whose vices drew him closer to the demons until he became one | Yew | His vices | Unknown | official | WAKFU 1.80 game text, description of the item “Yew Pendangle” ([WAKFU](https://www.wakfu.com/)) |
+| 7 | An armourer sold his soul to [[Rushu]] to rejoin his beloved, possessed by a demon, and became a possessed Horridemon for ever | An unnamed armourer, [[Rushu]] | Out of love for his betrothed, who came back from an expedition possessed | Unknown | official | WAKFU 1.80 game text, description of the item “Forl’Ornate Epaulettes” ([WAKFU](https://www.wakfu.com/)) |
 
 ## Names and translations
 

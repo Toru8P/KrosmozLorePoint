@@ -20,7 +20,7 @@ who:
 where: "[[Mount Zinit]]"
 why: "To calm the Chaos"
 status: official
-source: "WAKFU 1.63 game text, key content.63.2675, quest.zinit.ch4.cine.otomai.ogrest.end.06"
+source: "WAKFU 1.63 game text, quest “Nations - Chapter 1 - The Call of Ullu” and scene on Mount Zinit"
 summary: "Adventurers climb Zinit to calm Ogrest"
 ---
 # Ascent of Mount Zinit
@@ -47,10 +47,10 @@ It happens in the MMO's present (from about 969 to 970 on the wiki timeline and 
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Otomai warns and then helps the climber | [[Otomai]] | Going to the summit risks one's life | MMO present | official | WAKFU 1.63 game text, key quest.zinit.ch1.cine.rencontre.otomai.07 |
-| 2 | Silos, small zaaps, help the climb | [[Otomai]] | Unknown | MMO present | official | WAKFU 1.63 game text, keys quest.zinit.ch1.cine.rencontre.otomai.16 and .17 |
-| 3 | Ullu's prophecy turns out to be false | [[Ullu]] | To be rescued | MMO present | official | WAKFU 1.63 game text, key quest.zinit.ch2.cine.ullu.rencontre.09 |
-| 4 | Ogrest is calmed for now | Adventurers | Unknown | MMO present | official | WAKFU 1.63 game text, key quest.zinit.ch4.cine.otomai.ogrest.end.06 |
+| 1 | Otomai warns and then helps the climber | [[Otomai]] | Going to the summit risks one's life | MMO present | official | WAKFU 1.63 game text, scene on Mount Zinit |
+| 2 | Silos, small zaaps, help the climb | [[Otomai]] | Unknown | MMO present | official | WAKFU 1.63 game text, scene on Mount Zinit |
+| 3 | Ullu's prophecy turns out to be false | [[Ullu]] | To be rescued | MMO present | official | WAKFU 1.63 game text, scene on Mount Zinit |
+| 4 | Ogrest is calmed for now | Adventurers | Unknown | MMO present | official | WAKFU 1.63 game text, scene on Mount Zinit |
 
 ## Names and translations
 

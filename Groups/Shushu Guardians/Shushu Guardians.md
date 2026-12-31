@@ -43,6 +43,14 @@ summary: "Order of knights who guard demons locked in objects"
 | 2 | Shushus are demons locked in prison objects | [[Shushus]] | Unknown | Unknown | reported | [Wikipedia FR: Wakfu (série)](https://fr.wikipedia.org/wiki/Wakfu_(s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e_d%27animation)) |
 | 3 | [[Kerubim Crepin]] guards [[Luis]], whose prison is his house | [[Kerubim Crepin]], [[Luis]] | Unknown | Age of the Dofus | reported | [Krosmoz wiki FR: Luis](https://krosmoz.fandom.com/fr/wiki/Luis) |
 
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[Papers of the Justice Knight]] | The hero on his Shushu prisoners, and three villains who plan his end | No |
+
 ## Names and translations
 
 None found.

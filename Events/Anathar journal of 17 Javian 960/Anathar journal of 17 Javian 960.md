@@ -16,7 +16,7 @@ who: "An unnamed guardian, [[Anathar]]"
 where: "Unknown"
 why: "The Shushu is too dangerous to leave free"
 status: official
-source: "WAKFU 1.63 game text, key content.67.129"
+source: "WAKFU 1.63 game text, journal of 17 Javian 960"
 summary: "A guardian writes about locking away the Shushu Anathar"
 ---
 # Anathar journal of 17 Javian 960
@@ -43,9 +43,9 @@ WAKFU game text dates the entry: official.
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | The writer has not fought a major Shushu in a long while | The writer | They are sought by power-hungry people | 960 | official | WAKFU 1.63 game text, key content.67.129 |
-| 2 | [[Anathar]] is very powerful and vicious | [[Anathar]] | Unknown | 960 | official | WAKFU 1.63 game text, key content.67.129 |
-| 3 | Only the writer is strong enough to resist its power | The writer | Unknown | 960 | official | WAKFU 1.63 game text, key content.67.129 |
+| 1 | The writer has not fought a major Shushu in a long while | The writer | They are sought by power-hungry people | 960 | official | WAKFU 1.63 game text, journal of 17 Javian 960 |
+| 2 | [[Anathar]] is very powerful and vicious | [[Anathar]] | Unknown | 960 | official | WAKFU 1.63 game text, journal of 17 Javian 960 |
+| 3 | Only the writer is strong enough to resist its power | The writer | Unknown | 960 | official | WAKFU 1.63 game text, journal of 17 Javian 960 |
 
 ## Names and translations
 
@@ -69,5 +69,5 @@ None found.
 
 ## Sources
 
-- WAKFU 1.63 game text, key content.67.129
+- WAKFU 1.63 game text, journal of 17 Javian 960
 - [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline)

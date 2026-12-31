@@ -27,7 +27,7 @@ summary: "Demigods and dragon children abandoned by their parents who sought to 
 | Founded by | [[Oropo]] |
 | Founded | Unknown, centuries before 990 |
 | Leader | [[Oropo]] in secret, [[Echo]] in public |
-| Members | [[Echo]], [[Sipho]], [[Count Harebourg]], [[Coqueline]], [[Ush Galesh]], [[Poo]], [[Toxine]], [[Black Bump]], [[Kali]], [[Dathura]], [[Arpagone]], [[Adamai]], Dark Vlad ([[Goultard]]) |
+| Members | [[Echo]], [[Sipho]], [[Count Harebourg]], [[Mishell]], [[Ush Galesh]], [[Poo]], [[Toxine]], [[Black Bump]], [[Kali]], [[Dathura]], [[Arpagone]], [[Adamai]], Dark Vlad ([[Goultard]]), and [[Cancane]] in KROSMAGA |
 | Base | [[Zabel's Tower]], [[Frigost Island\|Chillberg Island]], [[Oropo's Tower]] |
 | Fate | Dissolved in 990 |
 
@@ -46,6 +46,18 @@ Members were hunted out as children. They caused disasters so that people would 
 | 5 | Demigod members are recruited by [[Lupa]] | [[Lupa]] | To build the group | 666 | reported | [Krosmoz wiki (FR): Sipho](https://krosmoz.fandom.com/fr/wiki/Sipho) |
 | 6 | Steals the six Eliatrope Dofus | [[Sipho]], [[Echo]], [[Count Harebourg]], [[Ush Galesh]] | So the heroes cannot use them against Ogrest | 988 | reported | [Krosmoz wiki (FR): Echo](https://krosmoz.fandom.com/fr/wiki/Echo); [Krosmoz wiki (FR): Comte Harebourg](https://krosmoz.fandom.com/fr/wiki/Comte_Harebourg); [Krosmoz wiki (FR): Sipho](https://krosmoz.fandom.com/fr/wiki/Sipho) |
 | 7 | Splits when Oropo's deceit is revealed and helps the heroes | [[Echo]] | Oropo lied to them | 990 | reported | [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes); [Krosmoz wiki (FR): Oropo](https://krosmoz.fandom.com/fr/wiki/Oropo) |
+| 8 | KROSMAGA has fourteen cards of the group: [[Oropo]], [[Echo]], [[Sipho]], [[Count Harebourg]], [[Mishell]], [[Ush Galesh\|Ush]], [[Poo]], [[Toxine]], [[Black Bump\|Bump]], [[Dathura]], [[Arpagone]], Dark Vlad, the Gobgob [[Cancane]] and the [[Silos\|Silo]]. [[Kali]] and [[Adamai]] are not among them | [[Brotherhood of the Forgotten]] | Unknown | Unknown | official | KROSMAGA card game, the cards of the group Brotherhood of the Forgotten ([KROSMAGA](https://store.steampowered.com/app/609940/)) |
+| 9 | Mishell calls the Brotherhood a family, not an organisation: forsaken children of immortals who want to break free of their parents and never bend to the gods' commands | [[Mishell]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Magypus Rescue](https://dofuswiki.fandom.com/wiki/Magypus_Rescue) (game text copied on the Dofus Wiki) |
+| 10 | A Paniel says the Brotherhood's tower that appeared in the Magmatic Steps disturbed their dead, and several were turned into Veriun Dead | [[Brotherhood of the Forgotten]], Paniel tribe | Unknown | Unknown | reported | [DOFUS quest dialogue: The Fire of God](https://dofuswiki.fandom.com/wiki/The_Fire_of_God) (game text copied on the Dofus Wiki) |
+
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[Jacquemart's Manuscript]] | Count Harebourg on his false succession, his plan of centuries and the Others | No |
+| [[Lines of the Gods and Rushu in KROSMAGA]] | Short lines of eight members in the card game, mostly jokes | No |
 
 ## Names and translations
 
@@ -78,3 +90,7 @@ None found.
 - [Krosmoz wiki (FR): Comte Harebourg](https://krosmoz.fandom.com/fr/wiki/Comte_Harebourg): used for the facts above
 - [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes): used for the facts above
 - [Krosmoz wiki (FR): Oropo](https://krosmoz.fandom.com/fr/wiki/Oropo): used for the facts above
+- KROSMAGA card game, the cards of the group Brotherhood of the Forgotten ([KROSMAGA](https://store.steampowered.com/app/609940/))
+- KROSMAGA game text in English and French, the lines of the gods and Rushu ([KROSMAGA](https://store.steampowered.com/app/609940/))
+- [DOFUS quest dialogue: Magypus Rescue](https://dofuswiki.fandom.com/wiki/Magypus_Rescue) (game text copied on the Dofus Wiki)
+- [DOFUS quest dialogue: The Fire of God](https://dofuswiki.fandom.com/wiki/The_Fire_of_God) (game text copied on the Dofus Wiki)

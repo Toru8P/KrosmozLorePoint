@@ -39,9 +39,10 @@ Most regions of the nation take their energy from the heat of lava. The workshop
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Its workshops run on wind, not on the heat of lava | [[Gnashville]] | The wind rushes into the high sea cliffs | MMO present | official | WAKFU 1.55 game text, key content.63.2374 |
-| 2 | Wind Turbreezes drive cable cars, conveyor belts and extractors | [[Gnashville]] | The energy is free | MMO present | official | WAKFU 1.55 game text, key content.63.2374 |
-| 3 | A well organised band of Grambos raids it for machine parts | Grambos | Unknown | MMO present | official | WAKFU 1.55 game text, key content.63.2407 |
+| 1 | Its workshops run on wind, not on the heat of lava | [[Gnashville]] | The wind rushes into the high sea cliffs | MMO present | official | WAKFU 1.55 game text, an old quest about Gnashville |
+| 2 | Wind Turbreezes drive cable cars, conveyor belts and extractors | [[Gnashville]] | The energy is free | MMO present | official | WAKFU 1.55 game text, an old quest about Gnashville |
+| 3 | A well organised band of Grambos raids it for machine parts | Grambos | Unknown | MMO present | official | WAKFU 1.55 game text, an old quest about Gnashville |
+| 4 | [[Bellaphones]] came to Macheville, drawn by the tunes of the Musical Blops. Behind their fine voices they drain the Wakfu of the humans they charm | [[Bellaphones]] | Drawn by the music | MMO present | official | WAKFU 1.80 game text, task text in Macheville ([WAKFU](https://www.wakfu.com/)) |
 
 ## Names and translations
 
@@ -65,5 +66,4 @@ None found.
 
 ## Sources
 
-- WAKFU 1.55 game text, key content.63.2374 ([WAKFU](https://www.wakfu.com/))
-- WAKFU 1.55 game text, key content.63.2407 ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.55 game text, an old quest about Gnashville ([WAKFU](https://www.wakfu.com/))

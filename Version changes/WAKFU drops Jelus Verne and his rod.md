@@ -9,8 +9,9 @@ before: "A quest reveals that Jelus Verne is a Foggernaut who wants his Stasis r
 after: "The quest, the rod and the name are gone."
 about: ["[[Foggernauts]]"]
 status: official
-source: "WAKFU beta 2016-10 game text, key content.63.657 ([WAKFU](https://www.wakfu.com/))"
+source: "WAKFU beta 2016-10 game text, an old quest about Foggernauts ([WAKFU](https://www.wakfu.com/))"
 summary: "A Foggernaut quest is removed"
+mark: [removed from game]
 ---
 # WAKFU drops Jelus Verne and his rod
 
@@ -32,4 +33,4 @@ Ankama. Who decided it, why and the exact update are Unknown. The text is in the
 
 ## Sources
 
-- WAKFU beta 2016-10 game text, key content.63.657 ([WAKFU](https://www.wakfu.com/))
+- WAKFU beta 2016-10 game text, an old quest about Foggernauts ([WAKFU](https://www.wakfu.com/))

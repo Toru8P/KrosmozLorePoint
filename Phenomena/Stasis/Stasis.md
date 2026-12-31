@@ -42,11 +42,16 @@ Officially the Stasis of the [[Great Dragon]] completes Wakfu. The book 'On Wakf
 | 3 | It converts Wakfu into more Stasis and expires once the source is removed | Disciples of [[Otomai]] | Experiments | Unknown | official | [On Wakfu](https://api.dofusdb.fr/documents/192) (DOFUS book, via DofusDB) |
 | 4 | It can run machines and cure some illnesses | Unknown | Unknown | Unknown | official | [On Wakfu](https://api.dofusdb.fr/documents/192) (DOFUS book, via DofusDB) |
 | 5 | Nox used it in machines such as his cannons | [[Nox]] | His war on the Sadida kingdom | Era of Wakfu | reported | [Krosmoz wiki FR: Stasis](https://krosmoz.fandom.com/fr/wiki/Stasis) |
-| 6 | WAKFU calls it probably the most unstable substance in existence | Unknown | Unknown | Unknown | official | WAKFU 1.63 game text, key content.16.16956 |
-| 7 | Stasis and [[Wakfu]] are complementary, opposite forms of one energy; Stasis stands for stability, stillness and death | [[Wakfu]] | Imbalance would destroy the [[Krosmoz]] | Unknown | official | WAKFU 1.63 game text, key content.75.3515 |
-| 8 | A dye the game calls ultra-violet gives off strong Stasis energy, and a quest asks for a dark purple dye rich in Stasis | Unknown | Unknown | WAKFU game | official | WAKFU 1.63 game text, key content.16.26342, content.75.4365 |
+| 6 | WAKFU calls it probably the most unstable substance in existence | Unknown | Unknown | Unknown | official | WAKFU 1.63 game text, description of the item “Foggernaut Lamp” |
+| 7 | Stasis and [[Wakfu]] are complementary, opposite forms of one energy; Stasis stands for stability, stillness and death | [[Wakfu]] | Imbalance would destroy the [[Krosmoz]] | Unknown | official | WAKFU 1.63 game text, a talk about Stasis |
+| 8 | A dye the game calls ultra-violet gives off strong Stasis energy, and a quest asks for a dark purple dye rich in Stasis | Unknown | Unknown | WAKFU game | official | WAKFU 1.63 game text, description of the item “Stasified Dark Purple” and a talk about Stasis |
 | 9 | Its colour is violet, where Wakfu is blue | [[Wakfu]] | Unknown | Unknown | reported | [Krosmoz wiki FR: Stasis](https://krosmoz.fandom.com/fr/wiki/Stasis) |
 | 10 | [[Stasis]] is an energy of its own and yet a facet of Wakfu | [[Great Dragon]] | Unknown | Unknown | official | [krosmoz.com: Le Grand Dragon](http://web.archive.org/web/20160813015129/http://www.krosmoz.com/fr/3-primitive/1-genese/8-krosmoz-ou-commence/98-grand-dragon) |
+| 11 | Comes from death and destruction and stands for stillness, as [[Wakfu]] comes from creation and stands for life. It is not evil: without a balance of the two the whole Krosmoz would be destroyed | [[Stasis]], [[Wakfu]] | Unknown | Always | official | WAKFU 1.80 game text, [[Otomai]]'s talk on [[Rii]] ([WAKFU](https://www.wakfu.com/)) |
+| 12 | The Clawbot, a small machine kept as a pet, runs on [[Stasis]] | Clawbots | Unknown | Unknown | official | WAKFU 1.55 game text, description of a pet colouring. 1.80 no longer has this text ([WAKFU](https://www.wakfu.com/)) |
+| 13 | A character creation text calls [[Stasis]] the space-time continuum, ice from the depths of the universe and solidified void, coming out of nowhere | [[Stasis]] | Unknown | Unknown | official | WAKFU beta 0.107 (January 2009) game text, character creation text about the element Stasis ([WAKFU](https://www.wakfu.com/)) |
+| 14 | [[Chibi]] forbade the use of Stasis in the Sanctuary. [[Glip]] calls it the opposite of [[Wakfu]] | [[Chibi]], [[Glip]] | Unknown | Unknown | official | [[Islands of Wakfu]] (2011) game text, talks of Glip |
+| 15 | [[Mina]] lets [[Nora]] and [[Efrim]] use a little Stasis for their powers although it is forbidden | [[Mina]] | They need every help | Time of [[Islands of Wakfu]] | official | [[Islands of Wakfu]] (2011) game text, talks of Mina |
 
 ## Names and translations
 
@@ -73,6 +78,6 @@ None found.
 - [krosmoz.com: Le Krosmoz, là où tout commence](http://web.archive.org/web/2016/http://www.krosmoz.com/fr/3-primitive/1-genese/8-krosmoz-ou-commence)
 - [On Wakfu](https://api.dofusdb.fr/documents/192) (DOFUS book, via DofusDB)
 - [Krosmoz wiki FR: Stasis](https://krosmoz.fandom.com/fr/wiki/Stasis)
-- WAKFU 1.63 game text, key content.75.3515
-- WAKFU 1.63 game text, key content.16.26342, content.75.4365
+- WAKFU 1.63 game text, a talk about Stasis
+- WAKFU 1.63 game text, description of the item “Stasified Dark Purple” and a talk about Stasis
 - [krosmoz.com: Le Grand Dragon](http://web.archive.org/web/20160813015129/http://www.krosmoz.com/fr/3-primitive/1-genese/8-krosmoz-ou-commence/98-grand-dragon): read in the saved copy

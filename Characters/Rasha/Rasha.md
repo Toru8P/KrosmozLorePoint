@@ -15,6 +15,8 @@ status: unknown
 era: "Age of the Wakfu"
 first_seen: "[[Wakfu (TV series)]]"
 summary: "Brother of Rushu who possessed Pin in Ingloriom"
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Rasha
 
@@ -24,6 +26,8 @@ summary: "Brother of Rushu who possessed Pin in Ingloriom"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | [[Shushus\|Demon]] |
 | People or class | Unknown |
 | Family | Brother of [[Rushu]] |

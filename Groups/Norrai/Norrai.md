@@ -45,6 +45,8 @@ See the facts below.
 | 4 | Hyrini, the Merians' shaman, cites a legend that the three sisters choose the threads of fate, place them on a loom and cut them when the pattern is complete | [[Norrai]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Norrdeal](https://dofuswiki.fandom.com/wiki/Norrdeal) (game text copied on the Dofus Wiki) |
 | 5 | The three Norrai are Urdnona the youngest, who decides which threads are used, Decimandi the middle one, who places them on the loom to be woven, and Skuldmort the eldest, who cuts them | Urdnona, Decimandi, Skuldmort | Unknown | Unknown | reported | [DOFUS quest dialogue: Curses!](https://dofuswiki.fandom.com/wiki/Curses%21) (game text copied on the Dofus Wiki) |
 | 6 | Badmorva says the Norrai are said to be older than some gods, almost as old as time | [[Badmorva]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Curses!](https://dofuswiki.fandom.com/wiki/Curses%21) (game text copied on the Dofus Wiki) |
+| 7 | The spirit of Dardondakal says his destiny was written long before the World of Twelve was made, and that only the Norrai can change fate, which they will not do for this | [[Dardondakal]], [[Norrai]] | Unknown | Before the World of Twelve | reported | [DOFUS quest dialogue: Break-In Enurado](https://dofuswiki.fandom.com/wiki/Break-In_Enurado) (game text copied on the Dofus Wiki) |
+| 8 | Doc Ettem Bworn says the Paxtim, tiny arachnees living between the present and the future, are believed to make the threads of destiny used by the three Norrai | [[Norrai]], Paxtim | Unknown | Unknown | reported | [DOFUS quest dialogue: It's Your Destiny](https://dofuswiki.fandom.com/wiki/It%27s_Your_Destiny) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -73,3 +75,5 @@ None found.
 - [DOFUS quest: Armed Against Destiny](https://api.dofusdb.fr/quest-steps/2702) (DOFUS quest, via DofusDB) 
 - [DOFUS quest dialogue: Norrdeal](https://dofuswiki.fandom.com/wiki/Norrdeal) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: Curses!](https://dofuswiki.fandom.com/wiki/Curses%21) (game text copied on the Dofus Wiki)
+- [DOFUS quest dialogue: Break-In Enurado](https://dofuswiki.fandom.com/wiki/Break-In_Enurado) (game text copied on the Dofus Wiki)
+- [DOFUS quest dialogue: It's Your Destiny](https://dofuswiki.fandom.com/wiki/It%27s_Your_Destiny) (game text copied on the Dofus Wiki)

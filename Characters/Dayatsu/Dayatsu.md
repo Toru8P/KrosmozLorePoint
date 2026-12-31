@@ -15,6 +15,8 @@ status: dead
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Pandawa queen killed during the Eliocalypse"
+in_wakfu: only named
+in_dofus: not checked
 ---
 # Dayatsu
 
@@ -24,6 +26,8 @@ summary: "Pandawa queen killed during the Eliocalypse"
 
 | | |
 |---|---|
+| In WAKFU | Named in texts. We found no place where you meet them |
+| In DOFUS | Not checked |
 | Kind | Unknown |
 | People or class | [[Pandawas]] |
 | Family | Unknown |

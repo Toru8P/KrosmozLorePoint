@@ -45,7 +45,7 @@ Placed in the MMO's present only; no source gives an in-world year. The series s
 |---|---|---|---|---|---|---|
 | 1 | Eliotropes released as the sixteenth class | Ankama | New class | Real world 2014-12-09 | reported | [wiki.gg: Update 1.39](https://wakfu.wiki.gg/wiki/Update_1.39) |
 | 2 | Their first spells appear at arrival in Astrub | [[Eliotropes]] | Unknown | MMO present | reported | [wiki.gg: Update 1.39](https://wakfu.wiki.gg/wiki/Update_1.39) |
-| 3 | They use portals to teleport allies and extend range | [[Eliotropes]] | Combat mastery | MMO present | official | WAKFU 1.63 game text, key content.67.788 |
+| 3 | They use portals to teleport allies and extend range | [[Eliotropes]] | Combat mastery | MMO present | official | WAKFU 1.63 game text, document “Eliotrope's Portal” |
 
 ## Names and translations
 

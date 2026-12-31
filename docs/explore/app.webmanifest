@@ -1,0 +1,29 @@
+{
+  "id": "./",
+  "name": "KrosmozLorePoint",
+  "short_name": "Lore Point",
+  "description": "The lore of WAKFU, DOFUS and Waven, with a source for each fact.",
+  "start_url": "./#home",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#edf4f2",
+  "theme_color": "#1f5b54",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-full-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

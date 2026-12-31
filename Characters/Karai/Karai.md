@@ -15,6 +15,8 @@ status: unknown
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Blacksmith who may have been the first Masqueraider"
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Karai
 
@@ -24,6 +26,8 @@ summary: "Blacksmith who may have been the first Masqueraider"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | Unknown |
 | People or class | [[Masqueraiders]] (perhaps) |
 | Family | Unknown |

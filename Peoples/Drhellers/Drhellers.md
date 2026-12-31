@@ -33,14 +33,48 @@ summary: "Mole-like diggers, the main pets of the Enutrofs."
 
 A French wiki classes them as moles. WAKFU warns that Drhellers attracted by Bwork gold tear an island to pieces. [[Ruel Stroud]] had one.
 
+## In the games
+
+| Pet Drheller | Trained Drheller | Young Drheller |
+|---|---|---|
+| ![Pet Drheller in WAKFU](<Pet Drheller - WAKFU model.webp>) | ![Trained Drheller in WAKFU](<Trained Drheller - WAKFU model.webp>) | ![Young Drheller in WAKFU](<Young Drheller - WAKFU model.webp>) |
+
+| Rascal | Gray XIII | Firedrhell the Untimely |
+|---|---|---|
+| ![Rascal in WAKFU](<Rascal - WAKFU model.webp>) | ![Gray XIII in WAKFU](<Gray XIII - WAKFU model.webp>) | ![Firedrhell the Untimely in WAKFU](<Firedrhell the Untimely - WAKFU model.webp>) |
+
+| Immature Drheller | Adult Drheller | Mature Drheller |
+|---|---|---|
+| ![Immature Drheller in WAKFU](<Immature Drheller - WAKFU model.webp>) | ![Adult Drheller in WAKFU](<Adult Drheller - WAKFU model.webp>) | ![Mature Drheller in WAKFU](<Mature Drheller - WAKFU model.webp>) |
+
+| Drheller |
+|---|
+| ![Drheller in WAKFU](<Drheller - WAKFU model.webp>) |
+
+*Pictures: WAKFU 1.80, © Ankama. Not under the vault's license. Put together from the game's files.*
+
+| Monster | Name of the map (WAKFU 1.80) |
+|---|---|
+| Pet Drheller | Dirty Trouffe Estate |
+| Trained Drheller | Dirty Trouffe Estate |
+| Young Drheller | Dirty Trouffe Estate |
+| Rascal | Dirty Trouffe Estate, Lower Slope |
+| Gray XIII | Dirty Trouffe Estate |
+| Firedrhell the Untimely | Dirty Trouffe Estate |
+| Immature Drheller | Unknown |
+| Adult Drheller | Unknown |
+| Mature Drheller | Unknown |
+| Drheller | Unknown |
+
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Drhellers dig for gold and artifacts and wreck an island | [[Drhellers]] | Attracted by old Bwork artifacts and gold | Unknown | official | WAKFU 1.63 game text, key content.24.-866 |
-| 2 | A species of Drheller is almost unknown | [[Drhellers]] | Unknown | Unknown | official | WAKFU 1.63 game text, key content.16.24802 |
+| 1 | Drhellers dig for gold and artifacts and wreck an island | [[Drhellers]] | Attracted by old Bwork artifacts and gold | Unknown | official | WAKFU 1.63 game text, area task about Drhellers |
+| 2 | A species of Drheller is almost unknown | [[Drhellers]] | Unknown | Unknown | official | WAKFU 1.63 game text, description of the item “Black Drheller Hat” |
 | 3 | [[Ruel Stroud]] owned a Drheller called Junior | [[Ruel Stroud]] | Unknown | Unknown | official | WAKFU 1.94 item 21534 |
 | 4 | A wiki classes them as moles and Enutrof companions | [[Enutrofs]] | Unknown | Unknown | reported | [French Krosmoz wiki: Phorrors](https://krosmoz.fandom.com/fr/wiki/Phorreurs) |
+| 5 | Rascal, King of the Drhellers, is a giant who lay under the ground near Zinit for thousands of years, says a bomber who met him with [[Ruel Stroud]] | Rascal, [[Ruel Stroud]] | Unknown | MMO present | reported | WAKFU 1.80 game text, talk about Ruel's Haven Bag on [[Mount Zinit]] ([WAKFU](https://www.wakfu.com/)) |
 
 ## Names and translations
 
@@ -64,7 +98,7 @@ None found.
 
 ## Sources
 
-- WAKFU 1.63 game text, key content.24.-866: used in the facts table
-- WAKFU 1.63 game text, key content.16.24802: used in the facts table
+- WAKFU 1.63 game text, area task about Drhellers: used in the facts table
+- WAKFU 1.63 game text, description of the item “Black Drheller Hat”: used in the facts table
 - WAKFU 1.94 item 21534: used in the facts table
 - [French Krosmoz wiki: Phorrors](https://krosmoz.fandom.com/fr/wiki/Phorreurs): used in the facts table

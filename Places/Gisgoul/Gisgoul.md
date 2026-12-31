@@ -47,6 +47,17 @@ summary: "Devastated village of the Sidimote Moors, childhood home of Goultard"
 | 6 | It broke off from [[Brakmar]] and became an island | [[Gisgoul]] | [[Ogrest's Chaos]] | After [[Ogrest's Chaos]] | official | [WAKFU book 431, journal of the Bworkana clan, page 1245](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]]) |
 | 7 | Two Bwork clans shared it for some decades, then went to war | [[Bworks]] | A lack of beer barrels | Before about 890 | official | [WAKFU book 431, journal of the Bworkana clan, page 1245](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]]) |
 | 8 | Part of its tower collapsed and freed the way to the sealed [[Alraune]] | [[Bworkana]], [[Alraune]] | A duel of two clan chiefs | Between about 890 and 905 | official | [WAKFU book 431, journal of the Bworkana clan, page 1246](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]]) |
+| 9 | Lebbocq says Gisgoul was a territory of the Brakmar region that became an island of its own with Ogrest's Chaos, a bit like Forfut | [[Eminerell Lebbocq]] | Ogrest's Chaos | Since Ogrest's Chaos | official | WAKFU 1.94 game text, talk of Lebbocq ([WAKFU](https://www.wakfu.com/)) |
+| 10 | Lebbocq says Gisgoul was the lair of the Bworker clan in the Dofus era; after Ogrest's Chaos another Brakmar Bwork clan lived there too | [[Eminerell Lebbocq]], [[Bworks]] | Unknown | Dofus era; after Ogrest's Chaos | official | WAKFU 1.94 game text, talk of Lebbocq ([WAKFU](https://www.wakfu.com/)) |
+| 11 | Lebbocq says that, as far as he knows, nobody has gone to Gisgoul for more than a century | [[Eminerell Lebbocq]] | Unknown | More than a century up to MMO present | official | WAKFU 1.94 game text, talk of Lebbocq ([WAKFU](https://www.wakfu.com/)) |
+
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[Almanax - Every Day of the Year\|Almanax, 26 Frauguctor]] | As a child [[Goultard]] saved [[Gisgoul]] from a Taur. The people drove him and his mother out, because they feared revenge | No |
 
 ## Names and translations
 
@@ -76,3 +87,4 @@ None found.
 - [Hyrkul's Demise](https://api.dofusdb.fr/documents/503): facts above
 - [WAKFU book 431, journal of the Bworkana clan, page 1245](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]])
 - [WAKFU book 431, journal of the Bworkana clan, page 1246](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]])
+- WAKFU 1.94 game text: talks, scenes, quests and books of this story, in English and French ([WAKFU](https://www.wakfu.com/))

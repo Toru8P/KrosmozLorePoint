@@ -16,7 +16,7 @@ who: "[[Count Harebourg]]"
 where: "[[Frigost Island|Frigost]]"
 why: "Workers came to build the Water Clock"
 status: official
-source: "WAKFU 1.63 game text, key content.75.2015"
+source: "WAKFU 1.63 game text, talk of Father Deepboar"
 summary: "Workers founding Boundwons help build the Water Clock"
 ---
 # Founding of Boundwons
@@ -43,10 +43,10 @@ Game text of WAKFU states the year 550: official.
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Workers found the village of Boundwons while building the Water Clock | [[Count Harebourg]] | To build his invention | 550 | official | WAKFU 1.63 game text, key content.75.2015 |
-| 2 | The curse of [[Djaul]] then plunges [[Frigost Island\|Frigost]] into endless winter | [[Djaul]] | Unknown | Unknown | official | WAKFU 1.63 game text, key content.75.2015 |
-| 3 | An avalanche covers the town; it becomes the Snowbound Village | Unknown | Accumulated snow | Unknown | official | WAKFU 1.63 game text, key content.75.2015 |
-| 4 | A priest of the Church of the Twelve settled in Boundwons in 551 | Father Deepboar | To spread the word to the workers | 551 | official | WAKFU 1.63 game text, key content.75.2013 |
+| 1 | Workers found the village of Boundwons while building the Water Clock | [[Count Harebourg]] | To build his invention | 550 | official | WAKFU 1.63 game text, talk of Father Deepboar |
+| 2 | The curse of [[Djaul]] then plunges [[Frigost Island\|Frigost]] into endless winter | [[Djaul]] | Unknown | Unknown | official | WAKFU 1.63 game text, talk of Father Deepboar |
+| 3 | An avalanche covers the town; it becomes the Snowbound Village | Unknown | Accumulated snow | Unknown | official | WAKFU 1.63 game text, talk of Father Deepboar |
+| 4 | A priest of the Church of the Twelve settled in Boundwons in 551 | [[Father Deepboar]] | To spread the word to the workers | 551 | official | WAKFU 1.63 game text, talk of Father Deepboar |
 
 ## Names and translations
 
@@ -70,6 +70,5 @@ None found.
 
 ## Sources
 
-- WAKFU 1.63 game text, key content.75.2015
-- WAKFU 1.63 game text, key content.75.2013
+- WAKFU 1.63 game text, talk of Father Deepboar
 - [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline)

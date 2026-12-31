@@ -48,7 +48,7 @@ The French wiki dates their death to 789, the year Ogrest's Chaos starts.
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | The family disappeared during Ogrest's Chaos | [[Nox]] | Unknown | At [[Ogrest's Chaos]] | official | [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, key worldDescription.nox |
+| 1 | The family disappeared during Ogrest's Chaos | [[Nox]] | Unknown | At [[Ogrest's Chaos]] | official | [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, description of Nox |
 | 2 | The family drowns on Mayara | [[Galanthe]] | The flood | 789 | reported | [Krosmoz FR wiki: Galanthe](https://krosmoz.fandom.com/fr/wiki/Galanthe) |
 | 3 | Nox resolves to turn back time | [[Nox]] | Grief | 789 | reported | [Krosmoz FR wiki: Eliacube](https://krosmoz.fandom.com/fr/wiki/Eliacube) |
 | 4 | Noximilien loses his family in [[Ogrest]]'s Chaos | [[Ogrest]] | Unknown | 789 | official | [Ankama timeline board, photo 5](https://wakfu.fandom.com/zh/wiki/Timeline) |
@@ -75,7 +75,7 @@ None found.
 
 ## Sources
 
-- [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, key worldDescription.nox
+- [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, description of Nox
 - [Krosmoz FR wiki: Galanthe](https://krosmoz.fandom.com/fr/wiki/Galanthe)
 - [Wakfu wiki: Timeline](https://wakfu.fandom.com/wiki/Timeline)
 - [[Ankama timeline board]], photo 5: the year

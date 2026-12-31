@@ -15,6 +15,8 @@ status: unknown
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Meridia of team spirit, patron of the Super Gobbowl day"
+in_wakfu: only named
+in_dofus: named
 ---
 # Nell
 
@@ -24,6 +26,8 @@ summary: "Meridia of team spirit, patron of the Super Gobbowl day"
 
 | | |
 |---|---|
+| In WAKFU | Named in texts. We found no place where you meet them |
+| In DOFUS | Named in quests or books. Nobody has checked if you can meet them |
 | Kind | [[Meridia]] |
 | People or class | [[Meridia]] |
 | Family | Unknown |
@@ -45,6 +49,7 @@ summary: "Meridia of team spirit, patron of the Super Gobbowl day"
 | 1 | Is the Meridia of team spirit | [[Nell]] | Unknown | 15 Maysial | official | [Big days for little gods](https://api.dofusdb.fr/documents/676) (DOFUS book, via DofusDB) |
 | 2 | Her day is the Super Gobbowl | [[Nell]] | Team spirit | 15 Maysial | official | [Big days for little gods](https://api.dofusdb.fr/documents/676) (DOFUS book, via DofusDB) |
 | 3 | A DOFUS quest has players make an offering to Nell | [[Nell]] | Day of the Meridia | Unknown | official | [Offering for Nell](https://api.dofusdb.fr/quest-steps/1833) (DOFUS quest, via DofusDB) |
+| 4 | A speaker without a name says the influence of Nell, Meridia of Team Spirit, was very important during Esra'Ruoy'Dnim's invasion | [[Nell]], [[Esra'Ruoy'Dnim]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Offering for Nell](https://dofuswiki.fandom.com/wiki/Offering_for_Nell) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -70,3 +75,4 @@ None found.
 
 - [Big days for little gods](https://api.dofusdb.fr/documents/676) (DOFUS book, via DofusDB)
 - [Offering for Nell](https://api.dofusdb.fr/quest-steps/1833) (DOFUS quest, via DofusDB)
+- [DOFUS quest dialogue: Offering for Nell](https://dofuswiki.fandom.com/wiki/Offering_for_Nell) (game text copied on the Dofus Wiki)

@@ -5,7 +5,7 @@ about: ["[[Dathura]]", "[[Ogrest]]"]
 kind: story
 severity: major
 version_a: "Nobody knows; legend says she fell into the abyss"
-source_a: "WAKFU 1.63 game text, key fresco.description.0.5"
+source_a: "WAKFU 1.63 game text, text of a mural"
 version_b: "Ogrest, enraged, threw her into an abyss because she only wanted the Dofus"
 source_b: "[WAKFU wiki: Dathura (Sadida)](https://wakfu.fandom.com/wiki/Dathura_(Sadida))"
 official_answer: "Game text: she disappeared for reasons unknown; the Sisters' book says she betrayed Ogrest for power"
@@ -22,7 +22,7 @@ What happened to Dathura when the Chaos began.
 
 ## Version A
 
-Official game text: the legends say she fell into the abyss (fresco.description.0.5); worldDescription.dathura: she disappeared for unknown reasons; content.67.90: she betrayed him to satisfy her desire for power.
+Official game text: the legends say she fell into the abyss (text of a mural); the description of Dathura says: she disappeared for unknown reasons; the document “The Sisters of Dathura” says: she betrayed him to satisfy her desire for power.
 
 ## Version B
 

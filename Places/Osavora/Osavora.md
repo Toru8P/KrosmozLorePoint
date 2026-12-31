@@ -49,6 +49,10 @@ Built on the back of the titan Gargandyas, with Rhoarim people, a Voyagers outpo
 | 8 | Munir admits that an undesirable, not one of his subjects, has latched onto the titan Gargandyas and is in the depths of the titan's mind | Munir, Gargandyas | Unknown | Unknown | reported | [DOFUS quest dialogue: Destroyer of Worlds](https://dofuswiki.fandom.com/wiki/Destroyer_of_Worlds) (game text copied on the Dofus Wiki) |
 | 9 | Sekismeth says creatures embodying war, hunger and tyranny long existed without form, and events yet to happen let them take bodies in Osavora now | Sekismeth | Events that have not yet occurred | Unknown | reported | [DOFUS quest dialogue: Three Hearts, One King](https://dofuswiki.fandom.com/wiki/Three_Hearts%2C_One_King) (game text copied on the Dofus Wiki) |
 | 10 | King Lheoden says he is certain Gargandyas is the key to the mystery and that the titan seems haunted by an evil consciousness; the adviser Grimaslan says an inner voice drove him and confirms feeling the sharp cold of the Black Fire | King Lheoden, Grimaslan, Gargandyas | Unknown | Unknown | reported | [DOFUS quest dialogue: Three Hearts, One King](https://dofuswiki.fandom.com/wiki/Three_Hearts%2C_One_King) (game text copied on the Dofus Wiki) |
+| 11 | A wanted notice says Colonel O'Whel sees Boarus, a Boarataur of the Osavannah, as a possible ally against the Rhoarim, if he can be captured and tamed | [[Osavora]], Colonel O'Whel, Boarus | He knows the land and disregards the Rhoarim | Unknown | reported | [DOFUS quest dialogue: Wanted: Boarus](https://dofuswiki.fandom.com/wiki/Wanted%3A_Boarus) (game text copied on the Dofus Wiki) |
+| 12 | Marlyze Pickens says Gargandyas is said to devour entire stars, and judges from the violent quakes that his hunger grows stronger in certain seasons | Gargandyas, Marlyze Pickens | Unknown | Unknown | reported | [DOFUS quest dialogue: Something Itchy](https://dofuswiki.fandom.com/wiki/Something_Itchy) (game text copied on the Dofus Wiki) |
+| 13 | Osamodas says Gargandyas is an immortal devourer of moons and suns that destroyed many worlds, took multiple eternities to tame, and was made to carry a world on its back | [[Osamodas (god)\|Osamodas]], Gargandyas | Osamodas found it amusing, a form of divine justice | Unknown | reported | [DOFUS quest dialogue: Trouble in Paradise](https://dofuswiki.fandom.com/wiki/Trouble_in_Paradise) (game text copied on the Dofus Wiki) |
+| 14 | A Rhoarim apprentice says Gargandyas is said to be able to eat whole suns | Gargandyas | Unknown | Unknown | reported | [DOFUS quest dialogue: Remarkable Guest](https://dofuswiki.fandom.com/wiki/Remarkable_Guest) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -77,3 +81,7 @@ None found.
 - [DOFUS quest: To Follow One's Instinct](https://api.dofusdb.fr/quest-steps/3208) (DOFUS quest, via DofusDB)
 - [DOFUS quest dialogue: Destroyer of Worlds](https://dofuswiki.fandom.com/wiki/Destroyer_of_Worlds) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: Three Hearts, One King](https://dofuswiki.fandom.com/wiki/Three_Hearts%2C_One_King) (game text copied on the Dofus Wiki)
+- [DOFUS quest dialogue: Wanted: Boarus](https://dofuswiki.fandom.com/wiki/Wanted%3A_Boarus) (game text copied on the Dofus Wiki)
+- [DOFUS quest dialogue: Something Itchy](https://dofuswiki.fandom.com/wiki/Something_Itchy) (game text copied on the Dofus Wiki)
+- [DOFUS quest dialogue: Trouble in Paradise](https://dofuswiki.fandom.com/wiki/Trouble_in_Paradise) (game text copied on the Dofus Wiki)
+- [DOFUS quest dialogue: Remarkable Guest](https://dofuswiki.fandom.com/wiki/Remarkable_Guest) (game text copied on the Dofus Wiki)

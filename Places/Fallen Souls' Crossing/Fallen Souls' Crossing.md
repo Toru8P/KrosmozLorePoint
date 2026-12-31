@@ -39,9 +39,9 @@ From here portals lead to five forgotten islands: the [[Kingdom of Despair]], th
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Was shaped by Sthulhu and lies far from the eyes of Rushu | [[Sthulhu]] | To hide it | MMO present | official | WAKFU 1.80 game text, key content.75.5253 |
-| 2 | Its portals lead to five families of demons | [[Sthulhu]] | To let mortals gather the key | MMO present | official | WAKFU 1.80 game text, key shukrute.hub.dialog.04, shukrute.hub.dialog.05, content.75.5257 |
-| 3 | A statue there takes the holder of the five fragments to the palace of Rushu | [[Rushu]] | Unknown | MMO present | official | WAKFU 1.80 game text, key content.75.5521 |
+| 1 | Was shaped by Sthulhu and lies far from the eyes of Rushu | [[Sthulhu]] | To hide it | MMO present | official | WAKFU 1.80 game text, a talk about Sthulhu |
+| 2 | Its portals lead to five families of demons | [[Sthulhu]] | To let mortals gather the key | MMO present | official | WAKFU 1.80 game text, talk in the Shustuft Crust and a talk about Sthulhu |
+| 3 | A statue there takes the holder of the five fragments to the palace of Rushu | [[Rushu]] | Unknown | MMO present | official | WAKFU 1.80 game text, a talk about Fallen Souls' Crossing |
 
 ## Names and translations
 
@@ -65,6 +65,6 @@ None found.
 
 ## Sources
 
-- WAKFU 1.80 game text, key content.75.5253 ([WAKFU](https://www.wakfu.com/))
-- WAKFU 1.80 game text, key shukrute.hub.dialog.04, shukrute.hub.dialog.05, content.75.5257 ([WAKFU](https://www.wakfu.com/))
-- WAKFU 1.80 game text, key content.75.5521 ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, a talk about Sthulhu ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, talk in the Shustuft Crust and a talk about Sthulhu ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, a talk about Fallen Souls' Crossing ([WAKFU](https://www.wakfu.com/))

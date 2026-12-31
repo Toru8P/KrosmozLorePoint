@@ -18,7 +18,7 @@ who:
 where: "[[Sufokia]]"
 why: "Arkaeology and a powerful relic"
 status: official
-source: "WAKFU 1.63 game text, key content.63.2715, content.63.2702"
+source: "WAKFU 1.63 game text, quest “Nations - Chapter 3 - The IUB” and quest “Jenry Hones Jr. - Bontarian Archaosologist”"
 summary: "The nations quest opens the temple of Oktapodas"
 ---
 # Opening of the Sunken Temple
@@ -45,8 +45,8 @@ Placed in the MMO's present; a library book in the same quest chain is dated Ape
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | The hero holds the first three keys to the door of the Sunken Temple of Sufokia | [[Jenry Hones]] | Unknown | MMO present | official | WAKFU 1.63 game text, key content.63.2715 |
-| 2 | A magazine dated Aperirel 972 is among the books searched in a quest | Unknown | Unknown | 972 | official | WAKFU 1.63 game text, key quest.nations.ch03.feedback.bookbad14 |
+| 1 | The hero holds the first three keys to the door of the Sunken Temple of Sufokia | [[Jenry Hones]] | Unknown | MMO present | official | WAKFU 1.63 game text, quest “Nations - Chapter 3 - The IUB” |
+| 2 | A magazine dated Aperirel 972 is among the books searched in a quest | Unknown | Unknown | 972 | official | WAKFU 1.63 game text, scene in the library of Old Bonta |
 | 3 | The chapter went live | Ankama | Update 1.50 | Real world 2016-12-13 | reported | [wiki.gg: Update 1.50](https://wakfu.wiki.gg/wiki/Update_1.50) |
 
 ## Names and translations

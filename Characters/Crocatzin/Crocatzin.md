@@ -15,6 +15,8 @@ status: dead
 era: "Era of Wakfu"
 first_seen: "[[WAKFU (MMORPG)]]"
 summary: "Son of Crocoburio who led the Crocodyls to the Misty Isle and died with a demon sealed in his sword"
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Crocatzin
 
@@ -24,6 +26,8 @@ summary: "Son of Crocoburio who led the Crocodyls to the Misty Isle and died wit
 
 | | |
 |---|---|
+| In WAKFU | You meet his ghost in the temple on the [[Misty Isle]] |
+| In DOFUS | Not checked |
 | Kind | Creature |
 | People or class | [[Crocodyls]] |
 | Family | Son of [[Crocoburio]] |
@@ -48,6 +52,14 @@ All of this is told by Crocatzin himself in the last journal he wrote. After his
 | 4 | He let a demon enter his body in a blood ritual | [[Crocatzin]], a demon he does not name | To save his people from the invaders | During the war with the greenskins | official | [WAKFU book 429, journal of Crocatzin, page 1250](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]]) |
 | 5 | The demon killed the last Crocodyls through his body | [[Crocatzin]], [[Crocodyls]] | Unknown | During the war with the greenskins | official | [WAKFU book 429, journal of Crocatzin, page 1240](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]]) |
 | 6 | He stabbed himself with Crocobur and the soul of the demon was locked in the sword | [[Crocatzin]] | To end the bond of his people with the demon | Right after the massacre | official | [WAKFU book 429, journal of Crocatzin, page 1240](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]]) |
+| 7 | Crocatzin failed to prevent the war with the Bworks and turned to his gods, who stayed silent while his people were massacred | [[Crocatzin]], [[Bworks]] | He could not stop the war | During the war | official | WAKFU 1.94 game text, scene with Jenry reading the journal ([WAKFU](https://www.wakfu.com/)) |
+| 8 | Bulak says he only wanted to escape Rushu's torture; the Crocodyls' portal let him out, and, weakened by crossing planes, he took their chief's body | [[Bulak Shub'Tan]], [[Rushu]], [[Crocatzin]] | To escape Rushu's tortures | Unknown | official | WAKFU 1.94 game text, talk of the demon Bulak ([WAKFU](https://www.wakfu.com/)) |
+| 9 | Bulak says that when Crocatzin sealed part of his soul in Crocobur, a fragment escaped into a curious rodent that was watching | [[Bulak Shub'Tan]], [[Crocatzin]] | Unknown | Unknown | official | WAKFU 1.94 game text, talk of the demon Bulak ([WAKFU](https://www.wakfu.com/)) |
+| 10 | Crocatzin's body lies in the Crocodyl temple in the heights, the place that also holds Crocobur and a journal | [[Crocatzin]], [[Crocoburio]] | Unknown | Unknown | official | WAKFU 1.94 game text, scene with Jenry ([WAKFU](https://www.wakfu.com/)) |
+| 11 | Crocatzin's ghost appears, calls himself the last king of the Crocodyls and one of the sons of Crocoburio, and thanks the hero for defeating the demon | [[Crocatzin]], [[Crocoburio]] | Unknown | MMO present | official | WAKFU 1.94 game text, talk of Crocatzin's ghost ([WAKFU](https://www.wakfu.com/)) |
+| 12 | Crocatzin says the Jade Bloodlord's empire was already a legend at his birth, and Ogrest's Chaos ended the people's past glory, leaving them without a livable land | [[Crocatzin]], [[Crocodyls]] | Unknown | Before Crocodyls reached the island | official | WAKFU 1.94 game text, talk of Crocatzin's ghost ([WAKFU](https://www.wakfu.com/)) |
+| 13 | Parts of Crocatzin's mind were absorbed by the Ebony Dofus when he died and when it appeared, so he can shield the hero from its darkness | [[Crocatzin]] | His death and the appearance of the Dofus | MMO present | official | WAKFU 1.94 game text, talk of Crocatzin's spirit ([WAKFU](https://www.wakfu.com/)) |
+| 14 | Crocatzin's ghost asks whether that is their father's voice, says they made him wait long beyond Externam and will soon be reunited, then fades | [[Crocatzin]], [[Crocoburio]] | Unknown | MMO present | official | WAKFU 1.94 game text, talk of Crocatzin's ghost ([WAKFU](https://www.wakfu.com/)) |
 
 ## Names and translations
 
@@ -60,6 +72,7 @@ The text is not in WAKFU 1.63, so it came later; the exact version is Unknown.
 ## Canon conflicts
 
 - [[Who ended the Crocodyls of the Misty Isle]]
+- [[Where the Ebony Dofus of the Misty Isle comes from]]
 
 ## Community
 
@@ -67,7 +80,7 @@ None found.
 
 ## Not known
 
-- Who the demon was: the journal gives no name.
+- How the demon knew the way to him. The journal does not name the demon. WAKFU 1.94 calls him Bulak Shub'Tan.
 - In which year he died.
 
 ## Sources
@@ -77,3 +90,4 @@ None found.
 - [WAKFU book 429, journal of Crocatzin, page 1239](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]])
 - [WAKFU book 429, journal of Crocatzin, page 1250](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]])
 - [WAKFU book 429, journal of Crocatzin, page 1240](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]])
+- WAKFU 1.94 game text: talks, scenes, quests and books of this story, in English and French ([WAKFU](https://www.wakfu.com/))

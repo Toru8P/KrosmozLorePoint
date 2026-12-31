@@ -15,6 +15,8 @@ first_seen: "[[DOFUS (MMORPG)]]"
 kind: god
 status: unknown
 summary: "Meridia of Favours who gave Rushu an army of Dopples"
+in_wakfu: only named
+in_dofus: named
 ---
 # Martero
 
@@ -24,6 +26,8 @@ summary: "Meridia of Favours who gave Rushu an army of Dopples"
 
 | | |
 |---|---|
+| In WAKFU | Named in texts. We found no place where you meet them |
+| In DOFUS | Named in quests or books. Nobody has checked if you can meet them |
 | Kind | God |
 | People or class | Unknown |
 | Family | Unknown |

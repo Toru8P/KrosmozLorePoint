@@ -34,6 +34,8 @@ Two generations, one per game. The WAKFU text mentions older Bellaphones, which 
 
 An in-game WAKFU book adds that many Bellaphones appeared at the end of the Dofus Era to fight [[Ogrest]], failed and lost their powers: [WAKFU book 447, on the Bellaphones, page 1281-1282](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]]). This supports two generations; it does not mention the DOFUS quest either.
 
+Since WAKFU 1.94 two generations also stand side by side in the game: [[Convolvula]] calls herself and the three [[Bellaphone Sisters]] elders, and a Bellaphone hero a new generation (WAKFU 1.94 game text, talk of Convolvula ([WAKFU](https://www.wakfu.com/))). She does not mention the DOFUS quest.
+
 ## What the owner could check
 
-The DOFUS Bellaphone quest line and the in-game Bellaphone book.
+The DOFUS Bellaphone quest line, and the next part of the story on [[Bellaphone Island]].

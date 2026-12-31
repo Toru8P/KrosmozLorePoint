@@ -15,6 +15,8 @@ status: dead
 era: Age of the Dofus
 first_seen: "[[Dofus (manga)]]"
 summary: "Feca master, Arty's grandfather, executed in Brakmar"
+in_wakfu: not named
+in_dofus: named
 ---
 # Crail
 
@@ -24,6 +26,8 @@ summary: "Feca master, Arty's grandfather, executed in Brakmar"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Named in quests, books or items. Nobody has checked if you can meet them |
 | Kind | Mortal |
 | People or class | [[Fecas\|Feca]] |
 | Family | Grandson [[Ignemikhal\|Arty]] |
@@ -48,6 +52,7 @@ Retired until old enemies returned: gobelins attacked the farm and the two were 
 | 4 | Was interrogated by Djaul and Many | [[Crail]], [[Djaul]], [[Many]] | To find the Crimson Dofus | 350 | reported | [Krosmoz FR: Many](https://krosmoz.fandom.com/fr/wiki/Many) |
 | 5 | Was executed in Brakmar | [[Crail]] | By Djaul's side | 350 | reported | [Krosmoz FR: Many](https://krosmoz.fandom.com/fr/wiki/Many) |
 | 6 | Was once the teacher of Vil Smisse | [[Crail]], [[Vil Smisse]] | Unknown | Unknown | reported | [Wikipédia FR: Dofus (manfra)](https://fr.wikipedia.org/wiki/Dofus_(manfra)) |
+| 7 | Wally Elconom reports a rumour that a Dofus guardian whom the young [[Crail]] once fought has made a home in the labyrinth south of [[Amakna]] | [[Crail]], an unnamed Dofus guardian | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, book “How to Travel Without Ever Losing Your Way” by Wally Elconom ([DOFUS](https://www.dofus.com/)) |
 
 ## Names and translations
 

@@ -15,6 +15,8 @@ status: unknown
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Scribe who wrote the Eliocalypse prophecies"
+in_wakfu: not named
+in_dofus: named
 ---
 # Senga Rettun
 
@@ -24,6 +26,8 @@ summary: "Scribe who wrote the Eliocalypse prophecies"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Named in quests or books. Nobody has checked if you can meet them |
 | Kind | Scribe |
 | People or class | Unknown |
 | Family | Unknown |

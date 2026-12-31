@@ -11,6 +11,7 @@ about: ["[[Sadida Kingdom]]", "[[Amalia Sheran Sharm]]", "[[Count Harebourg]]"]
 status: official
 source: "[WAKFU devblog: Sadida Kingdom](https://www.wakfu.com/en/mmorpg/news/devblog/tickets/1065725-devblog-sadida-kingdom)"
 summary: "The Sadida Kingdom now follows the animated series."
+big: true
 ---
 # Sadida Kingdom rebuilt to match the series
 

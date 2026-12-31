@@ -15,6 +15,8 @@ status: "alive"
 era: "Creation"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Goddess who joined the gods through suffering, making the World of Ten the World of Eleven"
+in_wakfu: only named
+in_dofus: named
 ---
 
 # Sacrier (god)
@@ -25,15 +27,25 @@ summary: "Goddess who joined the gods through suffering, making the World of Ten
 
 | | |
 |---|---|
+| In WAKFU | Named in texts. We found no place where you meet them |
+| In DOFUS | Named in quests or books. Nobody has checked if you can meet them |
 | Kind | Goddess |
 | People or class | [[Gods]]; patron of [[Sacriers]] |
-| Family | Daughters [[Lupa]] and [[Kali|Kalinka]] (wiki) |
+| Family | Daughters [[Lupa]] and [[Kali\|Kalinka]] (wiki) |
 | Groups | The Twelve (joined after the first ten [[Gods]]) |
 | Home | [[Ingloriom]] |
 | Born | Unknown (see [[Births of the gods]]) |
 | Died | Unknown |
 | Powers | Strength from wounds |
-| Appears in | Unknown |
+| Appears in | [[Krosmaga]] |
+
+## In the games
+
+| The god in KROSMAGA |
+|---|
+| ![Sacrier in KROSMAGA, after winning a match](<Sacrier (god) - KROSMAGA.webp>) |
+
+*Picture: KROSMAGA, © Ankama. Not under the vault's license.*
 
 ## Story
 
@@ -53,6 +65,18 @@ Sacrier was not one of the first ten [[Gods]]; she was a lesser goddess who ente
 | 8 | She drove demons off Incarnam with rock spikes | [[Sacrier (god)\|Sacrier]] | Young souls cried out | Unknown | official | [Sacrier's Spikes](https://api.dofusdb.fr/documents/286) (DOFUS book, via DofusDB) |
 | 9 | Chaki Triss says Sacrier shed tears on the Clock while passing a test that Rushu imposed for entry to the divine pantheon | [[Sacrier (god)\|Sacrier]], [[Rushu]] | Unknown | Unknown | reported | [DOFUS quest dialogue: The Dawn Shard](https://dofuswiki.fandom.com/wiki/The_Dawn_Shard) (game text copied on the Dofus Wiki) |
 | 10 | One of Sacrier's tears was crushed into rotten ground south-west of Brakmar, where life is said to fight to return | [[Sacrier (god)\|Sacrier]] | Unknown | Unknown | reported | [DOFUS quest dialogue: The Dawn Shard](https://dofuswiki.fandom.com/wiki/The_Dawn_Shard) (game text copied on the Dofus Wiki) |
+| 11 | An old book says that before the long winter the goddess Sacrier lived only on the faith of about a hundred disciples | [[Sacrier (god)]] | Unknown | Before the winter after Solar’s death | official | DOFUS 1.24 (July 2008) game text, book “Fragments Retrouvés, Tome VII: Tears of a Goddess” by Acidrik Fenlapanse ([DOFUS](https://www.dofus.com/)) |
+| 12 | Nothing is known about her state since the disaster | [[Sacrier (god)]] | Unknown | 1010 | official | Waven game text, the text about the goddess Sacrier in the Temple of Scriptures ([Waven](https://www.waven-game.com)) |
+| 13 | A speaker without a name says the goddess Sacrier profited most from the influence of Lorko, Meridia of Willpower, to carve a place among the Twelve | [[Sacrier (god)\|Sacrier]], Lorko | Unknown | Unknown | reported | [DOFUS quest dialogue: Offering for Lorko](https://dofuswiki.fandom.com/wiki/Offering_for_Lorko) (game text copied on the Dofus Wiki) |
+
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[A Disciple against Sacrier]] | A disciple of Sacrier follows her rules only to destroy her with them | No |
+| [[Lines of the Gods and Rushu in KROSMAGA]] | What the gods and [[Rushu]] say to each other during a match, mostly jokes | No |
 
 ## Names and translations
 
@@ -60,7 +84,7 @@ French writes the name Sacrieur; English and the game books write Sacrier, a fem
 
 ## Changes by version
 
-None found.
+- DOFUS: in version 1.24 (2008) the book Tears of a Goddess says that she lived on the faith of about a hundred disciples. The later text says small groups. No text says why it differs.
 
 ## Canon conflicts
 
@@ -85,3 +109,5 @@ None found.
 - [Sacrier's Spikes](https://api.dofusdb.fr/documents/286) (DOFUS book, via DofusDB)
 - [krosmoz.com: L'avènement de deux nouvelles déesses](http://web.archive.org/web/2016/http://www.krosmoz.com/fr/4-dofus/5-monde-dix-monde-douze/21-avenement-deux-nouvelles-deesses)
 - [DOFUS quest dialogue: The Dawn Shard](https://dofuswiki.fandom.com/wiki/The_Dawn_Shard) (game text copied on the Dofus Wiki)
+- KROSMAGA game text in English and French, the lines of the gods and Rushu ([KROSMAGA](https://store.steampowered.com/app/609940/))
+- [DOFUS quest dialogue: Offering for Lorko](https://dofuswiki.fandom.com/wiki/Offering_for_Lorko) (game text copied on the Dofus Wiki)

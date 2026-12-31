@@ -49,6 +49,7 @@ The French wiki gives 553 for the fight. The books tell the hunt without a year.
 | 1 | Ilyzaelle leads the Bontarians and pushes back the Brakmarians of Djaul | [[Ilyzaelle]], [[Djaul]] | War | 553 | reported | [Krosmoz wiki FR: Ilyzaelle](https://krosmoz.fandom.com/fr/wiki/Ilyzaelle) |
 | 2 | She burns the undead of Brakmar cemetery with the light of the Dofus of Kings | [[Ilyzaelle]], [[Erzal]] | Deliverance of cursed souls | Unknown | official | [DOFUS book: The Decline of the Night](https://api.dofusdb.fr/documents/493) (DOFUS book, via DofusDB) |
 | 3 | The hunt ends after battles with vampires in the Desecrated Highlands | [[Ilyzaelle]], [[Erzal]] | To catch him | Unknown | official | [DOFUS book: The Decline of the Night](https://api.dofusdb.fr/documents/493) (DOFUS book, via DofusDB) |
+| 4 | The ghost Karl Groucho says [[Ilyzaelle]]'s mid-sixth century repression burned cemetery ghosts and vampires too, and blames [[Erzal]]: had Erzal not hidden there, the army would have spared them | [[Ilyzaelle]], [[Erzal]] | Karl Groucho says Erzal hid in the cemetery | Mid-sixth century | reported | [DOFUS quest dialogue: More Torched](https://dofuswiki.fandom.com/wiki/More_Torched) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -74,3 +75,4 @@ None found.
 
 - [Krosmoz wiki FR: Ilyzaelle](https://krosmoz.fandom.com/fr/wiki/Ilyzaelle)
 - [DOFUS book: The Decline of the Night](https://api.dofusdb.fr/documents/493) (DOFUS book, via DofusDB)
+- [DOFUS quest dialogue: More Torched](https://dofuswiki.fandom.com/wiki/More_Torched) (game text copied on the Dofus Wiki)

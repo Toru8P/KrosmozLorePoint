@@ -15,6 +15,8 @@ status: alive
 era: "Era of Wakfu"
 first_seen: "[[Wakfu (TV series)]]"
 summary: "Minor Shushu locked in a map that the group uses to find Oma."
+in_wakfu: only named
+in_dofus: not checked
 ---
 # Grufon
 
@@ -24,6 +26,8 @@ summary: "Minor Shushu locked in a map that the group uses to find Oma."
 
 | | |
 |---|---|
+| In WAKFU | Named in texts. We found no place where you meet them |
+| In DOFUS | Not checked |
 | Kind | Demon |
 | People or class | [[Shushus\|Shushu]] (minor) |
 | Family | Unknown |
@@ -33,6 +37,14 @@ summary: "Minor Shushu locked in a map that the group uses to find Oma."
 | Died | Unknown |
 | Powers | Unknown |
 | Appears in | [[Wakfu (TV series)]] S1E3 onwards |
+
+## In the games
+
+| The model in Waven | The portrait |
+|---|---|
+| ![Grufon in Waven](<Grufon - Waven model.webp>) | ![Grufon's portrait in Waven](<Grufon - Waven dialogue.webp>) |
+
+*Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files. In Waven, the hero of the player can summon this character in a fight, as a companion. You do not play as them.*
 
 ## Story
 

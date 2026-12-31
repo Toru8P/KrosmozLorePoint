@@ -15,6 +15,8 @@ status: unknown
 era: "Age of the Dofus"
 first_seen: "[[Welsh & Shedar]]"
 summary: "Young cook from Brassica who seeks the Ivory Dofus"
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Welsh
 
@@ -24,6 +26,8 @@ summary: "Young cook from Brassica who seeks the Ivory Dofus"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | Mortal |
 | People or class | Unknown |
 | Family | A royal inheritance he did not know of (French Wikipedia) |

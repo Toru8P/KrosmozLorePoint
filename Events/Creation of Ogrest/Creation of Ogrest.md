@@ -47,7 +47,7 @@ No source was checked that settles 626 against 635. 630 is a sorting value betwe
 |---|---|---|---|---|---|---|
 | 1 | Ogrest is made from an ogrine | [[Otomai]] | Accident | 626 or 635 | reported | [Krosmoz wiki FR: Ogrest](https://krosmoz.fandom.com/fr/wiki/Ogrest) |
 | 2 | Wiki timeline dates it to 635 | [[Otomai]] | Experiments with ogrines | 635 | reported | [WAKFU wiki: Timeline](https://wakfu.fandom.com/wiki/Timeline) |
-| 3 | Says the World of Twelve was quiet until [[Otomai]] created [[Ogrest]], and never was again | Item text | Unknown | Unknown | official | WAKFU 1.63 game text, key content.16.19671 |
+| 3 | Says the World of Twelve was quiet until [[Otomai]] created [[Ogrest]], and never was again | Item text | Unknown | Unknown | official | WAKFU 1.63 game text, description of the item “Little Ogrest Haven Bag Kit” |
 | 4 | Otomai creates Ogrest by accident while working with ogrines | [[Otomai]], [[Ogrest]] | Unknown | 635 | reported | [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline), no source given |
 
 ## Names and translations

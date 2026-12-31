@@ -39,12 +39,22 @@ The group gathers on the road from [[Emelka]] in 981. It takes its name and sign
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Is called the Brotherhood of the Tofu in game text about its allies | [[Brotherhood of the Tofu]] | Unknown | Era of Wakfu | official | [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, key content.34.443 |
-| 2 | Has [[Evangelyne]] as its mothering figure | [[Evangelyne]] | Unknown | Era of Wakfu | official | [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, key content.133.3 |
+| 1 | Is called the Brotherhood of the Tofu in game text about its allies | [[Brotherhood of the Tofu]] | Unknown | Era of Wakfu | official | [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, name of the title “Ally of the Brotherhood of the Tofu” |
+| 2 | Has [[Evangelyne]] as its mothering figure | [[Evangelyne]] | Unknown | Era of Wakfu | official | [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, description card of Evangelyne |
 | 3 | Is formed with one of [[Az]]'s feathers as symbol | [[Yugo]], [[Az]] | To mark their bond | 981 | reported | [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) |
 | 4 | Splits between [[Grougaloragran]]'s Dofus island and the [[Sadida Kingdom]] | [[Yugo]], [[Amalia Sheran Sharm\|Amalia]] | Two quests at once | 981 | reported | [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) |
 | 5 | Defeats [[Nox]]'s plan | [[Yugo]], [[Adamai]] | To stop the wakfu harvest | 981 | reported | [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) |
 | 6 | Comes back together for [[Crimson Claw Archipelago]] | [[Brotherhood of the Tofu]] | [[Qilby]]'s Dofus and the invasion | 982 | reported | [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) |
+
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[Almanax - Every Day of the Year\|Almanax, 5 Flovor]] | After the death of [[Grougaloragran]] the [[Brotherhood of the Tofu]] swore a pact of friendship | No |
+| [[Almanax - Every Day of the Year\|Almanax, 7 Frauguctor]] | After the curse on the Pandawas was lifted, Pandiego de la Vega and the [[Brotherhood of the Tofu]] saw a rainbow. Nobody knows if [[Pandawa (god)\|Pandawa]] sent it | No |
+| [[Almanax - Every Day of the Year\|Almanax, 3 Octolliard]] | [[Cleophee]] won fame in the arenas as the Black Arrow before she joined the [[Brotherhood of the Tofu]] | No |
 
 ## Names and translations
 
@@ -68,6 +78,6 @@ None found.
 
 ## Sources
 
-- [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, key content.34.443
+- [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, name of the title “Ally of the Brotherhood of the Tofu”
 - [Wakfu wiki: Brotherhood of The Tofu](https://wakfu.fandom.com/wiki/Brotherhood_of_The_Tofu)
 - [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes)

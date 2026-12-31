@@ -15,6 +15,8 @@ first_seen: "[[DOFUS (MMORPG)]]"
 kind: spirit
 status: unknown
 summary: "Elemental spirit of Feudala, many beings in one"
+in_wakfu: not named
+in_dofus: named
 ---
 # Fire Spirit
 
@@ -24,6 +26,8 @@ summary: "Elemental spirit of Feudala, many beings in one"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Named in quests or books. Nobody has checked if you can meet them |
 | Kind | Spirit |
 | People or class | Unknown |
 | Family | Unknown |
@@ -33,6 +37,14 @@ summary: "Elemental spirit of Feudala, many beings in one"
 | Died | Unknown |
 | Powers | Unknown |
 | Appears in | [[DOFUS (MMORPG)]] |
+
+## In the games
+
+| The model in Waven | The portrait |
+|---|---|
+| ![Fire Spirit in Waven](<Fire Spirit - Waven model.webp>) | ![Fire Spirit's portrait in Waven](<Fire Spirit - Waven dialogue.webp>) |
+
+*Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files.*
 
 ## Story
 

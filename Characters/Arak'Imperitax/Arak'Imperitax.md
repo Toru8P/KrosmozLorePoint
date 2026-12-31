@@ -15,6 +15,8 @@ first_seen: "[[DOFUS (MMORPG)]]"
 kind: demon
 status: unknown
 summary: "Mistress of the Spirits, reborn in the Infernal Well"
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Arak'Imperitax
 
@@ -24,6 +26,8 @@ summary: "Mistress of the Spirits, reborn in the Infernal Well"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | Demon |
 | People or class | Unknown |
 | Family | Unknown |

@@ -15,8 +15,8 @@ era: "Era of Wakfu"
 who: "[[World of Twelve]]"
 where: "Unknown"
 why: "Unknown"
-status: reported
-source: "[Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline)"
+status: official
+source: "[Waven](https://www.waven-game.com), text about the gods in the Temple of Scriptures and the opening text about Astrub"
 summary: "A great wave changes the world"
 ---
 # Great Wave
@@ -37,13 +37,15 @@ summary: "A great wave changes the world"
 
 ## Why it is at this place in the timeline
 
-Only the Krosmoz wiki gives this year. No Ankama text read for this vault states it.
+The opening text of [[Waven]] says that the wave struck ten years ago. The texts about the gods in the same game are dated 1010. So it falls in about 1000, the year that the Krosmoz wiki gives as well.
 
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
 | 1 | A great wave changes the world | [[World of Twelve]] | Unknown | About year 1000 | reported | [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline), citing a plaque in Waven and the 2023 projects timeline image |
+| 2 | It ravaged everything in its path. A few places and a few survivors are left | [[World of Twelve]] | Unknown | Ten years before 1010, so about 1000 | official | Waven game text, the opening text about Astrub ([Waven](https://www.waven-game.com)) |
+| 3 | Other texts of the game say that the Eliocalypse ravaged the world and killed people | [[Four Horsemen of the Eliocalypse]] | Unknown | Unknown | official | Waven game text, a letter of Ava and texts about two islands ([Waven](https://www.waven-game.com)) |
 
 ## Names and translations
 
@@ -63,7 +65,8 @@ None found.
 
 ## Not known
 
-- No open question beyond the Unknown cells above.
+- What caused it. See [[What flooded the world of Waven]].
+- Whether the Eliocalypse, which other texts of the game blame, is the same disaster.
 
 ## Sources
 

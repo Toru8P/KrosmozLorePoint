@@ -15,6 +15,8 @@ first_seen: "[[DOFUS (MMORPG)]]"
 kind: mortal
 status: unknown
 summary: "Iop poet-warrior who found the Sword of Iop again"
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Korog
 
@@ -24,6 +26,8 @@ summary: "Iop poet-warrior who found the Sword of Iop again"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | Mortal |
 | People or class | [[Iops]] |
 | Family | Unknown |

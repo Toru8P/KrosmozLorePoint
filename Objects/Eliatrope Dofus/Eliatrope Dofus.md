@@ -37,12 +37,20 @@ The Goddess and the [[Great Dragon]] made them in the dance of creation. When bo
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Six eggs made in the third movement of the dance | [[Great Goddess]], [[Great Dragon]] | Creation | At the end of the Dance of Creation | official | WAKFU 1.63 game text, key content.67.905-906 |
+| 1 | Six eggs made in the third movement of the dance | [[Great Goddess]], [[Great Dragon]] | Creation | At the end of the Dance of Creation | official | WAKFU 1.63 game text, archives of the Eliatropes |
 | 2 | A twin who dies goes back to the egg; both return to be reborn in the same body | [[Council of Six]] | Their bond | Unknown | reported | [WAKFU wiki.gg: Council of Six](https://wakfu.wiki.gg/wiki/Council_of_Six) |
 | 3 | Only one twin-egg is able to hatch: both twins must be inside | [[Dragons (people)]] | Unknown | Unknown | reported | [Krosmoz wiki FR: Dragons Eliatropes](https://krosmoz.fandom.com/fr/wiki/Dragons_Eliatropes) |
 | 4 | [[Jiva]] demanded the six eggs, forcing a quest | [[Jiva]] | She held Chibi and Grougaloragran | 983 | reported | [WAKFU wiki.gg: Timeline](https://wakfu.wiki.gg/wiki/Timeline) |
 | 5 | Later [[Oropo]]'s cube absorbed them | [[Oropo]] | To make a bomb | 990 | reported | [WAKFU wiki.gg: Eliacube](https://wakfu.wiki.gg/wiki/Eliacube) |
 | 6 | Artwork sometimes shows them like the Primordial eggs | Unknown | Unknown | Unknown | reported | [WAKFU wiki.gg: Dofus](https://wakfu.wiki.gg/wiki/Dofus) |
+
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[Almanax - Every Day of the Year\|Almanax, 22 Maysial]] | [[Jiva]] caught [[Grougaloragran]] and [[Chibi]]. For their freedom she wants the six [[Eliatrope Dofus]] | No |
 
 ## Names and translations
 
@@ -66,6 +74,6 @@ None found.
 
 ## Sources
 
-- WAKFU 1.63 game text, key content.67.905-906
+- WAKFU 1.63 game text, archives of the Eliatropes
 - [WAKFU wiki.gg: Council of Six](https://wakfu.wiki.gg/wiki/Council_of_Six)
 - [WAKFU wiki.gg: Timeline](https://wakfu.wiki.gg/wiki/Timeline)

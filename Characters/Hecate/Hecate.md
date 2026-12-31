@@ -15,6 +15,8 @@ status: unknown
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Protector of Jullier, the month number 7 of the calendar of the Twelve"
+in_wakfu: only named
+in_dofus: named
 ---
 # Hecate
 
@@ -24,6 +26,8 @@ summary: "Protector of Jullier, the month number 7 of the calendar of the Twelve
 
 | | |
 |---|---|
+| In WAKFU | Named in texts. We found no place where you meet them |
+| In DOFUS | Named in quests, books or items. Nobody has checked if you can meet them |
 | Kind | Demon (or former minor god) |
 | People or class | Unknown |
 | Family | Loves [[Ulgrude]] in secret |
@@ -33,6 +37,14 @@ summary: "Protector of Jullier, the month number 7 of the calendar of the Twelve
 | Died | Unknown |
 | Powers | Shape-shifting, finds mosquitoes at once |
 | Appears in | [[DOFUS (MMORPG)]] books, [[WAKFU (MMORPG)]] costumes |
+
+## In the games
+
+| The picture in DOFUS |
+|---|
+| ![Hecate in DOFUS](<Hecate - DOFUS picture.webp>) |
+
+*Picture: DOFUS 1.24, July 2008, © Ankama. Not under the vault’s license. Drawn from the game’s own file. The file has only a number: players told us the name.*
 
 ## Story
 
@@ -50,7 +62,9 @@ People prayed to [[Hecate]] against mosquitoes. [[Sram (god)]] proposed them as 
 | 6 | Takes any disguise by day and makes alliances at whim | [[Hecate]] | They can transform | Unknown | official | [DOFUS book: The Protectors of the Months](https://api.dofusdb.fr/documents/241) (DOFUS book, via DofusDB) |
 | 7 | Secretly in love with [[Ulgrude]] | [[Hecate]], [[Ulgrude]] | Unknown | Unknown | official | [DOFUS book: The Protectors of the Months](https://api.dofusdb.fr/documents/241) (DOFUS book, via DofusDB) |
 | 8 | The Brakmarian Order of the Unsound Mind has them as Protector | [[Hecate]] | Unknown | Unknown | official | [DOFUS book: Order of the Unsound Mind](https://api.dofusdb.fr/documents/255) (DOFUS book, via DofusDB) |
-| 9 | A costume shows [[Hecate]], minor demon and Protector of Jullier | [[Hecate]] | Unknown | Unknown | official | WAKFU 1.63 game text, key content.16.14469 |
+| 9 | A costume shows [[Hecate]], minor demon and Protector of Jullier | [[Hecate]] | Unknown | Unknown | official | WAKFU 1.63 game text, description of the item “Hecate Costume” |
+| 10 | Can turn into a Scurvion to attack, into a squirrel to help others and into a pumpkin to weaken enemies, and back into their first form | [[Hecate]] | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, spells named after Hécate (no description of where they are used) |
+| 11 | Hecate, whom the player calls the Hoaxer, says she has arranged for Archbishop Erzal to be blamed for the whole affair of the destroyed statuette, so that Sumens takes no revenge | [[Hecate]], [[Erzal]], [[Sumens]] | To avoid reprisals from Sumens | After the wells were dried up | reported | [DOFUS quest dialogue: Apprenticeship: Guardian of Torture](https://dofuswiki.fandom.com/wiki/Apprenticeship%3A_Guardian_of_Torture) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -70,11 +84,14 @@ None found.
 
 ## Not known
 
-- No open question beyond the Unknown cells above.
+- A text of the game that ties the picture of 2008 to this name.
 
 ## Sources
 
 - [DOFUS book: Xelor's Divine Clock](https://api.dofusdb.fr/documents/105) (DOFUS book, via DofusDB)
 - [DOFUS book: The Protectors of the Months](https://api.dofusdb.fr/documents/241) (DOFUS book, via DofusDB)
 - [DOFUS book: Order of the Unsound Mind](https://api.dofusdb.fr/documents/255) (DOFUS book, via DofusDB)
-- WAKFU 1.63 game text, key content.16.14469
+- WAKFU 1.63 game text, description of the item “Hecate Costume”
+- DOFUS 1.24 (July 2008) game text, spells named after Hécate (no description of where they are used)
+- The picture: named by players for this vault, 31 December 2026
+- [DOFUS quest dialogue: Apprenticeship: Guardian of Torture](https://dofuswiki.fandom.com/wiki/Apprenticeship%3A_Guardian_of_Torture) (game text copied on the Dofus Wiki)

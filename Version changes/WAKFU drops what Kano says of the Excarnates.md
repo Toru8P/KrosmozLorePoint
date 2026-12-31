@@ -9,8 +9,9 @@ before: "Master Kano explains that Excarnates clean souls in Externam, that some
 after: "Excarnus and the Excarnates stay in the game, but these explanations are gone."
 about: ["[[Excarnates]]", "[[Excarnus]]", "[[Master Kano]]", "[[Externam]]"]
 status: official
-source: "WAKFU 1.55 game text, key content.75.1845, content.75.1846, content.75.1847 ([WAKFU](https://www.wakfu.com/))"
+source: "WAKFU 1.55 game text, a talk about Excarnus and a talk about Excarnates ([WAKFU](https://www.wakfu.com/))"
 summary: "The origin of the Excarnates is no longer told"
+mark: [removed from game]
 ---
 # WAKFU drops what Kano says of the Excarnates
 
@@ -35,4 +36,4 @@ Ankama. Who decided it, why and the exact update are Unknown. The text is in WAK
 
 ## Sources
 
-- WAKFU 1.55 game text, key content.75.1845, content.75.1846, content.75.1847 ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.55 game text, a talk about Excarnus and a talk about Excarnates ([WAKFU](https://www.wakfu.com/))

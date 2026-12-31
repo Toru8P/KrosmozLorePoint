@@ -35,6 +35,14 @@ summary: "The divine dimension of the god Ecaflip"
 
 It held temples for the god's sons. It is reached through a [[Dimensional Travellers]] portal or a magic treat in the Age of Dofus.
 
+## In the games
+
+| Ecaflipus |
+|---|
+| ![Ecaflipus in Dofus Pets](<Ecaflipus - Dofus Pets place.webp>) |
+
+*Picture: [[Dofus Pets (game)|Dofus Pets]] 1.10.2, © Ankama. Not under the vault's license. The game is a light pet game, and the picture is a background for the pet.*
+
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
@@ -43,7 +51,9 @@ It held temples for the god's sons. It is reached through a [[Dimensional Travel
 | 2 | It is reached by a Voyager portal or a magic croquette; in the Wakfu era only by portal | [[Dimensional Travellers]] | Unknown | Unknown | reported | [Krosmoz wiki FR: Ecaflipus](https://krosmoz.fandom.com/fr/wiki/Ecaflipus) |
 | 3 | [[Atcham Crepin\|Atcham]] is wanted for attacking travellers who get into Ecaflipus; he is said to be in [[Kerubim Crepin\|Kerub]]'s Temple | [[Atcham Crepin]], [[Kerubim Crepin]] | Unknown | Unknown | official | [DOFUS book: Wanted: Atcham](https://api.dofusdb.fr/documents/465) (DOFUS book, via DofusDB) |
 | 4 | A quest sends the hero after a Bow Meow that went through a portal there | [[Gizmond Quelyn]] | Unknown | Unknown | official | [DOFUS quest: Everybody's looking for a Bow Meow](https://api.dofusdb.fr/quest-steps/2329) (via DofusDB) |
-| 5 | [[WAKFU (MMORPG)]] players spend Glory Orbs at PvP machines in [[Ecaflipus]] | [[Ecaflipus]] | Unknown | Unknown | official | WAKFU 1.63 game text, key passport.pvp.money.desc |
+| 5 | [[WAKFU (MMORPG)]] players spend Glory Orbs at PvP machines in [[Ecaflipus]] | [[Ecaflipus]] | Unknown | Unknown | official | WAKFU 1.63 game text, help text about Glory Orbs |
+| 6 | The god Ecaflip is said to have made arenas in Ecaflipus out of boredom so Twelvians could fight there; a statue takes fighters to them | Ecaflip | Boredom | Unknown | reported | WAKFU 1.94 game text, a talk of an Ecaflip with a workshop ([WAKFU](https://www.wakfu.com/)) |
+| 7 | Dor Lingster has reports of an abandoned meowsoleum in Ecaflipus overrun by a parasite, and of a monument to a completely unknown son of Ecaflip | [[Ecaflipus]], [[Ecaflip (god)\|Ecaflip]], Dor Lingster | Unknown | Unknown | reported | [DOFUS quest dialogue: Family Sanctuaries](https://dofuswiki.fandom.com/wiki/Family_Sanctuaries) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -70,4 +80,6 @@ None found.
 - [Krosmoz wiki FR: Ecaflipus](https://krosmoz.fandom.com/fr/wiki/Ecaflipus)
 - [DOFUS book: Wanted: Atcham](https://api.dofusdb.fr/documents/465) (DOFUS book, via DofusDB)
 - [DOFUS quest: Everybody's looking for a Bow Meow](https://api.dofusdb.fr/quest-steps/2329) (via DofusDB)
-- WAKFU 1.63 game text, key passport.pvp.money.desc
+- WAKFU 1.63 game text, help text about Glory Orbs
+- WAKFU 1.94 game text: talks, scenes and quests, in English and French ([WAKFU](https://www.wakfu.com/))
+- [DOFUS quest dialogue: Family Sanctuaries](https://dofuswiki.fandom.com/wiki/Family_Sanctuaries) (game text copied on the Dofus Wiki)

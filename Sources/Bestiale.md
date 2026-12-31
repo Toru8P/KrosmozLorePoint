@@ -41,11 +41,11 @@ summary: "Ankama web series about an Osamodas girl who must save her bonded crea
 
 ## Story in short
 
-Yrehn, a young [[Osamodas]] who lives apart from the world as guardian of the Elante, shares sight and feelings with the legendary creature Elante. Karn, a [[Iops|Iop]], takes it and she must set out to save it.
+Yrehn, a young [[Osamodas]] who lives apart from the world as guardian of the Elante, shares sight and feelings with the legendary creature Elante. [[Karn]], a [[Iops|Iop]], takes it and she must set out to save it.
 
 ## What it adds to the lore
 
-A side story of the Wakfu line.
+A side story of the Wakfu line. [[Karn]] is also in the game [[Savara (video game)|Savara]].
 
 ## Parts
 
@@ -67,7 +67,7 @@ Voices:
 |---|---|---|
 | [[Yrehn]] | Alice Orsat | Unknown |
 | Nimoda | Victoria Grosbois | Unknown |
-| Karn | Marc Arnaud | Unknown |
+| [[Karn]] | Marc Arnaud | Unknown |
 | Aros | François Dunoyer | Unknown |
 | Ganos | Augustin Jacob | Unknown |
 | Orbin | Cécile Gatto | Unknown |

@@ -15,6 +15,8 @@ status: unknown
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Protector of Frauguctor, the month number 8 of the calendar of the Twelve"
+in_wakfu: only named
+in_dofus: named
 ---
 # Pouchecot
 
@@ -24,6 +26,8 @@ summary: "Protector of Frauguctor, the month number 8 of the calendar of the Twe
 
 | | |
 |---|---|
+| In WAKFU | Named in texts. We found no place where you meet them |
+| In DOFUS | Named in quests, books or items. Nobody has checked if you can meet them |
 | Kind | Protector of a month |
 | People or class | Unknown |
 | Family | Unknown |
@@ -48,7 +52,7 @@ summary: "Protector of Frauguctor, the month number 8 of the calendar of the Twe
 | 4 | Refused [[Sadida (god)]]'s offer and still got mastery of plants as a reward | [[Pouchecot]], [[Sadida (god)]] | Unknown | Before Protector | official | [DOFUS book: The Protectors of the Months](https://api.dofusdb.fr/documents/241) (DOFUS book, via DofusDB) |
 | 5 | Helped found [[Bonta]] | [[Pouchecot]] | To oppose [[Brakmar]] | Unknown | official | [Krosmoz.com (Ankama, archived): L’Aurore Pourpre](https://web.archive.org/web/2016/http://www.krosmoz.com/fr/4-dofus/6-confrontation-bien-mal/80-aurore-pourpre) |
 | 6 | Survived [[Hyrkul]] by shooting roots and becoming a huge tree | [[Pouchecot]] | To protect themselves | At the Crimson Dawn | official | [DOFUS book: The Crimson Dawn (part 2)](https://api.dofusdb.fr/documents/276) (DOFUS book, via DofusDB) |
-| 7 | A costume shows the very old soul of [[Pouchecot]], Protector of Frauguctor | [[Pouchecot]] | Unknown | Unknown | official | WAKFU 1.63 game text, key content.16.14304 |
+| 7 | A costume shows the very old soul of [[Pouchecot]], Protector of Frauguctor | [[Pouchecot]] | Unknown | Unknown | official | WAKFU 1.63 game text, description of the item “Pouchecot Costume” |
 
 ## Names and translations
 
@@ -76,4 +80,4 @@ None found.
 - [DOFUS book: The Protectors of the Months](https://api.dofusdb.fr/documents/241) (DOFUS book, via DofusDB)
 - [Krosmoz.com (Ankama, archived): L’Aurore Pourpre](https://web.archive.org/web/2016/http://www.krosmoz.com/fr/4-dofus/6-confrontation-bien-mal/80-aurore-pourpre)
 - [DOFUS book: The Crimson Dawn (part 2)](https://api.dofusdb.fr/documents/276) (DOFUS book, via DofusDB)
-- WAKFU 1.63 game text, key content.16.14304
+- WAKFU 1.63 game text, description of the item “Pouchecot Costume”

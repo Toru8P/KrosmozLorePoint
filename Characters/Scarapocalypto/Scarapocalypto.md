@@ -15,6 +15,9 @@ status: unknown
 era: "Era of Wakfu"
 first_seen: "[[WAKFU (MMORPG)]]"
 summary: "Half man, half scara who claimed the swamps of Cania"
+in_wakfu: only named
+in_dofus: not checked
+monster: true
 ---
 # Scarapocalypto
 
@@ -24,6 +27,8 @@ summary: "Half man, half scara who claimed the swamps of Cania"
 
 | | |
 |---|---|
+| In WAKFU | Named in texts. We found no place where you meet them |
+| In DOFUS | Not checked |
 | Kind | Creature |
 | People or class | Unknown |
 | Family | Unknown |
@@ -42,10 +47,10 @@ A scout of [[Bonta]] saw him apparently look after scaras and even give them ord
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Is half man, half scara, and seems to give scaras orders | [[Scarapocalypto]] | Unknown | MMO present | official | WAKFU 1.55 game text, key content.63.2401 |
-| 2 | Rained flames and molten rock on a Bontarian scout, but spared him | [[Scarapocalypto]] | To send a message | MMO present | official | WAKFU 1.55 game text, key content.63.2401 |
-| 3 | Declared the swamps the property of his colony and demanded that its scaras be treated as superior beings | [[Scarapocalypto]] | Unknown | MMO present | official | WAKFU 1.55 game text, key content.63.2401 |
-| 4 | An objective asks to find and defeat him | The adventurer | Unknown | MMO present | official | WAKFU 1.80 game text, key content.64.4741 |
+| 1 | Is half man, half scara, and seems to give scaras orders | [[Scarapocalypto]] | Unknown | MMO present | official | WAKFU 1.55 game text, an old quest about Scarapocalypto |
+| 2 | Rained flames and molten rock on a Bontarian scout, but spared him | [[Scarapocalypto]] | To send a message | MMO present | official | WAKFU 1.55 game text, an old quest about Scarapocalypto |
+| 3 | Declared the swamps the property of his colony and demanded that its scaras be treated as superior beings | [[Scarapocalypto]] | Unknown | MMO present | official | WAKFU 1.55 game text, an old quest about Scarapocalypto |
+| 4 | An objective asks to find and defeat him | The adventurer | Unknown | MMO present | official | WAKFU 1.80 game text, goal of a quest about Scarapocalypto |
 
 ## Names and translations
 
@@ -69,5 +74,5 @@ None found.
 
 ## Sources
 
-- WAKFU 1.55 game text, key content.63.2401 ([WAKFU](https://www.wakfu.com/))
-- WAKFU 1.80 game text, key content.64.4741 ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.55 game text, an old quest about Scarapocalypto ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, goal of a quest about Scarapocalypto ([WAKFU](https://www.wakfu.com/))

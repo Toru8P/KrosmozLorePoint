@@ -69,6 +69,17 @@ test('gaps: years only claimed when both ends have a sourced date', () => {
   assert.deepEqual(g.map(q => q.text), ['about 7,000 years', 'unknown length']);
 });
 
+test('the dial: an unknown year shows the nearest known years around it', () => {
+  const placed = { precision: 'placed' };
+  const list = [ev('a', 10, placed), ev('b', 500), ev('c', 520, placed), ev('d', 550, placed), ev('e', 600.4, { precision: 'approx' }), ev('f', 610, placed), ev('g', 600.9 + 20), ev('h', 700, placed)];
+  const { events } = L.layout(list);
+  assert.deepEqual(events.map(e => L.dialYear(events, e)), ['Unknown (before 500)', 'Around year 500', 'Unknown (500 - 600)', 'Unknown (500 - 600)', 'Around year 600', 'Unknown (600 - 620)', 'Around year 620', 'Unknown (after 620)']);
+  const old = L.layout([ev('a', -8000), ev('b', -900, placed), ev('c', -211), ev('d', -211, { ...placed, name: 'd' }), ev('e', -211, { name: 'z' })]).events;
+  assert.equal(L.dialYear(old, old[1]), 'Unknown (-8000 to -211)');
+  assert.equal(L.dialYear(old, old[3]), 'Unknown (about -211)');
+  assert.equal(L.dialYear([list[0]], list[0]), 'Unknown');
+});
+
 test('bands follow the limits in the rules', () => {
   const { events, bands } = L.layout([ev('a', -20000, { era: 'Creation' }), ev('b', -212), ev('c', -211), ev('d', 788.9), ev('e', 789), ev('f', 816, { era: 'Age of the Dofus' })]);
   assert.deepEqual(bands.map(b => b.name), ['Creation', 'Primitive Age', 'Age of the Dofus', 'Era of Wakfu']);
@@ -154,6 +165,9 @@ test('works: lane, makers, credits and dates', () => {
     fm: { medium: 'Comic', release: '2009', release_end: '', makers: '[[Ankama]], Someone', in_world: 'Unknown' },
     body: '## Makers\r\n\r\n| Who | What they did | Source |\r\n|---|---|---|\r\n| [[XaV\\|X. V.]] | drew it | a |\r\n\r\n## Sources\r\n' });
   assert.equal(L.LANES[w.lane][0], 'Comics and manga');
+  const row = medium => L.LANES[L.readWork({ name: 'B', path: '', resolve: n => n, fm: { medium }, body: '' }).lane][0];
+  assert.deepEqual([row('video game'), row('board game')], ['Games', 'Board and card games']);
+  for (const [title] of L.LANES) assert.ok(L.WORDS[title], title);
   assert.deepEqual(w.makers, ['Ankama', 'Xavier']);
   assert.deepEqual(L.readWork({ name: 'X', path: '', resolve: n => n, isMaker: k => k !== 'Yugo', fm: { makers: '[[Tot]], [[Yugo]]' }, body: '' }).makers, ['Tot']);
   assert.deepEqual(w.credits, [{ who: '[[XaV\\|X. V.]]', did: 'drew it' }]);
@@ -178,6 +192,27 @@ test('works in one row never touch', () => {
     if (a !== b && a.work.lane === b.work.lane && a.row === b.row && a.x <= b.x) assert.ok(b.x >= a.x + a.width + 70);
   }
   assert.ok(rows[0] > 1 && rows[4] === 0);
+});
+
+test('lore changes: read from a note, by year, works between them, undated last', () => {
+  const make = (name, date, more = {}) => L.readChange({ name, path: name, fm: { date, kind: 'retcon', version: 'Unknown', ...more }, body: '## Who, what, why, when\n\nTot said so.\n\n## Sources\n' });
+  const late = make('Late', '2026-11-26', { big: true }), early = make('Early', '2014'), none = make('None', 'Unknown', { kind: 'other' });
+  assert.deepEqual([late.big, early.big, late.kind, none.kind, late.version, late.story], [true, false, 'Rewritten', '', '', 'Tot said so.']);
+  const work = (name, release, medium) => L.readWork({ name, path: name, fm: { medium, release }, body: '', resolve: n => n });
+  const years = L.yearsOf([none, late, early], [work('Series', '2026-10-02', 'series'), work('Book', '2015', 'novel'), work('Lost', 'Unknown', 'series')]);
+  assert.deepEqual(years.map(y => [y.year, y.items.map(i => (i.change || i.work).name)]), [[2014, ['Early']], [2026, ['Series', 'Late']], [0, ['None']]]);
+});
+
+test('every real lore change can be read, and the big ones say what was before and after', () => {
+  const dir = path.join(VAULT, 'Version changes');
+  const all = fs.readdirSync(dir).filter(f => f.endsWith('.md')).map(f => {
+    const body = fs.readFileSync(path.join(dir, f), 'utf8'), fm = {};
+    for (const m of body.split('---')[1].matchAll(/^(\w+):[ ]*(.*?)\r?$/gm)) fm[m[1]] = m[2].replace(/^"(.*)"$/, '$1');
+    return L.readChange({ name: f, path: f, fm, body });
+  });
+  assert.ok(all.every(c => c.kind && c.before && c.after && c.game));
+  assert.ok(all.every(c => c.start || /^unknown$/i.test(c.date)));
+  assert.ok(all.filter(c => c.big).length >= 15);
 });
 
 test('all real event notes can be read and laid out', () => {

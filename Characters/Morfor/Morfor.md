@@ -15,6 +15,8 @@ status: dead
 era: "Dofus era or earlier"
 first_seen: "[[WAKFU (MMORPG)]]"
 summary: "Companion of Brutas and founder of Astrub, long before the Chaos"
+in_wakfu: only named
+in_dofus: not checked
 ---
 # Morfor
 
@@ -24,6 +26,8 @@ summary: "Companion of Brutas and founder of Astrub, long before the Chaos"
 
 | | |
 |---|---|
+| In WAKFU | Named in texts. We found no place where you meet them |
+| In DOFUS | Not checked |
 | Kind | Mortal |
 | People or class | Unknown |
 | Family | Unknown |
@@ -42,7 +46,7 @@ A quest asks to give his remains eternal rest so necromancers cannot use them.
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Companion of Brutas who founded the mercenary city | [[Morfor]], [[Brutas]] | Unknown | Long before Ogrest's Chaos | official | WAKFU 1.63 game text, key content.63.2137 |
+| 1 | Companion of Brutas who founded the mercenary city | [[Morfor]], [[Brutas]] | Unknown | Long before Ogrest's Chaos | official | WAKFU 1.63 game text, quest “Astrub - City - Contract Rank 3 - Bad... But... The bone!” |
 
 ## Names and translations
 
@@ -66,5 +70,5 @@ None found.
 
 ## Sources
 
-- WAKFU 1.63 game text, key content.63.2137
+- WAKFU 1.63 game text, quest “Astrub - City - Contract Rank 3 - Bad... But... The bone!”
 - [Krosmoz wiki FR: Astrub](https://krosmoz.fandom.com/fr/wiki/Astrub)

@@ -15,6 +15,8 @@ status: "varies"
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Feca shepherd possessed by a black dragon, champion of Brakmar"
+in_wakfu: not named
+in_dofus: named
 ---
 # Hyrkul
 
@@ -24,8 +26,10 @@ summary: "Feca shepherd possessed by a black dragon, champion of Brakmar"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Named in quests or books. Nobody has checked if you can meet them |
 | Kind | mortal, later a lich |
-| People or class | [[Fecas|Feca]] |
+| People or class | [[Fecas\|Feca]] |
 | Family | Unknown |
 | Groups | [[Brakmar]] army |
 | Home | [[Brakmar]], [[Gisgoul]] |
@@ -55,6 +59,18 @@ summary: "Feca shepherd possessed by a black dragon, champion of Brakmar"
 | 11 | A wiki gives his death year as 647 | [[Hyrkul]] | Unknown | 647 | reported | [Krosmoz wiki FR: Hyrkul](https://krosmoz.fandom.com/fr/wiki/Hyrkul) |
 | 12 | Hyrkul boasts of killing Menalt and Dardondakal and of surviving death itself | [[Hyrkul]], [[Menalt]], [[Dardondakal]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Norrdeal](https://dofuswiki.fandom.com/wiki/Norrdeal) (game text copied on the Dofus Wiki) |
 | 13 | The adventurer calls Hyrkul a lich possessed by a Black Dragon; Menalt says the necromancer Agony would know how to kill Hyrkul | [[Hyrkul]], [[Agony the Necromancer]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Norrdeal](https://dofuswiki.fandom.com/wiki/Norrdeal) (game text copied on the Dofus Wiki) |
+| 14 | The book [[Hyrkul]]’s Advent is by Domen le Sombre (French), who says a vision after finishing it may have been written by the soul of Hyrkul | Domen le Sombre (French), [[Hyrkul]] | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, book “Hyrkul’s Advent” by Domen le Sombre (French) ([DOFUS](https://www.dofus.com/)) |
+| 15 | A Brakmarian speaker says Hyrkul got rid of the Hyrkul Helmet after failing to wipe Bonta off the map, and Brakmar kept it as a warning about traitors in the ranks | [[Hyrkul]], [[Brakmar]] | A reminder that the strongest fail with traitors among them | [[Crimson Dawn]] | reported | [DOFUS quest dialogue: Underground Melody](https://dofuswiki.fandom.com/wiki/Underground_Melody) (game text copied on the Dofus Wiki) |
+| 16 | A speaker who once hosted a Black Dragon says the nameless dragon eventually left Hyrkul to his plight, and Hyrkul then became a lich | [[Hyrkul]] | Unknown | Unknown | reported | [DOFUS quest dialogue: The Black Warrior](https://dofuswiki.fandom.com/wiki/The_Black_Warrior) (game text copied on the Dofus Wiki) |
+| 17 | The same speaker says Hyrkul was the puppet of the nameless dragon for over two centuries and, as far as the speaker knows, never broke free | [[Hyrkul]] | Unknown | Over two centuries | reported | [DOFUS quest dialogue: The Black Warrior](https://dofuswiki.fandom.com/wiki/The_Black_Warrior) (game text copied on the Dofus Wiki) |
+
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[Almanax - Every Day of the Year\|Almanax, 12 Septangel]] | [[Hyrkul]] beheaded [[Menalt]] in the [[Crimson Dawn]]. His strength is said to come from a black dragon in his body, whose name nobody says | No |
 
 ## Names and translations
 
@@ -85,3 +101,5 @@ None found.
 - [Hyrkul's Demise](https://api.dofusdb.fr/documents/503): facts above
 - [Krosmoz wiki FR: Hyrkul](https://krosmoz.fandom.com/fr/wiki/Hyrkul): facts above
 - [DOFUS quest dialogue: Norrdeal](https://dofuswiki.fandom.com/wiki/Norrdeal) (game text copied on the Dofus Wiki)
+- [DOFUS quest dialogue: Underground Melody](https://dofuswiki.fandom.com/wiki/Underground_Melody) (game text copied on the Dofus Wiki)
+- [DOFUS quest dialogue: The Black Warrior](https://dofuswiki.fandom.com/wiki/The_Black_Warrior) (game text copied on the Dofus Wiki)

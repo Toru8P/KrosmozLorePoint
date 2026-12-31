@@ -15,6 +15,8 @@ status: unknown
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "First Bellaphone and first born child of the Source"
+in_wakfu: not named
+in_dofus: named
 ---
 # Tiama
 
@@ -24,6 +26,8 @@ summary: "First Bellaphone and first born child of the Source"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Named in quests or books. Nobody has checked if you can meet them |
 | Kind | Bellaphone |
 | People or class | [[Bellaphones]] |
 | Family | Unknown |

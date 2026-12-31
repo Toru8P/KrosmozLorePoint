@@ -1,7 +1,7 @@
 ---
 tags: [conflict]
 type: conflict
-about: ["[[Coqueline]]", "[[Mishell]]"]
+about: ["[[Mishell]]"]
 kind: translation
 severity: minor
 version_a: "English names of people and places in several DOFUS books"
@@ -38,7 +38,7 @@ The English column.
 
 ## Version B
 
-The French column, and the others. English [[Mishell]] is also the name of a different character, the girl of [[Mount Zinit]] in the WAKFU game text, so the English name alone can mislead.
+The French column, and the others. [[Mishell]], the girl of [[Mount Zinit]] in WAKFU, is this same demigod: the French WAKFU text calls her Coqueline.
 
 ## Possible explanations
 

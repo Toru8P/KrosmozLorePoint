@@ -15,6 +15,8 @@ status: unknown
 era: "Age of the Wakfu"
 first_seen: "[[Wakfu (TV series)]]"
 summary: "Demigod son of Eniripsa, member of the Brotherhood of the Forgotten"
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Harcelo Estep
 
@@ -24,6 +26,8 @@ summary: "Demigod son of Eniripsa, member of the Brotherhood of the Forgotten"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | Demigod |
 | People or class | Unknown |
 | Family | Son of [[Eniripsa (god)]]; [[Echo]] is his half-sister or sister |

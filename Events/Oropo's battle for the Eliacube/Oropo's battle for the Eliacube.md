@@ -49,6 +49,7 @@ The special Battle for the Eliacube (released 2023-11-17) gives no year; it is p
 | 1 | Oropo's team attacks Oma Island | [[Oropo]] | To take the Eliacube | Unknown | reported | [Wikipedia (FR): Saison 4 de Wakfu](https://fr.wikipedia.org/wiki/Saison_4_de_Wakfu); [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) |
 | 2 | His spirit is trapped in the cube while his body rests in the tower | [[Oropo]] | He set off a Wakfu explosion | Unknown | reported | [Wikipedia (FR): Saison 4 de Wakfu](https://fr.wikipedia.org/wiki/Saison_4_de_Wakfu) |
 | 3 | The wiki lists the story of [[Oropo Battle for the Eliacube]] as before 718, without a year | [[Oropo]] | Unknown | Before 718 | reported | [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline), no source given |
+| 4 | Bouillon falls first, because he wants to fight. Aton gives his life for [[Oropo]] | [[Bouillon]], [[Aton]] | Bouillon longed to fight, Aton wanted to save Oropo | Unknown | official | One More Gate game text, talks of Echo, text of the Aton statue ([One More Gate](https://store.steampowered.com/app/1832950/)) |
 
 ## Names and translations
 

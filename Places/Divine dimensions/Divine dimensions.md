@@ -43,7 +43,8 @@ Named: [[Ecaflipus]] ([[Ecaflip (god)|Ecaflip]]), [[Enurado|Enutrosor]] ([[Enutr
 | 1 | The wiki lists dimensions for Ecaflip, Xelor, Eniripsa, Iop, Sram, Osamodas and unnamed ones for others | [[Gods]] | Refuge of gods | Unknown | reported | [Krosmoz wiki FR: Dimensions](https://krosmoz.fandom.com/fr/wiki/Dimensions) |
 | 2 | Ecaflipus has a temple for each of Ecaflip's children | [[Ecaflip (god)\|Ecaflip]] | Unknown | Age of the Dofus | reported | [Krosmoz wiki FR: Ecaflipus](https://krosmoz.fandom.com/fr/wiki/Ecaflipus) |
 | 3 | The more Ecaflip loves a child, the higher its temple | [[Ecaflip (god)\|Ecaflip]] | A legend | Unknown | reported | [Krosmoz wiki FR: Ecaflipus](https://krosmoz.fandom.com/fr/wiki/Ecaflipus) |
-| 4 | WAKFU has a Xelorium where a voice of Xelor speaks | [[Xelor (god)\|Xelor]] | A box was opened | Era of Wakfu | official | WAKFU 1.63 game text, key xelorium.end.cine.01-18 |
+| 4 | WAKFU has a Xelorium where a voice of Xelor speaks | [[Xelor (god)\|Xelor]] | A box was opened | Era of Wakfu | official | WAKFU 1.63 game text, scene at the end of the Xelorium story |
+| 5 | Otomai says the divine dimensions belong to Ingloriom, on the same astral plane as the mortals' world, reachable only by a special portal | [[Otomai]] | Unknown | MMO present | official | WAKFU 1.94 game text, talk of Otomai ([WAKFU](https://www.wakfu.com/)) |
 
 ## Names and translations
 
@@ -69,3 +70,4 @@ None found.
 
 - [Krosmoz wiki FR: Dimensions](https://krosmoz.fandom.com/fr/wiki/Dimensions)
 - [Krosmoz wiki FR: Ecaflipus](https://krosmoz.fandom.com/fr/wiki/Ecaflipus)
+- WAKFU 1.94 game text: talks, scenes and quests, in English and French ([WAKFU](https://www.wakfu.com/))

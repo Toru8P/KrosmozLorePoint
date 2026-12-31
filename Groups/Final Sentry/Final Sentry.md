@@ -39,8 +39,16 @@ The most militant faction, with informants and pre-emptive raids on cultists.
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Hold Ogrest responsible for the old world's destruction | [[Final Sentry]] | Nostalgia for the old world | Era of Wakfu | official | WAKFU 1.63 game text, key content.67.94 |
-| 2 | Attack cultist gatherings, sometimes too violently | [[Final Sentry]] | Defence of the Twelve | Era of Wakfu | official | WAKFU 1.63 game text, key content.67.95 |
+| 1 | Hold Ogrest responsible for the old world's destruction | [[Final Sentry]] | Nostalgia for the old world | Era of Wakfu | official | WAKFU 1.63 game text, document “The Final Sentry” |
+| 2 | Attack cultist gatherings, sometimes too violently | [[Final Sentry]] | Defence of the Twelve | Era of Wakfu | official | WAKFU 1.63 game text, document “The Final Sentry” |
+
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[Leaflets of the Factions after the Chaos]] | Five groups that explain Ogrest's Chaos in five ways | No |
 
 ## Names and translations
 

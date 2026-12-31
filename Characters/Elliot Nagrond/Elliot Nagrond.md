@@ -15,6 +15,8 @@ status: unknown
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Lighthouse keeper who saw Kwismas Island appear"
+in_wakfu: not named
+in_dofus: named
 ---
 # Elliot Nagrond
 
@@ -24,6 +26,8 @@ summary: "Lighthouse keeper who saw Kwismas Island appear"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Named in quests, books or items. Nobody has checked if you can meet them |
 | Kind | Mortal |
 | People or class | Unknown |
 | Family | Unknown |

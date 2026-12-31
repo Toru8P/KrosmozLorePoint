@@ -5,7 +5,7 @@ about: ["[[Nox]]"]
 kind: story
 severity: minor
 version_a: "The game text says Nox was renowned for ingenious inventions"
-source_a: "WAKFU 1.63 game text, key worldDescription.nox ([WAKFU](https://www.wakfu.com/))"
+source_a: "WAKFU 1.63 game text, description of Nox ([WAKFU](https://www.wakfu.com/))"
 version_b: "The episode summary calls him a failed inventor in need of recognition"
 source_b: "[Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes)"
 official_answer: "None found"

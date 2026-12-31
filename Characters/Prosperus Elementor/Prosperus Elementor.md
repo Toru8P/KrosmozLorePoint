@@ -15,6 +15,8 @@ status: unknown
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Mage who discovered the Krosmic Balance and became the first Huppermage"
+in_wakfu: not named
+in_dofus: named
 ---
 # Prosperus Elementor
 
@@ -24,6 +26,8 @@ summary: "Mage who discovered the Krosmic Balance and became the first Huppermag
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Named in quests or books. Nobody has checked if you can meet them |
 | Kind | Unknown |
 | People or class | [[Huppermages]] |
 | Family | Unknown |

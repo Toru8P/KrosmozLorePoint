@@ -15,6 +15,8 @@ status: unknown
 era: "Era of Wakfu"
 first_seen: "[[WAKFU (MMORPG)]]"
 summary: "Demon Queen, mistress of the Destroyers and one of the siblings of Rushu"
+in_wakfu: only named
+in_dofus: not checked
 ---
 # Helzbeth
 
@@ -24,6 +26,8 @@ summary: "Demon Queen, mistress of the Destroyers and one of the siblings of Rus
 
 | | |
 |---|---|
+| In WAKFU | Named in texts. We found no place where you meet them |
+| In DOFUS | Not checked |
 | Kind | Demon |
 | People or class | Unknown |
 | Family | [[Rushu]] (brother) |
@@ -42,10 +46,10 @@ The ferryman [[Val'Ture]] met her after he drowned: she won him over, and it too
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Is the mistress of the [[Destroyers]] | [[Helzbeth]], [[Val'Ture]] | Unknown | Before the MMO present | official | WAKFU 1.80 game text, key content.75.5426 |
-| 2 | Made a pact with Val'Ture: he takes souls over the [[Ch'Tyx]] until he drowns, and then gets a mortal life back | [[Helzbeth]], [[Val'Ture]] | Unknown | Before the MMO present | official | WAKFU 1.80 game text, key content.75.5415 |
-| 3 | Has not been with the Destroyers for some time, so they are left to themselves | [[Helzbeth]], [[Destroyers]] | Unknown | MMO present | official | WAKFU 1.80 game text, key content.75.5419 |
-| 4 | Is named when Badd'Luk lists what became of the siblings of Rushu; he would rather not speak of her | [[Badd'Luk]], [[Helzbeth]] | Unknown | MMO present | official | WAKFU 1.80 game text, key content.75.5405 |
+| 1 | Is the mistress of the [[Destroyers]] | [[Helzbeth]], [[Val'Ture]] | Unknown | Before the MMO present | official | WAKFU 1.80 game text, talk of Val'Ture |
+| 2 | Made a pact with Val'Ture: he takes souls over the [[Ch'Tyx]] until he drowns, and then gets a mortal life back | [[Helzbeth]], [[Val'Ture]] | Unknown | Before the MMO present | official | WAKFU 1.80 game text, talk of Val'Ture |
+| 3 | Has not been with the Destroyers for some time, so they are left to themselves | [[Helzbeth]], [[Destroyers]] | Unknown | MMO present | official | WAKFU 1.80 game text, talk of Val'Ture |
+| 4 | Is named when Badd'Luk lists what became of the siblings of Rushu; he would rather not speak of her | [[Badd'Luk]], [[Helzbeth]] | Unknown | MMO present | official | WAKFU 1.80 game text, talk of Badd'Luk |
 
 ## Names and translations
 
@@ -70,7 +74,5 @@ None found.
 
 ## Sources
 
-- WAKFU 1.80 game text, key content.75.5426 ([WAKFU](https://www.wakfu.com/))
-- WAKFU 1.80 game text, key content.75.5415 ([WAKFU](https://www.wakfu.com/))
-- WAKFU 1.80 game text, key content.75.5419 ([WAKFU](https://www.wakfu.com/))
-- WAKFU 1.80 game text, key content.75.5405 ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, talk of Val'Ture ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, talk of Badd'Luk ([WAKFU](https://www.wakfu.com/))

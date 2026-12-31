@@ -34,7 +34,7 @@ Source: [Wakfu Wiki: Julith](https://wakfu.wiki.gg/wiki/Julith)
 
 ## Possible explanations
 
-The wiki summary of the film may repeat the official legend told inside the story, while the film later reveals her innocence; the French Wikipedia character entry also says she was blamed wrongly. This is our guess, not a source.
+No source explains the difference. The French Wikipedia entry on the character also says that she was blamed wrongly.
 
 ## What the owner could check
 

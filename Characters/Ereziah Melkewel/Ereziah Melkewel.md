@@ -15,6 +15,8 @@ status: unknown
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Alchemist and exorcist, friend of Aguabrial"
+in_wakfu: not named
+in_dofus: named
 ---
 # Ereziah Melkewel
 
@@ -24,6 +26,8 @@ summary: "Alchemist and exorcist, friend of Aguabrial"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Named in quests or books. Nobody has checked if you can meet them |
 | Kind | Unknown |
 | People or class | Unknown |
 | Family | Unknown |
@@ -47,6 +51,8 @@ He saw through the water sprite that [[Djaul]] sent to [[Aguabrial]], and chaine
 | 3 | He trapped her in magic manacles | [[Ereziah Melkewel]] | To stop the trick | Unknown | official | [DOFUS book: Birth of Bolgrot](https://api.dofusdb.fr/documents/106) (DOFUS book, via DofusDB) |
 | 4 | With [[Aguabrial]] he weighs the hero as new guardian of the Turquoise [[Dofus]] | [[Ereziah Melkewel]], [[Aguabrial]] | Unknown | Unknown | official | [DOFUS quest: Fire Extinction](https://api.dofusdb.fr/quest-steps/2274) (via DofusDB) |
 | 5 | Ereziah says he was present at Bolgrot's birth and regrets every day that he could not prevent it | [[Ereziah Melkewel]], [[Bolgrot]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Doomin and Dragons](https://dofuswiki.fandom.com/wiki/Doomin_and_Dragons) (game text copied on the Dofus Wiki) |
+| 6 | An unnamed king says he often visited [[Ereziah Melkewel]] before taking the throne, calls Ereziah a friend and doubts Ereziah had any part in freeing [[Esra'Ruoy'Dnim]] | A king without a name, [[Ereziah Melkewel]], [[Esra'Ruoy'Dnim]] | Unknown | Before the king took the throne | reported | [DOFUS quest dialogue: Sends Shivers Down Your Spine](https://dofuswiki.fandom.com/wiki/Sends_Shivers_Down_Your_Spine) (game text copied on the Dofus Wiki) |
+| 7 | A speaker says the alchemist Ereziah Melkewel escaped the betrayals of the Protector of Descendre several times and created the famous restraints holding Esra'Ruoy'Dnim | [[Ereziah Melkewel]], [[Djaul]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Sends Shivers Down Your Spine](https://dofuswiki.fandom.com/wiki/Sends_Shivers_Down_Your_Spine) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -73,3 +79,4 @@ None found.
 - [DOFUS book: Birth of Bolgrot](https://api.dofusdb.fr/documents/106) (DOFUS book, via DofusDB)
 - [DOFUS quest: Fire Extinction](https://api.dofusdb.fr/quest-steps/2274) (via DofusDB)
 - [DOFUS quest dialogue: Doomin and Dragons](https://dofuswiki.fandom.com/wiki/Doomin_and_Dragons) (game text copied on the Dofus Wiki)
+- [DOFUS quest dialogue: Sends Shivers Down Your Spine](https://dofuswiki.fandom.com/wiki/Sends_Shivers_Down_Your_Spine) (game text copied on the Dofus Wiki)

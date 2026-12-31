@@ -31,16 +31,18 @@ summary: "A small see-through pet, once called Dot"
 
 ## Culture and history
 
-Granny Pal gives one to the player. Stones can turn Dot into a fighter, healer, archer, berserker or adventurer. The wiki says the Gemlins soaked up the flood.
+[[Mammy Pal|Granny Pal]] gives one to the player. Stones can turn Dot into a fighter, healer, archer, berserker or adventurer. The wiki says the Gemlins soaked up the flood.
 
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Granny Pal gives a young, boisterous Gemlin to the player to go along on adventures | [[Gemlin]], [[Granny Pal]] | She is no longer young | WAKFU era | official | WAKFU 1.63 game text, key content.16.12237 |
-| 2 | Stones can turn Dot into a Gemlin fighter, healer, archer, berserker or adventurer | [[Gemlin]] | By collecting fragments | WAKFU era | official | WAKFU 1.63 game text, key content.16.26550 to 26559 |
+| 1 | Granny Pal gives a young, boisterous Gemlin to the player to go along on adventures | [[Gemlin]], [[Mammy Pal\|Granny Pal]] | She is no longer young | WAKFU era | official | WAKFU 1.63 game text, description of the item “Dot”; 1.94 no longer says who gives it |
+| 2 | Stones can turn Dot into a Gemlin fighter, healer, archer, berserker or adventurer | [[Gemlin]] | By collecting fragments | WAKFU era | official | WAKFU 1.63 game text, description of the item “Constitution Stone Fragment” and description of the item “Knowledge Stone” |
 | 3 | It is a see-through creature, half Blop and half Jelly, that knows much about the flood | [[Gemlin]] | Unknown | WAKFU era | reported | [WAKFU wiki (wiki.gg): Gemlin](https://wakfu.wiki.gg/wiki/Gemlin) |
 | 4 | Gemlins worked together to soak up the flood water and took in memories nearly drowned from the Dofus era | [[Gemlin]], [[Ogrest]] | To absorb the extra water | During [[Ogrest's Chaos]] | reported | [WAKFU wiki (wiki.gg): Gemlin](https://wakfu.wiki.gg/wiki/Gemlin) |
+| 5 | The hero and Percedal save a Gemlin from bow meows at Astrub, and it joins the hero | [[Gemlin]], [[Percedal]] | It asked to be saved and offered help | MMO present | official | WAKFU 1.94 game text, scene astrub.chacha ([WAKFU](https://www.wakfu.com/)) |
+| 6 | Goultard says a Gemlin is an interesting creature that should help its companion focus their powers | [[Gemlin]], [[Goultard]] | Unknown | MMO present | official | WAKFU 1.94 game text, talk of Goultard ([WAKFU](https://www.wakfu.com/)) |
 
 ## Names and translations
 
@@ -48,7 +50,7 @@ None found.
 
 ## Changes by version
 
-None found.
+- [[WAKFU retells the hunt for Ogrest's Cult in Astrub]]
 
 ## Canon conflicts
 
@@ -60,10 +62,11 @@ None found.
 
 ## Not known
 
-- Who Granny Pal is.
+- What more there is to say about [[Mammy Pal|Granny Pal]]. Newer texts call her Mammy Pal.
 
 ## Sources
 
-- WAKFU 1.63 game text, key content.16.12237
-- WAKFU 1.63 game text, key content.16.26550 to 26559
+- WAKFU 1.63 game text, description of the item “Dot”
+- WAKFU 1.63 game text, description of the item “Constitution Stone Fragment” and description of the item “Knowledge Stone”
 - [WAKFU wiki (wiki.gg): Gemlin](https://wakfu.wiki.gg/wiki/Gemlin)
+- WAKFU 1.94 game text: talks, scenes and quests, in English and French ([WAKFU](https://www.wakfu.com/))

@@ -11,6 +11,7 @@ about: ["[[Astrub]]", "[[Ogrest's Chaos]]"]
 status: official
 source: "[WAKFU devblog: A redesigned Astrub Island](https://www.wakfu.com/en/mmorpg/news/devblog/tickets/587284-devblog-redesigned-astrub-island)"
 summary: "Astrub Island is redrawn to fit the history since DOFUS."
+big: true
 ---
 # Astrub becomes a real island again
 

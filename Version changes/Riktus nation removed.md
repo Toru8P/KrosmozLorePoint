@@ -11,6 +11,7 @@ about: ["[[Riktus Clan]]"]
 status: reported
 source: "[wiki.gg: Update 1.62](https://wakfu.wiki.gg/wiki/Update_1.62)"
 summary: "Riktus stops being a nation"
+mark: [removed from game]
 ---
 # Riktus nation removed
 

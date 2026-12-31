@@ -15,6 +15,8 @@ status: dead
 era: Age of the Dofus
 first_seen: "[[Dofus Book 1 - Julith]]"
 summary: "Bontarian Huppermage, guardian of the Ivory Dofus, who died saving Bonta"
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Jahash Jurgen
 
@@ -24,6 +26,8 @@ summary: "Bontarian Huppermage, guardian of the Ivory Dofus, who died saving Bon
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | Mortal |
 | People or class | [[Huppermages]] |
 | Family | [[Julith Jurgen]] (wife), [[Joris Jurgen]] (son), [[Bakara Jurgen]] (sister), Juvence Jurgen (father) |
@@ -33,6 +37,14 @@ summary: "Bontarian Huppermage, guardian of the Ivory Dofus, who died saving Bon
 | Died | 390 |
 | Powers | Bearer of the [[Ivory Dofus]] |
 | Appears in | [[Dofus Book 1 - Julith]], [[Julith & Jahash]] |
+
+## In the games
+
+| The model in Waven | The portrait |
+|---|---|
+| ![Jahash Jurgen in Waven](<Jahash Jurgen - Waven model.webp>) | ![Jahash Jurgen's portrait in Waven](<Jahash Jurgen - Waven dialogue.webp>) |
+
+*Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files. In Waven, the hero of the player can summon this character in a fight, as a companion. You do not play as them.*
 
 ## Story
 

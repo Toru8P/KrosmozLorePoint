@@ -15,6 +15,8 @@ first_seen: "[[DOFUS (MMORPG)]]"
 kind: mortal
 status: unknown
 summary: "Singer of Frigost said to have sculpted crystals with her voice"
+in_wakfu: not named
+in_dofus: named
 ---
 # Kallishindri
 
@@ -24,6 +26,8 @@ summary: "Singer of Frigost said to have sculpted crystals with her voice"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Named in quests or books. Nobody has checked if you can meet them |
 | Kind | Mortal |
 | People or class | Unknown |
 | Family | Unknown |

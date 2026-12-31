@@ -33,6 +33,21 @@ summary: "Creatures of the Kwismas feast, around Father Kwismas."
 
 An English wiki lists a quest to find parts of Father Kwismas' clothes among Kwismas creatures. One DOFUS book calls Father Kwismas a monster who spreads misfortune.
 
+## In the games
+
+| Comman Deer | Belva Deer | Boobytrapped Package |
+|---|---|---|
+| ![Comman Deer in WAKFU](<Comman Deer - WAKFU model.webp>) | ![Belva Deer in WAKFU](<Belva Deer - WAKFU model.webp>) | ![Boobytrapped Package in WAKFU](<Boobytrapped Package - WAKFU model.webp>) |
+
+*Pictures: WAKFU 1.80, © Ankama. Not under the vault's license. Put together from the game's files.*
+
+| Monster | Name of the map (WAKFU 1.80) |
+|---|---|
+| Comman Deer | Father Kwismas's Workshop |
+| Belva Deer | Father Kwismas's Workshop |
+| Boobytrapped Package | Father Kwismas's Workshop |
+| [[Father Kwismas]] | Trool Fair, Kwismas Island |
+
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |

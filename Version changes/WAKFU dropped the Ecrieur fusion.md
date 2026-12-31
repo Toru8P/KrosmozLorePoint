@@ -11,6 +11,7 @@ about: ["[[Sacrier (god)]]", "[[Ecaflip (god)]]"]
 status: "staff"
 source: "[JeuxOnLine interview of Tot, 2008-06-21](https://dofus.jeuxonline.info/article/2048/projets-ankama-interview-tot)"
 summary: "The fused god Ecrieur of the WAKFU plan did not reach the released game"
+big: true
 ---
 
 # WAKFU dropped the Ecrieur fusion
@@ -21,7 +22,7 @@ In June 2008 Tot said gods had merged, giving [[Sacrier (god)|Sacrier]] plus [[E
 
 ## After
 
-The released game treats them as two gods (WAKFU 1.63 game text, key fresco.description.1.6).
+The released game treats them as two gods (WAKFU 1.63 game text, text of a mural).
 
 ## Who, what, why, when
 

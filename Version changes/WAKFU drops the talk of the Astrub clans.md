@@ -9,8 +9,9 @@ before: "Master Bossowl tells newcomers that Baron Sramedi and Trouble dominate 
 after: "He no longer speaks of it. The clans are still named in dungeon lines and items."
 about: ["[[Clans of Astrub]]", "[[Astrub]]"]
 status: official
-source: "WAKFU 1.55 game text, key content.75.1763, content.75.1764; WAKFU 1.80 game text, key donjon.destin.00 ([WAKFU](https://www.wakfu.com/))"
+source: "WAKFU 1.55 game text, a talk about Clans of Astrub and a talk about WAKFU drops the talk of the Astrub clans; WAKFU 1.80 game text, talk in an Astrub dungeon ([WAKFU](https://www.wakfu.com/))"
 summary: "The quarrel of the clans is no longer explained"
+mark: [removed from game]
 ---
 # WAKFU drops the talk of the Astrub clans
 
@@ -33,4 +34,4 @@ Ankama. Who decided it, why and the exact update are Unknown. The text is in WAK
 
 ## Sources
 
-- WAKFU 1.55 game text, key content.75.1763, content.75.1764; WAKFU 1.80 game text, key donjon.destin.00 ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.55 game text, a talk about Clans of Astrub and a talk about WAKFU drops the talk of the Astrub clans; WAKFU 1.80 game text, talk in an Astrub dungeon ([WAKFU](https://www.wakfu.com/))

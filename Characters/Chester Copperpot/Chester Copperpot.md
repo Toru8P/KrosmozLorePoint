@@ -15,6 +15,8 @@ status: dead
 era: "Era of Wakfu"
 first_seen: "[[WAKFU (MMORPG)]]"
 summary: "Treasure hunter shipwrecked on the Misty Isle"
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Chester Copperpot
 
@@ -24,6 +26,8 @@ summary: "Treasure hunter shipwrecked on the Misty Isle"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | Mortal |
 | People or class | Unknown |
 | Family | Unknown |

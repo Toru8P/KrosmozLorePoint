@@ -15,6 +15,8 @@ status: alive
 era: "Era of Wakfu"
 first_seen: "[[WAKFU (MMORPG)]]"
 summary: "Sacrier who became immortal after Ogrest's Chaos"
+in_wakfu: only named
+in_dofus: not checked
 ---
 # Amara
 
@@ -24,6 +26,8 @@ summary: "Sacrier who became immortal after Ogrest's Chaos"
 
 | | |
 |---|---|
+| In WAKFU | Named in texts. We found no place where you meet them |
+| In DOFUS | Not checked |
 | Kind | Mortal turned immortal |
 | People or class | [[Sacriers]] |
 | Family | Unknown |
@@ -42,8 +46,8 @@ She punished the killer of her guild-mates, found a Phoenix egg in the enemy's l
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Became immortal with the powers of a Phoenix | [[Amara]] | Unknown | After Ogrest's Chaos | official | WAKFU 1.63 game text, key worldDescription.amara |
-| 2 | Protects adventurers on revenge missions | [[Amara]] | Unknown | Era of Wakfu | official | WAKFU 1.63 game text, key worldDescription.amara |
+| 1 | Became immortal with the powers of a Phoenix | [[Amara]] | Unknown | After Ogrest's Chaos | official | WAKFU 1.63 game text, description of Amara |
+| 2 | Protects adventurers on revenge missions | [[Amara]] | Unknown | Era of Wakfu | official | WAKFU 1.63 game text, description of Amara |
 
 ## Names and translations
 
@@ -67,5 +71,5 @@ None found.
 
 ## Sources
 
-- WAKFU 1.63 game text, key worldDescription.amara
+- WAKFU 1.63 game text, description of Amara
 - Background on the Chaos (does not mention Amara): [Krosmoz wiki FR: Chaos d'Ogrest](https://krosmoz.fandom.com/fr/wiki/Chaos_d%27Ogrest)

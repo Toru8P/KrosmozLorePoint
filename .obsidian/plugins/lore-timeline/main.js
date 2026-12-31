@@ -34,7 +34,7 @@ function readLang(app) {
 }
 
 function langButtons(parent, app, cls) {
-  const box = parent.createDiv({ cls, attr: { role: 'group', 'aria-label': tr('Language') } });
+  const box = parent.createDiv({ cls: cls + ' lore-joined', attr: { role: 'group', 'aria-label': tr('Language') } });
   for (const code in LANGS) {
     const b = box.createEl('button', { text: code.toUpperCase(), attr: { 'aria-label': LANGS[code], 'aria-pressed': String(code === lang), lang: code } });
     b.onclick = () => {
@@ -42,6 +42,28 @@ function langButtons(parent, app, cls) {
       app.workspace.trigger('lore-language', code); // the other lore plugin listens too
     };
   }
+}
+
+/** Light or dark, for the whole of Obsidian, so the notes and the plugins always match. This is Obsidian's own command. */
+function themeButton(parent, app, cls) {
+  const b = parent.createEl('button', { cls: cls + ' is-square', attr: { 'aria-label': tr('Switch between light and dark') } });
+  setIcon(b, 'sun-moon');
+  b.onclick = () => app.commands.executeCommandById('theme:toggle-light-dark');
+  // The font for readers with dyslexia. Lore Home owns it, so without Lore Home this button is hidden.
+  const easy = parent.createEl('button', { cls: cls + ' is-square lore-easy-button', text: 'Aa', attr: { 'aria-label': tr('OpenDyslexic: a font for readers with dyslexia'), 'aria-pressed': String(!!app.loadLocalStorage('lore-easy')) } });
+  easy.onclick = () => app.workspace.trigger('lore-pick-font');
+}
+
+/** The corner at the top right. It is the same in all lore plugins, so the tour is always in the same place. */
+function helpCorner(bar, app, cls, tour) {
+  const end = bar.createDiv({ cls: cls + '-bar-end' });
+  const around = end.createEl('button', { cls: cls + '-around' });
+  setIcon(around.createSpan(), 'help-circle');
+  around.appendText(tr('Show me around'));
+  around.onclick = tour;
+  themeButton(end, app, cls + '-theme');
+  langButtons(end, app, cls + '-langs');
+  return around;
 }
 
 /** A cell or date that holds only a fixed word, such as "Unknown", in the reader's language. */
@@ -61,15 +83,24 @@ function sayDate(text) {
 
 // The languages an English text has: [French, Russian]. Unreviewed translations: corrections are welcome.
 const WORDS = {
+  'Play the story': ['Lancer le récit', 'Показать историю'],
+  'Pause': ['Pause', 'Пауза'],
+  'Go on': ['Continuer', 'Продолжить'],
+  'Play again': ['Revoir', 'Показать ещё раз'],
+  'Close the story': ['Fermer le récit', 'Закрыть историю'],
+  '{0} years later': ['{0} ans plus tard', 'Прошло лет: {0}'],
+  'OpenDyslexic: a font for readers with dyslexia': ['OpenDyslexic : une police pour les lecteurs dyslexiques', 'OpenDyslexic: шрифт для людей с дислексией'],
+  'Switch between light and dark': ['Passer du clair au sombre', 'Светлая или тёмная тема'],
   'Language': ['Langue', 'Язык'],
   'Back': ['Retour', 'Назад'],
   'Next': ['Suivant', 'Далее'],
   'Previous': ['Précédent', 'Предыдущее'],
-  'Skip': ['Passer', 'Пропустить'],
+  'Stop the tour': ['Arrêter la visite', 'Закончить экскурсию'],
   'Close': ['Fermer', 'Закрыть'],
   'Clear': ['Effacer', 'Сбросить'],
-  'Open note': ['Ouvrir la note', 'Открыть заметку'],
+  'Open the note': ['Ouvrir la note', 'Открыть заметку'],
   'Show me around': ['Visite guidée', 'Экскурсия'],
+  'Reading the notes…': ['Lecture des notes…', 'Читаем заметки…'],
   'Start exploring': ['Commencer à explorer', 'Начать исследовать'],
   '{0} of {1}': ['{0} sur {1}', '{0} из {1}'],
   'Unknown': ['Inconnu', 'Неизвестно'],
@@ -81,7 +112,6 @@ const WORDS = {
   'Or let luck decide': ['Ou laissez faire le hasard', 'Или доверьтесь случаю'],
   'The notes themselves are in English.': ['Les notes elles-mêmes sont en anglais.', 'Сами заметки на английском.'],
   'Sources disagree': ['Sources en désaccord', 'Разные версии'],
-  'Year unknown': ['Année inconnue', 'Год неизвестен'],
   'official': ['officiel', 'официально'],
   'staff': ['équipe d\'Ankama', 'сотрудник Ankama'],
   'reported': ['rapporté', 'с чужих слов'],
@@ -90,6 +120,27 @@ const WORDS = {
   'View': ['Vue', 'Вид'],
   'Lore map': ['Carte du lore', 'Карта лора'],
   'Walk the story': ['Suivre l\'histoire', 'Прогулка по истории'],
+  'Story time': ['Le temps de l\'histoire', 'Время в истории'],
+  'Real time': ['Le temps réel', 'Реальное время'],
+  'Lore changes': ['Changements du lore', 'Изменения лора'],
+  'Big changes': ['Grands changements', 'Главные'],
+  'All changes': ['Tous', 'Все'],
+  'With games and series': ['Avec jeux et séries', 'С играми и сериалами'],
+  'What Ankama changed in the story, by real date. Click a change to see what was true before and after.': ['Ce qu\'Ankama a changé dans l\'histoire, par date réelle. Cliquez sur un changement pour voir l\'avant et l\'après.', 'Что Ankama меняла в истории мира, по реальным датам. Нажмите на изменение, чтобы увидеть, что было до и после.'],
+  'Before the change': ['Avant le changement', 'До изменения'],
+  'After the change': ['Après le changement', 'После изменения'],
+  'Who and why': ['Qui et pourquoi', 'Кто и почему'],
+  'About': ['À propos de', 'О ком и о чём'],
+  'Game': ['Jeu', 'Игра'],
+  'Version': ['Version', 'Версия'],
+  'Something new': ['Nouveauté', 'Новое'],
+  'Rewritten': ['Réécrit', 'Переписано'],
+  'Removed': ['Retiré', 'Убрано'],
+  'Event in the world': ['Événement du monde', 'Событие в мире'],
+  'Jump to a year': ['Aller à une année', 'Перейти к году'],
+  'Date not known': ['Date inconnue', 'Дата неизвестна'],
+  'No lore changes were found for this choice.': ['Aucun changement du lore pour ce choix.', 'Для этого выбора изменений лора не нашлось.'],
+  'This view lists what Ankama changed in the story, by the date in the real world. New games and series stand between the changes.': ['Cette vue montre ce qu\'Ankama a changé dans l\'histoire, par date réelle. Les nouveaux jeux et séries sont placés entre les changements.', 'Здесь собрано то, что Ankama меняла в истории мира, по реальным датам. Между изменениями стоят новые игры и сериалы.'],
   'Games, series and books': ['Jeux, séries et livres', 'Игры, сериалы и книги'],
   'Surprise me': ['Surprise !', 'Удиви меня'],
   'Fun fact': ['Anecdote', 'Интересный факт'],
@@ -106,12 +157,27 @@ const WORDS = {
   'Zoom in': ['Zoomer', 'Приблизить'],
   'Zoom out': ['Dézoomer', 'Отдалить'],
   'Show all': ['Tout afficher', 'Показать всё'],
+  'Lore list. Each button opens an event under its name.': ['Liste du lore. Chaque bouton ouvre un événement sous son nom.', 'Список событий. Каждая кнопка открывает событие под его названием.'],
+  'The whole story, from top to bottom': ['Toute l\'histoire, de haut en bas', 'Вся история сверху вниз'],
+  'This list is the history of the Krosmoz, from its creation at the top to the latest events at the bottom.': ['Cette liste est l\'histoire du Krosmoz, de sa création en haut aux derniers événements en bas.', 'Этот список — история Кросмоза: вверху его рождение, внизу последние события.'],
+  'Every line is an event': ['Chaque ligne est un événement', 'Каждая строка — это событие'],
+  'This one is "{0}". Tap it to open it, and tap it again to close it.': ['Celui-ci s\'appelle « {0} ». Touchez-le pour l\'ouvrir, et encore une fois pour le fermer.', 'Это событие «{0}». Нажмите, чтобы открыть его, и ещё раз, чтобы закрыть.'],
+  'Under its name you find who, where, why, and which source says so.': ['Sous son nom, vous trouvez qui, où, pourquoi, et quelle source le dit.', 'Под названием написано, кто, где, почему и из какого источника это известно.'],
+  'Tap any name on a card, and the list keeps only the events with it. Here it is {0}. Previous and Next go through them.': ['Touchez un nom sur une carte, et la liste ne garde que les événements où il apparaît. Ici, c\'est {0}. Précédent et Suivant les parcourent.', 'Нажмите на любое имя в карточке, и в списке останутся только связанные с ним события. Здесь это {0}. Кнопки «Предыдущее» и «Далее» ведут по ним.'],
+  'Jump to an era': ['Aller à une époque', 'Перейти к эпохе'],
+  'These buttons bring you straight to the start of each era.': ['Ces boutons vous mènent directement au début de chaque époque.', 'Эти кнопки сразу ведут к началу каждой эпохи.'],
+  'Jump to a kind': ['Aller à un type', 'Перейти к разделу'],
   'What the marks mean': ['Légende', 'Что значат знаки'],
   'A source gives the year': ['Une source donne l\'année', 'Год назван в источнике'],
   'Rough date from a source': ['Date approximative selon une source', 'Примерная дата из источника'],
   'No source gives a year; its place is our best guess': ['Aucune source ne donne l\'année ; sa place est notre estimation', 'Год не назван ни в одном источнике, место на линии наша оценка'],
   'Sources disagree on something': ['Les sources se contredisent sur un point', 'Источники в чём-то расходятся'],
   'A dot with a number holds several events: click it to zoom in. Its title is the event with the most connections. Distances are not to scale. The dial only shows how far along the map you are. The era names are this vault\'s own labels, and the small shapes beside them are only decoration.': ['Un point avec un nombre regroupe plusieurs événements : cliquez pour zoomer. Son titre est l\'événement qui a le plus de liens. Les distances ne sont pas à l\'échelle. Le cadran montre seulement où vous êtes sur la carte. Les noms des ères sont propres à cette base, et les petites formes à côté sont juste décoratives.', 'В точке с числом несколько событий: нажмите, чтобы приблизить. Её подпись — событие, у которого больше всего связей. Расстояния не в масштабе. Циферблат показывает только ваше место на карте. Названия эпох придуманы для этой базы, а фигурки рядом с ними просто украшение.'],
+  'Unknown ({0} - {1})': ['Inconnu ({0} - {1})', 'Неизвестно ({0} - {1})'],
+  'Unknown ({0} to {1})': ['Inconnu ({0} à {1})', 'Неизвестно (от {0} до {1})'],
+  'Unknown (before {0})': ['Inconnu (avant {0})', 'Неизвестно (до {0})'],
+  'Unknown (after {0})': ['Inconnu (après {0})', 'Неизвестно (после {0})'],
+  'Unknown (about {0})': ['Inconnu (vers {0})', 'Неизвестно (около {0})'],
   'Around year {0}': ['Vers l\'an {0}', 'Около {0} года'],
   '{0} events': [['{0} événement', '{0} événements'], ['{0} событие', '{0} события', '{0} событий']],
   'and {0} more': ['et {0} de plus', 'и ещё {0}'],
@@ -184,6 +250,7 @@ const WORDS = {
   'Pick any path to keep walking. You can always go back through the names at the top.': ['Choisissez un chemin pour continuer. Vous pouvez toujours revenir grâce aux noms en haut.', 'Выберите любой путь и идите дальше. Вернуться всегда можно по именам вверху.'],
   'Every game, series, comic and book by its real release date. Click one to see who made it, then click a maker to light up everything else they worked on.': ['Chaque jeu, série, BD et livre à sa vraie date de sortie. Cliquez dessus pour voir qui l\'a fait, puis cliquez sur un auteur pour éclairer tout ce qu\'il a fait d\'autre.', 'Все игры, сериалы, комиксы и книги по дате выхода. Нажмите, чтобы узнать создателей, а потом на автора, чтобы подсветить все его работы.'],
   'Games': ['Jeux', 'Игры'],
+  'Board and card games': ['Jeux de société et de cartes', 'Настольные и карточные игры'],
   'Series and films': ['Séries et films', 'Сериалы и фильмы'],
   'Comics and manga': ['BD et mangas', 'Комиксы и манга'],
   'Books': ['Livres', 'Книги'],
@@ -229,7 +296,8 @@ const DOT_SPACE = 24;    // pixels a dot needs
 const MAX_STACK = 4;     // more dots than this on one spot become one dot with a number
 const BANDS = ['Creation', 'Primitive Age', 'Age of the Dofus', 'Era of Wakfu'];
 const LANES = [
-  ['Games', ['mmorpg', 'video game', 'board game']],
+  ['Games', ['mmorpg', 'video game']],
+  ['Board and card games', ['board game', 'card game']],
   ['Series and films', ['series', 'special', 'film', 'short film', 'short', 'web series']],
   ['Comics and manga', ['comic', 'manga']],
   ['Books', ['artbook', 'novel', 'short story']],
@@ -359,6 +427,32 @@ function readWork({ name, path, fm, body, resolve, isMaker = () => true }) {
   };
 }
 
+/** Makes a lore change from a note in Version changes. */
+function readChange({ name, path, fm, body }) {
+  const text = k => asText(fm[k]);
+  const kind = text('kind').toLowerCase();
+  return {
+    name, path, game: text('game'), version: /^unknown$/i.test(text('version')) ? '' : text('version'), start: readDate(fm.date), date: text('date'),
+    kind: { addition: 'Something new', retcon: 'Rewritten', rewrite: 'Rewritten', rename: 'Rewritten', removal: 'Removed', 'world event': 'Event in the world' }[kind] || '',
+    before: text('before'), after: text('after'), about: text('about'), status: text('status'), source: text('source'), summary: text('summary'),
+    big: /^true$/i.test(text('big')), story: section(body, 'Who, what, why, when'), unknown: [],
+  };
+}
+
+/** Lore changes, and the games, series and films that came out between them, year by year. What has no date stands at the end (year 0). */
+function yearsOf(changes, works = []) {
+  const shown = works.filter(w => w.start && (w.lane === 0 || w.lane === 2));
+  const all = [...changes.map(change => ({ change, at: change.start })), ...shown.map(work => ({ work, at: work.start }))]
+    .sort((a, b) => (a.at ? a.at.from : Infinity) - (b.at ? b.at.from : Infinity) || (a.work ? 0 : 1) - (b.work ? 0 : 1) || (a.work || a.change).name.localeCompare((b.work || b.change).name));
+  const years = new Map();
+  for (const one of all) {
+    const year = one.at ? Math.floor(one.at.from) : 0;
+    if (!years.has(year)) years.set(year, []);
+    years.get(year).push(one);
+  }
+  return [...years].map(([year, items]) => ({ year, items }));
+}
+
 /** Gives each work the first row of its lane where its bar and title fit. */
 function packWorks(works, xOf, titleWidth) {
   const lanes = LANES.map(() => []);
@@ -373,6 +467,21 @@ function packWorks(works, xOf, titleWidth) {
     placed.push({ work: w, x, width, row });
   }
   return { placed, rows: lanes.map(l => l.length) };
+}
+
+/** What the dial says: the year of an event, or "Unknown" with the nearest known years before and after it. */
+function dialYear(events, near) {
+  const year = e => String(Math.trunc(e.year));
+  if (near.precision !== 'placed') return tr('Around year {0}', year(near));
+  const at = events.indexOf(near);
+  const known = e => e.precision !== 'placed';
+  const from = events.slice(0, at).reverse().find(known), to = events.slice(at + 1).find(known);
+  if (!from && !to) return tr('Unknown');
+  if (!from) return tr('Unknown (before {0})', year(to));
+  if (!to) return tr('Unknown (after {0})', year(from));
+  if (year(from) === year(to)) return tr('Unknown (about {0})', year(from));
+  // A minus sign next to a dash is hard to read, so years before 0 get a word between them.
+  return tr(from.year < 0 ? 'Unknown ({0} to {1})' : 'Unknown ({0} - {1})', year(from), year(to));
 }
 
 function gapSize(years) {
@@ -504,22 +613,188 @@ function surprise(pool, seen, current) {
   return pick;
 }
 
-const fold = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
+/* >>> The search of the lore plugins. The same lines stand in all eight, so a name is found by the same rules everywhere. */
 
-function search(index, query, max = 12) {
-  const q = fold(query);
-  if (!q) return [];
-  const hits = [];
-  for (const item of index) {
-    const title = fold(item.title);
-    const other = item.names.find(n => fold(n).includes(q));
-    const score = title === q ? 0 : title.startsWith(q) ? 1 : title.includes(q) ? 2 : other ? 3 : -1;
-    if (score >= 0) hits.push({ ...item, score, other: score === 3 ? other : '' });
-  }
-  return hits.sort((a, b) => a.score - b.score || a.title.length - b.title.length).slice(0, max);
+const plainKeys = new Map();
+/** Letters and numbers only: "Xélor's" and "xelor s" are the same, and so are "Ёж" and "еж". */
+function plainKey(text) {
+  if (!plainKeys.has(text)) plainKeys.set(text, asText(text).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/œ/g, 'oe').replace(/æ/g, 'ae').replace(/[^\p{L}\p{N}]+/gu, ' ').trim());
+  return plainKeys.get(text);
 }
 
-const logic = { WORDS, PLURALS, tr, sayDate, localName, speak: code => { lang = code; }, MIN_GAP, MAX_GAP, MAX_ZOOM, asText, readYear, parseLinks, tokens, rowLinks, stillUnknown, readEvent, layout, clusters, labelRows, compactRows, headline, walkPaths, surprise, search, LANES, section, tableRows, readDate, readWork, packWorks, readFacts };
+/** How many slips lie between two words, up to `most`: a wrong, a missing or an extra letter, or two that changed places. */
+function slips(a, b, most) {
+  if (Math.abs(a.length - b.length) > most) return most + 1;
+  let older = [], old = Array.from({ length: b.length + 1 }, (_, j) => j);
+  for (let i = 1; i <= a.length; i++) {
+    const now = [i];
+    for (let j = 1; j <= b.length; j++) {
+      now[j] = Math.min(old[j] + 1, now[j - 1] + 1, old[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+      if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) now[j] = Math.min(now[j], older[j - 2] + 1);
+    }
+    if (Math.min(...now) > most) return most + 1;
+    older = old;
+    old = now;
+  }
+  return Math.min(old[b.length], most + 1);
+}
+
+/** The slips in a typed word, for the word of these that is nearest, or 9. Short words and numbers must be right. */
+function nearestWord(typed, words) {
+  const most = /\d/.test(typed) || typed.length < 4 ? 0 : typed.length < 8 ? 1 : 2;
+  let best = 9;
+  for (const w of words) {
+    if (w.startsWith(typed)) return 0;
+    if (!most) continue;
+    best = Math.min(best, slips(typed, w, most), w.length > typed.length ? slips(typed, w.slice(0, typed.length), most) : 9);
+  }
+  return best > most ? 9 : best;
+}
+
+/** How well a typed text fits one of the names: { rank, as }, or null. A lower rank is better. `loose` forgives slips. */
+function fitNames(names, typed, loose = false) {
+  const q = plainKey(typed), words = q.split(' ');
+  if (!q) return null;
+  let found = null;
+  names.forEach((name, i) => {
+    const k = plainKey(name), own = k.split(' ');
+    let rank = k === q ? 0 : k.startsWith(q) ? 2 : (' ' + k).includes(' ' + q) ? 4 : words.every(w => own.some(o => o.startsWith(w))) ? 5 : k.includes(q) ? 6 : words.every(w => k.includes(w)) ? 7 : 99;
+    if (rank === 99 && loose) {
+      const off = words.map(w => nearestWord(w, own));
+      if (!off.includes(9)) rank = 10 + off.reduce((a, b) => a + b, 0) + (words.length === own.length ? 0 : .3);
+    }
+    if (rank < 99 && (!found || rank + (i ? .5 : 0) < found.rank)) found = { rank: rank + (i ? .5 : 0), as: name };
+  });
+  return found;
+}
+
+/** The things with a fitting name, the best first: [{ item, rank, as, loose }]. Slips are only forgiven when nothing else fits. */
+function findNamed(items, typed, namesOf, then = () => 0) {
+  items = [...items]; // some lists can only be walked through once
+  for (const loose of [false, true]) {
+    const out = [];
+    for (const item of items) { const fit = fitNames(namesOf(item), typed, loose); if (fit) out.push({ item, ...fit, loose }); }
+    if (out.length) return out.sort((a, b) => a.rank - b.rank || then(a.item, b.item));
+  }
+  return [];
+}
+
+/** The things with every typed word somewhere in their text, in the order they had. Slips again only when nothing else fits. */
+function siftBy(items, typed, textOf) {
+  const words = plainKey(typed).split(' ').filter(Boolean);
+  if (!words.length) return items;
+  const strict = items.filter(x => { const k = plainKey(textOf(x)); return words.every(w => k.includes(w)); });
+  return strict.length ? strict : items.filter(x => { const own = plainKey(textOf(x)).split(' '); return words.every(w => nearestWord(w, own) < 9); });
+}
+/* ---- One game at a time. Lore Home holds the choice, and every plugin asks here what belongs to it. ---- */
+
+const GAMES = ['WAKFU', 'DOFUS', 'Waven'];
+/** Works whose name does not say to which game they belong. Works of all games, such as Krosmaster, are left out on purpose. */
+const WORLD_OF = {
+  WAKFU: ['Boufbowl (comic)', 'Lance Dur (series)', 'Maskemane (comic)', 'Noximilien the Watchmaker (special)', 'Ogrest (manga)', 'Ogrest the Legend', 'One More Gate', 'Oropo Battle for the Eliacube', 'Remington (comic)', 'Shak Shaka', 'Goultard Bazar'],
+  DOFUS: ['Eliocalypse - L\'enfant lumiere', 'Goultard Bazar', 'Goultard the Barbarian', 'Hyrkul le tendancieux', 'Julith & Jahash', 'MaxiMini', 'Pandala (comic)', 'The Chronicles of Ecaron', 'Trool Park', 'Welsh & Shedar'],
+  Waven: ['Lance Dur (series)'],
+};
+
+/** The game the reader picked, or '' for all of them. */
+function chosenGame(app) {
+  const game = app.loadLocalStorage && app.loadLocalStorage('lore-game');
+  return GAMES.includes(game) ? game : '';
+}
+
+/** The games a text names. The names of the ages do not count: "Era of Wakfu" is a time, not the game. */
+function gamesNamed(text) {
+  const words = [text].flat(3).map(v => v == null ? '' : String(v)).join(' | ').replace(/\b(age|era) of (the )?(wakfu|dofus|waven)\b/gi, '');
+  return GAMES.filter(g => new RegExp(g, 'i').test(words) || WORLD_OF[g].some(work => words.includes(work)));
+}
+
+/** The games a note belongs to: what its properties say, else the works it links to, else the age it is about. */
+function gamesOf(app, file, deep = true) {
+  const { metadataCache: mc } = app;
+  const fm = (mc.getFileCache(file) || {}).frontmatter || {};
+  const age = String(fm.era || '');
+  const byAge = /creation|primitive/i.test(age) ? GAMES : [/dofus/i.test(age) && 'DOFUS', /wakfu/i.test(age) && 'WAKFU', (/waven/i.test(age) || Number(fm.sort_year) >= 1000) && 'Waven'].filter(Boolean);
+  const linked = () => gamesNamed(Object.keys((mc.resolvedLinks || {})[file.path] || {}).filter(p => p.startsWith('Sources/')).map(p => p.split('/').pop().slice(0, -3)));
+  const one = (...lists) => [...new Set(lists.flat())];
+  switch (fm.type) {
+    case 'quest': case 'item': case 'spells': case 'map': case 'transcription': return gamesNamed(fm.work);
+    case 'version-change': return gamesNamed(fm.game);
+    case 'source': return gamesNamed(file.basename);
+    case 'creator': case 'company': return one(gamesNamed(fm.works), linked());
+    case 'event': return one(byAge, gamesNamed([file.basename, fm.source, fm.first_seen]), linked()); // the beginning belongs to all
+    case 'conflict': case 'statement': case 'community': {
+      const about = deep ? [fm.about].flat(2).map(a => String(a || '').match(/\[\[([^\]|#]+)/)).filter(Boolean).map(m => mc.getFirstLinkpathDest(m[1], file.path)).filter(Boolean) : [];
+      return one(linked(), ...about.map(f => gamesOf(app, f, false)));
+    }
+  }
+  const shown = ((mc.getFileCache(file) || {}).embeds || []).map(e => (String(e.link).match(/ - (WAKFU|DOFUS|Waven) (?:model|dialogue)/) || [])[1]).filter(Boolean); // a picture out of that game
+  const met = value => value && !['not checked', 'not named'].includes(String(value));
+  const said = one(met(fm.in_wakfu) ? ['WAKFU'] : [], met(fm.in_dofus) ? ['DOFUS'] : [], shown, gamesNamed(fm.first_seen));
+  if (said.length) return said;
+  const cited = linked();
+  if (cited.length || !deep) return cited.length ? cited : byAge;
+  const told = Object.keys(mc.resolvedLinks || {}).filter(p => /^(Quests|Items|Spells|Transcriptions)\//.test(p) && mc.resolvedLinks[p][file.path]).map(p => app.vault.getFileByPath && app.vault.getFileByPath(p)).filter(Boolean);
+  return one(byAge, ...told.map(f => gamesOf(app, f, false))); // the quests and scenes that speak of it
+}
+
+/** No big movements: the reader picked the light mode on the home page, or the device asks for it. */
+const isCalm = doc => doc.body.classList.contains('lore-light') || doc.defaultView.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/** Only the notes of the picked game, or all of them. */
+function ofGame(app, files) {
+  const game = chosenGame(app);
+  return game ? files.filter(file => gamesOf(app, file).includes(game)) : files;
+}
+
+/* ---- The line that fills while the notes are read. No numbers and no text, a screen reader hears what it is. ---- */
+
+/** Fills the line up to this share, from 0 to 1. It never goes back. */
+function fillLine(view, share) {
+  if (!view.lineEl || !view.lineEl.isConnected) {
+    view.lineEl = view.contentEl.createDiv({ cls: 'lore-load', attr: { role: 'progressbar', 'aria-label': tr('Reading the notes…'), 'aria-valuemin': '0', 'aria-valuemax': '100' } });
+    view.lineEl.createDiv({ cls: 'lore-load-part' });
+  }
+  view.lineAt = Math.max(view.lineAt || 0, Math.min(share, 1));
+  view.lineEl.setAttribute('aria-valuenow', String(Math.round(view.lineAt * 100)));
+  view.lineEl.firstElementChild.style.transform = `scaleX(${view.lineAt})`;
+}
+
+function endLine(view) {
+  if (view.lineEl) view.lineEl.remove();
+  view.lineEl = null;
+  view.lineAt = 0;
+}
+
+/** How many of the notes Obsidian knows already, from 0 to 1. Before the window stands, it has not even counted them. */
+function shareKnown(app) {
+  const files = app.vault.getMarkdownFiles();
+  if (app.workspace.layoutReady === false) return Math.min(files.length ? files.filter(f => app.metadataCache.getFileCache(f)).length / files.length : 0, .99);
+  return files.length ? files.filter(f => app.metadataCache.getFileCache(f)).length / files.length : 1;
+}
+
+/** Waits until Obsidian knows every note. `most` is the part of the line this fills, when the plugin has more to read afterwards. */
+async function waitForNotes(view, most = 1) {
+  if (view.notesKnown) return;
+  let share = shareKnown(view.app), last = -1, still = 0;
+  while (share < 1 && still < 60) { // a file that can never be read must not hold the page for more than some seconds
+    fillLine(view, share * most);
+    still = share === last ? still + 1 : 0;
+    last = share;
+    await new Promise(done => window.setTimeout(done, 80));
+    if (!view.contentEl.isConnected) break; // the tab was closed
+    share = shareKnown(view.app);
+  }
+  view.notesKnown = true;
+}
+/* <<< */
+
+function search(index, query, max = 12) {
+  const kinds = ['thread', 'event', 'work', 'change', 'maker'];
+  return findNamed(index, query, item => [item.title, ...item.names], (a, b) => kinds.indexOf(a.kind) - kinds.indexOf(b.kind) || a.title.length - b.title.length)
+    .slice(0, max).map(({ item, rank, as }) => ({ ...item, score: rank, other: as === item.title ? '' : as }));
+}
+
+const logic = { WORDS, PLURALS, tr, sayDate, localName, speak: code => { lang = code; }, MIN_GAP, MAX_GAP, MAX_ZOOM, asText, readYear, parseLinks, tokens, rowLinks, stillUnknown, readEvent, layout, dialYear, clusters, labelRows, compactRows, headline, walkPaths, surprise, search, LANES, section, tableRows, readDate, readWork, packWorks, readFacts, readChange, yearsOf };
 
 /* ----------------------------------------------------------------- 2. Screen */
 
@@ -541,6 +816,7 @@ const sayMedium = w => WORDS[w.medium] ? tr(w.medium) : w.medium;
 const HINTS = {
   map: 'Every dot is something that happened. Click one to read it, or click a name to follow it through history. No idea where to start? Press Surprise me.',
   walk: 'Pick any path to keep walking. You can always go back through the names at the top.',
+  changes: 'What Ankama changed in the story, by real date. Click a change to see what was true before and after.',
   works: 'Every game, series, comic and book by its real release date. Click one to see who made it, then click a maker to light up everything else they worked on.',
 };
 // Small shapes, centred on 0,0. Decoration for names and buttons only: an event is always a plain dot,
@@ -575,6 +851,12 @@ function drawDot(parent, e, x, y) {
   return g;
 }
 
+const baseOf = path => path.split('/').pop().replace(/\.md$/, '');
+/** How long an event stays while the story plays: long enough to read its sentence twice. */
+const readingTime = text => clamp(2800 + text.length * 48, 3800, 8500);
+/** The years between two events, when a source gives both. */
+const yearsBetween = (a, b) => a && a.precision !== 'placed' && b.precision !== 'placed' ? Math.floor(b.year) - Math.floor(a.year) : 0;
+
 class TimelineView extends ItemView {
   constructor(leaf, plugin) {
     super(leaf);
@@ -592,6 +874,9 @@ class TimelineView extends ItemView {
     this.work = null;       // chosen game, series, book...
     this.maker = null;      // { key, works }
     this.seenWorks = new Set();
+    this.changes = [];
+    this.change = null;     // chosen lore change
+    this.seenChanges = new Set();
     this.called = new Map(); // names in the reader's language
     this.seenFacts = new Set();
     this.tour = null;       // { steps, at } while the reader is shown around
@@ -628,14 +913,19 @@ class TimelineView extends ItemView {
   async load_() {
     const { metadataCache: mc, vault } = this.app;
     const run = this.run = (this.run || 0) + 1;
-    const files = vault.getMarkdownFiles().filter(f => /^(Events|Sources)\//.test(f.path));
+    this.reading = true; // until this is over, show() waits: the notes here may still be those of another game
+    await waitForNotes(this);
+    if (run !== this.run) return; // a newer reading has started
+    const files = ofGame(this.app, vault.getMarkdownFiles()).filter(f => /^(Events|Sources|Version changes)\//.test(f.path));
     const read = [];
     const works = [];
+    const changes = [];
     let left = 0;
     for (const f of files) {
       const cache = mc.getFileCache(f);
       const fm = cache && cache.frontmatter;
-      if (!fm || (fm.type !== 'event' && fm.type !== 'source')) continue;
+      if (!fm || !['event', 'source', 'version-change'].includes(fm.type)) continue;
+      if (fm.type === 'version-change') { changes.push(readChange({ name: f.basename, path: f.path, fm, body: await vault.cachedRead(f) })); continue; }
       const target = link => mc.getFirstLinkpathDest(link, f.path);
       const resolve = link => { const to = target(link); return to ? to.basename : link; };
       if (fm.type === 'source') {
@@ -648,6 +938,10 @@ class TimelineView extends ItemView {
         const to = target(l.link.split('#')[0]);
         if (to && to.path.startsWith('Conflicts/')) conflicts.set(to.path, to);
       }
+      for (const path in (mc.resolvedLinks || {})[f.path] || {}) { // the online version knows the links only this way
+        const to = path.startsWith('Conflicts/') && !conflicts.has(path) && vault.getAbstractFileByPath(path);
+        if (to) conflicts.set(path, to);
+      }
       const e = readEvent({
         name: f.basename, path: f.path, fm, body: await vault.cachedRead(f),
         resolve,
@@ -658,7 +952,8 @@ class TimelineView extends ItemView {
       });
       if (e) read.push(e); else left++;
     }
-    if (run !== this.run) return; // a newer reading has started
+    if (run !== this.run) return;
+    endLine(this);
 
     // Keep the same event in the middle of the screen when notes change.
     const mid = this.zoom ? (this.width / 2 - this.tx) / this.zoom : 0;
@@ -676,12 +971,20 @@ class TimelineView extends ItemView {
     }
     this.selected = this.selected && again(this.selected.name);
     this.trail = this.trail.filter(again);
+    const told = thread => thread ? thread.events.map(e => e.name).join('\n') : '';
+    const before = told(this.thread);
     if (this.thread) this.thread = this.makeThread(this.thread.key);
+    if (this.life && (!this.thread || told(this.thread) !== before)) this.stopLife(); // another game or a changed note: the story is no longer the one being played
     this.works = works.sort((a, b) => (a.start ? a.start.from : Infinity) - (b.start ? b.start.from : Infinity) || a.name.localeCompare(b.name));
     this.work = this.work && this.works.find(w => w.name === this.work.name) || null;
     if (this.maker) this.maker = this.makeMaker(this.maker.key);
+    this.changes = changes;
+    this.change = this.change && changes.find(c => c.name === this.change.name) || null;
     this.makeIndex();
+    this.reading = false;
     this.render();
+    const spot = this.wantedSpot; // another plugin sent the reader here before the notes were read
+    if (spot) { this.wantedSpot = ''; this.show(spot); }
   }
 
   /** What a note is called in the reader's language. */
@@ -693,6 +996,7 @@ class TimelineView extends ItemView {
 
   /** Draws everything again in the language that was picked. */
   async speak() {
+    this.stopLife();
     const had = this.barEl.contains(this.barEl.ownerDocument.activeElement);
     if (this.tour) this.endTour();
     this.observer.disconnect();
@@ -725,6 +1029,7 @@ class TimelineView extends ItemView {
       ...[...count].map(([key, n]) => ({ kind: 'thread', title: key, names: names(key), note: tr('Follow through {0} events', n) })),
       ...this.events.map(e => ({ kind: 'event', title: e.name, names: names(e.name), note: said(e.when) })),
       ...this.works.map(w => ({ kind: 'work', title: w.name, names: names(w.name), note: `${sayMedium(w)}, ${sayRelease(w.released)}` })),
+      ...this.changes.map(c => ({ kind: 'change', title: c.name, names: names(c.name), note: `${tr('Lore changes')}, ${c.start ? sayDate(c.date) : tr('Date not known')}` })),
       ...[...new Set(this.works.flatMap(w => w.makers))].map(key => {
         const n = this.makeMaker(key).works.length;
         return { kind: 'maker', title: key, names: names(key), note: tr('Made {0} works', n) };
@@ -745,6 +1050,7 @@ class TimelineView extends ItemView {
   /* ---- actions ---- */
 
   setMode(mode) {
+    this.stopLife();
     if (mode === this.mode) return;
     this.mode = mode;
     this.plugin.settings.mode = mode;
@@ -764,6 +1070,17 @@ class TimelineView extends ItemView {
     if (w) this.live.setText(`${this.call(w.name)}. ${sayRelease(w.released)}`);
   }
 
+  selectChange(c) {
+    this.change = c;
+    if (c) this.seenChanges.add(c.name);
+    const { settings } = this.plugin;
+    if (c && !c.big && !settings.all) { settings.all = true; this.plugin.saveData(settings); this.changesFor = ''; }
+    if (this.mode !== 'changes') { this.setMode('changes'); return; }
+    this.renderChangeCard();
+    this.drawChanges();
+    if (c) this.live.setText(`${this.call(c.name)}. ${c.start ? sayDate(c.date) : tr('Date not known')}`);
+  }
+
   startMaker(key) {
     this.maker = this.makeMaker(key);
     if (key && !this.maker) { // for example a character in a voice credit
@@ -777,7 +1094,8 @@ class TimelineView extends ItemView {
   }
 
   select(e, fly = true) {
-    if (this.mode === 'works') this.setMode('map');
+    this.stopLife();
+    if (this.mode === 'works' || this.mode === 'changes') this.setMode('map');
     this.selected = e;
     if (e) this.seen.add(e.name);
     if (this.mode === 'walk') {
@@ -793,6 +1111,7 @@ class TimelineView extends ItemView {
   }
 
   startThread(key) {
+    this.stopLife();
     this.thread = this.makeThread(key);
     if (!this.thread) return;
     if (this.mode !== 'map') {
@@ -807,7 +1126,125 @@ class TimelineView extends ItemView {
     this.showRange(at[0].x, at[at.length - 1].x);
   }
 
+  /* ---- The story of a name, played like a short film ---- */
+
+  startLife(key) {
+    this.startThread(key);
+    if (!this.thread || this.thread.events.length < 2) return;
+    this.life = { at: 0, on: !this.contentEl.win.matchMedia('(prefers-reduced-motion: reduce)').matches }; // a device that asks for less movement lets the reader turn the pages. The light mode plays on, without flights
+    this.contentEl.addClass('is-life');
+    this.lifeEl.setAttr('aria-label', this.call(key));
+    this.lifeEl.show();
+    this.lifeEl.onclick = ev => { if (ev.target.closest('.lore-door') && this.life && this.life.on) this.lifeEl.querySelector('.lt-main').click(); }; // time to read what was hidden
+    this.lifeEl.onkeydown = ev => {
+      const by = { ArrowLeft: -1, ArrowRight: 1 }[ev.key];
+      if (ev.key === 'Escape') { ev.stopPropagation(); this.leaveLife(); } else if (by) { ev.preventDefault(); this.lifeTo(this.life.at + by); }
+    };
+    this.lifeTo(0);
+    this.lifeEl.querySelector('.lt-main').focus({ preventScroll: true });
+  }
+
+  /** Ends the film. The event it stood at stays open, with its whole card. */
+  leaveLife() {
+    const e = this.selected;
+    this.stopLife();
+    this.select(e, false);
+    const b = this.threadEl.querySelector('.lt-play');
+    if (b) b.focus({ preventScroll: true });
+  }
+
+  stopLife() {
+    if (!this.life) return;
+    this.life = null;
+    this.contentEl.removeClass('is-life');
+    this.lifeEl.empty();
+    this.lifeEl.hide();
+  }
+
+  lifeTo(at) {
+    const { life, thread: { events }, lifeEl: el } = this;
+    if (at < 0 || at >= events.length) return;
+    const e = events[at], old = this.selected && at ? events[at - 1] : null, last = at === events.length - 1;
+    const held = el.contains(el.ownerDocument.activeElement) && el.ownerDocument.activeElement.dataset.do;
+    life.at = at;
+    this.selected = e;
+    this.seen.add(e.name);
+    this.renderCard();
+    this.measure();
+    this.drawMap();
+    this.flyTo(e);
+
+    el.empty();
+    const bar = el.createDiv({ cls: 'lt-life-bar', attr: { 'aria-hidden': 'true' } });
+    events.forEach((one, i) => { const part = bar.createDiv({ cls: i < at ? 'is-done' : '' }); part.createDiv(); });
+    const now = bar.children[at].firstElementChild;
+    const text = el.createDiv({ cls: 'lt-life-text' });
+    const when = text.createDiv({ cls: 'lt-life-when' });
+    const year = when.createEl('strong');
+    this.countTo(year, old, e);
+    const gap = yearsBetween(old, e);
+    if (gap > 1) when.createSpan({ cls: 'lt-soft', text: tr('{0} years later', gap) });
+    const place = tokens(e.where).map(t => t.t === 'note' && t.text === t.to ? this.call(t.to) : t.text).join('');
+    if (place && !/^(unknown|none)$/i.test(place)) when.createSpan({ cls: 'lt-soft lt-life-place', text: place });
+    text.createEl('h2', { text: this.call(e.name) });
+    text.createEl('p', { text: tokens(e.summary).map(t => t.text).join('') });
+
+    const row = el.createDiv({ cls: 'lt-life-row' });
+    const button = (id, icon, label, run, cls = '', wide = false) => {
+      const b = row.createEl('button', { cls, attr: { 'data-do': id, ...(!wide && { 'aria-label': label }) } });
+      setIcon(b.createSpan(), icon);
+      if (wide) b.createSpan({ text: label });
+      b.onclick = run;
+      return b;
+    };
+    button('back', 'chevron-left', tr('Previous'), () => this.lifeTo(at - 1)).disabled = !at;
+    const main = button('main', 'pause', tr('Pause'), () => {
+      if (life.over) { life.over = false; life.on = true; this.lifeTo(0); return; }
+      life.on = !life.on;
+      say();
+    }, 'lt-main', true);
+    button('next', 'chevron-right', tr('Next'), () => this.lifeTo(at + 1)).disabled = last;
+    row.createSpan({ cls: 'lt-soft', text: tr('{0} of {1}', at + 1, events.length) });
+    button('note', 'file-text', tr('Open the note'), () => { life.on = false; say(); this.openNote(e.path); });
+    button('close', 'x', tr('Close the story'), () => this.leaveLife());
+    const say = () => {
+      setIcon(main.firstElementChild, life.on ? 'pause' : 'play');
+      main.lastElementChild.setText(life.over ? tr('Play again') : life.on ? tr('Pause') : tr('Go on'));
+      now.style.animationPlayState = life.on ? 'running' : 'paused';
+    };
+    // The line that fills is the clock: when it is full, the next event comes. A hidden tab stops it.
+    now.addClass('is-now');
+    now.style.animationDuration = `${readingTime(e.summary)}ms`;
+    now.onanimationend = () => {
+      if (this.life !== life || life.at !== at) return;
+      if (!last) { this.lifeTo(at + 1); return; }
+      life.on = false;
+      life.over = true;
+      say();
+    };
+    life.over = false;
+    say();
+    if (held) { const b = row.querySelector(`[data-do="${held}"]:not(:disabled)`) || main; b.focus({ preventScroll: true }); }
+    this.live.setText(`${this.call(e.name)}. ${said(e.when)}`);
+  }
+
+  /** The year runs from the last event to this one, when both are plain numbers. */
+  countTo(el, old, e) {
+    const text = said(e.when) || tr('No date given'), number = v => /^-?\d+$/.test(v) ? Number(v) : null;
+    const a = old && number(old.when), b = number(e.when), win = this.contentEl.win;
+    el.setText(text);
+    if (a === null || b === null || !old || a === b || this.calm()) return;
+    const start = win.performance.now();
+    const frame = now => {
+      const t = clamp((now - start) / 700, 0, 1);
+      el.setText(String(Math.round(a + (b - a) * (1 - Math.pow(1 - t, 3)))));
+      if (t < 1 && el.isConnected) win.requestAnimationFrame(frame);
+    };
+    frame(start);
+  }
+
   clearThread() {
+    this.stopLife();
     if (this.mode === 'works') { this.startMaker(null); return; }
     this.thread = null;
     this.renderThread();
@@ -836,6 +1273,11 @@ class TimelineView extends ItemView {
   }
 
   surpriseMe() {
+    if (this.mode === 'changes') {
+      const c = surprise(this.shownChanges(), this.seenChanges, this.change && this.change.name);
+      if (c) this.selectChange(c);
+      return;
+    }
     if (this.mode === 'works') {
       const w = surprise(this.maker ? this.maker.works : this.works, this.seenWorks, this.work && this.work.name);
       if (w) this.selectWork(w);
@@ -847,6 +1289,25 @@ class TimelineView extends ItemView {
 
   openNote(path) { this.app.workspace.openLinkText(path, '', 'tab'); }
 
+  /** The row under a card: the same thing in the other lore plugins, the way back, and the bookmark. Lore Home draws it. */
+  seeIn(el, path, key = path, label = '', only = null) { this.app.workspace.trigger('lore-places', { el, path, key, label, only, view: VIEW }); }
+
+  /** Another lore plugin sends the reader to an event, a work, or the path of a person or place. */
+  show(path) {
+    if (!this.events.length || this.reading) { this.wantedSpot = path; return; }
+    if (path.startsWith('play:')) { this.startLife(baseOf(path)); return; }
+    if (path === 'changes') { if (this.mode === 'changes') this.selectChange(null); else { this.change = null; this.setMode('changes'); } return; }
+    const change = this.changes.find(c => c.path === path);
+    if (change) { this.selectChange(change); return; }
+    const event = this.events.find(e => e.path === path);
+    const work = this.works.find(w => w.path === path);
+    if (event) { this.select(event); return; }
+    if (work) { this.selectWork(work); return; }
+    this.selected = null;
+    this.startThread(baseOf(path));
+  }
+
+
   /* ---- fixed parts ---- */
 
   build() {
@@ -855,33 +1316,38 @@ class TimelineView extends ItemView {
     root.addClass('lore-timeline');
 
     root.toggleClass('is-ru', lang === 'ru');
-    const bar = this.barEl = root.createDiv('lt-bar');
-    const label = bar.createEl('label', { text: tr('View') + ' ' });
+    this.barEl = root.createDiv('lt-bar');
+    const bar = this.barEl.createDiv('lt-bar-left');
+    const label = bar.createEl('label');
+    label.createSpan({ cls: 'lt-view-word', text: tr('View') + ' ' });
     this.modeEl = label.createEl('select', { cls: 'dropdown' });
-    this.modeEl.createEl('option', { text: tr('Lore map'), value: 'map' });
-    this.modeEl.createEl('option', { text: tr('Walk the story'), value: 'walk' });
-    this.modeEl.createEl('option', { text: tr('Games, series and books'), value: 'works' });
+    const story = this.modeEl.createEl('optgroup', { attr: { label: tr('Story time') } });
+    story.createEl('option', { text: tr('Lore map'), value: 'map' });
+    story.createEl('option', { text: tr('Walk the story'), value: 'walk' });
+    const real = this.modeEl.createEl('optgroup', { attr: { label: tr('Real time') } });
+    real.createEl('option', { text: tr('Lore changes'), value: 'changes' });
+    real.createEl('option', { text: tr('Games, series and books'), value: 'works' });
     this.modeEl.onchange = () => this.setMode(this.modeEl.value);
     this.buildSearch(bar);
-    const lucky = bar.createDiv('lt-lucky');
+    const lucky = bar.createDiv('lt-lucky lore-joined');
     const dice = lucky.createEl('button', { cls: 'lt-main' });
     const egg = svg(dice, 'svg', { viewBox: '-10 -11 20 21', width: 18, height: 19, class: 'lt-surprise-egg', 'aria-hidden': 'true' });
     svg(egg, 'path', { d: ERA_SHAPES[2] });
-    dice.createSpan({ text: tr('Surprise me') });
+    dice.createSpan({ cls: 'lt-lucky-word', text: tr('Surprise me') });
     dice.onclick = () => {
       if (!this.calm()) egg.animate([{ transform: 'rotate(0)' }, { transform: 'rotate(-18deg)' }, { transform: 'translateY(-7px) rotate(14deg)' }, { transform: 'scale(1.15,.8)' }, { transform: 'none' }], { duration: 420, easing: 'ease-out' });
       this.surpriseMe();
     };
 
     lucky.createEl('button', { text: tr('Fun fact') }).onclick = () => this.funFact();
-    bar.createEl('button', { text: tr('Show me around') }).onclick = () => this.startTour();
-
-    langButtons(bar, this.app, 'lt-langs');
+    helpCorner(this.barEl, this.app, 'lt', () => this.startTour());
 
     this.threadEl = root.createDiv('lt-thread');
     this.hintEl = root.createDiv('lt-hint');
     this.noticeEl = root.createDiv('lt-notice');
     this.bodyEl = root.createDiv('lt-body');
+    this.lifeEl = root.createDiv({ cls: 'lt-life', attr: { role: 'group' } });
+    this.lifeEl.hide();
     this.factEl = root.createDiv({ cls: 'lt-fact', attr: { 'aria-live': 'polite' } });
     this.factEl.hide();
     this.tourEl = root.createDiv('lt-tour');
@@ -894,9 +1360,12 @@ class TimelineView extends ItemView {
     this.live = root.createDiv({ cls: 'lt-live', attr: { 'aria-live': 'polite' } });
 
     this.observer = new ResizeObserver(() => {
+      if (!root.clientWidth) return; // the tab is hidden: a width of 0 says nothing about the screen
       root.toggleClass('is-narrow', root.clientWidth < 700);
+      if (this.mode === 'map' && this.mapEl && this.listed !== this.slim()) { this.render(); return; }
       if (this.tour) this.placeTour();
-      if (this.mode === 'works') { this.drawWorks(); return; }
+      if (this.mode === 'works') { if (this.worksEl && this.listed !== this.slim()) this.render(); else this.drawWorks(); return; }
+      if (this.mode === 'changes') { if (this.changesEl && this.listed !== this.slim()) this.render(); return; }
       if (this.mode !== 'map' || !this.mapEl) return;
       const w = this.width;
       const all = w && this.zoom <= this.fitZoom() * 1.001;
@@ -908,7 +1377,7 @@ class TimelineView extends ItemView {
     this.observer.observe(this.bodyEl);
   }
 
-  calm() { return this.contentEl.win.matchMedia('(prefers-reduced-motion: reduce)').matches; }
+  calm() { return isCalm(this.contentEl.ownerDocument); }
 
   /** One short explanation for each view, until the reader closes it. */
   renderHint() {
@@ -919,7 +1388,6 @@ class TimelineView extends ItemView {
     el.toggle(show);
     if (!show) return;
     el.createSpan({ text: tr(HINTS[this.mode]) + (lang === 'en' ? '' : ' ' + tr('The notes themselves are in English.')) });
-    el.createEl('button', { text: tr('Show me around'), cls: 'lt-main' }).onclick = () => this.startTour();
     el.createEl('button', { text: tr('Got it') }).onclick = () => {
       settings.known = [...settings.known, this.mode];
       this.plugin.saveData(settings);
@@ -939,6 +1407,7 @@ class TimelineView extends ItemView {
       close();
       if (hit.kind === 'thread') this.startThread(hit.title);
       else if (hit.kind === 'maker') this.startMaker(hit.title);
+      else if (hit.kind === 'change') this.selectChange(this.changes.find(c => c.name === hit.title) || null);
       else if (hit.kind === 'work') this.selectWork(this.works.find(w => w.name === hit.title) || null);
       else this.select(this.events.find(e => e.name === hit.title) || null);
     };
@@ -962,24 +1431,34 @@ class TimelineView extends ItemView {
         ev.preventDefault();
         if (hits.length) at = (at + (ev.key === 'ArrowDown' ? 1 : hits.length - 1)) % hits.length;
         show();
+        const row = list.querySelector('.is-on');
+        if (row && row.scrollIntoView) row.scrollIntoView({ block: 'nearest' });
       }
     };
     close();
   }
 
   render() {
+    this.listed = this.slim();
+    this.contentEl.toggleClass('is-list', this.listed);
     this.modeEl.value = this.mode;
     this.noticeEl.empty();
     this.bodyEl.empty();
     this.mapEl = null;
     this.worksEl = null;
-    if (this.left && this.mode !== 'works') this.noticeEl.setText(tr('{0} events have no usable sort_year and cannot be shown.', this.left));
+    this.changesEl = null;
+    if (this.left && ['map', 'walk'].includes(this.mode)) this.noticeEl.setText(tr('{0} events have no usable sort_year and cannot be shown.', this.left));
     this.renderThread();
     this.renderHint();
     if (this.tour) this.contentEl.win.setTimeout(() => { if (this.tour) this.placeTour(); }, 0);
     if (this.mode === 'works') {
       this.bodyEl.removeClass('is-walk');
       this.renderWorks();
+      return;
+    }
+    if (this.mode === 'changes') {
+      this.bodyEl.removeClass('is-walk');
+      this.renderChanges();
       return;
     }
     if (!this.events.length) {
@@ -996,8 +1475,8 @@ class TimelineView extends ItemView {
     el.empty();
     const works = this.mode === 'works';
     const now = works ? this.maker : this.thread;
-    el.toggle(!!now);
-    if (!now) return;
+    el.toggle(!!now && this.mode !== 'changes');
+    if (!now || this.mode === 'changes') return;
     const key = now.key;
     const n = (works ? now.works : now.events).length;
     const { file, fm } = this.infoOf(key);
@@ -1005,11 +1484,20 @@ class TimelineView extends ItemView {
     text.createEl('strong', { text: this.call(key) });
     text.createSpan({ cls: 'lt-soft', text: (lang === 'en' ? ' ' : '') + (works ? tr('worked on {0} works', n) : tr('in {0} events', n)) });
     if (fm.summary) this.rich(text.createDiv('lt-soft'), fm.summary);
-    const button = (label, run) => { el.createEl('button', { text: label }).onclick = run; };
-    button(tr('Previous'), () => this.step(-1));
-    button(tr('Next'), () => this.step(1));
-    if (file) button(tr('Open note'), () => this.openNote(file.path));
+    const pair = el.createDiv('lore-joined');
+    const button = (label, run, box = el) => { box.createEl('button', { text: label }).onclick = run; };
+    if (!works && n > 1) {
+      const b = el.createEl('button', { cls: 'lt-main lt-play' });
+      setIcon(b.createSpan(), 'play');
+      b.createSpan({ text: tr('Play the story') });
+      b.onclick = () => this.startLife(key);
+      pair.before(b);
+    }
+    button(tr('Previous'), () => this.step(-1), pair);
+    button(tr('Next'), () => this.step(1), pair);
+    if (file) button(tr('Open the note'), () => this.openNote(file.path));
     button(tr('Clear'), () => this.clearThread());
+    if (file) this.seeIn(el, file.path, file.path, this.call(key));
   }
 
   /** Writes text with working links. With `follow`, names start a thread (or show a maker's works) instead of opening their note. */
@@ -1024,8 +1512,8 @@ class TimelineView extends ItemView {
         const file = this.app.metadataCache.getFirstLinkpathDest(t.to, from);
         const key = file ? file.basename : t.to;
         const words = bare && t.text === t.to ? this.call(key) : t.text;
-        if (follow) el.createEl('button', { cls: 'lt-name', text: words, attr: { title: tr('Follow {0}', this.call(key)) } }).onclick = () => follow === 'maker' ? this.startMaker(key) : this.startThread(key);
-        else if (file) el.createEl('button', { cls: 'lt-name', text: words, attr: { title: tr('Open {0}', this.call(key)) } }).onclick = () => this.openNote(file.path);
+        if (follow) el.createEl('button', { cls: 'lt-name', text: words, attr: { title: tr('Follow {0}', this.call(key)), ...(file && { 'data-lore': file.path }) } }).onclick = () => follow === 'maker' ? this.startMaker(key) : this.startThread(key);
+        else if (file) el.createEl('button', { cls: 'lt-name', text: words, attr: { title: tr('Open {0}', this.call(key)), 'data-lore': file.path } }).onclick = () => this.openNote(file.path);
         else el.appendText(t.text);
       }
     }
@@ -1038,6 +1526,7 @@ class TimelineView extends ItemView {
     if (e.status) meta.createSpan({ cls: `lt-status is-${e.status}`, text: STATUS[e.status] ? tr(STATUS[e.status]) : e.status });
     el.createDiv({ cls: 'lt-soft', text: (CERTAINTY[e.precision] ? tr(CERTAINTY[e.precision]) : e.precision) + '.' });
     if (e.summary) this.rich(el.createEl('p', { cls: 'lt-summary' }), e.summary, false, e.path);
+    this.seeIn(el, e.path, e.path, this.call(e.name));
 
     const fact = this.factList(el, e.path);
     fact(tr('Who'), e.who, true);
@@ -1051,7 +1540,7 @@ class TimelineView extends ItemView {
       box.createEl('h3', { text: tr('Sources disagree') });
       for (const c of e.conflicts) {
         const row = box.createDiv();
-        row.createEl('button', { cls: 'lt-name', text: c.name }).onclick = () => this.openNote(c.path);
+        row.createEl('button', { cls: 'lt-name', text: c.name, attr: { 'data-lore': c.path } }).onclick = () => this.openNote(c.path);
         if (c.explained) row.appendText(' ' + tr('(explained)'));
         if (c.summary) this.rich(row.createDiv('lt-soft'), c.summary, false, c.path);
       }
@@ -1075,10 +1564,13 @@ class TimelineView extends ItemView {
       const ul = box.createEl('ul');
       for (const line of item.unknown) this.rich(ul.createEl('li'), line, false, item.path);
     }
-    el.createEl('button', { cls: 'lt-main lt-open', text: tr('Open note') }).onclick = () => this.openNote(item.path);
+    el.createEl('button', { cls: 'lt-main lt-open', text: tr('Open the note') }).onclick = () => this.openNote(item.path);
   }
 
   /* ---- Lore map ---- */
+
+  /** Too narrow for a line of dots, as on a phone: the same story becomes a list from top to bottom. */
+  slim() { return this.contentEl.clientWidth > 0 && this.contentEl.clientWidth < 560; }
 
   renderMap() {
     this.mapEl = this.bodyEl.createDiv({ cls: 'lt-map', attr: { tabindex: '0', role: 'group', 'aria-labelledby': 'lt-map-help' } });
@@ -1089,7 +1581,7 @@ class TimelineView extends ItemView {
     this.tipEl = this.mapEl.createDiv('lt-tip');
     this.tipEl.hide();
 
-    const tools = this.mapEl.createDiv('lt-tools');
+    const tools = this.mapEl.createDiv('lt-tools lore-joined is-square');
     const tool = (icon, label, run) => {
       const b = tools.createEl('button', { attr: { 'aria-label': label } });
       setIcon(b, icon);
@@ -1120,7 +1612,8 @@ class TimelineView extends ItemView {
     mark({ band: 2, precision: 'exact', conflicts: [1] }, tr('Sources disagree on something'));
     legend.createDiv({ cls: 'lt-soft', text: tr('A dot with a number holds several events: click it to zoom in. Its title is the event with the most connections. Distances are not to scale. The dial only shows how far along the map you are. The era names are this vault\'s own labels, and the small shapes beside them are only decoration.') });
 
-    this.bindMap();
+    if (this.listed) this.startList(legend);
+    else this.bindMap();
     this.renderCard();
     this.measure();
     this.drawMap();
@@ -1129,10 +1622,73 @@ class TimelineView extends ItemView {
   renderCard() {
     this.cardEl.empty();
     this.cardEl.scrollTop = 0;
-    this.cardEl.toggle(!!this.selected);
-    if (!this.selected) return;
-    this.closeButton(() => { this.select(null); this.mapEl.focus(); });
+    this.cardEl.toggle(!!this.selected && !this.life);
+    if (!this.selected || this.life) return; // while the story plays, its own box tells what happens
+    this.closeButton(() => {
+      const row = this.rowOf(this.selected);
+      this.select(null);
+      (row || this.mapEl).focus();
+    });
     this.fillCard(this.cardEl, this.selected);
+  }
+
+  /* ---- The same story as a list, for phones ---- */
+
+  startList(legend) {
+    this.listEl = this.bodyEl.createDiv({ cls: 'lt-list', attr: { role: 'group', 'aria-label': tr('Lore list. Each button opens an event under its name.') } });
+    this.legendEl = legend;
+    this.shownFor = undefined;
+  }
+
+  rowOf(e) { return this.listed && e ? this.listEl.querySelector(`[data-at="${e.index}"]`) : null; }
+
+  /** The rows are only made anew when a name is followed or left. Opening an event just moves the card. */
+  drawList(go = true) {
+    const { thread, listEl: list } = this;
+    const key = thread ? thread.key : '';
+    const fresh = key !== this.shownFor;
+    if (fresh) {
+      this.shownFor = key;
+      list.empty();
+      list.scrollTop = 0;
+      const jump = list.createDiv({ cls: 'lt-eras', attr: { role: 'group', 'aria-label': tr('Jump to an era') } });
+      let band = -1, box;
+      for (const e of thread ? thread.events : this.events) {
+        if (e.band !== band) {
+          band = e.band;
+          const name = WORDS[BANDS[band]] ? tr(BANDS[band]) : BANDS[band];
+          const part = list.createEl('section', { cls: `lt-part lt-band-${band}` });
+          const head = part.createEl('h2', { attr: { tabindex: '-1' } });
+          svg(svg(head, 'svg', { viewBox: '-13 -13 26 26', width: 24, height: 24, 'aria-hidden': 'true' }), 'path', { d: ERA_SHAPES[band], class: 'lt-era-shape' });
+          head.createSpan({ text: name });
+          box = part.createEl('ol');
+          const b = jump.createEl('button', { cls: `lt-band-${band}`, text: name });
+          b.onclick = () => { this.scrollList(part, true); head.focus({ preventScroll: true }); };
+        }
+        const row = box.createEl('li').createEl('button', { cls: 'lt-ev', attr: { 'data-at': e.index } });
+        const mark = svg(row, 'svg', { viewBox: '-13 -13 28 26', width: 28, height: 26, 'aria-hidden': 'true' });
+        drawDot(mark, e, 0, 0);
+        const text = row.createDiv();
+        text.createEl('strong', { text: this.call(e.name) });
+        text.createDiv({ cls: 'lt-soft', text: said(e.when) || tr('No date given') });
+        row.onclick = () => this.select(this.selected === e ? null : e);
+      }
+      if (this.legendEl) list.append(this.legendEl);
+    }
+    for (const b of list.querySelectorAll('.lt-ev')) b.setAttr('aria-expanded', String(!!this.selected && Number(b.dataset.at) === this.selected.index));
+    const row = this.rowOf(this.selected);
+    if (row) row.after(this.cardEl);
+    else this.cardEl.remove();
+    if (row && go) this.scrollList(row, !fresh);
+  }
+
+  /** Brings a part of the list right under the row of eras. */
+  scrollList(el, soft) { this.scrollIn(this.listEl, el, soft); }
+
+  scrollIn(list, el, soft) {
+    const top = list.scrollTop + el.getBoundingClientRect().top - list.getBoundingClientRect().top - list.firstElementChild.offsetHeight;
+    const near = Math.abs(top - list.scrollTop) < 1500; // a long way is a jump, not a ride
+    list.scrollTo({ top, behavior: soft && near && !this.tour && !this.calm() ? 'smooth' : 'auto' });
   }
 
   closeButton(run) {
@@ -1165,12 +1721,14 @@ class TimelineView extends ItemView {
   showAll() { this.showRange(0, this.events[this.events.length - 1].x); }
 
   showRange(a, b) {
+    if (this.listed) { this.drawList(); return; }
     if (!this.width) return;
     const zoom = clamp((this.width - this.padLeft - this.padRight) / Math.max(1, b - a), this.fitZoom(), Math.min(MAX_ZOOM, 4));
     this.fly(zoom, this.width / 2 + (this.padLeft - this.padRight) / 2 - (a + b) / 2 * zoom);
   }
 
   flyTo(e) {
+    if (this.listed) return; // the list has gone there already
     if (!this.width) return;
     this.landed = true;
     const zoom = Math.max(this.zoom, 2.4);
@@ -1225,6 +1783,7 @@ class TimelineView extends ItemView {
 
   /** `flying` is true for the pictures on the way to a new place. */
   drawMap(flying = false) {
+    if (this.listed && this.mapEl) { this.drawList(); return; }
     if (!this.mapEl || !this.width || !this.height || !this.events.length) return;
     if (!this.zoom) { this.zoom = this.fitZoom(); this.tx = this.padLeft; }
     this.keepInside();
@@ -1353,7 +1912,7 @@ class TimelineView extends ItemView {
     const near = this.events.reduce((a, e) => Math.abs(e.x - mid) < Math.abs(a.x - mid) ? e : a);
     const end = this.events[this.events.length - 1].x || 1;
     this.handEl.setAttribute('transform', `rotate(${clamp(mid / end, 0, 1) * 360})`);
-    this.dialText.setText(near.precision === 'placed' ? tr('Year unknown') : tr('Around year {0}', String(Math.trunc(near.year))));
+    this.dialText.setText(dialYear(this.events, near));
   }
 
   hitOf(ev) {
@@ -1518,9 +2077,46 @@ Object.assign(TimelineView.prototype, {
     this.drawWorks(true);
   },
 
+  /** On a phone: one work under the other, first by kind, then by year. A work opens under its name. */
+  listWorks(jump) {
+    const root = this.worksEl;
+    const { scrollTop } = root;
+    const focused = root.contains(root.doc.activeElement) && root.doc.activeElement.dataset.work;
+    root.empty();
+    root.addClass('lt-list');
+    const eras = root.createDiv({ cls: 'lt-eras', attr: { role: 'group', 'aria-label': tr('Jump to a kind') } });
+    const shown = this.maker ? this.maker.works : this.works;
+    let open = null;
+    LANES.forEach(([title], i) => {
+      const works = shown.filter(w => w.lane === i).sort((a, b) => (a.start ? a.start.from : Infinity) - (b.start ? b.start.from : Infinity));
+      if (!works.length) return;
+      const part = root.createEl('section', { cls: `lt-part lt-lane-${i}` });
+      const head = part.createEl('h2', { text: tr(title), attr: { tabindex: '-1' } });
+      const b = eras.createEl('button', { cls: `lt-lane-${i}`, text: tr(title) });
+      b.onclick = () => { this.scrollIn(root, part, true); head.focus({ preventScroll: true }); };
+      const list = part.createEl('ol');
+      for (const w of works) {
+        const row = list.createEl('li').createEl('button', { cls: 'lt-ev', attr: { 'data-work': w.name, 'aria-expanded': String(w === this.work) } });
+        svg(svg(row, 'svg', { viewBox: '-13 -13 26 26', width: 28, height: 26, 'aria-hidden': 'true' }), 'circle', { r: 7.5, class: 'lt-shape' });
+        const text = row.createDiv();
+        text.createEl('strong', { text: this.call(w.name) });
+        text.createDiv({ cls: 'lt-soft', text: w.start ? sayRelease(w.released) : tr('No release date in the vault') });
+        row.onclick = () => this.selectWork(w === this.work ? null : w);
+        if (w === this.work) { row.after(this.cardEl); open = row; }
+      }
+    });
+    if (!open) this.cardEl.remove();
+    root.scrollTop = scrollTop;
+    const back = focused && [...root.querySelectorAll('.lt-ev')].find(b => b.dataset.work === focused);
+    if (back) back.focus({ preventScroll: true });
+    if (open && this.wentTo !== this.work) this.scrollIn(root, open, !jump);
+    this.wentTo = this.work;
+  },
+
   drawWorks(jump) {
     const root = this.worksEl;
     if (!root || !root.clientWidth) return;
+    if (this.listed) { this.listWorks(jump); return; }
     const { scrollTop, scrollLeft } = root;
     const focused = root.contains(root.doc.activeElement) && root.doc.activeElement.dataset.work;
     root.empty();
@@ -1590,12 +2186,19 @@ Object.assign(TimelineView.prototype, {
     el.scrollTop = 0;
     el.toggle(!!w);
     if (!w) return;
-    this.closeButton(() => this.selectWork(null));
+    this.closeButton(() => {
+      const row = this.listed && this.worksEl.querySelector('.lt-ev[aria-expanded="true"]');
+      const name = row && row.dataset.work;
+      this.selectWork(null);
+      const back = name && [...this.worksEl.querySelectorAll('.lt-ev')].find(b => b.dataset.work === name);
+      if (back) back.focus({ preventScroll: true });
+    });
     el.createEl('h2', { text: this.call(w.name) });
     const meta = el.createDiv('lt-meta');
     meta.createSpan({ cls: 'lt-when', text: w.start ? sayRelease(w.released) : tr('Release: {0}', sayRelease(w.released || tr('Unknown'))) });
     if (w.status) meta.createSpan({ cls: `lt-status is-${w.status}`, text: STATUS[w.status] ? tr(STATUS[w.status]) : w.status });
     if (w.summary) this.rich(el.createEl('p', { cls: 'lt-summary' }), w.summary, false, w.path);
+    this.seeIn(el, w.path, w.path, this.call(w.name));
     const fact = this.factList(el, w.path);
     fact(tr('Kind'), KIND[w.medium] ? tr(KIND[w.medium]) : sayMedium(w).charAt(0).toUpperCase() + sayMedium(w).slice(1));
     fact(tr('Made by'), w.madeBy, 'maker');
@@ -1619,12 +2222,124 @@ Object.assign(TimelineView.prototype, {
   },
 });
 
+/* ---- Lore changes: what Ankama changed in the story, by the date in the real world ---- */
+
+Object.assign(TimelineView.prototype, {
+  shownChanges() { return this.plugin.settings.all ? this.changes : this.changes.filter(c => c.big); },
+
+  renderChanges() {
+    const { settings } = this.plugin;
+    this.changesEl = this.bodyEl.createDiv({ cls: 'lt-list lt-changes', attr: { role: 'group', 'aria-label': tr('Lore changes') } });
+    this.cardEl = this.bodyEl.createDiv('lt-card lt-side');
+    this.changesFor = '';
+    if (this.change && !this.change.big && !settings.all) this.change = null;
+    this.renderChangeCard();
+    this.drawChanges();
+  },
+
+  /** The rows are made anew only when a filter changes. Opening a change just moves the card. */
+  drawChanges() {
+    const root = this.changesEl;
+    if (!root) return;
+    const { settings } = this.plugin;
+    const key = `${settings.all} ${settings.alone}`;
+    const fresh = key !== this.changesFor;
+    if (fresh) {
+      this.changesFor = key;
+      root.empty();
+      const top = root.createDiv('lt-eras lt-change-top');
+      const filters = top.createDiv('lt-filters');
+      const pick = (box, id, text, on, run) => {
+        const b = box.createEl('button', { text, attr: { 'aria-pressed': String(on), 'data-pick': id } });
+        b.onclick = () => {
+          run();
+          this.plugin.saveData(settings);
+          if (this.change && !this.shownChanges().includes(this.change)) { this.change = null; this.renderChangeCard(); }
+          this.drawChanges();
+          this.changesEl.querySelector(`[data-pick="${id}"]`).focus({ preventScroll: true });
+        };
+      };
+      const pair = filters.createDiv('lore-joined');
+      pick(pair, 'big', tr('Big changes'), !settings.all, () => { settings.all = false; });
+      pick(pair, 'all', tr('All changes'), !!settings.all, () => { settings.all = true; });
+      pick(filters, 'works', tr('With games and series'), !settings.alone, () => { settings.alone = !settings.alone; });
+      const jump = top.createDiv({ cls: 'lt-year-row', attr: { role: 'group', 'aria-label': tr('Jump to a year') } });
+      const changes = this.shownChanges();
+      if (!changes.length) root.createDiv({ cls: 'lt-empty', text: tr('No lore changes were found for this choice.') });
+      for (const { year, items } of yearsOf(changes, settings.alone ? [] : this.works)) {
+        const name = year ? String(year) : tr('Date not known');
+        const part = root.createEl('section', { cls: 'lt-part lt-year-part' });
+        const head = part.createEl('h2', { text: name, attr: { tabindex: '-1' } });
+        if (items.some(i => i.change)) jump.createEl('button', { text: name }).onclick = () => { this.scrollIn(root, part, true); head.focus({ preventScroll: true }); };
+        const list = part.createEl('ol');
+        for (const { change: c, work: w } of items) {
+          const row = list.createEl('li').createEl('button', { cls: 'lt-ev' + (w ? ` lt-came lt-lane-${w.lane}` : c.big ? ' is-big' : ''), attr: w ? {} : { 'data-change': c.path } });
+          const mark = svg(row, 'svg', { viewBox: '-13 -13 26 26', width: 28, height: 26, 'aria-hidden': 'true' });
+          svg(mark, 'circle', { r: w ? 4 : c.big ? 8.5 : 6, class: 'lt-shape' });
+          const text = row.createDiv();
+          const date = w ? sayRelease(w.released.split(' to ')[0]) : c.start ? sayDate(c.date) : '';
+          if (w) {
+            text.createSpan({ text: this.call(w.name) });
+            text.createSpan({ cls: 'lt-soft', text: ` \u00b7 ${date} \u00b7 ${w.medium === 'mmorpg' ? 'MMORPG' : sayMedium(w)}` });
+            row.onclick = () => this.selectWork(w);
+            continue;
+          }
+          text.createEl('strong', { text: this.call(c.name) });
+          text.createDiv({ cls: 'lt-soft', text: [date, c.game, c.kind && tr(c.kind)].filter(Boolean).join(' \u00b7 ') });
+          row.onclick = () => this.selectChange(this.change === c ? null : c);
+        }
+      }
+    }
+    for (const b of root.querySelectorAll('[data-change]')) b.setAttr('aria-expanded', String(!!this.change && b.dataset.change === this.change.path));
+    const row = this.change && root.querySelector('[aria-expanded="true"][data-change]');
+    if (this.listed) { if (row) row.after(this.cardEl); else this.cardEl.remove(); }
+    if (!row) return;
+    const a = row.getBoundingClientRect(), b = root.getBoundingClientRect();
+    if (this.listed || a.top < b.top + root.firstElementChild.offsetHeight || a.bottom > b.bottom) this.scrollIn(root, row, !fresh);
+  },
+
+  renderChangeCard() {
+    const el = this.cardEl;
+    const c = this.change;
+    el.empty();
+    el.scrollTop = 0;
+    el.toggle(!!c);
+    if (!c) return;
+    this.closeButton(() => {
+      const { path } = this.change;
+      this.selectChange(null);
+      const back = [...this.changesEl.querySelectorAll('[data-change]')].find(b => b.dataset.change === path);
+      if (back) back.focus({ preventScroll: true });
+    });
+    el.createEl('h2', { text: this.call(c.name) });
+    const meta = el.createDiv('lt-meta');
+    meta.createSpan({ cls: 'lt-when', text: c.start ? sayDate(c.date) : tr('Date not known') });
+    if (c.status) meta.createSpan({ cls: `lt-status is-${c.status}`, text: STATUS[c.status] ? tr(STATUS[c.status]) : c.status });
+    for (const [title, text, cls] of [[tr('Before the change'), c.before, 'is-old'], [tr('After the change'), c.after, 'is-new']]) {
+      if (!text) continue;
+      const box = el.createDiv(`lt-box ${cls}`);
+      box.createEl('h3', { text: title });
+      this.rich(box.createDiv(), text, false, c.path);
+    }
+    this.seeIn(el, c.path, c.path, this.call(c.name));
+    const fact = this.factList(el, c.path);
+    fact(tr('Game'), c.game);
+    fact(tr('Version'), c.version);
+    fact(tr('About'), c.about);
+    if (c.story && !FILLER.test(c.story)) {
+      el.createEl('h3', { cls: 'lt-story', text: tr('Who and why') });
+      for (const part of c.story.split(/\n+/)) this.rich(el.createEl('p'), part.replace(/^[-*] /, ''), false, c.path);
+    }
+    this.cardEnd(el, c);
+  },
+});
+
 /* ---- Fun fact: one row of a Facts table, with its source ---- */
 
 Object.assign(TimelineView.prototype, {
   async funFact() {
     const { vault, metadataCache: mc } = this.app;
-    const files = vault.getMarkdownFiles().filter(f => /^(Characters|Events|Groups|Objects|Peoples|Phenomena|Places)\//.test(f.path));
+    const files = ofGame(this.app, vault.getMarkdownFiles()).filter(f => /^(Characters|Events|Groups|Objects|Peoples|Phenomena|Places)\//.test(f.path));
     let pick = null;
     for (let i = 0; i < 60 && !pick && files.length; i++) {
       const file = files[Math.floor(Math.random() * files.length)];
@@ -1653,16 +2368,14 @@ Object.assign(TimelineView.prototype, {
     row(tr('When'), fact.when);
     row(tr('Source'), fact.source);
     el.createDiv({ cls: `lt-status is-${fact.status}`, text: tr(STATUS[fact.status]) });
-    const open = ((mc.getFileCache(file) || {}).links || []).some(l => {
-      const to = mc.getFirstLinkpathDest(l.link.split('#')[0], file.path);
-      return to && to.path.startsWith('Conflicts/') && asText(((mc.getFileCache(to) || {}).frontmatter || {}).ruling) !== 'explained';
-    });
+    const linked = [...((mc.getFileCache(file) || {}).links || []).map(l => mc.getFirstLinkpathDest(l.link.split('#')[0], file.path)), ...Object.keys((mc.resolvedLinks || {})[file.path] || {}).map(path => this.app.vault.getAbstractFileByPath(path))];
+    const open = linked.some(to => to && to.path.startsWith('Conflicts/') && asText(((mc.getFileCache(to) || {}).frontmatter || {}).ruling) !== 'explained');
     if (open) el.createDiv({ cls: 'lt-soft', text: tr('Sources disagree on something in this note, so open it for the whole story.') });
 
     const buttons = el.createDiv('lt-buttons');
     const button = (text, run, cls = '') => { buttons.createEl('button', { text, cls }).onclick = run; };
     button(tr('Another one'), () => this.funFact(), 'lt-main');
-    button(tr('Open note'), () => this.openNote(file.path));
+    button(tr('Open the note'), () => this.openNote(file.path));
     const event = this.events.find(e => e.name === name);
     if (event) button(tr('Show on the map'), () => { el.hide(); this.setMode('map'); this.select(event); });
     else if (this.makeThread(name)) button(tr('Follow through history'), () => { el.hide(); this.startThread(name); });
@@ -1672,6 +2385,8 @@ Object.assign(TimelineView.prototype, {
 
   startTour() {
     if (!this.events.length) return;
+    this.stopLife();
+    for (const el of [this.barEl, this.threadEl, this.hintEl, this.bodyEl]) el.inert = true; // the keyboard stays with the tour
     this.factEl.hide();
     // An event with a well-connected person makes every step show something.
     const size = key => this.events.filter(e => e.threads.some(t => t.key === key)).length;
@@ -1680,7 +2395,16 @@ Object.assign(TimelineView.prototype, {
     const $ = sel => () => this.contentEl.querySelector(sel);
     const clean = () => { this.thread = null; this.selected = null; this.setMode('map'); this.render(); this.showAll(); };
     const picked = () => { this.thread = null; this.setMode('map'); this.render(); this.select(best); };
-    const steps = [
+    const steps = this.slim() ? [
+      [clean, $('.lt-list'), tr('The whole story, from top to bottom'), tr('This list is the history of the Krosmoz, from its creation at the top to the latest events at the bottom.')],
+      [clean, $('.lt-eras'), tr('Jump to an era'), tr('These buttons bring you straight to the start of each era.')],
+      [picked, $('.lt-ev[aria-expanded="true"]'), tr('Every line is an event'), tr('This one is "{0}". Tap it to open it, and tap it again to close it.', this.call(best.name))],
+      [picked, $('.lt-side'), tr('Read what happened'), tr('Under its name you find who, where, why, and which source says so.')],
+      star && [() => { picked(); this.startThread(star.key); }, $('.lt-thread'), tr('Follow a name'), tr('Tap any name on a card, and the list keeps only the events with it. Here it is {0}. Previous and Next go through them.', this.call(star.key))],
+      [() => { this.change = null; this.setMode('changes'); this.render(); }, $('.lt-changes'), tr('Lore changes'), tr('This view lists what Ankama changed in the story, by the date in the real world. New games and series stand between the changes.')],
+      [null, $('.lt-search'), tr('Looking for something?'), tr('Type a character, place, game or creator. Names in other languages work too.')],
+      [clean, $('.lt-lucky'), tr('Or let luck decide'), tr('Surprise me jumps to something new. Fun fact tells you one thing from the vault, with its source. That is all: enjoy exploring!')],
+    ].filter(Boolean) : [
       [clean, $('.lt-map'), tr('The whole story at once'), tr('This line is the history of the Krosmoz, from its creation on the left to the latest events on the right.')],
       [picked, $('.lt-dot.is-selected'), tr('Every dot is an event'), tr('This one is "{0}". A dot with a number holds several events: click it to look closer.', this.call(best.name))],
       [picked, $('.lt-side'), tr('Read what happened'), tr('Click a dot and its card opens: who, where, why, and which source says so.')],
@@ -1689,6 +2413,7 @@ Object.assign(TimelineView.prototype, {
       [clean, $('.lt-tools'), tr('Move around'), tr('Drag to move, and scroll or pinch to zoom. The last button brings the whole story back.')],
       [() => { this.thread = null; this.selected = best; this.setMode('walk'); this.render(); }, $('.lt-walk'), tr('Walk the story'), tr('Prefer one event at a time? Choose this view, then pick a path: before, after, or something with the same people or place.')],
       [() => { this.maker = null; this.work = null; this.setMode('works'); this.render(); }, $('.lt-works'), tr('Games, series and books'), tr('This view shows when each work came out in the real world. Click one to see who made it.')],
+      [() => { this.change = null; this.setMode('changes'); this.render(); }, $('.lt-changes'), tr('Lore changes'), tr('This view lists what Ankama changed in the story, by the date in the real world. New games and series stand between the changes.')],
       [null, $('.lt-search'), tr('Looking for something?'), tr('Type a character, place, game or creator. Names in other languages work too.')],
       [clean, $('.lt-lucky'), tr('Or let luck decide'), tr('Surprise me jumps to something new. Fun fact tells you one thing from the vault, with its source. That is all: enjoy exploring!')],
     ].filter(Boolean);
@@ -1698,12 +2423,15 @@ Object.assign(TimelineView.prototype, {
 
   showStep() {
     const { steps, at } = this.tour;
+    this.app.workspace.trigger('lore-tour'); // Lore Home shows a stop button while a tour runs
     const [prepare, , title, text] = steps[at];
     if (prepare) prepare();
     const el = this.tourEl;
+    const from = this.spotEl && this.spotEl.isConnected ? this.spotEl.style.cssText : '';
     el.empty();
     el.show();
     this.spotEl = el.createDiv('lt-spot');
+    if (from) { this.spotEl.style.cssText = from; void this.spotEl.offsetWidth; } // the light travels from the last part to this one
     this.bubbleEl = el.createDiv({ cls: 'lt-bubble', attr: { 'aria-live': 'polite' } });
     this.bubbleEl.createDiv({ cls: 'lt-soft', text: tr('{0} of {1}', at + 1, steps.length) });
     this.bubbleEl.createEl('h2', { text: title });
@@ -1714,7 +2442,7 @@ Object.assign(TimelineView.prototype, {
     const next = buttons.createEl('button', { cls: 'lt-main', text: last ? tr('Start exploring') : tr('Next') });
     next.onclick = () => last ? this.endTour() : go(1);
     if (at) buttons.createEl('button', { text: tr('Back') }).onclick = () => go(-1);
-    if (!last) buttons.createEl('button', { text: tr('Skip') }).onclick = () => this.endTour();
+    if (!last) buttons.createEl('button', { text: tr('Stop the tour') }).onclick = () => this.endTour();
     this.placeTour();
     next.focus({ preventScroll: true });
     // The map may still be flying to the place this step points at.
@@ -1748,12 +2476,14 @@ Object.assign(TimelineView.prototype, {
 
   endTour() {
     this.tour = null;
+    for (const el of [this.barEl, this.threadEl, this.hintEl, this.bodyEl]) el.inert = false;
+    this.app.workspace.trigger('lore-tour');
     this.tourEl.empty();
     this.tourEl.hide();
     const { settings } = this.plugin;
     settings.known = Object.keys(HINTS); // the tour has explained all of it
     this.plugin.saveData(settings);
-    this.thread = this.maker = this.selected = this.work = null;
+    this.thread = this.maker = this.selected = this.work = this.change = null;
     this.trail = [];
     this.setMode('map');
     this.render();
@@ -1766,9 +2496,11 @@ class LoreTimeline extends Plugin {
   async onload() {
     readLang(this.app);
     this.settings = Object.assign({ mode: 'map', known: [] }, await this.loadData());
-    if (!['walk', 'works'].includes(this.settings.mode)) this.settings.mode = 'map';
+    if (!['walk', 'works', 'changes'].includes(this.settings.mode)) this.settings.mode = 'map';
     this.registerView(VIEW, leaf => new TimelineView(leaf, this));
     this.registerEvent(this.app.workspace.on('lore-language', code => this.speak(code)));
+    this.registerEvent(this.app.workspace.on('lore-font', () => { for (const leaf of this.app.workspace.getLeavesOfType(VIEW)) { leaf.view.pen = null; if (leaf.view.mode === 'works' && leaf.view.worksEl) leaf.view.drawWorks(); else if (leaf.view.mapEl) leaf.view.drawMap(); } })); // names are wider now
+    this.registerEvent(this.app.workspace.on('lore-game', () => { for (const leaf of this.app.workspace.getLeavesOfType(VIEW)) if (leaf.view.load_) leaf.view.load_(); }));
     this.addRibbonIcon('milestone', tr('Open lore timeline'), () => this.open());
     this.addCommand({ id: 'open', name: tr('Open lore timeline'), callback: () => this.open() });
   }
@@ -1786,7 +2518,8 @@ class LoreTimeline extends Plugin {
       leaf = workspace.getLeaf('tab');
       await leaf.setViewState({ type: VIEW, active: true });
     }
-    workspace.revealLeaf(leaf);
+    await workspace.revealLeaf(leaf);
+    if (workspace.setActiveLeaf) workspace.setActiveLeaf(leaf, { focus: true }); // to show a tab is not yet to work in it
   }
 }
 

@@ -60,7 +60,7 @@ h1{font-size:clamp(2.1rem,4.6vw,3.3rem);letter-spacing:-.02em}
 section{padding-block:3.5rem 0}
 .creator{margin:0;border-left:6px solid var(--accent);padding-left:1.4rem;font-size:1.15rem}
 .creator p+p{margin-top:.7rem}
-.creator .by{color:var(--soft);font-size:1rem}
+.creator .by{color:var(--soft);font-size:1rem} .join{margin-top:1.4rem}
 section>.wrap>p{margin-top:.8rem;color:var(--soft)}
 .tag{font-weight:700}
 .official{color:var(--official)}.staff{color:var(--staff)}.reported{color:var(--reported)}.community{color:var(--community)}
@@ -116,7 +116,16 @@ h4{margin:0;font:700 1.1rem/1.3 var(--head)}
 .names p{margin-top:.7rem}
 .guide .ways{margin-top:1rem;align-items:start}
 .ways ol{margin-top:.8rem}
-#guide-ai .scene{align-self:start}
+#guide-ai .chats{align-self:start}
+.tabs{display:flex;flex-wrap:wrap;gap:.5rem}
+.tabs button{margin:0;min-height:2.5rem;padding:.4rem .8rem;font-size:.95rem;background:var(--panel);color:var(--ink);border:1px solid var(--line)}
+.tabs button:hover{border-color:var(--accent)}
+.tabs button[aria-selected=true]{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
+html:not(.js) .tabs{display:none}
+.chats .scene+.scene{margin-top:1rem}
+.chats .why{margin-top:.8rem;color:var(--soft);font-size:1rem}
+.chat .shot{display:block;width:9rem;margin-bottom:.4rem}
+.chat .shot+small{display:block;color:var(--soft);font-size:.9rem;margin-bottom:.5rem}
 .themes{display:inline-flex;border:1px solid var(--deep-soft);border-radius:8px;overflow:hidden}
 .themes button{margin:0;padding:.45rem .7rem;font-size:.92rem;font-weight:400;border-radius:0;background:transparent;color:inherit}
 .themes button+button{border-left:1px solid var(--deep-soft)}
@@ -232,10 +241,10 @@ html:not(.js) button.again{display:none}
 /* the pointer travels to a dot, clicks, then to a name on the card and clicks again */
 @keyframes point-story{0%{opacity:0;transform:translate(60px,30px);animation-timing-function:ease-in-out}8%{opacity:1;transform:translate(60px,30px);animation-timing-function:ease-in-out}38%{opacity:1;transform:translate(-147px,-146px)}42%{transform:translate(-147px,-146px) scale(.78)}46%,66%{transform:translate(-147px,-146px);animation-timing-function:ease-in-out}90%{transform:none}95%{transform:scale(.78)}100%{opacity:1;transform:none}}
 @keyframes point-buttons{0%{opacity:0;transform:translate(0,-150px)}8%{opacity:1;transform:translate(0,-150px)}14%{transform:translate(0,-150px) scale(.78)}20%,28%{transform:translate(0,-150px);animation-timing-function:ease-in-out}40%{transform:translate(0,-100px)}44%{transform:translate(0,-100px) scale(.78)}48%,56%{transform:translate(0,-100px);animation-timing-function:ease-in-out}66%{transform:translate(0,-50px)}70%{transform:translate(0,-50px) scale(.78)}74%,82%{transform:translate(0,-50px);animation-timing-function:ease-in-out}94%{transform:none}97%{transform:scale(.78)}100%{opacity:1;transform:none}}
-@keyframes drop{0%{opacity:0;transform:translateY(-56px)}12%{opacity:1;transform:translateY(-62px) scale(.92,1.1)}45%{transform:scale(1.3,.66)}65%{transform:translateY(-13px) scale(.96,1.06)}84%{transform:scale(1.12,.86)}100%{opacity:1;transform:none}}
+@keyframes zone{0%{opacity:0;transform:scale(.3)}40%{opacity:1}100%{opacity:1;transform:none}} @keyframes step-back{0%,100%{opacity:1}9%,84%{opacity:.25}} @keyframes point-graph{0%{opacity:0;transform:translate(60px,20px);animation-timing-function:ease-in-out}4%{opacity:1;transform:translate(60px,20px);animation-timing-function:ease-in-out}10%{opacity:1;transform:translate(8px,-84px)}12.5%{transform:translate(8px,-84px) scale(.78)}15%,46%{transform:translate(8px,-84px);animation-timing-function:ease-in-out}60%,86%{transform:translate(-88px,-64px);animation-timing-function:ease-in-out}97%,100%{opacity:1;transform:none}} @keyframes drop{0%{opacity:0;transform:translateY(-56px)}12%{opacity:1;transform:translateY(-62px) scale(.92,1.1)}45%{transform:scale(1.3,.66)}65%{transform:translateY(-13px) scale(.96,1.06)}84%{transform:scale(1.12,.86)}100%{opacity:1;transform:none}}
 
 @media (max-width:800px){
-  nav{margin-bottom:2rem}nav strong{flex-basis:100%}
+  nav{margin-bottom:2rem}nav strong{flex-basis:100%}nav a{padding-block:.55rem;margin-block:-.2rem}
   .lead,.guide{grid-template-columns:1fr}
   .lead{gap:2.2rem}
   .stream{opacity:.4}
@@ -277,7 +286,7 @@ try { const theme = localStorage.getItem("theme"); if (theme) document.documentE
       <p>Look up characters, follow the timeline, or help settle what nobody has worked out yet. Expect spoilers for everything.</p>
       <div class="actions">
         <a class="btn main" href="#guides">Read the guides</a>
-        <a class="btn" href="../README.md" data-repo-home>Open the vault</a>
+        <a class="btn" href="explore/">Explore in your browser</a> <a class="btn" href="explore/#home/games">Play a mini-game</a> <a class="btn" href="../README.md" data-repo-home>Open the vault</a>
       </div>
     </div>
     <article class="fact">
@@ -299,7 +308,7 @@ try { const theme = localStorage.getItem("theme"); if (theme) document.documentE
   <p>We are not using AI to create new art or anything like that. The point of this project is lore, lore, lore and lore again, nothing else.</p>
   <p>As the creator, I want a space where people can see connections, search for information, make sure and find their knowledge. It's about help. It's not about politics, conflicts or disagreements on any theme, except lore of course :D</p>
   <p class="by">The creator of KrosmozLorePoint</p>
-</blockquote></div></section>
+</blockquote><p class="join"><b>Want to be part of it?</b> One of the main ways is to <a href="#guide-issues">write an issue</a>: a short message about a mistake, a find or a question.</p></div></section>
 
 <section id="explore"><div class="wrap">
   <h2>Start somewhere in the story</h2>
@@ -321,8 +330,10 @@ try { const theme = localStorage.getItem("theme"); if (theme) document.documentE
     <li><a href="../Peoples/">Peoples</a>: classes, races, creatures</li>
     <li><a href="../World of Twelve Sources.md">Sources</a>: every series, game and comic</li>
     <li><a href="../Statements/">Statements</a>: what the creators said</li>
+    <li><a href="../Transcriptions/">Transcriptions</a>: who says what in a scene, and why</li>
     <li><a href="../Canon Conflicts.md">Canon conflicts</a>: where sources disagree</li>
     <li><a href="#guide-mysteries">Lore mysteries</a>: what nobody has solved yet</li>
+    <li><a href="#guide-calendar">Lore calendar</a>: the feasts, birthdays and events of each day</li> <li><a href="#guide-graph">Lore connections</a>: who and what belongs together, drawn as circles</li> <li><a href="#guide-quests">Lore quests</a>: the quests of the games in the order of their story</li> <li><a href="#guide-map">Lore map</a>: click a place on a map of the games and read its lore</li> <li><a href="#guide-sources">Lore sources</a>: every game, series, comic and book, and the notes that use them</li>
     <li><a href="../Translation Variants.md">Translations</a>: names in each language</li>
   </ul>
 </div></section>
@@ -332,50 +343,50 @@ try { const theme = localStorage.getItem("theme"); if (theme) document.documentE
   <p>Each one uses a real example from the vault.</p>
 
   <article class="guide" id="guide-obsidian">
-    <header><h3>Open the vault on your computer</h3><p>Best for browsing. Every name becomes a link you can click.</p></header>
+    <header><h3>Open the vault on your computer</h3><p>Obsidian is the heart of this project. Every name becomes a link you can click. The online pages are something we are still trying out. If you would rather install nothing, <a href="explore/">use it in your browser</a>.</p></header>
     <div class="scene"><div class="stage"><svg viewBox="0 0 400 260" role="img" aria-label="Notes joined by links. A light moves from the note Nox to the note Eliacube."><path class="line draw" style="--d:0.5s;--t:0.6s" pathLength="1" d="M200 130L320 58"/><path class="line draw" style="--d:0.7s;--t:0.6s" pathLength="1" d="M200 130L325 200"/><path class="line draw" style="--d:0.9s;--t:0.6s" pathLength="1" d="M200 130L75 58"/><path class="line draw" style="--d:1.1s;--t:0.6s" pathLength="1" d="M200 130L80 200"/><g class="pop" style="--d:1s"><rect class="box" x="264.0" y="38" width="112" height="40" rx="20"/><text x="320" y="63">Eliacube</text></g><g class="pop" style="--d:1.2s"><rect class="box" x="269.0" y="180" width="112" height="40" rx="20"/><text x="325" y="205">Galanthe</text></g><g class="pop" style="--d:1.4s"><rect class="box" x="19.0" y="38" width="112" height="40" rx="20"/><text x="75" y="63">Yugo</text></g><g class="pop" style="--d:1.6s"><rect class="box" x="10.0" y="180" width="140" height="40" rx="20"/><text x="80" y="205">Ogrest's Chaos</text></g><g class="pop" style="--d:.1s"><rect x="150" y="106" width="100" height="48" rx="24" fill="var(--accent)"/><text x="200" y="136" style="fill:var(--on-accent)">Nox</text></g><g transform="translate(320 27)"><g class="move" style="--go:to-cube;--d:2.2s;--t:1.1s"><path fill="#f2b544" d="M-9.9 -5.5L0 0V11L-9.9 5.5z"/><path fill="#c98425" d="M9.9 -5.5L0 0V11L9.9 5.5z"/><path fill="#ffe08a" d="M0 -11L9.9 -5.5L0 0L-9.9 -5.5z"/></g></g></svg><button type="button" class="peek joke" aria-label="Still not the real one."><span class="tip" aria-hidden="true">Still not the real one.</span></button></div><button type="button" class="again">Play again</button></div>
     <div>
       <ol>
         <li>Open <a href="../README.md" data-repo-home>the project on GitHub</a>. Press <b>Code</b>, then <b>Download ZIP</b>, and unzip it.</li>
-        <li>Install <a href="https://obsidian.md">Obsidian</a>, a free app for linked notes.</li>
-        <li>Choose <b>Open folder as vault</b> and pick the unzipped folder. It asks about plugins because the vault has two, the <a href="#guide-timeline">lore timeline</a> and the <a href="#guide-mysteries">lore mysteries</a>.</li>
-        <li>Open the note called <b>Home</b>.</li>
+        <li>Download and install <a href="https://obsidian.md/download">Obsidian</a> from its official page. It is a free app for linked notes.</li>
+        <li>Choose <b>Open folder as vault</b> and pick the unzipped folder. It asks about plugins because the vault has its own, such as the <a href="#guide-timeline">lore timeline</a>, the <a href="#guide-mysteries">lore mysteries</a>, the <a href="#guide-calendar">lore calendar</a> and the <a href="#guide-graph">lore connections</a>.</li>
+        <li>The home page opens, now and at every start. It leads to everything: our six plugins, every subject and the lists. Pick WAKFU, DOFUS or Waven there, and every plugin shows only that game. Your own bookmarks are there too, and only you can see them. To find anything, press <b>Search the lore</b> at the top right. Beside each note, a card shows the main facts and every note that speaks of it. To show something to friends, press <b>Share</b>: it copies a link, a picture or a text.</li>
       </ol>
       <div class="example"><p><b>Try it:</b> press <kbd>Ctrl</kbd>+<kbd>O</kbd> (<kbd>Cmd</kbd>+<kbd>O</kbd> on a Mac), type <code>Nox</code> and press Enter. From his note, click <b>Eliacube</b> to read about the object behind his downfall.</p></div>
     </div>
   </article>
 
   <article class="guide" id="guide-graph">
-    <header><h3>See how everything connects</h3><p>Obsidian can draw your notes as a map. Each circle is a note, each line is a link, and a bigger circle has more links.</p></header>
-    <div class="scene"><div class="stage"><svg viewBox="0 0 400 275" role="img" aria-label="A small graph of notes. Nox and Qilby have no line between them, but a light travels from Nox through the Eliacube to Qilby."><path class="draw" style="--d:0.9s;--t:.4s" pathLength="1" fill="none" stroke="var(--line)" stroke-width="2" d="M85 150L205 115"/><path class="draw" style="--d:1.0s;--t:.4s" pathLength="1" fill="none" stroke="var(--line)" stroke-width="2" d="M85 150L205 215"/><path class="draw" style="--d:1.1s;--t:.4s" pathLength="1" fill="none" stroke="var(--line)" stroke-width="2" d="M85 150L75 45"/><path class="draw" style="--d:1.2s;--t:.4s" pathLength="1" fill="none" stroke="var(--line)" stroke-width="2" d="M85 150L190 30"/><path class="draw" style="--d:1.3s;--t:.4s" pathLength="1" fill="none" stroke="var(--line)" stroke-width="2" d="M205 115L325 150"/><path class="draw" style="--d:1.4s;--t:.4s" pathLength="1" fill="none" stroke="var(--line)" stroke-width="2" d="M205 115L205 215"/><path class="draw" style="--d:1.5s;--t:.4s" pathLength="1" fill="none" stroke="var(--line)" stroke-width="2" d="M205 115L75 45"/><path class="draw" style="--d:1.6s;--t:.4s" pathLength="1" fill="none" stroke="var(--line)" stroke-width="2" d="M205 115L190 30"/><path class="draw" style="--d:1.7s;--t:.4s" pathLength="1" fill="none" stroke="var(--line)" stroke-width="2" d="M205 115L330 45"/><path class="draw" style="--d:1.8s;--t:.4s" pathLength="1" fill="none" stroke="var(--line)" stroke-width="2" d="M325 150L205 215"/><path class="draw" style="--d:1.9s;--t:.4s" pathLength="1" fill="none" stroke="var(--line)" stroke-width="2" d="M325 150L330 45"/><path class="draw" style="--d:2.0s;--t:.4s" pathLength="1" fill="none" stroke="var(--line)" stroke-width="2" d="M205 215L190 30"/><path class="draw" style="--d:2.1s;--t:.4s" pathLength="1" fill="none" stroke="var(--line)" stroke-width="2" d="M205 215L330 45"/><path class="line draw" style="--d:2.8s;--t:1.8s" pathLength="1" d="M85 150L205 115L325 150"/><g class="pop" style="--d:0.1s"><circle cx="85" cy="150" r="19" fill="var(--accent)"/><text x="85" y="186">Nox</text></g><g class="pop" style="--d:0.2s"><circle cx="205" cy="115" r="18" fill="var(--accent)"/><text x="205" y="153">Eliacube</text></g><g class="pop" style="--d:0.3s"><circle cx="325" cy="150" r="17" fill="var(--accent)"/><text x="325" y="184">Qilby</text></g><g class="pop" style="--d:0.4s"><circle cx="205" cy="215" r="23" fill="var(--soft)"/><text class="sub" x="205" y="255">Yugo</text></g><g class="pop" style="--d:0.5s"><circle cx="75" cy="45" r="11" fill="var(--soft)"/><text class="sub" x="75" y="73">Galanthe</text></g><g class="pop" style="--d:0.6s"><circle cx="190" cy="30" r="17" fill="var(--soft)"/><text class="sub" x="190" y="64">Oropo</text></g><g class="pop" style="--d:0.7s"><circle cx="330" cy="45" r="13" fill="var(--soft)"/><text class="sub" x="330" y="75">Orgonax</text></g><g transform="translate(325 122)"><g class="move" style="--go:to-bridge;--d:2.8s;--t:2.2s"><path fill="#f2b544" d="M-9.9 -5.5L0 0V11L-9.9 5.5z"/><path fill="#c98425" d="M9.9 -5.5L0 0V11L9.9 5.5z"/><path fill="#ffe08a" d="M0 -11L9.9 -5.5L0 0L-9.9 -5.5z"/></g></g></svg></div><button type="button" class="again">Play again</button></div>
+    <header><h3>See how everything connects</h3><p>The vault has its own plugin for this, Lore Connections. You type a name, and it draws that note and everything connected to it. Each circle is a note, each line is a connection. <a href="explore/#connections">Try it in your browser</a>.</p></header>
+    <div class="scene"><div class="stage"><svg viewBox="0 0 400 275" role="img" aria-label="Somebody types Eliacube, and its circle appears. A pointer clicks it. The circles around it arrive one by one, each with a line, in two zones: Characters and Events. When the pointer rests on Characters, Events steps back."><g class="in" style="--d:.1s"><rect class="box" x="110" y="8" width="180" height="34" rx="8"/></g><g class="in" style="--d:.5s"><text class="sub left" x="124" y="30">Eliacube</text></g><g class="move flat" style="--go:zone;--d:2.3s;--t:.9s;--at:140% 42%"><rect x="24" y="76" width="126" height="176" rx="44" fill="var(--accent)" fill-opacity=".12" stroke="var(--accent)" stroke-opacity=".5" stroke-width="1.5"/></g><path class="draw" style="--d:2.25s;--t:.35s" pathLength="1" fill="none" stroke="var(--accent)" stroke-opacity=".6" stroke-width="2" d="M200 150L110 112"/><path class="draw" style="--d:2.75s;--t:.35s" pathLength="1" fill="none" stroke="var(--accent)" stroke-opacity=".6" stroke-width="2" d="M200 150L62 150"/><path class="draw" style="--d:3.25s;--t:.35s" pathLength="1" fill="none" stroke="var(--accent)" stroke-opacity=".6" stroke-width="2" d="M200 150L110 202"/><g class="pop" style="--d:2.40s"><circle cx="110" cy="112" r="16" fill="var(--panel)" stroke="var(--accent)" stroke-width="2.5"/><circle class="icon" cx="110" cy="108" r="3.6" style="stroke:var(--accent);stroke-width:2"/><path class="icon" style="stroke:var(--accent);stroke-width:2" stroke-linecap="round" d="M103.5 120.5C103.5 112.5 116.5 112.5 116.5 120.5"/><text class="sub" x="110" y="145">Nox</text></g><g class="pop" style="--d:2.90s"><circle cx="62" cy="150" r="16" fill="var(--panel)" stroke="var(--accent)" stroke-width="2.5"/><circle class="icon" cx="62" cy="146" r="3.6" style="stroke:var(--accent);stroke-width:2"/><path class="icon" style="stroke:var(--accent);stroke-width:2" stroke-linecap="round" d="M55.5 158.5C55.5 150.5 68.5 150.5 68.5 158.5"/><text class="sub" x="62" y="183">Oropo</text></g><g class="pop" style="--d:3.40s"><circle cx="110" cy="202" r="16" fill="var(--panel)" stroke="var(--accent)" stroke-width="2.5"/><circle class="icon" cx="110" cy="198" r="3.6" style="stroke:var(--accent);stroke-width:2"/><path class="icon" style="stroke:var(--accent);stroke-width:2" stroke-linecap="round" d="M103.5 210.5C103.5 202.5 116.5 202.5 116.5 210.5"/><text class="sub" x="110" y="235">Qilby</text></g><g class="in" style="--d:2.7s"><rect x="32" y="58" width="110" height="28" rx="14" fill="var(--panel)" stroke="var(--accent)" stroke-width="1.5"/><text class="sub" x="87" y="77">Characters</text></g><g class="act" style="--go:step-back;--d:5.9s;--t:3s"><g class="move flat" style="--go:zone;--d:3.6s;--t:.9s;--at:-40% 42%"><rect x="250" y="76" width="126" height="176" rx="44" fill="var(--staff)" fill-opacity=".12" stroke="var(--staff)" stroke-opacity=".5" stroke-width="1.5"/></g><path class="draw" style="--d:3.65s;--t:.35s" pathLength="1" fill="none" stroke="var(--staff)" stroke-opacity=".6" stroke-width="2" d="M200 150L290 112"/><path class="draw" style="--d:4.05s;--t:.35s" pathLength="1" fill="none" stroke="var(--staff)" stroke-opacity=".6" stroke-width="2" d="M200 150L338 150"/><path class="draw" style="--d:4.45s;--t:.35s" pathLength="1" fill="none" stroke="var(--staff)" stroke-opacity=".6" stroke-width="2" d="M200 150L290 202"/><g class="pop" style="--d:3.80s"><circle cx="290" cy="112" r="16" fill="var(--panel)" stroke="var(--staff)" stroke-width="2.5"/><path class="icon" style="stroke:var(--staff);stroke-width:2" stroke-linejoin="round" stroke-linecap="round" d="M286 121V103L297 107.5L286 112"/></g><g class="pop" style="--d:4.20s"><circle cx="338" cy="150" r="16" fill="var(--panel)" stroke="var(--staff)" stroke-width="2.5"/><path class="icon" style="stroke:var(--staff);stroke-width:2" stroke-linejoin="round" stroke-linecap="round" d="M334 159V141L345 145.5L334 150"/></g><g class="pop" style="--d:4.60s"><circle cx="290" cy="202" r="16" fill="var(--panel)" stroke="var(--staff)" stroke-width="2.5"/><path class="icon" style="stroke:var(--staff);stroke-width:2" stroke-linejoin="round" stroke-linecap="round" d="M286 211V193L297 197.5L286 202"/></g><g class="in" style="--d:4.0s"><rect x="258" y="58" width="110" height="28" rx="14" fill="var(--panel)" stroke="var(--staff)" stroke-width="1.5"/><text class="sub" x="313" y="77">Events</text></g></g><g class="pop" style="--d:1s"><circle cx="200" cy="150" r="22" fill="var(--accent)" stroke="var(--edge)" stroke-width="2"/><path class="icon" style="stroke:var(--on-accent);stroke-width:2" stroke-linejoin="round" d="M191 145H209L213 150L200 161L187 150ZM187 150H213"/><text x="200" y="193">Eliacube</text></g><g transform="translate(196 238)"><g class="move" style="--go:point-graph;--d:1.2s;--t:7.7s"><path fill="var(--hit)" stroke="var(--edge)" stroke-width="2" stroke-linejoin="round" d="M0 0V23L6 18L10 27L15 25L11 16H18Z"/></g></g></svg></div><button type="button" class="again">Play again</button></div>
     <div>
       <ol>
-        <li>Open a note, such as <b>Nox</b>. Press <kbd>Ctrl</kbd>+<kbd>P</kbd> (<kbd>Cmd</kbd>+<kbd>P</kbd> on a Mac), type <code>local graph</code> and press Enter. You see only that note and its neighbours.</li>
-        <li>Point at a circle to light up its links. Click it to open the note.</li>
-        <li>To look further, press the <b>cog</b> in the graph's corner and raise <b>Depth</b> under Filters.</li>
-        <li>For the whole vault, press <kbd>Ctrl</kbd>+<kbd>P</kbd> again and choose <b>Open graph view</b>.</li>
+        <li>Click the <b>connected dots</b> icon on the left side and type a name, such as <b>Eliacube</b>. Every note with that word in its name gets a circle.</li>
+        <li>Click a circle. Now you see only that note and what is connected to it.</li>
+        <li>Click another circle to go there. The two arrows at the top go back and forward, and each map is just as you left it.</li>
+        <li>The menu on the side tells you what the note is about and opens it. The closest connections come first, and each one says why it is there.</li>
       </ol>
-      <div class="example"><p><b>Example:</b> the notes on Nox and Qilby don't link to each other. The graph shows what they share: the <a href="../Objects/Eliacube/Eliacube.md">Eliacube</a>. Qilby made it, and Nox later used it to turn back time.</p></div>
+      <div class="example"><p><b>Example:</b> the notes on Nox and Qilby don't link to each other. But pick the <a href="../Objects/Eliacube/Eliacube.md">Eliacube</a>, and you see them both beside it. Qilby made it, and Nox later used it to turn back time.</p></div>
     </div>
     <div class="wide">
       <h4>What it helps with</h4>
       <dl class="uses">
-        <div><dt>Clear the clutter</dt><dd>List pages link to almost everything. In the cog menu, type <code>-tag:#generated</code> in the search box under Filters to hide them.</dd></div>
-        <div><dt>Color it in</dt><dd>Under Groups, press <b>New group</b> and type <code>path:Characters</code>, then pick a color. Do the same with <code>path:Places</code> or <code>path:Events</code>.</dd></div>
-        <div><dt>Find work to do</dt><dd>Keep <b>Existing files only</b> switched off. The faded circles are names that nobody has written a note for yet.</dd></div>
+        <div><dt>Clear the clutter</dt><dd>Click a kind at the top, such as Events, to hide it. The rarer kinds are under More. Pages that only list other notes are never drawn, because they link to almost everything.</dd></div><div><dt>Zones</dt><dd>The gear at the top right gathers circles in zones: by type, by era, by where they were first seen, or by who you meet in WAKFU or in DOFUS. Point at a zone, and the others step back.</dd></div><div><dt>What two notes share</dt><dd>Right click on a circle to see everything that connects it with the note you are on. The two notes stand left and right, and what they share stands between them. With zones on, a thicker line means that they share more.</dd></div><div><dt>Find a name on the map</dt><dd>Type a word at the bottom left. Every circle without it fades.</dd></div><div><dt>Move things</dt><dd>Drag a circle to move it. Hold the middle mouse button, or drag an empty spot, to move the map.</dd></div><div><dt>Met or only named</dt><dd>A small game controller on a circle means that you can meet this character in a game. The menu says if others are only named, or not checked yet.</dd></div><div><dt>Your own marks</dt><dd>A right click also marks a note as not canon, or as removed from the game. For not canon it asks for the reason, and shows if an official source says so or if it is an opinion. The mark is written into your copy of the note.</dd></div>
+        <div><dt>Search in your language</dt><dd>French and Russian names work too, and so do nicknames.</dd></div>
+        <div><dt>No waiting</dt><dd>Obsidian's own graph draws every note at once, which is slow here, so this vault switches it off. You can switch it on again under Settings, Core plugins, Graph view.</dd></div>
       </dl>
       <div class="names">
-        <div class="scene"><div class="stage"><svg viewBox="0 0 400 215" role="img" aria-label="Left: a link written as Zobal makes a second, faded circle beside Masqueraiders. Right: a link written as Masqueraiders, shown as Zobal, leads to the one real circle."><path d="M200 12V203" stroke="var(--line)" stroke-width="2"/>
-<g class="in" style="--d:.2s"><text x="98" y="30" style="fill:var(--community)">Splits in two</text><text x="98" y="55" style="font:600 12.5px ui-monospace,Consolas,monospace">[[Zobal]]</text></g>
+        <div class="scene"><div class="stage"><svg viewBox="0 0 400 215" role="img" aria-label="Left: a link written as Zobal leads to a faded, empty circle and not to Masqueraiders. Right: a link written as Masqueraiders, shown as Zobal, leads to the one real circle."><path d="M200 12V203" stroke="var(--line)" stroke-width="2"/>
+<g class="in" style="--d:.2s"><text x="98" y="30" style="fill:var(--community)">Leads nowhere</text><text x="98" y="55" style="font:600 12.5px ui-monospace,Consolas,monospace">[[Zobal]]</text></g>
 <g class="pop" style="--d:.8s"><circle cx="58" cy="125" r="20" fill="var(--accent)"/><text class="sub" x="58" y="165">Masqueraiders</text></g>
 <g class="pop" style="--d:1.4s"><circle cx="152" cy="125" r="13" fill="none" stroke="var(--community)" stroke-width="3" stroke-dasharray="5 4"/><text class="sub" x="152" y="165">Zobal</text></g>
-<g class="in" style="--d:2.4s"><text x="302" y="30" style="fill:var(--official)">Stays together</text><text x="302" y="55" style="font:600 12.5px ui-monospace,Consolas,monospace">[[Masqueraiders|Zobal]]</text></g>
+<g class="in" style="--d:2.4s"><text x="302" y="30" style="fill:var(--official)">Leads to the note</text><text x="302" y="55" style="font:600 12.5px ui-monospace,Consolas,monospace">[[Masqueraiders|Zobal]]</text></g>
 <g class="pop" style="--d:3s"><circle cx="302" cy="125" r="24" fill="var(--accent)"/><text x="302" y="168">Masqueraiders</text><text class="sub" x="302" y="188">also called Zobal</text></g>
 <g transform="translate(302 90)"><g class="move" style="--go:drop;--d:3.5s;--t:1.1s"><path fill="#f2b544" d="M-9.9 -5.5L0 0V11L-9.9 5.5z"/><path fill="#c98425" d="M9.9 -5.5L0 0V11L9.9 5.5z"/><path fill="#ffe08a" d="M0 -11L9.9 -5.5L0 0L-9.9 -5.5z"/></g></g></svg></div><button type="button" class="again">Play again</button></div>
         <div>
-          <h4>Why can one thing have two circles?</h4>
-          <p>The graph makes one circle for each <b>note name</b>. It doesn't know that two names mean the same thing.</p>
-          <p><b>Example:</b> <a href="../Peoples/Masqueraiders/Masqueraiders.md">Masqueraiders</a> are called Zobal in French. They are one class with one note, so they should be one circle. But if somebody writes the link as <code>[[Zobal]]</code>, a second, empty circle appears.</p>
+          <h4>Why is a connection missing?</h4>
+          <p>A line needs a link that uses the exact <b>note name</b>. The plugin doesn't guess which note somebody meant.</p>
+          <p><b>Example:</b> <a href="../Peoples/Masqueraiders/Masqueraiders.md">Masqueraiders</a> are called Zobal in French. They are one class with one note. But if somebody writes the link as <code>[[Zobal]]</code>, it leads to no note, and the connection is missing.</p>
           <p><b>To avoid it:</b> type <code>[[Zobal</code> in Obsidian and pick the suggestion. It writes <code>[[Masqueraiders|Zobal]]</code>, which shows the French name but leads to the right note.</p>
           <p><b>Some pairs are separate on purpose.</b> <a href="../Characters/Iop (god)/Iop (god).md">Iop (god)</a> and <a href="../Peoples/Iops/Iops.md">Iops</a> are two notes, because the god and his followers are not the same thing.</p>
         </div>
@@ -384,7 +395,7 @@ try { const theme = localStorage.getItem("theme"); if (theme) document.documentE
   </article>
 
   <article class="guide" id="guide-timeline">
-    <header><h3>Explore the lore timeline</h3><p>The vault has its own Obsidian plugins. This one shows the whole history as a line of dots, and you wander from event to event.</p></header>
+    <header><h3>Explore the lore timeline</h3><p>The vault has its own Obsidian plugins. This one shows the whole history as a line of dots, and you wander from event to event. <a href="explore/#timeline">Try it in your browser</a>.</p></header>
     <div class="scene"><div class="stage"><svg viewBox="0 0 400 260" role="img" aria-label="A line of dots, one for each event. A pointer clicks a dot and a card opens. It then clicks the name Qilby on the card, and three events with Qilby light up along the line.">
 <path d="M12 62H388" stroke="var(--line)" stroke-width="4" stroke-linecap="round"/><path class="line draw" style="--d:4.9s;--t:.7s" pathLength="1" d="M75 62H330"/><circle cx="28" cy="62" r="8" fill="var(--bg)" stroke="var(--soft)" stroke-width="2.5"/><circle cx="75" cy="62" r="8" fill="var(--bg)" stroke="var(--soft)" stroke-width="2.5"/><circle cx="120" cy="62" r="8" fill="var(--bg)" stroke="var(--soft)" stroke-width="2.5"/><circle cx="165" cy="62" r="8" fill="var(--bg)" stroke="var(--soft)" stroke-width="2.5"/><circle cx="210" cy="62" r="8" fill="var(--bg)" stroke="var(--soft)" stroke-width="2.5"/><circle cx="250" cy="62" r="8" fill="var(--bg)" stroke="var(--soft)" stroke-width="2.5"/><circle cx="290" cy="62" r="8" fill="var(--bg)" stroke="var(--soft)" stroke-width="2.5"/><circle cx="330" cy="62" r="8" fill="var(--bg)" stroke="var(--soft)" stroke-width="2.5"/><circle cx="372" cy="62" r="8" fill="var(--bg)" stroke="var(--soft)" stroke-width="2.5"/>
 
@@ -402,11 +413,11 @@ try { const theme = localStorage.getItem("theme"); if (theme) document.documentE
       <div class="example"><p><b>Said no to plugins before?</b> Open <b>Settings</b>, then <b>Community plugins</b>, and turn them on. Then switch on <b>Lore Timeline</b>.</p><p>It only reads the notes of this vault. It never changes them and never goes online, and <a href="../.obsidian/plugins/lore-timeline/main.js">its code</a> is open to read.</p></div>
     </div>
     <div class="wide">
-      <h4>Three ways to look</h4>
+      <h4>Four ways to look</h4>
       <dl class="uses">
         <div><dt>Lore map</dt><dd>The whole story on one line. A dashed dot means that no source gives the year, and <b>!</b> means that sources disagree.</dd></div>
         <div><dt>Walk the story</dt><dd>One event at a time, with paths to what came before, what came after, and who else was there.</dd></div>
-        <div><dt>Games, series and books</dt><dd>What came out when in the real world. Click a maker to light up everything they worked on.</dd></div>
+        <div><dt>Lore changes</dt><dd>What Ankama changed in the story, by the date in the real world.</dd></div><div><dt>Games, series and books</dt><dd>What came out when in the real world. Click a maker to light up everything they worked on.</dd></div>
       </dl>
       <div class="names">
         <div class="scene"><div class="stage"><svg viewBox="0 0 420 215" role="img" aria-label="A pointer moves down four buttons and each one is explained: Lore map, choose one of three views. Surprise me, jump to an event you have not seen. Fun fact, one fact, always with its source. Show me around, a short tour.">
@@ -417,22 +428,22 @@ try { const theme = localStorage.getItem("theme"); if (theme) document.documentE
 <g transform="translate(132 182)"><g class="move" style="--go:point-buttons;--d:.3s;--t:4s"><path fill="var(--hit)" stroke="var(--edge)" stroke-width="2" stroke-linejoin="round" d="M0 0V23L6 18L10 27L15 25L11 16H18Z"/></g></g></svg></div><button type="button" class="again">Play again</button></div>
         <div>
           <h4>Don't know where to start?</h4>
-          <p>Press <b>Show me around</b>. The timeline points at one thing at a time, in ten short steps, and you can skip it whenever you like.</p>
-          <p>Then try <b>Fun fact</b>. Each fact comes from a note in the vault, and <b>Open note</b> takes you to the rest of it.</p>
+          <p>Press <b>Show me around</b>. The timeline points at one thing at a time, in a few short steps, and you can skip it whenever you like.</p>
+          <p>Then try <b>Fun fact</b>. Each fact comes from a note in the vault, and <b>Open the note</b> takes you to the rest of it.</p>
         </div>
       </div>
     </div>
   </article>
 
   <article class="guide" id="guide-mysteries">
-    <header><h3>Discover what nobody has solved</h3><p>The second plugin, Lore Mysteries, collects the open problems of the lore. You see the evidence and make up your own mind.</p></header>
-    <div class="scene"><div class="stage"><svg viewBox="0 0 400 354" role="img" aria-label="Four shelves in a row. A pointer presses Random problem, and a light hops from shelf to shelf until it lands on Sources disagree. A case jumps out: how long before season 1 did Alibert retire? Two versions crash into each other, ten years and twelve years. The pointer looks at both. A stamp says: you decide. Below, two related cases appear: what is Alibert's family name, and in which year was Yugo found?">
+    <header><h3>Discover what nobody has solved</h3><p>The second plugin, Lore Mysteries, collects the open problems of the lore. You see the evidence and make up your own mind. <a href="explore/#mysteries">Try it in your browser</a>.</p></header>
+    <div class="scene"><div class="stage"><svg viewBox="0 0 400 354" role="img" aria-label="Four shelves in a row. A pointer presses Surprise me, and a light hops from shelf to shelf until it lands on Sources disagree. A case jumps out: how long before season 1 did Alibert retire? Two versions crash into each other, ten years and twelve years. The pointer looks at both. A stamp says: you decide. Below, two related cases appear: what is Alibert's family name, and in which year was Yugo found?">
 <g class="in" style="--d:0.0s"><g class="act" style="--go:hop;--d:3.05s;--t:0.55s"><rect class="box" x="24" y="8" width="82" height="52" rx="10"/><g transform="translate(50 19) scale(1.25)"><path class="icon" style="stroke:var(--reported);stroke-width:2" d="M10 3A9 9 0 0 0 10 21ZM14 3A9 9 0 0 1 14 21Z"/></g></g></g>
 <g class="in" style="--d:0.1s"><rect class="box" x="114" y="8" width="82" height="52" rx="10"/><g transform="translate(140 19) scale(1.25)"><path class="icon" style="stroke:var(--staff);stroke-width:2" d="M12 3C16.4 3 19.4 9.5 19.4 14.1C19.4 18.2 16.2 21 12 21C7.8 21 4.6 18.2 4.6 14.1C4.6 9.5 7.6 3 12 3ZM9.5 11.5A2.5 2.5 0 1 1 12 14V15.2M12 17.6V17.8"/></g></g>
 <g class="in" style="--d:0.2s"><rect class="box" x="204" y="8" width="82" height="52" rx="10"/><g transform="translate(230 19) scale(1.25)"><path class="icon" style="stroke:var(--community);stroke-width:2" d="M5 3H15L19 7V21H5ZM15 3V7H19M9 14H15M12 11V17"/></g></g>
 <g class="in" style="--d:0.3s"><rect class="box" x="294" y="8" width="82" height="52" rx="10"/><g transform="translate(320 19) scale(1.25)"><path class="icon" style="stroke:var(--accent);stroke-width:2" d="M6 3H18M6 21H18M7.5 3C7.5 9 16.5 15 16.5 21M16.5 3C16.5 9 7.5 15 7.5 21"/></g></g>
 <g class="move flat" style="--go:luck;--d:1.4s;--t:1.65s"><rect x="21" y="5" width="88" height="58" rx="12" fill="none" stroke="var(--accent)" stroke-width="4"/></g>
-<g class="act" style="--go:push;--d:1.15s;--t:0.4s"><rect x="120" y="76" width="160" height="36" rx="8" fill="var(--accent)" stroke="var(--edge)" stroke-width="2"/><text x="200" y="99" class="on-btn" style="fill:var(--on-accent)">Random problem</text></g>
+<g class="act" style="--go:push;--d:1.15s;--t:0.4s"><rect x="120" y="76" width="160" height="36" rx="8" fill="var(--accent)" stroke="var(--edge)" stroke-width="2"/><text x="200" y="99" class="on-btn" style="fill:var(--on-accent)">Surprise me</text></g>
 <path class="line draw" pathLength="1" style="--d:8.8s;--t:.45s;stroke:var(--staff);stroke-width:4" d="M106 262V296"/><g class="pop" style="--d:9.200000000000001s"><rect class="box" x="24" y="296" width="164" height="50" rx="10"/><g transform="translate(34.8 307.8) scale(1.1)"><path class="icon" style="stroke:var(--staff);stroke-width:2" d="M12 3C16.4 3 19.4 9.5 19.4 14.1C19.4 18.2 16.2 21 12 21C7.8 21 4.6 18.2 4.6 14.1C4.6 9.5 7.6 3 12 3ZM9.5 11.5A2.5 2.5 0 1 1 12 14V15.2M12 17.6V17.8"/></g><text class="sub left" x="70" y="317">What is Alibert&#39;s</text><text class="sub left" x="70" y="335">family name?</text></g>
 <path class="line draw" pathLength="1" style="--d:9.2s;--t:.45s;stroke:var(--reported);stroke-width:4" d="M294 262V296"/><g class="pop" style="--d:9.6s"><rect class="box" x="212" y="296" width="164" height="50" rx="10"/><g transform="translate(222.8 307.8) scale(1.1)"><path class="icon" style="stroke:var(--reported);stroke-width:2" d="M10 3A9 9 0 0 0 10 21ZM14 3A9 9 0 0 1 14 21Z"/></g><text class="sub left" x="258" y="317">In which year was</text><text class="sub left" x="258" y="335">Yugo found?</text></g>
 <g class="pop" style="--d:3.95s"><rect class="box" x="24" y="126" width="352" height="134" rx="12"/><text x="200" y="152">How long before season 1</text><text x="200" y="172">did Alibert retire?</text></g>
@@ -443,7 +454,7 @@ try { const theme = localStorage.getItem("theme"); if (theme) document.documentE
     <div>
       <ol>
         <li>Click the <b>telescope</b> icon on the left side. The board opens, and <b>Show me around</b> gives you a short tour.</li>
-        <li>Pick a shelf, search a name, or press <b>Random problem</b>.</li>
+        <li>Pick a shelf, search a name, or press <b>Surprise me</b>.</li>
         <li>Read what each source says. The plugin never tells you who is right.</li>
         <li>Follow <b>Where this could lead</b> to other cases about the same name.</li>
       </ol>
@@ -468,16 +479,44 @@ try { const theme = localStorage.getItem("theme"); if (theme) document.documentE
 <g transform="translate(142 182)"><g class="move" style="--go:point-buttons;--d:.3s;--t:4s"><path fill="var(--hit)" stroke="var(--edge)" stroke-width="2" stroke-linejoin="round" d="M0 0V23L6 18L10 27L15 25L11 16H18Z"/></g></g></svg></div><button type="button" class="again">Play again</button></div>
         <div>
           <h4>First time here?</h4>
-          <p>Press <b>Show me around</b> on the board. It points at one thing at a time, in eight short steps, and you can skip it whenever you like.</p>
-          <p>Then press <b>Random problem</b> and see where it leads you.</p>
+          <p>Press <b>Show me around</b> at the top right. It is always there and shows you the page you have open. It points at one thing at a time, in eight short steps, and you can skip it whenever you like.</p>
+          <p>Then press <b>Surprise me</b> and see where it leads you.</p>
         </div>
       </div>
     </div>
   </article>
 
+  <article class="guide" id="guide-calendar">
+    <header><h3>See what day it is</h3><p>The third plugin, Lore Calendar, tells you what each day is in the World of Twelve: feasts, birthdays, old events and a small story. <a href="explore/#calendar">Try it in your browser</a>.</p></header>
+    <div class="scene"><div class="stage"><svg viewBox="0 0 400 296" role="img" aria-label="Two weeks of the month Descendre as numbered squares. The 12 lights up and a card opens: the feast is the Brakmarathon, Brakmar is founded in the year 24, and the Meridia of the day is Mig.">
+<text class="left" x="27" y="28">Descendre</text>
+<g class="in" style="--d:0.10s"><rect class="box" x="27" y="44" width="44" height="44" rx="8"/><text x="49" y="71">6</text></g><g class="in" style="--d:0.15s"><rect class="box" x="77" y="44" width="44" height="44" rx="8"/><text x="99" y="71">7</text></g><g class="in" style="--d:0.20s"><rect class="box" x="127" y="44" width="44" height="44" rx="8"/><text x="149" y="71">8</text></g><g class="in" style="--d:0.25s"><rect class="box" x="177" y="44" width="44" height="44" rx="8"/><text x="199" y="71">9</text></g><g class="in" style="--d:0.30s"><rect class="box" x="227" y="44" width="44" height="44" rx="8"/><text x="249" y="71">10</text></g><g class="in" style="--d:0.35s"><rect class="box" x="277" y="44" width="44" height="44" rx="8"/><text x="299" y="71">11</text></g><g class="in" style="--d:0.40s"><rect class="box" x="327" y="44" width="44" height="44" rx="8"/><text x="349" y="71">12</text></g><g class="in" style="--d:0.45s"><rect class="box" x="27" y="94" width="44" height="44" rx="8"/><text x="49" y="121">13</text></g><g class="in" style="--d:0.50s"><rect class="box" x="77" y="94" width="44" height="44" rx="8"/><text x="99" y="121">14</text></g><g class="in" style="--d:0.55s"><rect class="box" x="127" y="94" width="44" height="44" rx="8"/><text x="149" y="121">15</text></g><g class="in" style="--d:0.60s"><rect class="box" x="177" y="94" width="44" height="44" rx="8"/><text x="199" y="121">16</text></g><g class="in" style="--d:0.65s"><rect class="box" x="227" y="94" width="44" height="44" rx="8"/><text x="249" y="121">17</text></g><g class="in" style="--d:0.70s"><rect class="box" x="277" y="94" width="44" height="44" rx="8"/><text x="299" y="121">18</text></g><g class="in" style="--d:0.75s"><rect class="box" x="327" y="94" width="44" height="44" rx="8"/><text x="349" y="121">19</text></g>
+<g class="pop" style="--d:1.6s"><rect x="327" y="44" width="44" height="44" rx="8" fill="var(--accent)" stroke="var(--edge)" stroke-width="2"/><text x="349" y="71" class="on-btn" style="fill:var(--on-accent)">12</text></g>
+<g class="pop" style="--d:2.1s"><rect class="box" x="27" y="156" width="344" height="128" rx="12"/><text class="left" x="46" y="184">12 Descendre</text></g>
+<g class="in" style="--d:2.6s"><text class="sub left" x="46" y="212">Feast: the Brakmarathon</text></g>
+<g class="in" style="--d:3.2s"><text class="sub left" x="46" y="238">Year 24: Brakmar is founded</text></g>
+<g class="in" style="--d:3.8s"><text class="sub left" x="46" y="264">Meridia of the day: Mig</text></g></svg></div><button type="button" class="again">Play again</button></div>
+    <div>
+      <ol>
+        <li>Click the <b>calendar</b> icon on the left side. It opens on today, and <b>Show me around</b> gives you a short tour.</li>
+        <li>Click any day. Small icons show a feast, a birthday or something that happened.</li>
+        <li>Click a name to open its note.</li>
+      </ol>
+      <div class="example"><p><b>Is that birthday official?</b> Each one says if it comes from Ankama or only from a fan wiki. Most of the wiki dates name no source.</p><p>It only reads the notes of this vault, and <a href="../.obsidian/plugins/lore-calendar/main.js">its code</a> is open to read. If you don't see the icon, switch on <b>Lore Calendar</b> in <b>Community plugins</b>.</p></div>
+    </div>
+  </article> <article class="guide" id="guide-quests"><header><h3>Read the quests in order</h3><p>The plugin Lore Quests shows the quests of the games story by story: why they start, what you do, what you get, who and where. <a href="explore/#quests">Try it in your browser</a>.</p></header><div class="scene"><div class="stage"><svg viewBox="0 0 400 296" role="img" aria-label="Three quests in a row, joined by lines. The third one, Still Alive, lights up and a card opens with its reason and its task."><g class="in" style="--d:0.2s"><rect class="box" x="80" y="20" width="240" height="36" rx="10"/><text x="200" y="43">Brakmar... to relax more!</text></g><path class="line draw" style="--d:0.7s;--t:0.4s" pathLength="1" d="M200 56V78"/><g class="in" style="--d:1.1s"><rect class="box" x="80" y="78" width="240" height="36" rx="10"/><text x="200" y="101">The Sadida Kingdom</text></g><path class="line draw" style="--d:1.6s;--t:0.4s" pathLength="1" d="M200 114V136"/><g class="in" style="--d:2s"><rect class="box" x="80" y="136" width="240" height="36" rx="10"/><text x="200" y="159">Still Alive</text></g><g class="pop" style="--d:2.6s"><rect x="80" y="136" width="240" height="36" rx="10" fill="var(--accent)" stroke="var(--edge)" stroke-width="2"/><text x="200" y="159" class="on-btn" style="fill:var(--on-accent)">Still Alive</text></g><g class="pop" style="--d:3.1s"><rect class="box" x="27" y="190" width="346" height="88" rx="12"/><text class="sub left" x="46" y="222">The reason: somebody is held in Srambad</text><text class="sub left" x="46" y="252">The task: free the prisoner</text></g></svg></div><button type="button" class="again">Play again</button></div><div><ol><li>Click the <b>scroll</b> icon on the left side and open a story, such as Eliocalypse.</li><li>Click a quest. A line between two quests means that the second one follows right after the first.</li><li>Click a quest under <b>In the story</b> to go one step back or on.</li></ol><div class="example"><p><b>Looking for a person?</b> Type a name such as <code>Ogrest</code> and you see only the quests that have to do with it. For now there are quests from WAKFU only.</p></div></div></article> <article class="guide" id="guide-map"><header><h3>Click a place on the map</h3><p>The plugin Lore Map shows the maps of WAKFU, DOFUS and Waven. Click a place, and its lore stands beside the map. <a href="explore/#map">Try it in your browser</a>.</p></header><div class="scene"><div class="stage"><svg viewBox="0 0 400 296" role="img" aria-label="A map with four places: Bonta, Astrub, Brakmar and Sufokia. Bonta lights up, and a card opens with what happened there and who has to do with it."><path class="line draw" style="--d:0.2s;--t:0.8s" pathLength="1" d="M200 12L380 96L200 180L20 96Z"/><g class="pop" style="--d:0.9s"><rect class="box" x="158" y="33" width="84" height="30" rx="10"/><text x="200" y="53">Bonta</text></g><g class="pop" style="--d:1.1s"><rect class="box" x="250" y="75" width="84" height="30" rx="10"/><text x="292" y="95">Astrub</text></g><g class="pop" style="--d:1.3s"><rect class="box" x="58" y="81" width="92" height="30" rx="10"/><text x="104" y="101">Brakmar</text></g><g class="pop" style="--d:1.5s"><rect class="box" x="154" y="127" width="92" height="30" rx="10"/><text x="200" y="147">Sufokia</text></g><g class="pop" style="--d:2.2s"><rect x="158" y="33" width="84" height="30" rx="10" fill="var(--accent)" stroke="var(--edge)" stroke-width="2"/><text x="200" y="53" class="on-btn" style="fill:var(--on-accent)">Bonta</text></g><g class="pop" style="--d:2.8s"><rect class="box" x="27" y="194" width="346" height="88" rx="12"/><text class="sub left" x="46" y="226">Year 26: the Crimson Dawn</text><text class="sub left" x="46" y="256">Joris Jurgen has to do with it</text></g></svg></div><button type="button" class="again">Play again</button></div><div><ol><li>Click the <b>map</b> icon on the left side.</li><li>Click a name or a dot. The card shows what happened there, who has to do with the place and its quests.</li><li>Click <b>Open its map</b> to go into the place. The line above the map leads back out.</li></ol><div class="example"><p><b>Looking for sewers or a mine?</b> Many small maps are not on the large one. <b>All maps</b> shows every picture, and the search finds each place by its name.</p></div></div></article> <article class="guide" id="guide-sources"><header><h3>See the works behind the lore</h3><p>The plugin Lore Sources lists every game, series, comic and book, and which notes use it. <a href="explore/#sources">Try it in your browser</a>.</p></header><div class="scene"><div class="stage"><svg viewBox="0 0 400 216" role="img" aria-label="Three works in the order they came out: DOFUS in 2004, WAKFU in 2012 and Waven in 2023. WAKFU lights up, and a card opens with the notes that use it: Chad, Pandora and Merkator."><g class="pop" style="--d:0.2s"><rect class="box" x="20" y="24" width="108" height="64" rx="10"/><text x="74" y="52">DOFUS</text><text class="sub" x="74" y="74">2004</text></g><g class="pop" style="--d:0.5s"><rect class="box" x="146" y="24" width="108" height="64" rx="10"/><text x="200" y="52">WAKFU</text><text class="sub" x="200" y="74">2012</text></g><g class="pop" style="--d:0.8s"><rect class="box" x="272" y="24" width="108" height="64" rx="10"/><text x="326" y="52">Waven</text><text class="sub" x="326" y="74">2023</text></g><g class="pop" style="--d:1.5s"><rect x="146" y="24" width="108" height="64" rx="10" fill="var(--accent)" stroke="var(--edge)" stroke-width="2"/><text x="200" y="62" class="on-btn" style="fill:var(--on-accent)">WAKFU</text></g><g class="pop" style="--d:2s"><rect class="box" x="20" y="108" width="360" height="98" rx="12"/><text class="left" x="38" y="138">Notes that use it</text></g><g class="pop" style="--d:2.5s"><rect class="box" x="38" y="156" width="98" height="36" rx="18"/><text x="87" y="179">Chad</text></g><g class="pop" style="--d:2.7s"><rect class="box" x="151" y="156" width="98" height="36" rx="18"/><text x="200" y="179">Pandora</text></g><g class="pop" style="--d:2.9s"><rect class="box" x="264" y="156" width="98" height="36" rx="18"/><text x="313" y="179">Merkator</text></g></svg></div><button type="button" class="again">Play again</button></div><div><ol><li>Click the <b>bookshelf</b> icon on the left side.</li><li>Pick a game, a series or a book to see when it came out, who made it and if it counts for the main story.</li><li>Below that are the notes that use it. Click a name to open one.</li></ol></div></article>
+
   <article class="guide" id="guide-ai">
     <header><h3>Ask an AI about the lore</h3><p>Give it a link in your browser, or the whole folder on your computer.</p></header>
-    <div class="scene"><div class="stage"><div class="chat"><p class="ask in" style="--d:0.2s">How far did Nox turn back time?</p>
+    <div class="chats">
+      <div class="tabs" id="chat-tabs" role="tablist" aria-label="Example chats">
+        <button type="button" role="tab" id="tab-again" aria-controls="chat-again">Check again</button>
+        <button type="button" role="tab" id="tab-picture" aria-controls="chat-picture">With a picture</button>
+        <button type="button" role="tab" id="tab-versions" aria-controls="chat-versions">Sources disagree</button>
+        <button type="button" role="tab" id="tab-none" aria-controls="chat-none">No answer</button>
+        <button type="button" role="tab" id="tab-theory" aria-controls="chat-theory">Fan theory</button>
+      </div>
+    <div class="scene" id="chat-again" role="tabpanel" aria-labelledby="tab-again"><div class="stage"><div class="chat"><p class="ask in" style="--d:0.2s">How far did Nox turn back time?</p>
 <ul aria-label="Notes it searches"><li class="in" style="--d:1.2s">Eliacube</li><li class="in" style="--d:1.5s">Yugo</li><li class="hit in" style="--d:1.8s">Nox</li></ul>
 <div class="turn"><span class="typing" style="--d:2.4s;--t:1.2s" aria-hidden="true"><i></i><i></i><i></i></span><p class="say in" style="--d:3.6s">Only 20 minutes. He wanted 200 years.<br>Source: the note Nox, fact 9.</p></div>
 <p class="ask in" style="--d:6.4s">Only 20?? I'm not sure. Can you check again?</p>
@@ -485,19 +524,90 @@ try { const theme = localStorage.getItem("theme"); if (theme) document.documentE
 <div class="turn"><span class="typing" style="--d:8.6s;--t:1.4s" aria-hidden="true"><i></i><i></i><i></i></span><p class="say in" style="--d:10s">Checked: still 20 minutes. Status: <span class="tag reported">reported</span>. It comes from a wiki, and the note links the exact page.</p></div>
 <p class="ask in" style="--d:14.2s">All that for 20 minutes? I just spent 20 minutes reading about him!</p>
 <p class="ask in" style="--d:16s">Great, I want my 20 minutes back.</p>
-<div class="turn"><span class="typing" style="--d:17.6s;--t:1.8s" aria-hidden="true"><i></i><i></i><i></i></span><p class="say in" style="--d:19.4s">Nox wanted that too. Look how it went.</p></div></div></div><button type="button" class="again">Play again</button></div>
+<div class="turn"><span class="typing" style="--d:17.6s;--t:1.8s" aria-hidden="true"><i></i><i></i><i></i></span><p class="say in" style="--d:19.4s">Nox wanted that too. Look how it went.</p></div></div></div>
+<p class="why">If you doubt an answer, the AI should open the note again, not just agree with you.</p>
+<button type="button" class="again">Play again</button></div>
+    <div class="scene" id="chat-picture" role="tabpanel" aria-labelledby="tab-picture"><div class="stage"><div class="chat">
+<p class="ask in" style="--d:0.2s">Who is Yugo? What does he look like?</p>
+<ul aria-label="Notes it searches">
+<li class="hit in" style="--d:1.2s">Yugo</li>
+</ul>
+<div class="turn"><span class="typing" style="--d:1.8s;--t:1.2s" aria-hidden="true"><i></i><i></i><i></i></span><p class="say in" style="--d:3s">
+<span class="shot pop" style="--d:3.3s"><svg viewBox="0 0 144 96" aria-hidden="true"><rect class="box" x="2" y="2" width="140" height="92" rx="8"/><circle class="icon" cx="106" cy="28" r="9"/><path class="icon" d="M14 80L52 36L78 66L94 50L130 80"/></svg></span>
+<small>Yugo in WAKFU 1.80, © Ankama</small>
+An Eliatrope, the twin of the dragon Adamai and the main hero of the Wakfu series.
+</p></div>
+<p class="ask in" style="--d:6s">And when was he reborn?</p>
+<div class="turn"><span class="typing" style="--d:7s;--t:1.2s" aria-hidden="true"><i></i><i></i><i></i></span><p class="say in" style="--d:8.2s">
+In 969, in the years of the World of Twelve. Ankama's own timeline says so.
+</p></div>
+</div></div>
+<p class="why">You get a picture when you ask who somebody is or what they look like. A date doesn't need one.</p>
+<button type="button" class="again">Play again</button></div>
+    <div class="scene" id="chat-versions" role="tabpanel" aria-labelledby="tab-versions"><div class="stage"><div class="chat">
+<p class="ask in" style="--d:0.2s">When was Ogrest born?</p>
+<ul aria-label="Notes it searches">
+<li class="in" style="--d:1.2s">Ogrest</li>
+<li class="hit in" style="--d:1.5s">Ogrest's year of creation</li>
+</ul>
+<div class="turn"><span class="typing" style="--d:2.1s;--t:1.2s" aria-hidden="true"><i></i><i></i><i></i></span><p class="say in" style="--d:3.3s">
+The sources disagree. One fan wiki says 626, another says 635. Nobody has settled it.
+</p></div>
+<p class="ask in" style="--d:6.3s">Just pick one!</p>
+<div class="turn"><span class="typing" style="--d:7.3s;--t:1.2s" aria-hidden="true"><i></i><i></i><i></i></span><p class="say in" style="--d:8.5s">
+Then you'd get my guess, not the lore. And an Ankama text hints at 790.
+</p></div>
+<p class="ask in" style="--d:11.5s">So now there are three?!</p>
+<div class="turn"><span class="typing" style="--d:12.5s;--t:1.2s" aria-hidden="true"><i></i><i></i><i></i></span><p class="say in" style="--d:13.7s">
+Welcome to the timeline.
+</p></div>
+</div></div>
+<p class="why">When sources disagree, you get every version. The AI should not choose for you.</p>
+<button type="button" class="again">Play again</button></div>
+    <div class="scene" id="chat-none" role="tabpanel" aria-labelledby="tab-none"><div class="stage"><div class="chat">
+<p class="ask in" style="--d:0.2s">Who were Nox's parents?</p>
+<ul aria-label="Notes it searches">
+<li class="hit in" style="--d:1.2s">Nox</li>
+</ul>
+<div class="turn"><span class="typing" style="--d:1.8s;--t:1.2s" aria-hidden="true"><i></i><i></i><i></i></span><p class="say in" style="--d:3s">
+The notes don't say. They name his wife Galanthe and his children, but not his parents.
+</p></div>
+<p class="ask in" style="--d:6s">Make something up, I won't tell anyone.</p>
+<div class="turn"><span class="typing" style="--d:7s;--t:1.2s" aria-hidden="true"><i></i><i></i><i></i></span><p class="say in" style="--d:8.2s">
+No. "We don't know" is better than a wrong name.
+</p></div>
+</div></div>
+<p class="why">When the notes have no answer, the AI should say so and not invent one.</p>
+<button type="button" class="again">Play again</button></div>
+    <div class="scene" id="chat-theory" role="tabpanel" aria-labelledby="tab-theory"><div class="stage"><div class="chat">
+<p class="ask in" style="--d:0.2s">Is Yugo a god?</p>
+<ul aria-label="Notes it searches">
+<li class="in" style="--d:1.2s">Yugo</li>
+<li class="hit in" style="--d:1.5s">Is Yugo a god</li>
+</ul>
+<div class="turn"><span class="typing" style="--d:2.1s;--t:1.2s" aria-hidden="true"><i></i><i></i><i></i></span><p class="say in" style="--d:3.3s">
+That is a fan theory. In 2017 players wrote that the Eliatrope Dofus made him a god for a few moments. Others disagreed, and the notes have no answer from Ankama.
+</p></div>
+<p class="ask in" style="--d:7.8s">So no need to pray to him?</p>
+<div class="turn"><span class="typing" style="--d:8.8s;--t:1.2s" aria-hidden="true"><i></i><i></i><i></i></span><p class="say in" style="--d:10s">
+According to the theory, it wouldn't even make him stronger.
+</p></div>
+</div></div>
+<p class="why">Fan theories are here too, but the AI should always call them theories.</p>
+<button type="button" class="again">Play again</button></div>
+    </div>
     <div>
       <h4>Quick way: just a link</h4>
       <p>For a chat in your browser, if the assistant can open web pages. Paste this, then add your question.</p>
       <div class="example">
 <pre id="prompt-link">Use only this project for WAKFU and DOFUS lore:
 https://github.com/Toru8P/KrosmozLorePoint
-Open Rules.md and Home.md first, then the notes you need.
+Open AGENTS.md first and follow it. It says how to find notes, how to answer and when to show a picture:
+https://github.com/Toru8P/KrosmozLorePoint/blob/HEAD/AGENTS.md
 
-- Name the note, the source and the status behind each answer.
-- If a note in Conflicts/ covers the topic and its ruling is "open", give both versions.
-- Present anything from Community/ as fan opinion, never as fact.
-- End with a "Sources" list: links to the exact wiki or web pages behind the facts you used.
+- Answer first, in a few sentences, and say in plain words how sure it is.
+- If sources disagree, give both versions. Call a fan theory a theory, never a fact.
+- End with a "Sources" list: the note, then links to the exact wiki or web pages behind the facts you used.
 - If you can open web pages, check those links first. Mark each one opened, gone or not checked.
 - If you can't open the project's notes, or they don't answer the question, say so. Do not guess.
 - If only a source link doesn't open, still answer from the notes and mark that link.</pre>
@@ -520,12 +630,11 @@ Open Rules.md and Home.md first, then the notes you need.
       </div>
       <div class="example">
 <pre id="prompt">Answer questions about WAKFU and DOFUS lore using only the notes in this folder.
-Read Rules.md first, then use Home.md to find your way around.
+Read AGENTS.md first and follow it. It says how to find notes, how to answer and when to show a picture.
 
-- Name the note, the source and the status behind each answer.
-- If a note in Conflicts/ covers the topic and its ruling is "open", give both versions.
-- Present anything from Community/ as fan opinion, never as fact.
-- End with a "Sources" list: links to the exact wiki or web pages behind the facts you used.
+- Answer first, in a few sentences, and say in plain words how sure it is.
+- If sources disagree, give both versions. Call a fan theory a theory, never a fact.
+- End with a "Sources" list: the note, then links to the exact wiki or web pages behind the facts you used.
 - If you can open web pages, check those links first. Mark each one opened, gone or not checked.
 - If the notes do not answer the question, say so. Do not guess.</pre>
         <button type="button" data-copy="prompt" aria-live="polite">Copy instructions</button>
@@ -565,7 +674,7 @@ Read Rules.md first, then use Home.md to find your way around.
   </article>
 
   <article class="guide" id="guide-issues">
-    <header><h3>Tell us something with a GitHub issue</h3><p>An issue is a public message to the project. Each one is about one thing and has its own page, where people can reply.</p></header>
+    <header><h3>Take part with a GitHub issue</h3><p>This is one of the main ways to be part of the project. An issue is a public message about one thing: a mistake, a find or a question. It has its own page, where people can reply.</p></header>
     <div class="scene"><div class="stage"><svg viewBox="0 0 400 262" role="img" aria-label="An example issue called Mistake: typo in a note. It is open. Someone asks which line, the writer answers fact 3, and the issue is closed because it is fixed."><g class="pop" style="--d:.1s"><rect class="box" x="15" y="12" width="370" height="50" rx="10"/><text x="32" y="43" style="text-anchor:start">Mistake: typo in a note</text></g><g class="pop" style="--d:.8s"><rect x="306" y="23" width="66" height="28" rx="14" fill="var(--accent)"/><text x="339" y="42" style="fill:var(--on-accent)">Open</text></g><path class="line draw" style="--d:1.2s;--t:2.6s" pathLength="1" d="M40 66V204"/><g class="pop" style="--d:1.6s"><rect class="box" x="66" y="80" width="150" height="42" rx="10"/><text x="141" y="106">Which line?</text></g><g class="pop" style="--d:2.6s"><rect class="box" x="235" y="136" width="150" height="42" rx="10"/><text x="310" y="162">Fact 3</text></g><g class="pop" style="--d:3.8s"><rect x="15" y="206" width="180" height="38" rx="19" fill="var(--staff)"/><text x="105" y="231" style="fill:var(--bg)">Closed: it's fixed</text></g></svg></div><button type="button" class="again">Play again</button></div>
     <div>
       <ol>
@@ -575,7 +684,7 @@ Read Rules.md first, then use Home.md to find your way around.
         <li>Fill in what you know and send it. Short is fine.</li>
       </ol>
       <p><b>What happens next?</b> The issue stays <b>open</b> while people talk about it or look for a source. When it's done, it gets <b>closed</b>. Nothing is deleted, so you can still read it later.</p>
-      <p>You don't have to fix anything yourself. Everyone can read issues, so don't put private things in them.</p>
+      <p>You don't have to fix anything yourself. You can also answer an issue somebody else wrote: a source or a page number is a big help. Everyone can read issues, so don't put private things in them.</p>
       <p><a href="#help">Pick a form</a></p>
     </div>
     <div class="wide">
@@ -620,20 +729,20 @@ Read Rules.md first, then use Home.md to find your way around.
 
 <section id="help"><div class="wrap">
   <h2>Help out</h2>
-  <p>You don't need to be a lore expert. Pick a form and fill in what you know. New to GitHub? See <a href="#guide-issues">how issues work</a>.</p>
+  <p>There are two main ways to be part of this project: <b>write an issue</b> or <a href="#guide-edit">fix a note yourself</a>. Both matter equally.</p><p>An issue is the easiest start. You don't need to be a lore expert: pick a form and fill in what you know. The plugin Lore Report, in Obsidian and online, picks the right form and fills it in with you. New to GitHub? See <a href="#guide-issues">how issues work</a>.</p>
   <div class="jobs">
     <a href="../README.md#help-out" data-issue="1-mistake.yml"><strong>Report a mistake</strong>A wrong fact, a typo or a dead link.</a>
     <a href="../README.md#help-out" data-issue="2-new-lore.yml"><strong>Share new lore</strong>A fact, a name or a source the vault is missing.</a>
     <a href="../README.md#help-out" data-issue="3-research.yml"><strong>Suggest research</strong>An open question for someone to look into.</a>
   </div>
-  <p>Looking for a task? Press <b>Random problem</b> in the <a href="#guide-mysteries">lore mysteries</a>, or open <a href="../Research help/Gaps.md">Gaps</a>, the list of what is still missing. On GitHub, look for issues with the label <a href="../README.md#help-out" data-label="research">research</a> or <a href="../README.md#help-out" data-label="needs source">needs source</a>. <a href="../Rules.md">Rules</a> explains how notes are written.</p>
+  <p>Looking for a task? Press <b>Surprise me</b> in the <a href="#guide-mysteries">lore mysteries</a>, or open <a href="../Research help/Gaps.md">Gaps</a>, the list of what is still missing. On GitHub, look for issues with the label <a href="../README.md#help-out" data-label="research">research</a> or <a href="../README.md#help-out" data-label="needs source">needs source</a>. <a href="../Rules.md">Rules</a> explains how notes are written.</p>
 </div></section>
 </main>
 
 <footer><div class="wrap">
   <p>Built on the work of volunteers: the <a href="https://krosmoz.fandom.com/fr/wiki/Wiki_Krosmoz">French Krosmoz wiki</a>, the <a href="https://wakfu.wiki.gg/">Wakfu wikis</a>, Wikipedia, <a href="https://dofusdb.fr/">DofusDB</a> and many more. <a href="../Credits.md">See everyone we credit</a>.</p>
   <p>This is a fan project, not made or approved by Ankama. WAKFU, DOFUS and their worlds belong to Ankama.</p>
-  <p>The text of this vault is free to use and change under <a href="../LICENSE">CC BY-SA 4.0</a>. Give credit, and share your version the same way.</p>
+  <p>The text of this vault is free to use and change under <a href="../LICENSE">CC BY-SA 4.0</a>. Give credit, and share your version the same way. Pictures from the games belong to Ankama.</p>
 </div></footer>
 
 <script>
@@ -648,15 +757,15 @@ const repo = REPO || (() => {
   return owner[1] + "/" + (name && !name.endsWith(".html") ? name : location.hostname);
 })();
 
-if (repo) {
-  const base = "https://github.com/" + repo;
-  for (const a of document.querySelectorAll('a[href^="../"]')) {
-    const path = a.getAttribute("href").slice(3);
-    if (a.dataset.issue) a.href = base + "/issues/new?template=" + a.dataset.issue;
-    else if (a.dataset.label) a.href = base + "/issues?q=" + encodeURIComponent(`is:issue is:open label:"${a.dataset.label}"`);
-    else if ("repoHome" in a.dataset) a.href = base;
-    else a.href = base + (path.endsWith("/") ? "/tree/HEAD/" : "/blob/HEAD/") + path;
-  }
+// Opened from a computer there is no page address to read, so project and issue links use the
+// main repository, and links to notes keep opening the files next to this page.
+const base = "https://github.com/" + (repo || "Toru8P/KrosmozLorePoint");
+for (const a of document.querySelectorAll('a[href^="../"]')) {
+  const path = a.getAttribute("href").slice(3);
+  if (a.dataset.issue) a.href = base + "/issues/new?template=" + a.dataset.issue;
+  else if (a.dataset.label) a.href = base + "/issues?q=" + encodeURIComponent(`is:issue is:open label:"${a.dataset.label}"`);
+  else if ("repoHome" in a.dataset) a.href = base;
+  else if (repo) a.href = base + (path.endsWith("/") ? "/tree/HEAD/" : "/blob/HEAD/") + path;
 }
 
 const picks = document.querySelectorAll("[data-pick]");
@@ -681,6 +790,30 @@ const seen = new IntersectionObserver((entries) => {
   }
 }, { rootMargin: "0px 0px -30% 0px" });
 for (const scene of document.querySelectorAll(".scene")) seen.observe(scene);
+
+// Example chats: one at a time. Opening a tab plays its chat from the start.
+const tabs = [...document.querySelectorAll("#chat-tabs button")];
+const openTab = (tab, play) => {
+  for (const other of tabs) {
+    const mine = other === tab, scene = document.getElementById(other.getAttribute("aria-controls"));
+    other.setAttribute("aria-selected", mine);
+    other.tabIndex = mine ? 0 : -1;
+    scene.hidden = !mine;
+    if (play) scene.classList.toggle("on", mine);
+  }
+};
+tabs.forEach((tab, i) => {
+  tab.addEventListener("click", () => openTab(tab, true));
+  tab.addEventListener("keydown", (event) => {
+    const to = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: tabs.length - 1 }[event.key];
+    if (to === undefined) return;
+    event.preventDefault();
+    const next = tabs[(to + tabs.length) % tabs.length];
+    openTab(next, true);
+    next.focus();
+  });
+});
+openTab(tabs[0], false);
 
 for (const button of document.querySelectorAll(".again")) button.addEventListener("click", () => {
   const scene = button.closest(".scene");

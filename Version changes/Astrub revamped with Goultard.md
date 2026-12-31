@@ -22,6 +22,8 @@ Astrub start quests with the old main chain
 
 A new start led by Goultard and Percedal; the main quest is cut down to Ogrest's temple part
 
+The texts of WAKFU 1.94 tell the new start: [[Goultard trains Percedal in Astrub]].
+
 ## Who, what, why, when
 
 Ankama; reason not stated. A mini-fight against Ogrest plays before the incarnation video.

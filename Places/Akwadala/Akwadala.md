@@ -42,7 +42,7 @@ A call to arms offers a bounty against the child-eating Kwapa there.
 | 1 | It is one of the four villages around Pandala village | [[Pandala]] | Unknown | Age of the Dofus | official | [How to Travel Without Ever Losing Your Way](https://api.dofusdb.fr/documents/128) (DOFUS book, via DofusDB) |
 | 2 | A bounty is offered for Kwapa expelled from it | Kwapa | Rising threat | Unknown | official | [Call to Arms](https://api.dofusdb.fr/documents/637) (DOFUS book, via DofusDB) |
 | 3 | It became one of five zones of the reworked island | [[Pandala]] | Game rework | 2020 | reported | [JeuxOnLine, 5 June 2020](https://dofus.jeuxonline.info/actualite/58010/refonte-ile-pandala-premieres-informations) |
-| 4 | The Daimya says Kwapa attack rice field workers, are said to drown or steal children, and seem to worship the water spirit Akwanokima | [[Kwapa]], [[Akwanokima]] | Unknown | Unknown | reported | [DOFUS quest dialogue: In the Name of Art](https://dofuswiki.fandom.com/wiki/In_the_Name_of_Art) (game text copied on the Dofus Wiki) |
+| 4 | The Daimya says Kwapa attack rice field workers, are said to drown or steal children, and seem to worship the water spirit [[Akwanokima]] | [[Kwapa]], [[Akwanokima]] | Unknown | Unknown | reported | [DOFUS quest dialogue: In the Name of Art](https://dofuswiki.fandom.com/wiki/In_the_Name_of_Art) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 

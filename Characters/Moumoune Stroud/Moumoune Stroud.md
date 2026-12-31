@@ -15,6 +15,8 @@ status: unknown
 era: "Era of Wakfu"
 first_seen: "[[Wakfu (TV series)]]"
 summary: "Ruel's grandmother who owns a cable car"
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Moumoune Stroud
 
@@ -24,6 +26,8 @@ summary: "Ruel's grandmother who owns a cable car"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | Unknown |
 | People or class | [[Enutrofs]] |
 | Family | Grandson [[Ruel Stroud]] |
@@ -32,7 +36,15 @@ summary: "Ruel's grandmother who owns a cable car"
 | Born | Unknown |
 | Died | Unknown |
 | Powers | Unknown |
-| Appears in | [[Wakfu (TV series)]] season 2 |
+| Appears in | [[Wakfu (TV series)]] season 2, [[Waven]] |
+
+## In the games
+
+| The model in Waven | When you talk to them | In disguise |
+|---|---|---|
+| ![Moumoune Stroud in Waven](<Moumoune Stroud - Waven model.webp>) | ![Moumoune Stroud speaks in Waven](<Moumoune Stroud - Waven dialogue.webp>) | ![Moumoune Stroud in Waven, in disguise](<Moumoune Stroud - Waven look 2.webp>) |
+
+*Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files.*
 
 ## Story
 
@@ -44,6 +56,15 @@ She owns a cable car the heroes need in season 2. [[Ruel Stroud]] was raised by 
 |---|---|---|---|---|---|---|
 | 1 | Is Ruel's grandmother and raised him | [[Ruel Stroud]] | Unknown | About 770 | reported | [Krosmoz wiki FR: Ruel Stroud](https://krosmoz.fandom.com/fr/wiki/Ruel_Stroud) |
 | 2 | Owns a funicular that the group must board in season 2 | [[Yugo]] | To get the Dofus of [[Qilby]] | Season 2 | reported | [Krosmoz wiki FR: Wakfu Saison 2](https://krosmoz.fandom.com/fr/wiki/Wakfu_Saison_2) |
+| 3 | She is the grandmother of [[Ruel Stroud]], has a shop in [[Brakmar]] and takes people across the sea in her own submarine for 500 kamas | [[Moumoune Stroud]], [[Ruel Stroud]] | Unknown | Waven era, about 1010 | official | Waven game text, talks of Moumoune in Brakmar ([Waven](https://www.waven-game.com)) |
+| 4 | She uncovers the [[Cult of the Chest-King]], and later swaps its chest for a copy | [[Moumoune Stroud]], [[Cult of the Chest-King]] | Its guards want to drive her out of the city | Waven era, about 1010 | official | Waven game text, the scene [[Waven - Moumoune and the cult of the Chest-King]] ([Waven](https://www.waven-game.com)) |
+
+## Dialogues
+
+| Transcription | Work | With whom | What it is about |
+|---|---|---|---|
+| [[Waven - Moumoune and the cult of the Chest-King]] | [[Waven]] | [[Ruel Stroud]], [[Evangelyne]] | She uncovers the cult of Brakmar |
+| [[Waven - Mirage is unmasked]] | [[Waven]] | [[Mirage]], [[Evangelyne]], [[Ruel Stroud]], [[Enutrof (god)]] | The false Enutrof is uncovered |
 
 ## Names and translations
 

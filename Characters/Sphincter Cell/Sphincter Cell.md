@@ -15,6 +15,9 @@ status: "alive"
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Rat boss who led the rats of Bonta and then of Amakna Castle"
+in_wakfu: only named
+in_dofus: met
+monster: true
 ---
 # Sphincter Cell
 
@@ -24,6 +27,8 @@ summary: "Rat boss who led the rats of Bonta and then of Amakna Castle"
 
 | | |
 |---|---|
+| In WAKFU | Named in texts. We found no place where you meet them |
+| In DOFUS | You meet them, and can fight them |
 | Kind | creature |
 | People or class | Rat |
 | Family | Fhenrat, a distant cousin |
@@ -33,6 +38,18 @@ summary: "Rat boss who led the rats of Bonta and then of Amakna Castle"
 | Died | Unknown |
 | Powers | Unknown |
 | Appears in | [[DOFUS (MMORPG)]], Dofus Monster manga, Dofus manga |
+
+## In the games
+
+| The picture in DOFUS |
+|---|
+| ![Sphincter Cell in DOFUS](<Sphincter Cell - DOFUS picture.webp>) |
+
+*Picture: DOFUS 1.24, July 2008, © Ankama. Not under the vault’s license. Drawn from the game’s own file.*
+
+| Game and version | Name in the game | Where |
+|---|---|---|
+| DOFUS 1.24 | Sphincter Cell | The game files do not say |
 
 ## Story
 
@@ -45,9 +62,12 @@ A wanted notice says the rat lord banished Mastigator, who had struck terror int
 | 1 | He banished Mastigator, who had terrorised Bonta | [[Sphincter Cell]] | Mastigator kept failing against stronger ones | Age of the Dofus | official | [Wanted: Mastigator](https://api.dofusdb.fr/documents/365) (DOFUS book, via DofusDB) |
 | 2 | He keeps a lair that players inspect | [[Sphincter Cell]] | Unknown | Age of the Dofus | official | [DOFUS quest step 1530](https://api.dofusdb.fr/quest-steps/1530) (via DofusDB) |
 | 3 | He is a dungeon keeper in heart box lists | [[Sphincter Cell]] | Unknown | Unknown | official | [Hearts for Cuspular](https://api.dofusdb.fr/documents/296) (DOFUS book, via DofusDB) |
-| 4 | A distant cousin called Fhenrat is mentioned | [[Sphincter Cell]] | Unknown | WAKFU era | official | WAKFU 1.63 game text, key content.16.19097 |
+| 4 | A distant cousin called Fhenrat is mentioned | [[Sphincter Cell]] | Unknown | WAKFU era | official | WAKFU 1.63 game text, description of the item “Fhenrat's Pizz'larva” |
 | 5 | He led the Rats of Bonta then those of Amakna Castle | [[Sphincter Cell]] | Unknown | Unknown | reported | [Krosmoz wiki FR: Sphincter Cell](https://krosmoz.fandom.com/fr/wiki/Sphincter_Cell) |
 | 6 | Clawigraphs are rock engravings by rats in the canals under Bonta, handed down from master Sphincter Cell and his disciples | [[Sphincter Cell]] | Unknown | Unknown | reported | [DOFUS quest dialogue: The Pact of the Depths](https://dofuswiki.fandom.com/wiki/The_Pact_of_the_Depths) (game text copied on the Dofus Wiki) |
+| 7 | A rat called Sphincter was the pet of the Pandawushu master Hamatawan Yoshawa, near [[Pandala]], and learned the art by copying its master | [[Sphincter Cell]], Hamatawan Yoshawa | It imitated its master in training | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk about the rat Sphincter, speaker without a name ([DOFUS](https://www.dofus.com/)) |
+| 8 | Yoshawa killed their rival in love, Orukawa Nagitan; a cousin of Orukawa then killed Yoshawa and their beloved and sold their bodies as sausage meat in [[Brakmar]] | Hamatawan Yoshawa, Orukawa Nagitan | Love rivalry, then revenge | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk about the rat Sphincter, speaker without a name ([DOFUS](https://www.dofus.com/)) |
+| 9 | Left alone, the rat lived in the sewers of Amakna castle; it is said to have met [[Otomai]], whose turtle potion made it huge | [[Sphincter Cell]], [[Otomai]] | Effects of the potion given to turtles from Moon Island | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk about the rat Sphincter, speaker without a name ([DOFUS](https://www.dofus.com/)) |
 
 ## Names and translations
 
@@ -71,9 +91,10 @@ None found.
 
 ## Sources
 
+- DOFUS 1.24 (July 2008), the list of the people and monsters of the game ([DOFUS](https://www.dofus.com/))
 - [Wanted: Mastigator](https://api.dofusdb.fr/documents/365): facts above
 - [DOFUS quest step 1530](https://api.dofusdb.fr/quest-steps/1530): facts above
 - [Hearts for Cuspular](https://api.dofusdb.fr/documents/296): facts above
-- WAKFU 1.63 game text, key content.16.19097: facts above
+- WAKFU 1.63 game text, description of the item “Fhenrat's Pizz'larva”: facts above
 - [Krosmoz wiki FR: Sphincter Cell](https://krosmoz.fandom.com/fr/wiki/Sphincter_Cell): facts above
 - [DOFUS quest dialogue: The Pact of the Depths](https://dofuswiki.fandom.com/wiki/The_Pact_of_the_Depths) (game text copied on the Dofus Wiki)

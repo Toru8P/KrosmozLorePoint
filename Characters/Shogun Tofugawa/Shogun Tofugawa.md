@@ -15,6 +15,8 @@ first_seen: "[[DOFUS (MMORPG)]]"
 kind: spirit
 status: dead
 summary: "Ghost of a shogun who stole the Dorigami"
+in_wakfu: not named
+in_dofus: named
 ---
 # Shogun Tofugawa
 
@@ -24,6 +26,8 @@ summary: "Ghost of a shogun who stole the Dorigami"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Named in quests or books. Nobody has checked if you can meet them |
 | Kind | Spirit |
 | People or class | Unknown |
 | Family | Unknown |

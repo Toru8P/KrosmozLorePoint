@@ -15,6 +15,8 @@ status: unknown
 era: "Age of the Wakfu"
 first_seen: "[[Tangomango]]"
 summary: "Governor of the Warm Seas who wiped out piracy and ruled harshly"
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Poupo Mogrovejo
 
@@ -24,6 +26,8 @@ summary: "Governor of the Warm Seas who wiped out piracy and ruled harshly"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | Unknown |
 | People or class | Unknown |
 | Family | Unknown |

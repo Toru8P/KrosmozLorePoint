@@ -15,6 +15,8 @@ status: unknown
 era: "Age of the Dofus"
 first_seen: "[[Goultard the Barbarian]]"
 summary: "Mother of the demigod Goultard"
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Cabotine
 
@@ -24,6 +26,8 @@ summary: "Mother of the demigod Goultard"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | Unknown |
 | People or class | [[Iops]] |
 | Family | Son [[Goultard]], by the god [[Iop (god)\|Iop]] |
@@ -32,7 +36,7 @@ summary: "Mother of the demigod Goultard"
 | Born | Unknown |
 | Died | Unknown |
 | Powers | Unknown |
-| Appears in | [[Goultard the Barbarian]] |
+| Appears in | [[Goultard the Barbarian]], [[Savara (video game)\|Savara]] (only named) |
 
 ## Story
 
@@ -45,6 +49,7 @@ In [[Goultard the Barbarian]], a Taur chief banishes her and her young son from 
 | 1 | Is Goultard's mother | [[Goultard]], [[Iop (god)]] | Unknown | Unknown | reported | [Krosmoz wiki FR: Iop](https://krosmoz.fandom.com/fr/wiki/Iop) |
 | 2 | Is banished from the village with her son | [[Mandhal]], [[Goultard]] | The boy struck a Taur | Unknown | reported | [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) |
 | 3 | A wiki calls her the wife of the first Iop god | [[Iop (god)]] | Unknown | Unknown | reported | [WAKFU wiki (wiki.gg): Cabotine](https://wakfu.wiki.gg/wiki/Cabotine) |
+| 4 | [[Karn]] tells [[Iop (god)\|Iop]] not to repeat with his new children the mistakes he made with Cabotine. He does not say which | [[Karn]], [[Iop (god)\|Iop]], [[Cabotine]] | Iop does not want to act as a father | After the fight of Iop against [[Ogrest]] | official | Savara game text in English and French, the talks in the audience chamber ([Savara](https://store.steampowered.com/app/3021630/)) |
 
 ## Names and translations
 
@@ -71,3 +76,4 @@ None found.
 - [Krosmoz wiki FR: Iop](https://krosmoz.fandom.com/fr/wiki/Iop)
 - [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes)
 - [WAKFU wiki (wiki.gg): Cabotine](https://wakfu.wiki.gg/wiki/Cabotine)
+- Savara game text in English and French, the talks in the audience chamber ([Savara](https://store.steampowered.com/app/3021630/))

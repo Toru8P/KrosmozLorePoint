@@ -15,6 +15,8 @@ status: unknown
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Blind Pandawa master of Pandawushu who turned to crime"
+in_wakfu: not named
+in_dofus: met
 ---
 # Zatoishwan
 
@@ -24,6 +26,8 @@ summary: "Blind Pandawa master of Pandawushu who turned to crime"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | You meet them |
 | Kind | Unknown |
 | People or class | [[Pandawas]] |
 | Family | Unknown |
@@ -33,6 +37,12 @@ summary: "Blind Pandawa master of Pandawushu who turned to crime"
 | Died | Unknown |
 | Powers | Pandawushu |
 | Appears in | Unknown |
+
+## In the games
+
+| Game and version | Name in the game | Where |
+|---|---|---|
+| DOFUS 1.24 | Zatoishwan | Seen near Terrdala, says a quest |
 
 ## Story
 
@@ -70,6 +80,7 @@ None found.
 
 ## Sources
 
+- DOFUS 1.24 (July 2008), the list of the people and monsters of the game ([DOFUS](https://www.dofus.com/))
 - [DOFUS book: Wanted: Zatoishwan](https://api.dofusdb.fr/documents/98) (DOFUS book, via DofusDB)
 - [DOFUS quest: Wanted: Zatoishwan](https://api.dofusdb.fr/quest-steps/204) (via DofusDB)
 - [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline)

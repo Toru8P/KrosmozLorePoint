@@ -15,6 +15,9 @@ status: dead
 era: "Era of Wakfu"
 first_seen: "[[Wakfu (TV series)]]"
 summary: "Major Shushu that copies powers, once Rushu's army commander."
+in_wakfu: met
+in_dofus: not checked
+monster: true
 ---
 # Anathar
 
@@ -24,6 +27,8 @@ summary: "Major Shushu that copies powers, once Rushu's army commander."
 
 | | |
 |---|---|
+| In WAKFU | You meet them |
+| In DOFUS | Not checked |
 | Kind | Demon |
 | People or class | [[Shushus\|Shushu]] (major) |
 | Family | Unknown |
@@ -33,6 +38,18 @@ summary: "Major Shushu that copies powers, once Rushu's army commander."
 | Died | 982 |
 | Powers | Copies abilities |
 | Appears in | [[Wakfu (TV series)]] season 2 |
+
+## In the games
+
+| The model |
+|---|
+| ![Anathar in WAKFU](<Anathar - WAKFU model.webp>) |
+
+*Picture: WAKFU 1.80, © Ankama. Not under the vault's license. Put together from the game's files.*
+
+| Game and version | Name in the game | Name of the map |
+|---|---|---|
+| WAKFU 1.80 | Anathar | Phytomorph Dungeon, Voidivion Dungeon, Horridemon Dungeon, Streye Dungeon, Destroyer Dungeon |
 
 ## Story
 
@@ -48,6 +65,18 @@ summary: "Major Shushu that copies powers, once Rushu's army commander."
 | 4 | Drags [[Percedal]], [[Yugo]] and Remington into the Shukrute | [[Anathar]] | To bring prisoners to [[Rushu]] | 982 | reported | [Wakfu wiki: Anathar](https://wakfu.fandom.com/wiki/Anathar) |
 | 5 | Possesses [[Adamai]] in the final battle | [[Anathar]], [[Qilby]] | Qilby offered Adamai | 982 | reported | [Krosmoz FR wiki: Anathar](https://krosmoz.fandom.com/fr/wiki/Anathar) |
 | 6 | Is killed by a rockfall | [[Qilby]] | Qilby dodged his attack | 982 | reported | [Krosmoz FR wiki: Anathar](https://krosmoz.fandom.com/fr/wiki/Anathar) |
+| 7 | Commands the armies of [[Rushu]] and can copy the magic of others, but only by touching them | [[Anathar]], [[Rushu]] | Unknown | In [[Wakfu The Guardians]], second version | reported | [[Wakfu The Guardians]], second version, French game text in the files of [[ASHES]] |
+| 8 | The player frees him from a cell by accident, and the knight Justice wants him locked up again | [[Anathar]], [[Remington Smisse]], Justice | Remington left a "little present" in the cell | In [[Wakfu The Guardians]], second version | reported | [[Wakfu The Guardians]], second version, French game text in the files of [[ASHES]] |
+
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[Papers of the Justice Knight]] | The hero on his Shushu prisoners, and three villains who plan his end | No |
+| [[Almanax - Every Day of the Year\|Almanax, 20 Maysial]] | [[Anathar]] copies the powers of everybody he touches | No |
+| [[Almanax - Every Day of the Year\|Almanax, 25 Junssidor]] | [[Anathar]] dropped stalactites of Stasili on [[Yugo]], [[Phaeris]] and [[Qilby]] | No |
 
 ## Names and translations
 

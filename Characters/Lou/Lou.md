@@ -15,6 +15,8 @@ status: unknown
 era: Age of the Dofus
 first_seen: "[[Dofus - The Treasures of Kerubim]]"
 summary: "Kerubim's partner and former love, guardian of Luis"
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Lou
 
@@ -24,6 +26,8 @@ summary: "Kerubim's partner and former love, guardian of Luis"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | Mortal |
 | People or class | [[Ouginaks\|Ouginak]] |
 | Family | Fiancée of [[Kerubim Crepin]] |
@@ -33,6 +37,14 @@ summary: "Kerubim's partner and former love, guardian of Luis"
 | Died | Unknown |
 | Powers | Unknown |
 | Appears in | [[Dofus - The Treasures of Kerubim]] |
+
+## In the games
+
+| The model in Waven | The portrait |
+|---|---|
+| ![Lou in Waven](<Lou - Waven model.webp>) | ![Lou's portrait in Waven](<Lou - Waven dialogue.webp>) |
+
+*Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files. In Waven, the hero of the player can summon this character in a fight, as a companion. You do not play as them.*
 
 ## Story
 
@@ -47,10 +59,11 @@ With [[Kerubim Crepin]] she formed the duo the ''Justiciers de Chacharme''. She 
 | 3 | Was held by the Mad Xelor in a time-trapped tower | [[Lou]], [[Xelors\|Xelor]] | Captive | Unknown | reported | [[Dofus - The Treasures of Kerubim]], episode 4; [Krosmoz FR: Dofus : Aux trésors de Kerubim](https://krosmoz.fandom.com/fr/wiki/Dofus_:_Aux_tr%C3%A9sors_de_Kerubim) |
 | 4 | Formed with Kerubim the duo Justiciers de Chacharme | [[Lou]], [[Kerubim Crepin]] | Unknown | Unknown | reported | [[Dofus - The Treasures of Kerubim]], episode 37; [Krosmoz FR: Dofus : Aux trésors de Kerubim](https://krosmoz.fandom.com/fr/wiki/Dofus_:_Aux_tr%C3%A9sors_de_Kerubim) |
 | 5 | Was lost by Kerubim in a game at Ecaflip City | [[Lou]], [[Kerubim Crepin]] | He gambled her | Unknown | reported | [[Dofus - The Treasures of Kerubim]], episode 29; [Krosmoz FR: Dofus : Aux trésors de Kerubim](https://krosmoz.fandom.com/fr/wiki/Dofus_:_Aux_tr%C3%A9sors_de_Kerubim) |
+| 6 | Is a treasure hunter, a detective and a baker. [[Kerubim Crepin\|Kerubim]] and [[Indie]] compete for her | [[Lou]], [[Kerubim Crepin]], [[Indie]] | Unknown | Unknown | official | [krosmaster.com (Ankama, archived): Lou](https://web.archive.org/web/20150719094226/http://www.krosmaster.com/fr/figurines/59-lou) |
 
 ## Names and translations
 
-None found.
+The Lou of [[Wakfu The Guardians]] is an Eliatrope boy and somebody else: see [[Children of Emrub]].
 
 ## Changes by version
 
@@ -73,3 +86,4 @@ None found.
 
 - [Wikipédia FR: Dofus : Aux trésors de Kerubim](https://fr.wikipedia.org/wiki/Dofus_:_Aux_tr%C3%A9sors_de_Kerubim): class
 - [Krosmoz FR: Dofus : Aux trésors de Kerubim](https://krosmoz.fandom.com/fr/wiki/Dofus_:_Aux_tr%C3%A9sors_de_Kerubim): episodes
+- [krosmaster.com (Ankama, archived): Lou](https://web.archive.org/web/20150719094226/http://www.krosmaster.com/fr/figurines/59-lou)

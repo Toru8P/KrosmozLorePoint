@@ -15,6 +15,9 @@ status: unknown
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Orange and black leaper of Frigost"
+in_wakfu: not named
+in_dofus: named
+monster: true
 ---
 # Katigger
 
@@ -24,6 +27,8 @@ summary: "Orange and black leaper of Frigost"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Named in quests or books. Nobody has checked if you can meet them |
 | Kind | Creature |
 | People or class | Unknown |
 | Family | Unknown |

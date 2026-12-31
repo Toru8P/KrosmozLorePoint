@@ -5,7 +5,7 @@ about: ["[[Ogrest]]"]
 kind: version
 severity: major
 version_a: "In the MMO he stays on Mount Zinit and can only be calmed for a time"
-source_a: "WAKFU 1.63 game text, key quest.zinit.ch4.cine.otomai.ogrest.end.06"
+source_a: "WAKFU 1.63 game text, scene on Mount Zinit"
 version_b: "In the series story he returns to child form, Zinit is destroyed and the Chaos ends; he lives at Astrub / with Otomai"
 source_b: "[Krosmoz wiki FR: Ogrest](https://krosmoz.fandom.com/fr/wiki/Ogrest)"
 official_answer: "None found"

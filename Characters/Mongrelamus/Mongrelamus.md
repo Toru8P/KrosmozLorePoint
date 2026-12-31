@@ -15,6 +15,8 @@ status: "dead"
 era: "Creation"
 first_seen: "[[Dofus Mag]]"
 summary: "Dog-headed firstborn demon who fled Rushu and was killed"
+in_wakfu: only named
+in_dofus: not checked
 ---
 
 # Mongrelamus
@@ -25,6 +27,8 @@ summary: "Dog-headed firstborn demon who fled Rushu and was killed"
 
 | | |
 |---|---|
+| In WAKFU | Named in texts. We found no place where you meet them |
+| In DOFUS | Not checked |
 | Kind | Demon (also called a god) |
 | People or class | [[Demons]] |
 | Family | Brother of [[Rushu]] (wiki) |
@@ -48,7 +52,8 @@ After [[Rushu's fratricide]] he fled to the dead planet, where [[Rushu]] found a
 | 3 | He ripped the veil between the universes while burying a bone | [[Mongrelamus]] | An accident | Unknown | reported | [Krosmoz wiki FR: Médoroziam](https://krosmoz.fandom.com/fr/wiki/M%C3%A9doroziam) |
 | 4 | A magazine quoted by a wiki calls him a great dog-headed god who vanished for lack of faith | [[Mongrelamus]] | Forgotten by worshippers | Unknown | reported | [Wakfu wiki.gg: Gods](https://wakfu.wiki.gg/wiki/Gods) |
 | 5 | The wiki says he hid in the body of Goultard | [[Mongrelamus]], [[Goultard]] | To survive | Unknown | reported | [Krosmoz wiki FR: Médoroziam](https://krosmoz.fandom.com/fr/wiki/M%C3%A9doroziam) |
-| 6 | Survived his brother in a strange form and is still active | [[Mongrelamus]], [[Rushu]] | Unknown | MMO present | official | WAKFU 1.80 game text, key content.75.5405 |
+| 6 | Survived his brother in a strange form and is still active | [[Mongrelamus]], [[Rushu]] | Unknown | MMO present | official | WAKFU 1.80 game text, talk of Badd'Luk |
+| 7 | When the demon Médoroziam possesses him, [[Goultard]] kills the greatest warriors and also attacks innocent people | [[Goultard]], [[Mongrelamus]] | He can no longer tell good from bad | Unknown | official | [krosmaster.com (Ankama, archived): Goultard, barbarian](https://web.archive.org/web/20151116222856/http://www.krosmaster.com/fr/figurines/42-goultard-barbare) |
 
 ## Names and translations
 
@@ -76,4 +81,5 @@ None found.
 - [krosmoz.com: Le retour à la vie](http://web.archive.org/web/2016/http://www.krosmoz.com/fr/3-primitive/3-monde-dix-dieux-terre-aventuriers/14-retour-vie)
 - [Krosmoz wiki FR: Médoroziam](https://krosmoz.fandom.com/fr/wiki/M%C3%A9doroziam)
 - [Wakfu wiki.gg: Gods](https://wakfu.wiki.gg/wiki/Gods)
-- WAKFU 1.80 game text, key content.75.5405 ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, talk of Badd'Luk ([WAKFU](https://www.wakfu.com/))
+- [krosmaster.com (Ankama, archived): Goultard, barbarian](https://web.archive.org/web/20151116222856/http://www.krosmaster.com/fr/figurines/42-goultard-barbare)

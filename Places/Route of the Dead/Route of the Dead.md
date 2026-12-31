@@ -39,9 +39,9 @@ summary: "Island on the river Ch'Tyx held by the Destroyers"
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | The river Ch'Tyx flows through it | [[Ch'Tyx]] | Unknown | MMO present | official | WAKFU 1.80 game text, key content.75.5416 |
-| 2 | The Destroyers live there, and Kabaal is its guardian | [[Destroyers]], [[Kabaal]] | Unknown | MMO present | official | WAKFU 1.80 game text, key content.7.5301, content.64.10277, content.75.5426 |
-| 3 | Its Tomb of the Forgotten holds the grave of Kabaal | [[Kabaal]] | Unknown | MMO present | official | WAKFU 1.80 game text, key content.75.5434 |
+| 1 | The river Ch'Tyx flows through it | [[Ch'Tyx]] | Unknown | MMO present | official | WAKFU 1.80 game text, talk of Val'Ture |
+| 2 | The Destroyers live there, and Kabaal is its guardian | [[Destroyers]], [[Kabaal]] | Unknown | MMO present | official | WAKFU 1.80 game text, name of the character “K'abah'al, Guardian of the Route of the Dead”, goal of a quest about Route of the Dead and talk of Val'Ture |
+| 3 | Its Tomb of the Forgotten holds the grave of Kabaal | [[Kabaal]] | Unknown | MMO present | official | WAKFU 1.80 game text, talk of Val'Ture |
 
 ## Names and translations
 
@@ -65,6 +65,5 @@ None found.
 
 ## Sources
 
-- WAKFU 1.80 game text, key content.75.5416 ([WAKFU](https://www.wakfu.com/))
-- WAKFU 1.80 game text, key content.7.5301, content.64.10277, content.75.5426 ([WAKFU](https://www.wakfu.com/))
-- WAKFU 1.80 game text, key content.75.5434 ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, talk of Val'Ture ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, name of the character “K'abah'al, Guardian of the Route of the Dead”, goal of a quest about Route of the Dead and talk of Val'Ture ([WAKFU](https://www.wakfu.com/))

@@ -62,6 +62,7 @@ None found.
 
 ## Not known
 
+- If the [[Dimension of Iop]] of the game Savara is the same place. No text says so.
 - What it looks like.
 - When it appeared.
 

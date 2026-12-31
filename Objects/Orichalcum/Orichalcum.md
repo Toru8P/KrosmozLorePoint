@@ -37,8 +37,9 @@ One was found in [[Amakna]], one in [[Bonta]], one in [[Brakmar]]. They turn out
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Keys of the Sunken Temple, one found per nation (Amakna, Bonta, Brakmar) | Unknown | Open the temple | MMO present | official | WAKFU 1.63 game text, key content.16.19661, content.16.19662, content.16.19663 |
-| 2 | Energy sources that power the temple door | Unknown | Technomagic battery | MMO present | official | WAKFU 1.63 game text, key content.75.3614 |
+| 1 | Keys of the Sunken Temple, one found per nation (Amakna, Bonta, Brakmar) | Unknown | Open the temple | MMO present | official | WAKFU 1.63 game text, description of the item “Orichalcum of Amakna”, description of the item “Bontarian Orichalcum Relic” and description of the item “Brakmar Orichalcum Relic” |
+| 2 | Energy sources that power the temple door | Unknown | Technomagic battery | MMO present | official | WAKFU 1.63 game text, a talk about Orichalcum |
+| 3 | Is an old, very rare metal. The last traces of anyone forging it date from the [[Primitive Age]] | [[Orichalcum]] | Unknown | Long before the [[Age of the Dofus]] | official | WAKFU 1.80 game text, talk about the Sunken Temple ([WAKFU](https://www.wakfu.com/)) |
 
 ## Names and translations
 
@@ -62,5 +63,5 @@ None found.
 
 ## Sources
 
-- WAKFU 1.63 game text, keys content.16.19661-19663 and content.75.3614
+- WAKFU 1.63 game text, description of the item “Orichalcum of Amakna” and a talk about Orichalcum
 - [WAKFU wiki: Nations - Chapter 1](https://wakfu.fandom.com/wiki/Nations_-_Chapter_1)

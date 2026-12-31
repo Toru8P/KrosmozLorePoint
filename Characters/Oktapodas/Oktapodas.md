@@ -15,6 +15,8 @@ status: "alive"
 era: "Creation"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Name under which the Foggernauts worship Osamodas"
+in_wakfu: only named
+in_dofus: not checked
 ---
 
 # Oktapodas
@@ -25,6 +27,8 @@ summary: "Name under which the Foggernauts worship Osamodas"
 
 | | |
 |---|---|
+| In WAKFU | Named in texts. We found no place where you meet them |
+| In DOFUS | Not checked |
 | Kind | God (a guise of [[Osamodas (god)\|Osamodas]]) |
 | People or class | Patron of [[Foggernauts]] |
 | Family | Unknown |
@@ -46,7 +50,17 @@ He is honoured as a divine [[Kraloves|Kralove]] and technomage. Machines like th
 | 1 | Oktapodas is also Osamodas the Beast Master | [[Oktapodas]], [[Osamodas (god)\|Osamodas]] | Unknown | Unknown | official | [The God Oktapodas](https://api.dofusdb.fr/documents/434) (DOFUS book, via DofusDB) |
 | 2 | His titles include Divine Kralove and protector of the oceans | [[Oktapodas]] | Unknown | Unknown | official | [OKTAPODAS](https://api.dofusdb.fr/documents/318) (DOFUS book, via DofusDB) |
 | 3 | He watches from the ocean depths and imposes his will on its creatures | [[Oktapodas]] | Unknown | Unknown | official | [The God Oktapodas](https://api.dofusdb.fr/documents/434) (DOFUS book, via DofusDB) |
-| 4 | The Foggernauts split into two factions, one still believing in Oktapodas | [[Foggernauts]] | Unknown | Unknown | official | WAKFU 1.63 game text, key companionBackgroundText.3065 |
+| 4 | The Foggernauts split into two factions, one still believing in Oktapodas | [[Foggernauts]] | Unknown | Unknown | official | WAKFU 1.63 game text, background of a sidekick |
+| 5 | A stele says that the god dreams and waits in his home, the sunken temple | [[Oktapodas]] | Unknown | Unknown | official | WAKFU 1.80 game text, description of the item “Oktapodas Stele” ([WAKFU](https://www.wakfu.com/)) |
+| 6 | Antyklime Ax says Jacoula, Meridia of Abysses, is said to be highly regarded by Oktapodas | [[Oktapodas]], Jacoula, [[Antyklime Ax]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Offering for Jacoula](https://dofuswiki.fandom.com/wiki/Offering_for_Jacoula) (game text copied on the Dofus Wiki) |
+
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[Lore Told by Items]] | Small facts about gods, Protectors and places from item descriptions | No |
 
 ## Names and translations
 
@@ -73,3 +87,4 @@ None found.
 - [Foggernaut class book](https://api.dofusdb.fr/documents/317) (DOFUS book, via DofusDB)
 - [OKTAPODAS](https://api.dofusdb.fr/documents/318) (DOFUS book, via DofusDB)
 - [The God Oktapodas](https://api.dofusdb.fr/documents/434) (DOFUS book, via DofusDB)
+- [DOFUS quest dialogue: Offering for Jacoula](https://dofuswiki.fandom.com/wiki/Offering_for_Jacoula) (game text copied on the Dofus Wiki)

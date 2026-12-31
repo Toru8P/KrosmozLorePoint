@@ -15,6 +15,8 @@ first_seen: "[[DOFUS (MMORPG)]]"
 kind: other
 status: unknown
 summary: "Watcher of the time before the Clock"
+in_wakfu: only named
+in_dofus: named
 ---
 # Maysial
 
@@ -24,6 +26,8 @@ summary: "Watcher of the time before the Clock"
 
 | | |
 |---|---|
+| In WAKFU | Named in texts. We found no place where you meet them |
+| In DOFUS | Named in quests or books. Nobody has checked if you can meet them |
 | Kind | Other |
 | People or class | Unknown |
 | Family | Unknown |

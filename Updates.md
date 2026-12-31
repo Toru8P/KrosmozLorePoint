@@ -1,0 +1,25 @@
+---
+tags: [doc]
+type: doc
+---
+# Updates
+
+What is new in the vault, the newest first. Big additions are summed up here. The notes themselves hold the details.
+
+## 31 December 2026
+
+- **WAKFU 1.94:** the newest version of the game is in the vault. The [[Bellaphones]] have pages of their own, and the [[Misty Isle]], [[Wabbit Island]] and [[Frigost Island]] have new stories, with about 30 new characters. What the game removed or changed is marked. The timeline has a new view, **Lore changes**, that shows what Ankama changed in the story, by the date in the real world.
+- **Lore from the games:** 569 quests, 77 items, 201 characters, 96 scenes and books and the spells of 18 classes, told in our own words, most of them from WAKFU. New pages also tell about [[Krosmaster Arena 2.0]], [[Krosmaster Frigost]], [[MiFuChi]] and [[Trool Park]], and what [[Lore Told by the Wakfu TCG Cards|cards of the Wakfu TCG]] and [[Lore Told by the Krosmaster Figures|Krosmaster figures]] say. Saharash now stands on the page of [[Ohwymi]], because both names mean one island.
+- **Pictures:** more than 400 notes show who or what they are about, with a credit under each picture. The pages of 15 classes now also tell what became of each class in [[Waven]].
+- **Seven new plugins:** a home page, a calendar, connections, quests, maps, sources and Lore Report. With **Lore Report** you pick from lists to tell us about a mistake, a find or a translation, and our form on GitHub opens filled in. On 130 maps from WAKFU, DOFUS, Waven and Islands of Wakfu you can click a place and read what happened there. One search finds every name, and now also the words inside each fact. You can choose to see only WAKFU, DOFUS or Waven. **Play the story** walks through a character's life on the timeline, and **The way between two names** shows the steps that join any two of them.
+- **Reading:** beside each note, a card shows the main facts and every note that speaks of it. The three dots beside a fact copy it, share it or report a mistake. When sources disagree, both versions stand side by side in the note. The home page can hide spoilers of the Wakfu series behind small doors, and it has a **Light mode** without big movements. The button **Aa** turns on OpenDyslexic, a font for readers with dyslexia.
+- **Online:** all plugins and notes also open in a browser. On a phone it can stand on the home screen and work without internet, and **Share** copies a link to any page, a picture with the character and a fact for a chat, or a text. New there and in Obsidian: two small games, **Who am I?** and **Choose one**, behind the button **Mini-games**. The new button **Guide** explains what each part of the project is for.
+
+## 29 December 2026
+
+- **First two plugins:** the timeline and the mysteries.
+- **French and Russian:** the guide, the README, the report forms and the menus of the plugins.
+
+## 28 December 2026
+
+- **First public version:** 1,500 notes about the World of Twelve, with a source for each fact.

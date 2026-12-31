@@ -15,6 +15,9 @@ status: unknown
 era: "Era of Wakfu"
 first_seen: "[[Wakfu (TV series)]]"
 summary: "Magistrate of Katrepat turned soul-stealing count by the Shushu Ombrage."
+in_wakfu: met
+in_dofus: not checked
+monster: true
 ---
 # Vampyro
 
@@ -24,6 +27,8 @@ summary: "Magistrate of Katrepat turned soul-stealing count by the Shushu Ombrag
 
 | | |
 |---|---|
+| In WAKFU | You meet them |
+| In DOFUS | Not checked |
 | Kind | Mortal possessed |
 | People or class | Unknown |
 | Family | Unknown |
@@ -34,6 +39,18 @@ summary: "Magistrate of Katrepat turned soul-stealing count by the Shushu Ombrag
 | Powers | Steals shadows, commands ghouls |
 | Appears in | [[Wakfu (TV series)]] S1E6 and season 2 |
 
+## In the games
+
+| The model |
+|---|
+| ![Vampyro in WAKFU](<Vampyro - WAKFU model.webp>) |
+
+*Picture: WAKFU 1.80, © Ankama. Not under the vault's license. Put together from the game's files.*
+
+| Game and version | Name in the game | Name of the map |
+|---|---|---|
+| WAKFU 1.80 | Vampyro | Wagnar's Castle |
+
 ## Story
 
 Wagnar loved [[Ombrage]], who was sealed in his ring. Wearing it turned him into [[Vampyro]], who took the souls of villagers for an army of ghouls and kidnapped [[Evangelyne]] to give the demon a body. An allergy to [[Az]] undid him. His former castle later serves [[Rubilax]] at [[Rubilaxia]].
@@ -42,12 +59,14 @@ Wagnar loved [[Ombrage]], who was sealed in his ring. Wearing it turned him into
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | A dye item in game data recalls a song he sings | [[Vampyro]] | Unknown | Unknown | official | [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, key content.16.12873 |
-| 2 | A ring stolen from his castle frightens ghouls | [[Vampyro]] | Unknown | Unknown | official | [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, key content.16.19425 |
+| 1 | A dye item in game data recalls a song he sings | [[Vampyro]] | Unknown | Unknown | official | [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, description of the item “Dark Purple” |
+| 2 | A ring stolen from his castle frightens ghouls | [[Vampyro]] | Unknown | Unknown | official | [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, description of the item “Soul Sister” |
 | 3 | Is possessed by [[Ombrage]] through a ring | [[Ombrage]], [[Vampyro]] | He loved the demon | Before 981 | reported | [Wakfu wiki: Vampyro (TV Series)](https://wakfu.fandom.com/wiki/Vampyro_%28TV_Series%29) |
 | 4 | Kidnaps [[Evangelyne]] | [[Vampyro]] | A body for [[Ombrage]] | 981 | reported | [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) |
 | 5 | Loses because [[Az]] makes him sneeze, then returns to normal | [[Vampyro]], [[Az]] | An allergy to Tofus | 981 | reported | [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) |
 | 6 | His castle becomes part of [[Rubilaxia]] | [[Rubilax]] | Unknown | 982 | reported | [Wakfu wiki: Sir Percedal of Sadlygrove](https://wakfu.fandom.com/wiki/Sir_Percedal_of_Sadlygrove) |
+| 7 | A villager says Ghouls try by every means to get into the village and carry villagers off to [[Vampyro]] | [[Vampyro]] | To turn them into Ghouls, a villager says | MMO present | official | WAKFU 1.80 game text, talks of villagers near Forfut, speakers unnamed ([WAKFU](https://www.wakfu.com/)) |
+| 8 | A hidden way into his own library lies in the entrance hall of the castle | [[Vampyro]] | Unknown | Unknown | official | WAKFU beta of October 2016, game text, text of an old quest. 1.80 no longer has this text ([WAKFU](https://www.wakfu.com/)) |
 
 ## Names and translations
 

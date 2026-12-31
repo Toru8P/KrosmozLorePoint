@@ -15,6 +15,9 @@ status: "dead"
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Ancient Treechnid that guards the heart of the forest"
+in_wakfu: met
+in_dofus: met
+monster: true
 ---
 # Soft Oak
 
@@ -24,6 +27,8 @@ summary: "Ancient Treechnid that guards the heart of the forest"
 
 | | |
 |---|---|
+| In WAKFU | You meet them |
+| In DOFUS | You meet them, and can fight them |
 | Kind | creature |
 | People or class | [[Treechnids]] |
 | Family | A temple tree is said to be its sap-brother |
@@ -33,6 +38,25 @@ summary: "Ancient Treechnid that guards the heart of the forest"
 | Died | 981 (wiki, WAKFU series) |
 | Powers | Unknown |
 | Appears in | [[DOFUS (MMORPG)]], [[Wakfu (TV series)]] |
+
+## In the games
+
+| The model |
+|---|
+| ![Soft Oak in WAKFU](<Soft Oak - WAKFU model.webp>) |
+
+*Picture: WAKFU 1.80, © Ankama. Not under the vault's license. Put together from the game's files.*
+
+| The picture in DOFUS |
+|---|
+| ![Soft Oak in DOFUS](<Soft Oak - DOFUS picture.webp>) |
+
+*Picture: DOFUS 1.24, July 2008, © Ankama. Not under the vault’s license. Drawn from the game’s own file.*
+
+| Game and version | Name in the game | Name of the map |
+|---|---|---|
+| WAKFU 1.80 | Soft Oak | Treechnid Dungeon |
+| DOFUS 1.24 | Soft Oak | The game files do not say |
 
 ## Story
 
@@ -48,6 +72,19 @@ When settlers burned the forests, one part north-west of Amakna could not be des
 | 4 | It is listed as a previous owner of the Turquoise Dofus, with the Dragon Pig and Dodge | [[Soft Oak]] | Unknown | Unknown | official | [The Turquoise Dofus](https://api.dofusdb.fr/documents/751) (DOFUS book, via DofusDB) |
 | 5 | It dies in battle against Nox | [[Soft Oak]], [[Nox]] | Nox hunted [[Wakfu]] | 981 | reported | [Krosmoz wiki FR: Chêne Mou](https://krosmoz.fandom.com/fr/wiki/Ch%C3%AAne_Mou) |
 | 6 | Soft Oak says he has lived with rage for years and channelled it thanks to Silvosse | [[Soft Oak]], [[Silvosse]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Meridiawful Power](https://dofuswiki.fandom.com/wiki/Meridiawful_Power) (game text copied on the Dofus Wiki) |
+| 7 | It came to save the forest near [[Bonta]] and was cursed by [[Polters]]. Once free, it took them away to its home | [[Soft Oak]] | It can command them | MMO present | official | WAKFU 1.80 game text, contract in the forest near Bonta ([WAKFU](https://www.wakfu.com/)) |
+| 8 | A legend says that the [[Soft Oak]] found refuge in a cavern of [[Amakna]] when he first pulled his roots out of the ground | [[Soft Oak]] | Unknown | Long ago | official | WAKFU 1.80 game text, text about a place in Amakna ([WAKFU](https://www.wakfu.com/)) |
+| 9 | A curse of the Soft Oak can turn a person into a Treechnid | [[Soft Oak]], [[Treechnids]] | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, description of the item “Treechnid Transformation” ([DOFUS](https://www.dofus.com/)) |
+| 10 | More than 200 years ago a piece of cloth caught in the [[Soft Oak]]’s branches; the tree grew around and through it, filling it with magic | [[Soft Oak]] | Unknown | More than 200 years before | official | DOFUS 1.24 (July 2008) game text, description of the item “Worn Soft Oak Cape” ([DOFUS](https://www.dofus.com/)) |
+
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[Almanax - Every Day of the Year\|Almanax, 24 Javian]] | [[Soft Oak]] is almost as old as the [[World of Twelve]] | No |
+| [[Almanax - Every Day of the Year\|Almanax, 7 Octolliard]] | The death of his friend [[Soft Oak]] turned the dream of the [[Tree of Life]] into a nightmare, with [[Evangelyne]] and [[Amalia Sheran Sharm\|Amalia]] in it | No |
 
 ## Names and translations
 
@@ -71,6 +108,7 @@ None found.
 
 ## Sources
 
+- DOFUS 1.24 (July 2008), the list of the people and monsters of the game ([DOFUS](https://www.dofus.com/))
 - [The Treechnid Forest](https://api.dofusdb.fr/documents/23): facts above
 - [The Protectors of the Months](https://api.dofusdb.fr/documents/241): facts above
 - [The Turquoise Dofus](https://api.dofusdb.fr/documents/751): facts above

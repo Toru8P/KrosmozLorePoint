@@ -15,6 +15,8 @@ status: unknown
 era: "Age of the Dofus"
 first_seen: "[[Dofus (manga)]]"
 summary: "Keeper of the nine masks that held Cornu Mollu"
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Morld Anozer
 
@@ -24,6 +26,8 @@ summary: "Keeper of the nine masks that held Cornu Mollu"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | Unknown |
 | People or class | [[Masqueraiders\|Zobals]] |
 | Family | Unknown |

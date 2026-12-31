@@ -15,6 +15,8 @@ status: unknown
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Enemy of the voyagers in Xelorium who controls Storclout"
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Vortex
 
@@ -24,6 +26,8 @@ summary: "Enemy of the voyagers in Xelorium who controls Storclout"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | Unknown |
 | People or class | Unknown |
 | Family | Unknown |

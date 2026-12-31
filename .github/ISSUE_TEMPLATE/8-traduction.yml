@@ -1,0 +1,57 @@
+name: Proposer une traduction
+description: Un nom, une phrase, une réplique ou une note entière, en français ou dans une autre langue.
+title: "[FR] "
+labels: ["translation"]
+body:
+  - type: markdown
+    attributes:
+      value: Merci de votre aide ! Votre texte relève de la licence de la base (CC BY-SA). Merci de ne pas joindre de scans ni d'épisodes. Le plugin Lore Report peut remplir ce formulaire pour vous.
+  - type: input
+    id: about
+    attributes:
+      label: De quelle note s'agit-il ?
+      placeholder: Nox
+    validations:
+      required: true
+  - type: dropdown
+    id: language
+    attributes:
+      label: Quelle langue ?
+      options:
+        - "Français"
+        - "Russe"
+        - "Une autre langue"
+    validations:
+      required: true
+  - type: dropdown
+    id: what
+    attributes:
+      label: Que traduisez-vous ?
+      options:
+        - "Un nom"
+        - "Une phrase ou une réplique"
+        - "Une note entière ou une partie"
+    validations:
+      required: true
+  - type: textarea
+    id: text
+    attributes:
+      label: Votre traduction
+      description: Pour une note, mettez d'abord chaque ligne anglaise, puis votre traduction dessous. Une citation d'une œuvre doit rester sous 15 mots.
+    validations:
+      required: true
+  - type: dropdown
+    id: from
+    attributes:
+      label: D'où cela vient-il ?
+      description: Pour un nom ou une réplique. Laissez vide pour une note que vous avez traduite vous-même.
+      options:
+        - "Le texte du jeu"
+        - "Le doublage de la série"
+        - "Un livre ou une BD"
+        - "Ma propre proposition"
+  - type: textarea
+    id: source
+    attributes:
+      label: Où peut-on le vérifier ?
+      description: Un lien, ou l'œuvre avec l'épisode, le chapitre ou la page. Sans source, laissez vide.

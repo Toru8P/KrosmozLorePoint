@@ -11,6 +11,7 @@ about: ["[[Dimensional Travellers]]", "[[Enurado|Enutrosor]]", "[[Srambad]]", "[
 status: reported
 source: "[JeuxOnline: Divine Dimensions](https://dofus.jeuxonline.info/article/14043/dimensions-divines)"
 summary: "DOFUS adds portals to the gods' dimensions."
+big: true
 ---
 # DOFUS opens the Divine Dimensions
 

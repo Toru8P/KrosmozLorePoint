@@ -37,8 +37,8 @@ When both twins die their Wakfu returns here and they are reborn. No source open
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Holds [[Glip]] and [[Balthazar]] | [[Great Goddess]], [[Great Dragon]] | Creation | At the end of the Dance of Creation | official | WAKFU 1.63 game text, key content.67.905-906 |
-| 2 | Named as the fifth egg in the dance account | Unknown | Unknown | Unknown | official | WAKFU 1.63 game text, key content.67.905-906 |
+| 1 | Holds [[Glip]] and [[Balthazar]] | [[Great Goddess]], [[Great Dragon]] | Creation | At the end of the Dance of Creation | official | WAKFU 1.63 game text, archives of the Eliatropes |
+| 2 | Named as the fifth egg in the dance account | Unknown | Unknown | Unknown | official | WAKFU 1.63 game text, archives of the Eliatropes |
 | 3 | [[Glip]] alone came out of it | [[Balthazar]] | The six Dofus and the cube were joined | 983 | reported | [Krosmoz wiki FR: Baltazar](https://krosmoz.fandom.com/fr/wiki/Baltazar) |
 
 ## Names and translations
@@ -63,5 +63,5 @@ None found.
 
 ## Sources
 
-- WAKFU 1.63 game text, key content.67.905-906
+- WAKFU 1.63 game text, archives of the Eliatropes
 - [WAKFU wiki.gg: Council of Six](https://wakfu.wiki.gg/wiki/Council_of_Six)

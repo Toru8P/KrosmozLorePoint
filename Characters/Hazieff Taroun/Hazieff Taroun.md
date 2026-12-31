@@ -15,6 +15,8 @@ status: "alive"
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Volcanologist who powered the Water Clock with geothermal energy"
+in_wakfu: only named
+in_dofus: not checked
 ---
 # Hazieff Taroun
 
@@ -24,6 +26,8 @@ summary: "Volcanologist who powered the Water Clock with geothermal energy"
 
 | | |
 |---|---|
+| In WAKFU | Named in texts. We found no place where you meet them |
+| In DOFUS | Not checked |
 | Kind | mortal |
 | People or class | Unknown |
 | Family | Unknown |
@@ -46,6 +50,16 @@ He captured the heat of Mount Scauldron to power the machine. Later the mayor sa
 | 2 | He found a way to store soil heat for energy | [[Hazieff Taroun]] | To power the machine | Maysial 551 | official | [Memoirs of a Hothead](https://api.dofusdb.fr/documents/149) (DOFUS book, via DofusDB) |
 | 3 | His equipment was set up in the crater and tests succeeded | [[Hazieff Taroun]] | Unknown | Novamaire 551 | official | [Memoirs of a Hothead](https://api.dofusdb.fr/documents/149) (DOFUS book, via DofusDB) |
 | 4 | His knowledge later helped thaw part of the Icefields | [[Hazieff Taroun]], [[Cantile]] | Unknown | After the freeze | official | [An Official and Confidential Message](https://api.dofusdb.fr/documents/349) (DOFUS book, via DofusDB) |
+| 5 | Built heaters that run on Taroudium for the people of the Snowbound Village | [[Hazieff Taroun]] | To make up for the harm done | After the freeze | official | WAKFU 1.80 game text, a note by Hazieff Taroun ([WAKFU](https://www.wakfu.com/)) |
+| 6 | Fled from the workshop before an enemy with many monsters, and left the pickaxe to whoever finds the note | [[Hazieff Taroun]] | The enemies were too many | After the freeze | official | WAKFU 1.80 game text, a note by Hazieff Taroun ([WAKFU](https://www.wakfu.com/)) |
+
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[Memoirs of a Hothead, by Hazieff Taroun]] | The volcano expert who powered the Water Clock and could not forgive himself | Yes |
 
 ## Names and translations
 
@@ -57,7 +71,7 @@ None found.
 
 ## Canon conflicts
 
-None found.
+- [[When the first village of Frigost was flooded]]: One book has the village under water by 545, the other blames a man who came in 550
 
 ## Community
 

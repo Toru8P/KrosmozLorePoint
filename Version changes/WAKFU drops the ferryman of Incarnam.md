@@ -9,8 +9,9 @@ before: "Souls mint a kama and pay a ferryman to cross the Xyts. He says that As
 after: "These lines are gone. The Xyts and the toll to cross it are still named."
 about: ["[[Incarnam]]", "[[Vili Colony]]", "[[Enutrof (god)]]"]
 status: official
-source: "WAKFU 1.55 game text, key content.75.193, content.75.195, content.75.199 ([WAKFU](https://www.wakfu.com/))"
+source: "WAKFU 1.55 game text, a talk about Astrub, a talk about Enutrof and a talk about Incarnam ([WAKFU](https://www.wakfu.com/))"
 summary: "The talk of the ferryman disappears"
+mark: [removed from game]
 ---
 # WAKFU drops the ferryman of Incarnam
 
@@ -34,4 +35,4 @@ Ankama. Who decided it, why and the exact update are Unknown. The text is in WAK
 
 ## Sources
 
-- WAKFU 1.55 game text, key content.75.193, content.75.195, content.75.199 ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.55 game text, a talk about Astrub, a talk about Enutrof and a talk about Incarnam ([WAKFU](https://www.wakfu.com/))

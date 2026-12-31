@@ -18,7 +18,7 @@ who:
 where: "Eliatrope home world"
 why: "Creation"
 status: official
-source: "WAKFU 1.63 game text, key content.67.905-906"
+source: "WAKFU 1.63 game text, archives of the Eliatropes"
 summary: "The Goddess and the Great Dragon make six Dofus that hatch into the firstborn"
 ---
 # Birth of the Six Eliatrope Dofus
@@ -45,9 +45,17 @@ No source gives a year. It must come before the arrival of the Mechasms in -1100
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | The Goddess and the Great Dragon make six Dofus that hatch into the firstborn | [[Great Goddess]], [[Great Dragon]] | Creation | No date given | official | WAKFU 1.63 game text, key content.67.905-906 |
-| 2 | The order in the dance is not evidence of the order of birth | The First Borns | To avoid a hierarchy | Unknown | official | WAKFU 1.63 game text, key content.67.914 |
+| 1 | The Goddess and the Great Dragon make six Dofus that hatch into the firstborn | [[Great Goddess]], [[Great Dragon]] | Creation | No date given | official | WAKFU 1.63 game text, archives of the Eliatropes |
+| 2 | The order in the dance is not evidence of the order of birth | The First Borns | To avoid a hierarchy | Unknown | official | WAKFU 1.63 game text, notes on the Dance of the First Breath |
 | 3 | The first six [[Eliatropes]] and their Dragon twins are born | [[Great Goddess]], [[Great Dragon]] | Unknown | Year unknown | reported | [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline), citing the archived krosmoz.com page |
+
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[The Dance of the First Breath]] | The dance with which the Eliatropes retell the creation of the Krosmoz | No |
 
 ## Names and translations
 
@@ -71,7 +79,7 @@ None found.
 
 ## Sources
 
-- WAKFU 1.63 game text, key content.67.905-906
-- WAKFU 1.63 game text, key content.67.914
+- WAKFU 1.63 game text, archives of the Eliatropes
+- WAKFU 1.63 game text, notes on the Dance of the First Breath
 - [WAKFU wiki.gg: Timeline](https://wakfu.wiki.gg/wiki/Timeline)
 - [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline), citing the archived krosmoz.com page

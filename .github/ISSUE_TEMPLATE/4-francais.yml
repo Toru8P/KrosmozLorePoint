@@ -14,6 +14,7 @@ body:
         - "Une mauvaise traduction"
         - "Du lore ou une source que la base n'a pas"
         - "Une question à creuser, ou des sources qui se contredisent"
+        - "Un problème avec un plugin ou le site"
         - "Autre chose"
     validations:
       required: true

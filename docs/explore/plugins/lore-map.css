@@ -1,0 +1,202 @@
+/* Colours follow the guide page of the vault (docs/index.html) and the other lore plugins. */
+.lore-map {
+  --lp-bg: #edf5f3; --lp-panel: #fff; --lp-ink: #12302f; --lp-soft: #48625f; --lp-line: #c3d8d3;
+  --lp-accent: #08756b; --lp-on: #fff; --lp-edge: #0f3b39; --lp-focus: #8a5300;
+}
+.theme-dark .lore-map {
+  --lp-bg: #0c1d1d; --lp-panel: #142a2a; --lp-ink: #e2f0ec; --lp-soft: #a3bfb9; --lp-line: #2b4745;
+  --lp-accent: #5fd3c1; --lp-on: #06201e; --lp-edge: #030c0c; --lp-focus: #f0b45c;
+}
+.workspace-leaf-content[data-type="lore-map"] .view-content.lore-map { position: relative; display: flex; flex-direction: column; padding: 0; overflow: hidden; background: var(--lp-bg); color: var(--lp-ink); container-type: inline-size; }
+.lore-map :is(h1, h2, h3, h4) { font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif; color: var(--lp-ink); line-height: 1.25; }
+.lore-map h2 { font-size: 1.4em; margin: 0 0 .3em; }
+.lore-map h2:focus { outline: none; }
+.lore-map h3 { font-size: 1.05em; margin: 0 0 .35em; }
+.lore-map p { margin: 0 0 .5em; overflow-wrap: anywhere; }
+.lore-map a { color: var(--lp-accent); overflow-wrap: anywhere; }
+.lp-soft { color: var(--lp-soft); }
+.lp-warn { color: var(--lp-focus); }
+.lp-foot { margin-top: 14px !important; font-size: .92em; }
+.lp-count { color: var(--lp-soft); font: 400 .85em "Segoe UI", system-ui, sans-serif; }
+
+.lore-map button { height: auto; padding: 6px 14px; background: var(--lp-panel); color: var(--lp-ink); border: 1px solid var(--lp-edge); border-radius: 8px; box-shadow: none; font-size: 1em; cursor: pointer; }
+.theme-dark .lore-map button { border-color: var(--lp-line); }
+.lore-map button:disabled { opacity: .5; cursor: default; }
+.lore-map button.lp-main { background: var(--lp-accent); color: var(--lp-on); border-color: var(--lp-edge); font-weight: 600; box-shadow: 2px 3px 0 var(--lp-edge); }
+.lore-map button.lp-main:active { transform: translate(2px, 3px); box-shadow: none; }
+.lore-map button.lp-name { display: inline; padding: 0; background: none; border: 0; border-radius: 2px; color: var(--lp-accent); font: inherit; white-space: normal; text-align: start; text-decoration: underline; text-underline-offset: .18em; }
+.lore-map :is(button, a, input, summary):focus-visible { outline: 3px solid var(--lp-focus); outline-offset: 2px; }
+.lp-icon { display: inline-flex; flex: none; color: var(--lp-accent); }
+.lp-icon svg { width: 18px; height: 18px; }
+.lp-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin-top: 14px; }
+
+.lp-bar { flex: none; display: flex; flex-wrap: wrap; align-items: flex-start; gap: 8px 10px; padding: 10px 14px; background: var(--lp-panel); border-bottom: 1px solid var(--lp-line); }
+.lore-map input.lp-search { flex: 1 1 200px; min-width: 0; max-width: 420px; height: 36px; padding: 0 12px; background: var(--lp-bg); color: var(--lp-ink); border: 1px solid var(--lp-edge); border-radius: 8px; font-size: 1em; }
+.theme-dark .lore-map input.lp-search { border-color: var(--lp-line); }
+.lore-map input.lp-search::placeholder { color: var(--lp-soft); opacity: 1; }
+.lp-page { flex: 1; min-height: 0; overflow: auto; }
+.lore-map button.lp-row { display: flex; flex-wrap: wrap; justify-content: flex-start; align-items: baseline; gap: 0 10px; width: 100%; padding: 7px 12px; border-color: var(--lp-line); white-space: normal; text-align: start; line-height: 1.4; }
+.lore-map button.lp-row:hover { border-color: var(--lp-accent); }
+.lp-row-name { font-weight: 600; }
+
+/* The corner at the top right: the same rules in all lore plugins, so the tour button never moves. */
+.lp-bar-left { flex: 1 1 0; min-width: 0; min-height: 36px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; }
+.lp-bar-end { flex: none; height: 36px; display: flex; align-items: center; gap: 10px; }
+.lore-map .lp-bar-end button.lp-around { display: inline-flex; align-items: center; gap: 6px; height: 34px; padding: 0 12px; font-size: 15px; line-height: 1; }
+.lp-around span { display: inline-flex; }
+.lp-around svg { width: 17px; height: 17px; }
+.lore-map .lp-bar-end button.lp-theme { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 34px; padding: 0; }
+.lp-theme svg { width: 17px; height: 17px; }
+.lp-langs { display: flex; gap: 2px; }
+.lore-map .lp-langs button { height: 28px; padding: 0 8px; font-size: 13px; line-height: 1; border-color: var(--lp-line); }
+.lore-map .lp-langs button[aria-pressed="true"] { background: var(--lp-accent); color: var(--lp-on); font-weight: 600; }
+
+.lp-tour { position: absolute; inset: 0; z-index: 8; overflow: hidden; }
+.lp-spot { position: absolute; border-radius: 10px; outline: 3px solid var(--lp-accent); box-shadow: 0 0 0 9999px rgba(3, 12, 12, .62); }
+.lp-bubble { position: absolute; width: min(360px, calc(100% - 16px)); padding: 16px 18px; background: var(--lp-panel); border: 2px solid var(--lp-edge); border-radius: 12px; box-shadow: 4px 5px 0 var(--lp-edge); }
+.theme-dark .lp-bubble { border-color: var(--lp-accent); }
+.lore-map .lp-bubble h2 { font-size: 1.2em; margin: 2px 0 .3em; }
+
+.lp-inner { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); align-items: start; gap: 24px; max-width: 1120px; margin: 0 auto; padding: 20px 20px 60px; }
+.lp-inner > :only-child { grid-column: 1 / -1; }
+.lp-list { display: grid; gap: 10px; }
+.lore-map .lp-row[aria-pressed="true"] { background: var(--lp-accent); color: var(--lp-on); border-color: var(--lp-edge); }
+.lore-map .lp-row[aria-pressed="true"] .lp-soft { color: inherit; }
+.lp-card { position: sticky; top: 20px; max-height: calc(100vh - 150px); overflow: auto; scrollbar-width: thin; padding: 20px 22px; background: var(--lp-panel); border: 2px solid var(--lp-edge); border-radius: 14px; box-shadow: 4px 5px 0 var(--lp-edge); }
+.theme-dark .lp-card { border-color: var(--lp-line); }
+.lp-part { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--lp-line); }
+.lore-map .lp-part h3 { display: flex; align-items: center; gap: 7px; }
+.lore-map button.lp-to-list { display: none; }
+.lore-map .lp-inner { grid-template-columns: minmax(0, 1.8fr) minmax(300px, 1fr); max-width: 1700px; padding: 14px 18px 40px; gap: 18px; }
+.lore-map .lp-inner.is-gallery { grid-template-columns: minmax(0, 1fr); max-width: 1180px; }
+.lp-side { position: sticky; top: 14px; gap: 8px; }
+.lp-out { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; min-height: 32px; }
+.lore-map .lp-out button { padding: 3px 10px; border-color: var(--lp-line); }
+.lore-map .lp-credit { margin: 0; font-size: .85em; }
+
+/* The map. The frames and names lie on a picture, so they keep their own colours in light and dark. */
+.lp-stage { position: relative; overflow: hidden; aspect-ratio: min(var(--lp-shape, 2), 1.6); min-height: 300px; max-height: calc(100vh - 235px); background: #10201f; border: 2px solid var(--lp-edge); border-radius: 14px; touch-action: pan-y; user-select: none; -webkit-user-select: none; }
+.theme-dark .lp-stage { border-color: var(--lp-line); }
+.lp-stage.is-near { touch-action: none; cursor: grab; }
+.lp-stage.is-moving { cursor: grabbing; }
+.lore-map .lp-stage > img { position: absolute; left: 0; top: 0; max-width: none; margin: 0; border-radius: 0; transform-origin: 0 0; visibility: hidden; pointer-events: none; }
+.lp-stage:not(.is-ready) > :is(.lp-spot-on, .lp-zoom) { visibility: hidden; }
+.lore-map .lp-stage.is-ready > img { visibility: visible; }
+.lp-stage.is-broken { display: grid; place-content: center; height: auto; min-height: 120px; padding: 20px; color: #fff; }
+.lore-map button.lp-spot-on { position: absolute; z-index: var(--lp-level); padding: 0; background: none; border: 2px solid transparent; border-radius: 12px; overflow: visible; }
+.lore-map button.lp-spot-on { cursor: inherit; }
+.lore-map .lp-stage.is-over:not(.is-moving) { cursor: pointer; }
+.lore-map button.lp-spot-on:is(.is-over, :focus-visible) { z-index: 90; border-color: #fff; box-shadow: 0 0 0 2px rgba(0, 0, 0, .55); }
+.lore-map button.lp-spot-on[aria-pressed="true"] { border: 3px solid #ffd35c; box-shadow: 0 0 0 2px rgba(0, 0, 0, .6); }
+.lore-map button.lp-spot-on.is-bare:is(.is-over, :focus-visible, [aria-pressed="true"]) { border-style: dashed; }
+/* Where a name finds no room, a dot stands for the place. */
+.lp-spot-on:not(.is-named)::before { content: ""; position: absolute; left: 50%; top: calc(50% + var(--lp-dy, 0px)); width: 11px; height: 11px; margin: -6px 0 0 -6px; background: #fff; border: 2px solid #0b2220; border-radius: 50%; }
+.lp-spot-on.is-bare:not(.is-named)::before { background: #9fb3b0; }
+.lore-map .lp-spot-on.is-hidden::before { display: none; }
+.lp-label { position: absolute; left: 50%; top: calc(50% + var(--lp-dy, 0px)); padding: 2px 8px; background: rgba(6, 20, 20, .8); color: #fff; border-radius: 6px; font: 600 13px/1.3 "Segoe UI", system-ui, sans-serif; white-space: nowrap; transform: translate(-50%, -50%); opacity: 0; pointer-events: none; }
+.lp-spot-on.is-bare .lp-label { color: #cfdcda; font-weight: 400; }
+.lp-spot-on:is(.is-named, .is-over, :focus-visible, [aria-pressed="true"]) .lp-label { opacity: 1; }
+.lore-map .lp-zoom { position: absolute; right: 10px; top: 10px; z-index: 95; }
+
+.lp-names { display: flex; flex-wrap: wrap; gap: 6px; }
+.lore-map button.lp-go { padding: 3px 11px; border-color: var(--lp-line); white-space: normal; text-align: start; }
+.lore-map button.lp-go.is-bare { border-style: dashed; color: var(--lp-soft); }
+.lore-map .lp-part h4 { margin: 10px 0 4px; color: var(--lp-soft); font-size: .92em; }
+.lp-lines { display: grid; gap: 5px; }
+.lore-map button.lp-more { justify-self: start; padding: 3px 12px; font-size: .92em; }
+
+.lp-hits { position: absolute; left: 14px; z-index: 7; display: grid; gap: 6px; width: min(460px, calc(100% - 28px)); max-height: 60%; overflow: auto; padding: 10px; background: var(--lp-panel); border: 2px solid var(--lp-edge); border-radius: 0 0 12px 12px; box-shadow: 4px 5px 0 var(--lp-edge); }
+.theme-dark .lp-hits { border-color: var(--lp-line); }
+
+.lp-gallery h2 .lp-count { margin-inline-start: 8px; }
+.lore-map .lp-gallery h2:not(:first-child) { margin-top: 26px; }
+.lp-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 12px; }
+.lore-map button.lp-tile { display: flex; flex-direction: column; justify-content: flex-start; align-items: stretch; gap: 6px; padding: 8px; border-color: var(--lp-line); border-radius: 12px; white-space: normal; text-align: start; font-weight: 600; line-height: 1.35; }
+.lore-map button.lp-tile:hover { border-color: var(--lp-accent); }
+.lore-map .lp-tile img { width: 100%; height: 118px; margin: 0; object-fit: contain; background: #10201f; border-radius: 7px; }
+
+@container (max-width: 720px) {
+  .lore-map .lp-inner { grid-template-columns: minmax(0, 1fr); padding: 10px 10px 40px; gap: 12px; }
+  .lp-side { position: static; }
+  .lp-stage { min-height: 210px; max-height: 65vh; aspect-ratio: min(var(--lp-shape, 2), 1.45); }
+  .lore-map .lp-inner.is-both > .lp-card { display: block; }
+  .lp-grid { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 8px; }
+  .lore-map .lp-tile img { height: 86px; }
+  .lore-map button.lp-go, .lore-map .lp-out button { min-height: 38px; }
+  .lp-names { gap: 8px; }
+  .lore-map .lp-lines button.lp-name { min-height: 32px; }
+  .lp-label { font-size: 12px; padding: 1px 6px; }
+}
+@container (max-width: 720px) {
+  .lp-inner { grid-template-columns: minmax(0, 1fr); padding: 14px 12px 40px; }
+  .lp-inner:not(.is-reading) > .lp-card, .lp-inner.is-reading > .lp-list { display: none; }
+  .lore-map .lp-inner:not(.is-reading) .lp-row[aria-pressed="true"] { background: var(--lp-panel); color: var(--lp-ink); border-color: var(--lp-line); }
+  .lp-card { position: static; max-height: none; overflow: visible !important; padding: 16px; }
+  .lore-map button.lp-to-list { display: inline-flex; align-items: center; gap: 6px; margin-bottom: 14px; }
+  .lp-facts { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .lp-facts dd { margin-bottom: 8px; }
+}
+.lore-map .lp-inner.is-empty { grid-template-columns: minmax(0, 1fr); }
+.lp-inner.is-empty > .lp-list, .lp-inner.is-empty .lp-to-list { display: none !important; }
+.lp-inner.is-empty > .lp-card { display: block !important; }
+@container (max-width: 700px) {
+  .lp-bar-end { order: -1; flex: 1 0 100%; justify-content: flex-end; }
+  .lp-bar-left { flex: 1 0 100%; }
+}
+/* Trebuchet MS has weak Cyrillic letters */
+.lore-map.is-ru :is(h1, h2, h3, h4) { font-family: "Segoe UI Variable Display", "Segoe UI", system-ui, Roboto, sans-serif; }
+
+/* Movement only where it explains something. The computer can ask for less motion. */
+@media (prefers-reduced-motion: no-preference) {
+  .lp-spot { transition: left .34s ease-out, top .34s ease-out, width .34s ease-out, height .34s ease-out; }
+  .lore-map .is-new { animation: lp-in .22s ease-out; }
+  .lore-map .is-later { animation: lp-from-right .3s ease-out; }
+  .lore-map .is-earlier { animation: lp-from-left .3s ease-out; }
+  .lore-map .is-back { animation: lp-from-left .22s ease-out; }
+}
+@keyframes lp-in { from { opacity: .2; transform: translateY(8px); } }
+@keyframes lp-from-right { from { opacity: 0; transform: translateX(50px); } }
+@keyframes lp-from-left { from { opacity: 0; transform: translateX(-50px); } }
+@keyframes lp-draw { from { transform: scaleY(0); } }
+
+/* >>> One height and one shape for every row of buttons. The same lines stand in all eight lore plugins (rows.css).
+   The menu row is 36 px high, the rows below it 32 px. What belongs together is joined into one piece. */
+.lore-map.lore-map.lore-map :is(.lp-bar, .lp-filters, .lp-thread, .lp-hint, .lp-tools, .lp-zoom) :is(button:not(.lp-name, .lp-work), select, input:not([type="checkbox"])) { box-sizing: border-box; height: 36px; min-height: 0; margin: 0; padding: 0 13px; background-color: var(--lp-panel); color: var(--lp-ink); border: 1px solid var(--row-line); border-radius: 8px; box-shadow: none; font: 400 15px/1 "Segoe UI", system-ui, sans-serif; transform: none; }
+.lore-map.lore-map.lore-map :is(.lp-bar, .lp-filters, .lp-thread, .lp-hint, .lp-tools, .lp-zoom) button:not(.lp-name, .lp-work) { display: inline-flex; align-items: center; justify-content: center; gap: 7px; white-space: nowrap; cursor: pointer; }
+.lore-map.lore-map.lore-map :is(.lp-bar, .lp-filters, .lp-thread, .lp-hint, .lp-tools, .lp-zoom) :is(button.is-square, .is-square button) { width: 36px; padding: 0; }
+.lore-map.lore-map.lore-map :is(.lp-bar, .lp-filters, .lp-thread, .lp-hint, .lp-tools, .lp-zoom) button svg { width: 18px; height: 18px; }
+.lore-map.lore-map.lore-map :is(.lp-bar, .lp-filters) input:not([type="checkbox"]) { background-color: var(--lp-bg); }
+.lore-map.lore-map.lore-map :is(.lp-bar, .lp-filters) select:not(.lp-name) { flex: none; width: auto; max-width: none; appearance: none; padding-inline-end: 34px; background-image: linear-gradient(45deg, transparent 50%, var(--lp-soft) 50%), linear-gradient(-45deg, transparent 50%, var(--lp-soft) 50%); background-position: right 17px center, right 12px center; background-size: 5px 5px; background-repeat: no-repeat; cursor: pointer; }
+.lore-map.lore-map.lore-map :is(.lp-bar, .lp-filters, .lp-thread, .lp-hint, .lp-tools, .lp-zoom) :is(button:not(.lp-name, .lp-work), select, input):hover:not(:disabled) { border-color: var(--lp-accent); }
+.lore-map.lore-map.lore-map :is(.lp-bar, .lp-thread) button:disabled { opacity: 1; color: var(--row-line); cursor: default; }
+.lore-map.lore-map.lore-map .lp-bar button.lp-main:not(.lp-name, .lp-work), .lore-map.lore-map.lore-map .lp-bar button[aria-pressed="true"]:not(.lp-name, .lp-work), .lore-map.lore-map.lore-map .lp-bar button[aria-expanded="true"]:not(.lp-name, .lp-work) { background-color: var(--lp-accent); color: var(--lp-on); border-color: var(--lp-accent); font-weight: 600; }
+.lore-map.lore-map.lore-map .lp-bar button.lp-main:hover { filter: brightness(1.08); }
+.lore-map .lp-bar.lp-bar, .lore-map .lp-bar-left.lp-bar-left { align-items: center; gap: 8px 10px; }
+.lore-map .lp-bar-end.lp-bar-end { gap: 10px; }
+.lore-map.lore-map.lore-map :is(.lp-thread, .lp-hint) :is(button:not(.lp-name, .lp-work)) { height: 32px; font-size: 14px; }
+
+.lore-map { --row-line: color-mix(in srgb, var(--lp-soft) 70%, var(--lp-panel)); }
+.lore-map .lp-bar label { display: inline-flex; align-items: center; gap: 9px; }
+.lore-map .lore-joined { display: inline-flex; flex: none; gap: 0; }
+.lore-map.lore-map.lore-map .lore-joined.lore-joined > :is(button, select) { position: relative; border-radius: 0; }
+.lore-map.lore-map.lore-map .lore-joined.lore-joined:not(.is-tall) > :is(button, select) + :is(button, select) { margin-inline-start: -1px; }
+.lore-map.lore-map.lore-map .lore-joined.lore-joined:not(.is-tall) > :first-child { border-start-start-radius: 8px; border-end-start-radius: 8px; }
+.lore-map.lore-map.lore-map .lore-joined.lore-joined:not(.is-tall) > :last-child { border-start-end-radius: 8px; border-end-end-radius: 8px; }
+.lore-map .lore-joined.is-tall { flex-direction: column; }
+.lore-map.lore-map.lore-map .lore-joined.lore-joined.is-tall > button + button { margin-top: -1px; }
+.lore-map.lore-map.lore-map .lore-joined.lore-joined.is-tall > :first-child { border-radius: 8px 8px 0 0; }
+.lore-map.lore-map.lore-map .lore-joined.lore-joined.is-tall > :last-child { border-radius: 0 0 8px 8px; }
+.lore-map .lore-joined > :hover { z-index: 1; }
+.lore-map .lore-joined > :is([aria-pressed="true"], .lp-main) { z-index: 2; }
+.lore-map .lore-joined > :focus-visible { z-index: 3; }
+.lore-map.lore-map.lore-map .lp-langs > button { padding: 0 10px; font-size: 14px; }
+/* <<< */
+button.lore-easy-button.lore-easy-button { font: 700 15px/1 "Trebuchet MS", "Segoe UI", sans-serif; }
+button.lore-easy-button.lore-easy-button.lore-easy-button[aria-pressed="true"] { text-decoration: underline 2px; text-underline-offset: 4px; }
+body:not(.lore-can-easy) button.lore-easy-button.lore-easy-button { display: none !important; }
+
+/* The line that fills while the notes are read. It waits a moment, so that a quick start shows no flash. */
+.lore-map .lore-load { position: absolute; left: 50%; top: 45%; z-index: 2; width: min(360px, 70%); height: 6px; margin: 0; overflow: hidden; background: var(--lp-line); border-radius: 999px; transform: translateX(-50%); animation: lore-load .2s ease-out .25s backwards; pointer-events: none; }
+.lore-map .lore-load-part { width: 100%; height: 100%; background: var(--lp-accent); transform: scaleX(0); transform-origin: 0 0; transition: transform .16s linear; }
+@keyframes lore-load { from { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .lore-map .lore-load-part { transition: none; } }

@@ -33,17 +33,17 @@ summary: "Three rival clans in Astrub: Trouble, Destiny and Respite"
 
 ## History
 
-In the older game [[Master Bossowl]] (our reading; the text names no speaker) explained their quarrel: Baron Sramedi leads Trouble and forces his authority on the other two. That explanation is gone from later versions. Lines spoken in their dungeons, and items, still name them.
+In the older game a speaker whom the text does not name explained their quarrel: Baron Sramedi leads Trouble and forces his authority on the other two. That explanation is gone from later versions. Lines spoken in their dungeons, and items, still name them.
 
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Baron Sramedi leads Trouble and forces his authority on Destiny and Respite | Baron Sramedi | Unknown | MMO present | official | WAKFU 1.55 game text, key content.75.1763 |
-| 2 | Michelangecrow, a sculptor, leads Destiny | Michelangecrow | Unknown | MMO present | official | WAKFU 1.80 game text, key content.16.11724 |
-| 3 | Destiny works to rebuild | Destiny | The Chaos hampered life in Astrub for a long time | MMO present | official | WAKFU 1.80 game text, key donjon.destin.02, content.67.747 |
-| 4 | Trouble meets in the sewers | Trouble | Unknown | MMO present | official | WAKFU 1.80 game text, key donjon.repit.06 |
-| 5 | Respite claims the lands of Astrub as its own | Respite | Unknown | MMO present | official | WAKFU 1.80 game text, key content.16.10805 |
+| 1 | Baron Sramedi leads Trouble and forces his authority on Destiny and Respite | Baron Sramedi | Unknown | MMO present | official | WAKFU 1.55 game text, a talk about Clans of Astrub |
+| 2 | Michelangecrow, a sculptor, leads Destiny | Michelangecrow | Unknown | MMO present | official | WAKFU 1.80 game text, description of the item “Gobball Dresser” |
+| 3 | Destiny works to rebuild | Destiny | The Chaos hampered life in Astrub for a long time | MMO present | official | WAKFU 1.80 game text, talk in an Astrub dungeon and document “ASTRUB” |
+| 4 | Trouble meets in the sewers | Trouble | Unknown | MMO present | official | WAKFU 1.80 game text, talk in an Astrub dungeon |
+| 5 | Respite claims the lands of Astrub as its own | Respite | Unknown | MMO present | official | WAKFU 1.80 game text, description of the item “Painting 02/05 - Evasive Collection” |
 
 ## Names and translations
 
@@ -68,8 +68,8 @@ None found.
 
 ## Sources
 
-- WAKFU 1.55 game text, key content.75.1763 ([WAKFU](https://www.wakfu.com/))
-- WAKFU 1.80 game text, key content.16.11724 ([WAKFU](https://www.wakfu.com/))
-- WAKFU 1.80 game text, key donjon.destin.02, content.67.747 ([WAKFU](https://www.wakfu.com/))
-- WAKFU 1.80 game text, key donjon.repit.06 ([WAKFU](https://www.wakfu.com/))
-- WAKFU 1.80 game text, key content.16.10805 ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.55 game text, a talk about Clans of Astrub ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, description of the item “Gobball Dresser” ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, talk in an Astrub dungeon and document “ASTRUB” ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, talk in an Astrub dungeon ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, description of the item “Painting 02/05 - Evasive Collection” ([WAKFU](https://www.wakfu.com/))

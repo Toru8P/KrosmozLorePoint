@@ -51,6 +51,14 @@ Book D says the end of year 10. The French wiki gives 31 Descendre 11. See [[Yea
 | 4 | [[Djaul]] kills [[Solar]] on Descendre 31 | [[Djaul]], [[Solar]] | To lengthen Descendre | 10 | reported | [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline), citing Ankama's studio timeline (Dofus) and the archived krosmoz.com page |
 | 5 | [[Djaul]] kills [[Solar]], protector of Javian | [[Djaul]], [[Solar]] | Unknown | 10 | official | [Ankama timeline board, photo 2](https://wakfu.fandom.com/zh/wiki/Timeline) |
 
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[Abecedarius Daemonica - Djaul]] | How Djaul became a Protector and killed Solar | No |
+
 ## Names and translations
 
 None found.

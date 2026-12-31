@@ -1,0 +1,9 @@
+{
+  "id": "lore-sources",
+  "name": "Lore Sources",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Every game, series, comic and book behind this vault, and the notes that use them. Never changes a note.",
+  "author": "KrosmozLorePoint",
+  "isDesktopOnly": false
+}

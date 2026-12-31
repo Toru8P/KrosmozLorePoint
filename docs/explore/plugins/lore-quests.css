@@ -1,0 +1,163 @@
+/* Colours follow the guide page of the vault (docs/index.html) and the other lore plugins. */
+.lore-quests {
+  --lq-bg: #edf5f3; --lq-panel: #fff; --lq-ink: #12302f; --lq-soft: #48625f; --lq-line: #c3d8d3;
+  --lq-accent: #08756b; --lq-on: #fff; --lq-edge: #0f3b39; --lq-focus: #8a5300;
+}
+.theme-dark .lore-quests {
+  --lq-bg: #0c1d1d; --lq-panel: #142a2a; --lq-ink: #e2f0ec; --lq-soft: #a3bfb9; --lq-line: #2b4745;
+  --lq-accent: #5fd3c1; --lq-on: #06201e; --lq-edge: #030c0c; --lq-focus: #f0b45c;
+}
+.workspace-leaf-content[data-type="lore-quests"] .view-content.lore-quests { position: relative; display: flex; flex-direction: column; padding: 0; overflow: hidden; background: var(--lq-bg); color: var(--lq-ink); container-type: inline-size; }
+.lore-quests :is(h1, h2, h3, h4) { font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif; color: var(--lq-ink); line-height: 1.25; }
+.lore-quests h2 { font-size: 1.4em; margin: 0 0 .3em; }
+.lore-quests h2:focus { outline: none; }
+.lore-quests h3 { font-size: 1.05em; margin: 0 0 .35em; }
+.lore-quests p { margin: 0 0 .5em; overflow-wrap: anywhere; }
+.lore-quests a { color: var(--lq-accent); overflow-wrap: anywhere; }
+.lq-soft { color: var(--lq-soft); }
+.lq-warn { color: var(--lq-focus); }
+.lq-foot { margin-top: 14px !important; font-size: .92em; }
+.lq-count { color: var(--lq-soft); font: 400 .85em "Segoe UI", system-ui, sans-serif; }
+
+.lore-quests button { height: auto; padding: 6px 14px; background: var(--lq-panel); color: var(--lq-ink); border: 1px solid var(--lq-edge); border-radius: 8px; box-shadow: none; font-size: 1em; cursor: pointer; }
+.theme-dark .lore-quests button { border-color: var(--lq-line); }
+.lore-quests button:disabled { opacity: .5; cursor: default; }
+.lore-quests button.lq-main { background: var(--lq-accent); color: var(--lq-on); border-color: var(--lq-edge); font-weight: 600; box-shadow: 2px 3px 0 var(--lq-edge); }
+.lore-quests button.lq-main:active { transform: translate(2px, 3px); box-shadow: none; }
+.lore-quests button.lq-name { display: inline; padding: 0; background: none; border: 0; border-radius: 2px; color: var(--lq-accent); font: inherit; white-space: normal; text-align: start; text-decoration: underline; text-underline-offset: .18em; }
+.lore-quests :is(button, a, input, summary):focus-visible { outline: 3px solid var(--lq-focus); outline-offset: 2px; }
+.lq-icon { display: inline-flex; flex: none; color: var(--lq-accent); }
+.lq-icon svg { width: 18px; height: 18px; }
+.lq-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin-top: 14px; }
+
+.lq-bar { flex: none; display: flex; flex-wrap: wrap; align-items: flex-start; gap: 8px 10px; padding: 10px 14px; background: var(--lq-panel); border-bottom: 1px solid var(--lq-line); }
+.lore-quests input.lq-search { flex: 1 1 200px; min-width: 0; max-width: 420px; height: 36px; padding: 0 12px; background: var(--lq-bg); color: var(--lq-ink); border: 1px solid var(--lq-edge); border-radius: 8px; font-size: 1em; }
+.theme-dark .lore-quests input.lq-search { border-color: var(--lq-line); }
+.lore-quests input.lq-search::placeholder { color: var(--lq-soft); opacity: 1; }
+.lq-page { flex: 1; min-height: 0; overflow: auto; }
+.lore-quests button.lq-row { display: flex; flex-wrap: wrap; justify-content: flex-start; align-items: baseline; gap: 0 10px; width: 100%; padding: 7px 12px; border-color: var(--lq-line); white-space: normal; text-align: start; line-height: 1.4; }
+.lore-quests button.lq-row:hover { border-color: var(--lq-accent); }
+.lq-row-name { font-weight: 600; }
+
+/* The corner at the top right: the same rules in all lore plugins, so the tour button never moves. */
+.lq-bar-left { flex: 1 1 0; min-width: 0; min-height: 36px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; }
+.lq-bar-end { flex: none; height: 36px; display: flex; align-items: center; gap: 10px; }
+.lore-quests .lq-bar-end button.lq-around { display: inline-flex; align-items: center; gap: 6px; height: 34px; padding: 0 12px; font-size: 15px; line-height: 1; }
+.lq-around span { display: inline-flex; }
+.lq-around svg { width: 17px; height: 17px; }
+.lore-quests .lq-bar-end button.lq-theme { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 34px; padding: 0; }
+.lq-theme svg { width: 17px; height: 17px; }
+.lq-langs { display: flex; gap: 2px; }
+.lore-quests .lq-langs button { height: 28px; padding: 0 8px; font-size: 13px; line-height: 1; border-color: var(--lq-line); }
+.lore-quests .lq-langs button[aria-pressed="true"] { background: var(--lq-accent); color: var(--lq-on); font-weight: 600; }
+
+.lq-tour { position: absolute; inset: 0; z-index: 8; overflow: hidden; }
+.lq-spot { position: absolute; border-radius: 10px; outline: 3px solid var(--lq-accent); box-shadow: 0 0 0 9999px rgba(3, 12, 12, .62); }
+.lq-bubble { position: absolute; width: min(360px, calc(100% - 16px)); padding: 16px 18px; background: var(--lq-panel); border: 2px solid var(--lq-edge); border-radius: 12px; box-shadow: 4px 5px 0 var(--lq-edge); }
+.theme-dark .lq-bubble { border-color: var(--lq-accent); }
+.lore-quests .lq-bubble h2 { font-size: 1.2em; margin: 2px 0 .3em; }
+
+.lq-inner { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); align-items: start; gap: 24px; max-width: 1120px; margin: 0 auto; padding: 20px 20px 60px; }
+.lq-inner > :only-child { grid-column: 1 / -1; }
+.lq-list { display: grid; gap: 10px; }
+.lore-quests .lq-row[aria-pressed="true"] { background: var(--lq-accent); color: var(--lq-on); border-color: var(--lq-edge); }
+.lore-quests .lq-row[aria-pressed="true"] .lq-soft { color: inherit; }
+.lq-card { position: sticky; top: 20px; max-height: calc(100vh - 150px); overflow: auto; scrollbar-width: thin; padding: 20px 22px; background: var(--lq-panel); border: 2px solid var(--lq-edge); border-radius: 14px; box-shadow: 4px 5px 0 var(--lq-edge); }
+.theme-dark .lq-card { border-color: var(--lq-line); }
+.lq-part { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--lq-line); }
+.lore-quests .lq-part h3 { display: flex; align-items: center; gap: 7px; }
+.lore-quests button.lq-to-list { display: none; }
+.lq-story { padding: 10px 14px 12px; background: var(--lq-panel); border: 1px solid var(--lq-line); border-radius: 12px; }
+.lq-story summary { font: 700 1.05em "Trebuchet MS", "Segoe UI", system-ui, sans-serif; cursor: pointer; }
+.is-ru .lq-story summary { font-family: "Segoe UI Variable Display", "Segoe UI", system-ui, sans-serif; }
+.lq-story summary .lq-count { margin-inline-start: 8px; }
+.lore-quests .lq-story h4 { margin: 12px 0 6px; font-size: .92em; color: var(--lq-soft); }
+.lq-path { display: grid; gap: 6px; margin-top: 8px; }
+.lore-quests .lq-row.is-next { position: relative; margin-top: 8px; overflow: visible; }
+.lq-row.is-next::before { content: ""; position: absolute; left: 20px; top: -16px; height: 15px; border-left: 3px solid var(--lq-accent); }
+.lq-three { display: grid; gap: 0; }
+.lore-quests .lq-way .lq-step { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin: 0 0 8px 8px; padding: 2px 0 2px 19px; position: relative; }
+.lq-way .lq-step::before { content: ""; position: absolute; left: 0; top: 0; bottom: -8px; border-left: 3px solid var(--lq-line); }
+.lq-way .lq-step:last-child::before { bottom: 0; }
+.lore-quests .lq-way .lq-step.is-here::before { border-left-color: var(--lq-accent); }
+.lq-step > .lq-soft:first-child { min-width: 9em; }
+.lore-quests button.lq-go { padding: 3px 12px; white-space: normal; text-align: start; }
+.lq-about { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 12px; }
+.lore-quests .lq-loose { margin: 14px 0 0; padding-top: 8px; border-top: 1px dashed var(--lq-line); }
+.lore-quests .lq-row.is-start { margin-top: 14px; }
+.lore-quests .lq-legend { margin: 0; }
+@container (max-width: 720px) {
+  .lq-inner { grid-template-columns: minmax(0, 1fr); padding: 14px 12px 40px; }
+  .lq-inner:not(.is-reading) > .lq-card, .lq-inner.is-reading > .lq-list { display: none; }
+  .lore-quests .lq-inner:not(.is-reading) .lq-row[aria-pressed="true"] { background: var(--lq-panel); color: var(--lq-ink); border-color: var(--lq-line); }
+  .lq-card { position: static; max-height: none; overflow: visible !important; padding: 16px; }
+  .lore-quests button.lq-to-list { display: inline-flex; align-items: center; gap: 6px; margin-bottom: 14px; }
+  .lq-facts { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .lq-facts dd { margin-bottom: 8px; }
+}
+.lore-quests .lq-inner.is-empty { grid-template-columns: minmax(0, 1fr); }
+.lq-inner.is-empty > .lq-list, .lq-inner.is-empty .lq-to-list { display: none !important; }
+.lq-inner.is-empty > .lq-card { display: block !important; }
+@container (max-width: 700px) {
+  .lq-bar-end { order: -1; flex: 1 0 100%; justify-content: flex-end; }
+  .lq-bar-left { flex: 1 0 100%; }
+}
+/* Trebuchet MS has weak Cyrillic letters */
+.lore-quests.is-ru :is(h1, h2, h3, h4) { font-family: "Segoe UI Variable Display", "Segoe UI", system-ui, Roboto, sans-serif; }
+
+/* Movement only where it explains something. The computer can ask for less motion. */
+@media (prefers-reduced-motion: no-preference) {
+  .lq-spot { transition: left .34s ease-out, top .34s ease-out, width .34s ease-out, height .34s ease-out; }
+  .lore-quests .is-new { animation: lq-in .22s ease-out; }
+  .lore-quests .is-later { animation: lq-from-right .3s ease-out; }
+  .lore-quests .is-earlier { animation: lq-from-left .3s ease-out; }
+  .lore-quests .is-back { animation: lq-from-left .22s ease-out; }
+  .lq-story[open] .lq-row.is-next::before { transform-origin: 50% 0; animation: lq-draw .3s ease-out calc(var(--lq-turn, 0) * 90ms + 80ms) backwards; }
+  .lq-way .lq-step::before { transform-origin: 50% 0; animation: lq-draw .28s ease-out calc(var(--lq-turn, 0) * 160ms + 120ms) backwards; }
+}
+@keyframes lq-in { from { opacity: .2; transform: translateY(8px); } }
+@keyframes lq-from-right { from { opacity: 0; transform: translateX(50px); } }
+@keyframes lq-from-left { from { opacity: 0; transform: translateX(-50px); } }
+@keyframes lq-draw { from { transform: scaleY(0); } }
+
+/* >>> One height and one shape for every row of buttons. The same lines stand in all eight lore plugins (rows.css).
+   The menu row is 36 px high, the rows below it 32 px. What belongs together is joined into one piece. */
+.lore-quests.lore-quests.lore-quests :is(.lq-bar, .lq-filters, .lq-thread, .lq-hint, .lq-tools, .lq-zoom) :is(button:not(.lq-name, .lq-work), select, input:not([type="checkbox"])) { box-sizing: border-box; height: 36px; min-height: 0; margin: 0; padding: 0 13px; background-color: var(--lq-panel); color: var(--lq-ink); border: 1px solid var(--row-line); border-radius: 8px; box-shadow: none; font: 400 15px/1 "Segoe UI", system-ui, sans-serif; transform: none; }
+.lore-quests.lore-quests.lore-quests :is(.lq-bar, .lq-filters, .lq-thread, .lq-hint, .lq-tools, .lq-zoom) button:not(.lq-name, .lq-work) { display: inline-flex; align-items: center; justify-content: center; gap: 7px; white-space: nowrap; cursor: pointer; }
+.lore-quests.lore-quests.lore-quests :is(.lq-bar, .lq-filters, .lq-thread, .lq-hint, .lq-tools, .lq-zoom) :is(button.is-square, .is-square button) { width: 36px; padding: 0; }
+.lore-quests.lore-quests.lore-quests :is(.lq-bar, .lq-filters, .lq-thread, .lq-hint, .lq-tools, .lq-zoom) button svg { width: 18px; height: 18px; }
+.lore-quests.lore-quests.lore-quests :is(.lq-bar, .lq-filters) input:not([type="checkbox"]) { background-color: var(--lq-bg); }
+.lore-quests.lore-quests.lore-quests :is(.lq-bar, .lq-filters) select:not(.lq-name) { flex: none; width: auto; max-width: none; appearance: none; padding-inline-end: 34px; background-image: linear-gradient(45deg, transparent 50%, var(--lq-soft) 50%), linear-gradient(-45deg, transparent 50%, var(--lq-soft) 50%); background-position: right 17px center, right 12px center; background-size: 5px 5px; background-repeat: no-repeat; cursor: pointer; }
+.lore-quests.lore-quests.lore-quests :is(.lq-bar, .lq-filters, .lq-thread, .lq-hint, .lq-tools, .lq-zoom) :is(button:not(.lq-name, .lq-work), select, input):hover:not(:disabled) { border-color: var(--lq-accent); }
+.lore-quests.lore-quests.lore-quests :is(.lq-bar, .lq-thread) button:disabled { opacity: 1; color: var(--row-line); cursor: default; }
+.lore-quests.lore-quests.lore-quests .lq-bar button.lq-main:not(.lq-name, .lq-work), .lore-quests.lore-quests.lore-quests .lq-bar button[aria-pressed="true"]:not(.lq-name, .lq-work), .lore-quests.lore-quests.lore-quests .lq-bar button[aria-expanded="true"]:not(.lq-name, .lq-work) { background-color: var(--lq-accent); color: var(--lq-on); border-color: var(--lq-accent); font-weight: 600; }
+.lore-quests.lore-quests.lore-quests .lq-bar button.lq-main:hover { filter: brightness(1.08); }
+.lore-quests .lq-bar.lq-bar, .lore-quests .lq-bar-left.lq-bar-left { align-items: center; gap: 8px 10px; }
+.lore-quests .lq-bar-end.lq-bar-end { gap: 10px; }
+.lore-quests.lore-quests.lore-quests :is(.lq-thread, .lq-hint) :is(button:not(.lq-name, .lq-work)) { height: 32px; font-size: 14px; }
+
+.lore-quests { --row-line: color-mix(in srgb, var(--lq-soft) 70%, var(--lq-panel)); }
+.lore-quests .lq-bar label { display: inline-flex; align-items: center; gap: 9px; }
+.lore-quests .lore-joined { display: inline-flex; flex: none; gap: 0; }
+.lore-quests.lore-quests.lore-quests .lore-joined.lore-joined > :is(button, select) { position: relative; border-radius: 0; }
+.lore-quests.lore-quests.lore-quests .lore-joined.lore-joined:not(.is-tall) > :is(button, select) + :is(button, select) { margin-inline-start: -1px; }
+.lore-quests.lore-quests.lore-quests .lore-joined.lore-joined:not(.is-tall) > :first-child { border-start-start-radius: 8px; border-end-start-radius: 8px; }
+.lore-quests.lore-quests.lore-quests .lore-joined.lore-joined:not(.is-tall) > :last-child { border-start-end-radius: 8px; border-end-end-radius: 8px; }
+.lore-quests .lore-joined.is-tall { flex-direction: column; }
+.lore-quests.lore-quests.lore-quests .lore-joined.lore-joined.is-tall > button + button { margin-top: -1px; }
+.lore-quests.lore-quests.lore-quests .lore-joined.lore-joined.is-tall > :first-child { border-radius: 8px 8px 0 0; }
+.lore-quests.lore-quests.lore-quests .lore-joined.lore-joined.is-tall > :last-child { border-radius: 0 0 8px 8px; }
+.lore-quests .lore-joined > :hover { z-index: 1; }
+.lore-quests .lore-joined > :is([aria-pressed="true"], .lq-main) { z-index: 2; }
+.lore-quests .lore-joined > :focus-visible { z-index: 3; }
+.lore-quests.lore-quests.lore-quests .lq-langs > button { padding: 0 10px; font-size: 14px; }
+/* <<< */
+button.lore-easy-button.lore-easy-button { font: 700 15px/1 "Trebuchet MS", "Segoe UI", sans-serif; }
+button.lore-easy-button.lore-easy-button.lore-easy-button[aria-pressed="true"] { text-decoration: underline 2px; text-underline-offset: 4px; }
+body:not(.lore-can-easy) button.lore-easy-button.lore-easy-button { display: none !important; }
+
+/* The line that fills while the notes are read. It waits a moment, so that a quick start shows no flash. */
+.lore-quests .lore-load { position: absolute; left: 50%; top: 45%; z-index: 2; width: min(360px, 70%); height: 6px; margin: 0; overflow: hidden; background: var(--lq-line); border-radius: 999px; transform: translateX(-50%); animation: lore-load .2s ease-out .25s backwards; pointer-events: none; }
+.lore-quests .lore-load-part { width: 100%; height: 100%; background: var(--lq-accent); transform: scaleX(0); transform-origin: 0 0; transition: transform .16s linear; }
+@keyframes lore-load { from { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .lore-quests .lore-load-part { transition: none; } }

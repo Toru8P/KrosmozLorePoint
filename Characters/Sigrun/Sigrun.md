@@ -15,6 +15,8 @@ status: unknown
 era: "Primitive Age"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "First Valkyr who sent the lance back to the world"
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Sigrun
 
@@ -24,6 +26,8 @@ summary: "First Valkyr who sent the lance back to the world"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | Valkyr |
 | People or class | Unknown |
 | Family | Unknown |

@@ -15,6 +15,8 @@ status: dead
 era: Primitive Age
 first_seen: "[[Wakfu (TV series)]]"
 summary: "Eliatrope who remembers every life; the traitor behind the Mechasm wars"
+in_wakfu: only named
+in_dofus: not checked
 ---
 # Qilby
 
@@ -24,15 +26,25 @@ summary: "Eliatrope who remembers every life; the traitor behind the Mechasm war
 
 | | |
 |---|---|
+| In WAKFU | Named in texts. We found no place where you meet them |
+| In DOFUS | Not checked |
 | Kind | Eliatrope, firstborn |
 | People or class | [[Eliatropes]] |
 | Family | Twin [[Shinonome]] |
 | Groups | [[Council of Six]] |
 | Home | Eliatrope home world, [[White Dimension]] |
-| Born | Primitive Age |
+| Born | Primitive Age, birthday 8 April |
 | Died | Returned to his Dofus, 991 (season 4) |
 | Powers | Total memory, portals, Eliacube |
 | Appears in | [[Wakfu (TV series)]] seasons 2 to 4 |
+
+## In the games
+
+| The model in Waven | The portrait | Another look |
+|---|---|---|
+| ![Qilby in Waven](<Qilby - Waven model.webp>) | ![Qilby's portrait in Waven](<Qilby - Waven dialogue.webp>) | ![Qilby in Waven, another look](<Qilby - Waven look 2.webp>) |
+
+*Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files. In Waven, the hero of the player can summon this character in a fight, as a companion. You do not play as them.*
 
 ## Story
 
@@ -47,7 +59,7 @@ His own reports in WAKFU show the years between: a stele he could not open, a se
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Born from the second Eliatrope Dofus with [[Shinonome]] | [[Great Goddess]], [[Great Dragon]] | The dance of creation | At the end of the Dance of Creation | official | WAKFU 1.63 game text, key content.67.905-906 |
+| 1 | Born from the second Eliatrope Dofus with [[Shinonome]] | [[Great Goddess]], [[Great Dragon]] | The dance of creation | At the end of the Dance of Creation | official | WAKFU 1.63 game text, archives of the Eliatropes |
 | 2 | With [[Shinonome]] he guarded history and memory, and they cured many diseases | [[Shinonome]] | Unknown | Primitive Age | reported | [Krosmoz wiki FR: Shinonomé](https://krosmoz.fandom.com/fr/wiki/Shinonom%C3%A9) |
 | 3 | He remembers every past life in full | Unknown | A curse he shares with no one but his twin | Primitive Age | reported | [WAKFU Fandom: Qilby](https://wakfu.fandom.com/wiki/Qilby) |
 | 4 | He stole the heart of [[Orgonax]] and made it the [[Eliacube]] | [[Qilby]] | To start a war and leave the home world | -10201 | reported | [Krosmoz wiki FR: -10201](https://krosmoz.fandom.com/fr/wiki/-10201) |
@@ -66,6 +78,37 @@ His own reports in WAKFU show the years between: a stele he could not open, a se
 | 17 | He hoped to become king, to lead his people back to travel, and felt betrayed when another was named | [[Qilby]] | He told the patriarch what he thought he wanted to hear | When the new king was named | official | [WAKFU book 426, reports of Qilby, page 1230](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]]); [WAKFU book 427, reports of Qilby, page 1231](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]]) |
 | 18 | The council had banned [[Stasis]]; he went on with it in secret and [[Shinonome]] asked him to stop | [[Qilby]], [[Shinonome]] | He wanted to open the way to new worlds | Before the [[Reactivation of the Eliacube]] | official | [WAKFU book 428, last document of Qilby, page 1234-1235](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]]) |
 | 19 | He broke a promise to [[Shinonome]] not to touch the [[Eliacube]] again, to wake the Zinit and return to the stars | [[Qilby]], [[Shinonome]] | The stele gave him nothing | Before the [[Reactivation of the Eliacube]] | official | [WAKFU book 428, last document of Qilby, page 1235](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]]) |
+| 20 | Has a birthday on 8 April. The page names no source, see [[Birthdays]] | [[Qilby]] | Unknown | Every year | reported | [WAKFU wiki (wiki.gg): Qilby](https://wakfu.wiki.gg/wiki/Qilby) |
+| 21 | In a message he leaves, he says that the secrets must be told, that the king only wants a false paradise, and that he will open the doors of Wakanu | [[Qilby]], [[Yugo]] | He wants to go back and avenge the fathers and sons of his people | Time of [[Islands of Wakfu]] | official | [[Islands of Wakfu]] (2011) game text, first message of Qilby |
+| 22 | He calls the [[Eliatropes]] children of the stars who came here after their fall, and says that their civilisation rests on a lie | [[Qilby]], [[Eliatropes]] | Nobody tells the people that this planet is not their birthplace | Time of [[Islands of Wakfu]] | official | [[Islands of Wakfu]] (2011) game text, messages of Qilby |
+| 23 | He asks whoever finds his message to forgive him, and says that he may have condemned their lives and dreams | [[Qilby]] | Unknown | Time of [[Islands of Wakfu]] | official | [[Islands of Wakfu]] (2011) game text, message of Qilby in the tomb of Mount Zinit |
+| 24 | He says that his people are meant to feed on other worlds and move on for ever, and that this is the true way of [[Wakfu]] | [[Qilby]] | The king would not move | Unknown | official | [[Islands of Wakfu]] (2011) game text, words of Qilby before a level |
+| 25 | When the king accused him of having a secret laboratory, he denied it | [[Qilby]], [[Yugo]] | Unknown | Unknown | official | [[Islands of Wakfu]] (2011) game text, words of Qilby before a level |
+| 26 | Qilby's report calls the brother made king a hothead and says even reincarnation will not make him forget the betrayal | [[Qilby]] | Another was named king in his place | Primitive Age | official | WAKFU 1.94 game text, reports of Qilby ([WAKFU](https://www.wakfu.com/)) |
+| 27 | Qilby writes that his brother died suddenly, that they had avoided each other since a betrayal, and that he almost regrets it | [[Qilby]] | Unknown | Before the next rebirth of the brother | official | WAKFU 1.94 game text, Qilby's reports, book page ([WAKFU](https://www.wakfu.com/)) |
+| 28 | Qilby never told his brother of the curse that afflicted him, sure the brother would not have understood it | [[Qilby]] | He thought his brother would not understand | Before the brother's death | official | WAKFU 1.94 game text, Qilby's reports, book page ([WAKFU](https://www.wakfu.com/)) |
+| 29 | Qilby writes that the king now watches him personally, so he must take double care when he comes to the island | [[Qilby]] | Unknown | Before the Eliacube is woken again | official | WAKFU 1.94 game text, Qilby's last document, book page ([WAKFU](https://www.wakfu.com/)) |
+| 30 | A machine at the heart of the island holds research reports that all belong to Qilby; some are missing, and the hero thinks Nox took them | [[Qilby]], [[Nox]] | Unknown | MMO present | official | WAKFU 1.94 game text, scene at the heart of the island, the hero's words ([WAKFU](https://www.wakfu.com/)) |
+| 31 | The hero guesses that an item at the heart of the Misty Isle is the letter in the research reports, which Qilby refused to read; it seems to be encrypted | [[Qilby]] | Unknown | MMO present | official | WAKFU 1.94 game text, scene at the heart of the island, the hero's words ([WAKFU](https://www.wakfu.com/)) |
+| 32 | Otomai partly translated the notebook, written wholly in Eliatrope and signed Qilby, and takes it for its owner's logbook | [[Otomai]], [[Qilby]], [[Eliatropes]] | Unknown | MMO present | official | WAKFU 1.94 game text, talk of Otomai, quest “Call of the Scientomage” ([WAKFU](https://www.wakfu.com/)) |
+
+## Dialogues
+
+| Transcription | Work | With whom | What it is about |
+|---|---|---|---|
+| [[Islands of Wakfu - Qilby leaves his messages]] | [[Islands of Wakfu]] | Nobody, he leaves messages | Why he turned against King [[Yugo]] |
+
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[Archives of the Eliatrope People]] | From Yugo's election as king to Mina's last page | No |
+| [[Almanax - Every Day of the Year\|Almanax, 20 Martalo]] | The [[White Dimension]] held [[Qilby]] for hundreds of years, and later a second time | No |
+| [[Almanax - Every Day of the Year\|Almanax, 7 Maysial]] | [[Yugo]] saw through [[Qilby]]'s lies when he locked him into the [[White Dimension]] | No |
+| [[Almanax - Every Day of the Year\|Almanax, 25 Junssidor]] | [[Anathar]] dropped stalactites of Stasili on [[Yugo]], [[Phaeris]] and [[Qilby]] | No |
+| [[Almanax - Every Day of the Year\|Almanax, 8 Novamaire]] | [[Qilby]] remembers all his lives, and so also all his deaths | No |
 
 ## Names and translations
 
@@ -102,3 +145,5 @@ None found.
 - [WAKFU book 426, reports of Qilby, page 1230](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]]); [WAKFU book 427, reports of Qilby, page 1231](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]])
 - [WAKFU book 428, last document of Qilby, page 1234-1235](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]])
 - [WAKFU book 428, last document of Qilby, page 1235](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]])
+- [WAKFU wiki (wiki.gg): Qilby](https://wakfu.wiki.gg/wiki/Qilby)
+- WAKFU 1.94 game text: talks, scenes, quests and books of this story, in English and French ([WAKFU](https://www.wakfu.com/))

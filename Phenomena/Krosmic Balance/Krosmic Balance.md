@@ -40,7 +40,7 @@ The mage [[Prosperus Elementor]] discovered it after his astral body was scatter
 | 1 | The Balance is not a divinity; its followers believe in all gods | [[Huppermages]] | Unknown | Unknown | official | [Huppermage's Rune](https://api.dofusdb.fr/documents/449) (DOFUS book, via DofusDB) |
 | 2 | [[Prosperus Elementor]] became the first Huppermage after it showed him the Omnirune | Prosperus Elementor | It needs champions | Unknown | official | [Huppermage's Rune](https://api.dofusdb.fr/documents/449) (DOFUS book, via DofusDB) |
 | 3 | It seeks to restore a perfect equilibrium that was lost | [[Krosmic Balance]] | Unknown | Unknown | official | [Huppermage's Rune](https://api.dofusdb.fr/documents/449) (DOFUS book, via DofusDB) |
-| 4 | WAKFU says Huppermages study ways to re-establish it | [[Huppermages]] | Thirst for knowledge | Unknown | official | WAKFU 1.63 game text, key breedLongDesc.19 |
+| 4 | WAKFU says Huppermages study ways to re-establish it | [[Huppermages]] | Thirst for knowledge | Unknown | official | WAKFU 1.63 game text, class description of the Huppermages |
 
 ## Names and translations
 

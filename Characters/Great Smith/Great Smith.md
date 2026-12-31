@@ -15,6 +15,8 @@ status: unknown
 era: "Primitive Age"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "First Stubbyob, honoured by the Smythposium"
+in_wakfu: only named
+in_dofus: not checked
 ---
 # Great Smith
 
@@ -24,6 +26,8 @@ summary: "First Stubbyob, honoured by the Smythposium"
 
 | | |
 |---|---|
+| In WAKFU | Named in texts. We found no place where you meet them |
+| In DOFUS | Not checked |
 | Kind | Creator figure of the Stubbyobs |
 | People or class | Unknown |
 | Family | Unknown |

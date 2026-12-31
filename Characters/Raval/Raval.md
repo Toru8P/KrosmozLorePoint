@@ -15,6 +15,8 @@ status: unknown
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Protector of Septangel, the month number 9 of the calendar of the Twelve"
+in_wakfu: only named
+in_dofus: named
 ---
 # Raval
 
@@ -24,6 +26,8 @@ summary: "Protector of Septangel, the month number 9 of the calendar of the Twel
 
 | | |
 |---|---|
+| In WAKFU | Named in texts. We found no place where you meet them |
+| In DOFUS | Named in quests, books or items. Nobody has checked if you can meet them |
 | Kind | Protector of a month |
 | People or class | Unknown |
 | Family | Unknown |
@@ -48,9 +52,19 @@ summary: "Protector of Septangel, the month number 9 of the calendar of the Twel
 | 4 | Carries [[Menalt]]'s skull on the sceptre to command ghosts | [[Raval]] | Power over the dead | Unknown | official | [DOFUS book: The Protectors of the Months](https://api.dofusdb.fr/documents/241) (DOFUS book, via DofusDB) |
 | 5 | Founded the [[Rogues]] clan | [[Raval]] | Unknown | Unknown | official | [DOFUS book: Rogue's Ruse](https://api.dofusdb.fr/documents/224) (DOFUS book, via DofusDB) |
 | 6 | [[Sram (god)]] took the Rogues from them under the name Eugor | [[Sram (god)]] | Unknown | Unknown | official | [DOFUS book: Rogue's Ruse](https://api.dofusdb.fr/documents/224) (DOFUS book, via DofusDB) |
-| 7 | A game text says [[Sram (god)]] beat [[Raval]] and took all the disciples | [[Sram (god)]] | Unknown | Unknown | official | WAKFU 1.63 game text, key content.24.-888 |
+| 7 | A game text says [[Sram (god)]] beat [[Raval]] and took all the disciples | [[Sram (god)]] | Unknown | Unknown | official | WAKFU 1.63 game text, area task about Raval |
 | 8 | Turned the Bworkette into a constellation to avoid marrying her | [[Raval]] | A blind promise to marry | Unknown | official | [DOFUS book: Bworkette](https://api.dofusdb.fr/documents/327) (DOFUS book, via DofusDB) |
-| 9 | A costume shows [[Raval]], the terrible Protector of Septangel | [[Raval]] | Unknown | Unknown | official | WAKFU 1.63 game text, key content.16.14275 |
+| 9 | A costume shows [[Raval]], the terrible Protector of Septangel | [[Raval]] | Unknown | Unknown | official | WAKFU 1.63 game text, description of the item “Raval Costume” |
+
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[Raval's Papers]] | Raval on the first dead army, the livid hearts, Erzal's Fissure and love | Yes |
+| [[The Signs of the Doziak, by Yova Etna]] | How each of the twelve star signs came into the sky | No |
+| [[Lore Told by Items]] | Small facts about gods, Protectors and places from item descriptions | No |
 
 ## Names and translations
 
@@ -78,6 +92,6 @@ None found.
 - [DOFUS book: The Protectors of the Months](https://api.dofusdb.fr/documents/241) (DOFUS book, via DofusDB)
 - [DOFUS book: The Crimson Dawn (part 2)](https://api.dofusdb.fr/documents/276) (DOFUS book, via DofusDB)
 - [DOFUS book: Rogue's Ruse](https://api.dofusdb.fr/documents/224) (DOFUS book, via DofusDB)
-- WAKFU 1.63 game text, key content.24.-888
+- WAKFU 1.63 game text, area task about Raval
 - [DOFUS book: Bworkette](https://api.dofusdb.fr/documents/327) (DOFUS book, via DofusDB)
-- WAKFU 1.63 game text, key content.16.14275
+- WAKFU 1.63 game text, description of the item “Raval Costume”

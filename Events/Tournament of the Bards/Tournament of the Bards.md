@@ -46,6 +46,7 @@ The book preface states the year 636: official.
 | 1 | The bards compete with quill and text | Bards | To find the best | 636 | official | [DOFUS book: Honorary Bard Book](https://api.dofusdb.fr/documents/134) (DOFUS book, via DofusDB) |
 | 2 | [[Nolliuos]] is crowned winner and receives the Bards' Flute | [[Nolliuos]] | His talent | 636 | official | [DOFUS book: Honorary Bard Book](https://api.dofusdb.fr/documents/134) (DOFUS book, via DofusDB) |
 | 3 | Several other works catch the jury's attention and are kept in the book | The jury | Their quality | 636 | official | [DOFUS book: Honorary Bard Book](https://api.dofusdb.fr/documents/134) (DOFUS book, via DofusDB) |
+| 4 | The texts of Hujikan, Doux-Leurre and Madahine also caught the jury’s eye at the bards’ contest and are kept in the honour book | Hujikan, Doux-Leurre, Madahine | Their quality | 636 | official | DOFUS 1.24 (July 2008) game text, book “Honorary Bard Book” (no single author named) ([DOFUS](https://www.dofus.com/)) |
 
 ## Names and translations
 

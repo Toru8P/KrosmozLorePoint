@@ -1,0 +1,46 @@
+name: A plugin or the website does not work
+description: A button that does nothing, an empty page, or something that looks broken.
+title: "Problem: "
+labels: ["tool problem"]
+body:
+  - type: markdown
+    attributes:
+      value: Thank you for telling us. Short answers are fine. A screenshot helps, without player names or chat.
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where is the problem?
+      options:
+        - "Lore Home"
+        - "Lore Timeline"
+        - "Lore Map"
+        - "Lore Mysteries"
+        - "Lore Calendar"
+        - "Lore Connections"
+        - "Lore Quests"
+        - "Lore Sources"
+        - "Lore Report"
+        - "Guide"
+        - "Mini-games"
+        - "The website"
+        - "The animated guide"
+    validations:
+      required: true
+  - type: dropdown
+    id: device
+    attributes:
+      label: Where do you use it?
+      options:
+        - "Obsidian on a computer"
+        - "Obsidian on a phone"
+        - "The website on a computer"
+        - "The website on a phone"
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What happens, and what did you expect?
+      placeholder: On my phone the map does not move when I drag it.
+    validations:
+      required: true

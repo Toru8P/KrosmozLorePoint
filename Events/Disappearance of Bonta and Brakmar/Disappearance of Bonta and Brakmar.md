@@ -49,6 +49,7 @@ The [Krosmoz wiki timeline](https://krosmoz.fandom.com/wiki/Timeline) gives year
 |---|---|---|---|---|---|---|
 | 1 | [[Bonta]] and [[Brakmar]] disappear | [[Bonta]], [[Brakmar]] | Unknown | 135 | reported | [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline), citing Ankama's studio timeline (Dofus) |
 | 2 | [[Brakmar]] and [[Bonta]] disappear | [[Bonta]], [[Brakmar]] | Unknown | 135 | official | [Ankama timeline board, photo 2](https://wakfu.fandom.com/zh/wiki/Timeline) |
+| 3 | [[Bonta]] and [[Brakmar]] came back suddenly; a head of Brakmar says nobody knows yet whether gods or guardians caused it | [[Bonta]], [[Brakmar]] | Unknown | Recently, says the speaker | official | DOFUS 1.24 (July 2008) game text, a talk by an unnamed head of Brakmar who represents Brumaire ([DOFUS](https://www.dofus.com/)) |
 
 ## Names and translations
 

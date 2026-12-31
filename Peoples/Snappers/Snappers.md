@@ -33,6 +33,51 @@ summary: "Small fish with a sign of their own in the sky."
 
 Ulgrude, the guardian of thunder, ate some Snappers and threw their bones into the sky to impress [[Jiva]].
 
+## In the games
+
+| Zordfish | Sergeant Izungry | Don Puffnando |
+|---|---|---|
+| ![Zordfish in WAKFU](<Zordfish - WAKFU model.webp>) | ![Sergeant Izungry in WAKFU](<Sergeant Izungry - WAKFU model.webp>) | ![Don Puffnando in WAKFU](<Don Puffnando - WAKFU model.webp>) |
+
+| Bernardo dia Reya | Black Zordfish | Leviatun |
+|---|---|---|
+| ![Bernardo dia Reya in WAKFU](<Bernardo dia Reya - WAKFU model.webp>) | ![Black Zordfish in WAKFU](<Black Zordfish - WAKFU model.webp>) | ![Leviatun in WAKFU](<Leviatun - WAKFU model.webp>) |
+
+| Snappy the Fishfrier | Dominant Snapper |
+|---|---|
+| ![Snappy the Fishfrier in WAKFU](<Snappy the Fishfrier - WAKFU model.webp>) | ![Dominant Snapper in WAKFU](<Dominant Snapper - WAKFU model.webp>) |
+
+*Pictures: WAKFU 1.80, © Ankama. Not under the vault's license. Put together from the game's files.*
+
+| Monster | Name of the map (WAKFU 1.80) |
+|---|---|
+| Zordfish | The Snaptrap |
+| Sergeant Izungry | The Snaptrap |
+| Don Puffnando | The Snaptrap |
+| Bernardo dia Reya | The Snaptrap |
+| Black Zordfish | The Snaptrap |
+| Leviatun | The Snaptrap |
+| Snappy the Fishfrier | The Snaptrap |
+| Dominant Snapper | The Snaptrap |
+
+### In Waven
+
+These come from the files of [[Waven]]. The texts that we read do not say where most of them live.
+
+| Snapper | Snaporcerer | Snapswordfish | Snapellyfish |
+|---|---|---|---|
+| ![Snapper in Waven](<Snapper - Waven model.webp>) | ![Snaporcerer in Waven](<Snaporcerer - Waven model.webp>) | ![Snapswordfish in Waven](<Snapswordfish - Waven model.webp>) | ![Snapellyfish in Waven](<Snapellyfish - Waven model.webp>) |
+
+| Snapblob | Snaporay | Black Ray | Snapshark |
+|---|---|---|---|
+| ![Snapblob in Waven](<Snapblob - Waven model.webp>) | ![Snaporay in Waven](<Snaporay - Waven model.webp>) | ![Black Ray in Waven](<Black Ray - Waven model.webp>) | ![Snapshark in Waven](<Snapshark - Waven model.webp>) |
+
+| Snappionfish |
+|---|
+| ![Snappionfish in Waven](<Snappionfish - Waven model.webp>) |
+
+*Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files.*
+
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |

@@ -37,13 +37,14 @@ summary: "The god Enutrof creates the kama"
 
 ## Why it is at this place in the timeline
 
-The [Krosmoz wiki timeline](https://krosmoz.fandom.com/wiki/Timeline) gives -5990. No Ankama text read for this vault gives this year. The timeline itself marks it as needing a citation.
+The [Krosmoz wiki timeline](https://krosmoz.fandom.com/wiki/Timeline) gives -5990. A book in WAKFU 1.94 says that the arms trade began around -5990, after Enutrof is said to have made the first kama. The timeline itself marks it as needing a citation.
 
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
 | 1 | [[Enutrof (god)]] creates the kama currency | [[Enutrof (god)]] | Unknown | -5990 | reported | [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline), no source given |
+| 2 | A book says arms trade is estimated to have begun in the World of Ten around -5990, after Enutrof's supposed creation of the first kama, the Fabrikamation | Enutrof | Unknown | -5990 | official | WAKFU 1.94 game text, a book page on the arms trade ([WAKFU](https://www.wakfu.com/)) |
 
 ## Names and translations
 
@@ -68,3 +69,4 @@ None found.
 ## Sources
 
 - [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline), no source given
+- WAKFU 1.94 game text: talks, scenes and quests, in English and French ([WAKFU](https://www.wakfu.com/))

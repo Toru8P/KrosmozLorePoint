@@ -15,6 +15,8 @@ status: "unknown"
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Sram thief cursed by Xelor, wanted by Astrub"
+in_wakfu: not named
+in_dofus: met
 ---
 # Ogivol Scalarcin
 
@@ -24,8 +26,10 @@ summary: "Sram thief cursed by Xelor, wanted by Astrub"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | You meet them, and can fight them |
 | Kind | mortal |
-| People or class | [[Srams|Sram]] |
+| People or class | [[Srams\|Sram]] |
 | Family | Unknown |
 | Groups | Sram relic agencies |
 | Home | [[Brakmar]] |
@@ -33,6 +37,18 @@ summary: "Sram thief cursed by Xelor, wanted by Astrub"
 | Died | Unknown |
 | Powers | Flying throne |
 | Appears in | [[DOFUS (MMORPG)]] |
+
+## In the games
+
+| The picture in DOFUS |
+|---|
+| ![Ogivol Scalarcin in DOFUS](<Ogivol Scalarcin - DOFUS picture.webp>) |
+
+*Picture: DOFUS 1.24, July 2008, © Ankama. Not under the vault’s license. Drawn from the game’s own file.*
+
+| Game and version | Name in the game | Where |
+|---|---|---|
+| DOFUS 1.24 | Ogivol Scalarcin | A hideout with a hidden trapdoor in the wood store, says a quest |
 
 ## Story
 
@@ -45,6 +61,14 @@ A wanted notice says Xelor punished one theft too many with bones that lengthen 
 | 1 | Xelor cursed him so that his bones grow longer each day | [[Ogivol Scalarcin]], [[Xelor (god)]] | He committed one crime too many | Unknown | official | [Wanted: Ogivol Scalarcin](https://api.dofusdb.fr/documents/69) (DOFUS book, via DofusDB) |
 | 2 | He is wanted for stealing secret documents, seen around Brakmar | [[Ogivol Scalarcin]] | Theft | Age of the Dofus | official | [Wanted: Ogivol Scalarcin](https://api.dofusdb.fr/documents/69) (DOFUS book, via DofusDB) |
 | 3 | He wrote a report about a failed break-in for the runic hammer | [[Ogivol Scalarcin]] | Recovering a Srambad relic | Unknown | official | [Confidential Note](https://api.dofusdb.fr/documents/564) (DOFUS book, via DofusDB) |
+
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[Almanax - Every Day of the Year\|Almanax, 15 Novamaire]] | [[Xelor (god)\|Xelor]] punished the thief [[Ogivol Scalarcin\|Ogivol Scarlacin]]. His bones were pulled out, and his limbs became soft | No |
 
 ## Names and translations
 
@@ -68,5 +92,6 @@ None found.
 
 ## Sources
 
+- DOFUS 1.24 (July 2008), the list of the people and monsters of the game ([DOFUS](https://www.dofus.com/))
 - [Wanted: Ogivol Scalarcin](https://api.dofusdb.fr/documents/69): facts above
 - [Confidential Note](https://api.dofusdb.fr/documents/564): facts above

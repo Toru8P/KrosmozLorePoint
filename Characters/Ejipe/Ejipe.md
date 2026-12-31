@@ -15,6 +15,8 @@ status: unknown
 era: Age of the Dofus
 first_seen: "[[Dofus (manga)]]"
 summary: "Young Sram trapper who wants his father back from the dead"
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Ejipe
 
@@ -24,6 +26,8 @@ summary: "Young Sram trapper who wants his father back from the dead"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | Mortal |
 | People or class | [[Srams\|Sram]] |
 | Family | Father, a Sram who fell to [[Sphincter Cell]] |

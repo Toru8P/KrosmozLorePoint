@@ -44,6 +44,7 @@ summary: "Priest order of Brakmar under Hecate"
 | 3 | Members rise to Guardians of Torture | Members of the Order | Text: the worst among them reach these ranks | Age of the Dofus | official | [Order of the Unsound Mind](https://api.dofusdb.fr/documents/255) (DOFUS book, via DofusDB) |
 | 4 | Its master Divad Dleifrepok was a guest at the opening of the Vulkania hotel | Divad Dleifrepok | All expenses were paid by the hosts | Junssidor 641 | official | [About Vulkania Hotel](https://api.dofusdb.fr/documents/263) (DOFUS book, via DofusDB) |
 | 5 | Its master can help find the Well of Corrupted Souls, which unlocks the power of the Corruptah Stones | Divad Dleifrepok | Unknown | DOFUS era | official | [DOFUS quest: Bottomless Well](https://api.dofusdb.fr/quest-steps/902) (via DofusDB) |
+| 6 | Divad Dleifrepok says that in the Well of Corrupted Souls, wandering souls stuck in the world gather to become servants of evil, and that it links the world to another plane of existence | Divad Dleifrepok, [[Order of the Unsound Mind]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Bottomless Well](https://dofuswiki.fandom.com/wiki/Bottomless_Well) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -70,3 +71,4 @@ None found.
 - [Order of the Unsound Mind](https://api.dofusdb.fr/documents/255): facts above
 - [About Vulkania Hotel](https://api.dofusdb.fr/documents/263)
 - [DOFUS quest: Bottomless Well](https://api.dofusdb.fr/quest-steps/902)
+- [DOFUS quest dialogue: Bottomless Well](https://dofuswiki.fandom.com/wiki/Bottomless_Well) (game text copied on the Dofus Wiki)

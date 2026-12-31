@@ -34,7 +34,7 @@ Source: [Krosmoz wiki FR: Phaéris](https://krosmoz.fandom.com/fr/wiki/Pha%C3%A9
 
 ## Possible explanations
 
-The in-game Archives (content.67.909 and 67.912) say they were brought back and then sent away again, so both may be true.
+The in-game Archives (“The Revival” and “A New Catastrophe”) say they were brought back and then sent away again, so both may be true.
 
 ## What the owner could check
 

@@ -38,7 +38,10 @@ In the tale of the first Kwismas they made fireworks from their wings.
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
 | 1 | Scaraleaves cut their wings, which regrow, to make fireworks | [[Scaraleaves]] | Unknown | First Kwismas | official | [First Christmas](https://api.dofusdb.fr/documents/22) (DOFUS book, via DofusDB) |
-| 2 | A helmet names a king of the Scaraleaves | [[Scaraleaves]] | Unknown | Unknown | official | WAKFU 1.63 game text, key content.16.14566 |
+| 2 | A helmet names a king of the Scaraleaves | [[Scaraleaves]] | Unknown | Unknown | official | WAKFU 1.63 game text, description of the item “Ebony Scarahat” |
+| 3 | When a Scarador dies, a Scaraboss evolves and takes its place | Scarador, Scaraboss | Unknown | Unknown | official | WAKFU 1.55 game text, text of a mercenary contract. 1.80 no longer has this text ([WAKFU](https://www.wakfu.com/)) |
+| 4 | The [[Rhinobutos]] of the mountain caves are their cousins | [[Scaraleaves]], [[Rhinobutos]] | They split off because they eat only ore | Unknown | official | Savara game text in English and French, the stories of the badges ([Savara](https://store.steampowered.com/app/3021630/)) |
+| 5 | Flip Flap says Scarplanes are tamed Scaraleaves trained to fly long distances, sometimes fitted with wooden wings and landing gear | [[Scaraleaves]], Flip Flap | Unknown | Unknown | reported | [DOFUS quest dialogue: Another Means of Transport](https://dofuswiki.fandom.com/wiki/Another_Means_of_Transport) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -63,4 +66,6 @@ None found.
 ## Sources
 
 - [First Christmas](https://api.dofusdb.fr/documents/22) (DOFUS book, via DofusDB): used in the facts table
-- WAKFU 1.63 game text, key content.16.14566: used in the facts table
+- WAKFU 1.63 game text, description of the item “Ebony Scarahat”: used in the facts table
+- Savara game text in English and French, the stories of the badges ([Savara](https://store.steampowered.com/app/3021630/))
+- [DOFUS quest dialogue: Another Means of Transport](https://dofuswiki.fandom.com/wiki/Another_Means_of_Transport) (game text copied on the Dofus Wiki)

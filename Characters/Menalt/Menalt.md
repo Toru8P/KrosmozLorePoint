@@ -15,6 +15,8 @@ status: dead
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Protector of Martalo, the month number 3 of the calendar of the Twelve"
+in_wakfu: only named
+in_dofus: named
 ---
 # Menalt
 
@@ -24,6 +26,8 @@ summary: "Protector of Martalo, the month number 3 of the calendar of the Twelve
 
 | | |
 |---|---|
+| In WAKFU | Named in texts. We found no place where you meet them |
+| In DOFUS | Named in quests or books. Nobody has checked if you can meet them |
 | Kind | Centaur warrior, Protector of a month |
 | People or class | Unknown |
 | Family | Unknown |
@@ -49,8 +53,21 @@ summary: "Protector of Martalo, the month number 3 of the calendar of the Twelve
 | 5 | [[Hyrkul]] kills them | [[Hyrkul]], [[Menalt]] | War | At the Crimson Dawn | official | [DOFUS book: The Crimson Dawn (part 2)](https://api.dofusdb.fr/documents/276) (DOFUS book, via DofusDB) |
 | 6 | [[Raval]] carries the skull of [[Menalt]] in their sceptre to command ghosts | [[Raval]] | Unknown | Unknown | official | [DOFUS book: The Protectors of the Months](https://api.dofusdb.fr/documents/241) (DOFUS book, via DofusDB) |
 | 7 | [[Ulgrude]] is their successor at the Order of the Valiant Heart | [[Ulgrude]] | [[Menalt]] fell | Unknown | official | [DOFUS book: Order of the Valiant Heart](https://api.dofusdb.fr/documents/251) (DOFUS book, via DofusDB) |
-| 8 | A hammer symbolises the power of [[Menalt]], centaur warrior and first Protector of Martalo | [[Menalt]] | Unknown | Unknown | official | WAKFU 1.63 game text, key content.16.14286 |
+| 8 | A hammer symbolises the power of [[Menalt]], centaur warrior and first Protector of Martalo | [[Menalt]] | Unknown | Unknown | official | WAKFU 1.63 game text, description of the item “Ten Ton Hammer” |
 | 9 | Menalt's spirit says they are still the true master of the Order of the Valiant Heart and sent its Centorors against Hyrkul | [[Menalt]], [[Hyrkul]] | Hyrkul was about to attack an ally | Unknown | reported | [DOFUS quest dialogue: Norrdeal](https://dofuswiki.fandom.com/wiki/Norrdeal) (game text copied on the Dofus Wiki) |
+| 10 | An answer about the soul of [[Menalt]] is to be found where the Infinite and the Void meet | [[Menalt]] | Unknown | MMO present | official | DOFUS 1.24 (July 2008) game text, quest “Go where the Infinite and the Void meet” ([DOFUS](https://www.dofus.com/)) |
+| 11 | A centaur says [[Menalt]] cannot rest: buried since the [[Crimson Dawn]], their soul rages because their head was stolen | [[Menalt]] | Their head was taken from them | Since the Crimson Dawn | official | DOFUS 1.24 (July 2008) game text, a talk about Menalt by an unnamed centaur ([DOFUS](https://www.dofus.com/)) |
+| 12 | A centaur says the centaurs became Perceptors above all to find the lost head of [[Menalt]] | Centaurs, [[Menalt]] | To find the head, before Menalt raises an army of the dead | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk about Menalt by an unnamed centaur ([DOFUS](https://www.dofus.com/)) |
+
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[Raval's Papers]] | Raval on the first dead army, the livid hearts, Erzal's Fissure and love | No |
+| [[Lore Told by Items]] | Small facts about gods, Protectors and places from item descriptions | No |
+| [[Almanax - Every Day of the Year\|Almanax, 12 Septangel]] | [[Hyrkul]] beheaded [[Menalt]] in the [[Crimson Dawn]]. His strength is said to come from a black dragon in his body, whose name nobody says | No |
 
 ## Names and translations
 
@@ -79,5 +96,5 @@ None found.
 - [DOFUS book: The Crimson Dawn (part 2)](https://api.dofusdb.fr/documents/276) (DOFUS book, via DofusDB)
 - [DOFUS book: The Protectors of the Months](https://api.dofusdb.fr/documents/241) (DOFUS book, via DofusDB)
 - [DOFUS book: Order of the Valiant Heart](https://api.dofusdb.fr/documents/251) (DOFUS book, via DofusDB)
-- WAKFU 1.63 game text, key content.16.14286
+- WAKFU 1.63 game text, description of the item “Ten Ton Hammer”
 - [DOFUS quest dialogue: Norrdeal](https://dofuswiki.fandom.com/wiki/Norrdeal) (game text copied on the Dofus Wiki)

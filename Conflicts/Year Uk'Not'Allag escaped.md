@@ -39,3 +39,7 @@ The book itself in the DOFUS client.
 ## Added from Ankama's timeline board
 
 The board says 636, as version A does. Source: [[Ankama timeline board]], photo 5.
+
+## Added from the card game
+
+A card of 2010 says 636 too, as version A does. It places the prison in [[Astrub]], and the book in [[Amakna]]. Source: [Wakfu TCG, card “Uk'Not'Allag” of the set Amakna](https://www.wtcg-return.fr/cartes/amakna/uknotallag).

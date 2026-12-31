@@ -15,6 +15,8 @@ status: "unknown"
 era: "Creation"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Unnamed patron god of the Eliotropes"
+in_wakfu: only named
+in_dofus: not checked
 ---
 
 # God-King
@@ -25,6 +27,8 @@ summary: "Unnamed patron god of the Eliotropes"
 
 | | |
 |---|---|
+| In WAKFU | Named in texts. We found no place where you meet them |
+| In DOFUS | Not checked |
 | Kind | God |
 | People or class | Patron of [[Eliotropes]] |
 | Family | Unknown |
@@ -46,7 +50,7 @@ Theologians do not know whether he is a mortal who reached [[Ingloriom]], a mino
 | 1 | His name is unknown; he is said to be wise, strong and compassionate | [[God-King]] | Unknown | Unknown | official | [Eliotrope's Portal](https://api.dofusdb.fr/documents/408) (DOFUS book, via DofusDB) |
 | 2 | He is said not to be one of the Twelve, although some claim otherwise | [[God-King]] | Unknown | Unknown | official | [Eliotrope's Portal](https://api.dofusdb.fr/documents/408) (DOFUS book, via DofusDB) |
 | 3 | The symbol of his disciples is the portal; his magic is [[Wakfu]] | [[God-King]] | Unknown | Unknown | official | [THE GOD-KING](https://api.dofusdb.fr/documents/409) (DOFUS book, via DofusDB) |
-| 4 | He is called the creator of the Eliotropes, who reflect him | [[Eliotropes]], [[God-King]] | They appeared by accident | Unknown | official | WAKFU 1.63 game text, key breedLongDesc.18 |
+| 4 | He is called the creator of the Eliotropes, who reflect him | [[Eliotropes]], [[God-King]] | They appeared by accident | Unknown | official | WAKFU 1.63 game text, class description of the God-King |
 | 5 | He entrusted the Eliocalypse revelation to dreams | [[God-King]], [[Senga Rettun]] | To show his disciples what is to come | Unknown | official | [The Nice and Not So Nice Prophecies](https://api.dofusdb.fr/documents/614) (DOFUS book, via DofusDB) |
 
 ## Names and translations

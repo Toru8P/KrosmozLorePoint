@@ -1,0 +1,57 @@
+name: Offer a translation
+description: A name, a phrase, a line of dialogue, or a whole note in another language.
+title: "Translation: "
+labels: ["translation"]
+body:
+  - type: markdown
+    attributes:
+      value: Thank you for helping. Your text falls under the licence of the vault (CC BY-SA). Please do not attach scans or episodes. The plugin Lore Report can fill in this form for you.
+  - type: input
+    id: about
+    attributes:
+      label: Which note is it about?
+      placeholder: Nox
+    validations:
+      required: true
+  - type: dropdown
+    id: language
+    attributes:
+      label: Which language?
+      options:
+        - "French"
+        - "Russian"
+        - "Another language"
+    validations:
+      required: true
+  - type: dropdown
+    id: what
+    attributes:
+      label: What do you translate?
+      options:
+        - "A name"
+        - "A phrase or a line"
+        - "A whole note or a part of one"
+    validations:
+      required: true
+  - type: textarea
+    id: text
+    attributes:
+      label: Your translation
+      description: For a note, put each English line first and your translation under it. Keep any quote from a work under 15 words.
+    validations:
+      required: true
+  - type: dropdown
+    id: from
+    attributes:
+      label: Where does it come from?
+      description: For a name or a line. Leave it empty for a note you translated yourself.
+      options:
+        - "The game text"
+        - "The dub of the series"
+        - "A book or comic"
+        - "My own suggestion"
+  - type: textarea
+    id: source
+    attributes:
+      label: Where can we check it?
+      description: A link, or the work with its episode, chapter or page. If you have no source, leave this empty.

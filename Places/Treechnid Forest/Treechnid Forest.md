@@ -42,7 +42,7 @@ Settlers burned the living forests, and only a part north-west of [[Amakna]] sur
 | 1 | [[Treechnids]] attacked newcomers who settled near their forests | [[Treechnids]] | Anger at the settlers | Long ago | official | [DOFUS book: The Treechnid Forest](https://api.dofusdb.fr/documents/23) (DOFUS book, via DofusDB) |
 | 2 | Settlers took to burning the land and the [[Treechnids]] gradually disappeared; one part of the forest north-west of [[Amakna]] stayed intact | [[Treechnids]] | To build | Long ago | official | [DOFUS book: The Treechnid Forest](https://api.dofusdb.fr/documents/23) (DOFUS book, via DofusDB) |
 | 3 | Its trees give off scented odours and [[Treechnids]] pelt walkers with Arachnees | [[Treechnids]] | Unknown | Unknown | official | [DOFUS book: How to Travel Without Ever Losing Your Way](https://api.dofusdb.fr/documents/128) (DOFUS book, via DofusDB) |
-| 4 | [[Hel Munster]] is said to be of the former [[Treechnid Forest]] in a pet description | [[Hel Munster]] | Unknown | Unknown | official | WAKFU 1.63 game text, key content.16.14335 |
+| 4 | [[Hel Munster]] is said to be of the former [[Treechnid Forest]] in a pet description | [[Hel Munster]] | Unknown | Unknown | official | WAKFU 1.63 game text, description of the item “Water Krosmunster” |
 
 ## Names and translations
 
@@ -68,4 +68,4 @@ None found.
 
 - [DOFUS book: The Treechnid Forest](https://api.dofusdb.fr/documents/23) (DOFUS book, via DofusDB)
 - [DOFUS book: How to Travel Without Ever Losing Your Way](https://api.dofusdb.fr/documents/128) (DOFUS book, via DofusDB)
-- WAKFU 1.63 game text, key content.16.14335
+- WAKFU 1.63 game text, description of the item “Water Krosmunster”

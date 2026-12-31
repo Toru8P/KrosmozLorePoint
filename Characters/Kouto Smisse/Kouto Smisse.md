@@ -15,6 +15,8 @@ status: dead
 era: "Age of the Wakfu"
 first_seen: "[[Maskemane (comics)]]"
 summary: "King of the Rogues who hunted the Masqueraider masks to control Cornu Mollu"
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Kouto Smisse
 
@@ -24,6 +26,8 @@ summary: "King of the Rogues who hunted the Masqueraider masks to control Cornu 
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | Unknown |
 | People or class | [[Rogues]] |
 | Family | Unknown |

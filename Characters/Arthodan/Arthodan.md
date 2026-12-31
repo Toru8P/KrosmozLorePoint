@@ -15,6 +15,8 @@ status: dead
 era: "Primitive Age"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Legendary king of Valonia who owned the lance Heimër"
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Arthodan
 
@@ -24,6 +26,8 @@ summary: "Legendary king of Valonia who owned the lance Heimër"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | Mortal king |
 | People or class | Unknown |
 | Family | Unknown |

@@ -36,7 +36,7 @@ summary: "Nox's attempt to send time back 200 years with the Eliacube."
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | The clockmaker's aim is to control time and return to the past | [[Nox]] | Unknown | Era of Wakfu | official | [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, key content.133.4 |
+| 1 | The clockmaker's aim is to control time and return to the past | [[Nox]] | Unknown | Era of Wakfu | official | [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, description card of Nox |
 | 2 | Rewinds 20 minutes instead of 200 years | [[Nox]] | Too little wakfu | 981 | reported | [Wakfu wiki: Sir Percedal of Sadlygrove](https://wakfu.fandom.com/wiki/Sir_Percedal_of_Sadlygrove) |
 | 3 | Revives the [[Sadidas]] but not [[Percedal]] | [[Nox]] | He had died earlier | 981 | reported | [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) |
 | 4 | Nox's Greatcoat item text says it would take longer than 20 minutes to describe the cloak's complexity | [[Nox]] | Unknown | Unknown | official | [[WAKFU (MMORPG)]]: WAKFU 1.94 item text, item 32501 |
@@ -63,6 +63,6 @@ None found.
 
 ## Sources
 
-- [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, key content.133.4
+- [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, description card of Nox
 - [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes)
 - [[WAKFU (MMORPG)]]: WAKFU 1.94 item text, item 32501

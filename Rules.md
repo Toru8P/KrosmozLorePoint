@@ -64,6 +64,7 @@ version a fact comes from when it matters.
 
 **Russian is a label, never a source of knowledge** (by the owner, 2026-12-28). `name_ru_from` says where the name comes from: `game` (the community Russian
 text of WAKFU), `dub` (the series, by Russian Wikipedia) or `ours` (written by us, may change).
+Readers may offer translations of names, lines and whole notes through the plugin Lore Report; they wait in issues with the label `translation` until their place is built.
 A different spelling is only a `name_xx` property. When a translation changes the **meaning**, explain it in the
 dossier's *Names and translations* section.
 
@@ -72,6 +73,18 @@ dossier's *Names and translations* section.
 - **Credit is required.** The wikis are the work of volunteers: link the exact page, never copy its text. [[Credits]] names them all.
 - Each fact has a source. The best one or two links are enough.
 - Write in your own words. A quote is short (under 15 words), in quotation marks, with its source.
+- **Pictures from the games** are allowed beside a character: one of the model, one of the talk with them. A screenshot, or the picture
+  from the files of an official client. Name them `Name - GAME model.webp` and
+  `Name - GAME dialogue.webp`, at most 1280 pixels wide and about 300 KB, without player names or chat. The caption gives the game, the version and
+  © Ankama, because these pictures are not under the vault's license. If Ankama asks us to remove one, we do. Scans, frames of episodes and
+  official artwork stay out. Six exceptions: the small pictures of the months and star signs from Ankama's Almanax page, in [[Calendar of the Twelve]], the small item pictures of the Krosmaster figurines
+  in WAKFU, in [[Krosmaster (game in the World of Twelve)]] and beside a character who has no model, cards of the [[Wakfu TCG]] whose text tells a fact about the person, thing or event of the note. A card names its set, its year and who drew it. The fourth is the drawings of the [[Krosmaster]] figures whose text tells a fact. The fifth is pictures from the files of a game that the owner approved one by one: the ten gods of [[Krosmaga]], the five paintings at the end of [[Savara (video game)]], three scenes from the third browser game of [[MaxiMini]], the five characters cut out of the loading pictures of [[Wakfu The Guardians]], the class pictures of WAKFU on the pages of the twelve classes, the thirteen places in the background of [[Dofus Pets (game)]], and the people of [[Wakfu The Guardians]]. Those come from the version that the fan project [[ASHES]] rebuilt, and every caption says so. The sixth is maps from the files of a game, in `Maps/`.
+- Say how a character takes part in a game. In Waven, a companion is summoned in a fight by the hero of the player; in WAKFU, a sidekick fights in the group of the hero. Do not call them playable characters: only write "you play as them" when the game says so.
+- **Game text comes from the game itself**: from a client made by Ankama, with its version. Do not write internal text keys in new notes.
+- **Explain the quest.** When a quest involves the character or the dialogue, say why it happens, what you are asked to do and what you get. Take the reward from the game, and write Unknown when the
+  game gives no reason. No quest, no quest table.
+- **Maps have their real name**, as the game writes it, and there can be more than one. Write Unknown when the game does not say.
+- **Monsters** get a picture of the model in the note of their people, or in their own note. They need no picture of a talk.
 - Every work has a note in `Sources/`, also the short and funny ones. `canon: parody` marks jokes: they can hold real facts.
 
 ### Sites we do not use
@@ -106,6 +119,8 @@ original language, who, when, the link and `saved_on` (the day we read it). When
 
 ## 12. When an AI answers from this vault
 
+[AGENTS.md](AGENTS.md) tells an AI how to answer: where to look, how long, when to show a picture and what to mention. This section holds the rules for sources.
+
 The wikis and fan sites did the work, so an answer should send readers back to them.
 
 - **End every answer with a list called *Sources*.** Link the exact pages behind the facts you used, as written in the note. Use the site's name in
@@ -118,5 +133,65 @@ The wikis and fan sites did the work, so an answer should send readers back to t
   - *not checked*: you cannot open pages, or the site refused you, asked for a login or did not load. This does **not** mean the link is dead. Give it anyway. If a site
     does not allow AI tools, respect that and do not look for a way around it.
 - **Never say you checked a link that you did not open**, and never invent or guess an address.
-- Some sources have no page, such as the text inside a game. Name the game, the version and the key instead.
+- Some sources have no page, such as the text inside a game. Name the game and the version instead.
 - If a link is gone, tell the reader they can report it with the *Report a mistake* form at <https://github.com/Toru8P/KrosmozLorePoint/issues>.
+
+## 13. Transcriptions
+
+`Transcriptions/` holds what is said in the works, with its context: `Series` (also films and specials), `Games`, `Documents`, `Music` and `Streams`. One note per scene, song, stream, or book.
+
+- Say what happened before, where and when it takes place, who speaks, and what each one says **in our own words**. One key line under 15 words may stay in the
+  original language. No full scripts and no lyrics.
+- `speakers` lists everyone who speaks. Each of them with a note in `Characters/` or `Creators/` links back under *Dialogues*. The script reports a missing side.
+- **Who speaks is often not written in game text.** `speakers_from: shown` means that we saw it in the game or video, that an official text names the speaker, or that the words themselves leave no doubt.
+  Otherwise write "a speaker without a name". Do not guess. `inferred` stays only where the owner agreed to it, and `(?)` stands after the name.
+  An inferred speaker never supports an `official` fact in a dossier.
+- **Documents** are the books, diaries, letters, notices and graves that can be read in a game. The note says what kind of text it is, who wrote it (`author`), when it is set,
+  and what each part tells, in our own words. An author with a note in `Characters/` links back under *Documents*. What a book claims is the word of its author, not proof.
+- Music names its `performers`. Those links go one way only.
+- A stream has the time of each point. One claim that matters gets its own note in `Statements/`, and the two link to each other. Section 10 applies: public work only.
+
+## 14. Quests
+
+`Quests/` has one note per quest of a game. Its name ends with `(quest)`, because many quests are called like a person or a place.
+
+- The table says the reason, what you are asked to do, and what you get. Name the people: nobody knows who "he" is in a note that stands alone.
+- *Who and where* links the people, the places and the scene where the quest is told. That is what draws the lines in Lore Connections.
+- *Comes after* and *Leads to* give the order, only when the game shows it. The two notes name each other, and the script reports a missing side.
+- A page of a character may list its quests in a table too. The name in that table links to the note of the quest. The script reports a missing link.
+- Tasks that only ask for a number of monsters or items, and tell nothing, need no note.
+
+## 15. Items
+
+`Items/` has one note per thing in a game that tells something about a person, a place or the past. Most descriptions of items are jokes: those need no note.
+A great object of the story, such as a Dofus with its own history, has a dossier in `Objects/` instead. Say if the game tells it as a fact or as a legend.
+
+## 16. Marks
+
+- `in_wakfu` and `in_dofus` stand on every character, because each game has its own answer. `met`: you meet them there, and the note says where.
+  `only named`: a quest, talk, book or item names them, and we looked and found no meeting. `named`: a text names them, but nobody has looked for a meeting.
+  `not checked`: nobody has looked at all. When in doubt, write `not checked`.
+- `monster: true` stands on a character that is a monster or a boss, not a person of the story. Lore Connections shows them apart. When in doubt, leave it out.
+- `mark` can stand on any note: `mark: [not canon]`, `mark: [removed from game]`, or both. Set it only when a source says so, and name the source in the note.
+- `big: true` in a note in `Version changes/` marks a big change of the lore: a new people, a new or rewritten origin, a world event, or a story that was dropped. The timeline shows these first.
+  `not canon` also needs `mark_by`, which is `official` or `opinion`, and `mark_reason`, which names the source or says why.
+  In Lore Connections a right click on a circle sets the mark or takes it off.
+
+## 17. Spells
+
+`Spells/` has one note per class, with the spells from a game that tell something about it.
+
+- Say what the class does with the spell. When the text itself tells something about the god, the class or its past, add that and write "The text says". No damage, costs or levels.
+- Write only what the game says. Leave out what we think a spell means for the class.
+- A spell is also a rule of a game. It is not an event of the story.
+- Always name the game and its version. Spells change often.
+
+## 18. Maps
+
+`Maps/` has one note per map of a game, with its picture. The name says the game: `Map of Bonta (WAKFU)`, `Map of Bonta (Waven)`. Each game draws the world in its own way, so maps of two games are never joined into one.
+
+- `kind` is `world map`, which leads to other maps, or `area map`. `place` links the note of the place it shows. `inside` links the larger map on which it is found.
+- `points` lists what stands on the map, one line each: `name | note of the place | its own map | x | y | width | height`. The numbers are percent of the picture. `x` and `y` are the middle. The French name may stand at the end, after one more `|`, when the place has no map of its own.
+- Take a position from the files of the game. If the game does not give one, leave the point out. Never guess it.
+- A place without a note keeps its name, and the second part stays empty.
+- Pictures: at most 1600 pixels wide and about 400 KB, with the game, the version and © Ankama under them. Homes of players and arenas for fights between players are left out.

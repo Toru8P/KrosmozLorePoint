@@ -47,6 +47,8 @@ It is made of planes: [[Incarnam]] and [[Ingloriom]] at the top, an astral and e
 | 5 | The wiki dates its creation more than 11,000 years ago | Unknown | Unknown | Before -11000 | reported | [Krosmoz wiki FR: Krosmoz](https://krosmoz.fandom.com/fr/wiki/Krosmoz) |
 | 6 | Qilby speculates that it is one of countless egg-universes in a larger one | [[Qilby]] | His theory | Unknown | reported | [Krosmoz wiki FR: Krosmoz](https://krosmoz.fandom.com/fr/wiki/Krosmoz) |
 | 7 | Yova Etna says some scientomagi claim the Krosmoz is a sort of cosmic egg, and rejects the idea | Yova Etna | Unknown | Unknown | official | [DOFUS book: Astrology Lesson](https://api.dofusdb.fr/documents/334) (DOFUS book, via DofusDB) |
+| 8 | Otomai has always held that there are no parallel worlds, only one Krosmoz, one continuity | [[Otomai]] | Unknown | MMO present | official | WAKFU 1.94 game text, talk of Otomai ([WAKFU](https://www.wakfu.com/)) |
+| 9 | The hero realises that the whole Krosmoz, every world and dimension, has been overtaken by alternate consciousnesses, while the hero stays unaffected | The hero | The hero is an exception to the phenomenon | MMO present | official | WAKFU 1.94 game text, narration to the adventurer at the portal ([WAKFU](https://www.wakfu.com/)) |
 
 ## Names and translations
 
@@ -75,3 +77,4 @@ None found.
 - [Krosmoz wiki FR: Krosmoz](https://krosmoz.fandom.com/fr/wiki/Krosmoz)
 - [Wakfu wiki.gg: Krosmoz](https://wakfu.wiki.gg/wiki/Krosmoz)
 - [DOFUS book: Astrology Lesson](https://api.dofusdb.fr/documents/334) (DOFUS book, via DofusDB)
+- WAKFU 1.94 game text: talks, scenes and quests, in English and French ([WAKFU](https://www.wakfu.com/))

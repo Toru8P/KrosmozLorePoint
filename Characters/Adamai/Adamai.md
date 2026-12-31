@@ -15,6 +15,8 @@ status: alive
 era: Primitive Age
 first_seen: "[[Wakfu (TV series)]]"
 summary: "Dragon twin of Yugo, member of the Council of Six"
+in_wakfu: only named
+in_dofus: not checked
 ---
 # Adamai
 
@@ -24,6 +26,8 @@ summary: "Dragon twin of Yugo, member of the Council of Six"
 
 | | |
 |---|---|
+| In WAKFU | Named in texts. We found no place where you meet them |
+| In DOFUS | Not checked |
 | Kind | Eliatrope dragon |
 | People or class | [[Dragons (people)]] |
 | Family | Twin [[Yugo]] |
@@ -34,6 +38,14 @@ summary: "Dragon twin of Yugo, member of the Council of Six"
 | Powers | Wakfu, Stasis, shapeshifting |
 | Appears in | [[Wakfu (TV series)]], [[Wakfu (manga)]] |
 
+## In the games
+
+| The model in Waven | The portrait | Another look |
+|---|---|---|
+| ![Adamai in Waven](<Adamai - Waven model.webp>) | ![Adamai's portrait in Waven](<Adamai - Waven dialogue.webp>) | ![Adamai in Waven, another look](<Adamai - Waven look 2.webp>) |
+
+*Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files. In Waven, the hero of the player can summon this character in a fight, as a companion. You do not play as them.*
+
 ## Story
 
 Born from the same Dofus as [[Yugo]], Adamai and his brother were called the Great Protectors in each life. After the second war his soul slept in the shared egg until 969. [[Grougaloragran]] raised him on [[Oma Island]]. In 981 Yugo found him there. In season two [[Qilby]] handed his body to the demon [[Anathar]]; he broke free. Later he joined [[Oropo]]'s Forgotten Ones and left them when he saw their methods.
@@ -42,7 +54,7 @@ Born from the same Dofus as [[Yugo]], Adamai and his brother were called the Gre
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Born with [[Yugo]] from one Eliatrope Dofus | [[Great Goddess]], [[Great Dragon]] | The dance of creation | At the end of the Dance of Creation | official | WAKFU 1.63 game text, key content.67.905-906 |
+| 1 | Born with [[Yugo]] from one Eliatrope Dofus | [[Great Goddess]], [[Great Dragon]] | The dance of creation | At the end of the Dance of Creation | official | WAKFU 1.63 game text, archives of the Eliatropes |
 | 2 | His role with [[Yugo]] in every life was Great Protector | [[Council of Six]] | Unknown | Primitive Age | reported | [Krosmoz wiki FR: Adamaï](https://krosmoz.fandom.com/fr/wiki/Adama%C3%AF) |
 | 3 | Reborn from the shared Dofus and raised by [[Grougaloragran]] on [[Oma Island]] | [[Grougaloragran]] | To watch over the Dofus | 969 | reported | [WAKFU wiki.gg: Timeline](https://wakfu.wiki.gg/wiki/Timeline) |
 | 4 | [[Grougaloragran]] teleported him away from [[Nox]] and died | [[Nox]] | [[Nox]] wanted Grougaloragran's Wakfu | 981 | reported | [Krosmoz wiki FR: Adamaï](https://krosmoz.fandom.com/fr/wiki/Adama%C3%AF) |
@@ -50,6 +62,9 @@ Born from the same Dofus as [[Yugo]], Adamai and his brother were called the Gre
 | 6 | He left the [[Brotherhood of the Tofu]] after the battle on [[Mount Zinit]] | [[Adamai]] | He felt rejected after warning against using the Eliatrope Dofus | 988-989 | reported | [Krosmoz wiki FR: Adamaï](https://krosmoz.fandom.com/fr/wiki/Adama%C3%AF) |
 | 7 | He joined [[Oropo]] and later turned against him | [[Oropo]] | Oropo's plan was to overthrow the gods | 990-991 | reported | [Krosmoz wiki FR: Adamaï](https://krosmoz.fandom.com/fr/wiki/Adama%C3%AF) |
 | 8 | He can use both [[Wakfu]] and [[Stasis]], change shape and summon giant golems | Unknown | Unknown | Unknown | reported | [Krosmoz wiki FR: Adamaï](https://krosmoz.fandom.com/fr/wiki/Adama%C3%AF) |
+| 9 | Made a copy of the badge of the guards of Gostus, king of the Gostofs | [[Adamai]] | It may open the door of the lair | MMO present | official | WAKFU 0.107 beta of 2009, game text, description of the item “Medallion-Key to Gostus’ Lair”; gone in 1.80. See [[Lore Told by Removed Items]] ([WAKFU](https://www.wakfu.com/)) |
+| 10 | [[Adamai]] calls himself a messenger of the gods who knows it all and explains the great principles of the universe to incarnated souls | [[Adamai]] | It is his job, he says | MMO present | official | WAKFU beta 0.107 (January 2009) game text, tutorial talk of Adamaï ([WAKFU](https://www.wakfu.com/)) |
+| 11 | [[Adamai]] says the Gostofs are unlucky spirits who never managed to reincarnate | Gostofs | Unknown | MMO present | official | WAKFU beta 0.107 (January 2009) game text, tutorial talk of Adamaï ([WAKFU](https://www.wakfu.com/)) |
 
 ## Names and translations
 
@@ -75,4 +90,4 @@ None found.
 
 - [Krosmoz wiki FR: Adamaï](https://krosmoz.fandom.com/fr/wiki/Adama%C3%AF)
 - [WAKFU wiki.gg: Timeline](https://wakfu.wiki.gg/wiki/Timeline)
-- WAKFU 1.63 game text, key content.67.905-906
+- WAKFU 1.63 game text, archives of the Eliatropes

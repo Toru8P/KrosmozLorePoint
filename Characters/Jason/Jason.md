@@ -15,6 +15,8 @@ status: unknown
 era: "Era of Wakfu"
 first_seen: "[[Wakfu (TV series)]]"
 summary: "Man freed by Alibert, which ended his bounty hunting"
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Jason
 
@@ -24,6 +26,8 @@ summary: "Man freed by Alibert, which ended his bounty hunting"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | Unknown |
 | People or class | Unknown |
 | Family | Daughter [[Mia]] |

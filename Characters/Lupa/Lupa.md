@@ -15,6 +15,8 @@ status: unknown
 era: "Age of the Dofus"
 first_seen: "[[Ogrest (manga)]]"
 summary: "Adventurer who took Ogrest away from his island"
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Lupa
 
@@ -24,6 +26,8 @@ summary: "Adventurer who took Ogrest away from his island"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | Mortal |
 | People or class | Unknown |
 | Family | Unknown |

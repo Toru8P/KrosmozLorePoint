@@ -48,7 +48,7 @@ summary: "Xbox 360 action game about the Eliatrope Nora and her dragon brother E
 
 - Life of the Eliatrope colony before the war.
 - The [[Eliacube]] is entrusted to Nora and Efrim.
-- [[Qilby]] and [[Shinonome]] appear as the ones who start the war with the [[Mechasms]] (named in the French synopsis).
+- [[Qilby]] and [[Shinonome]] appear as the ones who start the war with the [[Mechasms]] (named in the French synopsis). In the game itself [[Qilby]] leaves messages with his reasons: [[Islands of Wakfu - Qilby leaves his messages]].
 - Nine short poems, the Mysteries, tell how the [[Eliatropes]] see the world: the [[Great Dragon]] laid a Dofus for the Goddess, she rests in its blue core and mortals live on the shell ([Islands of Wakfu, Mystery 3](https://github.com/NelsonJQ/d3-library/blob/main/data/islandswakfu/mysteries.json) (via [[Dofus Ingame Library]])); in the rocks under the mountain [[Wakfu]] stops, blue circles turn into red squares, a danger that the poems call a forbidden secret ([Islands of Wakfu, Mystery 6](https://github.com/NelsonJQ/d3-library/blob/main/data/islandswakfu/mysteries.json) (via [[Dofus Ingame Library]])).
 
 ## Parts
@@ -80,3 +80,4 @@ summary: "Xbox 360 action game about the Eliatrope Nora and her dragon brother E
 - [Krosmoz wiki (FR), Wakfu (licence)](https://krosmoz.fandom.com/fr/wiki/Wakfu_(licence))
 - [[Ankama timeline board]]: the year the work is set in
 - [The nine Mysteries](https://github.com/NelsonJQ/d3-library/blob/main/data/islandswakfu/mysteries.json) (via [[Dofus Ingame Library]]): read in English and French
+- The game itself (Xbox 360, 2011): all its texts in French and English, read on 31 December 2026

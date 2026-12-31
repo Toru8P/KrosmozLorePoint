@@ -15,6 +15,8 @@ status: unknown
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "King of Bonta, brother of Zabelle, husband of a Bellaphone"
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Kannell
 
@@ -24,6 +26,8 @@ summary: "King of Bonta, brother of Zabelle, husband of a Bellaphone"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | Mortal king |
 | People or class | Unknown |
 | Family | Sister [[Zabelle]]; wife Annette |

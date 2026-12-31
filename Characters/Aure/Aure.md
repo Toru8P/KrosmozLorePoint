@@ -15,6 +15,8 @@ first_seen: "[[DOFUS (MMORPG)]]"
 kind: creature
 status: unknown
 summary: "Phoenix loved by the dragon Ratathrosk"
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Aure
 
@@ -24,6 +26,8 @@ summary: "Phoenix loved by the dragon Ratathrosk"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | Creature |
 | People or class | Unknown |
 | Family | Unknown |

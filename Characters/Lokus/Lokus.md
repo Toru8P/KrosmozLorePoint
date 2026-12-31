@@ -15,6 +15,8 @@ status: unknown
 era: Era of Wakfu
 first_seen: "[[Wakfu (TV series)]]"
 summary: "Second named Mechasm, whose heart is the Eliasphere"
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Lokus
 
@@ -24,6 +26,8 @@ summary: "Second named Mechasm, whose heart is the Eliasphere"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | Mechanical being |
 | People or class | [[Mechasms]] |
 | Family | [[Orgonax]] (younger brother) |
@@ -33,6 +37,14 @@ summary: "Second named Mechasm, whose heart is the Eliasphere"
 | Died | Unknown |
 | Powers | Unknown |
 | Appears in | [[Wakfu (TV series)]] season 4 |
+
+## In the games
+
+| The model in Waven | The portrait |
+|---|---|
+| ![Lokus in Waven](<Lokus - Waven model.webp>) | ![Lokus's portrait in Waven](<Lokus - Waven dialogue.webp>) |
+
+*Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files.*
 
 ## Story
 

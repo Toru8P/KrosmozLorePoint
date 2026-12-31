@@ -15,6 +15,8 @@ status: unknown
 era: Age of the Dofus
 first_seen: "[[Dofus (manga)]]"
 summary: "Osamodas king of Bonta in the manga"
+in_wakfu: only named
+in_dofus: not checked
 ---
 # Clustus Sheran Sharm
 
@@ -24,6 +26,8 @@ summary: "Osamodas king of Bonta in the manga"
 
 | | |
 |---|---|
+| In WAKFU | Named in texts. We found no place where you meet them |
+| In DOFUS | Not checked |
 | Kind | Mortal |
 | People or class | [[Osamodas\|Osamodas]] |
 | Family | Sheran Sharm line |

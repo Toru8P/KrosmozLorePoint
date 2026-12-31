@@ -15,6 +15,8 @@ status: unknown
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Freezammer smith, sister of Brokkr, winner of the ninth Smythposium"
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Eitri
 
@@ -24,6 +26,8 @@ summary: "Freezammer smith, sister of Brokkr, winner of the ninth Smythposium"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | Unknown |
 | People or class | [[Stubbyobs]] |
 | Family | Sister of [[Brokkr]] |
@@ -58,7 +62,7 @@ None found.
 
 ## Canon conflicts
 
-None found.
+- [[Who stole the hammer of Brokkr and Eitri]]: The Lord of the Shadows, or the dragon Volkaragnar?
 
 ## Community
 

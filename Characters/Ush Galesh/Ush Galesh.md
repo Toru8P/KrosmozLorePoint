@@ -15,6 +15,8 @@ status: "alive"
 era: "Age of the Dofus"
 first_seen: "[[Remington (comic)]]"
 summary: "Demigod Ecaflip, Bonta crime boss and Brotherhood member"
+in_wakfu: met
+in_dofus: named
 ---
 # Ush Galesh
 
@@ -24,15 +26,42 @@ summary: "Demigod Ecaflip, Bonta crime boss and Brotherhood member"
 
 | | |
 |---|---|
+| In WAKFU | You meet them |
+| In DOFUS | Named in quests or books. Nobody has checked if you can meet them |
 | Kind | [[Demigods\|Demigod]] |
 | People or class | [[Ecaflips]] |
 | Family | [[Ecaflip (god)\|Ecaflip]] (father), [[Kerubim Crepin]] and [[Atcham Crepin]] (half-brothers) |
 | Groups | [[Brotherhood of the Forgotten]], Bonta notables |
 | Home | [[Bonta]] |
-| Born | Before 646, reborn in 979 |
+| Born | Before 646, reborn in 979; birthday 20 November |
 | Died | Unknown |
 | Powers | Chacha form, twin swords, card curses |
 | Appears in | [[Remington (comic)]], [[WAKFU (MMORPG)]], [[Wakfu The Quest for the Six Eliatrope Dofus]], [[Wakfu (TV series)]] |
+
+## In the games
+
+| The model | When you talk to them |
+|---|---|
+| ![Ush Galesh in WAKFU](<Ush Galesh - WAKFU model.webp>) | ![Ush Galesh's portrait in WAKFU](<Ush Galesh - WAKFU dialogue.webp>) |
+
+*Pictures: WAKFU 1.80, © Ankama. Not under the vault's license. The model was put together from the game's files, and the portrait is the one kept there for dialogues.*
+
+| The model in Waven | The portrait |
+|---|---|
+| ![Ush Galesh in Waven](<Ush Galesh - Waven model.webp>) | ![Ush Galesh's portrait in Waven](<Ush Galesh - Waven dialogue.webp>) |
+
+*Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files. In Waven, the hero of the player can summon this character in a fight, as a companion. You do not play as them.*
+
+| Game and version | Where you meet them | Name of the map | What they do there | What they tell you |
+|---|---|---|---|---|
+| WAKFU 1.80 | The peaks of [[Kelba]] | Kelba Peaks | Steals an artifact and controls the [[Raskaws]] | The hero may keep the artifact, because he has found something far more precious |
+
+### Quests
+
+| Quest | The reason | What you are asked to do | What you get |
+|---|---|---|---|
+| [[Lair of Evil (quest)\|Lair of Evil]] | He may leave the island with the artifact at any moment | Follow him into the mountains | 325,000 experience |
+| [[Face to Face (quest)\|Face to Face]] | It is now or never for the artifact | Confront him in his hideout, with the Black Crow at your side | 1 Paws of Ecaflip, 3,000 kamas, 700,000 experience |
 
 ## Story
 
@@ -43,10 +72,22 @@ A powerful Bontarian who curses card decks. In [[WAKFU (MMORPG)]] he rules mount
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
 | 1 | A DOFUS quest asks to convince him to free the Weremoggies | [[Ush Galesh]] | He controls them | DOFUS era | official | [DOFUS quest step 2348, via DofusDB](https://api.dofusdb.fr/quest-steps/2348) |
-| 2 | Cursed card decks make their owner a gambler | [[Ush Galesh]] | Unknown | Unknown | official | WAKFU 1.63 game text;  key content.16.14656 |
-| 3 | Beat the dragon Gresgaoulian and heads Bontarian crime families | [[Ush Galesh]] | Unknown | Unknown | official | WAKFU 1.63 game text;  key content.63.2553 |
+| 2 | Cursed card decks make their owner a gambler | [[Ush Galesh]] | Unknown | Unknown | official | WAKFU 1.63 game text, description of the item “Ush's Cards” |
+| 3 | Beat the dragon Gresgaoulian and heads Bontarian crime families | [[Ush Galesh]] | Unknown | Unknown | official | WAKFU 1.63 game text, quest “Raiders of the Ecaflip Artifact - The Break-in” |
 | 4 | Plays [[Yugo]], [[Joris Jurgen]] and his sons for two Eliatrope Dofus and loses | [[Ush Galesh]] | A wager for the eggs | 988 | reported | [Krosmoz wiki (FR): Livre II : Ush](https://krosmoz.fandom.com/fr/wiki/Livre_II_:_Ush); [Krosmoz wiki (FR): Ush Galesh](https://krosmoz.fandom.com/fr/wiki/Ush_Galesh) |
 | 5 | Keeps the Ecaflip floor in the tower and honours the heroes' win | [[Ush Galesh]] | He follows [[Oropo]] | 990 | reported | [Krosmoz wiki (FR): Ush Galesh](https://krosmoz.fandom.com/fr/wiki/Ush_Galesh) |
+| 6 | Has a birthday on 20 November. The page names no source, see [[Birthdays]] | [[Ush Galesh]] | Unknown | Every year | reported | [WAKFU wiki (wiki.gg): Ush Galesh](https://wakfu.wiki.gg/wiki/Ush_Galesh) |
+| 7 | Ush says Ashante is like a little sister, and admits helping Toxine by passing messages, arranging ambushes and paying bribes, but says he was not behind the plot | [[Ush Galesh]], Ashante, [[Toxine]] | Unknown | Unknown | reported | [DOFUS quest dialogue: The Trap Closes](https://dofuswiki.fandom.com/wiki/The_Trap_Closes) (game text copied on the Dofus Wiki) |
+
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[Lore Told by Items]] | Small facts about gods, Protectors and places from item descriptions | No |
+| [[Almanax - Every Day of the Year\|Almanax, 28 Junssidor]] | In a fight against [[Ush Galesh]], a son of [[Ecaflip (god)\|Ecaflip]], [[Grany Smisse\|Grany]] became a bow meow | No |
+| [[Almanax - Every Day of the Year\|Almanax, 31 Frauguctor]] | [[Ush Galesh]] pays criminals to rob him and then locks them in his tower to play with them | No |
 
 ## Names and translations
 
@@ -72,7 +113,9 @@ None found.
 
 - [DOFUS quest step 2348, via DofusDB](https://api.dofusdb.fr/quest-steps/2348): used for the facts above
 - WAKFU 1.63 game text: used for the facts above
--  key content.16.14656: used for the facts above
--  key content.63.2553: used for the facts above
+-  WAKFU game text, description of the item “Ush's Cards”: used for the facts above
+-  WAKFU game text, quest “Raiders of the Ecaflip Artifact - The Break-in”: used for the facts above
 - [Krosmoz wiki (FR): Livre II : Ush](https://krosmoz.fandom.com/fr/wiki/Livre_II_:_Ush): used for the facts above
 - [Krosmoz wiki (FR): Ush Galesh](https://krosmoz.fandom.com/fr/wiki/Ush_Galesh): used for the facts above
+- [WAKFU wiki (wiki.gg): Ush Galesh](https://wakfu.wiki.gg/wiki/Ush_Galesh)
+- [DOFUS quest dialogue: The Trap Closes](https://dofuswiki.fandom.com/wiki/The_Trap_Closes) (game text copied on the Dofus Wiki)

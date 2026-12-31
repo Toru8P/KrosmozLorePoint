@@ -42,6 +42,7 @@ The Stonestomach clan made a pact with stone giants. The Masqueraiders took refu
 | 1 | The Stonestomach clan filled vast caves there and swore to protect the jewels with the stone giants | [[Stubbyobs]] | Unknown | Unknown | official | [DOFUS book: The Seven Clans](https://api.dofusdb.fr/documents/563) (DOFUS book, via DofusDB) |
 | 2 | The Masqueraiders took refuge there; a carvers' workshop is on top | [[Masqueraiders\|Zobals]], [[Karai]] | Their growing community | Unknown | official | [DOFUS book: The Masqueraider Mystique](https://api.dofusdb.fr/documents/225) (DOFUS book, via DofusDB) |
 | 3 | The [[Bworks]] camp north of the Labyrinth is reached through it | [[Bworks]] | Unknown | Unknown | official | [DOFUS book: How to Travel Without Ever Losing Your Way](https://api.dofusdb.fr/documents/146) (DOFUS book, via DofusDB) |
+| 4 | A speaker at the royal library says the Korussant, a very old family of the Primitive Age, had a castle where Crackler Mountain now stands; they are said to be cursed, maybe only superstition | Korussant family | Unknown | Primitive Age | reported | [DOFUS quest dialogue: Beyond Glory](https://dofuswiki.fandom.com/wiki/Beyond_Glory) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -68,3 +69,4 @@ None found.
 - [DOFUS book: The Seven Clans](https://api.dofusdb.fr/documents/563) (DOFUS book, via DofusDB)
 - [DOFUS book: The Masqueraider Mystique](https://api.dofusdb.fr/documents/225) (DOFUS book, via DofusDB)
 - [DOFUS book: How to Travel Without Ever Losing Your Way](https://api.dofusdb.fr/documents/146) (DOFUS book, via DofusDB)
+- [DOFUS quest dialogue: Beyond Glory](https://dofuswiki.fandom.com/wiki/Beyond_Glory) (game text copied on the Dofus Wiki)

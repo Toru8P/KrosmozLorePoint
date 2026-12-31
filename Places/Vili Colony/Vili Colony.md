@@ -42,7 +42,8 @@ The Eliatropes fled a war with the [[Mechasms]], landed, turned the ship into [[
 | 1 | The Eliatropes chose the name [[Vili Colony]] for their rebuilt civilisation | [[Eliatropes]] | New start after the crash | Unknown | reported | [Krosmoz wiki FR: Chibi](https://krosmoz.fandom.com/fr/wiki/Chibi) |
 | 2 | [[Chibi]] handed [[Yugo]] the care of the Eliatropes | [[Chibi]], [[Yugo]] | Chibi was tired | -10100 | reported | [Krosmoz wiki FR: Chibi](https://krosmoz.fandom.com/fr/wiki/Chibi) |
 | 3 | A wiki lists the colony as the former realm of the Eliatropes | [[Eliatropes]] | Unknown | Primitive Age | reported | [Krosmoz wiki FR: Éliatropes](https://krosmoz.fandom.com/fr/wiki/Eliatropes) |
-| 4 | Astrub was built on its ruins, says the ferryman of Incarnam | [[Astrub]], [[Vili Colony]] | Unknown | Unknown | official | WAKFU 1.55 game text, key content.75.193 |
+| 4 | Astrub was built on its ruins, says the ferryman of Incarnam | [[Astrub]], [[Vili Colony]] | Unknown | Unknown | official | WAKFU 1.55 game text, a talk about Astrub |
+| 5 | The valley of Vili holds the Sanctuary, the temple of the council and the lake with Waki Wa, the island of the Goddess. It is laid waste in the attack | [[Eliatropes]] | The attack of the Lu-Fus | Time of [[Islands of Wakfu]] | official | [[Islands of Wakfu]] (2011) game text, texts of levels and quests |
 
 ## Names and translations
 
@@ -68,4 +69,4 @@ None found.
 
 - [Krosmoz wiki FR: Chibi](https://krosmoz.fandom.com/fr/wiki/Chibi)
 - [Krosmoz wiki FR: Éliatropes](https://krosmoz.fandom.com/fr/wiki/Eliatropes)
-- WAKFU 1.55 game text, key content.75.193 ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.55 game text, a talk about Astrub ([WAKFU](https://www.wakfu.com/))

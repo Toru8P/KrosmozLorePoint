@@ -15,6 +15,8 @@ status: unknown
 era: Age of the Dofus
 first_seen: "[[Dofus - The Treasures of Kerubim]]"
 summary: "Joris's giant pet flea"
+in_wakfu: only named
+in_dofus: not checked
 ---
 # Pupuce
 
@@ -24,6 +26,8 @@ summary: "Joris's giant pet flea"
 
 | | |
 |---|---|
+| In WAKFU | Named in texts. We found no place where you meet them |
+| In DOFUS | Not checked |
 | Kind | Creature, giant flea |
 | People or class | Unknown |
 | Family | Pet of [[Joris Jurgen]] |
@@ -45,6 +49,7 @@ Lives in the shop with [[Joris Jurgen]] and [[Kerubim Crepin]] and has an episod
 | 1 | Is a giant flea, Joris's pet | [[Pupuce]], [[Joris Jurgen]] | Unknown | Unknown | reported | [Wikipédia FR: Dofus : Aux trésors de Kerubim](https://fr.wikipedia.org/wiki/Dofus_:_Aux_tr%C3%A9sors_de_Kerubim) |
 | 2 | Is thrown out by Luis by mistake and has to find home | [[Pupuce]], [[Luis]] | Misunderstanding | 397 | reported | [[Dofus - The Treasures of Kerubim]], episode 32; [Krosmoz FR: Dofus : Aux trésors de Kerubim](https://krosmoz.fandom.com/fr/wiki/Dofus_:_Aux_tr%C3%A9sors_de_Kerubim) |
 | 3 | Sets off the dream mixer by accident | [[Pupuce]] | Mischief | 397 | reported | [[Dofus - The Treasures of Kerubim]], episode 43; [Krosmoz FR: Dofus : Aux trésors de Kerubim](https://krosmoz.fandom.com/fr/wiki/Dofus_:_Aux_tr%C3%A9sors_de_Kerubim) |
+| 4 | A pet of the game bears the name Pupuce in French; the text does not say whether it is Joris's flea | [[Pupuce]] | Unknown | MMO present | official | WAKFU 1.80 game text, pet “Flea Love” ([WAKFU](https://www.wakfu.com/)) |
 
 ## Names and translations
 

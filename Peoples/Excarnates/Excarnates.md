@@ -37,11 +37,12 @@ Master Kano explained them in the older game: their work is in the realm of the 
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Clean souls in the realm of the dead before their resurrection | [[Excarnates]], [[Externam]] | Unknown | By origin | official | WAKFU 1.55 game text, key content.75.1846 |
-| 2 | A handful escaped through a breach | [[Excarnates]], [[Externam]] | A breach opened during the Chaos | During [[Ogrest's Chaos]] | official | WAKFU 1.55 game text, key content.75.1846 |
-| 3 | Upset the balance of the world | [[Excarnates]] | Unknown | Since [[Ogrest's Chaos]] | official | WAKFU 1.55 game text, key content.75.1846 |
-| 4 | An environmental quest sends them back to Externam | [[Excarnates]], The adventurer | So that they can rejoin the cycle of life | MMO present | official | WAKFU 1.55 game text, key content.24.-869 |
-| 5 | Only an aura of death lets someone face one | [[Excarnates]] | Unknown | MMO present | official | WAKFU 1.80 game text, key content.9.1404 |
+| 1 | Clean souls in the realm of the dead before their resurrection | [[Excarnates]], [[Externam]] | Unknown | By origin | official | WAKFU 1.55 game text, a talk about Excarnates |
+| 2 | A handful escaped through a breach | [[Excarnates]], [[Externam]] | A breach opened during the Chaos | During [[Ogrest's Chaos]] | official | WAKFU 1.55 game text, a talk about Excarnates |
+| 3 | Upset the balance of the world | [[Excarnates]] | Unknown | Since [[Ogrest's Chaos]] | official | WAKFU 1.55 game text, a talk about Excarnates |
+| 4 | An environmental quest sends them back to Externam | [[Excarnates]], The adventurer | So that they can rejoin the cycle of life | MMO present | official | WAKFU 1.55 game text, area task about Excarnates |
+| 5 | Only an aura of death lets someone face one | [[Excarnates]] | Unknown | MMO present | official | WAKFU 1.80 game text, description of a fight effect about Excarnates |
+| 6 | An excarnate that hits someone absorbs part of their vital energy and makes an excarnated double of them | [[Excarnates]] | Unknown | MMO present | official | WAKFU 1.80 game text, description of a fight effect ([WAKFU](https://www.wakfu.com/)) |
 
 ## Names and translations
 
@@ -66,6 +67,6 @@ None found.
 
 ## Sources
 
-- WAKFU 1.55 game text, key content.75.1846 ([WAKFU](https://www.wakfu.com/))
-- WAKFU 1.55 game text, key content.24.-869 ([WAKFU](https://www.wakfu.com/))
-- WAKFU 1.80 game text, key content.9.1404 ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.55 game text, a talk about Excarnates ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.55 game text, area task about Excarnates ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, description of a fight effect about Excarnates ([WAKFU](https://www.wakfu.com/))

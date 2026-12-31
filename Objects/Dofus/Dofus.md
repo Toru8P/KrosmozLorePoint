@@ -44,6 +44,20 @@ Several families exist: the six [[Eliatrope Dofus]], the six Primordial Dofus of
 | 5 | Abusing their power can cause endless thirst for more | [[Toross Mordal]] | He wanted ever more | Unknown | reported | [Krosmoz wiki FR: Dofus](https://krosmoz.fandom.com/fr/wiki/Dofus) |
 | 6 | Other eggs include the Vulbis, the Dolmanax and the Ice Dofus | [[Dragons (people)]] | Unknown | Unknown | reported | [WAKFU wiki.gg: Dofus](https://wakfu.wiki.gg/wiki/Dofus) |
 | 7 | Mama Ayuto reports Ereziah Melkewel's theory that each Dofus is both one and infinite and can be in several places at once | [[Ereziah Melkewel]], Mama Ayuto | Unknown | Unknown | reported | [DOFUS quest dialogue: Fire Extinction](https://dofuswiki.fandom.com/wiki/Fire_Extinction) (game text copied on the Dofus Wiki) |
+| 8 | An old book says six elemental dragons were created to give birth to the Dofus, a word meaning dragon eggs in the dragons' tongue | [[Dragons (people)]] | Unknown | When the world was made | official | DOFUS 1.24 (July 2008) game text, book “Fragments Retrouvés, Tome III: The Dragon Era” by Acidrik Fenlapanse ([DOFUS](https://www.dofus.com/)) |
+| 9 | A [[Dofus]] never hatches: the dragon’s spirit is held captive in its shell, which is why these eggs are so powerful | Dragons | The captive spirit gives the egg its power | Unknown | official | DOFUS 1.24 (July 2008) game text, book “How to Travel Without Ever Losing Your Way” by Wally Elconom ([DOFUS](https://www.dofus.com/)) |
+| 10 | An item says only the mating of a black dragon and a white dragon could make the Black-Spotted Dofus, or else it is a hoax | A black dragon and a white dragon | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, description of the item “Black-Spotted Dofus” ([DOFUS](https://www.dofus.com/)) |
+| 11 | Nobody knows the dragon behind the Kaliptus Dofus; it is only told that it ate huge amounts of Kaliptus leaves, laid the egg and died | Unnamed dragon | A terrible attack of wind | Unknown | official | DOFUS 1.24 (July 2008) game text, description of the item “Kaliptus Dofus” ([DOFUS](https://www.dofus.com/)) |
+| 12 | A speaker without a name, who claims to hear the heart of every Dofus, says the goddess told the Grandapan the chosen one will be blessed once the Dofus are gathered | [[Dofus]], [[Grandapan]], [[Pandawa (god)]] | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk about the Grandapan, speaker without a name ([DOFUS](https://www.dofus.com/)) |
+| 13 | A Dofawa is a fake Dofus made from a Dragoturkey egg, with weak magic; a speaker without a name says bringing one into Astrub is punished with prison | [[Dofus]], [[Astrub]] | Unknown | MMO present | official | DOFUS 1.24 (July 2008) game text, talks about a Dofawa, speakers unnamed ([DOFUS](https://www.dofus.com/)) |
+| 14 | A speaker without a name says Xelor’s Divine Clock is set on the beats of the [[Dofus]], and that the hunt for the eggs is upsetting them and the Clock | [[Dofus]], [[Xelor (god)]] | Explorers hunting the eggs | MMO present | official | DOFUS 1.24 (July 2008) game text, a talk about the Divine Clock, speaker without a name ([DOFUS](https://www.dofus.com/)) |
+| 15 | A researcher says dragons sometimes lay whole clutches of [[Dofus]], of which only one egg can give a true dragon | Dragons, [[Dofus]] | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk about collecting monster souls, speaker without a name ([DOFUS](https://www.dofus.com/)) |
+| 16 | The [[Black Dofus]] is the egg of the black dragon Gargoylone and not a Primordial Dofus | Gargoylone | Unknown | Unknown | official | Savara game text in English and French, the stories of the badges ([Savara](https://store.steampowered.com/app/3021630/)) |
+| 17 | An Ouginak archaosologist says some Dofus Age writings held that dragon eggs could be in many places at once, hence their number on markets | Ouginak archaosologist | Unknown | Age of the Dofus | official | WAKFU 1.94 game text, talk, portrait without a name ([WAKFU](https://www.wakfu.com/)) |
+| 18 | She says others thought a Dofus could be duplicated, but there was always an original protected by a guardian | Ouginak archaosologist | Unknown | Age of the Dofus | official | WAKFU 1.94 game text, talk, portrait without a name ([WAKFU](https://www.wakfu.com/)) |
+| 19 | After the Dofus vanished during Ogrest's Chaos, many alchemists tried to make counterfeit ones | Alchemists, [[Ogrest]] | The disappearance of the Dofus | Ogrest's Chaos | official | WAKFU 1.94 game text, talk, portrait without a name ([WAKFU](https://www.wakfu.com/)) |
+| 20 | The Meridia Alhera claims that Dofus are worthless to mortals because dragon eggs can only be held by the gods | [[Meridia]], Alhera | She wants to be given the Dofus | Unknown | reported | [DOFUS quest dialogue: Offering for Alhera](https://dofuswiki.fandom.com/wiki/Offering_for_Alhera) (game text copied on the Dofus Wiki) |
+| 21 | Scheik, Meridia of Lost Property, says she believes the Dofus were not lost but purposefully scattered and hidden around the world | Scheik, [[Dofus]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Offering for Scheik](https://dofuswiki.fandom.com/wiki/Offering_for_Scheik) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -51,7 +65,7 @@ None found.
 
 ## Changes by version
 
-None found.
+- DOFUS: in version 1.24 (2008) the book The Dragon Era says that six elemental dragons are made and will give birth to the Dofus. The later text of the book speaks of four elemental dragons. No text says why it differs.
 
 ## Canon conflicts
 
@@ -71,3 +85,7 @@ None found.
 - [DOFUS book 113](https://api.dofusdb.fr/documents/113) (DOFUS book, via DofusDB)
 - [WAKFU wiki.gg: Dofus](https://wakfu.wiki.gg/wiki/Dofus)
 - [DOFUS quest dialogue: Fire Extinction](https://dofuswiki.fandom.com/wiki/Fire_Extinction) (game text copied on the Dofus Wiki)
+- Savara game text in English and French, the stories of the badges ([Savara](https://store.steampowered.com/app/3021630/))
+- WAKFU 1.94 game text: talks, scenes and quests, in English and French ([WAKFU](https://www.wakfu.com/))
+- [DOFUS quest dialogue: Offering for Alhera](https://dofuswiki.fandom.com/wiki/Offering_for_Alhera) (game text copied on the Dofus Wiki)
+- [DOFUS quest dialogue: Offering for Scheik](https://dofuswiki.fandom.com/wiki/Offering_for_Scheik) (game text copied on the Dofus Wiki)

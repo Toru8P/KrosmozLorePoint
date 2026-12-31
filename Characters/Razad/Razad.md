@@ -15,6 +15,8 @@ status: dead
 era: "Age of the Dofus"
 first_seen: "[[Dofus (manga)]]"
 summary: "Old Masqueraider who freed Cornu Mollu and died first"
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Razad
 
@@ -24,6 +26,8 @@ summary: "Old Masqueraider who freed Cornu Mollu and died first"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | Unknown |
 | People or class | [[Masqueraiders\|Zobals]] |
 | Family | A founding family of Masqueraiders bears his name |

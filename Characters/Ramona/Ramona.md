@@ -15,6 +15,8 @@ status: unknown
 era: "Era of Wakfu"
 first_seen: "[[Wakfu (TV series)]]"
 summary: "Enutrof demigoddess of the Brotherhood, keeper of Ogrest"
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Ramona
 
@@ -24,6 +26,8 @@ summary: "Enutrof demigoddess of the Brotherhood, keeper of Ogrest"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | Demigoddess |
 | People or class | [[Enutrofs]] |
 | Family | Child of [[Enutrof (god)\|Enutrof]] |

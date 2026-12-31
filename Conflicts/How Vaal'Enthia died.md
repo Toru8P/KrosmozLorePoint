@@ -5,9 +5,9 @@ about: ["[[Vaal'Enthia]]", "[[Rushu]]"]
 kind: story
 severity: major
 version_a: "Rushu killed her with his other siblings, around the creation of the World of Ten"
-source_a: "WAKFU 1.80 game text, key content.75.5394, content.75.5395"
+source_a: "WAKFU 1.80 game text, talk of Badd'Luk"
 version_b: "Soldiers of Harmony killed her in Externam in or after 675, and her death freed Rushu"
-source_b: "WAKFU 1.80 game text, key content.67.1133, content.67.1134"
+source_b: "WAKFU 1.80 game text, book by Paulo Sharazar"
 official_answer: "None found"
 suggestion: "Treat B as the history of another world."
 ruling: open
@@ -22,11 +22,13 @@ Who killed the demon queen, and when.
 
 ## Version A
 
-The demon [[Badd'Luk]] says that she was killed at the same time as the others and that [[Corruption]] brought her back. (WAKFU 1.80 game text, key content.75.5394, content.75.5395 ([WAKFU](https://www.wakfu.com/)))
+The demon [[Badd'Luk]] says that she was killed at the same time as the others and that [[Corruption]] brought her back. (WAKFU 1.80 game text, talk of Badd'Luk ([WAKFU](https://www.wakfu.com/)))
+
+Her old follower [[Alraune]] says that [[Rushu]] killed her. (WAKFU 1.94 game text, talk of Alraune ([WAKFU](https://www.wakfu.com/)))
 
 ## Version B
 
-The book of Paulo Sharazar tells that General Mackin Tosh and Caio Errel beat her, and that her magic had kept [[Rushu]] locked up. (WAKFU 1.80 game text, key content.67.1133, content.67.1134)
+The book of Paulo Sharazar tells that General Mackin Tosh and Caio Errel beat her, and that her magic had kept [[Rushu]] locked up. (WAKFU 1.80 game text, book by Paulo Sharazar)
 
 ## Possible explanations
 

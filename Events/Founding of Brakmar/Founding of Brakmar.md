@@ -8,8 +8,8 @@ name_es: ""
 name_de: ""
 name_pt: ""
 name_ja: ""
-sort_year: 24.5
-when: "Year 24"
+sort_year: 24.95
+when: "12 Descendre 24"
 precision: exact
 era: "Age of the Dofus"
 who:
@@ -32,7 +32,7 @@ summary: "Brakmar is built as the city of Rushu's cult"
 | Who | [[Djaul]], [[Rushu]] |
 | What | Brakmar is built as the city of Rushu's cult |
 | Why | Rushu wanted worshippers after being refused godhood |
-| When | No date given; before Bonta |
+| When | 12 Descendre 24, about eight months before [[Bonta]] |
 | Where | [[Sidimote Moors]] |
 | Before it | Unknown |
 | After it | [[Founding of Bonta]] |
@@ -51,6 +51,7 @@ No source gives a year. The books say Bonta was built to counter Brakmar, about 
 | 4 | Knights searching for a lost recruit found it | [[Order of the Valiant Heart]] | Search for Lukryh | Before Bonta | official | [Hyrkul's Advent](https://api.dofusdb.fr/documents/119) (DOFUS book, via DofusDB) |
 | 5 | [[Djaul]] and [[Brumaire]] found [[Brakmar]] | [[Djaul]], [[Brumaire]] | For Rushu | 24 | reported | [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline), citing the archived krosmoz.com page |
 | 6 | [[Djaul]] and [[Brumaire]] raise the city of evil, [[Brakmar]] | [[Djaul]], [[Brumaire]] | Unknown | 24 | official | [Ankama timeline board, photo 2](https://wakfu.fandom.com/zh/wiki/Timeline) |
+| 7 | [[Brakmar]] is founded to honour [[Rushu]]. The city remembers the day with a race, the Brakmarathon | [[Brakmar]], [[Rushu]] | To honour [[Rushu]] | 12 Descendre 24 | official | [Krosmoz.com: Almanax, 12 Descendre](https://www.krosmoz.com/en/almanax/2026-12-12) |
 
 ## Names and translations
 
@@ -74,6 +75,7 @@ None found.
 
 ## Sources
 
+- [Krosmoz.com: Almanax, 12 Descendre](https://www.krosmoz.com/en/almanax/2026-12-12): the day, the same in French
 - [The Crimson Dawn (part 1)](https://api.dofusdb.fr/documents/275): facts above
 - [How to Travel Without Ever Losing Your Way](https://api.dofusdb.fr/documents/128): facts above
 - [Hyrkul's Advent](https://api.dofusdb.fr/documents/119): facts above

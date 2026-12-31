@@ -15,6 +15,8 @@ status: dead
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Cobalt dragon who fought Crocabulia"
+in_wakfu: not named
+in_dofus: named
 ---
 # Tyzerion
 
@@ -24,6 +26,8 @@ summary: "Cobalt dragon who fought Crocabulia"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Named in quests or books. Nobody has checked if you can meet them |
 | Kind | Cobalt dragon |
 | People or class | Unknown |
 | Family | Grandson of [[Terrakourial]], per the French wiki |

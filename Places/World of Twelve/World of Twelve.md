@@ -53,11 +53,21 @@ The wiki's Waven era starts in 1010: the [[Eliocalypse]] ravages most lands, the
 | 1 | Osamodas's dragons brought the lifeless planet back to life | [[Osamodas (god)\|Osamodas]] | He liked it | Unknown | official | [krosmoz.com: Le retour à la vie](http://web.archive.org/web/2016/http://www.krosmoz.com/fr/3-primitive/3-monde-dix-dieux-terre-aventuriers/14-retour-vie) |
 | 2 | The ten gods named it World of Ten after their number | The ten [[Gods]] | Ten of them | Unknown | official | [krosmoz.com: Le retour à la vie](http://web.archive.org/web/2016/http://www.krosmoz.com/fr/3-primitive/3-monde-dix-dieux-terre-aventuriers/14-retour-vie) |
 | 3 | It became World of Eleven and then World of Twelve with two new goddesses | [[Sacrier (god)\|Sacrier]], [[Pandawa (god)\|Pandawa]] | [[Sacrier (god)\|Sacrier]]'s following grew; [[Pandawa (god)\|Pandawa]] talked the Eleven into it | After [[Djaul]] took the month of Javian | official | [krosmoz.com: L'avènement de deux nouvelles déesses](http://web.archive.org/web/2016/http://www.krosmoz.com/fr/4-dofus/5-monde-dix-monde-douze/21-avenement-deux-nouvelles-deesses) |
-| 4 | Ogrest's tears flooded it after he gathered the six Dofus | [[Ogrest]] | His sorrow and rage | Unknown | official | WAKFU 1.63 game text, key fresco.description.0.6 |
-| 5 | Today archipelagos are populated again by disciples of the Twelve | Disciples of the Twelve | The waters rose | Era of Wakfu | official | WAKFU 1.63 game text, key fresco.description.1.2 |
+| 4 | Ogrest's tears flooded it after he gathered the six Dofus | [[Ogrest]] | His sorrow and rage | Unknown | official | WAKFU 1.63 game text, text of a mural |
+| 5 | Today archipelagos are populated again by disciples of the Twelve | Disciples of the Twelve | The waters rose | Era of Wakfu | official | WAKFU 1.63 game text, text of a mural |
 | 6 | The wiki's Waven era: lands mostly destroyed and only Haven-Islands left | Four Horsemen of the Eliocalypse | [[Eliocalypse]] | From 1010 | reported | [Krosmoz wiki FR: Ère de Waven](https://krosmoz.fandom.com/fr/wiki/%C3%88re_de_Waven) |
 | 7 | A game-era book calls its world young yet full of old souls who remember past lives | Souls | A new world attracts souls | While the world was young | official | [Prophets, Cults and Faith](https://api.dofusdb.fr/documents/110) (DOFUS book, via DofusDB) |
 | 8 | Yova Etna claims the World of Twelve is flat, under a solid round sky that a giant firefly, the Sun, crawls across | Yova Etna | Unknown | Unknown | official | [DOFUS book: Astrology Lesson](https://api.dofusdb.fr/documents/334) (DOFUS book, via DofusDB) |
+| 9 | A story says that weapons of Kroomium were laid in tombs beside loved ones, so that they could defend themselves in the world of the dead | Unknown | So the dead can defend themselves | Unknown | official | WAKFU 1.80 game text, description of the item “Flamboyant Kroomium” ([WAKFU](https://www.wakfu.com/)) |
+| 10 | Large shoulder pads made from Mamagmotes were so fashionable in the 970s that the creatures nearly died out | Mamagmotes | Fashion | The 970s | official | WAKFU 1.80 game text, description of the item “Mamagmaulettes” ([WAKFU](https://www.wakfu.com/)) |
+| 11 | A character creation text says that Light gave birth to the [[World of Twelve]] and still lights the great expanses of the cosmos | Light, [[World of Twelve]] | Unknown | Unknown | official | WAKFU beta 0.107 (January 2009) game text, character creation text about the element Light ([WAKFU](https://www.wakfu.com/)) |
+| 12 | A character creation text says humans are born from the Earth, and the hero goes back to it when too old and due to leave the world | Humans, heroes | Old age | Unknown | official | WAKFU beta 0.107 (January 2009) game text, character creation text about the element Earth ([WAKFU](https://www.wakfu.com/)) |
+| 13 | The Great Wave drowned it. A few places and a few survivors are left | [[World of Twelve]] | Unknown | [[Great Wave]], about 1000 | official | Waven game text, the opening text about Astrub ([Waven](https://www.waven-game.com)) |
+| 14 | Kamas are worth less than a good hide or fleece since the Great Wave | People of the World of Twelve | Food, clothes and shelter count more than gold | Waven era, about 1010 | official | Waven game text, text of the quest The Collector ([Waven](https://www.waven-game.com)) |
+| 15 | A speaker says an evil shadow, a dark mist that corrupts soil, plants and creatures, is spreading over the World of Twelve, and nobody knows its source or how to stop it | [[Neo Raid]] | Unknown | MMO present | official | WAKFU 1.94 game text, talk, speaker without a name ([WAKFU](https://www.wakfu.com/)) |
+| 16 | The Mineral Tower is said to have risen from the sea a few years ago and to hold a terrible witch come back from the dead | Mineral Tower | Unknown | A few years before the MMO present | official | WAKFU 1.94 game text, a talk, speaker without a name ([WAKFU](https://www.wakfu.com/)) |
+| 17 | Striches were thought to have disappeared decades ago; the reasons are disputed, but it is often said that these impressive fowl were victims of their own stupidity | Striches | Unknown | Decades ago | reported | [DOFUS quest dialogue: Frankenstritch](https://dofuswiki.fandom.com/wiki/Frankenstritch) (game text copied on the Dofus Wiki) |
+| 18 | A teacher of professions says the gods taught the Twelvians to create magic jewellery with natural resources | Twelvians, a speaker without a name | Unknown | Unknown | reported | [DOFUS quest dialogue: The Ring of Living Dangerously](https://dofuswiki.fandom.com/wiki/The_Ring_of_Living_Dangerously) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -65,7 +75,7 @@ French: Monde des Douze (before: Monde des Dix, Monde des Onze).
 
 ## Changes by version
 
-None found.
+- WAKFU: in the beta 0.107 (2009) the text about the element Light says that Light gave birth to the World of Twelve. Other texts tell of a lifeless planet that the dragons of [[Osamodas (god)|Osamodas]] revived. No text says why it differs.
 
 ## Canon conflicts
 
@@ -88,3 +98,6 @@ None found.
 - [Wakfu wiki.gg: World of Twelve](https://wakfu.wiki.gg/wiki/World_of_Twelve)
 - [Krosmoz wiki FR: Ère de Waven](https://krosmoz.fandom.com/fr/wiki/%C3%88re_de_Waven)
 - [DOFUS book: Astrology Lesson](https://api.dofusdb.fr/documents/334) (DOFUS book, via DofusDB)
+- WAKFU 1.94 game text: talks, scenes and quests, in English and French ([WAKFU](https://www.wakfu.com/))
+- [DOFUS quest dialogue: Frankenstritch](https://dofuswiki.fandom.com/wiki/Frankenstritch) (game text copied on the Dofus Wiki)
+- [DOFUS quest dialogue: The Ring of Living Dangerously](https://dofuswiki.fandom.com/wiki/The_Ring_of_Living_Dangerously) (game text copied on the Dofus Wiki)

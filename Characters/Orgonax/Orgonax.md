@@ -15,6 +15,8 @@ status: dead
 era: Primitive Age
 first_seen: "[[Wakfu (TV series)]]"
 summary: "Youngest Mechasm, whose heart became the Eliacube"
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Orgonax
 
@@ -24,6 +26,8 @@ summary: "Youngest Mechasm, whose heart became the Eliacube"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | Mechanical being |
 | People or class | [[Mechasms]] |
 | Family | Brother of [[Lokus]] (Eliasphere page) |
@@ -47,6 +51,7 @@ The youngest of the Mechasms lived with the Eliatropes until his heart vanished.
 | 3 | Followed the signal of the cube with the Lu-Fu | [[Orgonax]] | Vengeance | -10000 | reported | [Krosmoz wiki FR: Orgonax](https://krosmoz.fandom.com/fr/wiki/Orgonax) |
 | 4 | Was destroyed by the Goddess's blast (according to [[Qilby]], not witnessed by him) | [[Great Goddess]], [[Nora]] | To end the war | -10000 | reported | [Krosmoz wiki FR: Orgonax](https://krosmoz.fandom.com/fr/wiki/Orgonax) |
 | 5 | Final boss of [[Islands of Wakfu]], a huge metal body with a Feca-like shield | [[Orgonax]] | Unknown | -10000 | reported | [Krosmoz wiki FR: Orgonax](https://krosmoz.fandom.com/fr/wiki/Orgonax) |
+| 6 | The attackers fight in the name of Orgonax, whom they call the Destroyer of Worlds. He came from the stars and walks towards [[Mount Zinit]] | [[Orgonax]], Lu-Fus | Unknown | Time of [[Islands of Wakfu]] | official | [[Islands of Wakfu]] (2011) game text, talk of a Lu-Fu soldier, words before a level |
 
 ## Names and translations
 

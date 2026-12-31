@@ -11,6 +11,7 @@ about: ["[[Forgelances]]", "[[Gidrud]]", "[[Original Lance]]", "[[Eliocalypse]]"
 status: official
 source: "[DOFUS devblog: Valonia & Forgelances](https://www.dofus.com/en/mmorpg/news/devblog/tickets/1539740-valonia-forgelances)"
 summary: "A forgotten archipelago and its history are added."
+big: true
 ---
 # Valonia enters the World of Twelve
 

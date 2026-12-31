@@ -15,6 +15,8 @@ status: dead
 era: "Unknown"
 first_seen: "[[Ogrest (manga)]]"
 summary: "Wife of Otomai whose saving led to the making of Ogrest"
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Merina
 
@@ -24,6 +26,8 @@ summary: "Wife of Otomai whose saving led to the making of Ogrest"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | Unknown |
 | People or class | Unknown |
 | Family | Wife of [[Otomai]]; adoptive mother of [[Ogrest]] |

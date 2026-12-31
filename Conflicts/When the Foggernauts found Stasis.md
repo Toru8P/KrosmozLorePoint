@@ -7,7 +7,7 @@ severity: major
 version_a: "Around 689, before the flood"
 source_a: "[WAKFU wiki: Timeline](https://wakfu.fandom.com/wiki/Timeline)"
 version_b: "After the tidal wave, on Crimson Claw, while their towns were already lost"
-source_b: "WAKFU 1.63 game text, key content.67.375"
+source_b: "WAKFU 1.63 game text, messages to the Foggernaut soldiers"
 official_answer: "An Ankama devblog quotes a note of 790 about King Agon and Stasili after the flood"
 suggestion: "Read the WAKFU: Steamers comic."
 ruling: open

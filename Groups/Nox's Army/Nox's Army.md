@@ -39,10 +39,11 @@ Built over two centuries, the army includes small collector machines, larger war
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | The [[Noxines]] absorb wakfu from living beings, a game character warns | [[Noxines]] | Unknown | Era of Wakfu, game story | official | [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, key content.75.3971 |
+| 1 | The [[Noxines]] absorb wakfu from living beings, a game character warns | [[Noxines]] | Unknown | Era of Wakfu, game story | official | [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, a talk about Oakheart Sheran Sharm |
 | 2 | Includes [[Noxines]] built and led by [[Nox]] | [[Nox]], [[Noxines]] | To collect wakfu | 981 | reported | [Krosmoz FR wiki: Noxines](https://krosmoz.fandom.com/fr/wiki/Noxines) |
 | 3 | Deserboss builds a portal from the wakfu of Sadida guards | [[Nox]] | To enter the kingdom | 981 | reported | [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) |
 | 4 | Brings a giant clock and [[XII Razortime]] against the [[Sadida Kingdom]] | [[Nox]] | To take the [[Tree of Life]]'s wakfu | 981 | reported | [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) |
+| 5 | Nox seems to have gone to the Xelorium of the past to catch Xelots and lock them in his laboratories. Perhaps he wants to learn their technology | [[Nox]], Xelots | To make his army stronger | MMO present | reported | WAKFU 1.94 game text, a task on the [[Misty Isle]] ([WAKFU](https://www.wakfu.com/)) |
 
 ## Names and translations
 
@@ -66,6 +67,7 @@ None found.
 
 ## Sources
 
-- [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, key content.75.3971
+- [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, a talk about Oakheart Sheran Sharm
 - [Krosmoz FR wiki: Noxines](https://krosmoz.fandom.com/fr/wiki/Noxines)
 - [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes)
+- WAKFU 1.94 game text: talks, scenes, items and quests, in English and French ([WAKFU](https://www.wakfu.com/))

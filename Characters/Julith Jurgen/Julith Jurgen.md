@@ -15,6 +15,8 @@ status: varies
 era: Age of the Dofus
 first_seen: "[[Dofus Book 1 - Julith]]"
 summary: "Brakmar Huppermage, guardian of the Ebony Dofus and mother of Joris"
+in_wakfu: only named
+in_dofus: not checked
 ---
 # Julith Jurgen
 
@@ -24,6 +26,8 @@ summary: "Brakmar Huppermage, guardian of the Ebony Dofus and mother of Joris"
 
 | | |
 |---|---|
+| In WAKFU | Named in texts. We found no place where you meet them |
+| In DOFUS | Not checked |
 | Kind | Mortal, later revived |
 | People or class | [[Huppermages]] |
 | Family | [[Jahash Jurgen]] (husband), [[Joris Jurgen]] (son), [[Bakara Jurgen]] (sister-in-law) |
@@ -33,6 +37,14 @@ summary: "Brakmar Huppermage, guardian of the Ebony Dofus and mother of Joris"
 | Died | 400, sacrificing herself (wiki); revived much later in a later work |
 | Powers | [[Ebony Dofus]], a cloak used as shield and weapon, a long blade |
 | Appears in | [[Dofus Book 1 - Julith]], [[Julith & Jahash]], [[Dofus (manga)]] vol. 25, [[DOFUS (MMORPG)]] as a time anomaly, [[Wakfu The Great Wave\|Wakfu La Grande Vague]] |
+
+## In the games
+
+| The model in Waven | The portrait |
+|---|---|
+| ![Julith Jurgen in Waven](<Julith Jurgen - Waven model.webp>) | ![Julith Jurgen's portrait in Waven](<Julith Jurgen - Waven dialogue.webp>) |
+
+*Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files. In Waven, the hero of the player can summon this character in a fight, as a companion. You do not play as them.*
 
 ## Story
 
@@ -52,6 +64,10 @@ Born Abigor, she marched on [[Bonta]] to destroy it, met [[Jahash Jurgen]] in co
 | 8 | Plans to take lives at the Gobbowl stadium to bring Jahash back | [[Julith Jurgen]] | Price of the resurrection | 400 | reported | [Krosmoz FR: Dofus, livre I : Julith](https://krosmoz.fandom.com/fr/wiki/Dofus,_livre_I_:_Julith) |
 | 9 | Stops and sacrifices herself like Jahash did | [[Julith Jurgen]], [[Joris Jurgen]] | She saw it was wrong | 400 | reported | [Krosmoz FR: Dofus, livre I : Julith](https://krosmoz.fandom.com/fr/wiki/Dofus,_livre_I_:_Julith) |
 | 10 | Is revived by a mysterious dragon in The Great Wave | [[Julith Jurgen]] | He calls her the guardian | About 990 | reported | [Krosmoz FR: Julith Jurgen](https://krosmoz.fandom.com/fr/wiki/Julith_Jurgen) |
+| 11 | Her disciples still wait for her return, although she is gone | [[Julith Jurgen]] | Unknown | Waven era, about 1010 | official | Waven game text, text of the quest Rogue Undies ([Waven](https://www.waven-game.com)) |
+| 12 | The hunter [[Karn]] had feelings for her, until he understood what the name Butcher of Brakmar meant | [[Julith Jurgen]], [[Karn]] | Unknown | Unknown | official | [Karn, Founder of the Guild of Hunters](https://api.dofusdb.fr/documents/539) (DOFUS book, via DofusDB) |
+| 13 | A speaker says the Cult of Julith is a small secret monastic order in Brakmar that worships Julith, the Butcher of Brakmar, and hides in the city's underground passages | [[Julith Jurgen]], Cult of Julith | Unknown | Unknown | reported | [DOFUS quest dialogue: If I Had a Hammer...](https://dofuswiki.fandom.com/wiki/If_I_Had_a_Hammer...) (game text copied on the Dofus Wiki) |
+| 14 | A speaker says Julith betrayed her own ideals, then tried to redeem herself by destroying Bonta from within, and was beaten by the other Huppermages | [[Julith Jurgen]], [[Huppermages]] | To redeem herself, says the speaker | Unknown | reported | [DOFUS quest dialogue: If I Had a Hammer...](https://dofuswiki.fandom.com/wiki/If_I_Had_a_Hammer...) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -80,3 +96,5 @@ None found.
 - [Krosmoz FR: Julith Jurgen](https://krosmoz.fandom.com/fr/wiki/Julith_Jurgen): profile
 - [Wakfu Wiki: Julith](https://wakfu.wiki.gg/wiki/Julith): war and revival
 - [The Ebony Dofus](https://api.dofusdb.fr/documents/755) (DOFUS book, via DofusDB): official owner list
+- [Karn, Founder of the Guild of Hunters](https://api.dofusdb.fr/documents/539) (DOFUS book, via DofusDB)
+- [DOFUS quest dialogue: If I Had a Hammer...](https://dofuswiki.fandom.com/wiki/If_I_Had_a_Hammer...) (game text copied on the Dofus Wiki)

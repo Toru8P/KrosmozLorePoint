@@ -15,6 +15,8 @@ status: alive
 era: "Era of Wakfu"
 first_seen: "[[Wakfu (TV series)]]"
 summary: "Cra archer, bodyguard and best friend of Amalia, later Percedal's wife."
+in_wakfu: met
+in_dofus: not checked
 ---
 # Evangelyne
 
@@ -24,6 +26,8 @@ summary: "Cra archer, bodyguard and best friend of Amalia, later Percedal's wife
 
 | | |
 |---|---|
+| In WAKFU | You meet them |
+| In DOFUS | Not checked |
 | Kind | Unknown |
 | People or class | [[Cras\|Cra]] |
 | Family | [[Cleophee]] (younger sister); [[Percedal]] (husband); [[Elely]], [[Flopin]], [[Pin]] (children) |
@@ -32,7 +36,33 @@ summary: "Cra archer, bodyguard and best friend of Amalia, later Percedal's wife
 | Born | 964, 13 September birthday |
 | Died | Unknown |
 | Powers | Archery with a bow that shoots [[Wakfu (TV series)\|wakfu]] arrows, enhanced sight |
-| Appears in | [[Wakfu (TV series)]], [[Wakfu (manga)]] |
+| Appears in | [[Wakfu (TV series)]], [[Wakfu (manga)]], [[Waven]] |
+
+## In the games
+
+| The model | When you talk to them |
+|---|---|
+| ![Evangelyne in WAKFU](<Evangelyne - WAKFU model.webp>) | ![Evangelyne's portrait in WAKFU](<Evangelyne - WAKFU dialogue.webp>) |
+
+*Pictures: WAKFU 1.80, © Ankama. Not under the vault's license. The model was put together from the game's files, and the portrait is the one kept there for dialogues.*
+
+| The model in Waven | When you talk to them |
+|---|---|
+| ![Evangelyne in Waven](<Evangelyne - Waven model.webp>) | ![Evangelyne speaks in Waven](<Evangelyne - Waven dialogue.webp>) |
+
+*Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files. In Waven, the hero of the player can summon this character in a fight, as a companion. You do not play as them.*
+
+| Game and version | Where you meet them | Name of the map | What they do there | What they tell you |
+|---|---|---|---|---|
+| WAKFU 1.80 | Unknown | Unknown | Looks at the crown of flowers that [[Amalia Sheran Sharm\|Amalia]] made, and is not impressed | Nothing, she stays silent |
+
+*The game does not name her in this scene. We worked it out: the talks stand in the order [[Yugo]], [[Amalia Sheran Sharm|Amalia]], "she", [[Ruel Stroud|Ruel]], and the game's list of characters has Evangelyne in that place.*
+
+### Quests
+
+| Quest | The reason | What you are asked to do | What you get |
+|---|---|---|---|
+| [[Shushupernatural Events (quest)\|Shushupernatural Events]] | The villagers have told [[Evangelyne]] what happened to them. Things do not come to life for no reason, she says | Go back to the villagers with her | The texts name no reward |
 
 ## Story
 
@@ -44,7 +74,7 @@ In season 2 she grieves at his statue, hears him calling and goes alone to [[Rub
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Protects [[Amalia Sheran Sharm\|Amalia]], mothers the [[Brotherhood of the Tofu]] and is called an extraordinary archer | [[Evangelyne]] | Unknown | Era of Wakfu | official | [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, key content.133.3 |
+| 1 | Protects [[Amalia Sheran Sharm\|Amalia]], mothers the [[Brotherhood of the Tofu]] and is called an extraordinary archer | [[Evangelyne]] | Unknown | Era of Wakfu | official | [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, description card of Evangelyne |
 | 2 | Is a [[Cras\|Cra]] bodyguard who came to like [[Amalia Sheran Sharm\|Amalia]] after a rough start | [[Evangelyne]], [[Amalia Sheran Sharm\|Amalia]] | Assigned as her companion | Childhood | reported | [Wakfu wiki: Amalia Sheran Sharm](https://wakfu.fandom.com/wiki/Amalia_Sheran_Sharm) |
 | 3 | Is kidnapped by [[Vampyro]] to be a body for [[Ombrage]] | [[Vampyro]], [[Evangelyne]] | Vampyro wanted a host for the demon | 981 | reported | [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) |
 | 4 | Her bow is destroyed by the possessed [[Percedal]] | [[Percedal]], [[Rubilax]] | She tried to calm him | 981 | reported | [Wakfu wiki: Sir Percedal of Sadlygrove](https://wakfu.fandom.com/wiki/Sir_Percedal_of_Sadlygrove) |
@@ -56,6 +86,30 @@ In season 2 she grieves at his statue, hears him calling and goes alone to [[Rub
 | 10 | Her sister is [[Cleophee]] | [[Evangelyne]], [[Cleophee]] | Unknown | Unknown | official | [krosmoz.com: Evangelyne](http://web.archive.org/web/20130124020954/http://www.krosmoz.com/fr/5-wakfu/12-confrerie-tofu/92-devoreur-wakfu/59-evangelyne) |
 | 11 | As [[Amalia Sheran Sharm\|Amalia]]'s personal bodyguard she becomes the princess's best friend | [[Evangelyne]], [[Amalia Sheran Sharm\|Amalia]] | Time spent together | Era of Wakfu | official | [krosmoz.com: Evangelyne](http://web.archive.org/web/20130124020954/http://www.krosmoz.com/fr/5-wakfu/12-confrerie-tofu/92-devoreur-wakfu/59-evangelyne) |
 | 12 | Her bow is her most precious possession | [[Evangelyne]] | Unknown | Era of Wakfu | official | [krosmoz.com: Evangelyne](http://web.archive.org/web/20130124020954/http://www.krosmoz.com/fr/5-wakfu/12-confrerie-tofu/92-devoreur-wakfu/59-evangelyne) |
+| 13 | Has a birthday on 13 September. The page names no source, see [[Birthdays]] | [[Evangelyne]] | Unknown | Every year | reported | [WAKFU wiki (wiki.gg): Evangelyne](https://wakfu.wiki.gg/wiki/Evangelyne) |
+| 14 | She belongs to the Order Clan, which has watched over [[Astrub]] since it was rebuilt | [[Evangelyne]], [[Clans of Waven]] | Unknown | After the [[Great Wave]], about 1000 | official | Waven game text, talks of Evangelyne in Astrub ([Waven](https://www.waven-game.com)) |
+| 15 | She looks for the gods in order to protect them, and gathers all that is known about them in the tower of [[Otomai]] | [[Evangelyne]], [[Gods]] | [[Cra (god)\|Cra]] was carried off, and asked her to help the others | Waven era, about 1010 | official | Waven game text, the scene [[Waven - Cra is carried off]] and the quest text after it ([Waven](https://www.waven-game.com)) |
+
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[Almanax - Every Day of the Year\|Almanax, 7 Flovor]] | [[Rubilax]] took over [[Percedal]], who attacked [[Evangelyne]] and broke her bow. Out of guilt he left the [[Sadida Kingdom]] | No |
+| [[Almanax - Every Day of the Year\|Almanax, 7 Octolliard]] | The death of his friend [[Soft Oak]] turned the dream of the [[Tree of Life]] into a nightmare, with [[Evangelyne]] and [[Amalia Sheran Sharm\|Amalia]] in it | No |
+
+## Dialogues
+
+| Transcription | Work | With whom | What it is about |
+|---|---|---|---|
+| [[MaxiMini - Vinz challenges the riders]] | [[MaxiMini]] | [[Yugo]], [[Ruel Stroud]] | She rides a dragoturkey dressed as Yugo. A joke, no part of the story |
+| [[Waven - Cra is carried off]] | [[Waven]] | [[Percedal]], [[Goultard]], [[Cra (god)]] | The goddess Cra is found and lost |
+| [[Waven - Ruel finds Enutrof in a chest]] | [[Waven]] | [[Ruel Stroud]], [[Enutrof (god)]] | Enutrof is found in a chest |
+| [[Waven - Moumoune and the cult of the Chest-King]] | [[Waven]] | [[Moumoune Stroud]], [[Ruel Stroud]] | She uncovers the cult of Brakmar |
+| [[Waven - Mirage is unmasked]] | [[Waven]] | [[Mirage]], [[Ruel Stroud]], [[Enutrof (god)]], [[Moumoune Stroud]] | The false Enutrof is uncovered |
+| [[Waven - Joris shows the sleeping Bontarians]] | [[Waven]] | [[Joris Jurgen]], [[Count Harebourg]] | The secret of Bonta |
+| [[Waven - Harebourg returns to Frigost]] | [[Waven]] | [[Count Harebourg]], [[Joris Jurgen]] | He looks for his Water Clock |
 
 ## Names and translations
 
@@ -67,6 +121,7 @@ None found.
 
 ## Canon conflicts
 
+- [[Birthdays on two fan pages]]
 - [[Ages in seasons 3 and 4]]
 - [[Cleophee or Cleome]]
 
@@ -81,8 +136,9 @@ None found.
 
 ## Sources
 
-- [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, key content.133.3
+- [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, description card of Evangelyne
 - [Wakfu wiki: Evangelyne](https://wakfu.fandom.com/wiki/Evangelyne): biography
 - [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes): episodes
 - [Wakfu wiki: Timeline](https://wakfu.fandom.com/wiki/Timeline): birth year 964
 - [krosmoz.com: Evangelyne](http://web.archive.org/web/20130124020954/http://www.krosmoz.com/fr/5-wakfu/12-confrerie-tofu/92-devoreur-wakfu/59-evangelyne)
+- [WAKFU wiki (wiki.gg): Evangelyne](https://wakfu.wiki.gg/wiki/Evangelyne)

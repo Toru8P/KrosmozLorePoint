@@ -15,6 +15,9 @@ status: unknown
 era: "Era of Wakfu"
 first_seen: "[[WAKFU (MMORPG)]]"
 summary: "King of the Gobbalrogs in the volcano of Brakmar"
+in_wakfu: met
+in_dofus: not checked
+monster: true
 ---
 # Magmog
 
@@ -24,6 +27,8 @@ summary: "King of the Gobbalrogs in the volcano of Brakmar"
 
 | | |
 |---|---|
+| In WAKFU | You meet them |
+| In DOFUS | Not checked |
 | Kind | Creature |
 | People or class | Gobbalrogs |
 | Family | Unknown |
@@ -33,6 +38,18 @@ summary: "King of the Gobbalrogs in the volcano of Brakmar"
 | Died | Unknown |
 | Powers | Unknown |
 | Appears in | [[WAKFU (MMORPG)]] |
+
+## In the games
+
+| The model |
+|---|
+| ![Magmog in WAKFU](<Magmog - WAKFU model.webp>) |
+
+*Picture: WAKFU 1.80, © Ankama. Not under the vault's license. Put together from the game's files.*
+
+| Game and version | Name in the game | Name of the map |
+|---|---|---|
+| WAKFU 1.80 | Magmog the Gobbalrog | The Gobbalrog's Lair |
 
 ## Story
 
@@ -45,9 +62,18 @@ A note by a descendant of [[Karibd]] says that Charles-Henri woke him by digging
 | 1 | He is king of the Gobbalrogs | [[Magmog]] | Unknown | Unknown | official | [WAKFU book 413, note of a descendant of Karibd, page 1200](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]]) |
 | 2 | Charles-Henri woke him by digging in the volcano, says a descendant of [[Karibd]] | [[Magmog]], Charles-Henri | He was looking for a source of energy | Unknown | official | [WAKFU book 413, note of a descendant of Karibd, page 1200](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]]) |
 | 3 | That descendant tried to lock the Gobbalrogs in and the ritual seems to have killed the writer | A descendant of [[Karibd]] | To save [[Brakmar]] | Unknown | official | [WAKFU book 413, note of a descendant of Karibd, page 1200](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]]) |
-| 4 | The game calls him Magmog the Gobbalrog and places his fight in [[Brakmar]] | [[Magmog]] | Unknown | WAKFU game | official | WAKFU 1.63 game text, keys content.7.42 and news.newbu.magmog |
-| 5 | His lair is locked and its door is too small for him to get out | [[Magmog]] | Unknown | MMO present | official | WAKFU 1.55 game text, key content.63.2369 |
-| 6 | Some say that Gobbalrogs come from the suffering of the planet | Gobbalrogs | The slaughter of gobballs | MMO present | official | WAKFU 1.55 game text, key content.63.2369 |
+| 4 | The game calls him Magmog the Gobbalrog and places his fight in [[Brakmar]] | [[Magmog]] | Unknown | WAKFU game | official | WAKFU 1.63 game text, name of the character “Magmog the Gobbalrog” and news message about a new dungeon |
+| 5 | His lair is locked and its door is too small for him to get out | [[Magmog]] | Unknown | MMO present | official | WAKFU 1.55 game text, an old quest about Magmog |
+| 6 | Some say that Gobbalrogs come from the suffering of the planet | Gobbalrogs | The slaughter of gobballs | MMO present | official | WAKFU 1.55 game text, an old quest about Magmog |
+| 7 | Fire does not hurt a Gobbalrog. It soaks up the fire and heals | Gobbalrog | Unknown | Unknown | official | WAKFU 1.55 game text, description of a fight state. 1.80 no longer has this text ([WAKFU](https://www.wakfu.com/)) |
+
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[Note of Karibd's Descendant]] | A descendant of Karibd dies to lock the fire beasts under Brakmar | No |
 
 ## Names and translations
 
@@ -72,5 +98,5 @@ None found.
 ## Sources
 
 - [WAKFU book 413, note of a descendant of Karibd, page 1200](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]])
-- WAKFU 1.63 game text, keys content.7.42 and news.newbu.magmog
-- WAKFU 1.55 game text, key content.63.2369 ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.63 game text, name of the character “Magmog the Gobbalrog” and news message about a new dungeon
+- WAKFU 1.55 game text, an old quest about Magmog ([WAKFU](https://www.wakfu.com/))

@@ -15,6 +15,8 @@ status: alive
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "The white dragon born from the split soul of Pandala's dragon"
+in_wakfu: not named
+in_dofus: named
 ---
 # Imagiro
 
@@ -24,6 +26,8 @@ summary: "The white dragon born from the split soul of Pandala's dragon"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Named in quests or books. Nobody has checked if you can meet them |
 | Kind | White dragon |
 | People or class | Unknown |
 | Family | Twin of [[Orukam]] |

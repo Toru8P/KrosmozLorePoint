@@ -36,8 +36,8 @@ When calmed, players can collect Ogrest's tears until the season ends.
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Sum of the top 100 scores, updated daily | Players | Calm the ogre | MMO present | official | WAKFU 1.63 game text, key progrestBar.popup.tuto |
-| 2 | Full bar calms Ogrest until month end | Players | Unknown | MMO present | official | WAKFU 1.63 game text, key progrestBar.popup.tuto |
+| 1 | Sum of the top 100 scores, updated daily | Players | Calm the ogre | MMO present | official | WAKFU 1.63 game text, help text about the Progrest Bar |
+| 2 | Full bar calms Ogrest until month end | Players | Unknown | MMO present | official | WAKFU 1.63 game text, help text about the Progrest Bar |
 
 ## Names and translations
 

@@ -33,6 +33,42 @@ summary: "Spiders, summoned by Treechnids."
 
 The DOFUS guide says the Common Arachnee is now rare while Major Arachnees are everywhere, and Treechnids bombard walkers with them. A Paztek tale tells of an Arachnee who spun her web in a great mangrove.
 
+## In the games
+
+| Hairy Arachnee | Major Arachnee | Minor Arachnee |
+|---|---|---|
+| ![Hairy Arachnee in WAKFU](<Hairy Arachnee - WAKFU model.webp>) | ![Major Arachnee in WAKFU](<Major Arachnee - WAKFU model.webp>) | ![Minor Arachnee in WAKFU](<Minor Arachnee - WAKFU model.webp>) |
+
+| Black Widow | Mahgik Trichnee the Magician | Small Arachnee |
+|---|---|---|
+| ![Black Widow in WAKFU](<Black Widow - WAKFU model.webp>) | ![Mahgik Trichnee the Magician in WAKFU](<Mahgik Trichnee the Magician - WAKFU model.webp>) | ![Small Arachnee in WAKFU](<Small Arachnee - WAKFU model.webp>) |
+
+| Dominant Arachnee |
+|---|
+| ![Dominant Arachnee in WAKFU](<Dominant Arachnee - WAKFU model.webp>) |
+
+*Pictures: WAKFU 1.80, © Ankama. Not under the vault's license. Put together from the game's files.*
+
+| Monster | Name of the map (WAKFU 1.80) |
+|---|---|
+| Hairy Arachnee | Arachnee Dungeon |
+| Major Arachnee | Arachnee Dungeon |
+| Minor Arachnee | Arachnee Dungeon |
+| Black Widow | Arachnee Dungeon |
+| Mahgik Trichnee the Magician | Arachnee Dungeon |
+| Small Arachnee | Arachnee Dungeon |
+| Dominant Arachnee | Arachnee Dungeon |
+
+### In One More Gate
+
+In [[One More Gate]] you meet them here: [[Spectral Woods]] and the lair where [[Fodor Smackins]] is caught. Elite ones wear gold and are not shown.
+
+| Arachnee | Thieving Arachnee | Embroiderer Arachnee |
+|---|---|---|
+| ![Arachnee in One More Gate](<Arachnee - One More Gate model.webp>) | ![Thieving Arachnee in One More Gate](<Thieving Arachnee - One More Gate model.webp>) | ![Embroiderer Arachnee in One More Gate](<Embroiderer Arachnee - One More Gate model.webp>) |
+
+*Pictures: One More Gate, © Ankama. Not under the vault's license. Put together from the game's files.*
+
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |

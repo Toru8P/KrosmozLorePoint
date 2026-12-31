@@ -15,6 +15,8 @@ status: unknown
 era: "Age of the Dofus"
 first_seen: "[[DOFUS Monster: Le Chevalier Noir]]"
 summary: "A costume and title worn by several people; Tenebre became one"
+in_wakfu: only named
+in_dofus: named
 ---
 # Black Knight
 
@@ -24,6 +26,8 @@ summary: "A costume and title worn by several people; Tenebre became one"
 
 | | |
 |---|---|
+| In WAKFU | Named in texts. We found no place where you meet them |
+| In DOFUS | Named in quests or books. Nobody has checked if you can meet them |
 | Kind | Unknown |
 | People or class | Unknown |
 | Family | Unknown |

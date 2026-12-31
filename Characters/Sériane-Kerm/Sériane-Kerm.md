@@ -15,6 +15,8 @@ first_seen: "[[DOFUS (MMORPG)]]"
 kind: mortal
 status: dead
 summary: "Iop's servant in the war of the gods, killed by Sram"
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Sériane-Kerm
 
@@ -24,6 +26,8 @@ summary: "Iop's servant in the war of the gods, killed by Sram"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | Mortal |
 | People or class | Unknown |
 | Family | Unknown |

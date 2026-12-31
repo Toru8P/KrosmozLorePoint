@@ -11,6 +11,7 @@ about: ["[[Ebony Dofus]]", "[[Draconiros]]"]
 status: official
 source: "[DOFUS patch notes: 2.49](https://www.dofus.com/fr/mmorpg/actualites/maj/940032-songes-infinis)"
 summary: "The sixth primordial Dofus arrives."
+big: true
 ---
 # DOFUS adds the Ebony Dofus
 

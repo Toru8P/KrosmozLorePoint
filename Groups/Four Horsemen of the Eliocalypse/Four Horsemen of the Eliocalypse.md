@@ -48,8 +48,9 @@ The prophecy of Senga Rettun announced them, in a chain of events that begins wi
 | 7 | Servitude says their present incarnation was born of recent events, but they have existed since souls flooded down to fill the Krosmoz | [[Servitude]] | Unknown | Unknown | reported | [DOFUS quest dialogue: The Root of All Evil](https://dofuswiki.fandom.com/wiki/The_Root_of_All_Evil) (game text copied on the Dofus Wiki) |
 | 8 | At the cave of their source of power, a Horseman says no one gets near the pact without the Horsemen being warned | [[Four Horsemen of the Eliocalypse]] | Unknown | Unknown | reported | [DOFUS quest dialogue: The Root of All Evil](https://dofuswiki.fandom.com/wiki/The_Root_of_All_Evil) (game text copied on the Dofus Wiki) |
 | 9 | Commander Chay Gevaria says the Garri-Yeros rebels were Twelvians who joined War during the Eliocalypse, then regained their minds and turned on War | [[War]] | Unknown | Eliocalypse | reported | [DOFUS quest dialogue: Journey to the End of Externam](https://dofuswiki.fandom.com/wiki/Journey_to_the_End_of_Externam) (game text copied on the Dofus Wiki) |
-| 10 | Maysial concludes that the Horsemen are behind the coming war between Bonta and the Kanigs | [[Four Horsemen of the Eliocalypse]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Warpaths](https://dofuswiki.fandom.com/wiki/Warpaths) (game text copied on the Dofus Wiki) |
+| 10 | Maysial concludes that the Horsemen are behind the coming war between Bonta and the [[Kanigs]] | [[Four Horsemen of the Eliocalypse]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Warpaths](https://dofuswiki.fandom.com/wiki/Warpaths) (game text copied on the Dofus Wiki) |
 | 11 | Maysial says no trace of this Cania war exists in past or future; it is a war that was never supposed to happen | [[Four Horsemen of the Eliocalypse]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Warpaths](https://dofuswiki.fandom.com/wiki/Warpaths) (game text copied on the Dofus Wiki) |
+| 12 | Draconiros calls the Horsemen seen in the dream crucible echoes of a dream lost in time, so fleeting it has vanished from memory | [[Draconiros]], [[Four Horsemen of the Eliocalypse]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Four Against One](https://dofuswiki.fandom.com/wiki/Four_Against_One) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -79,3 +80,4 @@ None found.
 - [DOFUS quest dialogue: The Root of All Evil](https://dofuswiki.fandom.com/wiki/The_Root_of_All_Evil) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: Journey to the End of Externam](https://dofuswiki.fandom.com/wiki/Journey_to_the_End_of_Externam) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: Warpaths](https://dofuswiki.fandom.com/wiki/Warpaths) (game text copied on the Dofus Wiki)
+- [DOFUS quest dialogue: Four Against One](https://dofuswiki.fandom.com/wiki/Four_Against_One) (game text copied on the Dofus Wiki)

@@ -28,7 +28,7 @@ summary: "Epidemic in Amakna that only black Bow Meows survive"
 | | |
 |---|---|
 | Who | [[Zabelle]] |
-| What | Epidemic in Amakna that only black Bow Meows survive |
+| What | Epidemic in Amakna that only black [[Bow Meows]] survive |
 | Why | Unknown; the chronicler suspects but cannot prove the queen and her dragon |
 | When | Mid-420s |
 | Where | [[Amakna]] |

@@ -15,6 +15,8 @@ status: alive
 era: "Era of Wakfu"
 first_seen: "[[Wakfu (TV series)]]"
 summary: "Enutrof ex bounty hunter, mayor and innkeeper of Emelka, Yugo's adoptive father."
+in_wakfu: met
+in_dofus: not checked
 ---
 # Alibert
 
@@ -24,6 +26,8 @@ summary: "Enutrof ex bounty hunter, mayor and innkeeper of Emelka, Yugo's adopti
 
 | | |
 |---|---|
+| In WAKFU | You meet them |
+| In DOFUS | Not checked |
 | Kind | Unknown |
 | People or class | [[Enutrofs\|Enutrof]] |
 | Family | [[Yugo]], [[Adamai]], [[Chibi]], [[Grougaloragran]] (adoptive sons) |
@@ -34,6 +38,31 @@ summary: "Enutrof ex bounty hunter, mayor and innkeeper of Emelka, Yugo's adopti
 | Powers | Fights with a shovel |
 | Appears in | [[Wakfu (TV series)]] |
 
+## In the games
+
+| The model | When you talk to them |
+|---|---|
+| ![Alibert in WAKFU](<Alibert - WAKFU model.webp>) | ![Alibert's portrait in WAKFU](<Alibert - WAKFU dialogue.webp>) |
+
+*Pictures: WAKFU 1.80, © Ankama. Not under the vault's license. The model was put together from the game's files, and the portrait is the one kept there for dialogues.*
+
+| The model in Waven | When you talk to them |
+|---|---|
+| ![Alibert in Waven](<Alibert - Waven model.webp>) | ![Alibert speaks in Waven](<Alibert - Waven dialogue.webp>) |
+
+*Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files. In Waven, the hero of the player can summon this character in a fight, as a companion. You do not play as them.*
+
+| Game and version | Where you meet them | Name of the map | What they do there | What they tell you |
+|---|---|---|---|---|
+| WAKFU 1.80 | [[Emelka]], in [[Amakna]] | Amakna | Is the person to see about the earthquakes, a missing princess and rumours | [[Count Harebourg]] came to him, asked about [[Yugo]] and offered to move all of [[Amakna]] to [[Frigost Island]]. They refused |
+
+### Quests
+
+| Quest | The reason | What you are asked to do | What you get |
+|---|---|---|---|
+| [[Stone Cracklerage (quest)\|Stone Cracklerage]] | Earthquakes shake Amakna | Talk to Alibert, look into the rifts and the angry [[Cracklers]], defeat the Royal Crackler and report to him | 20 Imperfect Token, 15,000 kamas, 474,045 experience |
+| [[Ugliness in the Air (quest)\|Ugliness in the Air]] | Adventurers who went to rescue a princess disappear in the forest of Emelka | Talk to Alibert, then find the voice in the tower | 25,000 kamas, 1,038,715 experience |
+
 ## Story
 
 [[Alibert]] hunted bounties with [[Ruel Stroud|Ruel]] until he let a thief go who only wanted to feed his family. The same day [[Grougaloragran]] left a cradle for him. He raised [[Yugo]], became mayor of [[Emelka]] and cooked a famous Gobball stew. [[Nox]] aged him with time magic in 981 and later set him right.
@@ -42,12 +71,29 @@ summary: "Enutrof ex bounty hunter, mayor and innkeeper of Emelka, Yugo's adopti
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | His stew is called legendary in game text | [[Alibert]] | Unknown | Era of Wakfu | official | [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, key content.16.9734 |
+| 1 | His stew is called legendary in game text | [[Alibert]] | Unknown | Era of Wakfu | official | [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, description of the item “Alibert's Stew” |
 | 2 | Lets a thief, [[Jason]], go and quits bounty hunting | [[Alibert]], [[Ruel Stroud\|Ruel]] | The man only wanted to feed his child | 969 | reported | [Krosmoz FR wiki: Alibert](https://krosmoz.fandom.com/fr/wiki/Alibert) |
 | 3 | Adopts [[Yugo]] after [[Grougaloragran]] picks him | [[Alibert]], [[Grougaloragran]] | The dragon saw a pure soul | 969 | reported | [Krosmoz FR wiki: Alibert](https://krosmoz.fandom.com/fr/wiki/Alibert) |
 | 4 | Is mayor of [[Emelka]] and runs an inn | [[Alibert]] | Elected by villagers | 981 | reported | [Wakfu wiki: Alibert](https://wakfu.fandom.com/wiki/Alibert) |
 | 5 | Is aged by [[Nox]] and then restored | [[Nox]] | Nox wanted Yugo's wakfu, later apologised | 981 | reported | [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) |
 | 6 | Tells [[Yugo]] that his real family is at [[Oma Island]] | [[Alibert]] | The boy's power woke up | 981 | reported | [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) |
+| 7 | Has a birthday on 18 March. The page names no source, see [[Birthdays]] | [[Alibert]] | Unknown | Every year | reported | [WAKFU wiki (wiki.gg): Alibert](https://wakfu.wiki.gg/wiki/Alibert) |
+| 8 | [[Alibert]] is the Clan Member for the whole region of [[Emelka]], besides running his inn and raising little [[Yugo]] | [[Alibert]], [[Yugo]] | Unknown | MMO present | official | WAKFU 1.55 game text, text of a mercenary contract in Emelka. 1.80 no longer has this text ([WAKFU](https://www.wakfu.com/)) |
+
+## Dialogues
+
+| Transcription | Work | With whom | What it is about |
+|---|---|---|---|
+| [[WAKFU - Alibert tells of Count Harebourg's visit]] | [[WAKFU (MMORPG)]] | The player's hero | Harebourg wanted to see [[Yugo]] and to move all Amaknians |
+
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[Almanax - Every Day of the Year\|Almanax, 13 Frauguctor]] | [[Alibert]] once loved Phylis, an [[Eniripsas\|Eniripsa]] | No |
+| [[Almanax - Every Day of the Year\|Almanax, 10 Descendre]] | [[Yugo]] found his powers in [[Alibert]]'s kitchen, when a stew went wrong | No |
 
 ## Names and translations
 
@@ -71,7 +117,8 @@ None found.
 
 ## Sources
 
-- [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, key content.16.9734
+- [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, description of the item “Alibert's Stew”
 - [Krosmoz FR wiki: Alibert](https://krosmoz.fandom.com/fr/wiki/Alibert): biography
 - [Wakfu wiki: Alibert](https://wakfu.fandom.com/wiki/Alibert): biography
 - [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes): episodes
+- [WAKFU wiki (wiki.gg): Alibert](https://wakfu.wiki.gg/wiki/Alibert)

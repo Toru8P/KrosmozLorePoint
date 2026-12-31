@@ -15,6 +15,8 @@ first_seen: "[[DOFUS (MMORPG)]]"
 kind: spirit
 status: unknown
 summary: "Elemental spirit of the wind on Pandala"
+in_wakfu: not named
+in_dofus: named
 ---
 # Wind Spirit
 
@@ -24,6 +26,8 @@ summary: "Elemental spirit of the wind on Pandala"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Named in quests or books. Nobody has checked if you can meet them |
 | Kind | Spirit |
 | People or class | Unknown |
 | Family | Unknown |

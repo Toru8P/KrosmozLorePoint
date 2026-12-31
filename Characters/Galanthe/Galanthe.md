@@ -15,6 +15,8 @@ status: dead
 era: "Age of the Dofus"
 first_seen: "[[Wakfu (TV series)]]"
 summary: "Wife of Noximilien, who left him with the children and drowned with them."
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Galanthe
 
@@ -24,6 +26,8 @@ summary: "Wife of Noximilien, who left him with the children and drowned with th
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | Unknown |
 | People or class | Unknown |
 | Family | [[Nox]] (husband); [[Quartz]], [[Aiguille]], [[Pulsar]]; a sister on the isle of Mayara |

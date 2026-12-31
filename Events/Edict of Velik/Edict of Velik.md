@@ -50,6 +50,7 @@ The book dates the edict 25 Junssidor 643.
 | 1 | The edict was enacted from the Treaty of Six | Six states | Right of conquest | 643 | official | [Edict of Velik](https://api.dofusdb.fr/documents/364) (DOFUS book, via DofusDB) |
 | 2 | Signatories included Bonta, Brakmar, Pandala, Sufokia, Frigost and Amakna | [[Danathor]], [[Oto Mustam]] | Six great states | 643 | official | [Edict of Velik](https://api.dofusdb.fr/documents/364) (DOFUS book, via DofusDB) |
 | 3 | Alliances must be sealed with an alliagem and their name recorded in the register in the Alliance Temple | Alliances | Legal recognition | 643 | official | [Edict of Velik](https://api.dofusdb.fr/documents/364) (DOFUS book, via DofusDB) |
+| 4 | Amayiro says the Edict of Velik limits their room to act and prevents any large-scale action against Brakmar, though harassment is still possible | [[Amayiro]], [[Bonta]], [[Brakmar]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Badges for a Good Cause](https://dofuswiki.fandom.com/wiki/Badges_for_a_Good_Cause) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -74,3 +75,4 @@ None found.
 ## Sources
 
 - [Edict of Velik](https://api.dofusdb.fr/documents/364): facts above
+- [DOFUS quest dialogue: Badges for a Good Cause](https://dofuswiki.fandom.com/wiki/Badges_for_a_Good_Cause) (game text copied on the Dofus Wiki)

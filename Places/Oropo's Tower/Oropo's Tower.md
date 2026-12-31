@@ -40,7 +40,7 @@ Each floor is held by a chosen demigod of a class. It collapses when [[Pin]] is 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
 | 1 | Has twelve floors, one for each future god | [[Oropo]] | To test the heroes and strengthen his followers | 990 | reported | [Krosmoz wiki (FR): Oropo](https://krosmoz.fandom.com/fr/wiki/Oropo); [Krosmoz wiki (FR): Wakfu Saison 3](https://krosmoz.fandom.com/fr/wiki/Wakfu_Saison_3) |
-| 2 | [[Coqueline]], [[Ush Galesh]], [[Black Bump]], [[Arpagone]], [[Dathura]] and Dark Vlad keep floors | [[Brotherhood of the Forgotten]] | The wager | 990 | reported | [Krosmoz wiki (FR): Wakfu Saison 3](https://krosmoz.fandom.com/fr/wiki/Wakfu_Saison_3) |
+| 2 | [[Mishell]], [[Ush Galesh]], [[Black Bump]], [[Arpagone]], [[Dathura]] and Dark Vlad keep floors | [[Brotherhood of the Forgotten]] | The wager | 990 | reported | [Krosmoz wiki (FR): Wakfu Saison 3](https://krosmoz.fandom.com/fr/wiki/Wakfu_Saison_3) |
 | 3 | Evangelyne and Flopin are held in the Eniripsa room at the top | [[Adamai]] | As hostages | 990 | reported | [Krosmoz wiki (FR): Wakfu Saison 3](https://krosmoz.fandom.com/fr/wiki/Wakfu_Saison_3) |
 | 4 | Falls into ruin at the birth of [[Pin]] | [[Pin]] | His power | 990 | reported | [Krosmoz wiki (FR): Oropo](https://krosmoz.fandom.com/fr/wiki/Oropo) |
 

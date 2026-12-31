@@ -7,7 +7,7 @@ severity: minor
 version_a: "A Foggernaut cartographer and dungeon boss in the Sunktuary"
 source_a: "[DOFUS book: Ecce, Man](https://api.dofusdb.fr/documents/370) (DOFUS book, via DofusDB)"
 version_b: "A mercenary who posed as Captain Nautilor, with Gankr"
-source_b: "[[WAKFU (MMORPG)]] 1.63 game text, key content.63.3012"
+source_b: "[[WAKFU (MMORPG)]] 1.63 game text, quest “Nations - Chapter 5 - The Legend of the Sunken Temple - The Heart”"
 official_answer: "None found"
 suggestion: "Keep one dossier until an official link or split appears."
 ruling: open

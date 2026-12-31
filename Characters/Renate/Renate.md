@@ -15,6 +15,8 @@ status: unknown
 era: "Era of Wakfu"
 first_seen: "[[Wakfu (TV series)]]"
 summary: "Sadida named as innkeeper and mayor of Emelka on the French wiki."
+in_wakfu: met
+in_dofus: not checked
 ---
 # Renate
 
@@ -24,6 +26,8 @@ summary: "Sadida named as innkeeper and mayor of Emelka on the French wiki."
 
 | | |
 |---|---|
+| In WAKFU | You meet them |
+| In DOFUS | Not checked |
 | Kind | Unknown |
 | People or class | [[Sadidas\|Sadida]] |
 | Family | Unknown |
@@ -33,6 +37,18 @@ summary: "Sadida named as innkeeper and mayor of Emelka on the French wiki."
 | Died | Unknown |
 | Powers | Unknown |
 | Appears in | [[Wakfu (TV series)]] |
+
+## In the games
+
+| The model | When you talk to them |
+|---|---|
+| ![Renate in WAKFU](<Renate - WAKFU model.webp>) | ![Renate's portrait in WAKFU](<Renate - WAKFU dialogue.webp>) |
+
+*Pictures: WAKFU 1.80, © Ankama. Not under the vault's license. The model was put together from the game's files, and the portrait is the one kept there for dialogues.*
+
+| Game and version | Where you meet them | Name of the map | What they do there | What they tell you |
+|---|---|---|---|---|
+| WAKFU 1.80 | The [[Sadida Kingdom]] | Unknown | Is a subject of the king and asks the hero for help while the king reads [[Otomai]]'s letter | Unknown |
 
 ## Story
 
@@ -45,6 +61,8 @@ The French wiki page is a stub: it names [[Renate]] as innkeeper and mayor of [[
 | 1 | Is listed as innkeeper and mayor of [[Emelka]] | [[Renate]] | Unknown | Unknown | reported | [Krosmoz FR wiki: Renate](https://krosmoz.fandom.com/fr/wiki/Renate) |
 | 2 | Is listed as an ally of the [[Brotherhood of the Tofu]] and enemy of [[Nox]] and [[Qilby]] | [[Renate]] | Unknown | Unknown | reported | [Krosmoz FR wiki: Renate](https://krosmoz.fandom.com/fr/wiki/Renate) |
 | 3 | Lives in the [[Sadida Kingdom]] | [[Renate]] | Unknown | Unknown | reported | [Krosmoz FR wiki: Renate](https://krosmoz.fandom.com/fr/wiki/Renate) |
+| 4 | Is a subject of the Sadida king and needs the hero's help, at a time when the queen has just died and spirits are low | [[Renate]] | The queen's death | MMO present | official | WAKFU 1.80 game text, quest “Sink Into Oblivion” ([WAKFU](https://www.wakfu.com/)) |
+| 5 | Gets a bouquet of Crozolily flowers from the hero | [[Renate]] | A request | MMO present | official | WAKFU 1.80 game text, quest “Sink Into Oblivion” ([WAKFU](https://www.wakfu.com/)) |
 
 ## Names and translations
 

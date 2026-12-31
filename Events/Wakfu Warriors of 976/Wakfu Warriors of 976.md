@@ -16,7 +16,7 @@ who: "The Wakfu Warriors"
 where: "Unknown"
 why: "Unknown"
 status: official
-source: "WAKFU 1.63 game text, key content.16.26272"
+source: "WAKFU 1.63 game text, description of the item “Wakfu Warrior Winner 976”"
 summary: "A title honours great Wakfu Warriors of 976"
 ---
 # Wakfu Warriors of 976
@@ -43,7 +43,7 @@ WAKFU game text names the year: official.
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | A title is for great warriors who proved their worth among the Wakfu Warriors | The Wakfu Warriors | Honour | 976 | official | WAKFU 1.63 game text, key content.16.26272 |
+| 1 | A title is for great warriors who proved their worth among the Wakfu Warriors | The Wakfu Warriors | Honour | 976 | official | WAKFU 1.63 game text, description of the item “Wakfu Warrior Winner 976” |
 
 ## Names and translations
 
@@ -67,5 +67,5 @@ None found.
 
 ## Sources
 
-- WAKFU 1.63 game text, key content.16.26272
+- WAKFU 1.63 game text, description of the item “Wakfu Warrior Winner 976”
 - [Krosmoz wiki FR: year 976](https://krosmoz.fandom.com/fr/wiki/976)

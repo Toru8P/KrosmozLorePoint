@@ -5,7 +5,7 @@ about: ["[[Crimson Dofus]]", "[[Minotoror]]"]
 kind: story
 severity: minor
 version_a: "The Minotoror was entrusted with it"
-source_a: "[The Crimson Dofus](https://api.dofusdb.fr/documents/752) (DOFUS book, via DofusDB); WAKFU 1.63 game text, key content.67.306"
+source_a: "[The Crimson Dofus](https://api.dofusdb.fr/documents/752) (DOFUS book, via DofusDB); WAKFU 1.63 game text, zodiac page of Minotoror"
 version_b: "The Minotot is its true guardian"
 source_b: "[DOFUS quest: Totankama's Treasure](https://api.dofusdb.fr/quest-steps/2143) (DOFUS quest, via DofusDB)"
 official_answer: "None found"

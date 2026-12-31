@@ -30,6 +30,14 @@ Characters, places, looks and ideas a source names as theirs. With links.
 
 Links to `Statements/` notes, one line each. Or: None found.
 
+## Dialogues
+
+Only when a note in `Transcriptions/` names them as a speaker. Otherwise delete this section.
+
+| Transcription | Work | With whom | What it is about |
+|---|---|---|---|
+| [[Transcription note]] | [[Source work]] | [[Name]] | One line |
+
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |

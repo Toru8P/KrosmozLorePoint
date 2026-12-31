@@ -42,6 +42,9 @@ The note of a DOFUS writer says Goblins sow chaos without meaning to and that th
 | 3 | A goblin horde attacked Bontarian outposts; forty knights died | [[Goblins]], [[Bonta]] | Unknown | Time of the Crimson Dawn story | official | [The Crimson Dawn (part 1)](https://api.dofusdb.fr/documents/275) (DOFUS book, via DofusDB) |
 | 4 | Goblin miners demand doubled wages from Bworkemada | [[Goblins]], Bworkemada | The miners feel exploited | Unknown | official | [DOFUS quest step 2513](https://api.dofusdb.fr/quest-steps/2513) |
 | 5 | A note signed H. claims Goblins are essential to the balance of the Krosmoz, which without them would lack the grain of folly that gives the universe its flavour | [[Goblins]] | Unknown | Unknown | official | [DOFUS book: Don't forget the Goblins!](https://api.dofusdb.fr/documents/680) (DOFUS book, via DofusDB) |
+| 6 | Karne Riders are goblins: a blade first forged for them was much too heavy for these weak goblins | Karne Riders, [[Goblins]] | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, description of the item “Nag Rider Blade” ([DOFUS](https://www.dofus.com/)) |
+| 7 | Some goblins wear a bear paw round the neck, a superstition whose origin and meaning everyone has forgotten | [[Goblins]] | Unknown, forgotten | MMO present | official | DOFUS 1.24 (July 2008) game text, description of the item “Bear Paw” ([DOFUS](https://www.dofus.com/)) |
+| 8 | Gobrator, an albino Goblin, says other Goblins mocked and stoned them until the great mage Bworknroll gave them a tamed Trool | Gobrator, Bworknroll | For being white | Unknown | official | DOFUS 1.24 (July 2008) game text, talk of Gobrator ([DOFUS](https://www.dofus.com/)) |
 
 ## Names and translations
 

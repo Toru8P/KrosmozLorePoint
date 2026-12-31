@@ -41,6 +41,9 @@ See the facts below. They come from conversations in the game, so each one says 
 | 2 | King Lheoden says the Rhoarim lived in peace for thousands of seasons, but the drums of war are sounding again | King Lheoden | Unknown | Thousands of seasons | reported | [DOFUS quest dialogue: Three Hearts, One King](https://dofuswiki.fandom.com/wiki/Three_Hearts%2C_One_King) (game text copied on the Dofus Wiki) |
 | 3 | The shaman Sekismeth says the Rhoarim rose from a quarrelsome horde to a proud people, but forgot their bond to Osavora and risk fighting among themselves | Sekismeth | Forgotten spiritual bonds | Unknown | reported | [DOFUS quest dialogue: Three Hearts, One King](https://dofuswiki.fandom.com/wiki/Three_Hearts%2C_One_King) (game text copied on the Dofus Wiki) |
 | 4 | Rhoarim law lets a party to a major dispute challenge the other to a duel, the circle of strife; the king may oppose it | King Lheoden, Grimaslan | Unknown | Unknown | reported | [DOFUS quest dialogue: Three Hearts, One King](https://dofuswiki.fandom.com/wiki/Three_Hearts%2C_One_King) (game text copied on the Dofus Wiki) |
+| 5 | A Rhoarim says their custom is to honour the oddnivores they hunt for their sacrifice, with celebrations, fasting and offerings | [[Rhoarim]] | Predator and prey depend on each other | Unknown | reported | [DOFUS quest dialogue: Remarkable Guest](https://dofuswiki.fandom.com/wiki/Remarkable_Guest) (game text copied on the Dofus Wiki) |
+| 6 | A Rhoarim says their people once also protected the oddnivores from war, starvation and disease, but have since grown more aggressive, and the situation is not improving | [[Rhoarim]] | Unknown | In the past | reported | [DOFUS quest dialogue: Remarkable Guest](https://dofuswiki.fandom.com/wiki/Remarkable_Guest) (game text copied on the Dofus Wiki) |
+| 7 | Kilthari, greatest hunter of the Rhoarim, whom the Voyagers call the Ripper, says their hunting rite is meant to guarantee an abundance of food | [[Rhoarim]], Kilthari | So that their tables remain full | Unknown | reported | [DOFUS quest dialogue: Remarkable Guest](https://dofuswiki.fandom.com/wiki/Remarkable_Guest) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -65,3 +68,4 @@ None found.
 ## Sources
 
 - [DOFUS quest dialogue: Three Hearts, One King](https://dofuswiki.fandom.com/wiki/Three_Hearts%2C_One_King) (game text copied on the Dofus Wiki) 
+- [DOFUS quest dialogue: Remarkable Guest](https://dofuswiki.fandom.com/wiki/Remarkable_Guest) (game text copied on the Dofus Wiki)

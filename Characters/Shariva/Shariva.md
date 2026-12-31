@@ -15,6 +15,8 @@ first_seen: "[[DOFUS (MMORPG)]]"
 kind: god
 status: unknown
 summary: "Self-styled goddess of tumult and perpetual change"
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Shariva
 
@@ -24,6 +26,8 @@ summary: "Self-styled goddess of tumult and perpetual change"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | God |
 | People or class | Unknown |
 | Family | Unknown |
@@ -47,6 +51,7 @@ See the facts below.
 | 3 | Shariva has herself called the goddess of Tumult and is also called the Changing Goddess; her followers call themselves Tumultu-Us, and their goal, the New World Disorder, is a Terra Amakna in perpetual motion | [[Shariva]] | Unknown | Unknown | official | [DOFUS book: The Formation of the Council of Finkertons](https://api.dofusdb.fr/documents/373) (DOFUS book, via DofusDB) |
 | 4 | Her cult seemed stuck, its followers spending more time seeking her favour than spreading upheaval, so she stepped back for a time and changed strategy | [[Shariva]] | Followers were scattered, disorganised and sought her favour more than they acted | Unknown | official | [DOFUS book: The Formation of the Council of Finkertons](https://api.dofusdb.fr/documents/373) (DOFUS book, via DofusDB) |
 | 5 | The Favourites worship Shariva and the Marquis, don a robe after a rite of passage, and are called Masters | Shariva, Favourites | Unknown | Unknown | official | [DOFUS book: Destination: Maelstrom](https://api.dofusdb.fr/documents/561) (DOFUS book, via DofusDB) |
+| 6 | Rikku, Meridia of Disorder, calls Shariva, the goddess of Tumult, his little sister | Rikku, [[Shariva]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Offering for Rikku](https://dofuswiki.fandom.com/wiki/Offering_for_Rikku) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -74,3 +79,4 @@ None found.
 - [DOFUS book: How the Marquis and Shariva Became Acquainted](https://api.dofusdb.fr/documents/374) (DOFUS book, via DofusDB) 
 - [DOFUS book: The Formation of the Council of Finkertons](https://api.dofusdb.fr/documents/373) (DOFUS book, via DofusDB) 
 - [DOFUS book: Destination: Maelstrom](https://api.dofusdb.fr/documents/561) (DOFUS book, via DofusDB) 
+- [DOFUS quest dialogue: Offering for Rikku](https://dofuswiki.fandom.com/wiki/Offering_for_Rikku) (game text copied on the Dofus Wiki)

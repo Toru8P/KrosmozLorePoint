@@ -15,6 +15,8 @@ status: alive
 era: "Era of Wakfu"
 first_seen: "[[Wakfu (TV series)]]"
 summary: "Yugo's Tofu companion, sent with him by Grougaloragran."
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Az
 
@@ -24,6 +26,8 @@ summary: "Yugo's Tofu companion, sent with him by Grougaloragran."
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | Bird |
 | People or class | [[Tofus\|Tofu]] |
 | Family | A mate and five young (special episodes) |
@@ -33,6 +37,14 @@ summary: "Yugo's Tofu companion, sent with him by Grougaloragran."
 | Died | Unknown |
 | Powers | Carried a message in a feather |
 | Appears in | [[Wakfu (TV series)]] |
+
+## In the games
+
+| The model in Waven | The portrait |
+|---|---|
+| ![Az in Waven](<Az - Waven model.webp>) | ![Az's portrait in Waven](<Az - Waven dialogue.webp>) |
+
+*Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files. In Waven, the hero of the player can summon this character in a fight, as a companion. You do not play as them.*
 
 ## Story
 

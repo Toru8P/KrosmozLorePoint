@@ -39,8 +39,10 @@ An institute that survived the ages; the Immaterial University of Bonta was foun
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | The sanctuary survived even the Chaos | [[Huppermages]] | Where gods failed, Huppermages succeeded | Since before the Chaos | official | WAKFU 1.63 game text, key content.75.3383 |
-| 2 | Offers lessons from their most eminent scholars | [[Huppermages]] | Unknown | MMO present | official | WAKFU 1.63 game text, key content.75.3359 |
+| 1 | The sanctuary survived even the Chaos | [[Huppermages]] | Where gods failed, Huppermages succeeded | Since before the Chaos | official | WAKFU 1.63 game text, a talk about Huppermagic School |
+| 2 | Offers lessons from their most eminent scholars | [[Huppermages]] | Unknown | MMO present | official | WAKFU 1.63 game text, talk of Jang Offett |
+| 3 | Faded from memory for decades. The new school was built in front of the ruins of the old one and takes students again | Huppermages | To rebuild their ranks | MMO present | official | WAKFU 1.80 game text, talk and task at the school ([WAKFU](https://www.wakfu.com/)) |
+| 4 | Thomass Edwindu is the master of equipment at the [[Huppermagic School]], in the equipment room upstairs | Thomass Edwindu | Unknown | MMO present | official | WAKFU 1.80 game text, a task at the Huppermage School ([WAKFU](https://www.wakfu.com/)) |
 
 ## Names and translations
 

@@ -15,6 +15,8 @@ status: unknown
 era: "Age of the Dofus"
 first_seen: "[[Dofus (manga)]]"
 summary: "Unnamed dragon that possesses Lukryh Leuk"
+in_wakfu: not named
+in_dofus: not checked
 ---
 # He Who Must Not Be Named
 
@@ -24,6 +26,8 @@ summary: "Unnamed dragon that possesses Lukryh Leuk"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | Dragon |
 | People or class | Unknown |
 | Family | Unknown |

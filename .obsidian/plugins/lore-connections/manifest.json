@@ -1,0 +1,9 @@
+{
+  "id": "lore-connections",
+  "name": "Lore Connections",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Type a word, pick a circle and see what is connected to it. Draws only that note and its connections, so it stays fast. Changes a note only when you set a mark on it yourself.",
+  "author": "KrosmozLorePoint",
+  "isDesktopOnly": false
+}

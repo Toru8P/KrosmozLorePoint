@@ -49,6 +49,7 @@ The book gives Aperirel of the year 463.
 | 2 | [[Silouate]] gives every sick pet a kind of rebirth | [[Silouate]] | It was the only way to stop the plague | 463 | official | [Dofus Touch book 45, Bwak, by Oshimo Bigglip](https://github.com/NelsonJQ/d3-library/blob/main/data/touch/en.json) (via [[Dofus Ingame Library]]) |
 | 3 | He links the resistance of pets to that of the people of [[Amakna]] | [[Silouate]] | To prevent another such plague | 463 | official | [Dofus Touch book 45, Bwak, by Oshimo Bigglip](https://github.com/NelsonJQ/d3-library/blob/main/data/touch/en.json) (via [[Dofus Ingame Library]]) |
 | 4 | Within two weeks pets depend completely on their owners | Pets of [[Amakna]] | A side effect that [[Silouate]] did not foresee | 463 | official | [Dofus Touch book 45, Bwak, by Oshimo Bigglip](https://github.com/NelsonJQ/d3-library/blob/main/data/touch/en.json) (via [[Dofus Ingame Library]]) |
+| 5 | Oshimo Li’Kross Babine says the pet plague made Oshimo ride in from far away on a Tabi to bring knowledge of animals, and then stay | Oshimo Li’Kross Babine | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, talk of Oshimo Li’Kross Babine ([DOFUS](https://www.dofus.com/)) |
 
 ## Names and translations
 

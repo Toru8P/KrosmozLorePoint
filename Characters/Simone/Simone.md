@@ -15,6 +15,8 @@ status: alive
 era: Age of the Dofus
 first_seen: "[[Dofus - The Treasures of Kerubim]]"
 summary: "Kerubim's housekeeper in Astrub who leaves to start a matchmaking agency"
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Simone
 
@@ -24,6 +26,8 @@ summary: "Kerubim's housekeeper in Astrub who leaves to start a matchmaking agen
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | Mortal |
 | People or class | [[Osamodas\|Osamodas]] |
 | Family | Unknown |

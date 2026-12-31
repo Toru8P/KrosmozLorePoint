@@ -24,7 +24,7 @@ summary: "Giant sea creatures linked to Osamodas and the Great Oktapodas"
 | | |
 |---|---|
 | Origin | Unknown |
-| God or creator | [[Osamodas (god)|Osamodas]] (as Great Oktapodas) |
+| God or creator | [[Osamodas (god)\|Osamodas]] (as Great Oktapodas) |
 | Homeland | The seas; Sufokia Bay |
 | Powers | Unknown |
 | Known members | Unknown |
@@ -32,6 +32,19 @@ summary: "Giant sea creatures linked to Osamodas and the Great Oktapodas"
 ## Culture and history
 
 Sadida dressed seductive dolls in Kralove cloth, their males fall for love rods. [[Osamodas (god)|Osamodas]] could take the form of a giant Kralove and was loved as the Great Oktapodas by the sea people, whose statue was found in a cave near Sufokia Bay.
+
+## In the games
+
+| Kralove | Kralaboss |
+|---|---|
+| ![Kralove in WAKFU](<Kralove - WAKFU model.webp>) | ![Kralaboss in WAKFU](<Kralaboss - WAKFU model.webp>) |
+
+*Pictures: WAKFU 1.80, © Ankama. Not under the vault's license. Put together from the game's files.*
+
+| Monster | Name of the map (WAKFU 1.80) |
+|---|---|
+| Kralove | Mollusky Dungeon |
+| Kralaboss | Mollusky Dungeon, Wild Beach |
 
 ## Facts
 
@@ -41,6 +54,16 @@ Sadida dressed seductive dolls in Kralove cloth, their males fall for love rods.
 | 2 | Osamodas can take the form of a Giant Kralove, called Great Oktapodas by sea people | [[Osamodas (god)\|Osamodas]] | Unknown | Ancient times | official | [DOFUS book: Foggernauts' Steam](https://api.dofusdb.fr/documents/317) (DOFUS book, via DofusDB) |
 | 3 | A sanctuary of the Sacred Kralove was forgotten for centuries and found by fishermen | Unnamed fishermen | Shelter from a storm | Unknown | official | [DOFUS book: Foggernauts' Steam](https://api.dofusdb.fr/documents/317) (DOFUS book, via DofusDB) |
 | 4 | A Giant Kralove lair is a place to inspect | Unknown | Unknown | Unknown | official | [DOFUS quest step: Around About Done](https://api.dofusdb.fr/quest-steps/1534) (DOFUS quest, via DofusDB) |
+| 5 | The sailor Mobby Diqueriveurse sliced up the tentacles of the Giant Kralove of Moon Island, known for choking drunken sailors | Mobby Diqueriveurse (French) | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, descriptions of the items “Kralove Cutting Sword” and “Amulet of the Depths” ([DOFUS](https://www.dofus.com/)) |
+| 6 | Captain Machab gutted Grobill Dick (French), the great white Kralove, with a shovel | Captain Machab, Grobill Dick | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, description of the item “Shovel Ijah” ([DOFUS](https://www.dofus.com/)) |
+
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[Almanax - Every Day of the Year\|Almanax, 22 Descendre]] | [[Black Ink]] is a [[Kraloves\|Kralove]] who is captain of a ship without a real crew | No |
 
 ## Names and translations
 

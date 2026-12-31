@@ -48,6 +48,8 @@ The Sufokian Archives date the events to Junssidor 492.
 | 3 | Authorities sought the Osamodas sorcerer Bethel Akarna | Bethel Akarna | He boasted he could bring back Bolgrot | 492 | official | [Sufokian Archives](https://api.dofusdb.fr/documents/468) (DOFUS book, via DofusDB) |
 | 4 | The witch Ayuto declared the evil vanquished | Mama Ayuto | Unknown | 492 | official | [Sufokian Archives](https://api.dofusdb.fr/documents/468) (DOFUS book, via DofusDB) |
 | 5 | The Akarna house was sold after his death that year | Bethel Akarna | Owner died | 492 | official | [Sufokia Land Registries](https://api.dofusdb.fr/documents/469) (DOFUS book, via DofusDB) |
+| 6 | A speaker without a name says the storm came from the fight of the four Guardians of Amakna against Bethel, who perished and was swallowed by the waves | [[Bethel Akarna]], [[Guardians of Amakna]] | Unknown | 492 | reported | [DOFUS quest dialogue: When the Stars Will Be Favourable](https://dofuswiki.fandom.com/wiki/When_the_Stars_Will_Be_Favourable) (game text copied on the Dofus Wiki) |
+| 7 | The Sea Council archive says the council tried to reach the Guardian of the South but she, like the other Guardians of Amakna, seemed nowhere to be found | [[Guardians of Amakna]] | Unknown | Junssidor 492 | reported | [DOFUS quest dialogue: When the Stars Will Be Favourable](https://dofuswiki.fandom.com/wiki/When_the_Stars_Will_Be_Favourable) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -73,3 +75,4 @@ None found.
 
 - [Sufokian Archives](https://api.dofusdb.fr/documents/468): facts above
 - [Sufokia Land Registries](https://api.dofusdb.fr/documents/469): facts above
+- [DOFUS quest dialogue: When the Stars Will Be Favourable](https://dofuswiki.fandom.com/wiki/When_the_Stars_Will_Be_Favourable) (game text copied on the Dofus Wiki)

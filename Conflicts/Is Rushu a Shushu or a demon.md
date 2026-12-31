@@ -5,7 +5,7 @@ about: ["[[Rushu]]", "[[Shushus]]", "[[Demons]]"]
 kind: name
 severity: minor
 version_a: "Rushu is the Shushu King"
-source_a: "WAKFU 1.63 game text, key content.75.3162 ([WAKFU](https://www.wakfu.com/))"
+source_a: "WAKFU 1.63 game text, a talk about Shustuft Crust ([WAKFU](https://www.wakfu.com/))"
 version_b: "Rushu is the Lord of the Demons, a demon of the first generation"
 source_b: "[DOFUS book: Six Dofus](https://api.dofusdb.fr/documents/113)"
 official_answer: "None found"

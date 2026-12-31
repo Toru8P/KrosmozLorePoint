@@ -15,6 +15,8 @@ status: "varies"
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Grey dragon who protected Astrub for two centuries"
+in_wakfu: not named
+in_dofus: named
 ---
 # Ratathrosk
 
@@ -24,6 +26,8 @@ summary: "Grey dragon who protected Astrub for two centuries"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Named in quests or books. Nobody has checked if you can meet them |
 | Kind | dragon |
 | People or class | [[Dragons (people)]] |
 | Family | Unknown |

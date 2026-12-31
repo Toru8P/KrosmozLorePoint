@@ -15,6 +15,8 @@ status: unknown
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Iop bandit known for violence"
+in_wakfu: not named
+in_dofus: met
 ---
 # Eratz
 
@@ -24,6 +26,8 @@ summary: "Iop bandit known for violence"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | You meet them, and can fight them |
 | Kind | Unknown |
 | People or class | [[Iops]] |
 | Family | Unknown |
@@ -33,6 +37,18 @@ summary: "Iop bandit known for violence"
 | Died | Unknown |
 | Powers | Unknown |
 | Appears in | Unknown |
+
+## In the games
+
+| The picture in DOFUS |
+|---|
+| ![Eratz in DOFUS](<Eratz - DOFUS picture.webp>) |
+
+*Picture: DOFUS 1.24, July 2008, © Ankama. Not under the vault’s license. Drawn from the game’s own file.*
+
+| Game and version | Name in the game | Where |
+|---|---|---|
+| DOFUS 1.24 | Eratz the Protester | The game files do not say |
 
 ## Story
 
@@ -68,6 +84,7 @@ None found.
 
 ## Sources
 
+- DOFUS 1.24 (July 2008), the list of the people and monsters of the game ([DOFUS](https://www.dofus.com/))
 - [Iop's Heart](https://api.dofusdb.fr/documents/218) (DOFUS book, via DofusDB)
 - [How to Travel Without Ever Losing Your Way](https://api.dofusdb.fr/documents/128) (DOFUS book, via DofusDB)
 - [DOFUS quest step 2089](https://api.dofusdb.fr/quest-steps/2089) (DOFUS quest, via DofusDB)

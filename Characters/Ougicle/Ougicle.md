@@ -15,6 +15,8 @@ first_seen: "[[DOFUS (MMORPG)]]"
 kind: mortal
 status: unknown
 summary: "Mercenary who changed sides in the War of the Cities"
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Ougicle
 
@@ -24,6 +26,8 @@ summary: "Mercenary who changed sides in the War of the Cities"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | Mortal |
 | People or class | Unknown |
 | Family | Unknown |

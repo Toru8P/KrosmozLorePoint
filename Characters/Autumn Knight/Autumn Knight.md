@@ -15,6 +15,8 @@ status: "dead"
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Hero of Astrub who defied the gods"
+in_wakfu: not named
+in_dofus: named
 ---
 # Autumn Knight
 
@@ -24,6 +26,8 @@ summary: "Hero of Astrub who defied the gods"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Named in quests or books. Nobody has checked if you can meet them |
 | Kind | mortal |
 | People or class | Unknown |
 | Family | Unknown |

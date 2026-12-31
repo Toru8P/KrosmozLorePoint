@@ -40,10 +40,56 @@ Archivist Master Barney. Its bank calls the nation engulfed by the Chaos. It onc
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
 | 1 | Built as Rushu's city | [[Djaul]], [[Brumaire]] | For [[Rushu]] | 24 | reported | [WAKFU wiki: Timeline](https://wakfu.fandom.com/wiki/Timeline) |
-| 2 | Claims strength from its minted kamas and its forges | Master Barney | Recruiting citizens | Era of Wakfu | official | WAKFU 1.63 game text, key content.67.158 |
-| 4 | Closed its borders for a time | Master Barney | Quarrel with neighbours | MMO present | official | WAKFU 1.63 game text, key content.67.152 |
-| 5 | Shushus who escape the Shustuft Crust hide near Djaul's Tooth, and the nation hunts them in spite of its old tie with Djaul | [[Brakmar]], [[Shushus]], [[Djaul]] | They threaten its resources | MMO present | official | WAKFU 1.55 game text, key content.63.2367 |
-| 6 | Most mines of the Sidimote Moors belong to the Winceys (Mondar in French), the family of its Jonk | The Wincey family | Unknown | MMO present | official | WAKFU 1.55 game text, key content.62.2404, content.63.2404 |
+| 2 | Claims strength from its minted kamas and its forges | Master Barney | Recruiting citizens | Era of Wakfu | official | WAKFU 1.63 game text, document “Brakmar” |
+| 4 | Closed its borders for a time | Master Barney | Quarrel with neighbours | MMO present | official | WAKFU 1.63 game text, document “Self-Sufficient Butchery” |
+| 5 | Shushus who escape the Shustuft Crust hide near Djaul's Tooth, and the nation hunts them in spite of its old tie with Djaul | [[Brakmar]], [[Shushus]], [[Djaul]] | They threaten its resources | MMO present | official | WAKFU 1.55 game text, an old quest about Djaul |
+| 6 | Most mines of the Sidimote Moors belong to the Winceys (Mondar in French), the family of its Jonk | The Wincey family | Unknown | MMO present | official | WAKFU 1.55 game text, an old quest about Brakmar |
+| 7 | Trade unions are forbidden: most people who do not work for themselves are in debt to their boss, or slaves | Unknown | Unions go against the values of the nation | MMO present | official | WAKFU 1.80 game text, talks in Brakmar ([WAKFU](https://www.wakfu.com/)) |
+| 8 | Bribery is an old custom with strict rules. People call it "daily contributions" | Unknown | Tradition | MMO present | official | WAKFU 1.80 game text, talks in Brakmar ([WAKFU](https://www.wakfu.com/)) |
+| 9 | Before [[Gobbowl]] became the rage, hitting a Chafer skull with a Shax was very popular. The sport has since been removed from Brakmar's official sports league | Unknown | Gobbowl became popular | Before the MMO present | official | WAKFU 1.80 game text, an item from Brakmar ([WAKFU](https://www.wakfu.com/)) |
+| 17 | Kralaman, a former war chief of [[Brakmar]], fused with a Kralove symbiote. A Walker arrested him by spraying him with liquid soap, his one weakness | Kralaman | Unknown | Unknown | official | WAKFU 1.80 game text, talk about the villains of the secret prison, speaker unnamed ([WAKFU](https://www.wakfu.com/)) |
+| 10 | The voiceless omelette is a cooking speciality of [[Brakmar]] that takes away the eater's voice for a few hours | [[Brakmar]] | Unknown | MMO present | official | WAKFU 1.80 game text, task text ([WAKFU](https://www.wakfu.com/)) |
+| 11 | Brakmarians call the red flowers that grow only where a corpse lies buried the Flowers of Evil | [[Brakmar]] | Unknown | MMO present | official | WAKFU 1.80 game text, task text ([WAKFU](https://www.wakfu.com/)) |
+| 12 | In many homes in [[Brakmar]], Scara horns are used as coat pegs | People of [[Brakmar]] | Unknown | Unknown | official | WAKFU 1.80 game text, description of the item “Scara Horn” ([WAKFU](https://www.wakfu.com/)) |
+| 13 | Many babies in [[Brakmar]] cut their teeth by chewing on Strich beaks | People of [[Brakmar]] | The beaks are very hard | Unknown | official | WAKFU 1.80 game text, description of the item “Strich Beak” ([WAKFU](https://www.wakfu.com/)) |
+| 14 | In [[Brakmar]], children get a piece of coal in their shoes at Kwismas, which is handy for starting fires | Children of [[Brakmar]] | Coal is good for making fire | Kwismas | official | WAKFU 1.80 game text, description of the item “Classic Carbon” ([WAKFU](https://www.wakfu.com/)) |
+| 15 | In [[Brakmar]], the governor who built a great birdcage hung a fine medallion on his best specimen; the place is now the Abandoned Strichery | The governor who built the cage | Unknown | Unknown | official | WAKFU 1.80 game text, description of the item “Royal Strichulet” ([WAKFU](https://www.wakfu.com/)) |
+| 16 | On 1 Descendre, the month of [[Djaul]], the people of [[Brakmar]] share their national winter dish, Stohlen, which is a rare thing for them | People of [[Brakmar]], [[Djaul]] | A winter treat | 1 Descendre, each year | official | WAKFU 1.80 game text, description of the item “Brakmarian Stohlen” ([WAKFU](https://www.wakfu.com/)) |
+| 18 | In [[Brakmar]], Clawbots are sent ahead as scouts in the mines | Clawbots, miners | To avoid firedamp explosions | Unknown | official | WAKFU 1.55 game text, description of a pet colouring. The English of 1.63 says that they light the mines. 1.80 no longer has this text ([WAKFU](https://www.wakfu.com/)) |
+| 19 | The people of [[Brakmar]] use fiery Scaras to keep their forges hot, light their barbecues and warm their beds | The people of Brakmar, Scaras | Unknown | MMO present | official | WAKFU 1.55 game text, text of a mercenary contract in the Bois de Gueule. 1.80 no longer has this text ([WAKFU](https://www.wakfu.com/)) |
+| 20 | The engineers of [[Brakmar]] built barriers called Brakmarian prespics to stop pirates from landing in numbers | Engineers of Brakmar | The few beaches of Brakmar are easy to attack | MMO present | official | WAKFU 1.55 game text, text of a mercenary contract on the coast. 1.80 no longer has this text ([WAKFU](https://www.wakfu.com/)) |
+| 21 | The beer of [[Brakmar]] is known for giving strength. Some try to sell beer stolen from the ghost brewers of the Three Pistes | Brewers of Brakmar | Unknown | MMO present | official | WAKFU 1.55 game text, text of a mercenary contract. 1.80 no longer has this text ([WAKFU](https://www.wakfu.com/)) |
+| 22 | Satirev Refibrom is the great judge of Brakmar | Satirev Refibrom | Unknown | MMO present | official | DOFUS 1.24 (July 2008) game text, descriptions of the items “Threat of the Satirev Refibrom” and “Good Vote Certificate” ([DOFUS](https://www.dofus.com/)) |
+| 23 | Houses in the purest style of [[Brakmar]] have horns | People of [[Brakmar]] | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, description of medium houses of Brakmar ([DOFUS](https://www.dofus.com/)) |
+| 24 | The new people of [[Brakmar]] elected three representatives to govern, one for each great dark cult: [[Djaul]], [[Hecate]] and [[Brumaire]] | [[Djaul]], [[Hecate]], [[Brumaire]] | To govern the city as well as possible | After the city resurfaced | official | DOFUS 1.24 (July 2008) game text, a talk by one of those three representatives, unnamed ([DOFUS](https://www.dofus.com/)) |
+| 25 | A head of [[Brakmar]] says more citizens follow [[Djaul]] and want all things dead, and the head for Djaul’s cult threatens civil war | [[Djaul]], a speaker without a name | The cults differ on how to honour darkness | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk by an unnamed head of Brakmar who represents Brumaire ([DOFUS](https://www.dofus.com/)) |
+| 26 | A speaker found bones of primary demonic animals near the mines, which seem to date from the very first divine war | A speaker without a name | Unknown | The very first divine war, the speaker says it seems | official | DOFUS 1.24 (July 2008) game text, a talk about volcanic activity, speaker without a name ([DOFUS](https://www.dofus.com/)) |
+| 27 | A speaker says the demon Lord raised a new library for [[Brakmar]] in a single night | [[Brakmar]] | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk, speaker without a name of Brakmar ([DOFUS](https://www.dofus.com/)) |
+| 28 | A speaker says [[Brakmar]] was built on an old battlefield | [[Brakmar]] | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, talk of an unnamed dragoturkey rider ([DOFUS](https://www.dofus.com/)) |
+| 29 | The Great Wave took part of its land and many of its crooks. New beliefs and a cult help the city to survive | [[Cult of the Chest-King]] | Unknown | After the [[Great Wave]], about 1000 | official | Waven game text, the opening text about Brakmar ([Waven](https://www.waven-game.com)) |
+| 30 | Its rulers send people to the Arena as a punishment. The guards bring the losers to a secret place, the Bloodhaven | [[Cult of the Chest-King]] | The cult turns their bodies into food | Waven era, about 1010 | official | Waven game text, the scene [[Waven - Moumoune and the cult of the Chest-King]] ([Waven](https://www.waven-game.com)) |
+| 31 | Orphans can count on nobody there. [[Dualine]] grew up in its alleys, then fought in its pits and in its army | [[Dualine]] | To survive | Before the festival of Iop | official | Savara game text in English and French, the stories of the badges ([Savara](https://store.steampowered.com/app/3021630/)) |
+| 32 | Kabrok tells of a cave in Brakmar with lava falls, full of Stalagmotes; it is said a giant Stalagmote leads them, so big that nobody has seen all of it | [[Kabrok]] | Unknown | MMO present | reported | WAKFU 1.94 game text, talk of Kabrok, quest “Smoldering Creatures” ([WAKFU](https://www.wakfu.com/)) |
+| 33 | A skeleton sings there: [[Waven - A skeleton sings in Brakmar]] | A singer without a name | Unknown | Waven era, about 1010 | official | Waven game files, the concert of Brakmar ([Waven](https://www.waven-game.com)) |
+| 34 | A speaker without a name says Brakmar was closed to any exchange with the other cities, so contraband appeared and became a flourishing market | [[Brakmar]] | The city is closed to exchanges with other cities | Unknown | reported | [DOFUS quest dialogue: The Quiproquo](https://dofuswiki.fandom.com/wiki/The_Quiproquo) (game text copied on the Dofus Wiki) |
+| 35 | A speaker in the Brakmar library says the city was destroyed in 554 by the army the hero now serves, that of Bonta, and much of its archives were lost | [[Brakmar]], [[Bonta]] | Unknown | 554 | reported | [DOFUS quest dialogue: If I Had a Hammer...](https://dofuswiki.fandom.com/wiki/If_I_Had_a_Hammer...) (game text copied on the Dofus Wiki) |
+| 36 | A Brakmar speaker says the archives tell of many sewer experiments a few centuries ago, connected with war breaking out again after a brief peace between [[Brakmar]] and [[Bonta]] | [[Brakmar]], [[Bonta]] | Unknown | A few centuries ago | reported | [DOFUS quest dialogue: Sewer Raider](https://dofuswiki.fandom.com/wiki/Sewer_Raider) (game text copied on the Dofus Wiki) |
+
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[Papers from the Sidimote Mines]] | Miners of Brakmar are worked to death and then removed | No |
+| [[Posters of the Nations and Early Adventure Reports]] | How the four nations advertise, and what adventurers brought home from their caves | No |
+| [[Almanax - Every Day of the Year\|Almanax, 13 Martalo]] | The [[Xelors\|Xelor]] Many thought that he could defeat the dragon [[Ignemikhal]] when it attacked [[Brakmar]]. He did not survive | No |
+| [[Almanax - Every Day of the Year\|Almanax, 22 Martalo]] | Danathor was the steward of [[Bonta]], and so hard that some thought he belonged in [[Brakmar]] | No |
+| [[Almanax - Every Day of the Year\|Almanax, 12 Aperirel]] | Against [[Ignemikhal]] [[Brumaire]] raised the 28 strongest dead warriors of [[Brakmar]] | No |
+| [[Almanax - Every Day of the Year\|Almanax, 15 Junssidor]] | The people of [[Brakmar]] wore red wings in honour of [[Rushu]], who has no wings | No |
+| [[Almanax - Every Day of the Year\|Almanax, 28 Septangel]] | [[Brakmar]] left its young recruits alone on the [[Sidimote Moors]]. Whoever found the way back became a soldier | No |
+| [[Almanax - Every Day of the Year\|Almanax, 12 Descendre]] | [[Oto Mustam]] rules [[Brakmar]]. With [[Djaul]] he dreams of destroying [[Bonta]] | No |
+| [[Stories of the Badges in Savara]] | The story of the kris of Dualine | No |
 
 ## Names and translations
 
@@ -55,7 +101,7 @@ None found.
 
 ## Canon conflicts
 
-None found.
+- [[How the three representatives of Brakmar were chosen]]: Elected by the people, or named by the three gods?
 
 ## Community
 
@@ -70,6 +116,10 @@ None found.
 - [Krosmoz wiki FR: Brâkmar](https://krosmoz.fandom.com/fr/wiki/Br%C3%A2kmar)
 - [WAKFU wiki: Brakmar](https://wakfu.fandom.com/wiki/Brakmar)
 - [WAKFU wiki: Timeline](https://wakfu.fandom.com/wiki/Timeline)
-- WAKFU 1.55 game text, key content.63.2367 ([WAKFU](https://www.wakfu.com/))
-- WAKFU 1.55 game text, key content.63.2404 ([WAKFU](https://www.wakfu.com/))
-- WAKFU 1.55 game text, key content.62.2404, content.63.2404 ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.55 game text, an old quest about Djaul ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.55 game text, an old quest about Brakmar ([WAKFU](https://www.wakfu.com/))
+- Savara game text in English and French, the stories of the badges ([Savara](https://store.steampowered.com/app/3021630/))
+- WAKFU 1.94 game text: talks, scenes and quests, in English and French ([WAKFU](https://www.wakfu.com/))
+- [DOFUS quest dialogue: The Quiproquo](https://dofuswiki.fandom.com/wiki/The_Quiproquo) (game text copied on the Dofus Wiki)
+- [DOFUS quest dialogue: If I Had a Hammer...](https://dofuswiki.fandom.com/wiki/If_I_Had_a_Hammer...) (game text copied on the Dofus Wiki)
+- [DOFUS quest dialogue: Sewer Raider](https://dofuswiki.fandom.com/wiki/Sewer_Raider) (game text copied on the Dofus Wiki)

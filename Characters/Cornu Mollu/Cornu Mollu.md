@@ -15,6 +15,8 @@ status: "alive"
 era: "Creation"
 first_seen: "[[Dofus (manga)]]"
 summary: "Evil god born from Iop and a Sadida doll, sealed in masks"
+in_wakfu: not named
+in_dofus: not checked
 ---
 
 # Cornu Mollu
@@ -25,6 +27,8 @@ summary: "Evil god born from Iop and a Sadida doll, sealed in masks"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | God |
 | People or class | [[Gods]] |
 | Family | Son of [[Lacrima]] and [[Iop (god)\|Iop]]; half-brother of [[Goultard]] |

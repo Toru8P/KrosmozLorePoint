@@ -41,6 +41,14 @@ They defend their independence and form temporary alliances.
 |---|---|---|---|---|---|---|
 | 1 | Motto: the universe balances itself even in chaos | [[Aprophetics]] | Faith in Wakfu | Era of Wakfu | reported | [WAKFU wiki: Factions](https://wakfu.fandom.com/wiki/Factions) |
 
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[Leaflets of the Factions after the Chaos]] | Five groups that explain Ogrest's Chaos in five ways | No |
+
 ## Names and translations
 
 None found.

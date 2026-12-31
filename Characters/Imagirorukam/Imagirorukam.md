@@ -15,6 +15,8 @@ status: alive
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Dragon protector of Pandala whose soul split into two"
+in_wakfu: only named
+in_dofus: named
 ---
 # Imagirorukam
 
@@ -24,6 +26,8 @@ summary: "Dragon protector of Pandala whose soul split into two"
 
 | | |
 |---|---|
+| In WAKFU | Named in texts. We found no place where you meet them |
+| In DOFUS | Named in quests or books. Nobody has checked if you can meet them |
 | Kind | Dragon |
 | People or class | Unknown |
 | Family | Split into [[Imagiro]] and [[Orukam]] |
@@ -59,6 +63,7 @@ In an old tale he breathes out all the unsaid words of the mute Pandawa Kian, wh
 | 15 | Pandawa says Imagirorukam separated from the dragon's own Dofus in an enchanted garden to protect it, and entrusted the sanctuary to the goddess before returning to the Astral Plane | [[Imagirorukam]], [[Pandawa (god)\|Pandawa]] | To protect the Dofus from threats | Unknown | reported | [DOFUS quest dialogue: Hand in Hand](https://dofuswiki.fandom.com/wiki/Hand_in_Hand) (game text copied on the Dofus Wiki) |
 | 16 | The Master of Dreams says that, despite the goddess's claims, Pandawa has never been Imagirorukam's best friend; the dragon watched over the island for millennia and they sometimes clashed | Master of Dreams, [[Imagirorukam]], [[Pandawa (god)\|Pandawa]] | Conflicts of interest over the island | For millennia | reported | [DOFUS quest dialogue: Two Breaths, One Inhalation](https://dofuswiki.fandom.com/wiki/Two_Breaths%2C_One_Inhalation) (game text copied on the Dofus Wiki) |
 | 17 | Orukam says that without the Ink Dofus the spirits will drive the Pandawas from the sacred land and many Twelvians will die | Orukam, [[Pandawas]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Under the Northern Lights](https://dofuswiki.fandom.com/wiki/Under_the_Northern_Lights) (game text copied on the Dofus Wiki) |
+| 18 | Ikunochi says the Ink Dofus was long guarded by the Pandissidents of Feudala, and that after the spirits awoke it passed to the Pandora Master, lord of the Pandikazes | The Pandora Master, [[Orukam]] | The awakening of the spirits changed things | Unknown | reported | [DOFUS quest dialogue: Bleeding Ink](https://dofuswiki.fandom.com/wiki/Bleeding_Ink) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -89,3 +94,4 @@ None found.
 - [DOFUS quest dialogue: In this Garden that Unites Us](https://dofuswiki.fandom.com/wiki/In_this_Garden_that_Unites_Us) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: Hand in Hand](https://dofuswiki.fandom.com/wiki/Hand_in_Hand) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: Two Breaths, One Inhalation](https://dofuswiki.fandom.com/wiki/Two_Breaths%2C_One_Inhalation) (game text copied on the Dofus Wiki)
+- [DOFUS quest dialogue: Bleeding Ink](https://dofuswiki.fandom.com/wiki/Bleeding_Ink) (game text copied on the Dofus Wiki)

@@ -15,6 +15,8 @@ status: "alive"
 era: "Era of Wakfu"
 first_seen: "[[Wakfu (TV series)]] S2"
 summary: "Osamodas princess, wife of Armand and queen of the Sadidas"
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Aurora
 
@@ -24,6 +26,8 @@ summary: "Osamodas princess, wife of Armand and queen of the Sadidas"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | Mortal |
 | People or class | [[Osamodas]] |
 | Family | [[Armand Sheran Sharm]] (husband) |

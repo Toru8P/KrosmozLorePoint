@@ -15,6 +15,8 @@ status: unknown
 era: "Age of the Dofus"
 first_seen: "[[Wakfu (TV series)]]"
 summary: "Sadida who once visited the Soft Oak"
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Feuille
 
@@ -24,6 +26,8 @@ summary: "Sadida who once visited the Soft Oak"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | Unknown |
 | People or class | [[Sadidas]] |
 | Family | Unknown |

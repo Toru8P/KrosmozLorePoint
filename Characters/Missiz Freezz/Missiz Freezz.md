@@ -15,6 +15,8 @@ status: "alive"
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Xelor smithmagus who forges cold steel for Frigost"
+in_wakfu: only named
+in_dofus: not checked
 ---
 # Missiz Freezz
 
@@ -24,8 +26,10 @@ summary: "Xelor smithmagus who forges cold steel for Frigost"
 
 | | |
 |---|---|
+| In WAKFU | Named in texts. We found no place where you meet them |
+| In DOFUS | Not checked |
 | Kind | mortal |
-| People or class | [[Xelors|Xelor]] |
+| People or class | [[Xelors\|Xelor]] |
 | Family | Husband Victor Freezz (killed by her) |
 | Groups | [[Count Harebourg]]'s craftsmen |
 | Home | [[Frigost Island]], later Sberg |
@@ -50,6 +54,22 @@ She found her husband with another woman, killed them both with summoned hands, 
 | 6 | A poster says enquiries indicate Missiz Freezz is apparently behind the return of the Ice Knight, whose remains, missing since the big freeze, reappeared in armour | [[Missiz Freezz]], Ice Knight | She is apparently after his secrets of cold smithmagic | Unknown | official | [DOFUS book: Wanted: The Ice Knight](https://api.dofusdb.fr/documents/356) (DOFUS book, via DofusDB) |
 | 7 | Moomoo, the Meridia of Forgetfulness, is said to have hidden the Ice Knight's smithmagic secrets, holding Missiz Freezz in check | [[Missiz Freezz]], Moomoo | Unknown | Unknown | official | [DOFUS book: Wanted: The Ice Knight](https://api.dofusdb.fr/documents/356) (DOFUS book, via DofusDB) |
 | 8 | Dazahk's book asks for an end to cursed armour production, the destruction of the Frostforge and her permanent banishment | [[King Dazahk]], [[Missiz Freezz]] | Unnatural forging techniques | Unknown | official | [DOFUS book: King Dazahk's Bible](https://api.dofusdb.fr/documents/565) (DOFUS book, via DofusDB) |
+| 9 | Wanted to rename Frigost "Freezegost". Her last words ask [[Jiva]] why she abandons her, and whether she will always be only the shadow of [[Count Harebourg\|Jacquemart]] | [[Missiz Freezz]], [[Jiva]] | Unknown | MMO present | official | WAKFU 1.80 game text, her words in the fight at her manor ([WAKFU](https://www.wakfu.com/)) |
+| 10 | Her belt was a gift from [[Jiva]]. Her boots helped her to win over the people of Frigost who did not want to serve her | [[Missiz Freezz]], [[Jiva]] | Unknown | Unknown | official | WAKFU 1.80 game text, her belongings ([WAKFU](https://www.wakfu.com/)) |
+| 11 | In the fight at her manor she calls the manor, the village and the island hers, calls those there her children, and has bodies moved to her laboratory | [[Missiz Freezz]] | Unknown | MMO present | official | WAKFU 1.80 game text, her words in the fight at her manor ([WAKFU](https://www.wakfu.com/)) |
+| 12 | [[Jiva]] gave her blessing and certain powers to [[Missiz Freezz]] | [[Jiva]], [[Missiz Freezz]] | Unknown | Unknown | official | WAKFU 1.80 game text, card of the fight effect “Jiva's Blessing” ([WAKFU](https://www.wakfu.com/)) |
+| 13 | [[Missiz Freezz]] has mastered the secrets of unlife and uses them to become more powerful and fearsome | [[Missiz Freezz]] | To grow stronger | MMO present | official | WAKFU 1.80 game text, card of the fight effect “Gruesome Essence” ([WAKFU](https://www.wakfu.com/)) |
+| 14 | Missiz Freezz's account says Erzal learned from her how she trapped used souls to make Armarines, and in exchange revealed secrets of necromancy to her | [[Missiz Freezz]], [[Erzal]] | Erzal asked; she was reluctant at first | During Erzal's stay on Frigost | reported | [DOFUS quest dialogue: Spine-Chilling](https://dofuswiki.fandom.com/wiki/Spine-Chilling) (game text copied on the Dofus Wiki) |
+| 15 | [[Agony the Necromancer\|Agony]] says [[Missiz Freezz]] developed her knowledge of the dark arts under [[Erzal]]'s influence, after Erzal's stop at Harebourg Castle | [[Agony the Necromancer\|Agony]], [[Erzal]], [[Missiz Freezz]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Time to Die](https://dofuswiki.fandom.com/wiki/Time_to_Die) (game text copied on the Dofus Wiki) |
+
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[Me, Missiz Freezz]] | How a betrayed wife became the Ice Warrior, and how she took the Snowbound Village | Yes |
+| [[Almanax - Every Day of the Year\|Almanax, 29 Maysial]] | [[Missiz Freezz]] learned from the smithmagus Hotari Honza. He tore out one of her eyes, and she killed him. She also killed her husband Victor Freezz, who had cheated on her | No |
 
 ## Names and translations
 
@@ -78,3 +98,5 @@ None found.
 - [King Dazahk's Bible](https://api.dofusdb.fr/documents/562): facts above
 - [DOFUS book: Wanted: The Ice Knight](https://api.dofusdb.fr/documents/356) (DOFUS book, via DofusDB)
 - [DOFUS book: King Dazahk's Bible](https://api.dofusdb.fr/documents/565) (DOFUS book, via DofusDB)
+- [DOFUS quest dialogue: Spine-Chilling](https://dofuswiki.fandom.com/wiki/Spine-Chilling) (game text copied on the Dofus Wiki)
+- [DOFUS quest dialogue: Time to Die](https://dofuswiki.fandom.com/wiki/Time_to_Die) (game text copied on the Dofus Wiki)

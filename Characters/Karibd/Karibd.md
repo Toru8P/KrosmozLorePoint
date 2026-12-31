@@ -15,6 +15,8 @@ status: unknown
 era: "Age of the Dofus"
 first_seen: "[[Dofus (manga)]]"
 summary: "With Silar, opened the portal that let Rushu's demons invade"
+in_wakfu: only named
+in_dofus: not checked
 ---
 # Karibd
 
@@ -24,6 +26,8 @@ summary: "With Silar, opened the portal that let Rushu's demons invade"
 
 | | |
 |---|---|
+| In WAKFU | Named in texts. We found no place where you meet them |
+| In DOFUS | Not checked |
 | Kind | Unknown |
 | People or class | Unknown |
 | Family | Shares parents with [[Silar]] |
@@ -33,6 +37,14 @@ summary: "With Silar, opened the portal that let Rushu's demons invade"
 | Died | Unknown |
 | Powers | Unknown |
 | Appears in | Unknown |
+
+## On the cards
+
+| “Karibd” |
+|---|
+| ![The card “Karibd” of the Wakfu TCG](<Karibd - Wakfu TCG card.webp>) |
+
+*Picture: [[Wakfu TCG]], [card “Karibd”](https://www.wtcg-return.fr/cartes/pandala/karibd) of the set Pandala, 2011, drawn by Jérôme Brulin (Vliir). © Ankama. Not under the vault's license.*
 
 ## Story
 
@@ -46,7 +58,16 @@ After their parents died they found a book of [[Eliatropes|Eliatrope]] science, 
 | 2 | They built a portal to the [[Shustuft Crust]], and [[Rushu]] recruited them | [[Karibd]], [[Silar]], [[Rushu]] | Unknown | 20 | reported | [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline) |
 | 3 | A thousand demons came through their portal, and were driven back partly thanks to [[Dark Vlad]] | [[Rushu]], [[Dark Vlad]] | Unknown | 24 | reported | [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline) |
 | 4 | Their confrontation weakened [[Goultard]], which let [[Katar]] take the curse back | [[Goultard]], [[Katar]] | Unknown | Unknown | reported | [Wikipédia FR: Dofus (manfra)](https://fr.wikipedia.org/wiki/Dofus_(manfra)) |
-| 5 | The WAKFU game holds copies of [[Karibd]]'s diary in two parts | [[Karibd]] | Unknown | Unknown | official | WAKFU 1.63 game text, keys content.15.14113 and content.15.14114 |
+| 5 | The WAKFU game holds copies of [[Karibd]]'s diary in two parts | [[Karibd]] | Unknown | Unknown | official | WAKFU 1.63 game text, name of the item “Copy of Karibd's Diary, Part One” and name of the item “Copy of Karibd's Diary, Part Two” |
+| 6 | Let the Shushus invade the [[World of Twelve]], with the help of his brother [[Silar]] | [[Karibd]], [[Silar]], [[Shushus]] | Unknown | 24 | official | [Wakfu TCG, card “Karibd” of the set Pandala](https://www.wtcg-return.fr/cartes/pandala/karibd) |
+
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[Note of Karibd's Descendant]] | A descendant of Karibd dies to lock the fire beasts under Brakmar | No |
 
 ## Names and translations
 
@@ -72,4 +93,5 @@ None found.
 
 - [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline)
 - [Wikipédia FR: Dofus (manfra)](https://fr.wikipedia.org/wiki/Dofus_(manfra))
-- WAKFU 1.63 game text, key content.15.14113
+- WAKFU 1.63 game text, name of the item “Copy of Karibd's Diary, Part One”
+- [Wakfu TCG, card “Karibd” of the set Pandala](https://www.wtcg-return.fr/cartes/pandala/karibd)

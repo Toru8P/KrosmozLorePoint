@@ -43,6 +43,16 @@ The gods wanted [[Primordial Dofus]] to appear, and [[Sram (god)|Sram]] and [[En
 | 4 | An alchemist held all six eggs in his laboratory after the Guardians kept their word | [[Ereziah Melkewel]] | He wanted balance between the six | 6 Aperirel (journal date; no year) | official | [DOFUS book: Alchemist's Journal](https://api.dofusdb.fr/documents/377) (DOFUS book, via DofusDB) |
 | 5 | [[Bellaphones]] change shape near the shell pieces of the six eggs beneath [[The Source]] | [[Bellaphones]] | Unknown | Unknown | official | [DOFUS book: The Bellaphone Lineage](https://api.dofusdb.fr/documents/787) (DOFUS book, via DofusDB) |
 | 6 | The French wiki says a holder of all six would be the equal of a god | Unknown | Unknown | Unknown | reported | [Krosmoz wiki FR: Dofus Primordiaux](https://krosmoz.fandom.com/fr/wiki/Dofus_Primordiaux) |
+| 7 | The same old book says that on the morning after they retired to their lairs, the four elemental dragons were each sitting on an egg | Four elemental dragons | Unknown | When the world was made | official | DOFUS 1.24 (July 2008) game text, book “Fragments Retrouvés, Tome III: The Dragon Era” by Acidrik Fenlapanse ([DOFUS](https://www.dofus.com/)) |
+
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[Extracts from a History of the World]] | Four dates: the first kama, the Primordial Dofus, Ogrest's quest and the Chaos | No |
+| [[Encyclopedia of the Six Primordial Dofus]] | Papa Otomai's book on the dragons and their six eggs | No |
 
 ## Names and translations
 

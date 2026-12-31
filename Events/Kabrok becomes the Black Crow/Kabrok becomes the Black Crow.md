@@ -46,7 +46,7 @@ The [Krosmoz wiki timeline](https://krosmoz.fandom.com/wiki/Timeline) gives year
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
 | 1 | [[Kabrok]] meets [[Miranda]] and defeats an old rival | [[Kabrok]] | Unknown | 961 | reported | [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline), citing Ankama's studio timeline (Wakfu) |
-| 2 | [[Kabrok]] has spent over ten years wandering to stock the shop, says [[Miranda]] | [[Kabrok]] | To offer the best goods | Unknown | official | WAKFU 1.63 game text, key content.75.3083 |
+| 2 | [[Kabrok]] has spent over ten years wandering to stock the shop, says [[Miranda]] | [[Kabrok]] | To offer the best goods | Unknown | official | WAKFU 1.63 game text, talk of Miranda |
 | 3 | [[Kabrok]] and [[Miranda]] meet; WAKFU Heroes: Le Corbeau Noir is set here | [[Kabrok]], [[Miranda]] | Unknown | 961 | official | [Ankama timeline board, photo 6](https://wakfu.fandom.com/zh/wiki/Timeline) |
 
 ## Names and translations
@@ -72,5 +72,5 @@ None found.
 ## Sources
 
 - [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline), citing Ankama's studio timeline (Wakfu)
-- WAKFU 1.63 game text, key content.75.3083
+- WAKFU 1.63 game text, talk of Miranda
 - [[Ankama timeline board]], photo 6: the year

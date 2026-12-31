@@ -15,6 +15,8 @@ status: dead
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Goultard's beloved who died in year 24"
+in_wakfu: only named
+in_dofus: not checked
 ---
 # Algathe
 
@@ -24,6 +26,8 @@ summary: "Goultard's beloved who died in year 24"
 
 | | |
 |---|---|
+| In WAKFU | Named in texts. We found no place where you meet them |
+| In DOFUS | Not checked |
 | Kind | Mortal |
 | People or class | Unknown |
 | Family | Beloved of [[Goultard]] |

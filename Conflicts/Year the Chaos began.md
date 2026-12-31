@@ -5,7 +5,7 @@ about: ["[[Ogrest's Chaos]]", "[[The great flood]]"]
 kind: date
 severity: major
 version_a: "790 (in-game history book)"
-source_a: "WAKFU 1.63 game text, key content.67.836"
+source_a: "WAKFU 1.63 game text, extracts from a history of the world"
 version_b: "789 (wikis)"
 source_b: "[WAKFU wiki: Timeline](https://wakfu.fandom.com/wiki/Timeline)"
 official_answer: "Game book: the Chaos reigned in 790; the Dofus were already sought in 665"

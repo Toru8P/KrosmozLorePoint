@@ -15,6 +15,8 @@ status: unknown
 era: "Era of Wakfu"
 first_seen: "[[WAKFU (MMORPG)]]"
 summary: "King of the Whisperers before Shhhudoku; he hid the Last Melody"
+in_wakfu: only named
+in_dofus: not checked
 ---
 # Shhhudomoan
 
@@ -24,11 +26,13 @@ summary: "King of the Whisperers before Shhhudoku; he hid the Last Melody"
 
 | | |
 |---|---|
+| In WAKFU | Named in texts. We found no place where you meet them |
+| In DOFUS | Not checked |
 | Kind | Creature |
 | People or class | [[Whisperers]] |
 | Family | Unknown |
 | Groups | Unknown |
-| Home | [[Shhhudoku Island]] (our reading; the scroll names no place) |
+| Home | Unknown; the scroll names no place |
 | Born | Unknown |
 | Died | Unknown |
 | Powers | Whisperers can bewitch minds with sound |
@@ -45,6 +49,14 @@ He tells this himself in a memory scroll. He taught his people to be careful and
 | 1 | He was king before [[King Shhhudoku]] | [[Shhhudomoan]], [[King Shhhudoku]] | Unknown | Before the reign of Shhhudoku | official | [WAKFU book 384, The Last Melody, page 1065](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]]) |
 | 2 | He hid the Last Melody of his people | [[Shhhudomoan]] | To keep it from [[King Shhhudoku]], who was about to overthrow him | Shortly before he lost the throne | official | [WAKFU book 384, The Last Melody, page 1065 and 1069](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]]) |
 | 3 | He wanted the [[Whisperers]] to give up mind control and to live and trade with humans | [[Shhhudomoan]], [[Whisperers]] | He believed their real strength is harmony with other species | Shortly before he lost the throne | official | [WAKFU book 384, The Last Melody, page 1069](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]]) |
+
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[Scrolls of the Whisperers]] | How the Whisperers fled, enslaved the Cracklers and lost their old king's secret | Yes |
 
 ## Names and translations
 

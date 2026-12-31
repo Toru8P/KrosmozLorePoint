@@ -15,6 +15,8 @@ status: alive
 era: Primitive Age
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "White dragon of the Ivory Dofus, called the Wise"
+in_wakfu: met
+in_dofus: named
 ---
 # Dardondakal
 
@@ -24,6 +26,8 @@ summary: "White dragon of the Ivory Dofus, called the Wise"
 
 | | |
 |---|---|
+| In WAKFU | You meet the spirit, an echo of the dragon |
+| In DOFUS | Named in quests or books. Nobody has checked if you can meet them |
 | Kind | Dragon |
 | People or class | [[Dragons (people)]] |
 | Family | Child of [[Helioboros]] |
@@ -55,6 +59,12 @@ Seduced by the doll Ibago he laid the [[Ivory Dofus]]. In 132 Hyrkul hunted and 
 | 11 | Osamodas's disciples used to be allowed to perform sacred rites before Dardondakal's skull in Brakmar; that is over | [[Dardondakal]], [[Brakmar]] | Unknown | In the past | reported | [DOFUS quest dialogue: The White Dragon](https://dofuswiki.fandom.com/wiki/The_White_Dragon) (game text copied on the Dofus Wiki) |
 | 12 | A Sacrier in Externam says Hyrkul sent them to warn the adventurer off, because Hyrkul wants Dardondakal to stay dead | [[Hyrkul]], [[Dardondakal]] | Unknown | Unknown | reported | [DOFUS quest dialogue: The Grey Country](https://dofuswiki.fandom.com/wiki/The_Grey_Country) (game text copied on the Dofus Wiki) |
 | 13 | Joris says Dardondakal passed over centuries ago and survives as a spirit that shows himself only when he wishes | [[Dardondakal]], [[Joris Jurgen]] | Unknown | Centuries ago | reported | [DOFUS quest dialogue: The White Dragon](https://dofuswiki.fandom.com/wiki/The_White_Dragon) (game text copied on the Dofus Wiki) |
+| 14 | A spirit that is only an echo of the former power and character of Dardondakal appears before the hero and speaks in the hero’s thoughts. It says that without light there is no shadow | [[Dardondakal]], the hero | Unknown | MMO present | official | WAKFU 1.94 game text, talk of the spirit of Dardondakal ([WAKFU](https://www.wakfu.com/)) |
+| 15 | The spirit of Dardondakal sets three trials for [[Bellaphones]] of the Ivory lineage | [[Dardondakal]], [[Bellaphones]] | To make the lineage stronger | MMO present | official | WAKFU 1.94 game text, quests “Ivory Lineage I” to “Ivory Lineage III” ([WAKFU](https://www.wakfu.com/)) |
+| 16 | Thanatena says Leorictus, a mortal who won Dardondakal over with compliments, chained up the Ivory Dofus and with it the dragon | [[Dardondakal]], [[Leorictus]], [[Thanatena]] | The dragon was deceived by flattery | Unknown | reported | [DOFUS quest dialogue: Break-In Enurado](https://dofuswiki.fandom.com/wiki/Break-In_Enurado) (game text copied on the Dofus Wiki) |
+| 17 | Thanatena says a Twelvian finally broke the chains on the Ivory Dofus with the help of Ilyzaelle, but the egg stayed cut off from the world for decades | [[Dardondakal]], [[Ilyzaelle]], [[Thanatena]] | Unknown | Decades | reported | [DOFUS quest dialogue: Break-In Enurado](https://dofuswiki.fandom.com/wiki/Break-In_Enurado) (game text copied on the Dofus Wiki) |
+| 18 | A speaker who overheard King Leorictus and Ilyzaelle says it seems Dardondakal had several Wyrmwells, a key to his deep wisdom, and that they were scattered after he died | [[Dardondakal]], [[Leorictus]], [[Ilyzaelle]] | Unknown | After Dardondakal died | reported | [DOFUS quest dialogue: My Memory's Gone to Pieces](https://dofuswiki.fandom.com/wiki/My_Memory%27s_Gone_to_Pieces) (game text copied on the Dofus Wiki) |
+| 19 | Dardondakal says Thanatena, queen of Externam, wants to keep him in her kingdom for a reason that escapes him | [[Dardondakal]], [[Thanatena]] | Unknown to Dardondakal | After more than five centuries of death | reported | [DOFUS quest dialogue: Passing Test](https://dofuswiki.fandom.com/wiki/Passing_Test) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -62,7 +72,7 @@ None found.
 
 ## Changes by version
 
-None found.
+[[Bellaphones become champions of the dragons]]
 
 ## Canon conflicts
 
@@ -86,3 +96,7 @@ None found.
 - [DOFUS book: Joris's Notes](https://api.dofusdb.fr/documents/756) (DOFUS book, via DofusDB)
 - [DOFUS quest dialogue: The White Dragon](https://dofuswiki.fandom.com/wiki/The_White_Dragon) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: The Grey Country](https://dofuswiki.fandom.com/wiki/The_Grey_Country) (game text copied on the Dofus Wiki)
+- WAKFU 1.94 game text, talk of the spirit of Dardondakal and quests of the Ivory lineage ([WAKFU](https://www.wakfu.com/))
+- [DOFUS quest dialogue: Break-In Enurado](https://dofuswiki.fandom.com/wiki/Break-In_Enurado) (game text copied on the Dofus Wiki)
+- [DOFUS quest dialogue: My Memory's Gone to Pieces](https://dofuswiki.fandom.com/wiki/My_Memory%27s_Gone_to_Pieces) (game text copied on the Dofus Wiki)
+- [DOFUS quest dialogue: Passing Test](https://dofuswiki.fandom.com/wiki/Passing_Test) (game text copied on the Dofus Wiki)

@@ -52,6 +52,7 @@ The book states the year in its title: official.
 | 4 | Listed under On This Day: [[Brakmar]] lost the battle of the Good-for-Nothings | [[Brakmar]] | Unknown | Unknown | official | [DOFUS book: Almanax Archives - Year 113 (excerpt)](https://api.dofusdb.fr/documents/594) (DOFUS book, via DofusDB) |
 | 5 | [[Crocabulia]] broke a horn fighting the dragon [[Tyzerion]] | [[Crocabulia]] | Their fight | Unknown | official | [DOFUS book: Almanax Archives - Year 113 (excerpt)](https://api.dofusdb.fr/documents/594) (DOFUS book, via DofusDB) |
 | 6 | [[Ulgrude]] struck Gaspard the Braggart's house with lightning | [[Ulgrude]] | Gaspard bragged once too often | Unknown | official | [DOFUS book: Almanax Archives - Year 113 (excerpt)](https://api.dofusdb.fr/documents/594) (DOFUS book, via DofusDB) |
+| 7 | Births listed: Mama Ayuto, a witch skilled with a rolling pin, and Will Tell, grandfather of [[Bill Tell]] | Mama Ayuto, Will Tell | Unknown | 21 Martalo, year unknown | official | [DOFUS book: Almanax Archives - Year 113 (excerpt)](https://api.dofusdb.fr/documents/594) (DOFUS book, via DofusDB) |
 
 ## Names and translations
 

@@ -44,10 +44,25 @@ A young Eliatrope learned the rites of adulthood by copying the dance that creat
 | 3 | Their powers include portals, Wakfu beams and solid objects made of Wakfu | [[Eliatropes]] | Link with [[Wakfu]] | Unknown | reported | [Krosmoz wiki FR: Eliatropes](https://krosmoz.fandom.com/fr/wiki/Eliatropes) |
 | 4 | The six first and their twin dragons rule the rest, born in the natural way | [[Council of Six]] | Unknown | Primitive Age | reported | [Krosmoz wiki FR: Phaéris](https://krosmoz.fandom.com/fr/wiki/Pha%C3%A9ris) |
 | 5 | Their first colony stood in the Vili Valley, found under the foundations of [[Astrub]] | [[Eliatropes]] | Unknown | Unknown | official | [DOFUS book 192](https://api.dofusdb.fr/documents/192) (DOFUS book, via DofusDB) |
-| 6 | Each year two young Eliatropes perform the Dance that created the Krosmoz at the Festival of the Dance | [[Eliatropes]] | To pass on the story of creation | Unknown | official | WAKFU 1.63 game text, key content.67.900 |
+| 6 | Each year two young Eliatropes perform the Dance that created the Krosmoz at the Festival of the Dance | [[Eliatropes]] | To pass on the story of creation | Unknown | official | WAKFU 1.63 game text, document “The Dance of the First Breath” |
 | 7 | They invented the [[Zaaps]] | [[Eliatropes]] | Unknown | Unknown | reported | [Krosmoz wiki FR: Zaap](https://krosmoz.fandom.com/fr/wiki/Zaap) |
 | 8 | The children survive in [[Emrub]], where time does not pass | [[Balthazar]] | To save them | -10000 | reported | [WAKFU wiki.gg: Emrub](https://wakfu.wiki.gg/wiki/Emrub) |
 | 9 | Yugo's people can wait there until the world is ready | [[Balthazar]] | Yugo too young and the world not ready | 982 | reported | [Krosmoz wiki FR: Le Peuple Eliatrope](https://krosmoz.fandom.com/fr/wiki/Le_Peuple_Eliatrope) |
+| 10 | They came to this planet after a flight long ago. Most of them do not know it. Only the council does, and [[Qilby]] wants it told | [[Eliatropes]], [[Qilby]] | Unknown | Time of [[Islands of Wakfu]] | official | [[Islands of Wakfu]] (2011) game text, messages of Qilby |
+| 11 | The flowers called Manolias form a network, the Wik-Fi. The Eliatropes talk through it with their Eliacubes | [[Eliatropes]] | Unknown | Time of [[Islands of Wakfu]] | official | [[Islands of Wakfu]] (2011) game text, words of Chibi before a level |
+| 12 | They believe that the souls of their dead become islands beyond the Veils, where the Goddess lives | [[Eliatropes]], [[Great Goddess]] | Unknown | Time of [[Islands of Wakfu]] | official | [[Islands of Wakfu]] (2011) game text, talks of the cube |
+| 13 | Some who were refused the Initiation left and lived on a beach in a sect that worshipped the Platypus | [[Eliatropes]], Shamipus | They were refused, or found their people too violent | Time of [[Islands of Wakfu]] | official | [[Islands of Wakfu]] (2011) game text, talks of the dancers |
+| 14 | Ruins with underground pipes on the island look like Eliatrope work but differ from the usual zaaps | [[Milo Tchatch]], [[Eliatropes]] | Unknown | MMO present | official | WAKFU 1.94 game text, scene with Milo ([WAKFU](https://www.wakfu.com/)) |
+| 15 | Legend says the Akro Belt belonged to an Eliatrope hero who travelled to purify the Krosmoz; in the Wakfu Era a mischievous goblin had it | Akro Belt, Eliatrope hero | Unknown | Era of Wakfu (the goblin) | reported | WAKFU 1.94 game text, quest 'Akro Belt' ([WAKFU](https://www.wakfu.com/)) |
+
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[The Dance of the First Breath]] | The dance with which the Eliatropes retell the creation of the Krosmoz | No |
+| [[Almanax - Every Day of the Year\|Almanax, 29 Novamaire]] | The [[Eliatropes]] made the [[Eliacube]] out of [[Wakfu]], so it glows blue | No |
 
 ## Names and translations
 
@@ -55,7 +70,7 @@ None found.
 
 ## Changes by version
 
-None found.
+[[The series brings the Eliatropes]]
 
 ## Canon conflicts
 
@@ -75,4 +90,5 @@ None found.
 - [Krosmoz wiki FR: Eliatropes](https://krosmoz.fandom.com/fr/wiki/Eliatropes)
 - [Krosmoz wiki FR: Le Peuple Eliatrope](https://krosmoz.fandom.com/fr/wiki/Le_Peuple_Eliatrope)
 - [DOFUS book 192](https://api.dofusdb.fr/documents/192) (DOFUS book, via DofusDB)
-- WAKFU 1.63 game text, key content.67.899-914
+- WAKFU 1.63 game text, archives of the Eliatropes
+- WAKFU 1.94 game text: talks, scenes and quests, in English and French ([WAKFU](https://www.wakfu.com/))

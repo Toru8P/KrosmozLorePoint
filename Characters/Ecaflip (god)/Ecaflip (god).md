@@ -15,6 +15,8 @@ status: "alive"
 era: "Creation"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Gambling cat god of luck"
+in_wakfu: only named
+in_dofus: named
 ---
 
 # Ecaflip (god)
@@ -25,6 +27,8 @@ summary: "Gambling cat god of luck"
 
 | | |
 |---|---|
+| In WAKFU | Named in texts. We found no place where you meet them |
+| In DOFUS | Named in quests, books or items. Nobody has checked if you can meet them |
 | Kind | God |
 | People or class | [[Gods]]; patron of [[Ecaflips]] |
 | Family | Demigod children: [[Kerubim Crepin\|Kerubim]], [[Atcham Crepin\|Atcham]], [[Ush Galesh]] and others (wiki) |
@@ -33,7 +37,15 @@ summary: "Gambling cat god of luck"
 | Born | Unknown (see [[Births of the gods]]) |
 | Died | Unknown |
 | Powers | Chance |
-| Appears in | Unknown |
+| Appears in | [[Krosmaga]] |
+
+## In the games
+
+| The god in KROSMAGA |
+|---|
+| ![Ecaflip in KROSMAGA, after winning a match](<Ecaflip (god) - KROSMAGA.webp>) |
+
+*Picture: KROSMAGA, © Ankama. Not under the vault's license.*
 
 ## Story
 
@@ -53,6 +65,25 @@ Ecaflip is one of the gods who first took shape at [[Incarnam]] ([[Arrival of th
 | 8 | The wiki lists many demigod children, among them [[Kerubim Crepin\|Kerubim]], [[Atcham Crepin\|Atcham]] and [[Ush Galesh]] | [[Ecaflip (god)\|Ecaflip]] | Unknown | Unknown | reported | [Krosmoz wiki FR: Demi-Dieux](https://krosmoz.fandom.com/fr/wiki/Demi-Dieux) |
 | 9 | In Tot's 2008 WAKFU concept, Ecaflip and Sacrier had fused into one god, the Ecrieur | Tot, [[Sacrier (god)\|Sacrier]] | Gods merged to survive without followers (concept) | 2008-06-21 (real date) | staff | [JeuxOnLine interview of Tot, 2008-06-21](https://dofus.jeuxonline.info/article/2048/projets-ankama-interview-tot) |
 | 10 | A tale says the god Ecaflip made a Bow Meow beautiful; it licked its coat off and the flying tufts became stars | [[Ecaflip (god)\|Ecaflip]] | The Bow Meow wanted to shine even brighter | Unknown | official | [DOFUS book: Bow Meow](https://api.dofusdb.fr/documents/326) (DOFUS book, via DofusDB) |
+| 11 | Invents the game Krosmaga for the gods and calls them to a tournament in [[Ingloriom]] | [[Ecaflip (god)\|Ecaflip]] | To brighten up their immortality. The gods cannot fight each other, but others can do it for them | Unknown | official | KROSMAGA game text in English and French, the opening scene and the tournament ([KROSMAGA](https://store.steampowered.com/app/609940/)) |
+| 12 | Catvanna says each statue stands for an Ecaflip, and that its height in Ecaflipus shows how much affection the god Ecaflip has for that one | [[Ecaflip (god)\|Ecaflip]], [[Ecaflips]] | Unknown | MMO present | reported | [DOFUS quest dialogue: Where is Charblie?](https://dofuswiki.fandom.com/wiki/Where_is_Charblie%3F) (game text copied on the Dofus Wiki) |
+
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[Lore Told by Items]] | Small facts about gods, Protectors and places from item descriptions | No |
+| [[Almanax - Every Day of the Year\|Almanax, 30 Martalo]] | Legend: [[Ecaflip (god)\|Ecaflip]] became a god in a fight with a sword made of his own tails | No |
+| [[Almanax - Every Day of the Year\|Almanax, 28 Junssidor]] | In a fight against [[Ush Galesh]], a son of [[Ecaflip (god)\|Ecaflip]], [[Grany Smisse\|Grany]] became a bow meow | No |
+| [[Lines of the Gods and Rushu in KROSMAGA]] | What the gods and [[Rushu]] say to each other during a match, mostly jokes | No |
+
+## Dialogues
+
+| Transcription | Work | With whom | What it is about |
+|---|---|---|---|
+| [[KROSMAGA - Ecaflip invents a game for the gods]] | [[Krosmaga]] | [[Iop (god)\|Iop]], [[Rushu]] | The gods play a game, because they cannot fight each other |
 
 ## Names and translations
 
@@ -86,3 +117,6 @@ None found.
 - [JeuxOnLine interview of Tot, 2008-06-21](https://dofus.jeuxonline.info/article/2048/projets-ankama-interview-tot)
 - [Xelor's Divine Clock](https://api.dofusdb.fr/documents/105) (DOFUS book, via DofusDB)
 - [DOFUS book: Bow Meow](https://api.dofusdb.fr/documents/326) (DOFUS book, via DofusDB)
+- KROSMAGA game text in English and French, the opening scene and the tournament ([KROSMAGA](https://store.steampowered.com/app/609940/))
+- KROSMAGA game text in English and French, the lines of the gods and Rushu ([KROSMAGA](https://store.steampowered.com/app/609940/))
+- [DOFUS quest dialogue: Where is Charblie?](https://dofuswiki.fandom.com/wiki/Where_is_Charblie%3F) (game text copied on the Dofus Wiki)

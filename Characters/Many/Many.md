@@ -15,6 +15,8 @@ status: dead
 era: Age of the Dofus
 first_seen: "[[Dofus (manga)]]"
 summary: "Djaul's Xelor executioner, killed by Arty"
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Many
 
@@ -24,6 +26,8 @@ summary: "Djaul's Xelor executioner, killed by Arty"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | Mortal |
 | People or class | [[Xelors\|Xelor]] |
 | Family | Unknown |
@@ -46,6 +50,7 @@ He helps Djaul question [[Crail]] using the pendulum of Gudule, then hunts [[Ign
 | 2 | Reads Crail's memory with the pendulum of Gudule | [[Many]], [[Crail]] | To find the Crimson Dofus | 350 | reported | [Krosmoz FR: Many](https://krosmoz.fandom.com/fr/wiki/Many) |
 | 3 | Brings Arty his grandfather's severed head | [[Many]], [[Ignemikhal\|Arty]] | The hunt for the egg | 350 | reported | [Krosmoz FR: Many](https://krosmoz.fandom.com/fr/wiki/Many) |
 | 4 | Is killed by the dragon after fleeing to Brakmar | [[Many]], [[Ignemikhal]] | Arty's rage | 350 | reported | [Krosmoz FR: Many](https://krosmoz.fandom.com/fr/wiki/Many) |
+| 5 | Gudule lost his head after a terrible fight with [[Many]]; Gudule’s pendant kept its hypnotic and laxative powers | Gudule, [[Many]] | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, description of the item “Flooey's Clock” ([DOFUS](https://www.dofus.com/)) |
 
 ## Names and translations
 

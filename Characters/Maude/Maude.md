@@ -15,6 +15,8 @@ status: alive
 era: "Era of Wakfu"
 first_seen: "[[Wakfu (TV series)]]"
 summary: "Sram who hides her sex under a mask to play Gobbowl in Brakmar."
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Maude
 
@@ -24,6 +26,8 @@ summary: "Sram who hides her sex under a mask to play Gobbowl in Brakmar."
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | Unknown |
 | People or class | [[Srams\|Sram]] |
 | Family | Love: [[Kriss Krass]] |

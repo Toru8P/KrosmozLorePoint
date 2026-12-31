@@ -54,7 +54,7 @@ Names come from WAKFU 1.94 item names (English, French, Spanish, Portuguese) and
 | [[Boowolves\|Mulou]] | Boowolf | Milubo | Unknown | Milobo | Wolf (loup, lobo) | English puts Boo | WAKFU 1.94 items 5971 |
 | [[Puddlies\|Flaqueux]] | Puddly | Charcoso | Pfützchen | Charcoso | Puddle | Kept | [book 332](https://api.dofusdb.fr/documents/332) |
 | [[Snappers\|Pichons]] | Snappers | Pischis | Fischlein | Pesks | Little fish | English names a fish species | [book 333](https://api.dofusdb.fr/documents/333) |
-| [[Cracklers\|Craqueleur]] | Crackler (also Crackrock) | crujidor | Unknown | Smagador | It cracks | English game text uses two names | WAKFU 1.63 game text, key content.4.3026; WAKFU 1.94 items 9942 |
+| [[Cracklers\|Craqueleur]] | Crackler (also Crackrock) | crujidor | Unknown | Smagador | It cracks | English game text uses two names | WAKFU 1.63 game text, description of a spell about Whisperers; WAKFU 1.94 items 9942 |
 | [[Treechnids\|Abraknyde]] | Treechnid | Abráknido | Unknown | Arvraknídeo | Tree plus arachnid | Kept in all | WAKFU 1.94 items 14842 |
 | [[Kanniballs\|Kanniboul]] | Kanniball | Kaníbola | Unknown | Kanibola | Cannibal plus ball (boule) | Kept | WAKFU 1.94 items 9370 |
 | [[Arachnees\|Arakne]] | Arachnee | Arakna | Unknown | Arakne | Spider | Spelling only | WAKFU 1.94 items 14152 |

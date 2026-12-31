@@ -3,12 +3,12 @@ tags: [source]
 type: source
 aliases: []
 name_en: "Krosmaster Blast"
-name_fr: ""
+name_fr: "Krosmaster Blast"
 name_ru: "Кросмастер: Бласт"
 name_ru_from: "ours"
 medium: board game
 canon: unclear
-release: Unknown
+release: 2019
 release_end: 
 in_world_from: 
 in_world_to: 
@@ -19,11 +19,11 @@ makers:
 languages: ["fr"]
 official_url: ""
 status: reported
-summary: "A Krosmaster game whose name appears in collector listings."
+summary: "Quick Krosmaster game for 2 to 4 players, paid for by a Kickstarter campaign in 2018."
 ---
 # Krosmaster Blast
 
-> A Krosmaster game whose name appears in collector listings.
+> Quick Krosmaster game for 2 to 4 players, paid for by a Kickstarter campaign in 2018.
 
 ## Specification
 
@@ -31,7 +31,7 @@ summary: "A Krosmaster game whose name appears in collector listings."
 |---|---|
 | Medium | board game |
 | Makers | [[Ankama]] |
-| Released | Unknown |
+| Released | 2019 |
 | Parts (seasons, volumes, episodes) | Unknown |
 | Set in | Unknown |
 | Languages | fr (only those seen in the sources) |
@@ -39,7 +39,7 @@ summary: "A Krosmaster game whose name appears in collector listings."
 
 ## Story in short
 
-A collector encyclopedia lists Krosmaster Blast among Ankama goods. Nothing else was found.
+Adventurers compete without end under the eyes of the Twelve [[Gods]], says the Kickstarter page. We found no word about the [[Demons of the Hours]], who hold the fights in the older games.
 
 ## What it adds to the lore
 
@@ -49,7 +49,7 @@ Unknown.
 
 | # | Title (EN) | Title (FR) | Released | What happens | Links |
 |---|---|---|---|---|---|
-| 1 | Krosmaster Blast | Unknown | Unknown | Single work | Unknown |
+| 1 | Krosmaster Blast | Krosmaster Blast | 2019 | Single work | Unknown |
 
 ## Makers
 
@@ -67,8 +67,11 @@ None found.
 
 ## Not known
 
-Date, content, story.
+The exact day: BoardGameGeek says 2019, the Ankama shop March 2020 for the English edition. The rulebook itself was not read.
 
 ## Sources
 
+- [Kickstarter: Krosmaster Blast](https://www.kickstarter.com/projects/ankamaboardgames/krosmaster-blast-a-2-4-player-tactical-skirmish-ga) (read as a search excerpt)
+- [BoardGameGeek: Krosmaster Blast](https://boardgamegeek.com/boardgame/256940/krosmaster-blast) (read as a search excerpt)
+- [Ankama Shop: Krosmaster Blast](https://www.ankama-shop.com/fr/krosmaster/2519-krosmaster-blast.html) (read as a search excerpt)
 - [web page](https://nokazu.com/encyclopedie/krosllection/krosmaster)

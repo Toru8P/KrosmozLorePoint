@@ -15,6 +15,8 @@ status: unknown
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Watcher who abandoned the Dodecariam to save himself, then helped Pandora"
+in_wakfu: only named
+in_dofus: named
 ---
 # Jullier
 
@@ -24,6 +26,8 @@ summary: "Watcher who abandoned the Dodecariam to save himself, then helped Pand
 
 | | |
 |---|---|
+| In WAKFU | Named in texts. We found no place where you meet them |
+| In DOFUS | Named in quests or books. Nobody has checked if you can meet them |
 | Kind | Watcher |
 | People or class | Unknown |
 | Family | Unknown |

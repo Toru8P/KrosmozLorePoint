@@ -11,6 +11,8 @@ about: ["[[Ogrest's Chaos]]", "[[Ogrest]]"]
 status: reported
 source: "[wiki.gg: Update 1.20](https://wakfu.wiki.gg/wiki/Update_1.20)"
 summary: "Chaos events pulled from the game"
+mark: [removed from game]
+big: true
 ---
 # Ogrest's Chaos removed from the game
 

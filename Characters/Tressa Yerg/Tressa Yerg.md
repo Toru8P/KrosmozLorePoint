@@ -15,6 +15,8 @@ status: "unknown"
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Stubbyob queen who broke the Crocodyl invasion at Astrub"
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Tressa Yerg
 
@@ -24,6 +26,8 @@ summary: "Stubbyob queen who broke the Crocodyl invasion at Astrub"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | mortal |
 | People or class | [[Stubbyobs]] |
 | Family | Clan Yerg |

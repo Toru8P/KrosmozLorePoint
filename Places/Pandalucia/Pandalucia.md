@@ -39,17 +39,28 @@ The adventurer wakes there in what they believe to be 976, while the villager Pa
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | The adventurer says it is 976; Pandiego says that the year is 982 | The adventurer, Pandiego de la Vega | A temporal anomaly | 976 or 982 | official | WAKFU 1.80 game text, key content.76.11636, content.75.4732, content.76.11692 |
-| 2 | Its people credit Amalia with saving the valley from the Thirsters, though she says she never left her kingdom | [[Amalia Sheran Sharm]] | A temporal anomaly | Unknown | official | WAKFU 1.80 game text, key quest.pandalousie.05.12, content.75.4702, content.63.4699, content.76.11692 |
-| 3 | People there turn into Thirsters without bamboo milk | [[Pandawas]] | Unknown | MMO present | official | WAKFU 1.80 game text, key quest.pandalousie.01.15 |
-| 4 | The Pandissidents hold the village; Chiv Asregal took over from the crueller bandit Pandora | Chiv Asregal, Pandora (the bandit) | Unknown | MMO present | official | WAKFU 1.80 game text, key content.75.4662, quest.pandalousie.01.13 |
-| 5 | Harebourg makes a deal with the Great Spirit to remove the Pandawas | [[Count Harebourg]] | He wants a new base | About 976 | official | WAKFU 1.80 game text, key quest.pandalousie.04.14, quest.pandalousie.04.15 |
-| 6 | The dead of Pandala are sealed in its cemetery | Ancestors of the [[Pandawas]]; Lab Elfive, the guardian | To keep them out of the world | After [[Ogrest's Chaos]] | official | WAKFU 1.80 game text, key content.75.4648, content.75.4649 |
-| 7 | Its ghosts were enslaved by their old leader, Tanukouï San | Ghost Tanukouï San | His hatred outlived the fall of [[Pandala]] | Since [[Ogrest's Chaos]] | official | WAKFU 1.80 game text, key content.75.4688 |
+| 1 | The adventurer says it is 976; Pandiego says that the year is 982 | The adventurer, [[Pandiego de la Vega]] | A temporal anomaly | 976 or 982 | official | WAKFU 1.80 game text, answer of the hero in a talk about Pandalucia and a talk about Pandalucia |
+| 2 | Its people credit Amalia with saving the valley from the Thirsters, though she says she never left her kingdom | [[Amalia Sheran Sharm]] | A temporal anomaly | Unknown | official | WAKFU 1.80 game text, scene in Pandalucia, a talk about Pandalucia, quest “The Brotherhood of the Tofu?” and answer of the hero in a talk about Pandalucia |
+| 3 | People there turn into Thirsters without bamboo milk | [[Pandawas]] | Unknown | MMO present | official | WAKFU 1.80 game text, scene in Pandalucia |
+| 4 | The Pandissidents hold the village; Chiv Asregal took over from the crueller bandit Pandora | Chiv Asregal, Pandora (the bandit) | Unknown | MMO present | official | WAKFU 1.80 game text, a talk about Pandalucia and scene in Pandalucia |
+| 5 | Harebourg makes a deal with the Great Spirit to remove the Pandawas | [[Count Harebourg]] | He wants a new base | About 976 | official | WAKFU 1.80 game text, scene in Pandalucia |
+| 6 | The dead of Pandala are sealed in its cemetery | Ancestors of the [[Pandawas]]; Lab Elfive, the guardian | To keep them out of the world | After [[Ogrest's Chaos]] | official | WAKFU 1.80 game text, a talk about Pandalucia |
+| 7 | Its ghosts were enslaved by their old leader, Tanukouï San | Ghost Tanukouï San | His hatred outlived the fall of [[Pandala]] | Since [[Ogrest's Chaos]] | official | WAKFU 1.80 game text, a talk about Pandalucia |
 | 8 | Puddah says Padambhalla, the Pandalan name meaning 'place of peaceful inebriation', lies in the dream plane, and the land has as many names as Pandala has peoples | Puddah | Unknown | Unknown | reported | [DOFUS quest dialogue: The Saga of the Pilgrim Monk](https://dofuswiki.fandom.com/wiki/The_Saga_of_the_Pilgrim_Monk) (game text copied on the Dofus Wiki) |
 | 9 | Puddah says a seal that kept the valley in oblivion broke when the travellers arrived; Pandalans will start to dream of it again until it slowly returns to the Material Plane | Puddah | Unknown | Will take time | reported | [DOFUS quest dialogue: The Saga of the Pilgrim Monk](https://dofuswiki.fandom.com/wiki/The_Saga_of_the_Pilgrim_Monk) (game text copied on the Dofus Wiki) |
 | 10 | Zangzang reads in the temple that Empress Ginju was Queen of Pandalucia, though Zangzang says no one is really sure whether she existed | Zangzang, Empress Ginju | Unknown | Unknown | reported | [DOFUS quest dialogue: The Saga of the Pilgrim Monk](https://dofuswiki.fandom.com/wiki/The_Saga_of_the_Pilgrim_Monk) (game text copied on the Dofus Wiki) |
 | 11 | Daimya Hikomi says Empress Ginju is the Daimya's ancestor, and that the Daimya had come to think Pandalucia only a legend | Daimya Hikomi, Empress Ginju | Unknown | Unknown | reported | [DOFUS quest dialogue: The Saga of the Pilgrim Monk](https://dofuswiki.fandom.com/wiki/The_Saga_of_the_Pilgrim_Monk) (game text copied on the Dofus Wiki) |
+| 12 | Its burned forest was once thick bamboo, home to peaceful Blightopards. They grew hostile when the Pandawas cut the bamboo for its milk | Blightopards, [[Pandawas]] | The forest was cut down | Before the MMO present | official | WAKFU 1.80 game text, scene with a smith in Pandalucia ([WAKFU](https://www.wakfu.com/)) |
+| 13 | The people set the forest on fire to drive the Blightopards off and grow new bamboo. The cursed ground has burned ever since. Blightopards and Pandawas died in the flames | [[Pandawas]] | To clean the rotten soil | Before the MMO present | official | WAKFU 1.80 game text, scene with a smith in Pandalucia and a talk in the burned forest ([WAKFU](https://www.wakfu.com/)) |
+| 14 | The Pandissidents were plain bandits at first. Their numbers grew, and in the end they attacked the villagers of [[Pandalucia]], says a swamp dweller | Pandissidents | Unknown | Before the MMO present | official | WAKFU 1.80 game text, talk in the swamp of Pandalucia ([WAKFU](https://www.wakfu.com/)) |
+
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[Minutes of the Conversation with Count Harebourg]] | Harebourg explains why he attacks other nations, and says that he is Xelor's son | No |
 
 ## Names and translations
 
@@ -73,11 +84,9 @@ None found.
 
 ## Sources
 
-- WAKFU 1.80 game text, key content.76.11636, content.75.4732, content.76.11692 ([WAKFU](https://www.wakfu.com/))
-- WAKFU 1.80 game text, key quest.pandalousie.05.12, content.75.4702, content.63.4699, content.76.11692 ([WAKFU](https://www.wakfu.com/))
-- WAKFU 1.80 game text, key quest.pandalousie.01.15 ([WAKFU](https://www.wakfu.com/))
-- WAKFU 1.80 game text, key content.75.4662, quest.pandalousie.01.13 ([WAKFU](https://www.wakfu.com/))
-- WAKFU 1.80 game text, key quest.pandalousie.04.14, quest.pandalousie.04.15 ([WAKFU](https://www.wakfu.com/))
-- WAKFU 1.80 game text, key content.75.4648, content.75.4649 ([WAKFU](https://www.wakfu.com/))
-- WAKFU 1.80 game text, key content.75.4688 ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, answer of the hero in a talk about Pandalucia and a talk about Pandalucia ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, scene in Pandalucia, a talk about Pandalucia, quest “The Brotherhood of the Tofu?” and answer of the hero in a talk about Pandalucia ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, scene in Pandalucia ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, a talk about Pandalucia and scene in Pandalucia ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, a talk about Pandalucia ([WAKFU](https://www.wakfu.com/))
 - [DOFUS quest dialogue: The Saga of the Pilgrim Monk](https://dofuswiki.fandom.com/wiki/The_Saga_of_the_Pilgrim_Monk) (game text copied on the Dofus Wiki)

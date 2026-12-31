@@ -31,13 +31,13 @@ summary: "Dragon egg given for a year of Almanax visits"
 
 ## History
 
-Antyklime Ax rewards anyone who honours every Meridia for a year with this egg.
+[[Antyklime Ax]] rewards anyone who honours every Meridia for a year with this egg.
 
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | An authentic dragon egg given for 365 Calendar Pages | Antyklime Ax | Reward for a year of honouring the Meridia | Unknown | official | [DOFUS quest 1572](https://api.dofusdb.fr/quest-steps/1572) |
+| 1 | An authentic dragon egg given for 365 Calendar Pages | [[Antyklime Ax]] | Reward for a year of honouring the Meridia | Unknown | official | [DOFUS quest 1572](https://api.dofusdb.fr/quest-steps/1572) |
 | 2 | Listed as a real Dofus | Unknown | Unknown | Unknown | reported | [WAKFU wiki.gg: Dofus](https://wakfu.wiki.gg/wiki/Dofus) |
 
 ## Names and translations

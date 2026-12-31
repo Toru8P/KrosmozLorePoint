@@ -53,6 +53,7 @@ The book says one month was enough to build and a year passed before the [[Crims
 | 5 | [[Pouchecot]] says [[Jiva]], [[Menalt]] and they were building [[Bonta]] on 3 Frauguctor of year 25 | [[Pouchecot]], [[Jiva]], [[Menalt]] | To stand against [[Brakmar]] | 3 Frauguctor 25 | official | [DOFUS devblog: Festival of Bonta: Interview with Pouchecot](https://www.dofus.com/en/mmorpg/news/devblog/tickets/437673-festival-bonta-interview-with-pouchecot) |
 | 6 | They build [[Bonta]] | [[Jiva]], [[Menalt]], [[Pouchecot]] | To oppose Brakmar | 25 | reported | [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline), citing Ankama's studio timeline (Dofus) and the archived krosmoz.com page |
 | 7 | [[Bonta]], city of good, is created by [[Jiva]], [[Menalt]] and [[Pouchecot]] | [[Jiva]], [[Menalt]], [[Pouchecot]] | Unknown | 25 | official | [Ankama timeline board, photo 2](https://wakfu.fandom.com/zh/wiki/Timeline) |
+| 8 | The quest given by Feetha Wold says Bonta celebrates its construction on 3 Frauguctor, and that the city council decided to give bread to those who have none all week | [[Bonta]], Feetha Wold | To celebrate the construction of the city | 3 Frauguctor | reported | [DOFUS quest dialogue: Painting the Town Bread](https://dofuswiki.fandom.com/wiki/Painting_the_Town_Bread) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -81,3 +82,4 @@ None found.
 - [Hyrkul's Advent](https://api.dofusdb.fr/documents/119): facts above
 - [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline), citing Ankama's studio timeline (Dofus) and the archived krosmoz.com page
 - [[Ankama timeline board]], photo 2: the year
+- [DOFUS quest dialogue: Painting the Town Bread](https://dofuswiki.fandom.com/wiki/Painting_the_Town_Bread) (game text copied on the Dofus Wiki)

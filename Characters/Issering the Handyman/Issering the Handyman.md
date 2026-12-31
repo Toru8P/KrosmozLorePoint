@@ -15,6 +15,8 @@ status: unknown
 era: "Age of the Dofus"
 first_seen: "[[DOFUS Monster: Le Chevalier Noir]]"
 summary: "A tinkerer who killed Count Saverne, adopted his sons and built the Tormentor"
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Issering the Handyman
 
@@ -24,6 +26,8 @@ summary: "A tinkerer who killed Count Saverne, adopted his sons and built the To
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | Unknown |
 | People or class | Unknown |
 | Family | Adopted the five sons of [[Count Saverne]] |

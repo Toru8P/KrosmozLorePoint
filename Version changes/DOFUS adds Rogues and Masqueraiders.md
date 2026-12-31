@@ -11,6 +11,7 @@ about: ["[[Rogues]]", "[[Masqueraiders]]"]
 status: reported
 source: "[JeuxOnline: Roublards and Zobals open to all](https://dofus.jeuxonline.info/actualite/30652/roublards-zobals-disponibles)"
 summary: "Two classes open to all players of DOFUS."
+big: true
 ---
 # DOFUS adds Rogues and Masqueraiders
 

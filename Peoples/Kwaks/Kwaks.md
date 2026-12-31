@@ -38,7 +38,7 @@ At the [[Pwak]] feast the people of [[Amakna]] take Kwak eggs, which upsets the 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
 | 1 | Amaknians take Kwak eggs at Fleaster | [[Kwaks]], [[Etnop]] | To cook the festival food | Fleaster, between 22 Martalo and 25 Aperirel | official | [Big days for little gods](https://api.dofusdb.fr/documents/675) (DOFUS book, via DofusDB) |
-| 2 | An [[Osamodas]] spell copies the cry of the Kwak to attack | [[Osamodas]] | Unknown | Unknown | official | WAKFU 1.63 game text, key content.4.737 ([WAKFU](https://www.wakfu.com/)) |
+| 2 | An [[Osamodas]] spell copies the cry of the Kwak to attack | [[Osamodas]] | Unknown | Unknown | official | WAKFU 1.63 game text, description of a spell about Kwaks ([WAKFU](https://www.wakfu.com/)) |
 | 3 | Kwaks carried [[Scaraleaves\|Scaraleaf]] wings into the sky for a show over [[Amakna]] | [[Kwaks]] | A day's end firework | Unknown | official | [DOFUS book 22](https://api.dofusdb.fr/documents/22) (DOFUS book, via DofusDB) |
 
 ## Names and translations
@@ -64,5 +64,5 @@ None found.
 ## Sources
 
 - [Big days for little gods](https://api.dofusdb.fr/documents/675) (DOFUS book, via DofusDB)
-- WAKFU 1.63 game text, key content.4.737 ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.63 game text, description of a spell about Kwaks ([WAKFU](https://www.wakfu.com/))
 - [DOFUS book 22](https://api.dofusdb.fr/documents/22) (DOFUS book, via DofusDB)

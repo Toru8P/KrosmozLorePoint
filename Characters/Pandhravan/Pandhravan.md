@@ -15,6 +15,8 @@ status: unknown
 era: Age of the Dofus
 first_seen: "[[Pandala (comic)]]"
 summary: "Young Pandawa hero of the Pandala comics"
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Pandhravan
 
@@ -24,6 +26,8 @@ summary: "Young Pandawa hero of the Pandala comics"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | Mortal |
 | People or class | [[Pandawas\|Pandawa]] |
 | Family | Unknown |

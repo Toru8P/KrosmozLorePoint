@@ -15,6 +15,8 @@ status: unknown
 era: Age of the Dofus
 first_seen: "[[Dofus - The Treasures of Kerubim]]"
 summary: "Bash Squale's son, Joris's friend"
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Tatak
 
@@ -24,6 +26,8 @@ summary: "Bash Squale's son, Joris's friend"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | Mortal |
 | People or class | Unknown |
 | Family | [[Bash Squale]] (father) |

@@ -1,0 +1,223 @@
+/* Colours follow the guide page of the vault (docs/index.html) and the other lore plugins. */
+.lore-report {
+  --lr-bg: #edf5f3; --lr-panel: #fff; --lr-ink: #12302f; --lr-soft: #48625f; --lr-line: #c3d8d3;
+  --lr-accent: #08756b; --lr-on: #fff; --lr-edge: #0f3b39; --lr-focus: #8a5300;
+}
+.theme-dark .lore-report {
+  --lr-bg: #0c1d1d; --lr-panel: #142a2a; --lr-ink: #e2f0ec; --lr-soft: #a3bfb9; --lr-line: #2b4745;
+  --lr-accent: #5fd3c1; --lr-on: #06201e; --lr-edge: #030c0c; --lr-focus: #f0b45c;
+}
+.workspace-leaf-content[data-type="lore-report"] .view-content.lore-report { position: relative; display: flex; flex-direction: column; padding: 0; overflow: hidden; background: var(--lr-bg); color: var(--lr-ink); container-type: inline-size; }
+.lore-report :is(h1, h2, h3, h4) { font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif; color: var(--lr-ink); line-height: 1.25; }
+.lore-report h2 { font-size: 1.4em; margin: 0 0 .3em; }
+.lore-report h2:focus { outline: none; }
+.lore-report h3 { font-size: 1.05em; margin: 0 0 .35em; }
+.lore-report p { margin: 0 0 .5em; overflow-wrap: anywhere; }
+.lore-report a { color: var(--lr-accent); overflow-wrap: anywhere; }
+.lr-soft { color: var(--lr-soft); }
+.lr-warn { color: var(--lr-focus); }
+.lr-foot { margin-top: 14px !important; font-size: .92em; }
+.lr-count { color: var(--lr-soft); font: 400 .85em "Segoe UI", system-ui, sans-serif; }
+
+.lore-report button { height: auto; padding: 6px 14px; background: var(--lr-panel); color: var(--lr-ink); border: 1px solid var(--lr-edge); border-radius: 8px; box-shadow: none; font-size: 1em; cursor: pointer; }
+.theme-dark .lore-report button { border-color: var(--lr-line); }
+.lore-report button:disabled { opacity: .5; cursor: default; }
+.lore-report button.lr-main { background: var(--lr-accent); color: var(--lr-on); border-color: var(--lr-edge); font-weight: 600; box-shadow: 2px 3px 0 var(--lr-edge); }
+.lore-report button.lr-main:active { transform: translate(2px, 3px); box-shadow: none; }
+.lore-report button.lr-name { display: inline; padding: 0; background: none; border: 0; border-radius: 2px; color: var(--lr-accent); font: inherit; white-space: normal; text-align: start; text-decoration: underline; text-underline-offset: .18em; }
+.lore-report :is(button, a, input, summary):focus-visible { outline: 3px solid var(--lr-focus); outline-offset: 2px; }
+.lr-icon { display: inline-flex; flex: none; color: var(--lr-accent); }
+.lr-icon svg { width: 18px; height: 18px; }
+.lr-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin-top: 14px; }
+
+.lr-bar { flex: none; display: flex; flex-wrap: wrap; align-items: flex-start; gap: 8px 10px; padding: 10px 14px; background: var(--lr-panel); border-bottom: 1px solid var(--lr-line); }
+.lore-report input.lr-search { flex: 1 1 200px; min-width: 0; max-width: 420px; height: 36px; padding: 0 12px; background: var(--lr-bg); color: var(--lr-ink); border: 1px solid var(--lr-edge); border-radius: 8px; font-size: 1em; }
+.theme-dark .lore-report input.lr-search { border-color: var(--lr-line); }
+.lore-report input.lr-search::placeholder { color: var(--lr-soft); opacity: 1; }
+.lr-page { flex: 1; min-height: 0; overflow: auto; }
+.lore-report button.lr-row { display: flex; flex-wrap: wrap; justify-content: flex-start; align-items: baseline; gap: 0 10px; width: 100%; padding: 7px 12px; border-color: var(--lr-line); white-space: normal; text-align: start; line-height: 1.4; }
+.lore-report button.lr-row:hover { border-color: var(--lr-accent); }
+.lr-row-name { font-weight: 600; }
+
+/* The corner at the top right: the same rules in all lore plugins, so the tour button never moves. */
+.lr-bar-left { flex: 1 1 0; min-width: 0; min-height: 36px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; }
+.lr-bar-end { flex: none; height: 36px; display: flex; align-items: center; gap: 10px; }
+.lore-report .lr-bar-end button.lr-around { display: inline-flex; align-items: center; gap: 6px; height: 34px; padding: 0 12px; font-size: 15px; line-height: 1; }
+.lr-around span { display: inline-flex; }
+.lr-around svg { width: 17px; height: 17px; }
+.lore-report .lr-bar-end button.lr-theme { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 34px; padding: 0; }
+.lr-theme svg { width: 17px; height: 17px; }
+.lr-langs { display: flex; gap: 2px; }
+.lore-report .lr-langs button { height: 28px; padding: 0 8px; font-size: 13px; line-height: 1; border-color: var(--lr-line); }
+.lore-report .lr-langs button[aria-pressed="true"] { background: var(--lr-accent); color: var(--lr-on); font-weight: 600; }
+
+.lr-tour { position: absolute; inset: 0; z-index: 8; overflow: hidden; }
+.lr-spot { position: absolute; border-radius: 10px; outline: 3px solid var(--lr-accent); box-shadow: 0 0 0 9999px rgba(3, 12, 12, .62); }
+.lr-bubble { position: absolute; width: min(360px, calc(100% - 16px)); padding: 16px 18px; background: var(--lr-panel); border: 2px solid var(--lr-edge); border-radius: 12px; box-shadow: 4px 5px 0 var(--lr-edge); }
+.theme-dark .lr-bubble { border-color: var(--lr-accent); }
+.lore-report .lr-bubble h2 { font-size: 1.2em; margin: 2px 0 .3em; }
+/* Lore Report: three steps on one page. Every control is at least 36 px high, so a finger hits it. */
+.lr-inner { max-width: 860px; margin: 0 auto; padding: 20px 20px 60px; }
+.lore-report h1 { font-size: 1.6em; margin: 0 0 .3em; }
+.lore-report h1:focus { outline: none; }
+.lore-report .lr-group { margin: 22px 0 8px; font-size: 1.15em; }
+/* The three steps: where you are, and the way back. */
+.lore-report ol.lr-steps { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 0 0 14px; padding: 0; list-style: none; font-size: .92em; }
+.lr-steps li { display: flex; align-items: center; gap: 6px; color: var(--lr-soft); }
+.lr-steps li + li::before { content: ""; width: 18px; height: 2px; background: var(--lr-line); }
+.lr-steps li.is-now span { padding: 5px 12px; background: var(--lr-accent); color: var(--lr-on); border-radius: 8px; font-weight: 600; }
+.lr-steps li.is-next span { padding: 5px 4px; }
+.lore-report .lr-inner .lr-steps button { min-height: 32px; padding: 3px 12px; }
+.lr-box { margin: 14px 0; padding: 12px 14px; background: var(--lr-panel); border: 1px solid var(--lr-line); border-radius: 8px; }
+.lr-box > p:last-child { margin-bottom: 0; }
+.lr-box .lr-actions { margin-top: 8px; }
+.lore-report .lr-inner :is(button, select, input[type="text"], input[type="search"]) { box-sizing: border-box; min-height: 36px; box-shadow: none; }
+.lore-report .lr-inner button.lr-name { min-height: 0; }
+.lore-report .lr-inner button.lr-main:active { transform: none; }
+
+.lr-cases { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: 10px; }
+.lore-report button.lr-case { display: flex; align-items: flex-start; gap: 10px; width: 100%; height: auto; padding: 12px 14px; text-align: start; white-space: normal; line-height: 1.35; }
+.lore-report button.lr-case:hover { border-color: var(--lr-accent); }
+.lr-case .lr-icon { margin-top: 2px; }
+.lr-case-words { display: grid; gap: 4px; min-width: 0; }
+.lr-case-words strong { font-size: 1.05em; }
+.lr-case-words span { color: var(--lr-ink); }
+.lr-case-words em { color: var(--lr-soft); font-size: .92em; }
+
+.lr-form { display: grid; gap: 16px; margin-top: 16px; }
+.lr-field { display: grid; gap: 6px; padding: 12px 14px; background: var(--lr-panel); border: 1px solid var(--lr-line); border-radius: 8px; min-width: 0; }
+.lr-label { font-weight: 600; }
+.lr-needed { margin-inline-start: 8px; padding: 1px 7px; border: 1px solid var(--lr-line); border-radius: 8px; color: var(--lr-soft); font-size: .8em; font-weight: 400; white-space: nowrap; }
+.lr-tip { margin: 0 !important; font-size: .92em; }
+.lore-report .lr-field :is(select, input[type="text"], input[type="search"], textarea) { width: 100%; max-width: 100%; padding: 6px 10px; background: var(--lr-bg); color: var(--lr-ink); border: 1px solid var(--lr-edge); border-radius: 8px; font: inherit; }
+.theme-dark .lore-report .lr-field :is(select, input, textarea) { border-color: var(--lr-line); }
+.lore-report .lr-field textarea { min-height: 72px; resize: vertical; line-height: 1.4; }
+.lore-report .lr-field :is(select, input, textarea):focus-visible { outline: 3px solid var(--lr-focus); outline-offset: 2px; box-shadow: none; }
+.lr-hits { display: grid; gap: 6px; }
+.lr-hits:empty, .lr-field p:empty { display: none; }
+/* Where to check it: one card like the others, with its four fields inside. */
+.lr-field.lr-set { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.lr-set > .lr-label, .lr-set > .lr-tip, .lr-set > [data-field="work"], .lr-set > [data-field="where"] { grid-column: 1 / -1; }
+.lore-report .lr-set > .lr-tip { margin-top: -8px !important; }
+.lr-set .lr-field { padding: 0; background: none; border: 0; }
+.lr-set .lr-field .lr-label { font-weight: 400; }
+.lore-report button.lr-hit { justify-content: flex-start; width: 100%; text-align: start; white-space: normal; }
+.lore-report button.lr-hit:hover { border-color: var(--lr-accent); }
+.lr-chosen { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; }
+.lr-chosen .lr-name { font-weight: 600; }
+.lr-field .lr-actions { margin-top: 0; }
+.lr-count.is-over { color: var(--lr-focus); font-weight: 600; }
+.lr-need { min-height: 1.4em; margin: 10px 0 0 !important; color: var(--lr-focus); font-weight: 600; }
+.lr-kept { font-size: .92em; }
+
+.lr-told { margin: 0 !important; padding: 8px 12px; background: var(--lr-bg); border-inline-start: 4px solid var(--lr-accent); border-radius: 4px; }
+.lr-done { margin: 0 !important; font-weight: 600; }
+.lr-meter { height: 6px; background: var(--lr-line); border-radius: 3px; overflow: hidden; }
+.lr-meter > div { height: 100%; background: var(--lr-accent); border-radius: 3px; }
+.lr-piece.is-filled blockquote { border-inline-start-color: var(--lr-accent); }
+.lr-part { border: 1px solid var(--lr-line); border-radius: 8px; background: var(--lr-bg); }
+.lr-part > summary { display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 36px; padding: 4px 12px; font-weight: 600; cursor: pointer; }
+.lr-part > :not(summary) { margin: 0 12px 12px; }
+.lr-piece { display: grid; gap: 6px; }
+.lr-piece blockquote { margin: 0; padding: 4px 10px; border-inline-start: 3px solid var(--lr-line); color: var(--lr-ink); overflow-wrap: anywhere; }
+.lr-lost > summary { color: var(--lr-focus); }
+
+.lr-sheet { margin: 12px 0; padding: 14px 16px; background: var(--lr-panel); border: 1px solid var(--lr-line); border-radius: 8px; }
+.lore-report .lr-sheet h2 { font-size: 1.15em; margin: 0 0 .5em; overflow-wrap: anywhere; }
+.lr-lines { max-height: 46vh; overflow: auto; overflow-wrap: anywhere; }
+.lr-lines > :last-child { margin-bottom: 0; }
+.lore-report .lr-lines h3 { margin: .8em 0 .3em; }
+.lr-lines blockquote { margin: 0 0 .4em; padding: 2px 10px; border-inline-start: 3px solid var(--lr-line); color: var(--lr-soft); }
+.lore-report a.lr-open { display: inline-flex; align-items: center; min-height: 36px; box-sizing: border-box; padding: 4px 14px; background: var(--lr-accent); color: var(--lr-on); border: 1px solid var(--lr-edge); border-radius: 8px; font-weight: 600; text-decoration: none; }
+.lore-report a.lr-open:hover { filter: brightness(1.08); }
+.lore-report .lr-actions a.lr-see { display: inline-flex; align-items: center; min-height: 36px; box-sizing: border-box; padding: 4px 14px; background: var(--lr-panel); color: var(--lr-ink); border: 1px solid var(--lr-line); border-radius: 8px; text-decoration: none; }
+.lore-report .lr-actions a.lr-see:hover { border-color: var(--lr-accent); }
+.lr-again .lr-actions + .lr-actions { margin-top: 6px; }
+.lr-actions > span.lr-warn { align-self: center; }
+.lr-said { min-height: 1.4em; margin: 8px 0 0 !important; font-weight: 600; }
+.lore-report textarea.lr-own { width: 100%; margin: 6px 0; padding: 6px 10px; background: var(--lr-bg); color: var(--lr-ink); border: 1px solid var(--lr-edge); border-radius: 8px; font: inherit; }
+.lr-tick { display: flex; align-items: center; gap: 8px; min-height: 36px; }
+.lr-tick input { width: 18px; height: 18px; margin: 0; }
+.lr-sent { border-color: var(--lr-accent); }
+
+@container (max-width: 560px) {
+  .lr-inner { padding: 14px 12px 60px; }
+  .lr-field, .lr-box, .lr-sheet { padding: 10px; }
+  .lr-actions > :is(button, a) { flex: 1 1 auto; justify-content: center; text-align: center; } /* they share a line where they fit, and fill it */
+  .lore-report .lr-bar-left input.lr-search { flex: 1 1 120px; } /* the search and "Start again" stay on one line */
+  .lr-field.lr-set { grid-template-columns: minmax(0, 1fr); }
+  .lore-report .lr-inner :is(button:not(.lr-name), select, input[type="text"], input[type="search"]) { min-height: 44px; }
+  .lr-part > summary { min-height: 44px; }
+  .lore-report .lr-inner .lr-actions > a { min-height: 44px; }
+}
+
+/* Small movements that say "it worked". They stop when the device asks for less motion, and with the light mode of Lore Home (side.css). */
+@media (prefers-reduced-motion: no-preference) {
+  .lore-report button.lr-case { transition: transform .12s ease-out, border-color .12s ease-out; }
+  .lore-report button.lr-case:hover { transform: translateY(-2px); }
+  .lore-report button.lr-case:active { transform: translateY(0); }
+  .lr-meter > div { transition: width .35s ease-out; }
+  .lr-piece blockquote { transition: border-color .25s ease-out; }
+  .lr-steps li.is-now span { animation: lr-in .25s ease-out; }
+}
+@container (max-width: 700px) {
+  .lr-bar-end { order: -1; flex: 1 0 100%; justify-content: flex-end; }
+  .lr-bar-left { flex: 1 0 100%; }
+}
+/* Trebuchet MS has weak Cyrillic letters */
+.lore-report.is-ru :is(h1, h2, h3, h4) { font-family: "Segoe UI Variable Display", "Segoe UI", system-ui, Roboto, sans-serif; }
+
+/* Movement only where it explains something. The computer can ask for less motion. */
+@media (prefers-reduced-motion: no-preference) {
+  .lr-spot { transition: left .34s ease-out, top .34s ease-out, width .34s ease-out, height .34s ease-out; }
+  .lore-report .is-new { animation: lr-in .22s ease-out; }
+  .lore-report .is-later { animation: lr-from-right .3s ease-out; }
+  .lore-report .is-earlier { animation: lr-from-left .3s ease-out; }
+  .lore-report .is-back { animation: lr-from-left .22s ease-out; }
+}
+@keyframes lr-in { from { opacity: .2; transform: translateY(8px); } }
+@keyframes lr-from-right { from { opacity: 0; transform: translateX(50px); } }
+@keyframes lr-from-left { from { opacity: 0; transform: translateX(-50px); } }
+@keyframes lr-draw { from { transform: scaleY(0); } }
+
+/* >>> One height and one shape for every row of buttons. The same lines stand in all eight lore plugins (rows.css).
+   The menu row is 36 px high, the rows below it 32 px. What belongs together is joined into one piece. */
+.lore-report.lore-report.lore-report :is(.lr-bar, .lr-filters, .lr-thread, .lr-hint, .lr-tools, .lr-zoom) :is(button:not(.lr-name, .lr-work), select, input:not([type="checkbox"])) { box-sizing: border-box; height: 36px; min-height: 0; margin: 0; padding: 0 13px; background-color: var(--lr-panel); color: var(--lr-ink); border: 1px solid var(--row-line); border-radius: 8px; box-shadow: none; font: 400 15px/1 "Segoe UI", system-ui, sans-serif; transform: none; }
+.lore-report.lore-report.lore-report :is(.lr-bar, .lr-filters, .lr-thread, .lr-hint, .lr-tools, .lr-zoom) button:not(.lr-name, .lr-work) { display: inline-flex; align-items: center; justify-content: center; gap: 7px; white-space: nowrap; cursor: pointer; }
+.lore-report.lore-report.lore-report :is(.lr-bar, .lr-filters, .lr-thread, .lr-hint, .lr-tools, .lr-zoom) :is(button.is-square, .is-square button) { width: 36px; padding: 0; }
+.lore-report.lore-report.lore-report :is(.lr-bar, .lr-filters, .lr-thread, .lr-hint, .lr-tools, .lr-zoom) button svg { width: 18px; height: 18px; }
+.lore-report.lore-report.lore-report :is(.lr-bar, .lr-filters) input:not([type="checkbox"]) { background-color: var(--lr-bg); }
+.lore-report.lore-report.lore-report :is(.lr-bar, .lr-filters) select:not(.lr-name) { flex: none; width: auto; max-width: none; appearance: none; padding-inline-end: 34px; background-image: linear-gradient(45deg, transparent 50%, var(--lr-soft) 50%), linear-gradient(-45deg, transparent 50%, var(--lr-soft) 50%); background-position: right 17px center, right 12px center; background-size: 5px 5px; background-repeat: no-repeat; cursor: pointer; }
+.lore-report.lore-report.lore-report :is(.lr-bar, .lr-filters, .lr-thread, .lr-hint, .lr-tools, .lr-zoom) :is(button:not(.lr-name, .lr-work), select, input):hover:not(:disabled) { border-color: var(--lr-accent); }
+.lore-report.lore-report.lore-report :is(.lr-bar, .lr-thread) button:disabled { opacity: 1; color: var(--row-line); cursor: default; }
+.lore-report.lore-report.lore-report .lr-bar button.lr-main:not(.lr-name, .lr-work), .lore-report.lore-report.lore-report .lr-bar button[aria-pressed="true"]:not(.lr-name, .lr-work), .lore-report.lore-report.lore-report .lr-bar button[aria-expanded="true"]:not(.lr-name, .lr-work) { background-color: var(--lr-accent); color: var(--lr-on); border-color: var(--lr-accent); font-weight: 600; }
+.lore-report.lore-report.lore-report .lr-bar button.lr-main:hover { filter: brightness(1.08); }
+.lore-report .lr-bar.lr-bar, .lore-report .lr-bar-left.lr-bar-left { align-items: center; gap: 8px 10px; }
+.lore-report .lr-bar-end.lr-bar-end { gap: 10px; }
+.lore-report.lore-report.lore-report :is(.lr-thread, .lr-hint) :is(button:not(.lr-name, .lr-work)) { height: 32px; font-size: 14px; }
+
+.lore-report { --row-line: color-mix(in srgb, var(--lr-soft) 70%, var(--lr-panel)); }
+.lore-report .lr-bar label { display: inline-flex; align-items: center; gap: 9px; }
+.lore-report .lore-joined { display: inline-flex; flex: none; gap: 0; }
+.lore-report.lore-report.lore-report .lore-joined.lore-joined > :is(button, select) { position: relative; border-radius: 0; }
+.lore-report.lore-report.lore-report .lore-joined.lore-joined:not(.is-tall) > :is(button, select) + :is(button, select) { margin-inline-start: -1px; }
+.lore-report.lore-report.lore-report .lore-joined.lore-joined:not(.is-tall) > :first-child { border-start-start-radius: 8px; border-end-start-radius: 8px; }
+.lore-report.lore-report.lore-report .lore-joined.lore-joined:not(.is-tall) > :last-child { border-start-end-radius: 8px; border-end-end-radius: 8px; }
+.lore-report .lore-joined.is-tall { flex-direction: column; }
+.lore-report.lore-report.lore-report .lore-joined.lore-joined.is-tall > button + button { margin-top: -1px; }
+.lore-report.lore-report.lore-report .lore-joined.lore-joined.is-tall > :first-child { border-radius: 8px 8px 0 0; }
+.lore-report.lore-report.lore-report .lore-joined.lore-joined.is-tall > :last-child { border-radius: 0 0 8px 8px; }
+.lore-report .lore-joined > :hover { z-index: 1; }
+.lore-report .lore-joined > :is([aria-pressed="true"], .lr-main) { z-index: 2; }
+.lore-report .lore-joined > :focus-visible { z-index: 3; }
+.lore-report.lore-report.lore-report .lr-langs > button { padding: 0 10px; font-size: 14px; }
+/* <<< */
+button.lore-easy-button.lore-easy-button { font: 700 15px/1 "Trebuchet MS", "Segoe UI", sans-serif; }
+button.lore-easy-button.lore-easy-button.lore-easy-button[aria-pressed="true"] { text-decoration: underline 2px; text-underline-offset: 4px; }
+body:not(.lore-can-easy) button.lore-easy-button.lore-easy-button { display: none !important; }
+
+/* The line that fills while the notes are read. It waits a moment, so that a quick start shows no flash. */
+.lore-report .lore-load { position: absolute; left: 50%; top: 45%; z-index: 2; width: min(360px, 70%); height: 6px; margin: 0; overflow: hidden; background: var(--lr-line); border-radius: 999px; transform: translateX(-50%); animation: lore-load .2s ease-out .25s backwards; pointer-events: none; }
+.lore-report .lore-load-part { width: 100%; height: 100%; background: var(--lr-accent); transform: scaleX(0); transform-origin: 0 0; transition: transform .16s linear; }
+@keyframes lore-load { from { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .lore-report .lore-load-part { transition: none; } }

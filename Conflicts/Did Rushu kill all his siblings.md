@@ -30,7 +30,7 @@ krosmoz.com Rushu page says all, and the story page says eight plus Mongrelamus 
 
 The wiki says Vaal'Enthia returned through a pact with Corruption ([Krosmoz wiki FR: Démons](https://krosmoz.fandom.com/fr/wiki/D%C3%A9mons)) and the year page says the Reine Cornue was imprisoned instead of killed ([Krosmoz wiki FR: -8000](https://krosmoz.fandom.com/fr/wiki/-8000)).
 
-The game itself supports this side: [[Badd'Luk]] says that Rushu had nine siblings and *tried* to murder them all, that [[Mongrelamus]] survived in a strange form, that [[Vaal'Enthia]] was brought back, and he will not speak of [[Helzbeth]] (WAKFU 1.80 game text, key content.75.5394, content.75.5395, content.75.5405).
+The game itself supports this side: [[Badd'Luk]] says that Rushu had nine siblings and *tried* to murder them all, that [[Mongrelamus]] survived in a strange form, that [[Vaal'Enthia]] was brought back, and he will not speak of [[Helzbeth]] (WAKFU 1.80 game text, talk of Badd'Luk).
 
 ## Possible explanations
 

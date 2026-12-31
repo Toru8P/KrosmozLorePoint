@@ -45,6 +45,7 @@ A harvesting register records yields; the island rework counts it as a zone of i
 | 4 | The Wood Spirit is Plantala's protector | Wood Spirit | Unknown | Unknown | official | [DOFUS quest: Caught in a Thicket of Wrath](https://api.dofusdb.fr/quest-steps/2807) (DOFUS quest, via DofusDB) |
 | 5 | Damadrya says Plantalas attacked because lumberjacks cut bamboo shoots before they matured, which takes three years, after someone organised it for private profit | Damadrya, Kykori | Over-harvesting for profit | Unknown | reported | [DOFUS quest dialogue: Caught in a Thicket of Wrath](https://dofuswiki.fandom.com/wiki/Caught_in_a_Thicket_of_Wrath) (game text copied on the Dofus Wiki) |
 | 6 | The lumberjack boss Kykori had a part in a contraband trade in concentrated bamboo juice sold to the continent, hidden by a copied harvest register | Kykori | Profit | Unknown | reported | [DOFUS quest dialogue: Caught in a Thicket of Wrath](https://dofuswiki.fandom.com/wiki/Caught_in_a_Thicket_of_Wrath) (game text copied on the Dofus Wiki) |
+| 7 | A plantala spirit says the lumberjacks were not always their enemies: there was a time when they respected the forest folk and their land | [[Plantala]] | Unknown | Long ago | reported | [DOFUS quest dialogue: Take Root](https://dofuswiki.fandom.com/wiki/Take_Root) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -72,3 +73,4 @@ None found.
 - [JeuxOnLine, 5 June 2020](https://dofus.jeuxonline.info/actualite/58010/refonte-ile-pandala-premieres-informations): facts above
 - [DOFUS quest: Caught in a Thicket of Wrath](https://api.dofusdb.fr/quest-steps/2807) (DOFUS quest, via DofusDB)
 - [DOFUS quest dialogue: Caught in a Thicket of Wrath](https://dofuswiki.fandom.com/wiki/Caught_in_a_Thicket_of_Wrath) (game text copied on the Dofus Wiki)
+- [DOFUS quest dialogue: Take Root](https://dofuswiki.fandom.com/wiki/Take_Root) (game text copied on the Dofus Wiki)

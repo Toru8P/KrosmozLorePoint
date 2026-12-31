@@ -15,6 +15,8 @@ status: unknown
 era: "Age of the Dofus"
 first_seen: "[[Dofus - The Treasures of Kerubim]]"
 summary: "Champion gambler of Ecaflip City"
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Baron
 
@@ -24,6 +26,8 @@ summary: "Champion gambler of Ecaflip City"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | Unknown |
 | People or class | Unknown |
 | Family | Unknown |

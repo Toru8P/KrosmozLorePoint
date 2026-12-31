@@ -15,6 +15,8 @@ status: dead
 era: "Age of the Dofus"
 first_seen: "[[Wakfu (TV series)]]"
 summary: "Child of Noximilien and Galanthe who drowned in Ogrest's Chaos."
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Pulsar
 
@@ -24,6 +26,8 @@ summary: "Child of Noximilien and Galanthe who drowned in Ogrest's Chaos."
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | Unknown |
 | People or class | Unknown |
 | Family | [[Nox]] and [[Galanthe]] (parents); [[Quartz]], [[Aiguille]] (siblings) |

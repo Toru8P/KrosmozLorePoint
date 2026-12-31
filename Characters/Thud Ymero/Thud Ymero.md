@@ -15,6 +15,8 @@ status: unknown
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Stubbyob king of the Hard-Head clan"
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Thud Ymero
 
@@ -24,6 +26,8 @@ summary: "Stubbyob king of the Hard-Head clan"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | Unknown |
 | People or class | [[Stubbyobs]] |
 | Family | Unknown |

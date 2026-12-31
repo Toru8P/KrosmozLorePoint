@@ -15,6 +15,8 @@ status: alive
 era: Age of the Dofus
 first_seen: "[[Dofus - The Treasures of Kerubim]]"
 summary: "Kerubim's jealous brother, a Brakmar rogue who dies saving Joris"
+in_wakfu: not named
+in_dofus: named
 ---
 # Atcham Crepin
 
@@ -24,15 +26,25 @@ summary: "Kerubim's jealous brother, a Brakmar rogue who dies saving Joris"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Named in quests or books. Nobody has checked if you can meet them |
 | Kind | Demigod |
 | People or class | [[Ecaflips\|Ecaflip]] |
 | Family | [[Ecaflip (god)]] (father); [[Kerubim Crepin]], [[Ush Galesh]] (brothers) |
 | Groups | Unknown |
 | Home | [[Brakmar]]; later [[Bonta]] |
-| Born | Before 350; reborn in 400 (wiki) |
+| Born | Before 350; reborn in 400 (wiki); birthday 26 June |
 | Died | 400, then reborn |
 | Powers | Unequalled agility and hearing from his divine origin |
 | Appears in | [[Dofus (manga)]] vols. 21, 23 and 26, [[Dofus - The Treasures of Kerubim]] episode 51, [[Dofus Book 1 - Julith]], [[Wakfu (TV series)]] |
+
+## In the games
+
+| The model in Waven | When you talk to them |
+|---|---|
+| ![Atcham Crepin in Waven](<Atcham Crepin - Waven model.webp>) | ![Atcham Crepin speaks in Waven](<Atcham Crepin - Waven dialogue.webp>) |
+
+*Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files. In Waven, the hero of the player can summon this character in a fight, as a companion. You do not play as them.*
 
 ## Story
 
@@ -51,6 +63,7 @@ A thief of the [[Brakmar]] slums in Ankama's own wanted notice, he tried to kill
 | 7 | Hired by Julith to track Joris in Ecaflipus | [[Atcham Crepin]], [[Julith Jurgen]] | As a Brakmarian hitman | 400 | reported | [Wakfu Wiki: Atcham Crepin](https://wakfu.wiki.gg/wiki/Atcham_Crepin) |
 | 8 | Dies shielding Joris from flames thrown by Bakara | [[Atcham Crepin]], [[Bakara Jurgen]], [[Joris Jurgen]] | He had come to see the boy as family | 400 | reported | [Wakfu Wiki: Atcham Crepin](https://wakfu.wiki.gg/wiki/Atcham_Crepin) |
 | 9 | Fights Ush Galesh with a sword in the Wakfu OVA Ush | [[Atcham Crepin]], [[Ush Galesh]] | To help [[Yugo]] recover Dofus | Unknown | reported | [Wakfu Wiki: Atcham Crepin](https://wakfu.wiki.gg/wiki/Atcham_Crepin) |
+| 10 | Has a birthday on 26 June. The page names no source, see [[Birthdays]] | [[Atcham Crepin]] | Unknown | Every year | reported | [WAKFU wiki (wiki.gg): Atcham Crepin](https://wakfu.wiki.gg/wiki/Atcham_Crepin) |
 
 ## Names and translations
 
@@ -78,3 +91,4 @@ None found.
 - [Wanted: Atcham](https://api.dofusdb.fr/documents/465) (DOFUS book, via DofusDB): official wanted notice
 - [Krosmoz FR: Atcham Crépin](https://krosmoz.fandom.com/fr/wiki/Atcham_Cr%C3%A9pin): biography
 - [Wakfu Wiki: Atcham Crepin](https://wakfu.wiki.gg/wiki/Atcham_Crepin): film and OVA
+- [WAKFU wiki (wiki.gg): Atcham Crepin](https://wakfu.wiki.gg/wiki/Atcham_Crepin)

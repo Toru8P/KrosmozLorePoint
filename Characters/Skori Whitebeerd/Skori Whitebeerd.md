@@ -15,6 +15,8 @@ status: dead
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "The first and last king of kings of the Stubbyobs, killed in the Crimson Dawn"
+in_wakfu: not named
+in_dofus: named
 ---
 # Skori Whitebeerd
 
@@ -24,6 +26,8 @@ summary: "The first and last king of kings of the Stubbyobs, killed in the Crims
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Named in quests or books. Nobody has checked if you can meet them |
 | Kind | Unknown |
 | People or class | [[Stubbyobs]] |
 | Family | Unknown |

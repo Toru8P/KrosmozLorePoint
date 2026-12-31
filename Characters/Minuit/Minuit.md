@@ -15,6 +15,8 @@ status: unknown
 era: "Age of the Dofus"
 first_seen: "[[Dofus Arena (manga)]]"
 summary: "Demon of the midnight hour in the Hormonde"
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Minuit
 
@@ -24,6 +26,8 @@ summary: "Demon of the midnight hour in the Hormonde"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | Demon of the Hours |
 | People or class | Unknown |
 | Family | Unknown |

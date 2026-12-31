@@ -49,7 +49,7 @@ The timeline page gives 789 for both the finding and the loss of the family; thi
 | 1 | Noximilien finds the Eliacube in a cave | [[Nox]] | Chance | About 789 | reported | [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) |
 | 2 | Igole touches the cube first | [[Igole]] | Curiosity | About 789 | reported | [Krosmoz FR wiki: Igôle](https://krosmoz.fandom.com/fr/wiki/Igôle) |
 | 3 | Noximilien believes the cube speaks to him and renames himself Nox | [[Nox]] | Obsession | About 789 | reported | [Krosmoz FR wiki: Eliacube](https://krosmoz.fandom.com/fr/wiki/Eliacube) |
-| 4 | The cube's Wakfu passion turned into obsession | [[Nox]] | The [[Eliacube]] | Before the Era of Wakfu | official | [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, key worldDescription.nox |
+| 4 | The cube's Wakfu passion turned into obsession | [[Nox]] | The [[Eliacube]] | Before the Era of Wakfu | official | [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, description of Nox |
 | 5 | Noximilien finds the [[Eliacube]], his family leaves and dies in the floods | [[Nox]] | Unknown | 789 | reported | [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline), citing Ankama's studio timeline (Dofus) |
 | 6 | Noximilien the Watchmaker becomes [[Nox]]. The card dates the change, not the find | [[Nox]] | Unknown | 789 | official | [Ankama timeline board, photo 5](https://wakfu.fandom.com/zh/wiki/Timeline) |
 
@@ -77,7 +77,7 @@ None found.
 
 - [Krosmoz FR wiki: Eliacube](https://krosmoz.fandom.com/fr/wiki/Eliacube)
 - [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes)
-- [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, key worldDescription.nox
+- [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, description of Nox
 - [Wakfu wiki: Timeline](https://wakfu.fandom.com/wiki/Timeline)
 - [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline), citing Ankama's studio timeline (Dofus)
 - [[Ankama timeline board]], photo 5: the year

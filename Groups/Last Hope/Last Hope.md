@@ -45,6 +45,7 @@ It holds representatives of nations and armies and one dragon. It loses its firs
 | 4 | Votes four to one to enter the Horsemen territories | [[Last Hope]] | Few choices left | Eliocalypse era | official | [DOFUS book: Sanctuary Register](https://api.dofusdb.fr/documents/621) (DOFUS book, via DofusDB) |
 | 5 | Prepares a final time journey to the pact of the Horsemen | [[Pandora]] | To destroy their bond | Eliocalypse era | official | [DOFUS book: Pandora's Notes](https://api.dofusdb.fr/documents/625) (DOFUS book, via DofusDB) |
 | 6 | Jullier says the Council discovered that the source of the four Plagues' power lies in the depths of the earth, at the centre of the world | [[Last Hope]], [[Jullier]] | Unknown | Unknown | reported | [DOFUS quest dialogue: The Root of All Evil](https://dofuswiki.fandom.com/wiki/The_Root_of_All_Evil) (game text copied on the Dofus Wiki) |
+| 7 | A Sadida of Corruption's dimension says General Kra Kleure came too late, at first wishing to help, and was allowed to leave unharmed in honour of the old link between their peoples | Kra Kleure, Sadidas | In honour of the link that once united the two peoples | Unknown | reported | [DOFUS quest dialogue: The Roots of Evil](https://dofuswiki.fandom.com/wiki/The_Roots_of_Evil) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -71,3 +72,4 @@ None found.
 - [DOFUS book: Sanctuary Register](https://api.dofusdb.fr/documents/621) (DOFUS book, via DofusDB)
 - [DOFUS book: The Council's Notes](https://api.dofusdb.fr/documents/622) (DOFUS book, via DofusDB)
 - [DOFUS quest dialogue: The Root of All Evil](https://dofuswiki.fandom.com/wiki/The_Root_of_All_Evil) (game text copied on the Dofus Wiki)
+- [DOFUS quest dialogue: The Roots of Evil](https://dofuswiki.fandom.com/wiki/The_Roots_of_Evil) (game text copied on the Dofus Wiki)

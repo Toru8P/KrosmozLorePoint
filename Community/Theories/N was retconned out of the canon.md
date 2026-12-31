@@ -26,6 +26,7 @@ Everything about N (in Wakfu Les Gardiens and its backstory) was removed from th
 
 - No Ankama source was found that says it. Treat as a claim.
 - N still appears in the wikis.
+- Notes that fit [[N]] word for word are in the files of [[Dofus Touch]], which came out in 2016, after this claim.
 
 ## Official reaction
 

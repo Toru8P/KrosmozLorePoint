@@ -11,6 +11,7 @@ about: ["[[Bonta]]", "[[Brakmar]]", "[[Nightmarish Dofus]]"]
 status: official
 source: "[DOFUS patch notes: 2.62](https://www.dofus.com/fr/mmorpg/actualites/maj/1416315-eternel-conflit)"
 summary: "The Eternal Conflict update remakes the two cities."
+big: true
 ---
 # Bonta and Brakmar rebuilt in 2.62
 

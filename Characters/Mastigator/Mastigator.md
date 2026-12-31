@@ -15,6 +15,9 @@ status: unknown
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Fallen king of the sewers of Bonta"
+in_wakfu: not named
+in_dofus: named
+monster: true
 ---
 # Mastigator
 
@@ -24,6 +27,8 @@ summary: "Fallen king of the sewers of Bonta"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Named in quests or books. Nobody has checked if you can meet them |
 | Kind | Unknown |
 | People or class | Unknown |
 | Family | Unknown |

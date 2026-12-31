@@ -11,6 +11,7 @@ about: ["[[Forgelances]]"]
 status: reported
 source: "[Gamosaurus: DOFUS 2.66](https://www.gamosaurus.com/jeux/dofus/dofus-2-66-resume-de-la-mise-a-jour-et-date-de-sortie)"
 summary: "Update 2.66 adds the Forgelance class and the lance."
+big: true
 ---
 # DOFUS adds Forgelances
 

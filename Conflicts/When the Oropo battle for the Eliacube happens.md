@@ -30,7 +30,7 @@ The Krosmoz wiki lists it among events with no year, but says it is earlier than
 
 ## Possible explanations
 
-Unknown. No source read says how Oropo could be in 718.
+Unknown. No source read says how Oropo could be in 718. The texts of [[One More Gate]] confirm that the battle comes before its story, because [[Oropo]] remembers it there. They give no year.
 
 ## What the owner could check
 

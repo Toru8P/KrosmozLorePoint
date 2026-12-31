@@ -39,7 +39,7 @@ summary: "Demonic Destroyers sow chaos before the Horsemen"
 
 ## Why it is at this place in the timeline
 
-The year 651 is given in WAKFU 1.80 game text, key content.75.5418. The DOFUS quests give no year. The prophecy puts the days of the Destroyers just before the Horsemen, while a wiki dates the prelude of the [[Eliocalypse]] to 649. The quests that show them were added after the Horsemen chapters, see the conflict.
+The year 651 is given in WAKFU 1.80 game text, talk of Val'Ture. The DOFUS quests give no year. The prophecy puts the days of the Destroyers just before the Horsemen, while a wiki dates the prelude of the [[Eliocalypse]] to 649. The quests that show them were added after the Horsemen chapters, see the conflict.
 
 ## Facts
 

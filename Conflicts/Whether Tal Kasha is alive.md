@@ -30,6 +30,8 @@ WAKFU item texts say an eternal slumber and that the Armadastunner reduced her t
 
 ## Possible explanations
 
+In WAKFU 1.94 the Grand Master of the [[Huppermages]] gives a third answer: she is cursed, can never rest and cannot be destroyed. See [[Murder of Lady Jhessica]]. (WAKFU 1.94 game text, talk of the Grand Master ([WAKFU](https://www.wakfu.com/)))
+
 - Item flavour texts are jokes and may refer to a fight.
 - WAKFU is a later era, so she may have died between.
 

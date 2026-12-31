@@ -15,6 +15,8 @@ status: unknown
 era: "Era of Wakfu"
 first_seen: "[[Wakfu (TV series)]]"
 summary: "Pandawa demigod, half-brother of Poo"
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Barik Waite
 
@@ -24,6 +26,8 @@ summary: "Pandawa demigod, half-brother of Poo"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | Demigod |
 | People or class | [[Pandawas]] |
 | Family | Mother [[Pandawa (god)\|Pandawa]], half-brother [[Poo]] |

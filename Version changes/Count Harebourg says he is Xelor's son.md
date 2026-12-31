@@ -11,6 +11,7 @@ about: ["[[Count Harebourg]]", "[[Xelor (god)]]"]
 status: official
 source: "[WAKFU book 379, pages 1033-1040, Minutes of the Conversation with Count Harebourg](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json)"
 summary: "The game itself makes Count Harebourg the son of Xelor."
+big: true
 ---
 # Count Harebourg says he is Xelor's son
 

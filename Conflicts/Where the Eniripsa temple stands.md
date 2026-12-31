@@ -30,7 +30,7 @@ The other four languages place it east of [[Amakna Village]].
 
 ## Possible explanations
 
-Both can be true on the same map. The text may follow different versions of the map. This is our guess.
+No source explains the difference.
 
 ## What the owner could check
 

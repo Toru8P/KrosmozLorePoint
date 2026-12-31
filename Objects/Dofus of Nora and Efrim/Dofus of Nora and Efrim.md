@@ -37,11 +37,11 @@ When both twins die their Wakfu returns here and they are reborn. Its colour is 
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Holds [[Nora]] and [[Efrim]] | [[Great Goddess]], [[Great Dragon]] | Creation | At the end of the Dance of Creation | official | WAKFU 1.63 game text, key content.67.905-906 |
-| 2 | Named as the third egg in the dance account | Unknown | Unknown | Unknown | official | WAKFU 1.63 game text, key content.67.905-906 |
-| 3 | Called the Turquoise Dofus in [[Eliatrope Dofus\|the Eliatrope]] set | Unknown | Unknown | Unknown | official | WAKFU 1.63 game text, key worldDescription.efrim |
-| 4 | [[Efrim]] returned into it after dying in the first war | [[Efrim]] | War | Unknown | official | WAKFU 1.63 game text, key worldDescription.efrim |
-| 5 | It hatched during the dance ceremony, with celebration | [[Eliatropes]] | Unknown | Unknown | official | WAKFU 1.63 game text, key content.67.911 |
+| 1 | Holds [[Nora]] and [[Efrim]] | [[Great Goddess]], [[Great Dragon]] | Creation | At the end of the Dance of Creation | official | WAKFU 1.63 game text, archives of the Eliatropes |
+| 2 | Named as the third egg in the dance account | Unknown | Unknown | Unknown | official | WAKFU 1.63 game text, archives of the Eliatropes |
+| 3 | Called the Turquoise Dofus in [[Eliatrope Dofus\|the Eliatrope]] set | Unknown | Unknown | Unknown | official | WAKFU 1.63 game text, description of Efrim |
+| 4 | [[Efrim]] returned into it after dying in the first war | [[Efrim]] | War | Unknown | official | WAKFU 1.63 game text, description of Efrim |
+| 5 | It hatched during the dance ceremony, with celebration | [[Eliatropes]] | Unknown | Unknown | official | WAKFU 1.63 game text, document “Joy for the Eliatropes!” |
 | 6 | [[Balthazar]] found it | [[Balthazar]] | Unknown | 983 | reported | [WAKFU wiki.gg: Nora](https://wakfu.wiki.gg/wiki/Nora) |
 
 ## Names and translations
@@ -66,6 +66,6 @@ None found.
 
 ## Sources
 
-- WAKFU 1.63 game text, key content.67.905-906
+- WAKFU 1.63 game text, archives of the Eliatropes
 - [WAKFU wiki.gg: Council of Six](https://wakfu.wiki.gg/wiki/Council_of_Six)
-- WAKFU 1.63 game text, key worldDescription.efrim
+- WAKFU 1.63 game text, description of Efrim

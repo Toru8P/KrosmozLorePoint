@@ -40,7 +40,7 @@ A wiki lists it as a former base of the [[Brotherhood of the Forgotten]] and of 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
 | 1 | It was once a base of the Brotherhood of the Forgotten | [[Brotherhood of the Forgotten]] | Unknown | Before their move | reported | [Krosmoz wiki FR: Fratrie des Oubliés](https://krosmoz.fandom.com/fr/wiki/Fratrie_des_Oubli%C3%A9s) |
-| 2 | [[Coqueline]] and [[Poo]] are listed as having lived there | [[Coqueline]], [[Poo]] | Brotherhood members | Unknown | reported | [Krosmoz wiki FR: Coqueline](https://krosmoz.fandom.com/fr/wiki/Coqueline); [Krosmoz wiki FR: Poo](https://krosmoz.fandom.com/fr/wiki/Poo) |
+| 2 | [[Mishell]] and [[Poo]] are listed as having lived there | [[Mishell]], [[Poo]] | Brotherhood members | Unknown | reported | [Krosmoz wiki FR: Coqueline](https://krosmoz.fandom.com/fr/wiki/Coqueline); [Krosmoz wiki FR: Poo](https://krosmoz.fandom.com/fr/wiki/Poo) |
 
 ## Names and translations
 

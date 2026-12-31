@@ -39,10 +39,10 @@ Myths call it a huge demonic snake or a nightmare of [[Thanatena]]. It used to c
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Myths give it two origins: a huge demonic snake, or a nightmare of Thanatena | [[Thanatena]] | Unknown | Unknown | official | WAKFU 1.80 game text, key content.75.5416 |
-| 2 | Flows into Akeranzu, which links the material plane, the infernal plane and Externam | [[Externam]] | Unknown | MMO present | official | WAKFU 1.80 game text, key content.75.5417 |
-| 3 | Once took dead demons to Akeranzu and now mostly carries the Destroyers | [[Destroyers]] | Unknown | MMO present | official | WAKFU 1.80 game text, key content.75.5417 |
-| 4 | A book of another world tells that the mistress of the destroyers made the Chtyx collapse | The mistress of the destroyers | So that nobody could cross to the new world or come back | After year 675 of that world | official | WAKFU 1.80 game text, key content.67.1133, content.67.1137 |
+| 1 | Myths give it two origins: a huge demonic snake, or a nightmare of Thanatena | [[Thanatena]] | Unknown | Unknown | official | WAKFU 1.80 game text, talk of Val'Ture |
+| 2 | Flows into Akeranzu, which links the material plane, the infernal plane and Externam | [[Externam]] | Unknown | MMO present | official | WAKFU 1.80 game text, talk of Val'Ture |
+| 3 | Once took dead demons to Akeranzu and now mostly carries the Destroyers | [[Destroyers]] | Unknown | MMO present | official | WAKFU 1.80 game text, talk of Val'Ture |
+| 4 | A book of another world tells that the mistress of the destroyers made the Chtyx collapse | The mistress of the destroyers | So that nobody could cross to the new world or come back | After year 675 of that world | official | WAKFU 1.80 game text, book by Paulo Sharazar and a document about Ch'Tyx |
 
 ## Names and translations
 
@@ -66,6 +66,5 @@ None found.
 
 ## Sources
 
-- WAKFU 1.80 game text, key content.75.5416 ([WAKFU](https://www.wakfu.com/))
-- WAKFU 1.80 game text, key content.75.5417 ([WAKFU](https://www.wakfu.com/))
-- WAKFU 1.80 game text, key content.67.1133, content.67.1137 ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, talk of Val'Ture ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, book by Paulo Sharazar and a document about Ch'Tyx ([WAKFU](https://www.wakfu.com/))

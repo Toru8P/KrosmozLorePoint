@@ -3,10 +3,20 @@
 .obsidian/graph.json
 .obsidian/cache
 .obsidian/plugins/*
-# The two plugins that belong to the vault. The timeline's data.json only holds your own view settings.
+# The nine plugins that belong to the vault. The timeline's data.json only holds your own view settings.
 !.obsidian/plugins/lore-timeline/
+!.obsidian/plugins/lore-map/
 !.obsidian/plugins/lore-mysteries/
+!.obsidian/plugins/lore-calendar/
+!.obsidian/plugins/lore-connections/
+!.obsidian/plugins/lore-home/
+!.obsidian/plugins/lore-quests/
+!.obsidian/plugins/lore-sources/
+!.obsidian/plugins/lore-report/
 .obsidian/plugins/lore-timeline/data.json
+# Your own bookmarks, in the lore plugins and in Obsidian itself. They stay on your computer.
+.obsidian/plugins/lore-home/data.json
+.obsidian/bookmarks.json
 .trash/
 
 # Python, from _tools/

@@ -37,11 +37,11 @@ summary: "Memory that the Twelve lost to Ogrest, kept by the Watchers and given 
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | The Twelve lost part of their powers, knowledge and memories | [[Gods]], [[Ogrest]] | Ogrest beat them | [[Ogrest's Chaos]] | official | WAKFU 1.80 game text, key content.75.5011 |
-| 2 | Xelor had it kept safe by an order made for that, the Watchers | [[Xelor (god)]], [[Watchers]] | He knew of the defeat and did not try to prevent it | Unknown | official | WAKFU 1.80 game text, key content.75.4831, content.75.5012 |
-| 3 | The body of the adventurer could not hold it, and it scattered as crystals | The adventurer, [[Xelor (god)]] | Unknown | When the adventurer was in the Xelorium | official | WAKFU 1.80 game text, key content.75.5009 |
-| 4 | Its fragments make monsters stronger | Unknown | Unknown | 977 | official | WAKFU 1.80 game text, key content.75.5023 |
-| 5 | The adventurer releases it to all mortals, which completes the Methea project | The adventurer, [[Pandora]] | To let the gods inspire mortals again | 977 | official | WAKFU 1.80 game text, key quest.chuchoku.07.201, quest.chuchoku.07.21, content.75.5012 |
+| 1 | The Twelve lost part of their powers, knowledge and memories | [[Gods]], [[Ogrest]] | Ogrest beat them | [[Ogrest's Chaos]] | official | WAKFU 1.80 game text, a talk about Knowledge of the gods |
+| 2 | Xelor had it kept safe by an order made for that, the Watchers | [[Xelor (god)]], [[Watchers]] | He knew of the defeat and did not try to prevent it | Unknown | official | WAKFU 1.80 game text, talk of Pandora and a talk about Watchers |
+| 3 | The body of the adventurer could not hold it, and it scattered as crystals | The adventurer, [[Xelor (god)]] | Unknown | When the adventurer was in the Xelorium | official | WAKFU 1.80 game text, a talk about Knowledge of the gods |
+| 4 | Its fragments make monsters stronger | Unknown | Unknown | 977 | official | WAKFU 1.80 game text, a talk about Knowledge of the gods |
+| 5 | The adventurer releases it to all mortals, which completes the Methea project | The adventurer, [[Pandora]] | To let the gods inspire mortals again | 977 | official | WAKFU 1.80 game text, scene in the Shhhudoku Kingdom and a talk about Watchers |
 
 ## Names and translations
 
@@ -65,8 +65,6 @@ None found.
 
 ## Sources
 
-- WAKFU 1.80 game text, key content.75.5011 ([WAKFU](https://www.wakfu.com/))
-- WAKFU 1.80 game text, key content.75.4831, content.75.5012 ([WAKFU](https://www.wakfu.com/))
-- WAKFU 1.80 game text, key content.75.5009 ([WAKFU](https://www.wakfu.com/))
-- WAKFU 1.80 game text, key content.75.5023 ([WAKFU](https://www.wakfu.com/))
-- WAKFU 1.80 game text, key quest.chuchoku.07.201, quest.chuchoku.07.21, content.75.5012 ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, a talk about Knowledge of the gods ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, talk of Pandora and a talk about Watchers ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, scene in the Shhhudoku Kingdom and a talk about Watchers ([WAKFU](https://www.wakfu.com/))

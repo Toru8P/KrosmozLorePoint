@@ -45,9 +45,9 @@ The diary is dated 6 Javian 550, in a DOFUS book by Nileza and in WAKFU game tex
 |---|---|---|---|---|---|---|
 | 1 | His apprentice had died after drinking the wrong bottle | [[Nileza]] | Poisoned blood was on the shelf | Before 550 | official | [DOFUS book: In Search of Immortality (Nileza)](https://api.dofusdb.fr/documents/205) (DOFUS book, via DofusDB) |
 | 2 | He tests a potion on a passing adventurer, who dies soon after | [[Nileza]] | To find a way to immortality | 13 Descendre 549 | official | [DOFUS book: In Search of Immortality (Nileza)](https://api.dofusdb.fr/documents/205) (DOFUS book, via DofusDB) |
-| 3 | He thinks people believe he is dead and leaves | [[Nileza]] | Someone found the body of his apprentice | 6 Javian 550 | official | WAKFU 1.63 game text, key content.67.493 |
-| 4 | A year later he is still on [[Frigost Island\|Frigost]] without result | [[Nileza]] | Unknown | 19 Javian 551 | official | WAKFU 1.63 game text, key content.67.494 |
-| 5 | He accepts to supervise the liquid that will power an invention | [[Nileza]] | He was asked and is flattered | 19 Javian 551 | official | WAKFU 1.63 game text, key content.67.495 |
+| 3 | He thinks people believe he is dead and leaves | [[Nileza]] | Someone found the body of his apprentice | 6 Javian 550 | official | WAKFU 1.63 game text, diary of Nileza |
+| 4 | A year later he is still on [[Frigost Island\|Frigost]] without result | [[Nileza]] | Unknown | 19 Javian 551 | official | WAKFU 1.63 game text, diary of Nileza |
+| 5 | He accepts to supervise the liquid that will power an invention | [[Nileza]] | He was asked and is flattered | 19 Javian 551 | official | WAKFU 1.63 game text, diary of Nileza |
 
 ## Names and translations
 
@@ -72,7 +72,5 @@ None found.
 ## Sources
 
 - [DOFUS book: In Search of Immortality (Nileza)](https://api.dofusdb.fr/documents/205) (DOFUS book, via DofusDB)
-- WAKFU 1.63 game text, key content.67.493
-- WAKFU 1.63 game text, key content.67.494
-- WAKFU 1.63 game text, key content.67.495
+- WAKFU 1.63 game text, diary of Nileza
 - [DOFUS book: In Search of Immortality (Nileza)](https://api.dofusdb.fr/documents/592) (DOFUS book, via DofusDB)

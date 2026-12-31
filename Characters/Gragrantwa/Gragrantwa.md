@@ -15,6 +15,8 @@ status: dead
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "The hungry Iop who ate Gobby and was killed by Osamodas"
+in_wakfu: only named
+in_dofus: not checked
 ---
 # Gragrantwa
 
@@ -24,6 +26,8 @@ summary: "The hungry Iop who ate Gobby and was killed by Osamodas"
 
 | | |
 |---|---|
+| In WAKFU | Named in texts. We found no place where you meet them |
+| In DOFUS | Not checked |
 | Kind | Unknown |
 | People or class | [[Iops]] |
 | Family | Unknown |
@@ -42,10 +46,18 @@ He ate [[Osamodas (god)|Osamodas]]'s Gobball Gobby and napped. The god killed hi
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | He ate Gobby in one mouthful | [[Gragrantwa]] | He was always hungry | Unknown | official | WAKFU 1.63 game text, key content.67.296 |
-| 2 | [[Osamodas (god)\|Osamodas]] killed him with one blow of the whip | [[Osamodas (god)]] | Anger at the loss of Gobby | Unknown | official | WAKFU 1.63 game text, key content.67.298 |
-| 3 | The god turned the remains into stars, the first constellation of the Doziak | [[Osamodas (god)]] | Unknown | Unknown | official | WAKFU 1.63 game text, key content.67.298 |
+| 1 | He ate Gobby in one mouthful | [[Gragrantwa]] | He was always hungry | Unknown | official | WAKFU 1.63 game text, zodiac page of Gobball |
+| 2 | [[Osamodas (god)\|Osamodas]] killed him with one blow of the whip | [[Osamodas (god)]] | Anger at the loss of Gobby | Unknown | official | WAKFU 1.63 game text, zodiac page of Gobball |
+| 3 | The god turned the remains into stars, the first constellation of the Doziak | [[Osamodas (god)]] | Unknown | Unknown | official | WAKFU 1.63 game text, zodiac page of Gobball |
 | 4 | The DOFUS book tells the same tale | [[Gragrantwa]] | Unknown | Unknown | official | [DOFUS book: Gobball](https://api.dofusdb.fr/documents/322) (DOFUS book, via DofusDB) |
+
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[The Signs of the Doziak, by Yova Etna]] | How each of the twelve star signs came into the sky | No |
 
 ## Names and translations
 
@@ -69,6 +81,5 @@ None found.
 
 ## Sources
 
-- WAKFU 1.63 game text, key content.67.296
-- WAKFU 1.63 game text, key content.67.298
+- WAKFU 1.63 game text, zodiac page of Gobball
 - [DOFUS book: Gobball](https://api.dofusdb.fr/documents/322) (DOFUS book, via DofusDB)

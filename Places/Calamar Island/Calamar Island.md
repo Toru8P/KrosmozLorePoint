@@ -39,7 +39,7 @@ The captain sailed the coasts for decades before taking the island; pirates come
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Captain Calamari now manages the island after decades at sea | Captain Calamari | Unknown | MMO present | official | WAKFU 1.63 game text, key content.67.397 |
+| 1 | Captain Calamari now manages the island after decades at sea | Captain Calamari | Unknown | MMO present | official | WAKFU 1.63 game text, document “Rove that Cove!” |
 | 2 | Its pirates are called Chaos pirates | Unknown | Unknown | Era of Wakfu | reported | [WAKFU wiki: Calamar Island](https://wakfu.fandom.com/wiki/Calamar_Island) |
 
 ## Names and translations

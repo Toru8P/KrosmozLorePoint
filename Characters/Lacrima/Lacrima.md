@@ -15,6 +15,8 @@ status: "alive"
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Ninth Sadida doll, later a member of the Forgotten"
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Lacrima
 
@@ -24,6 +26,8 @@ summary: "Ninth Sadida doll, later a member of the Forgotten"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | divine doll |
 | People or class | Divine Dolls |
 | Family | Sisters including [[Dathura]]; child the Cornu Mollu |

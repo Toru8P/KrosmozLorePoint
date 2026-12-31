@@ -34,6 +34,8 @@ In 2017 [[Tot]] described the planned DOFUS Cube, the project that later became 
 
 Chafer may be summing up the earlier flood of the series; the story may also have changed before the 2023 release.
 
+The game itself names the Great Wave in its opening text and gives no cause. Other texts in it say that the Eliocalypse ravaged the world. A talk of [[Ogrest]] in the same game mentions a huge disaster that he caused before, and does not say which.
+
 ## What the owner could check
 
 The first episode of the official video series "Exploring Waven".

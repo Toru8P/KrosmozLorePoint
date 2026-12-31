@@ -43,6 +43,8 @@ Crocodyls on it are dangerous; travellers meet temporal anomalies, prancing chim
 | 2 | Was ruled by the emperor [[Crocahualpa]] | [[Crocahualpa]] | Unknown | Primitive Age | reported | [Krosmoz wiki FR: Crocahualpa](https://krosmoz.fandom.com/fr/wiki/Crocahualpa) |
 | 3 | Crokalcrolak got stuck in a temporal anomaly while trying to reach it | Crokalcrolak | Unknown | Unknown | official | [DOFUS quest step: Lost in Time](https://api.dofusdb.fr/quest-steps/2741) (DOFUS quest, via DofusDB) |
 | 4 | Is very hostile, Crocodyls hungry for flesh | Crocodyls | Unknown | Unknown | official | [DOFUS quest step: Of Maps and Missteps](https://api.dofusdb.fr/quest-steps/2744) (DOFUS quest, via DofusDB) |
+| 5 | A Crocodyl says Dough-Doughs have already disappeared from Crocuzko, Bow Meaguars are scarce and only Prancing Chimeras still lay eggs there despite the danger | [[Crocuzko]], [[Crocodyls]] | Many creatures get devoured | Unknown | reported | [DOFUS quest dialogue: Eggs in the Water](https://dofuswiki.fandom.com/wiki/Eggs_in_the_Water) (game text copied on the Dofus Wiki) |
+| 6 | A Crocodyl naming the gods of Crocuzko speaks of the Scaly Mother, the Wind-that-Rumbles, the Serpent Queen, the vivipers of the thirteenth constellation, the Eight Eyes and the Flesh Eater | [[Crocodyls]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Night-that-Roars](https://dofuswiki.fandom.com/wiki/Night-that-Roars) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -68,3 +70,5 @@ None found.
 
 - [DOFUS book: Tales and Legends of the Bayou](https://api.dofusdb.fr/documents/583) (DOFUS book, via DofusDB)
 - [Krosmoz wiki FR: Crocahualpa](https://krosmoz.fandom.com/fr/wiki/Crocahualpa)
+- [DOFUS quest dialogue: Eggs in the Water](https://dofuswiki.fandom.com/wiki/Eggs_in_the_Water) (game text copied on the Dofus Wiki)
+- [DOFUS quest dialogue: Night-that-Roars](https://dofuswiki.fandom.com/wiki/Night-that-Roars) (game text copied on the Dofus Wiki)

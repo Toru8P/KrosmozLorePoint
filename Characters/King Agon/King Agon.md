@@ -11,10 +11,19 @@ name_ja:
 name_ru: "Король Агон"
 name_ru_from: "ours"
 summary: "Sufokian king who turned to Stasis after the flood"
+in_wakfu: not named
+in_dofus: not checked
 ---
 # King Agon
 
 > King of the Sufokians who became the [[Foggernauts]].
+
+## Profile
+
+| | |
+|---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 
 ## Facts
 

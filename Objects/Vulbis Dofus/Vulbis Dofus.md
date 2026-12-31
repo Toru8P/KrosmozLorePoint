@@ -40,9 +40,11 @@ It is linked to the [[Dofus (MMORPG)\|game]] as one of the real, lesser eggs. [[
 | 1 | Laid by Tylezia, daughter of [[Terrakourial]] | Tylezia | Unknown | Unknown | reported | [Krosmoz wiki FR: Dragons](https://krosmoz.fandom.com/fr/wiki/Dragons) |
 | 2 | Guarded by [[Crocabulia]] | [[Crocabulia]] | She won it after the attack on Amakna's primordial village | Unknown | reported | [Krosmoz wiki FR: Crocabulia](https://krosmoz.fandom.com/fr/wiki/Crocabulia) |
 | 3 | Listed as a real Dofus below the six | Unknown | Unknown | Unknown | reported | [WAKFU wiki.gg: Dofus](https://wakfu.wiki.gg/wiki/Dofus) |
-| 4 | Zeurg says a jealous Dragostess had stolen the Vulbis from her own mother, the Dreggons' genetrix | [[Vulbis Dofus]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Mother of the Dreggons](https://dofuswiki.fandom.com/wiki/Mother_of_the_Dreggons) (game text copied on the Dofus Wiki) |
+| 4 | [[Zeurg]] says a jealous Dragostess had stolen the Vulbis from her own mother, the Dreggons' genetrix | [[Vulbis Dofus]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Mother of the Dreggons](https://dofuswiki.fandom.com/wiki/Mother_of_the_Dreggons) (game text copied on the Dofus Wiki) |
 | 5 | Draegnerys says the Dreggon mother left for a distant island, taking the Vulbis, but its power stays anchored in the sanctuary so Dreggons can be born | [[Tylezia]], [[Vulbis Dofus]], [[Dreggons]] | A vision of the past haunted her dreams | Unknown | reported | [DOFUS quest dialogue: Mother of the Dreggons](https://dofuswiki.fandom.com/wiki/Mother_of_the_Dreggons) (game text copied on the Dofus Wiki) |
 | 6 | Tylezia crushed a second, ruby Vulbis brought back through a temporal anomaly, saying it weakened her link to the Vulbis and should never have existed | [[Tylezia]], [[Vulbis Dofus]] | An egg out of its time and world | Unknown | reported | [DOFUS quest dialogue: Mother of the Dreggons](https://dofuswiki.fandom.com/wiki/Mother_of_the_Dreggons) (game text copied on the Dofus Wiki) |
+| 7 | The [[Vulbis Dofus]] was laid by a dragon who decided to stay unnamed | A dragon without a name | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, description of the item “Vulbis Dofus” ([DOFUS](https://www.dofus.com/)) |
+| 8 | [[Tylezia]], showing the [[Vulbis Dofus]], tells [[Oyukipoca]] that Tylezia created it for Oyukipoca, well before the first Dreggons were born | [[Tylezia]], [[Oyukipoca]] | For Oyukipoca | Well before the first Dreggons | reported | [DOFUS quest dialogue: Night-that-Roars](https://dofuswiki.fandom.com/wiki/Night-that-Roars) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -50,7 +52,7 @@ None found.
 
 ## Changes by version
 
-None found.
+- DOFUS: in version 1.24 (2008) the dragon who laid it wants to stay unnamed. A wiki names Tylezia. No text says why it differs.
 
 ## Canon conflicts
 
@@ -70,3 +72,4 @@ None found.
 - [Krosmoz wiki FR: Crocabulia](https://krosmoz.fandom.com/fr/wiki/Crocabulia)
 - [WAKFU wiki.gg: Dofus](https://wakfu.wiki.gg/wiki/Dofus)
 - [DOFUS quest dialogue: Mother of the Dreggons](https://dofuswiki.fandom.com/wiki/Mother_of_the_Dreggons) (game text copied on the Dofus Wiki)
+- [DOFUS quest dialogue: Night-that-Roars](https://dofuswiki.fandom.com/wiki/Night-that-Roars) (game text copied on the Dofus Wiki)

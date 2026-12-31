@@ -7,7 +7,7 @@ severity: minor
 version_a: "The nation sank to the ocean floor"
 source_a: "[WAKFU wiki: Ogrest](https://wakfu.fandom.com/wiki/Ogrest)"
 version_b: "Its waters swelled; it lives as an archipelago nation"
-source_b: "WAKFU 1.63 game text, key content.67.178"
+source_b: "WAKFU 1.63 game text, document “Sufokia”"
 official_answer: "Game text: the nation exists and keeps its head above water"
 suggestion: "Confirm what the wiki refers to (the Sufokian temple or a later series event)."
 ruling: open

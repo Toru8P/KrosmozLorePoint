@@ -15,6 +15,8 @@ status: unknown
 era: "Primitive Age"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Sun lizard god of Crocuzko"
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Kinichinti
 
@@ -24,6 +26,8 @@ summary: "Sun lizard god of Crocuzko"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | God of the Crocodyls |
 | People or class | Unknown |
 | Family | Beloved [[Ixchelonia]] |
@@ -45,6 +49,8 @@ He shone on the sister islands by day, then gave way to his beloved [[Ixchelonia
 | 1 | Watches over both islands with [[Ixchelonia]] and makes the day | [[Kinichinti]], [[Ixchelonia]] | They watch over their children | In legend | official | [DOFUS book: Tales and Legends of the Bayou](https://api.dofusdb.fr/documents/583) (DOFUS book, via DofusDB) |
 | 2 | Takes the shape of a golden lizard to meet a Crocodyl woman | [[Kinichinti]] | Unknown | In legend | official | [DOFUS book: Tales and Legends of the Bayou](https://api.dofusdb.fr/documents/583) (DOFUS book, via DofusDB) |
 | 3 | The stars shone less brightly after that day | [[Kinichinti]] | Unknown | In legend | official | [DOFUS book: Tales and Legends of the Bayou](https://api.dofusdb.fr/documents/583) (DOFUS book, via DofusDB) |
+| 4 | Ixchelonia says Kinichinti the Sun-Lizard is her husband, betrayed her, and that his sanctuary was abandoned when the Crocuzkoians stopped worshipping him | [[Kinichinti]], [[Ixchelonia]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Night-that-Roars](https://dofuswiki.fandom.com/wiki/Night-that-Roars) (game text copied on the Dofus Wiki) |
+| 5 | Kinichinti says the first Crocuzkoians abandoned him after a misunderstanding in which he got carried away and burned their eyes | [[Kinichinti]], [[Crocodyls]] | He burned their eyes | Time of the first Crocuzkoians | reported | [DOFUS quest dialogue: Night-that-Roars](https://dofuswiki.fandom.com/wiki/Night-that-Roars) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -69,3 +75,4 @@ None found.
 ## Sources
 
 - [DOFUS book: Tales and Legends of the Bayou](https://api.dofusdb.fr/documents/583) (DOFUS book, via DofusDB)
+- [DOFUS quest dialogue: Night-that-Roars](https://dofuswiki.fandom.com/wiki/Night-that-Roars) (game text copied on the Dofus Wiki)

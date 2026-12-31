@@ -37,9 +37,9 @@ Game text describes summoned dolls ordered in combat. The doll [[Dathura]] is th
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | The Ultra-Powerful doll summons all the other Sadida dolls | [[Sadidas]] | Unknown | Unknown | official | WAKFU 1.63 game text;  key content.4.911 |
-| 2 | A spell orders Sadida dolls to attack the target; only two orders at once, one for enemies and one for allies | [[Sadidas]] | Unknown | Unknown | official | WAKFU 1.63 game text;  key content.4.5048 |
-| 3 | The number of dolls depends on Control Points | [[Sadidas]] | Unknown | Unknown | official | WAKFU 1.63 game text;  key content.67.187 |
+| 1 | The Ultra-Powerful doll summons all the other Sadida dolls | [[Sadidas]] | Unknown | Unknown | official | WAKFU 1.63 game text, description of a spell about Sadida dolls |
+| 2 | A spell orders Sadida dolls to attack the target; only two orders at once, one for enemies and one for allies | [[Sadidas]] | Unknown | Unknown | official | WAKFU 1.63 game text, description of a spell about Sadida dolls; gone in 1.94 |
+| 3 | The number of dolls depends on Control Points | [[Sadidas]] | Unknown | Unknown | official | WAKFU 1.63 game text, document “Sadida Dolls” |
 | 4 | [[Dathura]], a doll of the god Sadida, was at the centre of Ogrest's Chaos | [[Sadida (god)]], [[Oropo]] | Oropo manipulated her | Unknown | reported | [Krosmoz wiki (FR): Wakfu Saison 3](https://krosmoz.fandom.com/fr/wiki/Wakfu_Saison_3) |
 
 ## Names and translations
@@ -48,7 +48,7 @@ None found.
 
 ## Changes by version
 
-None found.
+- [[WAKFU rewrites the texts of the class spells]]
 
 ## Canon conflicts
 
@@ -65,7 +65,6 @@ None found.
 ## Sources
 
 - WAKFU 1.63 game text: used for the facts above
--  key content.4.911: used for the facts above
--  key content.4.5048: used for the facts above
--  key content.67.187: used for the facts above
+-  WAKFU game text, description of a spell about Sadida dolls: used for the facts above
+-  WAKFU game text, document “Sadida Dolls”: used for the facts above
 - [Krosmoz wiki (FR): Wakfu Saison 3](https://krosmoz.fandom.com/fr/wiki/Wakfu_Saison_3): used for the facts above

@@ -15,6 +15,8 @@ first_seen: "[[DOFUS (MMORPG)]]"
 kind: mortal
 status: dead
 summary: "Demon fighter who died sending Arak'Imperitax back"
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Death Slayer
 
@@ -24,6 +26,8 @@ summary: "Demon fighter who died sending Arak'Imperitax back"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | Mortal |
 | People or class | Unknown |
 | Family | Unknown |

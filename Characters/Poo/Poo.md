@@ -15,6 +15,8 @@ status: "alive"
 era: "Age of the Dofus"
 first_seen: "[[Ogrest (manga)]]"
 summary: "Demigod Pandawa who attacked the Percedals and then moved into their house"
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Poo
 
@@ -24,6 +26,8 @@ summary: "Demigod Pandawa who attacked the Percedals and then moved into their h
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | [[Demigods\|Demigod]] |
 | People or class | [[Pandawas]] |
 | Family | [[Pandawa (god)\|Pandawa]] (mother), [[Barik Waite]] (half-brother) |
@@ -32,7 +36,7 @@ summary: "Demigod Pandawa who attacked the Percedals and then moved into their h
 | Born | Unknown |
 | Died | Unknown |
 | Powers | Unknown |
-| Appears in | [[Ogrest (manga)]], [[Wakfu (manga)]], [[Wakfu (TV series)]] |
+| Appears in | [[Ogrest (manga)]], [[Wakfu (manga)]], [[Wakfu (TV series)]], [[Krosmaga]] |
 
 ## Story
 
@@ -47,6 +51,14 @@ He poses as a traveller, attacks the family with [[Toxine]] and [[Adamai]] and i
 | 3 | Loses to [[Elely]] | [[Elely]], [[Poo]] | Unknown | 990 | reported | [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) |
 | 4 | Rebuilds the house and lives there until the family returns | [[Poo]] | He could not go back to the tower | 990 | reported | [Krosmoz wiki (FR): Poo](https://krosmoz.fandom.com/fr/wiki/Poo) |
 | 5 | Is the partner of [[Kali]] | [[Poo]], [[Kali]] | Unknown | Unknown | reported | [Krosmoz wiki (FR): Poo](https://krosmoz.fandom.com/fr/wiki/Poo) |
+
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[Lines of the Gods and Rushu in KROSMAGA]] | Short lines of the members of the Brotherhood in the card game | No |
 
 ## Names and translations
 
@@ -74,3 +86,4 @@ None found.
 - [Krosmoz wiki (FR): Sipho](https://krosmoz.fandom.com/fr/wiki/Sipho): used for the facts above
 - [Krosmoz wiki (FR): Poo](https://krosmoz.fandom.com/fr/wiki/Poo): used for the facts above
 - [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes): used for the facts above
+- KROSMAGA game text in English and French, the lines of the gods and Rushu ([KROSMAGA](https://store.steampowered.com/app/609940/))

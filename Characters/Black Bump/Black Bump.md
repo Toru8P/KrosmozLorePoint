@@ -15,6 +15,8 @@ status: "alive"
 era: "Era of Wakfu"
 first_seen: "[[Wakfu (TV series)]]"
 summary: "Demigod Feca who took the Feca floor after Otomai refused"
+in_wakfu: only named
+in_dofus: not checked
 ---
 # Black Bump
 
@@ -24,6 +26,8 @@ summary: "Demigod Feca who took the Feca floor after Otomai refused"
 
 | | |
 |---|---|
+| In WAKFU | Named in texts. We found no place where you meet them |
+| In DOFUS | Not checked |
 | Kind | [[Demigods\|Demigod]] |
 | People or class | [[Fecas]] |
 | Family | [[Feca (god)\|Feca]] (mother), [[Otomai]] (half-brother) |
@@ -32,7 +36,7 @@ summary: "Demigod Feca who took the Feca floor after Otomai refused"
 | Born | Unknown |
 | Died | Unknown |
 | Powers | Force field |
-| Appears in | [[Wakfu (manga)]] vol. 5, [[Wakfu (TV series)]] |
+| Appears in | [[Wakfu (manga)]] vol. 5, [[Wakfu (TV series)]], [[Krosmaga]] |
 
 ## Story
 
@@ -46,6 +50,15 @@ summary: "Demigod Feca who took the Feca floor after Otomai refused"
 | 2 | Demands underwear as a toll on his floor | [[Black Bump]] | His collection | 990 | reported | [Krosmoz wiki (FR): Black Bump](https://krosmoz.fandom.com/fr/wiki/Black_Bump); [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) |
 | 3 | Is beaten in the pinball arena | [[Yugo]], [[Amalia Sheran Sharm]] | To pass the floor | 990 | reported | [Krosmoz wiki (FR): Black Bump](https://krosmoz.fandom.com/fr/wiki/Black_Bump); [Krosmoz wiki (FR): Wakfu Saison 3](https://krosmoz.fandom.com/fr/wiki/Wakfu_Saison_3) |
 | 4 | Is sent to [[Ingloriom]] with the others | [[Echo]] | To save them from the blast | 990 | reported | [Krosmoz wiki (FR): Black Bump](https://krosmoz.fandom.com/fr/wiki/Black_Bump) |
+| 5 | A helmet and a costume bear the name Bump, with jokes about underwear and a strange collection | [[Black Bump]] | Unknown | MMO present | official | WAKFU 1.80 game text, descriptions of “Bump Helmet” and “Bump Costume” ([WAKFU](https://www.wakfu.com/)) |
+
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[Lines of the Gods and Rushu in KROSMAGA]] | Short lines of the members of the Brotherhood in the card game | No |
 
 ## Names and translations
 
@@ -72,3 +85,4 @@ None found.
 - [Krosmoz wiki (FR): Black Bump](https://krosmoz.fandom.com/fr/wiki/Black_Bump): used for the facts above
 - [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes): used for the facts above
 - [Krosmoz wiki (FR): Wakfu Saison 3](https://krosmoz.fandom.com/fr/wiki/Wakfu_Saison_3): used for the facts above
+- KROSMAGA game text in English and French, the lines of the gods and Rushu ([KROSMAGA](https://store.steampowered.com/app/609940/))

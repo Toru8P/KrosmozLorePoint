@@ -15,6 +15,8 @@ status: dead
 era: "Era of Wakfu"
 first_seen: "[[Wakfu (TV series)]]"
 summary: "Amalia's late mother."
+in_wakfu: only named
+in_dofus: not checked
 ---
 # Queen Sheran Sharm
 
@@ -24,6 +26,8 @@ summary: "Amalia's late mother."
 
 | | |
 |---|---|
+| In WAKFU | Named in texts. We found no place where you meet them |
+| In DOFUS | Not checked |
 | Kind | Unknown |
 | People or class | [[Sadidas\|Sadida]] |
 | Family | [[Oakheart Sheran Sharm]] (husband); [[Armand Sheran Sharm]], [[Amalia Sheran Sharm]] |

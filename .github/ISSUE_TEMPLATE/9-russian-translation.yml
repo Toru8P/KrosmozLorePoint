@@ -1,0 +1,57 @@
+name: Предложить перевод
+description: Имя, фраза, реплика или заметка целиком — на русском или другом языке.
+title: "[RU] "
+labels: ["translation"]
+body:
+  - type: markdown
+    attributes:
+      value: Спасибо за помощь! На ваш текст распространяется лицензия базы (CC BY-SA). Пожалуйста, не прикрепляйте сканы и видео. Эту форму может заполнить за вас плагин Lore Report.
+  - type: input
+    id: about
+    attributes:
+      label: О какой заметке речь?
+      placeholder: Нокс
+    validations:
+      required: true
+  - type: dropdown
+    id: language
+    attributes:
+      label: Какой язык?
+      options:
+        - "Французский"
+        - "Русский"
+        - "Другой язык"
+    validations:
+      required: true
+  - type: dropdown
+    id: what
+    attributes:
+      label: Что вы переводите?
+      options:
+        - "Имя или название"
+        - "Фраза или реплика"
+        - "Заметка целиком или её часть"
+    validations:
+      required: true
+  - type: textarea
+    id: text
+    attributes:
+      label: Ваш перевод
+      description: Если переводите заметку, сначала приведите английскую строку, а под ней — перевод. Цитата из произведения должна быть короче 15 слов.
+    validations:
+      required: true
+  - type: dropdown
+    id: from
+    attributes:
+      label: Откуда этот вариант?
+      description: Для имени или реплики. Если вы сами перевели заметку, оставьте пустым.
+      options:
+        - "Текст игры"
+        - "Дубляж сериала"
+        - "Книга или комикс"
+        - "Мой вариант"
+  - type: textarea
+    id: source
+    attributes:
+      label: Где это можно проверить?
+      description: Ссылка или произведение с серией, главой или страницей. Нет источника? Оставьте пустым.

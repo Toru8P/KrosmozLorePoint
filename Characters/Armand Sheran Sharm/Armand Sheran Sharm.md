@@ -15,6 +15,8 @@ status: dead
 era: "Era of Wakfu"
 first_seen: "[[Wakfu (TV series)]]"
 summary: "Amalia's arrogant brother, later king, who dies in season 4."
+in_wakfu: only named
+in_dofus: not checked
 ---
 # Armand Sheran Sharm
 
@@ -24,6 +26,8 @@ summary: "Amalia's arrogant brother, later king, who dies in season 4."
 
 | | |
 |---|---|
+| In WAKFU | Named in texts. We found no place where you meet them |
+| In DOFUS | Not checked |
 | Kind | Unknown |
 | People or class | [[Sadidas\|Sadida]] |
 | Family | [[Oakheart Sheran Sharm]], [[Queen Sheran Sharm]] (parents); [[Amalia Sheran Sharm]] (sister); [[Aurora]] (wife) |
@@ -48,6 +52,7 @@ summary: "Amalia's arrogant brother, later king, who dies in season 4."
 | 4 | Is 21 in season 1 and 30 by seasons 3 and 4 | [[Armand Sheran Sharm\|Armand]] | Unknown | Series years | reported | [Wakfu wiki: Armant Sheran Sharm](https://wakfu.fandom.com/wiki/Armant_Sheran_Sharm) |
 | 5 | Marries [[Aurora]] | [[Armand Sheran Sharm\|Armand]], [[Aurora]] | Politics | Before season 3 | reported | [Wakfu wiki: Armant Sheran Sharm](https://wakfu.fandom.com/wiki/Armant_Sheran_Sharm) |
 | 6 | Dies against the Necromes and leaves a cherry-like tree | [[Armand Sheran Sharm\|Armand]] | Defending the kingdom | Season 4 | reported | [Wakfu wiki: Armant Sheran Sharm](https://wakfu.fandom.com/wiki/Armant_Sheran_Sharm) |
+| 7 | The card in the game gives the palace of the [[Sadida Kingdom]] as the place of birth | [[Armand Sheran Sharm]] | Unknown | Unknown | official | WAKFU 1.80 game text, the card about this character ([WAKFU](https://www.wakfu.com/)) |
 
 ## Names and translations
 

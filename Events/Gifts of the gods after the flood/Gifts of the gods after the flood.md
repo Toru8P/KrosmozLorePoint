@@ -20,7 +20,7 @@ who:
 where: "[[World of Twelve]]"
 why: "To restore prosperity"
 status: official
-source: "WAKFU 1.63 game text, key fresco.description.1.3, fresco.description.1.6"
+source: "WAKFU 1.63 game text, text of a mural"
 summary: "The gods help survivors"
 ---
 # Gifts of the gods after the flood
@@ -47,11 +47,11 @@ Placed right after the flood because the gifts answer it; no year is given.
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Enutrof gave the Haven Bag | [[Enutrof (god)\|Enutrof]] | Trade and prosperity | Unknown | official | WAKFU 1.63 game text, key fresco.description.1.3 |
-| 2 | Osamodas repopulated the world with creatures | [[Osamodas]] | Unknown | Unknown | official | WAKFU 1.63 game text, key fresco.description.1.4 |
-| 3 | Sadida gave trees, flowers and seeds | [[Sadida (god)\|Sadida]] | Abundance | Unknown | official | WAKFU 1.63 game text, key fresco.description.1.5 |
-| 4 | Feca shielded Bonta; Pandawa the taverns; Iop the forges | [[Feca (god)\|Feca]], [[Pandawa (god)\|Pandawa]], [[Iop (god)\|Iop]] | Unknown | Unknown | official | WAKFU 1.63 game text, key fresco.description.1.6 |
-| 5 | Clan Members were chosen | The gods | Watch the balance | Unknown | official | WAKFU 1.63 game text, key fresco.description.1.6 |
+| 1 | Enutrof gave the Haven Bag | [[Enutrof (god)\|Enutrof]] | Trade and prosperity | Unknown | official | WAKFU 1.63 game text, text of a mural |
+| 2 | Osamodas repopulated the world with creatures | [[Osamodas]] | Unknown | Unknown | official | WAKFU 1.63 game text, text of a mural |
+| 3 | Sadida gave trees, flowers and seeds | [[Sadida (god)\|Sadida]] | Abundance | Unknown | official | WAKFU 1.63 game text, text of a mural |
+| 4 | Feca shielded Bonta; Pandawa the taverns; Iop the forges | [[Feca (god)\|Feca]], [[Pandawa (god)\|Pandawa]], [[Iop (god)\|Iop]] | Unknown | Unknown | official | WAKFU 1.63 game text, text of a mural |
+| 5 | Clan Members were chosen | The gods | Watch the balance | Unknown | official | WAKFU 1.63 game text, text of a mural |
 
 ## Names and translations
 
@@ -75,5 +75,5 @@ None found.
 
 ## Sources
 
-- WAKFU 1.63 game text, keys fresco.description.1.x
+- WAKFU 1.63 game text, text of a mural
 - [Krosmoz wiki FR: Chaos d'Ogrest](https://krosmoz.fandom.com/fr/wiki/Chaos_d%27Ogrest)

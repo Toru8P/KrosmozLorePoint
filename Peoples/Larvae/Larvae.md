@@ -33,12 +33,40 @@ summary: "Grubs of the plains and caves, linked to Xelor's clock legend."
 
 A legend says Rushu slipped slimy larvae into the cracks of the Divine Clock to slow the butterflies in Descendre, the demons' month.
 
+## In the games
+
+| Blue Larva | Orange Larva | Green Larva |
+|---|---|---|
+| ![Blue Larva in WAKFU](<Blue Larva - WAKFU model.webp>) | ![Orange Larva in WAKFU](<Orange Larva - WAKFU model.webp>) | ![Green Larva in WAKFU](<Green Larva - WAKFU model.webp>) |
+
+| White Larva | Purple Larva | Shin Larva |
+|---|---|---|
+| ![White Larva in WAKFU](<White Larva - WAKFU model.webp>) | ![Purple Larva in WAKFU](<Purple Larva - WAKFU model.webp>) | ![Shin Larva in WAKFU](<Shin Larva - WAKFU model.webp>) |
+
+| Dominant Larva | Explosive Larvawork |
+|---|---|
+| ![Dominant Larva in WAKFU](<Dominant Larva - WAKFU model.webp>) | ![Explosive Larvawork in WAKFU](<Explosive Larvawork - WAKFU model.webp>) |
+
+*Pictures: WAKFU 1.80, © Ankama. Not under the vault's license. Put together from the game's files.*
+
+| Monster | Name of the map (WAKFU 1.80) |
+|---|---|
+| Blue Larva | Larventura |
+| Orange Larva | Larventura |
+| Green Larva | Larventura |
+| White Larva | Larventura |
+| Purple Larva | Larventura |
+| Shin Larva | Larventura, Astrub Sewers |
+| Dominant Larva | Larventura |
+| Explosive Larvawork | Larventura |
+
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
 | 1 | Rushu slipped black larvae into the Divine Clock to slow time in Descendre | [[Rushu]] | Rushu felt cheated | Creation of the calendar | official | [Xelor's Divine Clock](https://api.dofusdb.fr/documents/105) (DOFUS book, via DofusDB) |
 | 2 | The Shin Larva is a dungeon keeper | [[Larvae]] | Unknown | Unknown | official | [Hearts for Cuspular](https://api.dofusdb.fr/documents/296) (DOFUS book, via DofusDB) |
+| 3 | A speaker says the Golden Larva is a legendary larva invested with the power of the gods, and its parents would come to look for it | Golden Larva | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk about a golden larva, speaker without a name ([DOFUS](https://www.dofus.com/)) |
 
 ## Names and translations
 

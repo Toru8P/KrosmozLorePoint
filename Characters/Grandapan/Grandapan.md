@@ -15,6 +15,8 @@ status: unknown
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Leader of Pandala's council, through whom Pandawa speaks"
+in_wakfu: not named
+in_dofus: met
 ---
 # Grandapan
 
@@ -24,6 +26,8 @@ summary: "Leader of Pandala's council, through whom Pandawa speaks"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | You meet them |
 | Kind | Unknown |
 | People or class | [[Pandawas]] |
 | Family | Unknown |
@@ -33,6 +37,12 @@ summary: "Leader of Pandala's council, through whom Pandawa speaks"
 | Died | Unknown |
 | Powers | Unknown |
 | Appears in | Unknown |
+
+## In the games
+
+| Game and version | Name in the game | Where |
+|---|---|---|
+| DOFUS 1.24 | Le Grandapan | [[Pandala]] |
 
 ## Story
 
@@ -46,6 +56,8 @@ summary: "Leader of Pandala's council, through whom Pandawa speaks"
 | 2 | The council directed by the Grandapan opened the island to the world | [[Grandapan]] | Unknown | Unknown | official | [DOFUS book: How to Travel Without Ever Losing Your Way](https://api.dofusdb.fr/documents/128) (DOFUS book, via DofusDB) |
 | 3 | This ended the harmony of the five villages; [[Pandala\|Aerdala]] and Feudala rose against it | [[Pandawas]] | Opposition to the decision | Unknown | official | [DOFUS book: How to Travel Without Ever Losing Your Way](https://api.dofusdb.fr/documents/128) (DOFUS book, via DofusDB) |
 | 4 | The Grandapan has retired to the Forbidden Inn and appears to the Pandassembly, which the Grandapan chairs, in disembodied form | [[Grandapan]], [[Pandala]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Under the Northern Lights](https://dofuswiki.fandom.com/wiki/Under_the_Northern_Lights) (game text copied on the Dofus Wiki) |
+| 5 | By order of the Grandapan every adventurer setting foot on Pandala must pay the Pandrista tax, which merchants collect by selling a Pandawa headpiece | [[Grandapan]], [[Pandala]] | Unknown | MMO present | official | DOFUS 1.24 (July 2008) game text, talks of Pandawas at the entry of Pandala, speakers unnamed ([DOFUS](https://www.dofus.com/)) |
+| 6 | A speaker without a name says the Grandapan has not been all there since a great astral journey to meet the goddess, and that the advisers profit from it | [[Grandapan]], [[Pandawa (god)]] | The astral journey, as the speaker tells it | MMO present | official | DOFUS 1.24 (July 2008) game text, a talk about the Grandapan, speaker without a name ([DOFUS](https://www.dofus.com/)) |
 
 ## Names and translations
 
@@ -69,6 +81,7 @@ None found.
 
 ## Sources
 
+- DOFUS 1.24 (July 2008), the list of the people and monsters of the game ([DOFUS](https://www.dofus.com/))
 - [DOFUS book: Pandawa's Pint](https://api.dofusdb.fr/documents/223) (DOFUS book, via DofusDB)
 - [DOFUS book: How to Travel Without Ever Losing Your Way](https://api.dofusdb.fr/documents/128) (DOFUS book, via DofusDB)
 - [DOFUS quest dialogue: Under the Northern Lights](https://dofuswiki.fandom.com/wiki/Under_the_Northern_Lights) (game text copied on the Dofus Wiki)

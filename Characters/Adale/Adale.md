@@ -15,6 +15,8 @@ status: "unknown"
 era: "Era of Wakfu"
 first_seen: "[[Wakfu (TV series)]] S2E24"
 summary: "Prince whose forces take part in the last battle of season 2"
+in_wakfu: only named
+in_dofus: not checked
 ---
 # Adale
 
@@ -24,6 +26,8 @@ summary: "Prince whose forces take part in the last battle of season 2"
 
 | | |
 |---|---|
+| In WAKFU | Named in texts. We found no place where you meet them |
+| In DOFUS | Not checked |
 | Kind | Mortal |
 | People or class | Unknown |
 | Family | Unknown |
@@ -44,8 +48,8 @@ In the episode Phaeris the Mighty, his forces are part of the final battle on th
 |---|---|---|---|---|---|---|
 | 1 | His forces take part in the final battle on the island | [[Adale]], [[Phaeris]] | Unknown | Season 2, episode 24 | reported | [TheTVDB: Phaéris le Puissant](https://thetvdb.com/series/wakfu/episodes/4261762) |
 | 2 | An Adale costume exists as a WAKFU item | Unknown | Unknown | Unknown | official | WAKFU 1.94 item 18616 |
-| 3 | Is the prince of New Sufokia, the underwater city, and looks for Stasili on Ereboria | [[Adale]], Frida Mofette | It is his mission | MMO present | official | WAKFU 1.80 game text, key content.75.5728, content.75.5716 |
-| 4 | Takes a bribe to let the adventurer into the Foggernaut complex | [[Adale]], The adventurer | He wants riches to find a way to beat death | MMO present | official | WAKFU 1.80 game text, key content.75.5715, content.75.5718, content.75.5723 |
+| 3 | Is the prince of New Sufokia, the underwater city, and looks for Stasili on Ereboria | [[Adale]], Frida Mofette | It is his mission | MMO present | official | WAKFU 1.80 game text, talk of Prince Adal |
+| 4 | Takes a bribe to let the adventurer into the Foggernaut complex | [[Adale]], The adventurer | He wants riches to find a way to beat death | MMO present | official | WAKFU 1.80 game text, talk of Prince Adal |
 
 ## Names and translations
 
@@ -71,5 +75,4 @@ None found.
 
 - [TheTVDB: Phaéris le Puissant](https://thetvdb.com/series/wakfu/episodes/4261762): used for the facts above
 - WAKFU 1.94 item 18616: used for the facts above
-- WAKFU 1.80 game text, key content.75.5728, content.75.5716 ([WAKFU](https://www.wakfu.com/))
-- WAKFU 1.80 game text, key content.75.5715, content.75.5718, content.75.5723 ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, talk of Prince Adal ([WAKFU](https://www.wakfu.com/))

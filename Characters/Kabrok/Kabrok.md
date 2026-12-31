@@ -15,6 +15,8 @@ status: alive
 era: "Era of Wakfu"
 first_seen: "[[Wakfu (TV series)]]"
 summary: "Osamodas merchant of Kelba who was secretly the Black Crow raider."
+in_wakfu: met
+in_dofus: not checked
 ---
 # Kabrok
 
@@ -24,6 +26,8 @@ summary: "Osamodas merchant of Kelba who was secretly the Black Crow raider."
 
 | | |
 |---|---|
+| In WAKFU | You meet them |
+| In DOFUS | Not checked |
 | Kind | Unknown |
 | People or class | [[Osamodas]] |
 | Family | [[Miranda]] (wife), a daughter |
@@ -32,7 +36,32 @@ summary: "Osamodas merchant of Kelba who was secretly the Black Crow raider."
 | Born | Unknown |
 | Died | Unknown |
 | Powers | Unknown |
-| Appears in | [[Wakfu (TV series)]] S1E3 |
+| Appears in | [[Wakfu (TV series)]] S1E3, [[Waven]] |
+
+## In the games
+
+| As himself | As the Black Crow | When you talk to them |
+|---|---|---|
+| ![Kabrok in WAKFU](<Kabrok - WAKFU model.webp>) | ![Kabrok in the armour of the Black Crow in WAKFU](<Kabrok - WAKFU Black Crow.webp>) | ![Kabrok's portrait in WAKFU](<Kabrok - WAKFU dialogue.webp>) |
+
+*Pictures: WAKFU 1.80, © Ankama. Not under the vault's license. The models were put together from the game's files, and the portrait is the one kept there for dialogues.*
+
+| The model in Waven | The portrait | Without the armour |
+|---|---|---|
+| ![Kabrok in Waven](<Kabrok - Waven model.webp>) | ![Kabrok's portrait in Waven](<Kabrok - Waven dialogue.webp>) | ![Kabrok in Waven, without the armour](<Kabrok - Waven look 2.webp>) |
+
+*Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files. In Waven, the hero of the player can summon this character in a fight, as a companion. You do not play as them.*
+
+| Game and version | Where you meet them | Name of the map | What they do there | What they tell you |
+|---|---|---|---|---|
+| WAKFU 1.80 | His shop in [[Kelba]], later a cave in the peaks | Kelba, Kelba Peaks | Runs the shop with [[Miranda]] and sends the hero after the thieves | He is the Black Crow himself, and [[Miranda]] must never know. He stole the artifact because it made her obsessed |
+
+### Quests
+
+| Quest | The reason | What you are asked to do | What you get |
+|---|---|---|---|
+| [[The Transreporter IV - Disappointment (quest)\|The Transreporter IV - Disappointment]] | The Black Crow has stolen the parcel that Miranda wanted protected | Tell Kabrok first, so that he can calm his wife | 2,500 kamas, 75,000 experience |
+| [[Rascals Vs. Raskaws (quest)\|Rascals Vs. Raskaws]] | A way opens to the peaks, which were closed for a long time | Meet him in his cave behind the bridge | 2,000 kamas, 325,000 experience |
 
 ## Story
 
@@ -47,6 +76,32 @@ Born in the Sidimote lands, [[Kabrok]] once chased a bandit called the Black Cro
 | 3 | Once fought a first Black Crow, Korvus, as a young hero | [[Kabrok]] | A caravan attack | Before 981 | reported | [Krosmoz FR wiki: Kabrok](https://krosmoz.fandom.com/fr/wiki/Kabrok) |
 | 4 | Becomes the new Black Crow after beating a rival | [[Kabrok]] | Unknown | 961 | reported | [Wakfu wiki: Timeline](https://wakfu.fandom.com/wiki/Timeline) |
 | 5 | Marries [[Miranda]] | [[Kabrok]], [[Miranda]] | Unknown | Before 981 | reported | [Krosmoz FR wiki: Miranda](https://krosmoz.fandom.com/fr/wiki/Miranda) |
+| 6 | He says that Korvus was his worst enemy, and for a few days his best friend. Their last fight, about ten years ago, was deadly for Korvus | [[Kabrok]], Korvus | Unknown | About ten years before the MMO present | official | WAKFU 1.80 game text, talk of Kabrok ([WAKFU](https://www.wakfu.com/)) |
+| 7 | He says that [[Miranda]] must never learn his secret, and that he has no more of the potion that wipes out memories, with which he repaired the damage once before | [[Kabrok]], [[Miranda]] | He fears for himself, their marriage and their shop | About ten years before the MMO present | official | WAKFU 1.80 game text, talk of Kabrok ([WAKFU](https://www.wakfu.com/)) |
+| 8 | Made the first prototype of the Korbotaulettes himself, and wore a helm while welding the Korbot so as not to burn his beard | [[Kabrok]] | Unknown | Unknown | official | WAKFU 1.80 game text, items of Kabrok ([WAKFU](https://www.wakfu.com/)) |
+| 10 | In a fight, an unnamed person says they were the Successor and learned from the Master all their life. They call the Black Crow an impostor, want to avenge the Master and become the real Black Crow | An unnamed successor, [[Kabrok]] | To avenge the Master | MMO present | official | WAKFU 1.80 game text, words in a fight, speaker unknown ([WAKFU](https://www.wakfu.com/)) |
+| 9 | The wounded Black Crow says that the thief of [[Miranda]]'s things knows all his moves and has bettered them. It feels to him like fighting Korvus | [[Kabrok]] | Unknown | MMO present | official | WAKFU 1.80 game text, talk of the wounded Black Crow ([WAKFU](https://www.wakfu.com/)) |
+| 11 | [[Hadibal Toot]] says that the Black Crow has raided the market of [[Kelba]] for more than ten years and has nothing to do with the [[Riktus Clan\|Riktus]] | [[Kabrok]], [[Hadibal Toot]] | Unknown | More than ten years before the MMO present | official | WAKFU 1.80 game text, talk of Hadibal Toot ([WAKFU](https://www.wakfu.com/)) |
+| 12 | Says that as the Black Crow he has never hurt anybody, only some pride and some purses | [[Kabrok]] | He asks the hero not to ruin his marriage | MMO present | official | WAKFU 1.80 game text, talk of Kabrok ([WAKFU](https://www.wakfu.com/)) |
+| 13 | He has a big shop on an island of his own, with goods from all over the world | [[Kabrok]], [[Miranda]] | Unknown | Waven era, about 1010 | official | Waven game text, sign of Kabrok's Emporium ([Waven](https://www.waven-game.com)) |
+| 14 | Kabrok says he has heard of Aligias, a seeker of collector's items with strange rumours about him, never dealt with him directly and has always tried to avoid him | [[Kabrok]], [[Aligias]] | His other passions do not agree with Kabrok's | MMO present | official | WAKFU 1.94 game text, talk of Kabrok ([WAKFU](https://www.wakfu.com/)) |
+
+## Dialogues
+
+| Transcription | Work | With whom | What it is about |
+|---|---|---|---|
+| [[WAKFU - Kabrok admits that he is the Black Crow]] | [[WAKFU (MMORPG)]] | The player's hero | He explains why he robbed his own wife |
+| [[WAKFU - Grossanto defends his plan in the mine of Amakna]] | [[WAKFU (MMORPG)]] | Grossanto, the player's hero | He helps in the mine for a while |
+
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[Posters of the Nations and Early Adventure Reports]] | How the four nations advertise, and what adventurers brought home from their caves | No |
+| [[Almanax - Every Day of the Year\|Almanax, 30 Septangel]] | The Black Crow, [[Kabrok]], built his Kab-Cave on top of a steep rock | No |
+| [[Almanax - Every Day of the Year\|Almanax, 12 Novamaire]] | [[Kabrok]] is an [[Osamodas\|Osamodas]]. He dreams of adventure, and of a full shop for [[Miranda]] | No |
 
 ## Names and translations
 
@@ -73,3 +128,4 @@ None found.
 - [Krosmoz FR wiki: Kabrok](https://krosmoz.fandom.com/fr/wiki/Kabrok)
 - [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes)
 - [Wakfu wiki: Timeline](https://wakfu.fandom.com/wiki/Timeline)
+- WAKFU 1.94 game text: talks, scenes and quests, in English and French ([WAKFU](https://www.wakfu.com/))

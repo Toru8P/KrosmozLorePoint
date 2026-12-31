@@ -117,7 +117,7 @@ Plans are listed as announcements, not as broken promises: he warns that nothing
 
 | His claim | Date | What the work says | Conflict | Sources |
 |---|---|---|---|---|
-| Gods merged to survive: Sacrier and Ecaflip became the Ecrieur | 2006-03 | Released WAKFU text lists Ecaflip and Sacrier as two gods | [[Did Sacrier and Ecaflip merge]] | [[Tot on the gods in WAKFU (2006)]]; WAKFU 1.63 game text, key fresco.description.1.6 |
+| Gods merged to survive: Sacrier and Ecaflip became the Ecrieur | 2006-03 | Released WAKFU text lists Ecaflip and Sacrier as two gods | [[Did Sacrier and Ecaflip merge]] | [[Tot on the gods in WAKFU (2006)]]; WAKFU 1.63 game text, text of a mural |
 | WAKFU takes place about a thousand years after DOFUS | 2006, 2014, 2026 | Dated Ankama texts give a few centuries (635, 787, 971) | [[How long after DOFUS WAKFU happens]] | [[Tot on the thousand years between DOFUS and WAKFU]]; [Saharash devblog](https://www.wakfu.com/en/mmorpg/news/devblog/tickets/417172-krosmoz-saharash) |
 | [[Count Harebourg]] is the main antagonist of season 5 | 2025-03 | Season 3 destroyed the tower where he was frozen, so by the French wiki he should be dead; Tot reportedly said he forgot him | [[Is Count Harebourg dead after season 3]] | [[Tot on season 5 as the end of the series]]; [[Tot on forgetting Count Harebourg]] |
 | The world of DOFUS Cube is still under water after Ogrest's defeat | 2017-09 | A later account of Ankama's lore videos drowns the world of WAVEN with a Great Wave from an explosion | [[What flooded the world of Waven]] | [[Tot on the world of DOFUS Cube]]; [148Apps](https://www.148apps.com/news/dive-deep-into-the-lore-of-waven-in-ankamas-new-documentary-series/) |

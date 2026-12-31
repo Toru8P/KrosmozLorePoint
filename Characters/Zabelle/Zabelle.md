@@ -15,6 +15,8 @@ status: unknown
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Queen of Amakna and Bonta who guarded the Ebony Dofus and fell to the black dragon"
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Zabelle
 
@@ -24,6 +26,8 @@ summary: "Queen of Amakna and Bonta who guarded the Ebony Dofus and fell to the 
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | Mortal queen |
 | People or class | Unknown |
 | Family | Brother [[Kannell]] |

@@ -15,6 +15,8 @@ status: unknown
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Nameless demigoddess who tests strangers in Canopy Village"
+in_wakfu: not named
+in_dofus: named
 ---
 # Darma
 
@@ -24,6 +26,8 @@ summary: "Nameless demigoddess who tests strangers in Canopy Village"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Named in quests or books. Nobody has checked if you can meet them |
 | Kind | Semi-divine being |
 | People or class | Unknown |
 | Family | Parents believed dead before naming her |

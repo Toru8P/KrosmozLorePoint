@@ -15,6 +15,8 @@ status: dead
 era: "Era of Wakfu"
 first_seen: "[[Wakfu (TV series)]]"
 summary: "Sram demigod who tried to steal the Ice Dofus"
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Messer
 
@@ -24,6 +26,8 @@ summary: "Sram demigod who tried to steal the Ice Dofus"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | Demigod |
 | People or class | [[Srams]] |
 | Family | Son of [[Sram (god)\|Sram]] |

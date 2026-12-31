@@ -15,6 +15,8 @@ status: unknown
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Protector of Junssidor, the month number 6 of the calendar of the Twelve"
+in_wakfu: only named
+in_dofus: named
 ---
 # Sumens
 
@@ -24,6 +26,8 @@ summary: "Protector of Junssidor, the month number 6 of the calendar of the Twel
 
 | | |
 |---|---|
+| In WAKFU | Named in texts. We found no place where you meet them |
+| In DOFUS | Named in quests or books. Nobody has checked if you can meet them |
 | Kind | Protector of a month |
 | People or class | Unknown |
 | Family | Unknown |
@@ -48,8 +52,18 @@ summary: "Protector of Junssidor, the month number 6 of the calendar of the Twel
 | 4 | Adventurers nickname them Greedy Guts, Smart Stuff and Bounty Belly | Adventurers | Teasing or derision | Unknown | official | [DOFUS book: The Protectors of the Months](https://api.dofusdb.fr/documents/241) (DOFUS book, via DofusDB) |
 | 5 | Invited to the private opening of [[Vulkania]] | [[Sumens]] | Important guest | 641 | official | [DOFUS book: About Vulkania's private opening](https://api.dofusdb.fr/documents/264) (DOFUS book, via DofusDB) |
 | 6 | In a DOFUS quest Brakmar has recovered one statuette of [[Sumens]] and wants the second, hidden in the Temple of the Great Ougaa | [[Sumens]] | Unknown | Unknown | official | [DOFUS quest step 790](https://api.dofusdb.fr/quest-steps/790) |
-| 7 | A costume shows [[Sumens]], who turns everything they eat into precious stones and minerals | [[Sumens]] | Unknown | Unknown | official | WAKFU 1.63 game text, key content.16.14273 |
+| 7 | A costume shows [[Sumens]], who turns everything they eat into precious stones and minerals | [[Sumens]] | Unknown | Unknown | official | WAKFU 1.63 game text, description of the item “Sumens Costume” |
 | 8 | The tale says Sumens broke the jewel to calm the other Dopples and placed the two dead ones in the sky as a sign | [[Sumens]] | To pay for the accident and honour the victims | Unknown | official | [DOFUS book: Dopples](https://api.dofusdb.fr/documents/324) (DOFUS book, via DofusDB) |
+| 9 | A speaker without a name says Sha, Meridia of Digestion, got angry at Sumens and left Sumens at the mercy of Aisk, despite Enutrof's objections | Sha, [[Sumens]], Aisk, [[Enutrof (god)\|Enutrof]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Offering for Sha](https://dofuswiki.fandom.com/wiki/Offering_for_Sha) (game text copied on the Dofus Wiki) |
+| 10 | Shush Tercesasti says Bontarian renegades revealed that Maimane gave Sumens two statuettes, symbols of mankind's good and evil, with great power | [[Sumens]], [[Maimane]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Apprenticeship: Dark Spy](https://dofuswiki.fandom.com/wiki/Apprenticeship%3A_Dark_Spy) (game text copied on the Dofus Wiki) |
+
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[The Signs of the Doziak, by Yova Etna]] | How each of the twelve star signs came into the sky | No |
 
 ## Names and translations
 
@@ -77,5 +91,7 @@ None found.
 - [DOFUS book: The Protectors of the Months](https://api.dofusdb.fr/documents/241) (DOFUS book, via DofusDB)
 - [DOFUS book: About Vulkania's private opening](https://api.dofusdb.fr/documents/264) (DOFUS book, via DofusDB)
 - [DOFUS quest step 790](https://api.dofusdb.fr/quest-steps/790)
-- WAKFU 1.63 game text, key content.16.14273
+- WAKFU 1.63 game text, description of the item “Sumens Costume”
 - [DOFUS book: Dopples](https://api.dofusdb.fr/documents/324) (DOFUS book, via DofusDB)
+- [DOFUS quest dialogue: Offering for Sha](https://dofuswiki.fandom.com/wiki/Offering_for_Sha) (game text copied on the Dofus Wiki)
+- [DOFUS quest dialogue: Apprenticeship: Dark Spy](https://dofuswiki.fandom.com/wiki/Apprenticeship%3A_Dark_Spy) (game text copied on the Dofus Wiki)

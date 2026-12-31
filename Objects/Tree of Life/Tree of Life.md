@@ -37,11 +37,19 @@ summary: "The Sadidas' sacred tree, guarded by their king."
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Game text names a Tree of Life Room | [[Tree of Life]] | Unknown | Era of Wakfu | official | [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, key content.54.1702 |
-| 2 | Access to it is granted by the king in a game quest | King Sheran Sharm (first name not given) | Unknown | Era of Wakfu, game story | official | [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, key content.75.3994 |
+| 1 | Game text names a Tree of Life Room | [[Tree of Life]] | Unknown | Era of Wakfu | official | [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, name of the place “Tree of Life Room” |
+| 2 | Access to it is granted by the king in a game quest | King Sheran Sharm (first name not given) | Unknown | Era of Wakfu, game story | official | [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, a talk about Oakheart Sheran Sharm |
 | 3 | Is the sacred tree at the centre of the [[Sadida Kingdom]], in the king's care | [[Oakheart Sheran Sharm\|the king]] | Unknown | Era of Wakfu | reported | [Krosmoz FR wiki: Arbre de Vie](https://krosmoz.fandom.com/fr/wiki/Arbre_de_Vie) |
 | 4 | Is drained by [[Nox]], turning [[Sadidas]] to wood | [[Nox]] | Wakfu for the rewind | 981 | reported | [Wakfu wiki: Amalia Sheran Sharm](https://wakfu.fandom.com/wiki/Amalia_Sheran_Sharm) |
 | 5 | It holds lights that each stand for one Sadida life | [[Sadida (god)\|Sadida]] | Unknown | Unknown | official | [krosmoz.com: Le Royaume Sadida](http://web.archive.org/web/20140724043122/http://www.krosmoz.com/fr/3-primitive/1-genese/94-arbre-vie/75-royaume-sadida) |
+
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[Almanax - Every Day of the Year\|Almanax, 7 Octolliard]] | The death of his friend [[Soft Oak]] turned the dream of the [[Tree of Life]] into a nightmare, with [[Evangelyne]] and [[Amalia Sheran Sharm\|Amalia]] in it | No |
 
 ## Names and translations
 
@@ -65,6 +73,6 @@ None found.
 
 ## Sources
 
-- [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, key content.54.1702
+- [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, name of the place “Tree of Life Room”
 - [Krosmoz FR wiki: Arbre de Vie](https://krosmoz.fandom.com/fr/wiki/Arbre_de_Vie)
 - [krosmoz.com: Le Royaume Sadida](http://web.archive.org/web/20140724043122/http://www.krosmoz.com/fr/3-primitive/1-genese/94-arbre-vie/75-royaume-sadida): read in the saved copy

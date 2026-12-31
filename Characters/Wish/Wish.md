@@ -15,6 +15,8 @@ status: unknown
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Meridia of the colour green, friend of Pandawa"
+in_wakfu: only named
+in_dofus: named
 ---
 # Wish
 
@@ -24,6 +26,8 @@ summary: "Meridia of the colour green, friend of Pandawa"
 
 | | |
 |---|---|
+| In WAKFU | Named in texts. We found no place where you meet them |
+| In DOFUS | Named in quests or books. Nobody has checked if you can meet them |
 | Kind | [[Meridia]] |
 | People or class | [[Meridia]] |
 | Family | Unknown |

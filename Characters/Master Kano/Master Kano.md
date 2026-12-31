@@ -15,6 +15,8 @@ status: alive
 era: "Era of Wakfu"
 first_seen: "[[WAKFU (MMORPG)]]"
 summary: "Master of the staff who trains souls in Incarnam"
+in_wakfu: met
+in_dofus: not checked
 ---
 # Master Kano
 
@@ -24,6 +26,8 @@ summary: "Master of the staff who trains souls in Incarnam"
 
 | | |
 |---|---|
+| In WAKFU | You meet them |
+| In DOFUS | Not checked |
 | Kind | Unknown |
 | People or class | Unknown |
 | Family | Unknown |
@@ -34,6 +38,18 @@ summary: "Master of the staff who trains souls in Incarnam"
 | Powers | Art of the staff |
 | Appears in | [[WAKFU (MMORPG)]] |
 
+## In the games
+
+| The model | When you talk to them |
+|---|---|
+| ![Master Kano in WAKFU](<Master Kano - WAKFU model.webp>) | ![Master Kano's portrait in WAKFU](<Master Kano - WAKFU dialogue.webp>) |
+
+*Pictures: WAKFU 1.80, © Ankama. Not under the vault's license. The model was put together from the game's files, and the portrait is the one kept there for dialogues.*
+
+| Game and version | Where you meet them | Name of the map | What they do there | What they tell you |
+|---|---|---|---|---|
+| WAKFU 1.80 | [[Incarnam]] | Incarnam | Trains the hero's soul in his dojos | The hero has to put the pieces of their soul together before they can incarnate |
+
 ## Story
 
 He trains souls before they come down to the [[World of Twelve]]. In the older game he also told of his fight with [[Excarnus]] and of the [[Excarnates]].
@@ -42,10 +58,10 @@ He trains souls before they come down to the [[World of Twelve]]. In the older g
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Teaches the art of combat in his Kanojedo | [[Master Kano]] | Unknown | MMO present | official | WAKFU 1.80 game text, key incarnam.intro.eca2 |
-| 2 | Shut Excarnus in a prison | [[Master Kano]], [[Excarnus]] | To hold him until a way to send him back is found | Before the MMO present | official | WAKFU 1.55 game text, key content.75.1847 |
-| 3 | Drank a brew that smelled of Excarnate for that fight | [[Master Kano]], old brewers | It multiplied his abilities | Before the MMO present | official | WAKFU 1.55 game text, key content.75.1873 |
-| 4 | Says that the realm of the dead is out of the gods' control | [[Master Kano]], [[Externam]] | Unknown | MMO present | official | WAKFU 1.55 game text, key content.75.1847 |
+| 1 | Teaches the art of combat in his Kanojedo | [[Master Kano]] | Unknown | MMO present | official | WAKFU 1.80 game text, scene in Incarnam |
+| 2 | Shut Excarnus in a prison | [[Master Kano]], [[Excarnus]] | To hold him until a way to send him back is found | Before the MMO present | official | WAKFU 1.55 game text, a talk about Excarnus |
+| 3 | Drank a brew that smelled of Excarnate for that fight | [[Master Kano]], old brewers | It multiplied his abilities | Before the MMO present | official | WAKFU 1.55 game text, a talk about Master Kano |
+| 4 | Says that the realm of the dead is out of the gods' control | [[Master Kano]], [[Externam]] | Unknown | MMO present | official | WAKFU 1.55 game text, a talk about Excarnus |
 
 ## Names and translations
 
@@ -69,6 +85,6 @@ None found.
 
 ## Sources
 
-- WAKFU 1.80 game text, key incarnam.intro.eca2 ([WAKFU](https://www.wakfu.com/))
-- WAKFU 1.55 game text, key content.75.1847 ([WAKFU](https://www.wakfu.com/))
-- WAKFU 1.55 game text, key content.75.1873 ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, scene in Incarnam ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.55 game text, a talk about Excarnus ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.55 game text, a talk about Master Kano ([WAKFU](https://www.wakfu.com/))

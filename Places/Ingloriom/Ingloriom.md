@@ -46,6 +46,10 @@ The gods claimed it to live apart from the demons. The [[Divine dimensions]] are
 | 4 | Ratathrosk swore allegiance to the Ten there, at a solemn assembly | [[Ratathrosk]] | To become their enforcer | Unknown | official | [Memories of Between Worlds](https://api.dofusdb.fr/documents/569) (DOFUS book, via DofusDB) |
 | 5 | In the MMO it is reached by a special zaap portal | [[WAKFU (MMORPG)]] | Unknown | Era of Wakfu | reported | [Krosmoz wiki FR: Inglorium](https://krosmoz.fandom.com/fr/wiki/Inglorium) |
 | 6 | The celestial plane where all gods of the [[Krosmoz]] live; each god can make any number of divine dimensions there | Gods | Unknown | Unknown | official | [DOFUS devblog: Update 3.2: Osavora](https://www.dofus.com/en/mmorpg/news/devblog/tickets/1764037-update-3-2-osavora-osamodas-divine-dimension) |
+| 7 | Once held the Council of Twelve. It has long been empty, and an old Voyager made it a refuge | An old Voyager | Unknown | MMO present | official | WAKFU 1.80 game text, talk of an old man there ([WAKFU](https://www.wakfu.com/)) |
+| 8 | Pandora's Box lies in the ruined council place, guarded by a changed Krosmogolem. It held a part of the gods' knowledge | [[Pandora]] | Unknown | MMO present | official | WAKFU 1.80 game text, tasks in Ingloriom ([WAKFU](https://www.wakfu.com/)) |
+| 9 | A dimensional portal leading to the divine power threw [[Sram (god)\|Sram]] violently back into his own dimension when he tried to cross it | [[Ingloriom]], [[Sram (god)]] | Unknown | MMO present | official | WAKFU 1.80 game text, the quest “Whatever will be, Wilby!” ([WAKFU](https://www.wakfu.com/)) |
+| 10 | [[Ecaflip (god)\|Ecaflip]] gathers the gods there and shows them his game Krosmaga | [[Ecaflip (god)\|Ecaflip]], [[Gods]] | The gods cannot fight each other | Unknown | official | KROSMAGA game text in English and French, the opening scene and the tournament ([KROSMAGA](https://store.steampowered.com/app/609940/)) |
 
 ## Names and translations
 
@@ -74,3 +78,4 @@ None found.
 - [Ecaflip's Die](https://api.dofusdb.fr/documents/281) (DOFUS book, via DofusDB)
 - [Memories of Between Worlds](https://api.dofusdb.fr/documents/569) (DOFUS book, via DofusDB)
 - [Krosmoz wiki FR: Inglorium](https://krosmoz.fandom.com/fr/wiki/Inglorium)
+- KROSMAGA game text in English and French, the opening scene and the tournament ([KROSMAGA](https://store.steampowered.com/app/609940/))

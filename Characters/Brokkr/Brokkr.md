@@ -15,6 +15,8 @@ status: unknown
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Freezammer smith, sister of Eitri, winner of the ninth Smythposium"
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Brokkr
 
@@ -24,6 +26,8 @@ summary: "Freezammer smith, sister of Eitri, winner of the ninth Smythposium"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | Unknown |
 | People or class | [[Stubbyobs]] |
 | Family | Sister of [[Eitri]] |
@@ -47,6 +51,7 @@ With [[Eitri]] she won the ninth Smythposium by forging a lucky ring, a mount of
 | 3 | The mount went to young [[King Dazahk\|Prince Dazahk]] and the ring to the King of Kings | [[King Dazahk]], [[Skori Whitebeerd]] | Unknown | -7 | official | [DOFUS book: The Smythposium](https://api.dofusdb.fr/documents/567) (DOFUS book, via DofusDB) |
 | 4 | The hammer was stolen a few months later from the Freezammer forge | Unknown | Unknown | After -7 | official | [DOFUS book: The Smythposium](https://api.dofusdb.fr/documents/567) (DOFUS book, via DofusDB) |
 | 5 | The Freezammer king lists public acknowledgement of the sisters' victory among his demands | [[King Dazahk]] | A Hard-Head insult to the judge | Unknown | official | [DOFUS book: King Dazahk's Bible](https://api.dofusdb.fr/documents/562) (DOFUS book, via DofusDB) |
+| 6 | A speaker says Brokkr froze to death with her sister when Djaul's curse hit Frigost, and the whole clan mourned | [[Brokkr]], [[Eitri]], [[Djaul]] | Djaul's curse | When Djaul's curse hit Frigost | reported | [DOFUS quest dialogue: Brikkr-a-Brokkr](https://dofuswiki.fandom.com/wiki/Brikkr-a-Brokkr) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -58,7 +63,7 @@ None found.
 
 ## Canon conflicts
 
-None found.
+- [[Who stole the hammer of Brokkr and Eitri]]: The Lord of the Shadows, or the dragon Volkaragnar?
 
 ## Community
 
@@ -72,3 +77,4 @@ None found.
 
 - [DOFUS book: The Smythposium](https://api.dofusdb.fr/documents/567) (DOFUS book, via DofusDB)
 - [DOFUS book: King Dazahk's Bible](https://api.dofusdb.fr/documents/562) (DOFUS book, via DofusDB)
+- [DOFUS quest dialogue: Brikkr-a-Brokkr](https://dofuswiki.fandom.com/wiki/Brikkr-a-Brokkr) (game text copied on the Dofus Wiki)

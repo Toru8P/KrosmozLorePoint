@@ -40,6 +40,9 @@ Its stored wakfu powers the [[Eliacube]] rewind in the finale; afterwards it los
 | 1 | Marches with [[Nox]]'s army at the [[Sadida Kingdom]] | [[Nox]] | To take the [[Tree of Life]] | 981 | reported | [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) |
 | 2 | Gives only 20 minutes of rewind | [[Nox]] | Not enough wakfu | 981 | reported | [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) |
 | 3 | Falls apart after the rewind, which stops [[XII Razortime]] | [[XII Razortime]] | Its power is spent | 981 | reported | [Krosmoz FR wiki: Razortemps](https://krosmoz.fandom.com/fr/wiki/Razortemps) |
+| 4 | Many of Nox's machines on the island are linked to the Great Clock, which takes over to power them if their supply is cut | [[Nox]] | So they stay powered | MMO present | official | WAKFU 1.94 game text, talk, portrait without a name ([WAKFU](https://www.wakfu.com/)) |
+| 5 | The hero enters the poorly guarded clock and believes that Arlemia's scrambler hides them from Nox | [[Arlemia Tchatch]], [[Nox]], the hero | Unknown | MMO present | official | WAKFU 1.94 game text, scene inside Nox's clock, the hero's words ([WAKFU](https://www.wakfu.com/)) |
+| 6 | In a workshop inside Nox's clock the hero finds notebooks with theories on travel in time | [[Nox]], the hero | Unknown | MMO present | official | WAKFU 1.94 game text, scene inside Nox's clock (on-screen narration) ([WAKFU](https://www.wakfu.com/)) |
 
 ## Names and translations
 
@@ -65,3 +68,4 @@ None found.
 
 - [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes)
 - [Krosmoz FR wiki: Razortemps](https://krosmoz.fandom.com/fr/wiki/Razortemps)
+- WAKFU 1.94 game text: talks, scenes and quests, in English and French ([WAKFU](https://www.wakfu.com/))

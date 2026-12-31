@@ -18,7 +18,7 @@ who:
 where: "[[Bonta]]"
 why: "Unknown"
 status: official
-source: "WAKFU 1.63 game text, key content.75.3361"
+source: "WAKFU 1.63 game text, talk of Jang Offett"
 summary: "Huppermages come back after the Chaos begins"
 ---
 # Return of the Huppermages
@@ -45,8 +45,8 @@ Must be after 789 and before the university, about 130 years before the MMO pres
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Returned years after the start of the Chaos and contacted Bonta | [[Huppermages]] | Unknown | Years after [[Ogrest's Chaos]] began | official | WAKFU 1.63 game text, key content.75.3361 |
-| 2 | They had disappeared at the Chaos | [[Huppermages]] | Unknown | At [[Ogrest's Chaos]] | official | WAKFU 1.63 game text, key content.75.3360 |
+| 1 | Returned years after the start of the Chaos and contacted Bonta | [[Huppermages]] | Unknown | Years after [[Ogrest's Chaos]] began | official | WAKFU 1.63 game text, talk of Jang Offett |
+| 2 | They had disappeared at the Chaos | [[Huppermages]] | Unknown | At [[Ogrest's Chaos]] | official | WAKFU 1.63 game text, talk of Jang Offett |
 
 ## Names and translations
 

@@ -37,7 +37,7 @@ Sadida used an ogrine heart for [[Dathura]]. [[Otomai]] made [[Ogrest]] from an 
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Dathura has a heart of ogrines | [[Sadida (god)\|Sadida]] | Unknown | Unknown | official | WAKFU 1.63 game text, key worldDescription.dathura |
+| 1 | Dathura has a heart of ogrines | [[Sadida (god)\|Sadida]] | Unknown | Unknown | official | WAKFU 1.63 game text, description of Dathura |
 | 2 | Ogrest was created from an ogrine | [[Otomai]] | Accident | 626 or 635 | reported | [Krosmoz wiki FR: Ogrest](https://krosmoz.fandom.com/fr/wiki/Ogrest) |
 | 3 | Also the second currency after the kama in the games | Ankama | Real-money shop | Real world | reported | [WAKFU wiki: Ogrine](https://wakfu.fandom.com/wiki/Ogrine) |
 

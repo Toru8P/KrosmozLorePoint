@@ -15,6 +15,8 @@ status: varies
 era: "Age of the Dofus"
 first_seen: "[[Dofus (manga)]]"
 summary: "A holy warrior carrying a curse, dead and brought back by Brumaire"
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Katar
 
@@ -24,15 +26,23 @@ summary: "A holy warrior carrying a curse, dead and brought back by Brumaire"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | Unknown |
-| People or class | Unknown |
+| People or class | [[Sacriers\|Sacrier]] |
 | Family | Unknown |
 | Groups | Unknown |
 | Home | Unknown |
 | Born | Unknown |
 | Died | Unknown |
 | Powers | Carries a demon curse |
-| Appears in | Unknown |
+| Appears in | [[Dofus (manga)]], [[Waven]] |
+
+| The model in Waven | The portrait |
+|---|---|
+| ![Katar in Waven](<Katar - Waven model.webp>) | ![Katar's portrait in Waven](<Katar - Waven dialogue.webp>) |
+
+*Pictures: Waven, © Ankama. Not under the vault's license. The model was put together from the game's files. In Waven, the hero of the player can summon this character in a fight, as a companion. You do not play as them. That this is the Katar of the manga is our reading: the game only gives the same name.*
 
 ## Story
 
@@ -47,6 +57,15 @@ He carried a curse that he passed to [[Goultard]], died, and was called back by 
 | 3 | A book lists him as a possessed [[Sacriers\|Sacrier]] warrior (EN: "sacred warrior") who took [[Goultard]] by surprise | [[Katar]], [[Goultard]] | Unknown | Unknown | official | [DOFUS book: The Kikimaster](https://api.dofusdb.fr/documents/605) (DOFUS book, via DofusDB) |
 | 4 | Rumour said his ghost may have struck the final blow against the champion of [[Brakmar]] | [[Katar]], [[Hyrkul]] | Unknown | Unknown | official | [DOFUS book: Hyrkul's Demise](https://api.dofusdb.fr/documents/503) (DOFUS book, via DofusDB) |
 | 5 | He swore loyalty to the god in return for a body | [[Katar]], [[Cornu Mollu]] | He wanted a body | Unknown | reported | [Wakfu wiki.gg: Cornu Mollu](https://wakfu.wiki.gg/wiki/Cornu_Mollu) |
+| 6 | [[Waven]] counts him among the [[Sacriers]], as a companion to summon | [[Katar]] | Unknown | Unknown | official | Waven game files: the companion Katar ([Waven](https://www.waven-game.com)) |
+
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[Almanax - Every Day of the Year\|Almanax, 29 Octolliard]] | The Sacrier [[Katar]] came back from the dead and held on to life. Now he hangs on [[Goultard]]'s belt | No |
 
 ## Names and translations
 
@@ -67,6 +86,7 @@ None found.
 ## Not known
 
 - His birth and origin.
+- A text of [[Waven]] that says that its Katar is the one of the manga.
 
 ## Sources
 
@@ -75,3 +95,4 @@ None found.
 - [DOFUS book: The Kikimaster](https://api.dofusdb.fr/documents/605) (DOFUS book, via DofusDB)
 - [DOFUS book: Hyrkul's Demise](https://api.dofusdb.fr/documents/503) (DOFUS book, via DofusDB)
 - [Wakfu wiki.gg: Cornu Mollu](https://wakfu.wiki.gg/wiki/Cornu_Mollu)
+- Waven game files: the companion Katar ([Waven](https://www.waven-game.com))

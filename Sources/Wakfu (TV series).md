@@ -113,7 +113,7 @@ Season 1 ran to 2010-06-05 and season 2 to 2012-03-03. Release dates are those o
 | S2E18 | Cleome | Cléophée | 2011-12-03 | At a theme park the group meets Cleome, [[Evangelyne]]'s sister. | Unknown |
 | S2E19 | A Fistful of Kamas | Pour une Poignée de Kamas | 2011-12-10 | At Haven Port the group looks for a ship. | Unknown |
 | S2E20 | The Zinit | Le Zinit | 2012-01-14 | The last leg of the voyage and the Zinit ship is found. | Unknown |
-| S2E21 | Bellaphone Island | L'île des Bellaphones | 2012-01-21 | Shipwrecked on an island of Bellaphones that charm the men. | Unknown |
+| S2E21 | Bellaphone Island | L'île des Bellaphones | 2012-01-21 | Shipwrecked on [[Bellaphone Island]], where [[Bellaphones]] charm the men. | Unknown |
 | S2E22 | The Silence of the Rings | Le Silence des Anneaux | 2012-01-28 | On Breta, [[Ruel Stroud\|Ruel]]'s treasure map leads to a mysterious ring. | Unknown |
 | S2E23 | The Crimson Claws | Les Griffes Pourpres | 2012-02-11 | The group reaches Crimson Claws Island, under bomb attack. | Unknown |
 | S2E24 | Phaeris the Mighty | Phaéris le Puissant | 2012-02-18 | The battle against [[Rushu]] and [[Qilby]] on the island; [[Phaeris]] in the title. | Unknown |

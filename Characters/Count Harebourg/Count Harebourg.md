@@ -15,6 +15,8 @@ status: "unknown"
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Demigod Xelor ruler of Frigost who married his way to the Eliatrope Dofus"
+in_wakfu: met
+in_dofus: named
 ---
 # Count Harebourg
 
@@ -24,6 +26,8 @@ summary: "Demigod Xelor ruler of Frigost who married his way to the Eliatrope Do
 
 | | |
 |---|---|
+| In WAKFU | You meet them |
+| In DOFUS | Named in quests or books. Nobody has checked if you can meet them |
 | Kind | [[Demigods\|Demigod]] |
 | People or class | [[Xelors]] |
 | Family | [[Xelor (god)\|Xelor]] (father) |
@@ -32,7 +36,33 @@ summary: "Demigod Xelor ruler of Frigost who married his way to the Eliatrope Do
 | Born | Unknown |
 | Died | Presumed dead with Oropo's dimension, then announced for season 5 |
 | Powers | Indestructible ice, strong time control |
-| Appears in | [[DOFUS (MMORPG)]], [[Ogrest (manga)]], [[WAKFU (MMORPG)]], [[Wakfu (manga)]], [[Wakfu The Quest for the Six Eliatrope Dofus]], [[Wakfu (TV series)]] |
+| Appears in | [[DOFUS (MMORPG)]], [[Ogrest (manga)]], [[WAKFU (MMORPG)]], [[Wakfu (manga)]], [[Wakfu The Quest for the Six Eliatrope Dofus]], [[Wakfu (TV series)]], [[Waven]] |
+
+## In the games
+
+| The model |
+|---|
+| ![Count Harebourg in WAKFU](<Count Harebourg - WAKFU model.webp>) |
+
+*Picture: WAKFU 1.80, © Ankama. Not under the vault's license. Put together from the game's files.*
+
+| The model in Waven | When you talk to them | Another look |
+|---|---|---|
+| ![Count Harebourg in Waven](<Count Harebourg - Waven model.webp>) | ![Count Harebourg speaks in Waven](<Count Harebourg - Waven dialogue.webp>) | ![Count Harebourg in Waven, another look](<Count Harebourg - Waven look 2.webp>) |
+
+*Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files. In Waven, the hero of the player can summon this character in a fight, as a companion. You do not play as them.*
+
+| Game and version | Name in the game | Name of the map |
+|---|---|---|
+| WAKFU 1.80 | Count Harebourg | Harebourg Tower, Pandalucia Valley, Xelorium - Past |
+
+## As a Krosmaster figure
+
+| Count Harebourg |
+|---|
+| ![Drawing of the Krosmaster figure Count Harebourg](<Count Harebourg - Krosmaster drawing.webp>) |
+
+*Drawing: the pages of the [[Krosmaster]] figures on krosmaster.com, saved by the Internet Archive: [Count Harebourg](https://web.archive.org/web/20150426105505/http://www.krosmaster.com/fr/figurines/43-comte-harebourg). © Ankama. The pages do not name who drew them. Not under the vault's license.*
 
 ## Story
 
@@ -54,8 +84,8 @@ In 550 he wins the Frigost competition with a water clock and receives the Ice D
 | 10 | He says that he is the son of Xelor | [[Count Harebourg]], [[Xelor (god)]] | He explains how he could enter the dimension of Xelor | Seen in the observatory of Xelor | official | [WAKFU book 379, Minutes of the Conversation with Count Harebourg, page 1033](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]]) |
 | 11 | He says that pieces of the timeline have been removed and that even Xelor does not know by whom | [[Count Harebourg]], [[Xelor (god)]] | Unknown | Unknown | official | [WAKFU book 379, Minutes of the Conversation with Count Harebourg, page 1034](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]]) |
 | 12 | He attacked Pandalucia and the [[Sadida Kingdom]] | [[Count Harebourg]] | He blames the nations for ruining the world and wants power to save [[Frigost Island\|Frigost]] | Before the conversation | official | [WAKFU book 379, Minutes of the Conversation with Count Harebourg, page 1035-1040](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]]) |
-| 13 | Asked the leaders of Amakna to move to Frigost and was refused | [[Count Harebourg]], [[Alibert]] | He said the nation was doomed | About 976 | official | WAKFU 1.80 game text, key content.75.4737 |
-| 14 | Has his engineer Sylargh cut down Sadida forest, and says he needs all of it to save Frigost | [[Count Harebourg]], Sylargh | To save [[Frigost Island\|Frigost]] | After the attack on Brakmar | official | WAKFU 1.80 game text, key content.75.4781, quest.sadida.05.07, quest.sadida.09.11 |
+| 13 | Asked the leaders of Amakna to move to Frigost and was refused | [[Count Harebourg]], [[Alibert]] | He said the nation was doomed | About 976 | official | WAKFU 1.80 game text, talk of Alibert |
+| 14 | Has his engineer Sylargh cut down Sadida forest, and says he needs all of it to save Frigost | [[Count Harebourg]], Sylargh | To save [[Frigost Island\|Frigost]] | After the attack on Brakmar | official | WAKFU 1.80 game text, talk of Sylargh and scene in the Sadida Kingdom |
 | 15 | The alchemist says Harebourg entered the Lost Dimension, asked about Shadow, then froze the alchemist with a spell for years, maybe decades | [[Count Harebourg]] | Unknown | Unknown | official | [DOFUS book: Alchemist's Journal](https://api.dofusdb.fr/documents/378) (DOFUS book, via DofusDB) |
 | 16 | The alchemist says Harebourg captured the alchemist's creations and froze them in ice, though Shadow later escaped | [[Count Harebourg]] | Unknown | Unknown | official | [DOFUS book: Alchemist's Journal](https://api.dofusdb.fr/documents/378) (DOFUS book, via DofusDB) |
 | 17 | After the curse, a bored Harebourg built a Sinistro Fleaster egg with an artificial heart, then abandoned it | [[Count Harebourg]] | To kill time; he never got a Fleaster egg | After the curse on Frigost | official | [DOFUS book: Wanted: Erotegg](https://api.dofusdb.fr/documents/357) (DOFUS book, via DofusDB) |
@@ -63,6 +93,46 @@ In 550 he wins the Frigost competition with a water clock and receives the Ice D
 | 19 | The notice accuses the Count of high treason against the Frigostians, mental manipulation of crowds and abuse of magic powers | [[Count Harebourg]] | Unknown | Unknown | official | [DOFUS book: Wanted: Count Harebourg](https://api.dofusdb.fr/documents/172) (DOFUS book, via DofusDB) |
 | 20 | Count Harebourg is accused of misleading the Frigostian population and causing the Ice Age, with a large reward for whoever eliminates him | [[Count Harebourg]] | Unknown | Unknown | official | [DOFUS quest: Find and eliminate Count Harebourg](https://api.dofusdb.fr/quest-steps/1201) (DOFUS quest, via DofusDB) |
 | 21 | Herr Peece designed a creature to destroy Count Harebourg, but it escaped | Herr Peece, [[Count Harebourg]] | To destroy Harebourg | Unknown | official | [DOFUS quest: Herr Peece's Monster](https://api.dofusdb.fr/quest-steps/1280) (DOFUS quest, via DofusDB) |
+| 22 | Asked [[Bonta]] to let him cut wood in the Thicket of Yurbut to save his people. The minister refused and sent him to [[Brakmar]] | [[Count Harebourg]] | The forests of Bonta belong to its people | MMO present | official | WAKFU 1.80 game text, scene with a minister of Bonta ([WAKFU](https://www.wakfu.com/)) |
+| 23 | It is said that no living soul has seen his face, even before the big freeze | [[Count Harebourg]] | Unknown | Always | reported | WAKFU 1.80 game text, an item of the Count ([WAKFU](https://www.wakfu.com/)) |
+| 24 | Wears a ring that draws off the extra energy of his power. Without it, the power could destroy him | [[Count Harebourg]] | His power is too great | Unknown | official | WAKFU 1.80 game text, an item of the Count ([WAKFU](https://www.wakfu.com/)) |
+| 25 | [[Count Harebourg]] wants a Dofus as well as all the Wobots, and the hero sets out to get ahead of him | [[Count Harebourg]] | Unknown | MMO present | official | WAKFU 1.80 game text, the quest “Payback Time” ([WAKFU](https://www.wakfu.com/)) |
+| 26 | [[Count Harebourg]] said that even without [[Ogrest]]'s rising water, every island of the World of Twelve would likely disappear, because they destroy themselves | [[Count Harebourg]], [[Ogrest]] | Unknown | MMO present | official | WAKFU 1.80 game text, the quest “The Tale of the Renaissance” ([WAKFU](https://www.wakfu.com/)) |
+| 27 | [[Count Harebourg]] keeps banned books in a private library in his tower, says an unnamed speaker | [[Count Harebourg]] | Unknown | MMO present | official | WAKFU 1.80 game text, talk about a banned book, speaker unnamed ([WAKFU](https://www.wakfu.com/)) |
+| 28 | In a fight, Harebourg suffers from defrosting sickness, which slows how soon he gets to act | [[Count Harebourg]] | He has been defrosted | MMO present | official | WAKFU 1.80 game text, description of a fight effect ([WAKFU](https://www.wakfu.com/)) |
+| 29 | [[Count Harebourg]] foresees what is about to happen, and so avoids the harm meant for him | [[Count Harebourg]] | To avoid damage | MMO present | official | WAKFU 1.80 game text, card of the fight effect “Premonition” ([WAKFU](https://www.wakfu.com/)) |
+| 30 | Designed a water clock that can change the length of the days | [[Count Harebourg]] | Unknown | Unknown | official | [krosmaster.com (Ankama, archived): Count Harebourg](https://web.archive.org/web/20150426105505/http://www.krosmaster.com/fr/figurines/43-comte-harebourg) |
+| 31 | He is alive ten years after the Great Wave. He keeps the sleeping Bontarians in stasis for [[Joris Jurgen]] | [[Count Harebourg]], [[Joris Jurgen]] | Food and room were missing | Waven era, about 1010 | official | Waven game text, the scene [[Waven - Joris shows the sleeping Bontarians]] ([Waven](https://www.waven-game.com)) |
+| 32 | He is called son and demigod of [[Xelor (god)\|Xelor]] and uses the energy of his sleeping father. He refuses to wake him | [[Count Harebourg]], [[Xelor (god)\|Xelor]] | The sleepers would be lost | Waven era, about 1010 | official | Waven game text, the scene [[Waven - Joris shows the sleeping Bontarians]] ([Waven](https://www.waven-game.com)) |
+| 33 | Shushus hurt him. He slows down, and goes to the ruins of [[Frigost Island\|Frigost]] with [[Evangelyne]] for his Water Clock | [[Count Harebourg]], [[Evangelyne]] | Without the clock his body stops, and he must be wound up | Waven era, about 1010 | official | Waven game text, the scene [[Waven - Harebourg returns to Frigost]] ([Waven](https://www.waven-game.com)) |
+| 34 | He has a stranger from [[Emrub]], probably [[N]], work on his broken time machine, promises to bring him home, and sends him to [[Sakai Island]] when the tests fail | [[Count Harebourg]], an unnamed writer | He calls the stranger the missing link in his understanding of space and time | Unknown | official | [Dofus Touch book 155, unsigned note](https://github.com/NelsonJQ/d3-library/blob/main/data/touch/en.json) (via [[Dofus Ingame Library]]); [Dofus Touch book 157, unsigned note](https://github.com/NelsonJQ/d3-library/blob/main/data/touch/en.json) (via [[Dofus Ingame Library]]) |
+| 35 | In a special fight, Nox and Count Harebourg find themselves at the same time on the top of the tower of the Count. Neither understands how | [[Nox]], [[Count Harebourg]] | A disturbance of time | MMO present | official | WAKFU 1.94 game text, scene before the fight against the two clockmakers ([WAKFU](https://www.wakfu.com/)) |
+| 36 | Nox asks the Count to help him against the hero, so that the two can become masters of the disturbance of time. Then one of them leaves or loses, and the other mocks him | [[Nox]], [[Count Harebourg]], the hero | Nox knows the hero as somebody who always gets in his way | MMO present | official | WAKFU 1.94 game text, scenes before and after the fight against the two clockmakers ([WAKFU](https://www.wakfu.com/)) |
+| 37 | Some Frigostians believe a library girl's knowledge woke Count Harebourg's curiosity, and that the relationship that followed led to her loss | [[Count Harebourg]], Pirate Bhey | Unknown | Before the girl's death, as some Frigostians believe | reported | [DOFUS quest dialogue: Wanted: Pirate Bhey](https://dofuswiki.fandom.com/wiki/Wanted%3A_Pirate_Bhey) (game text copied on the Dofus Wiki) |
+| 38 | The Guard of the Day Without End watches all that happens inside Harebourg Castle and stands against the henchmen of the Count | Guard of the Day Without End, [[Count Harebourg]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Castle in the Snow](https://dofuswiki.fandom.com/wiki/Castle_in_the_Snow) (game text copied on the Dofus Wiki) |
+| 39 | Captain Ardier says Count Harebourg wanted to stand shoulder to shoulder with the gods, and that for this the island suffered the wrath of Djaul and endless cold | [[Count Harebourg]], [[Djaul]] | The arrogance of the count | Unknown | reported | [DOFUS quest dialogue: The Icefields](https://dofuswiki.fandom.com/wiki/The_Icefields) (game text copied on the Dofus Wiki) |
+| 40 | A ghost says Count Harebourg's quarters used to be in this part of the castle, and that when the ice covered Frigost Island he took refuge in the Water Clock Tower | [[Count Harebourg]] | The ice covered Frigost Island | When the ice covered Frigost | reported | [DOFUS quest dialogue: The Guard Does Not Surrender](https://dofuswiki.fandom.com/wiki/The_Guard_Does_Not_Surrender) (game text copied on the Dofus Wiki) |
+
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[In Search of Immortality, by Nileza]] | Nileza's own diary, from the first idea of an immortality potion to the staged disappearance | No |
+| [[Me, Missiz Freezz]] | How a betrayed wife became the Ice Warrior, and how she took the Snowbound Village | No |
+| [[Memoirs of a Hothead, by Hazieff Taroun]] | The volcano expert who powered the Water Clock and could not forgive himself | No |
+| [[Jacquemart's Manuscript]] | Count Harebourg on his false succession, his plan of centuries and the Others | Yes |
+| [[Minutes of the Conversation with Count Harebourg]] | Harebourg explains why he attacks other nations, and says that he is Xelor's son | No |
+| [[Details of the Agricultural Competition, by Hugo Frost]] | Thirteen strange ideas for a better harvest, and the one that froze Frigost | No |
+| [[Almanax - Every Day of the Year\|Almanax, 1 Javian]] | [[Count Harebourg]] also made fine watches. His Frigost Water Clock can change both time and weather | No |
+
+## Dialogues
+
+| Transcription | Work | With whom | What it is about |
+|---|---|---|---|
+| [[Waven - Joris shows the sleeping Bontarians]] | [[Waven]] | [[Joris Jurgen]], [[Evangelyne]] | The secret of Bonta |
+| [[Waven - Harebourg returns to Frigost]] | [[Waven]] | [[Evangelyne]], [[Joris Jurgen]] | He looks for his Water Clock |
 
 ## Names and translations
 
@@ -98,11 +168,17 @@ The English DOFUS texts call him Jacquemart Astron Harebourg where the French on
 - [WAKFU book 379, Minutes of the Conversation with Count Harebourg, page 1033](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]])
 - [WAKFU book 379, Minutes of the Conversation with Count Harebourg, page 1034](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]])
 - [WAKFU book 379, Minutes of the Conversation with Count Harebourg, page 1035-1040](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]])
-- WAKFU 1.80 game text, key content.75.4737 ([WAKFU](https://www.wakfu.com/))
-- WAKFU 1.80 game text, key content.75.4781, quest.sadida.05.07, quest.sadida.09.11 ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, talk of Alibert ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, talk of Sylargh and scene in the Sadida Kingdom ([WAKFU](https://www.wakfu.com/))
 - [DOFUS book: Alchemist's Journal](https://api.dofusdb.fr/documents/378) (DOFUS book, via DofusDB)
 - [DOFUS book: Wanted: Erotegg](https://api.dofusdb.fr/documents/357) (DOFUS book, via DofusDB)
 - [DOFUS book: Extract from the register of agricultural donations, dated Octolliard 552](https://api.dofusdb.fr/documents/348) (DOFUS book, via DofusDB)
 - [DOFUS book: Wanted: Count Harebourg](https://api.dofusdb.fr/documents/172) (DOFUS book, via DofusDB)
 - [DOFUS quest: Find and eliminate Count Harebourg](https://api.dofusdb.fr/quest-steps/1201) (DOFUS quest, via DofusDB)
 - [DOFUS quest: Herr Peece's Monster](https://api.dofusdb.fr/quest-steps/1280) (DOFUS quest, via DofusDB)
+- [krosmaster.com (Ankama, archived): Count Harebourg](https://web.archive.org/web/20150426105505/http://www.krosmaster.com/fr/figurines/43-comte-harebourg)
+- WAKFU 1.94 game text: talks, scenes, items and quests, in English and French ([WAKFU](https://www.wakfu.com/))
+- [DOFUS quest dialogue: Wanted: Pirate Bhey](https://dofuswiki.fandom.com/wiki/Wanted%3A_Pirate_Bhey) (game text copied on the Dofus Wiki)
+- [DOFUS quest dialogue: Castle in the Snow](https://dofuswiki.fandom.com/wiki/Castle_in_the_Snow) (game text copied on the Dofus Wiki)
+- [DOFUS quest dialogue: The Icefields](https://dofuswiki.fandom.com/wiki/The_Icefields) (game text copied on the Dofus Wiki)
+- [DOFUS quest dialogue: The Guard Does Not Surrender](https://dofuswiki.fandom.com/wiki/The_Guard_Does_Not_Surrender) (game text copied on the Dofus Wiki)

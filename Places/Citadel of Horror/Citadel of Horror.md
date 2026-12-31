@@ -39,9 +39,9 @@ It was the garden of delights of an ancient demon. [[Kali]] came there after str
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Was the garden of delights of an ancient, sadistic demon | Unknown | Unknown | Long ago | official | WAKFU 1.80 game text, key content.63.4984 |
-| 2 | Is ruled by Crateros, once the executioner of a brother of Rushu | [[Crateros]] | Unknown | MMO present | official | WAKFU 1.80 game text, key content.75.5402 |
-| 3 | Kali helps the adventurer find a way into the dungeon of Crateros | [[Kali]], The adventurer | She wants back what Crateros stole; the adventurer wants a key fragment | MMO present | official | WAKFU 1.80 game text, key content.75.5318 |
+| 1 | Was the garden of delights of an ancient, sadistic demon | Unknown | Unknown | Long ago | official | WAKFU 1.80 game text, quest “Lesser of Two Evils I” |
+| 2 | Is ruled by Crateros, once the executioner of a brother of Rushu | [[Crateros]] | Unknown | MMO present | official | WAKFU 1.80 game text, talk of Badd'Luk |
+| 3 | Kali helps the adventurer find a way into the dungeon of Crateros | [[Kali]], The adventurer | She wants back what Crateros stole; the adventurer wants a key fragment | MMO present | official | WAKFU 1.80 game text, a talk about Crateros |
 
 ## Names and translations
 
@@ -65,6 +65,6 @@ None found.
 
 ## Sources
 
-- WAKFU 1.80 game text, key content.63.4984 ([WAKFU](https://www.wakfu.com/))
-- WAKFU 1.80 game text, key content.75.5402 ([WAKFU](https://www.wakfu.com/))
-- WAKFU 1.80 game text, key content.75.5318 ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, quest “Lesser of Two Evils I” ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, talk of Badd'Luk ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, a talk about Crateros ([WAKFU](https://www.wakfu.com/))

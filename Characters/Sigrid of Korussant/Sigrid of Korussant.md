@@ -15,6 +15,8 @@ first_seen: "[[DOFUS (MMORPG)]]"
 kind: mortal
 status: unknown
 summary: "Noble girl trained in war who left for Astrub"
+in_wakfu: only named
+in_dofus: not checked
 ---
 # Sigrid of Korussant
 
@@ -24,6 +26,8 @@ summary: "Noble girl trained in war who left for Astrub"
 
 | | |
 |---|---|
+| In WAKFU | Named in texts. We found no place where you meet them |
+| In DOFUS | Not checked |
 | Kind | Mortal |
 | People or class | Unknown |
 | Family | Daughter of Hilda and Harold of Korussant |

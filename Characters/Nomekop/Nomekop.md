@@ -15,6 +15,8 @@ status: unknown
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Bandit of the Cania Plains and one-time holder of the Emerald Dofus"
+in_wakfu: not named
+in_dofus: met
 ---
 # Nomekop
 
@@ -24,6 +26,8 @@ summary: "Bandit of the Cania Plains and one-time holder of the Emerald Dofus"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | You meet them, and can fight them |
 | Kind | Unknown |
 | People or class | Unknown |
 | Family | Unknown |
@@ -33,6 +37,18 @@ summary: "Bandit of the Cania Plains and one-time holder of the Emerald Dofus"
 | Died | Unknown |
 | Powers | Unknown |
 | Appears in | Unknown |
+
+## In the games
+
+| The picture in DOFUS |
+|---|
+| ![Nomekop in DOFUS](<Nomekop - DOFUS picture.webp>) |
+
+*Picture: DOFUS 1.24, July 2008, © Ankama. Not under the vault’s license. Drawn from the game’s own file.*
+
+| Game and version | Name in the game | Where |
+|---|---|---|
+| DOFUS 1.24 | Nomekop Wodly | The game files do not say |
 
 ## Story
 
@@ -46,6 +62,7 @@ Old tales tell of him robbing travellers with Eratz the Protester and Edasse the
 | 2 | He is one of three Cania bandits holding the dragon scales needed for the talisman of [[Prysmaradoth]] | [[Nomekop]], [[Prysmaradoth]] | The hero needs it against [[Dark Vlad]] | Unknown | official | [DOFUS quest: The Cania Bandits](https://api.dofusdb.fr/quest-steps/2089) (via DofusDB) |
 | 3 | A list of the owners of the wind egg names him after [[Dark Vlad]] and [[Kerubim Crepin\|Kerub]] | [[Nomekop]] | Unknown | Unknown | official | [DOFUS book: The Emerald Dofus](https://api.dofusdb.fr/documents/750) (DOFUS book, via DofusDB) |
 | 4 | His story takes place around this year | [[Nomekop]] | Unknown | About 627 | reported | [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline) |
+| 5 | Astrub wanted Edasse, Nomekop and Eratz for a string of settlings of scores; the trio was reportedly seen on the road to Bonta | [[Nomekop]], [[Eratz]], Edasse | Serial settling of scores | Unknown | official | DOFUS 1.24 (July 2008) game text, wanted notice “Wanted: Edass, Nomekop and Eratz!”, no author named ([DOFUS](https://www.dofus.com/)) |
 
 ## Names and translations
 
@@ -69,6 +86,7 @@ None found.
 
 ## Sources
 
+- DOFUS 1.24 (July 2008), the list of the people and monsters of the game ([DOFUS](https://www.dofus.com/))
 - [DOFUS book: How to Travel Without Ever Losing Your Way](https://api.dofusdb.fr/documents/128) (DOFUS book, via DofusDB)
 - [DOFUS quest: The Cania Bandits](https://api.dofusdb.fr/quest-steps/2089) (via DofusDB)
 - [DOFUS book: The Emerald Dofus](https://api.dofusdb.fr/documents/750) (DOFUS book, via DofusDB)

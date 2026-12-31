@@ -15,6 +15,9 @@ status: alive
 era: "Era of Wakfu"
 first_seen: "[[WAKFU (MMORPG)]]"
 summary: "Excarnate with a lair on the Wild Estate, once shut in a prison by Kano"
+in_wakfu: met
+in_dofus: not checked
+monster: true
 ---
 # Excarnus
 
@@ -24,15 +27,29 @@ summary: "Excarnate with a lair on the Wild Estate, once shut in a prison by Kan
 
 | | |
 |---|---|
+| In WAKFU | You meet them |
+| In DOFUS | Not checked |
 | Kind | Creature |
 | People or class | [[Excarnates]] |
 | Family | Unknown |
 | Groups | Unknown |
-| Home | His lair on the Wild Estate |
+| Home | His lair on the [[Wild Estate]] |
 | Born | Unknown |
 | Died | Unknown |
-| Powers | Turns dead gobballs into heaps of bones (WAKFU 1.63 game text, key content.9.1377) |
+| Powers | Turns dead gobballs into heaps of bones (WAKFU 1.63 game text, description of a fight effect about Excarnus) |
 | Appears in | [[WAKFU (MMORPG)]] |
+
+## In the games
+
+| The model |
+|---|
+| ![Excarnus in WAKFU](<Excarnus - WAKFU model.webp>) |
+
+*Picture: WAKFU 1.80, © Ankama. Not under the vault's license. Put together from the game's files.*
+
+| Game and version | Name in the game | Name of the map |
+|---|---|---|
+| WAKFU 1.80 | Excarnus | Excarnus's Lair |
 
 ## Story
 
@@ -42,12 +59,15 @@ Kano fought him and managed to shut him in a prison until a way to send him back
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Is an old opponent of Kano in the art of the staff | [[Excarnus]], [[Master Kano]] | Unknown | Before the MMO present | official | WAKFU 1.55 game text, key content.75.1845 |
-| 2 | Was held in a prison by Kano during their fight | [[Master Kano]], [[Excarnus]] | To hold him until a way to send him back is found | Before the MMO present | official | WAKFU 1.55 game text, key content.75.1847 |
-| 3 | Had his soul tied to the ethereal body of Gobbsage by a jewel | [[Excarnus]], Gobbsage | Unknown | Unknown | official | WAKFU 1.80 game text, key content.16.14129 |
-| 4 | Absorbed a part of Gobbsage's essence long ago | [[Excarnus]], Gobbsage | Unknown | Long ago | official | WAKFU 1.80 game text, key content.16.14132 |
-| 5 | Has an army of reincarnated gobballs | [[Excarnus]] | Unknown | MMO present | official | WAKFU 1.80 game text, key content.16.29668 |
-| 6 | Incarnates may not meet him | [[Master Kano]] | Order of Kano | MMO present | official | WAKFU 1.80 game text, key quest.excarnus.guard.noquest |
+| 1 | Is an old opponent of Kano in the art of the staff | [[Excarnus]], [[Master Kano]] | Unknown | Before the MMO present | official | WAKFU 1.55 game text, a talk about Excarnus |
+| 2 | Was held in a prison by Kano during their fight | [[Master Kano]], [[Excarnus]] | To hold him until a way to send him back is found | Before the MMO present | official | WAKFU 1.55 game text, a talk about Excarnus |
+| 3 | Had his soul tied to the ethereal body of Gobbsage by a jewel | [[Excarnus]], Gobbsage | Unknown | Unknown | official | WAKFU 1.80 game text, description of the item “Excarnus's Crystal” |
+| 4 | Absorbed a part of Gobbsage's essence long ago | [[Excarnus]], Gobbsage | Unknown | Long ago | official | WAKFU 1.80 game text, description of the item “Tortured Soul” |
+| 5 | Has an army of reincarnated gobballs | [[Excarnus]] | Unknown | MMO present | official | WAKFU 1.80 game text, description of the item “Excarnal Potion” |
+| 6 | Incarnates may not meet him | [[Master Kano]] | Order of Kano | MMO present | official | WAKFU 1.80 game text, talk of the guard of Excarnus |
+| 7 | Whoever wears the stripes of [[Excarnus]] must guide wandering souls to [[Externam]] before they turn on the living | [[Excarnus]] | Wandering souls grow hostile and thirst for revenge on the living | Unknown | official | WAKFU 1.80 game text, description of the item “Excarnus Stripes” ([WAKFU](https://www.wakfu.com/)) |
+| 8 | After the defeat of [[Excarnus]], fighters who did well in the tasks of the Clan Members could get the Key of the Reserve in the gambling dens of the nations | [[Excarnus]] | Unknown | MMO present | official | WAKFU 1.55 game text, a talk about the Key of the Reserve. 1.80 no longer has this text ([WAKFU](https://www.wakfu.com/)) |
+| 9 | [[Excarnus]] is the lord of his prairie and has a herd of Gobballs. Each Gobball soul near him makes him stronger | [[Excarnus]] | Unknown | Unknown | official | WAKFU 1.55 game text, descriptions of his fight states. 1.80 no longer has this text ([WAKFU](https://www.wakfu.com/)) |
 
 ## Names and translations
 
@@ -71,9 +91,8 @@ None found.
 
 ## Sources
 
-- WAKFU 1.55 game text, key content.75.1845 ([WAKFU](https://www.wakfu.com/))
-- WAKFU 1.55 game text, key content.75.1847 ([WAKFU](https://www.wakfu.com/))
-- WAKFU 1.80 game text, key content.16.14129 ([WAKFU](https://www.wakfu.com/))
-- WAKFU 1.80 game text, key content.16.14132 ([WAKFU](https://www.wakfu.com/))
-- WAKFU 1.80 game text, key content.16.29668 ([WAKFU](https://www.wakfu.com/))
-- WAKFU 1.80 game text, key quest.excarnus.guard.noquest ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.55 game text, a talk about Excarnus ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, description of the item “Excarnus's Crystal” ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, description of the item “Tortured Soul” ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, description of the item “Excarnal Potion” ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, talk of the guard of Excarnus ([WAKFU](https://www.wakfu.com/))

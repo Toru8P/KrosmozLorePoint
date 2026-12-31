@@ -15,6 +15,8 @@ first_seen: "[[DOFUS (MMORPG)]]"
 kind: mortal
 status: unknown
 summary: "Robber and agent of disorder pledged to Shariva"
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Marquis of Lhambadda
 
@@ -24,6 +26,8 @@ summary: "Robber and agent of disorder pledged to Shariva"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | Mortal |
 | People or class | Unknown |
 | Family | Unknown |

@@ -15,6 +15,8 @@ status: unknown
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Protector of Flovor, the month number 2 of the calendar of the Twelve"
+in_wakfu: only named
+in_dofus: named
 ---
 # Silvosse
 
@@ -24,6 +26,8 @@ summary: "Protector of Flovor, the month number 2 of the calendar of the Twelve"
 
 | | |
 |---|---|
+| In WAKFU | Named in texts. We found no place where you meet them |
+| In DOFUS | Named in quests or books. Nobody has checked if you can meet them |
 | Kind | Protector of a month |
 | People or class | Unknown |
 | Family | Unknown |
@@ -49,8 +53,10 @@ summary: "Protector of Flovor, the month number 2 of the calendar of the Twelve"
 | 5 | Chases [[Djaul]] away and ends the endless winter | [[Silvosse]] | Unknown | 9 Flovor | official | [DOFUS book: Alchemist's Journal (Ereziah Melkewel)](https://api.dofusdb.fr/documents/377) (DOFUS book, via DofusDB) |
 | 6 | The wiki timeline says they turn lumberjacks into [[Treechnids]] | [[Silvosse]] | They punish lumberjacks | 68 | reported | [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline) |
 | 7 | An Order of the Sharp Eye has them as Protector | [[Silvosse]] | Unknown | Unknown | official | [DOFUS book: Order of the Sharp Eye](https://api.dofusdb.fr/documents/242) (DOFUS book, via DofusDB) |
-| 8 | A costume shows [[Silvosse]], Master of Cuttings and Protector of Flovor | [[Silvosse]] | Unknown | Unknown | official | WAKFU 1.63 game text, key content.16.14270 |
+| 8 | A costume shows [[Silvosse]], Master of Cuttings and Protector of Flovor | [[Silvosse]] | Unknown | Unknown | official | WAKFU 1.63 game text, description of the item “Silvosse Costume” |
 | 9 | The Master of Cuttings, guardian of Flovor, has gone bad and Corruption acts through Silvosse; Simple paid dearly for standing up to the Master | [[Silvosse]], [[Corruption]] | Corruption | Unknown | official | [DOFUS quest: Protect Us From the Protector](https://api.dofusdb.fr/quest-steps/3145) (DOFUS quest, via DofusDB) |
+| 10 | The older French book on Xelor’s Clock calls Silvosse a human hero and master of cuttings, protector of Flovor | [[Silvosse]] | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, book “Fragments Retrouvés, Tome VI: Xelor’s Divine Clock” by Acidrik Fenlapanse ([DOFUS](https://www.dofus.com/)) |
+| 11 | A fair crier says the caged monsters on show are mistakes of [[Silvosse]], master of nature, probably distracted by an evil spirit | [[Silvosse]] | An evil spirit probably distracted Silvosse, says the crier | Unknown | official | DOFUS 1.24 (July 2008) game text, the patter of an unnamed fair crier ([DOFUS](https://www.dofus.com/)) |
 
 ## Names and translations
 
@@ -79,5 +85,5 @@ None found.
 - [DOFUS book: Alchemist's Journal (Ereziah Melkewel)](https://api.dofusdb.fr/documents/377) (DOFUS book, via DofusDB)
 - [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline)
 - [DOFUS book: Order of the Sharp Eye](https://api.dofusdb.fr/documents/242) (DOFUS book, via DofusDB)
-- WAKFU 1.63 game text, key content.16.14270
+- WAKFU 1.63 game text, description of the item “Silvosse Costume”
 - [DOFUS quest: Protect Us From the Protector](https://api.dofusdb.fr/quest-steps/3145) (DOFUS quest, via DofusDB)

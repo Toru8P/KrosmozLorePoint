@@ -15,6 +15,8 @@ status: unknown
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Voyager driven mad by the dimensional illness"
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Storclout
 
@@ -24,6 +26,8 @@ summary: "Voyager driven mad by the dimensional illness"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | Traveller changed by illness |
 | People or class | Unknown |
 | Family | Unknown |

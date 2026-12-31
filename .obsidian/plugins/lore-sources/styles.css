@@ -1,0 +1,153 @@
+/* Colours follow the guide page of the vault (docs/index.html) and the other lore plugins. */
+.lore-sources {
+  --ls-bg: #edf5f3; --ls-panel: #fff; --ls-ink: #12302f; --ls-soft: #48625f; --ls-line: #c3d8d3;
+  --ls-accent: #08756b; --ls-on: #fff; --ls-edge: #0f3b39; --ls-focus: #8a5300;
+}
+.theme-dark .lore-sources {
+  --ls-bg: #0c1d1d; --ls-panel: #142a2a; --ls-ink: #e2f0ec; --ls-soft: #a3bfb9; --ls-line: #2b4745;
+  --ls-accent: #5fd3c1; --ls-on: #06201e; --ls-edge: #030c0c; --ls-focus: #f0b45c;
+}
+.workspace-leaf-content[data-type="lore-sources"] .view-content.lore-sources { position: relative; display: flex; flex-direction: column; padding: 0; overflow: hidden; background: var(--ls-bg); color: var(--ls-ink); container-type: inline-size; }
+.lore-sources :is(h1, h2, h3, h4) { font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif; color: var(--ls-ink); line-height: 1.25; }
+.lore-sources h2 { font-size: 1.4em; margin: 0 0 .3em; }
+.lore-sources h2:focus { outline: none; }
+.lore-sources h3 { font-size: 1.05em; margin: 0 0 .35em; }
+.lore-sources p { margin: 0 0 .5em; overflow-wrap: anywhere; }
+.lore-sources a { color: var(--ls-accent); overflow-wrap: anywhere; }
+.ls-soft { color: var(--ls-soft); }
+.ls-warn { color: var(--ls-focus); }
+.ls-foot { margin-top: 14px !important; font-size: .92em; }
+.ls-count { color: var(--ls-soft); font: 400 .85em "Segoe UI", system-ui, sans-serif; }
+
+.lore-sources button { height: auto; padding: 6px 14px; background: var(--ls-panel); color: var(--ls-ink); border: 1px solid var(--ls-edge); border-radius: 8px; box-shadow: none; font-size: 1em; cursor: pointer; }
+.theme-dark .lore-sources button { border-color: var(--ls-line); }
+.lore-sources button:disabled { opacity: .5; cursor: default; }
+.lore-sources button.ls-main { background: var(--ls-accent); color: var(--ls-on); border-color: var(--ls-edge); font-weight: 600; box-shadow: 2px 3px 0 var(--ls-edge); }
+.lore-sources button.ls-main:active { transform: translate(2px, 3px); box-shadow: none; }
+.lore-sources button.ls-name { display: inline; padding: 0; background: none; border: 0; border-radius: 2px; color: var(--ls-accent); font: inherit; white-space: normal; text-align: start; text-decoration: underline; text-underline-offset: .18em; }
+.lore-sources :is(button, a, input, summary):focus-visible { outline: 3px solid var(--ls-focus); outline-offset: 2px; }
+.ls-icon { display: inline-flex; flex: none; color: var(--ls-accent); }
+.ls-icon svg { width: 18px; height: 18px; }
+.ls-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin-top: 14px; }
+
+.ls-bar { flex: none; display: flex; flex-wrap: wrap; align-items: flex-start; gap: 8px 10px; padding: 10px 14px; background: var(--ls-panel); border-bottom: 1px solid var(--ls-line); }
+.lore-sources input.ls-search { flex: 1 1 200px; min-width: 0; max-width: 420px; height: 36px; padding: 0 12px; background: var(--ls-bg); color: var(--ls-ink); border: 1px solid var(--ls-edge); border-radius: 8px; font-size: 1em; }
+.theme-dark .lore-sources input.ls-search { border-color: var(--ls-line); }
+.lore-sources input.ls-search::placeholder { color: var(--ls-soft); opacity: 1; }
+.ls-page { flex: 1; min-height: 0; overflow: auto; }
+.lore-sources button.ls-row { display: flex; flex-wrap: wrap; justify-content: flex-start; align-items: baseline; gap: 0 10px; width: 100%; padding: 7px 12px; border-color: var(--ls-line); white-space: normal; text-align: start; line-height: 1.4; }
+.lore-sources button.ls-row:hover { border-color: var(--ls-accent); }
+.ls-row-name { font-weight: 600; }
+
+/* The corner at the top right: the same rules in all lore plugins, so the tour button never moves. */
+.ls-bar-left { flex: 1 1 0; min-width: 0; min-height: 36px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; }
+.ls-bar-end { flex: none; height: 36px; display: flex; align-items: center; gap: 10px; }
+.lore-sources .ls-bar-end button.ls-around { display: inline-flex; align-items: center; gap: 6px; height: 34px; padding: 0 12px; font-size: 15px; line-height: 1; }
+.ls-around span { display: inline-flex; }
+.ls-around svg { width: 17px; height: 17px; }
+.lore-sources .ls-bar-end button.ls-theme { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 34px; padding: 0; }
+.ls-theme svg { width: 17px; height: 17px; }
+.ls-langs { display: flex; gap: 2px; }
+.lore-sources .ls-langs button { height: 28px; padding: 0 8px; font-size: 13px; line-height: 1; border-color: var(--ls-line); }
+.lore-sources .ls-langs button[aria-pressed="true"] { background: var(--ls-accent); color: var(--ls-on); font-weight: 600; }
+
+.ls-tour { position: absolute; inset: 0; z-index: 8; overflow: hidden; }
+.ls-spot { position: absolute; border-radius: 10px; outline: 3px solid var(--ls-accent); box-shadow: 0 0 0 9999px rgba(3, 12, 12, .62); }
+.ls-bubble { position: absolute; width: min(360px, calc(100% - 16px)); padding: 16px 18px; background: var(--ls-panel); border: 2px solid var(--ls-edge); border-radius: 12px; box-shadow: 4px 5px 0 var(--ls-edge); }
+.theme-dark .ls-bubble { border-color: var(--ls-accent); }
+.lore-sources .ls-bubble h2 { font-size: 1.2em; margin: 2px 0 .3em; }
+
+.ls-inner { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); align-items: start; gap: 24px; max-width: 1120px; margin: 0 auto; padding: 20px 20px 60px; }
+.ls-inner > :only-child { grid-column: 1 / -1; }
+.ls-list { display: grid; gap: 10px; }
+.lore-sources .ls-row[aria-pressed="true"] { background: var(--ls-accent); color: var(--ls-on); border-color: var(--ls-edge); }
+.lore-sources .ls-row[aria-pressed="true"] .ls-soft { color: inherit; }
+.ls-card { position: sticky; top: 20px; max-height: calc(100vh - 150px); overflow: auto; scrollbar-width: thin; padding: 20px 22px; background: var(--ls-panel); border: 2px solid var(--ls-edge); border-radius: 14px; box-shadow: 4px 5px 0 var(--ls-edge); }
+.theme-dark .ls-card { border-color: var(--ls-line); }
+.ls-part { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--ls-line); }
+.lore-sources .ls-part h3 { display: flex; align-items: center; gap: 7px; }
+.lore-sources button.ls-to-list { display: none; }
+.lore-sources .ls-group { margin: 14px 0 0; }
+.lore-sources .ls-group:first-child { margin-top: 0; }
+.ls-group .ls-count, .ls-used h3 .ls-count { margin-inline-start: 8px; }
+.ls-list > div { display: grid; gap: 6px; }
+.ls-facts { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 6px 18px; margin: 14px 0 0; }
+.ls-facts dt { max-width: 11em; color: var(--ls-soft); }
+.ls-facts dd { margin: 0; overflow-wrap: anywhere; }
+.ls-used { margin-top: 20px; padding-top: 14px; border-top: 2px solid var(--ls-line); }
+.ls-used > h3 { font-size: 1.15em; }
+.ls-names { display: flex; flex-wrap: wrap; gap: 4px 16px; }
+.lore-sources button.ls-more { justify-self: start; padding: 3px 12px; font-size: .92em; }
+@container (max-width: 720px) {
+  .ls-inner { grid-template-columns: minmax(0, 1fr); padding: 14px 12px 40px; }
+  .ls-inner:not(.is-reading) > .ls-card, .ls-inner.is-reading > .ls-list { display: none; }
+  .lore-sources .ls-inner:not(.is-reading) .ls-row[aria-pressed="true"] { background: var(--ls-panel); color: var(--ls-ink); border-color: var(--ls-line); }
+  .ls-card { position: static; max-height: none; overflow: visible !important; padding: 16px; }
+  .lore-sources button.ls-to-list { display: inline-flex; align-items: center; gap: 6px; margin-bottom: 14px; }
+  .ls-facts { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .ls-facts dd { margin-bottom: 8px; }
+}
+.lore-sources .ls-inner.is-empty { grid-template-columns: minmax(0, 1fr); }
+.ls-inner.is-empty > .ls-list, .ls-inner.is-empty .ls-to-list { display: none !important; }
+.ls-inner.is-empty > .ls-card { display: block !important; }
+@container (max-width: 700px) {
+  .ls-bar-end { order: -1; flex: 1 0 100%; justify-content: flex-end; }
+  .ls-bar-left { flex: 1 0 100%; }
+}
+/* Trebuchet MS has weak Cyrillic letters */
+.lore-sources.is-ru :is(h1, h2, h3, h4) { font-family: "Segoe UI Variable Display", "Segoe UI", system-ui, Roboto, sans-serif; }
+
+/* Movement only where it explains something. The computer can ask for less motion. */
+@media (prefers-reduced-motion: no-preference) {
+  .ls-spot { transition: left .34s ease-out, top .34s ease-out, width .34s ease-out, height .34s ease-out; }
+  .lore-sources .is-new { animation: ls-in .22s ease-out; }
+  .lore-sources .is-later { animation: ls-from-right .3s ease-out; }
+  .lore-sources .is-earlier { animation: ls-from-left .3s ease-out; }
+  .lore-sources .is-back { animation: ls-from-left .22s ease-out; }
+}
+@keyframes ls-in { from { opacity: .2; transform: translateY(8px); } }
+@keyframes ls-from-right { from { opacity: 0; transform: translateX(50px); } }
+@keyframes ls-from-left { from { opacity: 0; transform: translateX(-50px); } }
+@keyframes ls-draw { from { transform: scaleY(0); } }
+
+/* >>> One height and one shape for every row of buttons. The same lines stand in all eight lore plugins (rows.css).
+   The menu row is 36 px high, the rows below it 32 px. What belongs together is joined into one piece. */
+.lore-sources.lore-sources.lore-sources :is(.ls-bar, .ls-filters, .ls-thread, .ls-hint, .ls-tools, .ls-zoom) :is(button:not(.ls-name, .ls-work), select, input:not([type="checkbox"])) { box-sizing: border-box; height: 36px; min-height: 0; margin: 0; padding: 0 13px; background-color: var(--ls-panel); color: var(--ls-ink); border: 1px solid var(--row-line); border-radius: 8px; box-shadow: none; font: 400 15px/1 "Segoe UI", system-ui, sans-serif; transform: none; }
+.lore-sources.lore-sources.lore-sources :is(.ls-bar, .ls-filters, .ls-thread, .ls-hint, .ls-tools, .ls-zoom) button:not(.ls-name, .ls-work) { display: inline-flex; align-items: center; justify-content: center; gap: 7px; white-space: nowrap; cursor: pointer; }
+.lore-sources.lore-sources.lore-sources :is(.ls-bar, .ls-filters, .ls-thread, .ls-hint, .ls-tools, .ls-zoom) :is(button.is-square, .is-square button) { width: 36px; padding: 0; }
+.lore-sources.lore-sources.lore-sources :is(.ls-bar, .ls-filters, .ls-thread, .ls-hint, .ls-tools, .ls-zoom) button svg { width: 18px; height: 18px; }
+.lore-sources.lore-sources.lore-sources :is(.ls-bar, .ls-filters) input:not([type="checkbox"]) { background-color: var(--ls-bg); }
+.lore-sources.lore-sources.lore-sources :is(.ls-bar, .ls-filters) select:not(.ls-name) { flex: none; width: auto; max-width: none; appearance: none; padding-inline-end: 34px; background-image: linear-gradient(45deg, transparent 50%, var(--ls-soft) 50%), linear-gradient(-45deg, transparent 50%, var(--ls-soft) 50%); background-position: right 17px center, right 12px center; background-size: 5px 5px; background-repeat: no-repeat; cursor: pointer; }
+.lore-sources.lore-sources.lore-sources :is(.ls-bar, .ls-filters, .ls-thread, .ls-hint, .ls-tools, .ls-zoom) :is(button:not(.ls-name, .ls-work), select, input):hover:not(:disabled) { border-color: var(--ls-accent); }
+.lore-sources.lore-sources.lore-sources :is(.ls-bar, .ls-thread) button:disabled { opacity: 1; color: var(--row-line); cursor: default; }
+.lore-sources.lore-sources.lore-sources .ls-bar button.ls-main:not(.ls-name, .ls-work), .lore-sources.lore-sources.lore-sources .ls-bar button[aria-pressed="true"]:not(.ls-name, .ls-work), .lore-sources.lore-sources.lore-sources .ls-bar button[aria-expanded="true"]:not(.ls-name, .ls-work) { background-color: var(--ls-accent); color: var(--ls-on); border-color: var(--ls-accent); font-weight: 600; }
+.lore-sources.lore-sources.lore-sources .ls-bar button.ls-main:hover { filter: brightness(1.08); }
+.lore-sources .ls-bar.ls-bar, .lore-sources .ls-bar-left.ls-bar-left { align-items: center; gap: 8px 10px; }
+.lore-sources .ls-bar-end.ls-bar-end { gap: 10px; }
+.lore-sources.lore-sources.lore-sources :is(.ls-thread, .ls-hint) :is(button:not(.ls-name, .ls-work)) { height: 32px; font-size: 14px; }
+
+.lore-sources { --row-line: color-mix(in srgb, var(--ls-soft) 70%, var(--ls-panel)); }
+.lore-sources .ls-bar label { display: inline-flex; align-items: center; gap: 9px; }
+.lore-sources .lore-joined { display: inline-flex; flex: none; gap: 0; }
+.lore-sources.lore-sources.lore-sources .lore-joined.lore-joined > :is(button, select) { position: relative; border-radius: 0; }
+.lore-sources.lore-sources.lore-sources .lore-joined.lore-joined:not(.is-tall) > :is(button, select) + :is(button, select) { margin-inline-start: -1px; }
+.lore-sources.lore-sources.lore-sources .lore-joined.lore-joined:not(.is-tall) > :first-child { border-start-start-radius: 8px; border-end-start-radius: 8px; }
+.lore-sources.lore-sources.lore-sources .lore-joined.lore-joined:not(.is-tall) > :last-child { border-start-end-radius: 8px; border-end-end-radius: 8px; }
+.lore-sources .lore-joined.is-tall { flex-direction: column; }
+.lore-sources.lore-sources.lore-sources .lore-joined.lore-joined.is-tall > button + button { margin-top: -1px; }
+.lore-sources.lore-sources.lore-sources .lore-joined.lore-joined.is-tall > :first-child { border-radius: 8px 8px 0 0; }
+.lore-sources.lore-sources.lore-sources .lore-joined.lore-joined.is-tall > :last-child { border-radius: 0 0 8px 8px; }
+.lore-sources .lore-joined > :hover { z-index: 1; }
+.lore-sources .lore-joined > :is([aria-pressed="true"], .ls-main) { z-index: 2; }
+.lore-sources .lore-joined > :focus-visible { z-index: 3; }
+.lore-sources.lore-sources.lore-sources .ls-langs > button { padding: 0 10px; font-size: 14px; }
+/* <<< */
+button.lore-easy-button.lore-easy-button { font: 700 15px/1 "Trebuchet MS", "Segoe UI", sans-serif; }
+button.lore-easy-button.lore-easy-button.lore-easy-button[aria-pressed="true"] { text-decoration: underline 2px; text-underline-offset: 4px; }
+body:not(.lore-can-easy) button.lore-easy-button.lore-easy-button { display: none !important; }
+
+/* The line that fills while the notes are read. It waits a moment, so that a quick start shows no flash. */
+.lore-sources .lore-load { position: absolute; left: 50%; top: 45%; z-index: 2; width: min(360px, 70%); height: 6px; margin: 0; overflow: hidden; background: var(--ls-line); border-radius: 999px; transform: translateX(-50%); animation: lore-load .2s ease-out .25s backwards; pointer-events: none; }
+.lore-sources .lore-load-part { width: 100%; height: 100%; background: var(--ls-accent); transform: scaleX(0); transform-origin: 0 0; transition: transform .16s linear; }
+@keyframes lore-load { from { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .lore-sources .lore-load-part { transition: none; } }

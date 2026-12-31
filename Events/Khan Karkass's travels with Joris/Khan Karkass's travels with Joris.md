@@ -18,7 +18,7 @@ who:
 where: "the World of Twelve"
 why: "Knee injury ended his Gobbowl career"
 status: official
-source: "WAKFU 1.63 game text, key content.75.3424 and 3426; [wiki.gg: Khan Karkass](https://wakfu.wiki.gg/wiki/Khan_Karkass)"
+source: "WAKFU 1.63 game text, a talk about Joris Jurgen and talk of Khan Karkass; [wiki.gg: Khan Karkass](https://wakfu.wiki.gg/wiki/Khan_Karkass)"
 summary: "Khan becomes an adventurer and travels with little Jojo"
 ---
 # Khan Karkass's travels with Joris
@@ -45,9 +45,9 @@ The game gives no year. The age of 8 mentioned would mean about 398, before the 
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Khan becomes an adventurer after a knee injury | [[Khan Karkass]] | Injury | After his playing days | official | WAKFU 1.63 game text, key content.75.3426 |
-| 2 | He travelled much with little Jojo | [[Khan Karkass]], [[Joris Jurgen]] | Unknown | Unknown | official | WAKFU 1.63 game text, key content.75.3426 |
-| 3 | He calls Joris his first adventuring sidekick | [[Khan Karkass]], [[Joris Jurgen]] | Unknown | Unknown | reported | WAKFU 1.63 game text, key content.75.3427 |
+| 1 | Khan becomes an adventurer after a knee injury | [[Khan Karkass]] | Injury | After his playing days | official | WAKFU 1.63 game text, talk of Khan Karkass |
+| 2 | He travelled much with little Jojo | [[Khan Karkass]], [[Joris Jurgen]] | Unknown | Unknown | official | WAKFU 1.63 game text, talk of Khan Karkass |
+| 3 | He calls Joris his first adventuring sidekick | [[Khan Karkass]], [[Joris Jurgen]] | Unknown | Unknown | reported | WAKFU 1.63 game text, talk of Khan Karkass |
 
 ## Names and translations
 
@@ -71,4 +71,4 @@ None found.
 
 ## Sources
 
-- WAKFU 1.63 game text, key content.75.3426: his own words
+- WAKFU 1.63 game text, talk of Khan Karkass: his own words

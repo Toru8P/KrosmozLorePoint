@@ -15,6 +15,8 @@ status: "alive"
 era: "Creation"
 first_seen: "[[Islands of WAKFU]]"
 summary: "Incarnation of Stasis who created the Krosmoz with the Great Goddess"
+in_wakfu: not named
+in_dofus: not checked
 ---
 
 # Great Dragon
@@ -25,6 +27,8 @@ summary: "Incarnation of Stasis who created the Krosmoz with the Great Goddess"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | Primordial dragon and god |
 | People or class | Primordial being of [[Stasis]] |
 | Family | Partner of the [[Great Goddess]]; father of the [[Council of Six]] |
@@ -48,6 +52,15 @@ With the [[Great Goddess]] he danced and created the [[Krosmoz]]. Their second d
 | 3 | He laid six Dofus at once after being seduced by the Goddess | [[Great Dragon]], [[Great Goddess]] | The Goddess was bored again | After the creation | official | [krosmoz.com: Les Premiers Nés](http://web.archive.org/web/2016/http://www.krosmoz.com/fr/3-primitive/2-odyssee-eliatropes/11-premiers-nes) |
 | 4 | A legend in a DOFUS book says he created the universe as an egg to prove his love | [[Great Dragon]], [[Great Goddess]] | Love | Unknown | official | [On Wakfu](https://api.dofusdb.fr/documents/192) (DOFUS book, via DofusDB) |
 | 5 | The wiki counts his children as the twelve Eliatropes and dragons of the Council, among them [[Yugo]] and [[Adamai]] | [[Great Dragon]] | Unknown | Unknown | reported | [Krosmoz wiki FR: Grand Dragon](https://krosmoz.fandom.com/fr/wiki/Grand_Dragon) |
+| 6 | One of the Mysteries says that the great Cosmic Dragon, in love with the Goddess, left her a Dofus with a blue heart and a shell. All mortals live on the shell | [[Great Dragon]], [[Great Goddess]] | Love | Unknown | official | [[Islands of Wakfu]] (2011) game text, the Mysteries |
+
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[The Dance of the First Breath]] | The dance with which the Eliatropes retell the creation of the Krosmoz | No |
 
 ## Names and translations
 

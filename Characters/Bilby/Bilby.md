@@ -15,6 +15,8 @@ status: unknown
 era: Age of the Dofus
 first_seen: "[[Dofus (manga)]]"
 summary: "A small adventurous Jelly fond of Vald"
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Bilby
 
@@ -24,6 +26,8 @@ summary: "A small adventurous Jelly fond of Vald"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | Creature, Jelly |
 | People or class | Unknown |
 | Family | Unknown |

@@ -37,11 +37,24 @@ A book by [[Otomai]] tells of three divine dragons who shaped the world and gave
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | The power of three divine dragons that shaped the world gave birth to ten [[Primordial Dragons]] | [[Otomai]] (author of the book) | From the energy of the creation | Unknown | official | WAKFU 1.63 game text, key content.67.923 |
-| 2 | Legends say their power could drive [[Gods\|The Twelve]] mad with jealousy, and their love could give birth to a [[Dofus]] | [[Primordial Dragons]] | Unknown | Unknown | official | WAKFU 1.63 game text, key content.67.923 |
+| 1 | The power of three divine dragons that shaped the world gave birth to ten [[Primordial Dragons]] | [[Otomai]] (author of the book) | From the energy of the creation | Unknown | official | WAKFU 1.63 game text, document “Encyclopedia of the six Primordial Dofus” |
+| 2 | Legends say their power could drive [[Gods\|The Twelve]] mad with jealousy, and their love could give birth to a [[Dofus]] | [[Primordial Dragons]] | Unknown | Unknown | official | WAKFU 1.63 game text, document “Encyclopedia of the six Primordial Dofus” |
 | 3 | The [[Bellaphones]] take the six of them as spiritual fathers; the dragons gave rise to the Bellaphone lineages | [[Bellaphones]] | Unknown | Unknown | official | [DOFUS book: The Bellaphone Lineage](https://api.dofusdb.fr/documents/787) (DOFUS book, via DofusDB) |
 | 4 | The French wiki says they guard the [[Primordial Dofus]] after [[Ogrest]] was made to give them up | [[Ogrest]] | Entrusted to them | Unknown | reported | [Krosmoz wiki FR: Dragons Primordiaux](https://krosmoz.fandom.com/fr/wiki/Dragons_Primordiaux) |
 | 5 | The French wiki says six of them laid the eggs and counts ten children of three older dragons | [[Primordial Dragons]] | Unknown | Unknown | reported | [Krosmoz wiki FR: Dragons Primordiaux](https://krosmoz.fandom.com/fr/wiki/Dragons_Primordiaux) |
+| 6 | Spirits of the six dragons speak in the thoughts of the hero. Each is only an echo of the former power and character of its dragon | [[Aerafal]], [[Aguabrial]], [[Ignemikhal]], [[Terrakourial]], [[Dardondakal]], [[Grougalorasalar]] | Unknown | MMO present | official | WAKFU 1.94 game text, talks of the six spirits ([WAKFU](https://www.wakfu.com/)) |
+| 7 | They lost their minds after [[Ogrest]] had gathered the Dofus. They are said not to forgive the [[Bellaphones]], their heralds, for the failure against him | [[Primordial Dragons]], [[Ogrest]], [[Bellaphones]] | Ogrest had gathered the Dofus | After Ogrest gathered the Dofus | official | WAKFU 1.94 game text, in-game help about the class and [[Book of the Bellaphones]] ([WAKFU](https://www.wakfu.com/)) |
+| 8 | Otomai doubts that the events before the clash with the Last Voyager caused it, and says all the other Primordial Dragons are in the same state | [[Otomai]] | Unknown | MMO present | official | WAKFU 1.94 game text, talk of Otomai ([WAKFU](https://www.wakfu.com/)) |
+| 9 | Khida says Otomai told of a link between that place and the Primordial Dragons; Zulnara says Bwork warrior women guard it so unknown attackers cannot touch its magic pillar | [[Khida]], [[Otomai]], [[Zulnara]] | So that the attackers cannot reach it | MMO present | official | WAKFU 1.94 game text, talks of Khida and War Chief Zulnara ([WAKFU](https://www.wakfu.com/)) |
+
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[Book of the Bellaphones]] | How the heralds of the dragons are born and how they failed | No |
+| [[Encyclopedia of the Six Primordial Dofus]] | Papa Otomai's book on the dragons and their six eggs | No |
 
 ## Names and translations
 
@@ -49,7 +62,7 @@ None found.
 
 ## Changes by version
 
-None found.
+[[Bellaphones become champions of the dragons]]
 
 ## Canon conflicts
 
@@ -67,6 +80,7 @@ None found.
 
 ## Sources
 
-- WAKFU 1.63 game text, key content.67.923
+- WAKFU 1.63 game text, document “Encyclopedia of the six Primordial Dofus”
 - [DOFUS book: The Bellaphone Lineage](https://api.dofusdb.fr/documents/787) (DOFUS book, via DofusDB)
 - [Krosmoz wiki FR: Dragons Primordiaux](https://krosmoz.fandom.com/fr/wiki/Dragons_Primordiaux)
+- WAKFU 1.94 game text, talks of the six spirits, in-game help and [[Book of the Bellaphones]] ([WAKFU](https://www.wakfu.com/))

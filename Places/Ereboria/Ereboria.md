@@ -39,11 +39,26 @@ An old [[Stubbyobs|Stubbyob]] clan once lived in its tunnels. Now pirates besieg
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Holds the treasure of Queen Ephedra, part of it stolen from the Stubbyobs | [[Ephedra]], [[Stubbyobs]] | Unknown | MMO present | official | WAKFU 1.80 game text, key content.75.5636 |
-| 2 | Was home to an ancient Stubbyob clan | [[Stubbyobs]] | Unknown | Long ago | official | WAKFU 1.80 game text, key content.75.5640 |
-| 3 | A curse holds its former residents between life and a burning death | Unknown | A terrible curse | MMO present | official | WAKFU 1.80 game text, key content.63.5047 |
-| 4 | Foggernauts mine great amounts of Stasili there and build machines after its monsters | [[Foggernauts]], Frida Mofette, [[Adale]] | They say it is for science, and perhaps to beat Cire Momore | MMO present | official | WAKFU 1.80 game text, key content.75.5693, content.75.5699, content.75.5708 |
-| 5 | Pirates of the Octopus Crew besiege the western beach | Octopus Crew | They want the treasure | MMO present | official | WAKFU 1.80 game text, key content.63.5044, quest.ereboria.zone.01.03, content.16.30722 |
+| 1 | Holds the treasure of Queen Ephedra, part of it stolen from the Stubbyobs | [[Ephedra]], [[Stubbyobs]] | Unknown | MMO present | official | WAKFU 1.80 game text, a talk about Ephedra |
+| 2 | Was home to an ancient Stubbyob clan | [[Stubbyobs]] | Unknown | Long ago | official | WAKFU 1.80 game text, a talk about Ereboria |
+| 3 | A curse holds its former residents between life and a burning death | Unknown | A terrible curse | MMO present | official | WAKFU 1.80 game text, quest “Goomy's Family's Gone I” |
+| 4 | Foggernauts mine great amounts of Stasili there and build machines after its monsters | [[Foggernauts]], Frida Mofette, [[Adale]] | They say it is for science, and perhaps to beat Cire Momore | MMO present | official | WAKFU 1.80 game text, talk of a Foggernaut colonel and a talk about Ereboria |
+| 5 | Pirates of the Octopus Crew besiege the western beach | Octopus Crew | They want the treasure | MMO present | official | WAKFU 1.80 game text, quest “Missing Macawker I”, scene in Ereboria and description of the item “Rigid Cire Momore's Intervention Key” |
+| 6 | The pirates who besiege the western beach of [[Ereboria]] have got hold of [[Foggernauts\|Foggernaut]] weapon technology, which makes them far stronger in battle | Pirates, [[Foggernauts]] | They are after the treasure of [[Cire Momore]] | MMO present | official | WAKFU 1.80 game text, quest “Missing Macawker I” ([WAKFU](https://www.wakfu.com/)) |
+| 7 | [[Drhellers]] dug tunnels into the walls of the Foggernaut mine, and most of them are now held under the yoke of the [[Foggernauts]] | [[Drhellers]], [[Foggernauts]] | Unknown | MMO present | official | WAKFU 1.80 game text, task text in Ereboria ([WAKFU](https://www.wakfu.com/)) |
+| 8 | The mine where the [[Foggernauts]] dig Stasis seems once to have been home to Stalagmotes, which hid from them and are now coming back | [[Foggernauts]] | They hid from the Foggernauts | MMO present | official | WAKFU 1.80 game text, task text in Ereboria ([WAKFU](https://www.wakfu.com/)) |
+| 9 | A task says sea currents seem to have washed bones onto the cursed beach, where the place let [[Chafers]] be born from them | [[Chafers]] | The environment of the cursed beach | MMO present | official | WAKFU 1.80 game text, task text in Ereboria ([WAKFU](https://www.wakfu.com/)) |
+| 10 | People go there from Albuera. Ephedrya, the island west of Albuera, is forbidden | People of Albuera | A curse and lost souls are said to guard its treasure | Waven era, about 1010 | official | Waven game text, talks of the soldiers of Albuera ([Waven](https://www.waven-game.com)) |
+| 11 | Unknown fighters appeared all over Ereboria, attacking everything, including the Stasis reserves; Frida vows that her army will drive them out | Frida Mofette, [[Cyross]] | Unknown | MMO present | official | WAKFU 1.94 game text, talks of Cyross and Frida ([WAKFU](https://www.wakfu.com/)) |
+| 12 | A notice says the great sea captain Black Ink seeks crew at Ereboria to sail off in search of a new island | [[Black Ink]] | To seek adventure | MMO present | official | WAKFU 1.94 game text, a posted notice (book page) ([WAKFU](https://www.wakfu.com/)) |
+
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[Reports from Cire Momore's Cavern]] | Attempt number 1,253, a stranded searcher and pirates who wanted to be honest | No |
 
 ## Names and translations
 
@@ -67,8 +82,9 @@ None found.
 
 ## Sources
 
-- WAKFU 1.80 game text, key content.75.5636 ([WAKFU](https://www.wakfu.com/))
-- WAKFU 1.80 game text, key content.75.5640 ([WAKFU](https://www.wakfu.com/))
-- WAKFU 1.80 game text, key content.63.5047 ([WAKFU](https://www.wakfu.com/))
-- WAKFU 1.80 game text, key content.75.5693, content.75.5699, content.75.5708 ([WAKFU](https://www.wakfu.com/))
-- WAKFU 1.80 game text, key content.63.5044, quest.ereboria.zone.01.03, content.16.30722 ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, a talk about Ephedra ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, a talk about Ereboria ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, quest “Goomy's Family's Gone I” ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, talk of a Foggernaut colonel and a talk about Ereboria ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, quest “Missing Macawker I”, scene in Ereboria and description of the item “Rigid Cire Momore's Intervention Key” ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.94 game text: talks, scenes and quests, in English and French ([WAKFU](https://www.wakfu.com/))

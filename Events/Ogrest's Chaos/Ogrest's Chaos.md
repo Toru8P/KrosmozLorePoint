@@ -16,7 +16,7 @@ who: "[[Ogrest]]"
 where: "[[World of Twelve]]"
 why: "Ogrest's grief"
 status: official
-source: "WAKFU 1.63 game text, key content.67.836, content.67.53"
+source: "WAKFU 1.63 game text, extracts from a history of the world and document “Balance in the World of Twelve”"
 summary: "The era of floods and disasters caused by Ogrest"
 ---
 # Ogrest's Chaos
@@ -43,13 +43,24 @@ Follows the flood; its end is the [[Battle of Mount Zinit]].
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | The Chaos is still going on long after the flood | [[Ogrest]] | Unknown | MMO present | official | WAKFU 1.63 game text, key content.67.53 |
+| 1 | The Chaos is still going on long after the flood | [[Ogrest]] | Unknown | MMO present | official | WAKFU 1.63 game text, document “Balance in the World of Twelve” |
 | 2 | Lands were redrawn; ferries replaced roads | Twelvians | The new geography | After 789 | reported | [Krosmoz wiki FR: Chaos d'Ogrest](https://krosmoz.fandom.com/fr/wiki/Chaos_d%27Ogrest) |
-| 3 | Game notice: the Chaos is beating down on a territory | Unknown | Unknown | MMO present | official | WAKFU 1.63 game text, key notification.chaosStartedText |
+| 3 | Game notice: the Chaos is beating down on a territory | Unknown | Unknown | MMO present | official | WAKFU 1.63 game text, message about Ogrest's Chaos |
 | 4 | Mythical people blame every trouble on Ogrest | Twelvians | Unknown | Era of Wakfu | reported | [Krosmoz wiki FR: Chaos d'Ogrest](https://krosmoz.fandom.com/fr/wiki/Chaos_d%27Ogrest) |
-| 5 | Nox lost his family | [[Nox]] | Unknown | At [[Ogrest's Chaos]] | official | WAKFU 1.63 game text, key worldDescription.nox |
+| 5 | Nox lost his family | [[Nox]] | Unknown | At [[Ogrest's Chaos]] | official | WAKFU 1.63 game text, description of Nox |
 | 6 | Ends when the Dofus are expelled from Ogrest | [[Otomai]], [[Yugo]], [[Percedal]] | To save the world | 988 or 989 | reported | [Krosmoz wiki FR: Chaos d'Ogrest](https://krosmoz.fandom.com/fr/wiki/Chaos_d%27Ogrest) |
 | 7 | [[Ogrest]]'s Chaos | [[Ogrest]] | Unknown | 789 | official | [Ankama timeline board, photo 5](https://wakfu.fandom.com/zh/wiki/Timeline) |
+| 8 | After the flood the survivors came together against a world that had become hostile, and bakers gave them courage | Survivors, bakers | Unknown | After the flood | official | WAKFU 1.55 game text, text of an old quest of the bakers. 1.80 no longer has this text ([WAKFU](https://www.wakfu.com/)) |
+
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[Extracts from a History of the World]] | Four dates: the first kama, the Primordial Dofus, Ogrest's quest and the Chaos | No |
+| [[Almanax - Every Day of the Year\|Almanax, 15 Flovor]] | The friends of [[Ruel Stroud]] think that he already lived at the time of [[Ogrest's Chaos]] | No |
+| [[Almanax - Every Day of the Year\|Almanax, 9 Aperirel]] | [[Nox\|Noximilien Coxen]] lost his whole family during [[Ogrest's Chaos]]. He made puppets of them and played scenes of the past | No |
 
 ## Names and translations
 

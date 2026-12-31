@@ -39,10 +39,10 @@ The greatest scientists of the World of Twelve pass through it. Its library hold
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Founded with Huppermage help about 130 years before | [[Huppermages]], [[Bonta]] | After their return | About 130 years before the MMO present | official | WAKFU 1.63 game text, key content.75.3361 |
+| 1 | Founded with Huppermage help about 130 years before | [[Huppermages]], [[Bonta]] | After their return | About 130 years before the MMO present | official | WAKFU 1.63 game text, talk of Jang Offett |
 | 2 | Holds books on the Chaos, Ogrest's Cult and Sufokia | IUB | Unknown | MMO present | reported | [WAKFU wiki: Nations - Chapter 3](https://wakfu.fandom.com/wiki/Nations_-_Chapter_3) |
-| 3 | It has a library, lecture halls and a terrace of elemental portals made by the Huppermages | [[Huppermages]] | Unknown | MMO present | official | WAKFU 1.63 game text, key content.63.2754, content.63.2755, content.63.2758 |
-| 4 | Most books of its library were copies of old documents found in the ruins of Old Bonta | [[Bonta]] | The originals were too fragile to move | MMO present | official | WAKFU 1.63 game text, key content.75.3355, content.75.3356 |
+| 3 | It has a library, lecture halls and a terrace of elemental portals made by the Huppermages | [[Huppermages]] | Unknown | MMO present | official | WAKFU 1.63 game text, quest “The Path of Knowledge - I - The Spherolithic Encyclopedia”, quest “The Path of Knowledge - II - The Abacus Compendium” and quest “The Best 30% of Archaosology - Start” |
+| 4 | Most books of its library were copies of old documents found in the ruins of Old Bonta | [[Bonta]] | The originals were too fragile to move | MMO present | official | WAKFU 1.63 game text, a talk about Bonta and a talk about Immaterial University of Bonta |
 
 ## Names and translations
 
@@ -67,5 +67,5 @@ None found.
 ## Sources
 
 - [WAKFU wiki: Nations - Chapter 3](https://wakfu.fandom.com/wiki/Nations_-_Chapter_3)
-- WAKFU 1.63 game text, key content.63.2754, content.63.2755, content.63.2758
-- WAKFU 1.63 game text, key content.75.3355, content.75.3356
+- WAKFU 1.63 game text, quest “The Path of Knowledge - I - The Spherolithic Encyclopedia”, quest “The Path of Knowledge - II - The Abacus Compendium” and quest “The Best 30% of Archaosology - Start”
+- WAKFU 1.63 game text, a talk about Bonta and a talk about Immaterial University of Bonta

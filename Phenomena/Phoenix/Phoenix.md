@@ -38,8 +38,8 @@ A beaten adventurer becomes a ghost and goes to a Phoenix to live again. In WAKF
 |---|---|---|---|---|---|---|
 | 1 | A dead adventurer joins the ghost world and must find a Phoenix to live again | Adventurers | To get back some energy | DOFUS era | official | [Beginner's Manual](https://api.dofusdb.fr/documents/133) (DOFUS book, via DofusDB) |
 | 2 | A player can link their soul to a Phoenix and will then reappear next to it after death | Adventurers | Unknown | WAKFU era | official | WAKFU 1.63 game text, key soulLinked, tutorial.phenix.description |
-| 3 | Legend says the Phoenix burns and is reborn from its ashes, after so long a life that nobody sees it | Unknown | Unknown | Unknown | official | WAKFU 1.63 game text, key content.16.17577 |
-| 4 | [[Amara]], a [[Sacriers\|Sacrier]], became immortal through the powers of a Phoenix whose egg she found | [[Amara]] | She found the egg in her worst enemy's lair | After [[Ogrest's Chaos]] | official | WAKFU 1.63 game text, key worldDescription.amara |
+| 3 | Legend says the Phoenix burns and is reborn from its ashes, after so long a life that nobody sees it | Unknown | Unknown | Unknown | official | WAKFU 1.63 game text, description of the item “Phoenix” |
+| 4 | [[Amara]], a [[Sacriers\|Sacrier]], became immortal through the powers of a Phoenix whose egg she found | [[Amara]] | She found the egg in her worst enemy's lair | After [[Ogrest's Chaos]] | official | WAKFU 1.63 game text, description of Amara |
 | 5 | [[Ratathrosk]] looks for [[Aure]], a phoenix he has not seen for many years | [[Ratathrosk]], [[Aure]] | He wants to be reunited with her | DOFUS era | official | [DOFUS quest: Loud Aure Quiet](https://api.dofusdb.fr/quest-steps/2704) (via DofusDB) |
 | 6 | A book describes a phoenix as a creature able to live in the hearts of stars | Unknown | Unknown | Unknown | official | [DOFUS book 578](https://api.dofusdb.fr/documents/578) (DOFUS book, via DofusDB) |
 
@@ -67,7 +67,7 @@ None found.
 
 - [Beginner's Manual](https://api.dofusdb.fr/documents/133)
 - WAKFU 1.63 game text, key soulLinked, tutorial.phenix.description
-- WAKFU 1.63 game text, key content.16.17577
-- WAKFU 1.63 game text, key worldDescription.amara
+- WAKFU 1.63 game text, description of the item “Phoenix”
+- WAKFU 1.63 game text, description of Amara
 - [DOFUS quest: Loud Aure Quiet](https://api.dofusdb.fr/quest-steps/2704)
 - [DOFUS book 578](https://api.dofusdb.fr/documents/578)

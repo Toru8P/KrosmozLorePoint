@@ -15,6 +15,8 @@ status: "dead"
 era: "Primitive Age"
 first_seen: "[[Wakfu (TV series)]]"
 summary: "Last Eliotrope, founder of the Brotherhood of the Forgotten who tried to replace the gods"
+in_wakfu: only named
+in_dofus: not checked
 ---
 # Oropo
 
@@ -24,6 +26,8 @@ summary: "Last Eliotrope, founder of the Brotherhood of the Forgotten who tried 
 
 | | |
 |---|---|
+| In WAKFU | Named in texts. We found no place where you meet them |
+| In DOFUS | Not checked |
 | Kind | [[Eliotropes\|Eliotrope]] |
 | People or class | [[Eliotropes]] |
 | Family | Created by [[Yugo]]; loved [[Echo]] |
@@ -32,7 +36,23 @@ summary: "Last Eliotrope, founder of the Brotherhood of the Forgotten who tried 
 | Born | 988, thrown back to the Primitive Age |
 | Died | About 990, with [[Echo]] |
 | Powers | Wakfu portals and blasts, owl form with the [[Eliacube]] |
-| Appears in | [[Oropo Battle for the Eliacube]], [[Wakfu (TV series)]] seasons 3 and 4, [[One More Gate]], [[Wakfu The Great Wave]] |
+| Appears in | [[Oropo Battle for the Eliacube]], [[Wakfu (TV series)]] seasons 3 and 4, [[One More Gate]], [[Wakfu The Great Wave]], [[Krosmaga]] |
+
+## In the games
+
+| The model in Waven | The portrait | Another look |
+|---|---|---|
+| ![Oropo in Waven](<Oropo - Waven model.webp>) | ![Oropo's portrait in Waven](<Oropo - Waven dialogue.webp>) | ![Oropo in Waven, another look](<Oropo - Waven look 2.webp>) |
+
+*Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files. In Waven, the hero of the player can summon this character in a fight, as a companion. You do not play as them.*
+
+### In One More Gate
+
+| Oropo |
+|---|
+| ![Oropo in One More Gate](<Oropo - One More Gate model.webp>) |
+
+*Pictures: One More Gate, © Ankama. Not under the vault's license. Put together from the game's files.*
 
 ## Story
 
@@ -50,8 +70,22 @@ When [[Yugo]] used the six [[Eliatrope Dofus]] against [[Ogrest]], a whole peopl
 | 6 | Builds the [[Hyperzaap]] and an Eliacube bomb for [[Ingloriom]] | [[Oropo]] | To destroy the gods | 990 | reported | [Krosmoz wiki (FR): Oropo](https://krosmoz.fandom.com/fr/wiki/Oropo); [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) |
 | 7 | Turns back and dies with [[Echo]] | [[Oropo]], [[Echo]] | He remembers that the Brotherhood was his family | 990 | reported | [Krosmoz wiki (FR): Oropo](https://krosmoz.fandom.com/fr/wiki/Oropo); [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) |
 | 8 | His memory lives in [[Yugo]] and helps him prepare to fight [[Toross Mordal]] | [[Yugo]], [[Oropo]] | The Eliotropes' Wakfu returned to Yugo | Season 4 | reported | [Wakfu wiki (EN): Oropo](https://wakfu.fandom.com/wiki/Oropo); [Wakfu wiki (EN): Yugo](https://wakfu.fandom.com/wiki/Yugo) |
-| 9 | A WAKFU game text reads 'I am Oropo.' | [[Oropo]] | Unknown | Unknown | official | WAKFU 1.63 game text, key content.15.25050 |
-| 10 | A letter in the MMO from [[Raval]] says he gathered livid hearts for Oropo | [[Raval]], [[Oropo]] | A contract between them | Unknown | official | WAKFU 1.63 game text, key content.67.933 |
+| 9 | A WAKFU game text reads 'I am Oropo.' | [[Oropo]] | Unknown | Unknown | official | WAKFU 1.63 game text, name of the item “I am Oropo.” |
+| 10 | A letter in the MMO from [[Raval]] says he gathered livid hearts for Oropo | [[Raval]], [[Oropo]] | A contract between them | Unknown | official | WAKFU 1.63 game text, letter to Oropo |
+| 11 | His spirit is held in the village of Kardia by the [[Eliacube]], says the voice of [[Echo]]. She tells him that it is not his world | [[Oropo]], [[Eliacube]], [[Echo]] | The artifact holds him prisoner | Time of [[One More Gate]] | official | One More Gate game text, talks of Echo ([One More Gate](https://store.steampowered.com/app/1832950/)) |
+| 12 | He comes to Kardia and breaks its Zaap. The village lets him make up for it: he finds the lost glyphs and repairs the gate | [[Oropo]] | He must clean up his mess, says Rya | Time of [[One More Gate]] | official | One More Gate game text, talks of Hildegard and Rya ([One More Gate](https://store.steampowered.com/app/1832950/)) |
+| 13 | Aton and Bouillon were his companions. Both die in the fight against [[Grougaloragran]] and [[Chibi]], and he forgets them until Echo reminds him | [[Oropo]], [[Aton]], [[Bouillon]] | Unknown | [[Oropo's battle for the Eliacube\|The battle for the Eliacube]] | official | One More Gate game text, talks of Echo and the Eliacube ([One More Gate](https://store.steampowered.com/app/1832950/)) |
+| 14 | He defeats the Eliacube for a moment, but that is not enough to leave. He stays trapped, with his memories back | [[Oropo]], [[Eliacube]] | The artifact is too powerful | End of [[One More Gate]] | official | One More Gate game text, talks of Echo ([One More Gate](https://store.steampowered.com/app/1832950/)) |
+| 15 | A Brotherhood member calls Oropo its guide and mentor. Oropo says Toxine acted on her own and against orders, as the Brotherhood never aimed to endanger the Temple Masters | [[Oropo]], [[Brotherhood of the Forgotten]], [[Toxine]] | Unknown | Unknown | reported | [DOFUS quest dialogue: The Trap Closes](https://dofuswiki.fandom.com/wiki/The_Trap_Closes) (game text copied on the Dofus Wiki) |
+
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[Raval's Papers]] | Raval on the first dead army, the livid hearts, Erzal's Fissure and love | No |
+| [[Lines of the Gods and Rushu in KROSMAGA]] | Short lines of the members of the Brotherhood in the card game | No |
 
 ## Names and translations
 
@@ -82,5 +116,7 @@ None found.
 - [Krosmoz wiki (FR): Wakfu Saison 3](https://krosmoz.fandom.com/fr/wiki/Wakfu_Saison_3): used for the facts above
 - [Wikipedia (FR): Saison 4 de Wakfu](https://fr.wikipedia.org/wiki/Saison_4_de_Wakfu): used for the facts above
 - [Wakfu wiki (EN): Yugo](https://wakfu.fandom.com/wiki/Yugo): used for the facts above
-- WAKFU 1.63 game text, key content.15.25050: game data
-- WAKFU 1.63 game text, key content.67.933: game data
+- WAKFU 1.63 game text, name of the item “I am Oropo.”: game data
+- WAKFU 1.63 game text, letter to Oropo: game data
+- KROSMAGA game text in English and French, the lines of the gods and Rushu ([KROSMAGA](https://store.steampowered.com/app/609940/))
+- [DOFUS quest dialogue: The Trap Closes](https://dofuswiki.fandom.com/wiki/The_Trap_Closes) (game text copied on the Dofus Wiki)

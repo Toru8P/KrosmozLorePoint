@@ -36,9 +36,9 @@ The WAKFU spell text calls it the top of the Iop arsenal.
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | It is the top spell in the Iop's arsenal | [[Iops]] | Unknown | WAKFU era | official | WAKFU 1.63 game text, key content.4.4779 ([WAKFU](https://www.wakfu.com/)) |
-| 2 | It deals colossal damage over a huge area | [[Iops]] | Unknown | WAKFU era | official | WAKFU 1.63 game text, key content.4.4779 ([WAKFU](https://www.wakfu.com/)) |
-| 3 | It works well against cowards who flee | [[Iops]] | Unknown | WAKFU era | official | WAKFU 1.63 game text, key content.4.4779 ([WAKFU](https://www.wakfu.com/)) |
+| 1 | It is the top spell in the Iop's arsenal | [[Iops]] | Unknown | WAKFU era | official | WAKFU 1.63 game text, description of a spell about Iop's Wrath ([WAKFU](https://www.wakfu.com/)) |
+| 2 | It deals colossal damage over a huge area | [[Iops]] | Unknown | WAKFU era | official | WAKFU 1.63 game text, description of a spell about Iop's Wrath ([WAKFU](https://www.wakfu.com/)) |
+| 3 | It works well against cowards who flee | [[Iops]] | Unknown | WAKFU era | official | WAKFU 1.63 game text, description of a spell about Iop's Wrath ([WAKFU](https://www.wakfu.com/)) |
 
 ## Names and translations
 
@@ -62,4 +62,4 @@ None found.
 
 ## Sources
 
-- WAKFU 1.63 game text, key content.4.4779 ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.63 game text, description of a spell about Iop's Wrath ([WAKFU](https://www.wakfu.com/))

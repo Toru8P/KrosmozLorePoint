@@ -39,9 +39,10 @@ Heroes who proved themselves in the Dofus era were placed as their territory's g
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Gods elected the most highly regarded disciples to watch nature's balance | The gods | After the flood | After the flood | official | WAKFU 1.63 game text, key fresco.description.1.6 |
-| 2 | Each territory is under the guardianship of a Clan Member who proved their worth in the Dofus age | [[Clan Members]] | Because the Chaos is still here | Era of Wakfu | official | WAKFU 1.63 game text, key content.67.53 |
-| 3 | Their wishes concern the populations of plants and monsters | [[Clan Members]] | Balance | MMO present | official | WAKFU 1.63 game text, key tutorial.will.description |
+| 1 | Gods elected the most highly regarded disciples to watch nature's balance | The gods | After the flood | After the flood | official | WAKFU 1.63 game text, text of a mural |
+| 2 | Each territory is under the guardianship of a Clan Member who proved their worth in the Dofus age | [[Clan Members]] | Because the Chaos is still here | Era of Wakfu | official | WAKFU 1.63 game text, document “Balance in the World of Twelve” |
+| 3 | Their wishes concern the populations of plants and monsters | [[Clan Members]] | Balance | MMO present | official | WAKFU 1.63 game text, help text about the Clan Members |
+| 4 | A speaker without a name says that the Twelve have let Clan Members influence the weather since [[Ogrest's Chaos]], and that a governor must come and ask them for changes | Clan Members, governors | Not just anyone may play with the weather | MMO present | official | WAKFU 1.55 game text, a talk about the weather. 1.80 no longer has this text ([WAKFU](https://www.wakfu.com/)) |
 
 ## Names and translations
 

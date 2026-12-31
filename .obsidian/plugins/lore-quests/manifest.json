@@ -1,0 +1,9 @@
+{
+  "id": "lore-quests",
+  "name": "Lore Quests",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "The quests of the games in the order of their story: the reason, what you are asked to do, what you get, who and where. Never changes a note.",
+  "author": "KrosmozLorePoint",
+  "isDesktopOnly": false
+}

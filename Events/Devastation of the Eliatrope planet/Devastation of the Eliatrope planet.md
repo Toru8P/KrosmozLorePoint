@@ -53,6 +53,8 @@ The official page gives the event but no year; the wiki's year -10000 is used.
 | 4 | The planet was covered in Wakfu dust and slept thousands of years | [[World of Twelve]] | Sterile after the blast | After the blast | official | [krosmoz.com: La vengeance d'Orgonax](http://web.archive.org/web/2016/http://www.krosmoz.com/fr/3-primitive/2-odyssee-eliatropes/13-vengeance-orgonax) |
 | 5 | Grougaloragran escaped with the Eliacube and the Emerald Dofus | [[Grougaloragran]] | Unknown | Just before the blast | official | [krosmoz.com: La vengeance d'Orgonax](http://web.archive.org/web/2016/http://www.krosmoz.com/fr/3-primitive/2-odyssee-eliatropes/13-vengeance-orgonax) |
 | 6 | The planet is only a shell, empty of [[Wakfu (energy)]] | [[Great Goddess]], [[Nora]], [[Orgonax]] | Unknown | -10000 | official | [Ankama timeline board, photo 1](https://wakfu.fandom.com/zh/wiki/Timeline) |
+| 7 | A Wakfu shield hides the island; it absorbed most of a gigantic Wakfu blast that struck the world millennia ago, leaving the island's works weakened | Unknown | Unknown | Millennia ago | official | WAKFU 1.94 game text, narration at the Heart console ([WAKFU](https://www.wakfu.com/)) |
+| 8 | The logs tell of Wakfu moved by unknown entities, apparently many souls incarnating, then a harmonizing pulse; the hero takes these for the Ten and the Primordial Dofus | The Ten | Unknown | After the blast, millennia ago | official | WAKFU 1.94 game text, narration at the Heart console ([WAKFU](https://www.wakfu.com/)) |
 
 ## Names and translations
 
@@ -79,3 +81,4 @@ None found.
 - [krosmoz.com: La vengeance d'Orgonax](http://web.archive.org/web/2016/http://www.krosmoz.com/fr/3-primitive/2-odyssee-eliatropes/13-vengeance-orgonax)
 - [Krosmoz wiki FR: -10000](https://krosmoz.fandom.com/fr/wiki/-10000)
 - [[Ankama timeline board]], photo 1: the year
+- WAKFU 1.94 game text: talks, scenes and quests, in English and French ([WAKFU](https://www.wakfu.com/))

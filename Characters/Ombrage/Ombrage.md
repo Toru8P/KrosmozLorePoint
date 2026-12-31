@@ -15,6 +15,8 @@ status: alive
 era: "Era of Wakfu"
 first_seen: "[[Dofus (manga)]]"
 summary: "Five-element Shushu sealed in a ring who corrupts Wagnar."
+in_wakfu: met
+in_dofus: not checked
 ---
 # Ombrage
 
@@ -24,6 +26,8 @@ summary: "Five-element Shushu sealed in a ring who corrupts Wagnar."
 
 | | |
 |---|---|
+| In WAKFU | You meet them |
+| In DOFUS | Not checked |
 | Kind | Demon |
 | People or class | [[Shushus\|Shushu]] |
 | Family | Racham (husband), Burkmon (son) |
@@ -33,6 +37,26 @@ summary: "Five-element Shushu sealed in a ring who corrupts Wagnar."
 | Died | Unknown |
 | Powers | Steals shadows, makes ghouls |
 | Appears in | [[Dofus (manga)]], [[Wakfu (TV series)]] |
+
+## In the games
+
+| The model | When you talk to them |
+|---|---|
+| ![Ombrage in WAKFU](<Ombrage - WAKFU model.webp>) | ![Ombrage's portrait in WAKFU](<Ombrage - WAKFU dialogue.webp>) |
+
+*Pictures: WAKFU 1.80, © Ankama. Not under the vault's license. The model was put together from the game's files, and the portrait is the one kept there for dialogues.*
+
+| Game and version | Where you meet them | Name of the map | What they do there | What they tell you |
+|---|---|---|---|---|
+| WAKFU 1.80 | A fight of its own, under the English name Shadofang | Shadofang Ring | Fights the hero | She chose the hero as prey and wants their shadow. She gives her word to return it if she loses |
+
+## On the cards
+
+| “Bague d'Ombrage” |
+|---|
+| ![The card “Bague d'Ombrage” of the Wakfu TCG](<Ombrage's ring - Wakfu TCG card.webp>) |
+
+*Picture: [[Wakfu TCG]], [card “Bague d'Ombrage”](https://www.wtcg-return.fr/cartes/bonta-brakmar/bague-dombrage) of the set Bonta & Brakmar, 2010, drawn by Ankama. © Ankama. Not under the vault's license.*
 
 ## Story
 
@@ -47,6 +71,13 @@ summary: "Five-element Shushu sealed in a ring who corrupts Wagnar."
 | 3 | Corrupts [[Vampyro\|Wagnar]] | [[Ombrage]], [[Vampyro]] | To rule [[Katrepat]] | Before 981 | reported | [Krosmoz FR wiki: Ombrage](https://krosmoz.fandom.com/fr/wiki/Ombrage) |
 | 4 | Is beaten by the group | [[Brotherhood of the Tofu]] | Unknown | 981 | reported | [Krosmoz FR wiki: Ombrage](https://krosmoz.fandom.com/fr/wiki/Ombrage) |
 | 5 | Mocks and undermines [[Rubilax]] before [[Rushu]] | [[Ombrage]] | To replace him | 982 | reported | [Krosmoz FR wiki: Rubilax](https://krosmoz.fandom.com/fr/wiki/Rubilax) |
+| 6 | Is a Major Shushu of five elements, on a level with [[Anathar]]. Some think she is the favourite of [[Rushu]] | [[Ombrage]], [[Rushu]] | Unknown | MMO present | official | WAKFU 1.80 game text, Ahr Khayuh's talk ([WAKFU](https://www.wakfu.com/)) |
+| 7 | Turns the people whose shadows she steals into ghouls. Each stolen shadow makes her hair longer and darker | [[Ombrage]] | Her hair is what she cares about most | MMO present | official | WAKFU 1.80 game text, Ahr Khayuh's talk ([WAKFU](https://www.wakfu.com/)) |
+| 8 | A villager says young Count Wagnar gave in to Shadofang, as many others had before | [[Ombrage\|Shadofang]], Count Wagnar | Unknown | MMO present | official | WAKFU 1.80 game text, talk of a villager near Forfut, speaker unnamed ([WAKFU](https://www.wakfu.com/)) |
+| 9 | [[Ombrage]] has a Shadow of her own, and she recovers her full power when she merges with it | [[Ombrage]] | Unknown | MMO present | official | WAKFU 1.80 game text, description of a fight effect ([WAKFU](https://www.wakfu.com/)) |
+| 10 | The huge head of hair of [[Ombrage]] shields her from attacks, and it holds many souls | [[Ombrage]] | Unknown | MMO present | official | WAKFU 1.80 game text, card of the fight effect “Hairy Protection” ([WAKFU](https://www.wakfu.com/)) |
+| 11 | [[Ombrage]] loves her hair more than anything, even more than her own freedom, and hates to have it touched | [[Ombrage]] | Unknown | Unknown | official | WAKFU 1.80 game text, card of the fight effect “Hands off my hairdo!” ([WAKFU](https://www.wakfu.com/)) |
+| 12 | Came very close to seizing the town of [[Katrepat]] for ever | [[Ombrage]], [[Katrepat]] | Unknown | Unknown | official | [Wakfu TCG, card “Bague d'Ombrage” of the set Bonta & Brakmar](https://www.wtcg-return.fr/cartes/bonta-brakmar/bague-dombrage) |
 
 ## Names and translations
 
@@ -73,3 +104,4 @@ None found.
 - [Krosmoz FR wiki: Ombrage](https://krosmoz.fandom.com/fr/wiki/Ombrage)
 - [Krosmoz FR wiki: Rubilax](https://krosmoz.fandom.com/fr/wiki/Rubilax)
 - [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes)
+- [Wakfu TCG, card “Bague d'Ombrage” of the set Bonta & Brakmar](https://www.wtcg-return.fr/cartes/bonta-brakmar/bague-dombrage)

@@ -15,6 +15,8 @@ status: dead
 era: Age of the Dofus
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Dragon born from a demon's trick, who broke the harmony of the Dofus"
+in_wakfu: only named
+in_dofus: named
 ---
 # Bolgrot
 
@@ -24,6 +26,8 @@ summary: "Dragon born from a demon's trick, who broke the harmony of the Dofus"
 
 | | |
 |---|---|
+| In WAKFU | Named in texts. We found no place where you meet them |
+| In DOFUS | Named in quests or books. Nobody has checked if you can meet them |
 | Kind | Dragon |
 | People or class | [[Dragons (people)]] |
 | Family | Son of [[Aguabrial]] |
@@ -50,6 +54,16 @@ His birth threw the Primordial Dofus out of rhythm. Grown strong he terrorised [
 | 6 | Ereziah says Bolgrot could never make a Dofus of his own, so he tried to take his sire's | [[Bolgrot]], [[Aguabrial]], [[Ereziah Melkewel]] | He could not create one | Unknown | reported | [DOFUS quest dialogue: Doomin and Dragons](https://dofuswiki.fandom.com/wiki/Doomin_and_Dragons) (game text copied on the Dofus Wiki) |
 | 7 | Ereziah says Aguabrial does not consider Bolgrot his son | [[Aguabrial]], [[Bolgrot]], [[Ereziah Melkewel]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Doomin and Dragons](https://dofuswiki.fandom.com/wiki/Doomin_and_Dragons) (game text copied on the Dofus Wiki) |
 | 8 | Meriana says Bolgrot is long dead, but his immortal soul keeps seeking rebirth and was locked away in another dimension | [[Bolgrot]], [[Meriana]] | So that he could never harm anyone again | Unknown | reported | [DOFUS quest dialogue: Doomin and Dragons](https://dofuswiki.fandom.com/wiki/Doomin_and_Dragons) (game text copied on the Dofus Wiki) |
+| 9 | A dragon who dies without making a [[Dofus]] cannot be born again and stays stuck between the worlds. That was the fate of Bolgrot | [[Bolgrot]] | He left no Dofus | After [[Rykke Errel]] defeated him | official | WAKFU 1.80 game text, talk of Otomai ([WAKFU](https://www.wakfu.com/)) |
+
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[Almanax - Every Day of the Year\|Almanax, 14 Frauguctor]] | Out of jealousy [[Bolgrot]] killed the beloved of his great friend [[Rykke Errel]] and then ravaged [[Amakna]] | No |
+| [[Almanax - Every Day of the Year\|Almanax, 24 Descendre]] | [[Bolgrot]] killed [[Helsephine]], the great love of [[Rykke Errel]], who made him pay for it | No |
 
 ## Names and translations
 

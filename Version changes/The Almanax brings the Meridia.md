@@ -11,6 +11,7 @@ about: ["[[Meridia]]", "[[Xelor (god)]]"]
 status: official
 source: "[DOFUS patch notes: 2.8](https://www.dofus.com/fr/mmorpg/actualites/maj/418579-mise-jour-2-8)"
 summary: "The Almanax adds the Meridia to the lore."
+big: true
 ---
 # The Almanax brings the Meridia
 

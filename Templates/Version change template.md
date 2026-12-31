@@ -11,6 +11,7 @@ about: ["[[Name]]"]
 status: official
 source: "[title](url)"
 summary: "One line"
+big: false                # true for a new people, a new origin, or a story that was dropped
 ---
 # {{title}}
 

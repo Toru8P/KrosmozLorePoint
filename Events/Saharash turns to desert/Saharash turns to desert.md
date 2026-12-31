@@ -12,8 +12,8 @@ sort_year: 787
 when: "787"
 precision: exact
 era: "Age of the Dofus"
-who: "Villagers of [[Saharash]], Castucs"
-where: "[[Saharash]]"
+who: "Villagers of [[Ohwymi]], Castucs"
+where: "[[Ohwymi]]"
 why: "Unknown: Chaos climate or a punishment of the gods"
 status: official
 source: "[WAKFU devblog: KROSMOZ: Saharash](https://www.wakfu.com/en/mmorpg/news/devblog/tickets/417172-krosmoz-saharash)"
@@ -27,11 +27,11 @@ summary: "A lush land dries out and its village is left empty"
 
 | | |
 |---|---|
-| Who | Villagers of [[Saharash]], Castucs |
+| Who | Villagers of [[Ohwymi]], Castucs |
 | What | A lush land dries out and its village is left empty |
 | Why | Unknown: Chaos climate or a punishment of the gods |
 | When | 787 |
-| Where | [[Saharash]] |
+| Where | [[Ohwymi]] |
 | Before it | [[Ogrest's Chaos]] |
 | After it | Unknown |
 

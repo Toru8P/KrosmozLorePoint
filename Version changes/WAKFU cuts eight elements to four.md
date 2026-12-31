@@ -9,8 +9,9 @@ before: "The 2009 beta describes eight elements at character creation: air, wate
 after: "The beta of October 2016 and WAKFU 1.55 describe only air, water, earth and fire there."
 about: ["[[Stasis]]"]
 status: official
-source: "WAKFU 0.107 beta 2009 game text, key characterCreation.elementDescription.LIGHT, characterCreation.elementDescription.DARK, characterCreation.elementDescription.LIGHTNING, characterCreation.elementDescription.STASIS; WAKFU 1.55 game text, key characterCreation.elementDescription.AIR ([WAKFU](https://www.wakfu.com/))"
+source: "WAKFU 0.107 beta 2009 game text, descriptions of the elements; WAKFU 1.55 game text, descriptions of the elements ([WAKFU](https://www.wakfu.com/))"
 summary: "Light, darkness, lightning and Stasis leave character creation"
+mark: [removed from game]
 ---
 # WAKFU cuts eight elements to four
 
@@ -32,4 +33,4 @@ Ankama. Who decided it, why and the exact update are Unknown.
 
 ## Sources
 
-- WAKFU 0.107 beta 2009 game text, key characterCreation.elementDescription.LIGHT, characterCreation.elementDescription.DARK, characterCreation.elementDescription.LIGHTNING, characterCreation.elementDescription.STASIS; WAKFU 1.55 game text, key characterCreation.elementDescription.AIR ([WAKFU](https://www.wakfu.com/))
+- WAKFU 0.107 beta 2009 game text, descriptions of the elements; WAKFU 1.55 game text, descriptions of the elements ([WAKFU](https://www.wakfu.com/))

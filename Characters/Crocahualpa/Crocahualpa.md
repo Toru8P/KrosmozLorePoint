@@ -15,6 +15,8 @@ status: varies
 era: "Primitive Age"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Last emperor of the Crocodyls, called the Bloodletter of Jade"
+in_wakfu: not named
+in_dofus: named
 ---
 # Crocahualpa
 
@@ -24,6 +26,8 @@ summary: "Last emperor of the Crocodyls, called the Bloodletter of Jade"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Named in quests or books. Nobody has checked if you can meet them |
 | Kind | Crocodyl emperor |
 | People or class | Crocodyl |
 | Family | Unknown |
@@ -36,7 +40,7 @@ summary: "Last emperor of the Crocodyls, called the Bloodletter of Jade"
 
 ## Story
 
-Taken over by the spirit of Bulak'Shub'Tan, he landed on the continent, won the Jade Twilight south of Astrub and came back three years later, where the dragon [[Ratathrosk|Rathrosk]] and the Autumn Knight killed him. A much later quest has him declare a vessel for the soul of [[Crocoburio]].
+Taken over by the spirit of [[Bulak Shub'Tan|Bulak'Shub'Tan]], he landed on the continent, won the Jade Twilight south of Astrub and came back three years later, where the dragon [[Ratathrosk|Rathrosk]] and the Autumn Knight killed him. A much later quest has him declare a vessel for the soul of [[Crocoburio]].
 
 ## Facts
 

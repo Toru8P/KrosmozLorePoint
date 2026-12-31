@@ -45,6 +45,15 @@ Only the [[Eliacube]] opens it, and whoever holds the cube controls its rules. T
 | 4 | He was locked in again | [[Yugo]] | To stop him | 982 | reported | [Krosmoz wiki FR: La Dimension Blanche](https://krosmoz.fandom.com/fr/wiki/La_Dimension_Blanche) |
 | 5 | The [[Great Goddess]] and [[Nora]] freed him | [[Great Goddess]], [[Nora]] | Unknown | 991 | reported | [WAKFU wiki.gg: White Dimension](https://wakfu.wiki.gg/wiki/White_Dimension) |
 
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[Almanax - Every Day of the Year\|Almanax, 20 Martalo]] | The [[White Dimension]] held [[Qilby]] for hundreds of years, and later a second time | No |
+| [[Almanax - Every Day of the Year\|Almanax, 7 Maysial]] | [[Yugo]] saw through [[Qilby]]'s lies when he locked him into the [[White Dimension]] | No |
+
 ## Names and translations
 
 The series is referred to as both White and Blank Dimension in English; French says Dimension Blanche.

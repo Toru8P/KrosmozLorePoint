@@ -15,6 +15,8 @@ status: unknown
 era: "Age of the Dofus"
 first_seen: "[[Dofus Monster]]"
 summary: "Black Knight of the Issering story"
+in_wakfu: only named
+in_dofus: not checked
 ---
 # Tenebre
 
@@ -24,15 +26,25 @@ summary: "Black Knight of the Issering story"
 
 | | |
 |---|---|
+| In WAKFU | Named in texts. We found no place where you meet them |
+| In DOFUS | Not checked |
 | Kind | Unknown |
 | People or class | Unknown |
 | Family | Unknown |
-| Groups | Black Knights |
+| Groups | [[Dark Knights]] |
 | Home | Unknown |
 | Born | Unknown |
 | Died | Unknown |
 | Powers | Unknown |
 | Appears in | [[Dofus Monster]], Wakfu specials |
+
+## In the games
+
+| The picture in DOFUS |
+|---|
+| ![Tenebre in DOFUS](<Tenebre - DOFUS picture.webp>) |
+
+*Picture: DOFUS 1.24, July 2008, © Ankama. Not under the vault’s license. Drawn from the game’s own file. The file has only a number: players told us the name.*
 
 ## Story
 

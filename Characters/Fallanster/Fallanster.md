@@ -15,6 +15,8 @@ status: unknown
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Brother of King Allister who carried the demon's fetters to Astrub"
+in_wakfu: not named
+in_dofus: met
 ---
 # Fallanster
 
@@ -24,6 +26,8 @@ summary: "Brother of King Allister who carried the demon's fetters to Astrub"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | You meet them |
 | Kind | Unknown |
 | People or class | Unknown |
 | Family | Brother of [[Allister]]; ancestor of [[Allisterine]] |
@@ -33,6 +37,20 @@ summary: "Brother of King Allister who carried the demon's fetters to Astrub"
 | Died | Unknown |
 | Powers | Unknown |
 | Appears in | Unknown |
+
+## On the cards
+
+| “Fallanster” |
+|---|
+| ![The card “Fallanster” of the Wakfu TCG](<Fallanster - Wakfu TCG card.webp>) |
+
+*Picture: [[Wakfu TCG]], [card “Fallanster”](https://www.wtcg-return.fr/cartes/amakna/fallanster) of the set Amakna, 2010, drawn by Aimé Jalon. © Ankama. Not under the vault's license.*
+
+## In the games
+
+| Game and version | Name in the game | Where |
+|---|---|---|
+| DOFUS 1.24 | Fallanster | The game files do not say |
 
 ## Story
 
@@ -48,6 +66,10 @@ When the fetters of [[Esra'Ruoy'Dnim|Uk'Not'Allag]] had to be moved away, [[Fall
 | 4 | A quest names a Fallanster who is arena master in [[Astrub]] and holds the Iridescent Spiritite | [[Fallanster]] | Unknown | Unknown | official | [DOFUS quest: The Colours of Astrub](https://api.dofusdb.fr/quest-steps/3148) (via DofusDB) |
 | 5 | Fallanster asks for an investigation into the smugglers behind a black market in kidnapped Modsters | [[Fallanster]] | Modsters were being kidnapped | Unknown | official | [DOFUS quest: In the Kingdom of Intrigue](https://api.dofusdb.fr/quest-steps/3149) (via DofusDB) |
 | 6 | Fallanster sat on the Astrub Council and argued that the mercenaries did not care which faith warmed a warrior | [[Fallanster]], [[Astrub]] | To calm the council; Fallanster said other points of view are a strength | Unknown | official | [DOFUS book: News from the Mainland (excerpt)](https://api.dofusdb.fr/documents/666) (DOFUS book, via DofusDB) |
+| 7 | Is head of the council of a city of mercenaries, and rules it with an iron hand. The card shows him as a Feca knight | [[Fallanster]] | Unknown | Unknown | official | [Wakfu TCG, card “Fallanster” of the set Amakna](https://www.wtcg-return.fr/cartes/amakna/fallanster) |
+| 8 | A speaker who gives the name Fallanster says their daughter is Allisteria | [[Fallanster]], Allisteria | Unknown | MMO present | official | DOFUS 1.24 (July 2008) game text, talk of Fallanster ([DOFUS](https://www.dofus.com/)) |
+| 9 | [[Fallanster]] says Fallanster's brother King [[Allister]] gave him part of the Trip Trap Shackles and once alone knew of it; it has changed owners since but is back with him | [[Fallanster]], [[Allister]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Let's calm down](https://dofuswiki.fandom.com/wiki/Let%27s_calm_down) (game text copied on the Dofus Wiki) |
+| 10 | Fallanster says the hiding place of the shackle part is protected by Feca glyphs, and that the goddess Feca intervened so that an army could not reach it | [[Fallanster]], [[Feca (god)\|Feca]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Let's calm down](https://dofuswiki.fandom.com/wiki/Let%27s_calm_down) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -71,9 +93,12 @@ None found.
 
 ## Sources
 
+- DOFUS 1.24 (July 2008), the list of the people and monsters of the game ([DOFUS](https://www.dofus.com/))
 - [DOFUS book: Esra'Ruoy'Dnim's Invasion](https://api.dofusdb.fr/documents/277) (DOFUS book, via DofusDB)
 - [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline)
 - [DOFUS book: Sanctuary Register](https://api.dofusdb.fr/documents/621) (DOFUS book, via DofusDB)
 - [DOFUS quest: The Colours of Astrub](https://api.dofusdb.fr/quest-steps/3148) (via DofusDB)
 - [DOFUS quest: In the Kingdom of Intrigue](https://api.dofusdb.fr/quest-steps/3149) (via DofusDB)
 - [DOFUS book: News from the Mainland (excerpt)](https://api.dofusdb.fr/documents/666) (DOFUS book, via DofusDB)
+- [Wakfu TCG, card “Fallanster” of the set Amakna](https://www.wtcg-return.fr/cartes/amakna/fallanster)
+- [DOFUS quest dialogue: Let's calm down](https://dofuswiki.fandom.com/wiki/Let%27s_calm_down) (game text copied on the Dofus Wiki)

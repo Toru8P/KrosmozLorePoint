@@ -15,6 +15,8 @@ status: unknown
 era: Age of the Dofus
 first_seen: "[[Dofus (manga)]]"
 summary: "Young Eniripsa healer whom Arty loves"
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Lily
 
@@ -24,6 +26,8 @@ summary: "Young Eniripsa healer whom Arty loves"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | Mortal |
 | People or class | [[Eniripsas\|Eniripsa]] |
 | Family | Unknown |
@@ -45,6 +49,14 @@ summary: "Young Eniripsa healer whom Arty loves"
 | 1 | Is a gifted young Eniripsa healer | [[Lily]] | Unknown | Unknown | reported | [Wikipédia FR: Dofus (manfra)](https://fr.wikipedia.org/wiki/Dofus_(manfra)) |
 | 2 | Is saved from the priestesses by Arty and grows fond of him | [[Lily]], [[Ignemikhal\|Arty]] | He saved her | Unknown | reported | [Wikipédia FR: Dofus (manfra)](https://fr.wikipedia.org/wiki/Dofus_(manfra)) |
 | 3 | Arty falls in love with her | [[Lily]], [[Ignemikhal\|Arty]] | Unknown | Unknown | reported | [Krosmoz FR: Ignemikhal](https://krosmoz.fandom.com/fr/wiki/Ignemikhal) |
+
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[Almanax - Every Day of the Year\|Almanax, 31 Octolliard]] | [[Lily]] was nearly eaten by [[Ignemikhal]], who was really her friend Arty | No |
 
 ## Names and translations
 

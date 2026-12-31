@@ -15,6 +15,8 @@ status: dead
 era: "after"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Descendant of Fallanster who fought the Horsemen"
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Allisterine
 
@@ -24,6 +26,8 @@ summary: "Descendant of Fallanster who fought the Horsemen"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | Mortal |
 | People or class | Unknown |
 | Family | Descendant of Fallanster (wiki: daughter of Allisteria, great-niece of Allister) |
@@ -47,6 +51,14 @@ She lost all her family and keeps a medallion with its coat of arms. She agrees 
 | 3 | Disappears; half of the council is already lost | [[Allisterine]] | Unknown | Eliocalypse era | official | [DOFUS book: Pandora's Notes](https://api.dofusdb.fr/documents/625) (DOFUS book, via DofusDB) |
 | 4 | Is daughter of Allisteria and great-niece of King Allister | [[Allisterine]] | Unknown | Unknown | reported | [Krosmoz wiki FR: Allisterine](https://krosmoz.fandom.com/fr/wiki/Allisterine) |
 | 5 | Dies in the year 1000 | [[Allisterine]] | Unknown | 1000 | reported | [Krosmoz wiki FR: Allisterine](https://krosmoz.fandom.com/fr/wiki/Allisterine) |
+
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[Almanax - Every Day of the Year\|Almanax, 4 Junssidor]] | [[Allisterine\|Allisteria]] had to marry a son of the [[Wa Wabbit]] for her uncle [[Allister\|King Allister]]. After several attempts on his life the prince ended the marriage | No |
 
 ## Names and translations
 

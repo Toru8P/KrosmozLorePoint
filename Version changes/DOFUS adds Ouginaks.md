@@ -11,6 +11,7 @@ about: ["[[Ouginaks]]"]
 status: reported
 source: "[JeuxOnline: MàJ 2.40](https://dofus.jeuxonline.info/actualite/52157/maj-240-brutal-canin)"
 summary: "Update 2.40 adds the Ouginak class."
+big: true
 ---
 # DOFUS adds Ouginaks
 

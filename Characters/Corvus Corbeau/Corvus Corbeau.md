@@ -15,6 +15,8 @@ status: dead
 era: "Era of Wakfu"
 first_seen: "[[Wakfu Heroes]]"
 summary: "Character of the Black Crow story, dead before the MMO"
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Corvus Corbeau
 
@@ -24,6 +26,8 @@ summary: "Character of the Black Crow story, dead before the MMO"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | Unknown |
 | People or class | Unknown |
 | Family | Unknown |

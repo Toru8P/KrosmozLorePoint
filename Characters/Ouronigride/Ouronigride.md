@@ -15,6 +15,8 @@ status: unknown
 era: Primitive Age
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Black dragon of Osamodas, one of the three great dragons"
+in_wakfu: only named
+in_dofus: named
 ---
 # Ouronigride
 
@@ -24,6 +26,8 @@ summary: "Black dragon of Osamodas, one of the three great dragons"
 
 | | |
 |---|---|
+| In WAKFU | Named in texts. We found no place where you meet them |
+| In DOFUS | Named in quests, books or items. Nobody has checked if you can meet them |
 | Kind | Dragon |
 | People or class | [[Dragons (people)]] |
 | Family | Dragon of [[Osamodas (god)]] |
@@ -44,7 +48,15 @@ With [[Helioboros]] and [[Spiritia]] he gave the [[World of Twelve]] its magic. 
 |---|---|---|---|---|---|---|
 | 1 | Released dark magic into the world; three black dragons were born from it | [[Osamodas (god)]] | The world needed magic | The Dragon Era | official | [DOFUS book 103](https://api.dofusdb.fr/documents/103) (DOFUS book, via DofusDB) |
 | 2 | Stands at the side of the world where black magic users are to stand | [[Gods]] | The gods' circle | When the World of Ten was born | official | [DOFUS book 102](https://api.dofusdb.fr/documents/102) (DOFUS book, via DofusDB) |
-| 3 | The Tears of Ouronigride are hot springs named after a legend of him crying | [[Ouronigride]] | Unknown | Unknown | official | WAKFU 1.63 game text, key content.67.503 |
+| 3 | The Tears of Ouronigride are hot springs named after a legend of him crying | [[Ouronigride]] | Unknown | Unknown | official | WAKFU 1.63 game text, a document about Ouronigride |
+
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[Fodder's Guide to Frigost]] | Frigost five years before the Water Clock: mild, green and proud of its boiling lake | No |
 
 ## Names and translations
 

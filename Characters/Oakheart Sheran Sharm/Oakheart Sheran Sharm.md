@@ -15,6 +15,8 @@ status: dead
 era: "Era of Wakfu"
 first_seen: "[[Wakfu (TV series)]]"
 summary: "King of the Sadidas, Amalia's and Armand's father."
+in_wakfu: met
+in_dofus: not checked
 ---
 # Oakheart Sheran Sharm
 
@@ -24,6 +26,8 @@ summary: "King of the Sadidas, Amalia's and Armand's father."
 
 | | |
 |---|---|
+| In WAKFU | You meet them |
+| In DOFUS | Not checked |
 | Kind | Unknown |
 | People or class | [[Sadidas\|Sadida]] |
 | Family | [[Queen Sheran Sharm]] (wife); [[Armand Sheran Sharm]], [[Amalia Sheran Sharm]] (children) |
@@ -34,6 +38,25 @@ summary: "King of the Sadidas, Amalia's and Armand's father."
 | Powers | Unknown |
 | Appears in | [[Wakfu (TV series)]] S1E20 onwards |
 
+## In the games
+
+| The model | When you talk to them |
+|---|---|
+| ![Oakheart Sheran Sharm in WAKFU](<Oakheart Sheran Sharm - WAKFU model.webp>) | ![Oakheart Sheran Sharm's portrait in WAKFU](<Oakheart Sheran Sharm - WAKFU dialogue.webp>) |
+
+*Pictures: WAKFU 1.80, © Ankama. Not under the vault's license. The model was put together from the game's files, and the portrait is the one kept there for dialogues.*
+
+| Game and version | Where you meet them | Name of the map | What they do there | What they tell you |
+|---|---|---|---|---|
+| WAKFU 1.80 | The [[Sadida Kingdom]] | Sadida Kingdom | Rules the kingdom and receives the hero | The mother of his children is gone, and [[Amalia Sheran Sharm\|Amalia]] does not know it yet. He calls [[Count Harebourg]] an honourable man and does not believe the hero's warning |
+
+### Quests
+
+| Quest | The reason | What you are asked to do | What you get |
+|---|---|---|---|
+| [[This Letter Needs to Be Mulled Over (quest)\|This Letter Needs to Be Mulled Over]] | [[Otomai]] has given the hero a very important letter | Take the letter to the king | 10,000 kamas, 200,000,000 experience |
+| [[The Sadida Kingdom (quest)\|The Sadida Kingdom]] | [[Count Harebourg]] seems ready to strike harder, and the kingdom is in danger | Talk to the king and to [[Sylargh]], then warn the king of the plot | 395,158,842 experience |
+
 ## Story
 
 The king kept watch over the [[Tree of Life]] while [[Armand Sheran Sharm|Armand]] ran the court. [[Nox]]'s assault killed him with his people and the rewind brought him back. The French wiki says he died before season 4.
@@ -42,8 +65,8 @@ The king kept watch over the [[Tree of Life]] while [[Armand Sheran Sharm|Armand
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | A game quest line sends a warning about [[Noxines]] to King Sheran Sharm | [[Oakheart Sheran Sharm\|the king]] | Noxines drain living beings | Era of Wakfu, game story | official | [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, key content.75.3971 |
-| 2 | A game story says King Sheran Sharm had long let nobody use the [[Tree of Life]] | King Sheran Sharm (first name not given) | Unknown | Unknown | official | [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, key content.75.3994 |
+| 1 | A game quest line sends a warning about [[Noxines]] to King Sheran Sharm | [[Oakheart Sheran Sharm\|the king]] | Noxines drain living beings | Era of Wakfu, game story | official | [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, a talk about Oakheart Sheran Sharm |
+| 2 | A game story says King Sheran Sharm had long let nobody use the [[Tree of Life]] | King Sheran Sharm (first name not given) | Unknown | Unknown | official | [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, a talk about Oakheart Sheran Sharm |
 | 3 | Is born in 926 | [[Oakheart Sheran Sharm\|the king]] | Unknown | 926 | reported | [Krosmoz FR wiki: Roi Sheran Sharm](https://krosmoz.fandom.com/fr/wiki/Roi_Sheran_Sharm) |
 | 4 | Is absent because he tends the [[Tree of Life]] | [[Oakheart Sheran Sharm\|the king]] | The tree was disturbed by the [[Soft Oak]]'s death | 981 | reported | [Krosmoz FR wiki: Roi Sheran Sharm](https://krosmoz.fandom.com/fr/wiki/Roi_Sheran_Sharm) |
 | 5 | Dies with the people and is restored by the rewind | [[Nox]] | Wakfu harvest | 981 | reported | [Krosmoz FR wiki: Roi Sheran Sharm](https://krosmoz.fandom.com/fr/wiki/Roi_Sheran_Sharm) |
@@ -72,6 +95,6 @@ None found.
 
 ## Sources
 
-- [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, key content.75.3971
+- [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, a talk about Oakheart Sheran Sharm
 - [Krosmoz FR wiki: Roi Sheran Sharm](https://krosmoz.fandom.com/fr/wiki/Roi_Sheran_Sharm)
 - [Wakfu wiki: King Sheran Sharm](https://wakfu.fandom.com/wiki/King_Sheran_Sharm)

@@ -15,6 +15,8 @@ status: unknown
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Bellaphone figure of judgement named in the Source story"
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Utu
 
@@ -24,6 +26,8 @@ summary: "Bellaphone figure of judgement named in the Source story"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | Unknown |
 | People or class | Unknown |
 | Family | Unknown |

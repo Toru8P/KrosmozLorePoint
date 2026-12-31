@@ -5,7 +5,7 @@ about: ["[[Eliotropes]]", "[[Yugo|God-King]]"]
 kind: story
 severity: major
 version_a: "Eliotropes appeared by accident as reflections of the God King"
-source_a: "WAKFU 1.63 game text, key breedLongDesc.18 ([WAKFU](https://www.wakfu.com/))"
+source_a: "WAKFU 1.63 game text, class description of the God-King ([WAKFU](https://www.wakfu.com/))"
 version_b: "They are said to have existed before the first cog of Xelor's Clock turned"
 source_b: "[DOFUS book: Eliotropes Portal](https://api.dofusdb.fr/documents/408)"
 official_answer: "None found"

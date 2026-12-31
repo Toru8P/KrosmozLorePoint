@@ -15,6 +15,8 @@ status: alive
 era: Primitive Age
 first_seen: "[[Wakfu (TV series)]]"
 summary: "Eliatrope of the Council of Six, king of the Eliatropes and hero of the Wakfu series"
+in_wakfu: met
+in_dofus: not checked
 ---
 # Yugo
 
@@ -24,6 +26,8 @@ summary: "Eliatrope of the Council of Six, king of the Eliatropes and hero of th
 
 | | |
 |---|---|
+| In WAKFU | You meet them |
+| In DOFUS | Not checked |
 | Kind | Eliatrope, one of the twelve firstborn |
 | People or class | [[Eliatropes]] |
 | Family | Twin [[Adamai]]; parents [[Great Goddess]] and [[Great Dragon]]; adoptive father [[Alibert]] |
@@ -33,6 +37,30 @@ summary: "Eliatrope of the Council of Six, king of the Eliatropes and hero of th
 | Died | -10000, then reborn |
 | Powers | Portals, Wakfu beams and weapons |
 | Appears in | [[Wakfu (TV series)]], [[Wakfu (manga)]], [[Wakfu (MMORPG)\|later works]] |
+
+## In the games
+
+| The model | When you talk to them |
+|---|---|
+| ![Yugo in WAKFU](<Yugo - WAKFU model.webp>) | ![Yugo's portrait in WAKFU](<Yugo - WAKFU dialogue.webp>) |
+
+*Pictures: WAKFU 1.80, © Ankama. Not under the vault's license. The model was put together from the game's files, and the portrait is the one kept there for dialogues.*
+
+| The model in Waven | The portrait | Another look |
+|---|---|---|
+| ![Yugo in Waven](<Yugo - Waven model.webp>) | ![Yugo's portrait in Waven](<Yugo - Waven dialogue.webp>) | ![Yugo in Waven, another look](<Yugo - Waven look 2.webp>) |
+
+*Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files. In Waven, the hero of the player can summon this character in a fight, as a companion. You do not play as them.*
+
+| Game and version | Where you meet them | Name of the map | What they do there | What they tell you |
+|---|---|---|---|---|
+| WAKFU 1.80 | [[Amakna]] | Amakna | Is one of the characters of the series in the game | He is learning to make Gobball stew from his father's book, to help at the inn |
+
+### Quests
+
+| Quest | The reason | What you are asked to do | What you get |
+|---|---|---|---|
+| [[The Brotherhood of the Tofu (quest)\|The Brotherhood of the Tofu?]] | [[Pandalucia]] seems stuck in another time, and its story does not fit reality | Follow the rumours from [[Ruel Stroud\|Ruel]] to [[Alibert]], then talk to Yugo | 15,070,421 experience |
 
 ## Story
 
@@ -44,13 +72,13 @@ He was reborn from his Dofus in the [[Era of Wakfu]]. [[Grougaloragran]] gave th
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Yugo and [[Adamai]] were born together from the first Eliatrope Dofus | [[Great Dragon]], [[Great Goddess]] | The dance of creation | At the end of the Dance of Creation | official | WAKFU 1.63 game text, key content.67.905-906 |
-| 2 | A meeting of the [[Council of Six]], chaired by [[Chibi]], declared him king of the [[Eliatropes]] | [[Chibi]] | He was best placed to guide the people | Unknown | official | WAKFU 1.63 game text, key content.67.898 |
-| 3 | He defeated [[Qilby]] and banished him, and died in the fight | [[Yugo]], [[Qilby]] | Qilby betrayed the people | Unknown | official | WAKFU 1.63 game text, key content.67.913 |
+| 1 | Yugo and [[Adamai]] were born together from the first Eliatrope Dofus | [[Great Dragon]], [[Great Goddess]] | The dance of creation | At the end of the Dance of Creation | official | WAKFU 1.63 game text, archives of the Eliatropes |
+| 2 | A meeting of the [[Council of Six]], chaired by [[Chibi]], declared him king of the [[Eliatropes]] | [[Chibi]] | He was best placed to guide the people | Unknown | official | WAKFU 1.63 game text, document “Minutes of the Exceptional” |
+| 3 | He defeated [[Qilby]] and banished him, and died in the fight | [[Yugo]], [[Qilby]] | Qilby betrayed the people | Unknown | official | WAKFU 1.63 game text, document “Last Page” |
 | 4 | He is reborn from his Dofus and entrusted to [[Alibert]] | [[Grougaloragran]] | Grougaloragran sought a guardian for the baby | 969 | reported | [WAKFU wiki.gg: Timeline](https://wakfu.wiki.gg/wiki/Timeline) |
 | 5 | His birth date is given as 21 January 969 | Unknown | Unknown | 969 | reported | [WAKFU wiki.gg: Yugo](https://wakfu.wiki.gg/wiki/Yugo) |
 | 6 | His birth date is also given as 1 Martalo 969 | Unknown | Unknown | 969 | reported | [WAKFU Fandom: Yugo](https://wakfu.fandom.com/wiki/Yugo) |
-| 7 | He is described as aged about twelve | [[Yugo]] | Unknown | Unknown | official | WAKFU 1.63 game text, key worldDescription.yugo |
+| 7 | He is described as aged about twelve | [[Yugo]] | Unknown | Unknown | official | WAKFU 1.63 game text, description of Yugo |
 | 8 | He, with [[Adamai]], used the [[Eliacube]] and hatched the Dofus of [[Chibi]] and [[Grougaloragran]], freeing [[Qilby]] | [[Adamai]] | They wanted to find the other Eliatropes | 982 | reported | [WAKFU wiki.gg: Qilby](https://wakfu.wiki.gg/wiki/Qilby) |
 | 9 | He locked [[Qilby]] in the [[White Dimension]] again | [[Qilby]] | To stop him draining the [[World of Twelve]] | 982 | reported | [WAKFU wiki.gg: Qilby](https://wakfu.wiki.gg/wiki/Qilby) |
 | 10 | [[Balthazar]] sent him home alone and kept the children in [[Emrub]] | [[Balthazar]] | The world was not ready and Yugo too young | 982 | reported | [Krosmoz wiki FR: Le Peuple Eliatrope](https://krosmoz.fandom.com/fr/wiki/Le_Peuple_Eliatrope) |
@@ -60,6 +88,26 @@ He was reborn from his Dofus in the [[Era of Wakfu]]. [[Grougaloragran]] gave th
 | 14 | He hid the Eliatrope children in another dimension when war with the [[Mechasms]] broke out | [[Yugo]] | To protect them | Around -10000 | official | [krosmoz.com: Yugo (Age Primitif)](http://web.archive.org/web/20170915083953/http://www.krosmoz.com/fr/3-primitive/1-genese/11-premiers-nes/26-yugo-age-primitif) |
 | 15 | After shutting [[Qilby]] in the [[White Dimension]] he died fighting the leader of the Mechasms | [[Yugo]], [[Qilby]], [[Orgonax]] | To save his people | Around -10000 | official | [krosmoz.com: Yugo (Age Primitif)](http://web.archive.org/web/20170915083953/http://www.krosmoz.com/fr/3-primitive/1-genese/11-premiers-nes/26-yugo-age-primitif) |
 | 16 | [[Alibert]] finds the baby [[Yugo]] under a tree | [[Alibert]], [[Yugo]] | Unknown | Era of Wakfu | official | [krosmoz.com: La Re-Naissance de Yugo et Adamaï](http://web.archive.org/web/20161002182729/http://www.krosmoz.com/fr/5-wakfu/11-cataclysme-renouveau/91-re-naissance-yugo-adamai) |
+| 17 | In a journey to the past, little [[Yugo]] says he wishes he could travel and meet a princess, but [[Alibert]] says he is too small | [[Yugo]], [[Alibert]] | Unknown | The past, reached by time travel | official | WAKFU 1.80 game text, quest talk at Alibert’s inn ([WAKFU](https://www.wakfu.com/)) |
+| 18 | The king is dead and his palace burns after the betrayal of [[Qilby]]. He must be born again from his egg with [[Adamai]]. The text does not say who killed him | [[Yugo]], [[Adamai]], [[Qilby]] | Unknown | Time of [[Islands of Wakfu]] | official | [[Islands of Wakfu]] (2011) game text, talk of [[Grougaloragran]] and words of [[Glip]] |
+| 19 | Statues in Wakanu show the whole council. The cube calls Yugo the Great and the favourite of [[Chibi]] | [[Yugo]], [[Chibi]] | Unknown | Time of [[Islands of Wakfu]] | official | [[Islands of Wakfu]] (2011) game text, talk of the cube |
+
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[Archives of the Eliatrope People]] | From Yugo's election as king to Mina's last page | No |
+| [[Almanax - Every Day of the Year\|Almanax, 7 Maysial]] | [[Yugo]] saw through [[Qilby]]'s lies when he locked him into the [[White Dimension]] | No |
+| [[Almanax - Every Day of the Year\|Almanax, 25 Junssidor]] | [[Anathar]] dropped stalactites of Stasili on [[Yugo]], [[Phaeris]] and [[Qilby]] | No |
+| [[Almanax - Every Day of the Year\|Almanax, 10 Descendre]] | [[Yugo]] found his powers in [[Alibert]]'s kitchen, when a stew went wrong | No |
+
+## Dialogues
+
+| Transcription | Work | With whom | What it is about |
+|---|---|---|---|
+| [[MaxiMini - Vinz challenges the riders]] | [[MaxiMini]] | [[Evangelyne]], [[Ruel Stroud]] | He lends his ghost dragoturkey. A joke, no part of the story |
 
 ## Names and translations
 
@@ -71,6 +119,7 @@ None found.
 
 ## Canon conflicts
 
+- [[Birthdays on two fan pages]]
 - [[Yugo's birth date]]
 - [[Year of Wakfu season 3|Year of the third Wakfu season]]
 - [[Which enemy killed the first Yugo]]

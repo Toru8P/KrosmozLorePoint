@@ -15,6 +15,8 @@ first_seen: "[[DOFUS (MMORPG)]]"
 kind: mortal
 status: unknown
 summary: "Mortal magician who meant to imprison the memory of the gods"
+in_wakfu: only named
+in_dofus: not checked
 ---
 # Methea
 
@@ -24,6 +26,8 @@ summary: "Mortal magician who meant to imprison the memory of the gods"
 
 | | |
 |---|---|
+| In WAKFU | Named in texts. We found no place where you meet them |
+| In DOFUS | Not checked |
 | Kind | Mortal |
 | People or class | Unknown |
 | Family | Unknown |

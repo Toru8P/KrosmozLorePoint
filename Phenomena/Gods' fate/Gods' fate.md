@@ -41,6 +41,14 @@ summary: "What happens to the gods: they live on belief, and their realm lies de
 | 3 | The heroes arrive in a devastated [[Ingloriom]] | [[Brotherhood of the Tofu]] | Unknown | Season 4 | reported | [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) |
 | 4 | The Great Goddess changes the subject when asked about the gods | [[Great Goddess]], [[Adamai]] | Unknown | Season 4 | reported | [Wakfu wiki (EN): Yugo](https://wakfu.fandom.com/wiki/Yugo) |
 
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[The Chosen One and The Power of the Gods]] | Xelor explains why the gods chose to forget part of what they knew | No |
+
 ## Names and translations
 
 None found.

@@ -12,6 +12,7 @@ about: ["[[Pandala]]", "[[Imagiro]]", "[[Orukam]]", "[[Dorigami]]"]
 status: reported
 source: "[JeuxOnline: update 2.56](https://dofus.jeuxonline.info/actualite/58048/mise-jour-256-refonte-pandala-resume-informations)"
 summary: "DOFUS rebuilds Pandala after the Eliocalypse story."
+big: true
 ---
 # DOFUS reworks Pandala
 

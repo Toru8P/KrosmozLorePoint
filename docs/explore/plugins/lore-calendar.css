@@ -1,0 +1,160 @@
+/* Colours follow the guide page of the vault (docs/index.html), the Lore Timeline and Lore Mysteries. */
+.lore-calendar {
+  --lc-bg: #edf5f3; --lc-panel: #fff; --lc-ink: #12302f; --lc-soft: #48625f; --lc-line: #c3d8d3;
+  --lc-accent: #08756b; --lc-on: #fff; --lc-edge: #0f3b39; --lc-focus: #8a5300;
+  --lc-feast: #08756b; --lc-birth: #8a5300; --lc-event: #5746a8;
+}
+.theme-dark .lore-calendar {
+  --lc-bg: #0c1d1d; --lc-panel: #142a2a; --lc-ink: #e2f0ec; --lc-soft: #a3bfb9; --lc-line: #2b4745;
+  --lc-accent: #5fd3c1; --lc-on: #06201e; --lc-edge: #030c0c; --lc-focus: #f0b45c;
+  --lc-feast: #5fd3c1; --lc-birth: #f0b45c; --lc-event: #b6a8ff;
+}
+.workspace-leaf-content[data-type="lore-calendar"] .view-content.lore-calendar { position: relative; display: flex; flex-direction: column; padding: 0; overflow: hidden; background: var(--lc-bg); color: var(--lc-ink); container-type: inline-size; }
+.lore-calendar h2, .lore-calendar h3 { font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif; color: var(--lc-ink); line-height: 1.25; }
+.lore-calendar h2 { font-size: 1.5em; margin: 0 0 .2em; }
+.lore-calendar h2 .lc-soft { font-size: .7em; font-weight: 400; }
+.lore-calendar h3 { font-size: 1.05em; margin: 0 0 .35em; }
+.lore-calendar p { margin: 0 0 .5em; overflow-wrap: anywhere; }
+.lore-calendar a { color: var(--lc-accent); }
+.lc-soft { color: var(--lc-soft); }
+.lc-warn, .lc-note { color: var(--lc-birth); }
+.lc-hear { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
+.lore-calendar button { height: auto; padding: 6px 14px; background: var(--lc-panel); color: var(--lc-ink); border: 1px solid var(--lc-edge); border-radius: 8px; box-shadow: none; font-size: 1em; cursor: pointer; }
+.theme-dark .lore-calendar button { border-color: var(--lc-line); }
+.lore-calendar button:disabled { opacity: .5; cursor: default; }
+.lore-calendar button.lc-main { background: var(--lc-accent); color: var(--lc-on); border-color: var(--lc-edge); font-weight: 600; box-shadow: 2px 3px 0 var(--lc-edge); }
+.lore-calendar button.lc-main:active { transform: translate(2px, 3px); box-shadow: none; }
+.lore-calendar button.lc-name { display: inline; padding: 0; background: none; border: 0; border-radius: 2px; color: var(--lc-accent); font: inherit; white-space: normal; text-align: start; text-decoration: underline; text-underline-offset: .18em; }
+.lore-calendar :is(button, a, select):focus-visible { outline: 3px solid var(--lc-focus); outline-offset: 2px; }
+
+.lc-bar { flex: none; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; padding: 10px 14px; background: var(--lc-panel); border-bottom: 1px solid var(--lc-line); }
+.lc-pick { display: flex; align-items: center; gap: 6px; }
+.lore-calendar button.lc-arrow { padding: 6px 8px; }
+.lc-langs { display: flex; gap: 2px; margin-inline-start: auto; }
+.lore-calendar .lc-langs button { padding: 4px 8px; font-size: .8em; border-color: var(--lc-line); }
+.lore-calendar .lc-langs button[aria-pressed="true"] { background: var(--lc-accent); color: var(--lc-on); font-weight: 600; }
+
+.lc-page { flex: 1; min-height: 0; overflow: auto; }
+.lc-inner { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); align-items: start; gap: 22px; max-width: 1040px; margin: 0 auto; padding: 24px 20px 60px; }
+.lc-inner > .lc-warn { grid-column: 1 / -1; }
+.lc-month h3 { margin-top: 1.5em; }
+.lc-grid { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 6px; margin: 14px 0 10px; }
+.lore-calendar button.lc-day { display: flex; flex-direction: column; align-items: flex-start; justify-content: space-between; min-height: 62px; padding: 6px 8px; border-color: var(--lc-line); }
+.lore-calendar button.lc-day:hover { border-color: var(--lc-accent); }
+.lore-calendar button.lc-day.is-rare { border-style: dashed; border-color: var(--lc-soft); }
+.lore-calendar button.lc-day.is-today { border: 2px solid var(--lc-accent); font-weight: 700; }
+.lore-calendar button.lc-day[aria-pressed="true"] { background: var(--lc-accent); color: var(--lc-on); border-color: var(--lc-edge); }
+.lc-marks { display: flex; flex-wrap: wrap; gap: 3px; min-height: 16px; }
+.lc-icon { display: inline-flex; color: var(--lc-accent); }
+.lc-icon svg { width: 16px; height: 16px; }
+.lc-icon.is-feast { color: var(--lc-feast); }
+.lc-icon.is-birth { color: var(--lc-birth); }
+.lc-icon.is-event { color: var(--lc-event); }
+.lc-day[aria-pressed="true"] .lc-icon { color: var(--lc-on); }
+.lc-key { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: .92em; }
+.lc-key > span { display: inline-flex; align-items: center; gap: 5px; }
+
+.lc-card { padding: 20px 22px; background: var(--lc-panel); border: 2px solid var(--lc-edge); border-radius: 14px; box-shadow: 4px 5px 0 var(--lc-edge); }
+.theme-dark .lc-card { border-color: var(--lc-line); }
+.lc-part { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--lc-line); }
+.lore-calendar .lc-part h3 { display: flex; align-items: center; gap: 7px; }
+.lc-part .lc-soft { font-size: .92em; }
+.lc-trust { display: inline-block; margin-top: 3px; padding: 1px 8px; border: 1px dashed var(--lc-birth); border-radius: 6px; color: var(--lc-birth); font-size: .88em; }
+.lc-trust.is-official { border-style: solid; border-color: var(--lc-feast); color: var(--lc-feast); }
+.lc-note { margin-top: 14px !important; font-size: .92em; }
+.lc-foot { margin-top: 16px; font-size: .92em; }
+.lc-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 14px; }
+
+.lc-tour { position: absolute; inset: 0; z-index: 8; overflow: hidden; }
+.lc-spot { position: absolute; border-radius: 10px; outline: 3px solid var(--lc-accent); box-shadow: 0 0 0 9999px rgba(3, 12, 12, .62); }
+.lc-bubble { position: absolute; width: min(360px, calc(100% - 16px)); padding: 16px 18px; background: var(--lc-panel); border: 2px solid var(--lc-edge); border-radius: 12px; box-shadow: 4px 5px 0 var(--lc-edge); }
+.theme-dark .lc-bubble { border-color: var(--lc-accent); }
+.lore-calendar .lc-bubble h2 { font-size: 1.2em; margin: 2px 0 .3em; }
+
+@container (max-width: 720px) {
+  .lc-inner { grid-template-columns: minmax(0, 1fr); padding: 16px 12px 40px; }
+  .lore-calendar button.lc-day { min-height: 52px; padding: 4px 5px; }
+  .lc-icon svg { width: 14px; height: 14px; }
+  .lc-card { padding: 16px; }
+}
+/* Trebuchet MS has weak Cyrillic letters */
+.lore-calendar.is-ru :is(h2, h3) { font-family: "Segoe UI Variable Display", "Segoe UI", system-ui, Roboto, sans-serif; }
+
+/* The corner at the top right: the same rules in all lore plugins, so the tour button never moves. */
+.lc-bar { align-items: flex-start; }
+.lc-bar-left { flex: 1 1 0; min-width: 0; min-height: 36px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; }
+.lc-bar-end { flex: none; height: 36px; display: flex; align-items: center; gap: 10px; }
+.lore-calendar .lc-bar-end button.lc-around { display: inline-flex; align-items: center; gap: 6px; height: 34px; padding: 0 12px; font-size: 15px; line-height: 1; }
+.lc-around span { display: inline-flex; }
+.lc-around svg { width: 17px; height: 17px; }
+.lore-calendar .lc-bar-end button.lc-theme { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 34px; padding: 0; }
+.lc-theme svg { width: 17px; height: 17px; }
+.lore-calendar .lc-bar-end .lc-langs button { height: 28px; padding: 0 8px; font-size: 13px; line-height: 1; }
+@container (max-width: 700px) {
+  .lc-bar-end { order: -1; flex: 1 0 100%; justify-content: flex-end; }
+  .lc-bar-left { flex: 1 0 100%; }
+}
+.lore-calendar .lc-bar-end .lc-langs { margin: 0; }
+
+/* Movement only where it explains something: a month comes from the side it lies on, the card shows that it has changed, the light of the tour travels. */
+@media (prefers-reduced-motion: no-preference) {
+  .lc-spot { transition: left .34s ease-out, top .34s ease-out, width .34s ease-out, height .34s ease-out; }
+  .lc-month.is-later { animation: lc-from-right .28s ease-out; }
+  .lc-month.is-earlier { animation: lc-from-left .28s ease-out; }
+  .lc-card.is-new { animation: lc-card-in .24s ease-out; }
+}
+@keyframes lc-from-right { from { opacity: 0; transform: translateX(46px); } }
+@keyframes lc-from-left { from { opacity: 0; transform: translateX(-46px); } }
+@keyframes lc-card-in { from { opacity: .2; transform: translateY(8px); } }
+
+.lc-find { position: relative; flex: 1 1 200px; min-width: 0; max-width: 340px; }
+.lore-calendar .lc-find input { width: 100%; height: 34px; padding: 0 12px; background: var(--lc-bg); color: var(--lc-ink); border: 1px solid var(--lc-edge); border-radius: 8px; font-size: 1em; }
+.lore-calendar .lc-find input::placeholder { color: var(--lc-soft); }
+.lc-results { position: absolute; left: 0; top: calc(100% + 4px); z-index: 6; width: max(100%, min(420px, 86vw)); max-height: 380px; overflow: auto; padding: 4px; background: var(--lc-panel); border: 1px solid var(--lc-edge); border-radius: 10px; box-shadow: 3px 4px 0 var(--lc-edge); }
+.lc-result { padding: 7px 10px; border-radius: 7px; cursor: pointer; }
+.lc-result:hover, .lc-result.is-on { background: var(--lc-bg); }
+.lc-result small { display: -webkit-box; overflow: hidden; -webkit-line-clamp: 2; -webkit-box-orient: vertical; color: var(--lc-soft); font-size: .88em; }
+.lc-none { padding: 8px 10px; color: var(--lc-soft); }
+
+/* >>> One height and one shape for every row of buttons. The same lines stand in all eight lore plugins (rows.css).
+   The menu row is 36 px high, the rows below it 32 px. What belongs together is joined into one piece. */
+.lore-calendar.lore-calendar.lore-calendar :is(.lc-bar, .lc-filters, .lc-thread, .lc-hint, .lc-tools, .lc-zoom) :is(button:not(.lc-name, .lc-work), select, input:not([type="checkbox"])) { box-sizing: border-box; height: 36px; min-height: 0; margin: 0; padding: 0 13px; background-color: var(--lc-panel); color: var(--lc-ink); border: 1px solid var(--row-line); border-radius: 8px; box-shadow: none; font: 400 15px/1 "Segoe UI", system-ui, sans-serif; transform: none; }
+.lore-calendar.lore-calendar.lore-calendar :is(.lc-bar, .lc-filters, .lc-thread, .lc-hint, .lc-tools, .lc-zoom) button:not(.lc-name, .lc-work) { display: inline-flex; align-items: center; justify-content: center; gap: 7px; white-space: nowrap; cursor: pointer; }
+.lore-calendar.lore-calendar.lore-calendar :is(.lc-bar, .lc-filters, .lc-thread, .lc-hint, .lc-tools, .lc-zoom) :is(button.is-square, .is-square button) { width: 36px; padding: 0; }
+.lore-calendar.lore-calendar.lore-calendar :is(.lc-bar, .lc-filters, .lc-thread, .lc-hint, .lc-tools, .lc-zoom) button svg { width: 18px; height: 18px; }
+.lore-calendar.lore-calendar.lore-calendar :is(.lc-bar, .lc-filters) input:not([type="checkbox"]) { background-color: var(--lc-bg); }
+.lore-calendar.lore-calendar.lore-calendar :is(.lc-bar, .lc-filters) select:not(.lc-name) { flex: none; width: auto; max-width: none; appearance: none; padding-inline-end: 34px; background-image: linear-gradient(45deg, transparent 50%, var(--lc-soft) 50%), linear-gradient(-45deg, transparent 50%, var(--lc-soft) 50%); background-position: right 17px center, right 12px center; background-size: 5px 5px; background-repeat: no-repeat; cursor: pointer; }
+.lore-calendar.lore-calendar.lore-calendar :is(.lc-bar, .lc-filters, .lc-thread, .lc-hint, .lc-tools, .lc-zoom) :is(button:not(.lc-name, .lc-work), select, input):hover:not(:disabled) { border-color: var(--lc-accent); }
+.lore-calendar.lore-calendar.lore-calendar :is(.lc-bar, .lc-thread) button:disabled { opacity: 1; color: var(--row-line); cursor: default; }
+.lore-calendar.lore-calendar.lore-calendar .lc-bar button.lc-main:not(.lc-name, .lc-work), .lore-calendar.lore-calendar.lore-calendar .lc-bar button[aria-pressed="true"]:not(.lc-name, .lc-work), .lore-calendar.lore-calendar.lore-calendar .lc-bar button[aria-expanded="true"]:not(.lc-name, .lc-work) { background-color: var(--lc-accent); color: var(--lc-on); border-color: var(--lc-accent); font-weight: 600; }
+.lore-calendar.lore-calendar.lore-calendar .lc-bar button.lc-main:hover { filter: brightness(1.08); }
+.lore-calendar .lc-bar.lc-bar, .lore-calendar .lc-bar-left.lc-bar-left { align-items: center; gap: 8px 10px; }
+.lore-calendar .lc-bar-end.lc-bar-end { gap: 10px; }
+.lore-calendar.lore-calendar.lore-calendar :is(.lc-thread, .lc-hint) :is(button:not(.lc-name, .lc-work)) { height: 32px; font-size: 14px; }
+
+.lore-calendar { --row-line: color-mix(in srgb, var(--lc-soft) 70%, var(--lc-panel)); }
+.lore-calendar .lc-bar label { display: inline-flex; align-items: center; gap: 9px; }
+.lore-calendar .lore-joined { display: inline-flex; flex: none; gap: 0; }
+.lore-calendar.lore-calendar.lore-calendar .lore-joined.lore-joined > :is(button, select) { position: relative; border-radius: 0; }
+.lore-calendar.lore-calendar.lore-calendar .lore-joined.lore-joined:not(.is-tall) > :is(button, select) + :is(button, select) { margin-inline-start: -1px; }
+.lore-calendar.lore-calendar.lore-calendar .lore-joined.lore-joined:not(.is-tall) > :first-child { border-start-start-radius: 8px; border-end-start-radius: 8px; }
+.lore-calendar.lore-calendar.lore-calendar .lore-joined.lore-joined:not(.is-tall) > :last-child { border-start-end-radius: 8px; border-end-end-radius: 8px; }
+.lore-calendar .lore-joined.is-tall { flex-direction: column; }
+.lore-calendar.lore-calendar.lore-calendar .lore-joined.lore-joined.is-tall > button + button { margin-top: -1px; }
+.lore-calendar.lore-calendar.lore-calendar .lore-joined.lore-joined.is-tall > :first-child { border-radius: 8px 8px 0 0; }
+.lore-calendar.lore-calendar.lore-calendar .lore-joined.lore-joined.is-tall > :last-child { border-radius: 0 0 8px 8px; }
+.lore-calendar .lore-joined > :hover { z-index: 1; }
+.lore-calendar .lore-joined > :is([aria-pressed="true"], .lc-main) { z-index: 2; }
+.lore-calendar .lore-joined > :focus-visible { z-index: 3; }
+.lore-calendar.lore-calendar.lore-calendar .lc-langs > button { padding: 0 10px; font-size: 14px; }
+/* <<< */
+button.lore-easy-button.lore-easy-button { font: 700 15px/1 "Trebuchet MS", "Segoe UI", sans-serif; }
+button.lore-easy-button.lore-easy-button.lore-easy-button[aria-pressed="true"] { text-decoration: underline 2px; text-underline-offset: 4px; }
+body:not(.lore-can-easy) button.lore-easy-button.lore-easy-button { display: none !important; }
+
+/* The line that fills while the notes are read. It waits a moment, so that a quick start shows no flash. */
+.lore-calendar .lore-load { position: absolute; left: 50%; top: 45%; z-index: 2; width: min(360px, 70%); height: 6px; margin: 0; overflow: hidden; background: var(--lc-line); border-radius: 999px; transform: translateX(-50%); animation: lore-load .2s ease-out .25s backwards; pointer-events: none; }
+.lore-calendar .lore-load-part { width: 100%; height: 100%; background: var(--lc-accent); transform: scaleX(0); transform-origin: 0 0; transition: transform .16s linear; }
+@keyframes lore-load { from { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .lore-calendar .lore-load-part { transition: none; } }

@@ -9,8 +9,9 @@ before: "In the 2009 beta Adamai guides new heroes in Astrub, called the city of
 after: "This welcome is gone."
 about: ["[[Adamai]]", "[[Astrub]]"]
 status: official
-source: "WAKFU 0.107 beta 2009 game text, key scenario.tutoAstrubOpen.accueil, scenario.tutoAstrubOpen.info ([WAKFU](https://www.wakfu.com/))"
+source: "WAKFU 0.107 beta 2009 game text, welcome text of Astrub ([WAKFU](https://www.wakfu.com/))"
 summary: "Adamai no longer welcomes new players"
+mark: [removed from game]
 ---
 # WAKFU drops Adamai as guide of new players
 
@@ -33,4 +34,4 @@ Ankama. Who decided it, why and the exact update are Unknown. The text is in the
 
 ## Sources
 
-- WAKFU 0.107 beta 2009 game text, key scenario.tutoAstrubOpen.accueil, scenario.tutoAstrubOpen.info ([WAKFU](https://www.wakfu.com/))
+- WAKFU 0.107 beta 2009 game text, welcome text of Astrub ([WAKFU](https://www.wakfu.com/))

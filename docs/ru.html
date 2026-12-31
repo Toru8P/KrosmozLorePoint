@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-<!-- translated from docs/index.html 6da26867002e -->
+<!-- translated from docs/index.html 0b1c0411a64d -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>KrosmozLorePoint: гайды на русском</title>
@@ -61,7 +61,7 @@ h1{font-size:clamp(2.1rem,4.6vw,3.3rem);letter-spacing:-.02em}
 section{padding-block:3.5rem 0}
 .creator{margin:0;border-left:6px solid var(--accent);padding-left:1.4rem;font-size:1.15rem}
 .creator p+p{margin-top:.7rem}
-.creator .by{color:var(--soft);font-size:1rem}
+.creator .by{color:var(--soft);font-size:1rem} .join{margin-top:1.4rem}
 section>.wrap>p{margin-top:.8rem;color:var(--soft)}
 .tag{font-weight:700}
 .official{color:var(--official)}.staff{color:var(--staff)}.reported{color:var(--reported)}.community{color:var(--community)}
@@ -117,7 +117,16 @@ h4{margin:0;font:700 1.1rem/1.3 var(--head)}
 .names p{margin-top:.7rem}
 .guide .ways{margin-top:1rem;align-items:start}
 .ways ol{margin-top:.8rem}
-#guide-ai .scene{align-self:start}
+#guide-ai .chats{align-self:start}
+.tabs{display:flex;flex-wrap:wrap;gap:.5rem}
+.tabs button{margin:0;min-height:2.5rem;padding:.4rem .8rem;font-size:.95rem;background:var(--panel);color:var(--ink);border:1px solid var(--line)}
+.tabs button:hover{border-color:var(--accent)}
+.tabs button[aria-selected=true]{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
+html:not(.js) .tabs{display:none}
+.chats .scene+.scene{margin-top:1rem}
+.chats .why{margin-top:.8rem;color:var(--soft);font-size:1rem}
+.chat .shot{display:block;width:9rem;margin-bottom:.4rem}
+.chat .shot+small{display:block;color:var(--soft);font-size:.9rem;margin-bottom:.5rem}
 .themes{display:inline-flex;border:1px solid var(--deep-soft);border-radius:8px;overflow:hidden}
 .themes button{margin:0;padding:.45rem .7rem;font-size:.92rem;font-weight:400;border-radius:0;background:transparent;color:inherit}
 .themes button+button{border-left:1px solid var(--deep-soft)}
@@ -233,10 +242,10 @@ html:not(.js) button.again{display:none}
 /* the pointer travels to a dot, clicks, then to a name on the card and clicks again */
 @keyframes point-story{0%{opacity:0;transform:translate(60px,30px);animation-timing-function:ease-in-out}8%{opacity:1;transform:translate(60px,30px);animation-timing-function:ease-in-out}38%{opacity:1;transform:translate(-147px,-146px)}42%{transform:translate(-147px,-146px) scale(.78)}46%,66%{transform:translate(-147px,-146px);animation-timing-function:ease-in-out}90%{transform:none}95%{transform:scale(.78)}100%{opacity:1;transform:none}}
 @keyframes point-buttons{0%{opacity:0;transform:translate(0,-150px)}8%{opacity:1;transform:translate(0,-150px)}14%{transform:translate(0,-150px) scale(.78)}20%,28%{transform:translate(0,-150px);animation-timing-function:ease-in-out}40%{transform:translate(0,-100px)}44%{transform:translate(0,-100px) scale(.78)}48%,56%{transform:translate(0,-100px);animation-timing-function:ease-in-out}66%{transform:translate(0,-50px)}70%{transform:translate(0,-50px) scale(.78)}74%,82%{transform:translate(0,-50px);animation-timing-function:ease-in-out}94%{transform:none}97%{transform:scale(.78)}100%{opacity:1;transform:none}}
-@keyframes drop{0%{opacity:0;transform:translateY(-56px)}12%{opacity:1;transform:translateY(-62px) scale(.92,1.1)}45%{transform:scale(1.3,.66)}65%{transform:translateY(-13px) scale(.96,1.06)}84%{transform:scale(1.12,.86)}100%{opacity:1;transform:none}}
+@keyframes zone{0%{opacity:0;transform:scale(.3)}40%{opacity:1}100%{opacity:1;transform:none}} @keyframes step-back{0%,100%{opacity:1}9%,84%{opacity:.25}} @keyframes point-graph{0%{opacity:0;transform:translate(60px,20px);animation-timing-function:ease-in-out}4%{opacity:1;transform:translate(60px,20px);animation-timing-function:ease-in-out}10%{opacity:1;transform:translate(8px,-84px)}12.5%{transform:translate(8px,-84px) scale(.78)}15%,46%{transform:translate(8px,-84px);animation-timing-function:ease-in-out}60%,86%{transform:translate(-88px,-64px);animation-timing-function:ease-in-out}97%,100%{opacity:1;transform:none}} @keyframes drop{0%{opacity:0;transform:translateY(-56px)}12%{opacity:1;transform:translateY(-62px) scale(.92,1.1)}45%{transform:scale(1.3,.66)}65%{transform:translateY(-13px) scale(.96,1.06)}84%{transform:scale(1.12,.86)}100%{opacity:1;transform:none}}
 
 @media (max-width:800px){
-  nav{margin-bottom:2rem}nav strong{flex-basis:100%}
+  nav{margin-bottom:2rem}nav strong{flex-basis:100%}nav a{padding-block:.55rem;margin-block:-.2rem}
   .lead,.guide{grid-template-columns:1fr}
   .lead{gap:2.2rem}
   .stream{opacity:.4}
@@ -278,7 +287,7 @@ try { const theme = localStorage.getItem("theme"); if (theme) document.documentE
       <p>Пройдите путь от рождения Кросмоза до приключений Юго: события по порядку, герои, боги и места. Осторожно: везде спойлеры.</p>
       <div class="actions">
         <a class="btn main" href="#explore">Начать с истории</a>
-        <a class="btn" href="../README.md" data-repo-home>Открыть базу</a>
+        <a class="btn" href="explore/?lang=ru">Открыть в браузере</a> <a class="btn" href="explore/?lang=ru#home/games">Поиграть в мини-игру</a> <a class="btn" href="../README.md" data-repo-home>Открыть базу</a>
       </div>
       <p class="langnote">Сами заметки на английском. <a href="#guide-ai">ИИ может ответить вам по-русски</a>. Этот перевод ещё никто не проверял: <a href="../README.ru.md#помочь" data-issue="5-russian.yml">сообщите нам об ошибках</a>.</p>
     </div>
@@ -301,7 +310,7 @@ try { const theme = localStorage.getItem("theme"); if (theme) document.documentE
   <p>Мы не создаём с помощью ИИ рисунки и тому подобное. Смысл этого проекта: лор, лор, лор и ещё раз лор, больше ничего.</p>
   <p>Мне хочется, чтобы у людей было место, где можно видеть связи, искать информацию, проверять и находить нужные знания. Цель проекта — помогать. Здесь не место политике, конфликтам и спорам на любые темы, кроме лора, конечно :D</p>
   <p class="by">Создатель KrosmozLorePoint</p>
-</blockquote></div></section>
+</blockquote><p class="join"><b>Хотите участвовать?</b> Один из главных способов — <a href="#guide-issues">написать обращение</a>: короткое сообщение об ошибке, находке или вопросе.</p></div></section>
 
 <section id="explore"><div class="wrap">
   <h2>Начните с любого места истории</h2>
@@ -323,61 +332,63 @@ try { const theme = localStorage.getItem("theme"); if (theme) document.documentE
     <li><a href="../Peoples/">Народы</a>: классы, расы, существа</li>
     <li><a href="../World of Twelve Sources.md">Произведения</a>: все сериалы, игры и комиксы</li>
     <li><a href="../Statements/">Высказывания</a>: что говорили создатели</li>
+    <li><a href="../Transcriptions/">Диалоги и сцены</a>: кто что говорит, где и почему</li>
     <li><a href="../Canon Conflicts.md">Противоречия</a>: где источники расходятся</li>
     <li><a href="#guide-mysteries">Загадки лора</a>: что ещё никто не разгадал</li>
+    <li><a href="#guide-calendar">Календарь лора</a>: праздники, дни рождения и события каждого дня</li> <li><a href="#guide-graph">Связи лора</a>: кто и что связано между собой, в виде кругов</li> <li><a href="#guide-quests">Квесты лора</a>: квесты из игр в порядке их истории</li> <li><a href="#guide-map">Карта лора</a>: нажмите на место на карте из игры и узнайте его лор</li> <li><a href="#guide-sources">Источники лора</a>: все игры, сериалы, комиксы и книги и заметки, где они используются</li>
     <li><a href="../Translation Variants.md">Переводы</a>: имена на разных языках</li>
   </ul>
 </div></section>
 
 <section id="guides"><div class="wrap">
   <h2>Гайды</h2>
-  <p>В каждом есть настоящий пример из базы. Кнопки Obsidian и GitHub названы по-английски. Если ваш Obsidian на русском, в нём они будут переведены. Оба наших плагина переведены на русский.</p>
+  <p>В каждом есть настоящий пример из базы. Кнопки Obsidian и GitHub названы по-английски. Если ваш Obsidian на русском, в нём они будут переведены. Все наши плагины переведены на русский.</p>
 
   <article class="guide" id="guide-obsidian">
-    <header><h3>Откройте базу на компьютере</h3><p>Так удобнее всего читать. Каждое имя становится ссылкой, на которую можно нажать.</p></header>
+    <header><h3>Откройте базу на компьютере</h3><p>Главное в проекте — Obsidian. Каждое имя в нём становится ссылкой, на которую можно нажать. Онлайн-страницы — это пока проба. Если не хочется ничего устанавливать, <a href="explore/?lang=ru">читайте базу в браузере</a>.</p></header>
     <div class="scene"><div class="stage"><svg viewBox="0 0 400 260" role="img" aria-label="Связанные заметки. Огонёк идёт от заметки Nox к заметке Eliacube."><path class="line draw" style="--d:0.5s;--t:0.6s" pathLength="1" d="M200 130L320 58"/><path class="line draw" style="--d:0.7s;--t:0.6s" pathLength="1" d="M200 130L325 200"/><path class="line draw" style="--d:0.9s;--t:0.6s" pathLength="1" d="M200 130L75 58"/><path class="line draw" style="--d:1.1s;--t:0.6s" pathLength="1" d="M200 130L80 200"/><g class="pop" style="--d:1s"><rect class="box" x="264.0" y="38" width="112" height="40" rx="20"/><text x="320" y="63">Eliacube</text></g><g class="pop" style="--d:1.2s"><rect class="box" x="269.0" y="180" width="112" height="40" rx="20"/><text x="325" y="205">Galanthe</text></g><g class="pop" style="--d:1.4s"><rect class="box" x="19.0" y="38" width="112" height="40" rx="20"/><text x="75" y="63">Yugo</text></g><g class="pop" style="--d:1.6s"><rect class="box" x="10.0" y="180" width="140" height="40" rx="20"/><text x="80" y="205">Ogrest's Chaos</text></g><g class="pop" style="--d:.1s"><rect x="150" y="106" width="100" height="48" rx="24" fill="var(--accent)"/><text x="200" y="136" style="fill:var(--on-accent)">Nox</text></g><g transform="translate(320 27)"><g class="move" style="--go:to-cube;--d:2.2s;--t:1.1s"><path fill="#f2b544" d="M-9.9 -5.5L0 0V11L-9.9 5.5z"/><path fill="#c98425" d="M9.9 -5.5L0 0V11L9.9 5.5z"/><path fill="#ffe08a" d="M0 -11L9.9 -5.5L0 0L-9.9 -5.5z"/></g></g></svg><button type="button" class="peek joke" aria-label="Опять не настоящий."><span class="tip" aria-hidden="true">Опять не настоящий.</span></button></div><button type="button" class="again">Ещё раз</button></div>
     <div>
       <ol>
         <li>Откройте <a href="../README.md" data-repo-home>проект на GitHub</a>. Нажмите <b>Code</b>, затем <b>Download ZIP</b> и распакуйте архив.</li>
-        <li>Установите <a href="https://obsidian.md">Obsidian</a>, бесплатное приложение для связанных заметок.</li>
-        <li>Выберите <b>Open folder as vault</b> (открыть папку как хранилище) и укажите распакованную папку. Obsidian спросит про плагины, потому что в базе их два: <a href="#guide-timeline">хронология лора</a> и <a href="#guide-mysteries">загадки лора</a>.</li>
-        <li>Откройте заметку <b>Home</b>.</li>
+        <li>Скачайте и установите <a href="https://obsidian.md/download">Obsidian</a> с официальной страницы. Это бесплатное приложение для связанных заметок.</li>
+        <li>Выберите <b>Open folder as vault</b> (открыть папку как хранилище) и укажите распакованную папку. Obsidian спросит про плагины, потому что у базы есть свои, например <a href="#guide-timeline">хронология лора</a>, <a href="#guide-mysteries">загадки лора</a>, <a href="#guide-calendar">календарь лора</a> и <a href="#guide-graph">связи лора</a>.</li>
+        <li>Откроется главная страница, сейчас и при каждом запуске. С неё можно попасть куда угодно: в шесть наших плагинов, в любой раздел и к спискам. Выберите там WAKFU, DOFUS или Waven, и каждый плагин покажет только эту игру. Там же ваши закладки, их видите только вы. Чтобы что-то найти, нажмите <b>Поиск по лору</b> вверху справа. Рядом с каждой заметкой есть карточка: в ней главные факты и все заметки, где об этом говорится. Чтобы показать что-то друзьям, нажмите <b>Поделиться</b>: можно скопировать ссылку, картинку или текст.</li>
       </ol>
       <div class="example"><p><b>Попробуйте:</b> нажмите <kbd>Ctrl</kbd>+<kbd>O</kbd> (<kbd>Cmd</kbd>+<kbd>O</kbd> на Mac), введите <code>Nox</code> и нажмите Enter. В заметке о Ноксе нажмите <b>Eliacube</b> (Элиакуб), чтобы узнать о предмете, который его погубил.</p></div>
     </div>
   </article>
 
   <article class="guide" id="guide-graph">
-    <header><h3>Посмотрите, как всё связано</h3><p>Obsidian рисует заметки в виде карты. Каждый круг — это заметка, каждая линия — это ссылка. Чем больше круг, тем больше у него ссылок.</p></header>
-    <div class="scene"><div class="stage"><svg viewBox="0 0 400 275" role="img" aria-label="Небольшой граф заметок. Между Nox и Qilby нет линии, но огонёк идёт от Nox через Eliacube к Qilby."><path class="draw" style="--d:0.9s;--t:.4s" pathLength="1" fill="none" stroke="var(--line)" stroke-width="2" d="M85 150L205 115"/><path class="draw" style="--d:1.0s;--t:.4s" pathLength="1" fill="none" stroke="var(--line)" stroke-width="2" d="M85 150L205 215"/><path class="draw" style="--d:1.1s;--t:.4s" pathLength="1" fill="none" stroke="var(--line)" stroke-width="2" d="M85 150L75 45"/><path class="draw" style="--d:1.2s;--t:.4s" pathLength="1" fill="none" stroke="var(--line)" stroke-width="2" d="M85 150L190 30"/><path class="draw" style="--d:1.3s;--t:.4s" pathLength="1" fill="none" stroke="var(--line)" stroke-width="2" d="M205 115L325 150"/><path class="draw" style="--d:1.4s;--t:.4s" pathLength="1" fill="none" stroke="var(--line)" stroke-width="2" d="M205 115L205 215"/><path class="draw" style="--d:1.5s;--t:.4s" pathLength="1" fill="none" stroke="var(--line)" stroke-width="2" d="M205 115L75 45"/><path class="draw" style="--d:1.6s;--t:.4s" pathLength="1" fill="none" stroke="var(--line)" stroke-width="2" d="M205 115L190 30"/><path class="draw" style="--d:1.7s;--t:.4s" pathLength="1" fill="none" stroke="var(--line)" stroke-width="2" d="M205 115L330 45"/><path class="draw" style="--d:1.8s;--t:.4s" pathLength="1" fill="none" stroke="var(--line)" stroke-width="2" d="M325 150L205 215"/><path class="draw" style="--d:1.9s;--t:.4s" pathLength="1" fill="none" stroke="var(--line)" stroke-width="2" d="M325 150L330 45"/><path class="draw" style="--d:2.0s;--t:.4s" pathLength="1" fill="none" stroke="var(--line)" stroke-width="2" d="M205 215L190 30"/><path class="draw" style="--d:2.1s;--t:.4s" pathLength="1" fill="none" stroke="var(--line)" stroke-width="2" d="M205 215L330 45"/><path class="line draw" style="--d:2.8s;--t:1.8s" pathLength="1" d="M85 150L205 115L325 150"/><g class="pop" style="--d:0.1s"><circle cx="85" cy="150" r="19" fill="var(--accent)"/><text x="85" y="186">Nox</text></g><g class="pop" style="--d:0.2s"><circle cx="205" cy="115" r="18" fill="var(--accent)"/><text x="205" y="153">Eliacube</text></g><g class="pop" style="--d:0.3s"><circle cx="325" cy="150" r="17" fill="var(--accent)"/><text x="325" y="184">Qilby</text></g><g class="pop" style="--d:0.4s"><circle cx="205" cy="215" r="23" fill="var(--soft)"/><text class="sub" x="205" y="255">Yugo</text></g><g class="pop" style="--d:0.5s"><circle cx="75" cy="45" r="11" fill="var(--soft)"/><text class="sub" x="75" y="73">Galanthe</text></g><g class="pop" style="--d:0.6s"><circle cx="190" cy="30" r="17" fill="var(--soft)"/><text class="sub" x="190" y="64">Oropo</text></g><g class="pop" style="--d:0.7s"><circle cx="330" cy="45" r="13" fill="var(--soft)"/><text class="sub" x="330" y="75">Orgonax</text></g><g transform="translate(325 122)"><g class="move" style="--go:to-bridge;--d:2.8s;--t:2.2s"><path fill="#f2b544" d="M-9.9 -5.5L0 0V11L-9.9 5.5z"/><path fill="#c98425" d="M9.9 -5.5L0 0V11L9.9 5.5z"/><path fill="#ffe08a" d="M0 -11L9.9 -5.5L0 0L-9.9 -5.5z"/></g></g></svg></div><button type="button" class="again">Ещё раз</button></div>
+    <header><h3>Посмотрите, как всё связано</h3><p>Для этого в базе есть свой плагин, Lore Connections. Введите имя, и он нарисует эту заметку и всё, что с ней связано. Каждый круг — это заметка, каждая линия — это связь. <a href="explore/?lang=ru#connections">Попробовать в браузере</a>.</p></header>
+    <div class="scene"><div class="stage"><svg viewBox="0 0 400 275" role="img" aria-label="В поиск вводят Eliacube, и появляется его круг. Указатель нажимает на него. Связанные круги появляются один за другим, каждый со своей линией, в двух зонах: «Персонажи» и «События». Когда указатель стоит на зоне «Персонажи», зона «События» бледнеет."><g class="in" style="--d:.1s"><rect class="box" x="110" y="8" width="180" height="34" rx="8"/></g><g class="in" style="--d:.5s"><text class="sub left" x="124" y="30">Eliacube</text></g><g class="move flat" style="--go:zone;--d:2.3s;--t:.9s;--at:140% 42%"><rect x="24" y="76" width="126" height="176" rx="44" fill="var(--accent)" fill-opacity=".12" stroke="var(--accent)" stroke-opacity=".5" stroke-width="1.5"/></g><path class="draw" style="--d:2.25s;--t:.35s" pathLength="1" fill="none" stroke="var(--accent)" stroke-opacity=".6" stroke-width="2" d="M200 150L110 112"/><path class="draw" style="--d:2.75s;--t:.35s" pathLength="1" fill="none" stroke="var(--accent)" stroke-opacity=".6" stroke-width="2" d="M200 150L62 150"/><path class="draw" style="--d:3.25s;--t:.35s" pathLength="1" fill="none" stroke="var(--accent)" stroke-opacity=".6" stroke-width="2" d="M200 150L110 202"/><g class="pop" style="--d:2.40s"><circle cx="110" cy="112" r="16" fill="var(--panel)" stroke="var(--accent)" stroke-width="2.5"/><circle class="icon" cx="110" cy="108" r="3.6" style="stroke:var(--accent);stroke-width:2"/><path class="icon" style="stroke:var(--accent);stroke-width:2" stroke-linecap="round" d="M103.5 120.5C103.5 112.5 116.5 112.5 116.5 120.5"/><text class="sub" x="110" y="145">Nox</text></g><g class="pop" style="--d:2.90s"><circle cx="62" cy="150" r="16" fill="var(--panel)" stroke="var(--accent)" stroke-width="2.5"/><circle class="icon" cx="62" cy="146" r="3.6" style="stroke:var(--accent);stroke-width:2"/><path class="icon" style="stroke:var(--accent);stroke-width:2" stroke-linecap="round" d="M55.5 158.5C55.5 150.5 68.5 150.5 68.5 158.5"/><text class="sub" x="62" y="183">Oropo</text></g><g class="pop" style="--d:3.40s"><circle cx="110" cy="202" r="16" fill="var(--panel)" stroke="var(--accent)" stroke-width="2.5"/><circle class="icon" cx="110" cy="198" r="3.6" style="stroke:var(--accent);stroke-width:2"/><path class="icon" style="stroke:var(--accent);stroke-width:2" stroke-linecap="round" d="M103.5 210.5C103.5 202.5 116.5 202.5 116.5 210.5"/><text class="sub" x="110" y="235">Qilby</text></g><g class="in" style="--d:2.7s"><rect x="32" y="58" width="110" height="28" rx="14" fill="var(--panel)" stroke="var(--accent)" stroke-width="1.5"/><text class="sub" x="87" y="77">Персонажи</text></g><g class="act" style="--go:step-back;--d:5.9s;--t:3s"><g class="move flat" style="--go:zone;--d:3.6s;--t:.9s;--at:-40% 42%"><rect x="250" y="76" width="126" height="176" rx="44" fill="var(--staff)" fill-opacity=".12" stroke="var(--staff)" stroke-opacity=".5" stroke-width="1.5"/></g><path class="draw" style="--d:3.65s;--t:.35s" pathLength="1" fill="none" stroke="var(--staff)" stroke-opacity=".6" stroke-width="2" d="M200 150L290 112"/><path class="draw" style="--d:4.05s;--t:.35s" pathLength="1" fill="none" stroke="var(--staff)" stroke-opacity=".6" stroke-width="2" d="M200 150L338 150"/><path class="draw" style="--d:4.45s;--t:.35s" pathLength="1" fill="none" stroke="var(--staff)" stroke-opacity=".6" stroke-width="2" d="M200 150L290 202"/><g class="pop" style="--d:3.80s"><circle cx="290" cy="112" r="16" fill="var(--panel)" stroke="var(--staff)" stroke-width="2.5"/><path class="icon" style="stroke:var(--staff);stroke-width:2" stroke-linejoin="round" stroke-linecap="round" d="M286 121V103L297 107.5L286 112"/></g><g class="pop" style="--d:4.20s"><circle cx="338" cy="150" r="16" fill="var(--panel)" stroke="var(--staff)" stroke-width="2.5"/><path class="icon" style="stroke:var(--staff);stroke-width:2" stroke-linejoin="round" stroke-linecap="round" d="M334 159V141L345 145.5L334 150"/></g><g class="pop" style="--d:4.60s"><circle cx="290" cy="202" r="16" fill="var(--panel)" stroke="var(--staff)" stroke-width="2.5"/><path class="icon" style="stroke:var(--staff);stroke-width:2" stroke-linejoin="round" stroke-linecap="round" d="M286 211V193L297 197.5L286 202"/></g><g class="in" style="--d:4.0s"><rect x="258" y="58" width="110" height="28" rx="14" fill="var(--panel)" stroke="var(--staff)" stroke-width="1.5"/><text class="sub" x="313" y="77">События</text></g></g><g class="pop" style="--d:1s"><circle cx="200" cy="150" r="22" fill="var(--accent)" stroke="var(--edge)" stroke-width="2"/><path class="icon" style="stroke:var(--on-accent);stroke-width:2" stroke-linejoin="round" d="M191 145H209L213 150L200 161L187 150ZM187 150H213"/><text x="200" y="193">Eliacube</text></g><g transform="translate(196 238)"><g class="move" style="--go:point-graph;--d:1.2s;--t:7.7s"><path fill="var(--hit)" stroke="var(--edge)" stroke-width="2" stroke-linejoin="round" d="M0 0V23L6 18L10 27L15 25L11 16H18Z"/></g></g></svg></div><button type="button" class="again">Ещё раз</button></div>
     <div>
       <ol>
-        <li>Откройте заметку, например <b>Nox</b>. Нажмите <kbd>Ctrl</kbd>+<kbd>P</kbd> (<kbd>Cmd</kbd>+<kbd>P</kbd> на Mac), введите <code>local graph</code> и нажмите Enter. Вы увидите только эту заметку и её соседей.</li>
-        <li>Наведите курсор на круг, чтобы подсветить его связи. Нажмите, чтобы открыть заметку.</li>
-        <li>Чтобы увидеть больше, нажмите <b>шестерёнку</b> в углу графа и увеличьте <b>Depth</b> (глубину) в разделе Filters.</li>
-        <li>Чтобы увидеть всю базу, снова нажмите <kbd>Ctrl</kbd>+<kbd>P</kbd> и выберите <b>Open graph view</b>.</li>
+        <li>Нажмите на значок <b>соединённых точек</b> слева и введите название, например <b>Eliacube</b>. Для каждой заметки с этим словом в названии появится круг.</li>
+        <li>Нажмите на круг. Останется только эта заметка и то, что с ней связано.</li>
+        <li>Нажмите на другой круг, чтобы перейти к нему. Две стрелки вверху ведут назад и вперёд, и каждая карта остаётся такой, какой вы её оставили.</li>
+        <li>Меню сбоку коротко расскажет, о чём заметка, и откроет её. Самые близкие связи идут первыми, и у каждой указана причина.</li>
       </ol>
-      <div class="example"><p><b>Пример:</b> заметки о Ноксе и Килби не ссылаются друг на друга. Граф показывает, что у них общего: <a href="../Objects/Eliacube/Eliacube.md">Eliacube</a> (Элиакуб). Килби его создал, а Нокс потом повернул с его помощью время вспять.</p></div>
+      <div class="example"><p><b>Пример:</b> заметки о Ноксе и Килби не ссылаются друг на друга. Но выберите <a href="../Objects/Eliacube/Eliacube.md">Eliacube</a> (Элиакуб), и вы увидите рядом обоих. Килби его создал, а Нокс потом повернул с его помощью время вспять.</p></div>
     </div>
     <div class="wide">
       <h4>Чем это полезно</h4>
       <dl class="uses">
-        <div><dt>Убрать лишнее</dt><dd>Страницы-списки связаны почти со всем. Чтобы их скрыть, откройте меню шестерёнки и введите <code>-tag:#generated</code> в поле поиска под Filters.</dd></div>
-        <div><dt>Раскрасить</dt><dd>В разделе Groups нажмите <b>New group</b>, введите <code>path:Characters</code> и выберите цвет. Сделайте то же с <code>path:Places</code> или <code>path:Events</code>.</dd></div>
-        <div><dt>Найти, чем помочь</dt><dd>Оставьте <b>Existing files only</b> выключенным. Бледные круги — это имена, о которых ещё нет заметки.</dd></div>
+        <div><dt>Убрать лишнее</dt><dd>Нажмите вверху на вид, например «События», чтобы скрыть его. Редкие виды спрятаны под кнопкой «Ещё». Страницы-списки не рисуются никогда, потому что связаны почти со всем.</dd></div><div><dt>Зоны</dt><dd>Шестерёнка вверху справа собирает круги в зоны: по виду, по эпохе, по первому появлению или по тому, можно ли встретить персонажа в WAKFU или в DOFUS. Наведите курсор на зону, и остальные поблекнут.</dd></div><div><dt>Что общего у двух заметок</dt><dd>Нажмите на круг правой кнопкой мыши, и увидите всё, что связывает его с открытой заметкой. Две заметки встанут слева и справа, а между ними будет всё, что у них общего. Если зоны включены, чем толще линия, тем больше общего.</dd></div><div><dt>Найти имя на карте</dt><dd>Введите слово внизу слева. Круги, в названии которых его нет, поблекнут.</dd></div><div><dt>Двигать</dt><dd>Круг можно перетащить мышью. Чтобы сдвинуть карту, тяните её за пустое место или зажмите среднюю кнопку мыши.</dd></div><div><dt>Встречается или только упоминается</dt><dd>Маленький геймпад на круге значит, что персонажа можно встретить в игре. Про остальных меню скажет, упоминаются ли они только в текстах или ещё не проверены.</dd></div><div><dt>Свои отметки</dt><dd>Правой кнопкой мыши можно ещё отметить, что заметка не канон или что этого больше нет в игре. Для «не канон» нужно указать причину, и будет видно, официальный это источник или чьё-то мнение. Отметка записывается в вашу копию заметки.</dd></div>
+        <div><dt>Искать по-русски</dt><dd>Подходят и русские, и французские имена, и прозвища.</dd></div>
+        <div><dt>Не ждать</dt><dd>Граф самого Obsidian рисует все заметки сразу, и здесь это медленно. Поэтому в этой базе он выключен. Включить его снова можно в Settings, Core plugins, Graph view.</dd></div>
       </dl>
       <div class="names">
-        <div class="scene"><div class="stage"><svg viewBox="0 0 400 215" role="img" aria-label="Слева: ссылка Zobal создаёт второй, бледный круг рядом с Masqueraiders. Справа: ссылка на Masqueraiders с подписью Zobal ведёт к единственному настоящему кругу."><path d="M200 12V203" stroke="var(--line)" stroke-width="2"/>
-<g class="in" style="--d:.2s"><text x="98" y="30" style="fill:var(--community)">Раздвоилось</text><text x="98" y="55" style="font:600 12.5px ui-monospace,Consolas,monospace">[[Zobal]]</text></g>
+        <div class="scene"><div class="stage"><svg viewBox="0 0 400 215" role="img" aria-label="Слева: ссылка Zobal ведёт к бледному пустому кругу, а не к Masqueraiders. Справа: ссылка на Masqueraiders с подписью Zobal ведёт к единственному настоящему кругу."><path d="M200 12V203" stroke="var(--line)" stroke-width="2"/>
+<g class="in" style="--d:.2s"><text x="98" y="30" style="fill:var(--community)">Ведёт в никуда</text><text x="98" y="55" style="font:600 12.5px ui-monospace,Consolas,monospace">[[Zobal]]</text></g>
 <g class="pop" style="--d:.8s"><circle cx="58" cy="125" r="20" fill="var(--accent)"/><text class="sub" x="58" y="165">Masqueraiders</text></g>
 <g class="pop" style="--d:1.4s"><circle cx="152" cy="125" r="13" fill="none" stroke="var(--community)" stroke-width="3" stroke-dasharray="5 4"/><text class="sub" x="152" y="165">Zobal</text></g>
-<g class="in" style="--d:2.4s"><text x="302" y="30" style="fill:var(--official)">Одно целое</text><text x="302" y="55" style="font:600 12.5px ui-monospace,Consolas,monospace">[[Masqueraiders|Zobal]]</text></g>
+<g class="in" style="--d:2.4s"><text x="302" y="30" style="fill:var(--official)">Ведёт к заметке</text><text x="302" y="55" style="font:600 12.5px ui-monospace,Consolas,monospace">[[Masqueraiders|Zobal]]</text></g>
 <g class="pop" style="--d:3s"><circle cx="302" cy="125" r="24" fill="var(--accent)"/><text x="302" y="168">Masqueraiders</text><text class="sub" x="302" y="188">он же Zobal</text></g>
 <g transform="translate(302 90)"><g class="move" style="--go:drop;--d:3.5s;--t:1.1s"><path fill="#f2b544" d="M-9.9 -5.5L0 0V11L-9.9 5.5z"/><path fill="#c98425" d="M9.9 -5.5L0 0V11L9.9 5.5z"/><path fill="#ffe08a" d="M0 -11L9.9 -5.5L0 0L-9.9 -5.5z"/></g></g></svg></div><button type="button" class="again">Ещё раз</button></div>
         <div>
-          <h4>Почему у одного и того же бывает два круга?</h4>
-          <p>Граф рисует один круг на каждое <b>название заметки</b>. Он не знает, что два имени значат одно и то же.</p>
-          <p><b>Пример:</b> <a href="../Peoples/Masqueraiders/Masqueraiders.md">Masqueraiders</a> (Маскарейдеры) по-французски называются Zobal. Это один класс и одна заметка, значит, и круг нужен один. Но если кто-то напишет ссылку <code>[[Zobal]]</code>, появится второй, пустой круг.</p>
+          <h4>Почему связи не видно?</h4>
+          <p>Линия появится, только если в ссылке стоит точное <b>название заметки</b>. Плагин не угадывает, какую заметку имели в виду.</p>
+          <p><b>Пример:</b> <a href="../Peoples/Masqueraiders/Masqueraiders.md">Masqueraiders</a> (Маскарейдеры) по-французски называются Zobal. Это один класс и одна заметка. Но если кто-то напишет ссылку <code>[[Zobal]]</code>, она не приведёт ни к какой заметке, и связи не будет видно.</p>
           <p><b>Как этого избежать:</b> введите <code>[[Zobal</code> в Obsidian и выберите подсказку. Получится <code>[[Masqueraiders|Zobal]]</code>: видно французское имя, но ссылка ведёт к нужной заметке.</p>
           <p><b>Некоторые пары разделены специально.</b> <a href="../Characters/Iop (god)/Iop (god).md">Iop (god)</a> и <a href="../Peoples/Iops/Iops.md">Iops</a> — это две заметки, потому что бог и его последователи не одно и то же.</p>
         </div>
@@ -386,7 +397,7 @@ try { const theme = localStorage.getItem("theme"); if (theme) document.documentE
   </article>
 
   <article class="guide" id="guide-timeline">
-    <header><h3>Пройдите по хронологии лора</h3><p>В базе есть свои плагины для Obsidian. Этот показывает всю историю как линию из точек, и вы идёте от события к событию.</p></header>
+    <header><h3>Пройдите по хронологии лора</h3><p>В базе есть свои плагины для Obsidian. Этот показывает всю историю как линию из точек, и вы идёте от события к событию. <a href="explore/?lang=ru#timeline">Попробовать в браузере</a>.</p></header>
     <div class="scene"><div class="stage"><svg viewBox="0 0 400 260" role="img" aria-label="Линия из точек, по одной на событие. Указатель нажимает на точку, и открывается карточка. Затем он нажимает на имя Qilby, и подсвечиваются три события с ним.">
 <path d="M12 62H388" stroke="var(--line)" stroke-width="4" stroke-linecap="round"/><path class="line draw" style="--d:4.9s;--t:.7s" pathLength="1" d="M75 62H330"/><circle cx="28" cy="62" r="8" fill="var(--bg)" stroke="var(--soft)" stroke-width="2.5"/><circle cx="75" cy="62" r="8" fill="var(--bg)" stroke="var(--soft)" stroke-width="2.5"/><circle cx="120" cy="62" r="8" fill="var(--bg)" stroke="var(--soft)" stroke-width="2.5"/><circle cx="165" cy="62" r="8" fill="var(--bg)" stroke="var(--soft)" stroke-width="2.5"/><circle cx="210" cy="62" r="8" fill="var(--bg)" stroke="var(--soft)" stroke-width="2.5"/><circle cx="250" cy="62" r="8" fill="var(--bg)" stroke="var(--soft)" stroke-width="2.5"/><circle cx="290" cy="62" r="8" fill="var(--bg)" stroke="var(--soft)" stroke-width="2.5"/><circle cx="330" cy="62" r="8" fill="var(--bg)" stroke="var(--soft)" stroke-width="2.5"/><circle cx="372" cy="62" r="8" fill="var(--bg)" stroke="var(--soft)" stroke-width="2.5"/>
 
@@ -404,11 +415,11 @@ try { const theme = localStorage.getItem("theme"); if (theme) document.documentE
       <div class="example"><p><b>Отказались от плагинов раньше?</b> Откройте <b>Settings</b>, затем <b>Community plugins</b> и включите их. Потом включите <b>Lore Timeline</b>.</p><p>Плагин только читает заметки этой базы. Он никогда их не меняет и не выходит в интернет. Язык меняют кнопки EN · FR · RU вверху. Исходный <a href="../.obsidian/plugins/lore-timeline/main.js">код плагина</a> открыт для всех.</p></div>
     </div>
     <div class="wide">
-      <h4>Три способа смотреть</h4>
+      <h4>Четыре способа смотреть</h4>
       <dl class="uses">
         <div><dt>Карта лора</dt><dd>Вся история на одной линии. Пунктирная точка значит, что ни один источник не называет год, а <b>!</b> значит, что источники расходятся.</dd></div>
         <div><dt>Прогулка по истории</dt><dd>Одно событие за раз и пути к тому, что было до, что было после и кто ещё там был.</dd></div>
-        <div><dt>Игры, сериалы и книги</dt><dd>Что и когда вышло в реальном мире. Нажмите на автора, чтобы подсветить все его работы.</dd></div>
+        <div><dt>Изменения лора</dt><dd>То, что Ankama меняла в истории мира, по реальным датам.</dd></div><div><dt>Игры, сериалы и книги</dt><dd>Что и когда вышло в реальном мире. Нажмите на автора, чтобы подсветить все его работы.</dd></div>
       </dl>
       <div class="names">
         <div class="scene"><div class="stage"><svg viewBox="0 0 420 215" role="img" aria-label="Указатель проходит по четырём кнопкам: Карта лора, выбрать вид. Удиви меня, событие, которого вы не видели. Интересный факт, факт с источником. Экскурсия, короткая экскурсия.">
@@ -419,7 +430,7 @@ try { const theme = localStorage.getItem("theme"); if (theme) document.documentE
 <g transform="translate(132 182)"><g class="move" style="--go:point-buttons;--d:.3s;--t:4s"><path fill="var(--hit)" stroke="var(--edge)" stroke-width="2" stroke-linejoin="round" d="M0 0V23L6 18L10 27L15 25L11 16H18Z"/></g></g></svg></div><button type="button" class="again">Ещё раз</button></div>
         <div>
           <h4>Не знаете, с чего начать?</h4>
-          <p>Нажмите <b>Экскурсия</b>. Хронология покажет всё по очереди за десять коротких шагов. Пропустить можно в любой момент.</p>
+          <p>Нажмите <b>Экскурсия</b>. Хронология покажет всё по очереди за несколько коротких шагов. Пропустить можно в любой момент.</p>
           <p>Потом попробуйте <b>Интересный факт</b>. Каждый факт взят из заметки базы, а <b>Открыть заметку</b> покажет её целиком.</p>
         </div>
       </div>
@@ -427,14 +438,14 @@ try { const theme = localStorage.getItem("theme"); if (theme) document.documentE
   </article>
 
   <article class="guide" id="guide-mysteries">
-    <header><h3>Узнайте, что ещё никто не разгадал</h3><p>Второй плагин, Lore Mysteries, собирает открытые вопросы лора. Сравните версии и решите сами.</p></header>
-    <div class="scene"><div class="stage"><svg viewBox="0 0 400 354" role="img" aria-label="Четыре полки. Указатель нажимает Случайная загадка, и огонёк останавливается на полке «Разные версии». Появляется загадка: за сколько лет до 1 сезона Алибер ушёл на покой? Сталкиваются две версии, 10 и 12 лет. Печать: решать вам. Ниже две похожие загадки: фамилия Алибера и год, когда нашли Юго.">
+    <header><h3>Узнайте, что ещё никто не разгадал</h3><p>Второй плагин, Lore Mysteries, собирает открытые вопросы лора. Сравните версии и решите сами. <a href="explore/?lang=ru#mysteries">Попробовать в браузере</a>.</p></header>
+    <div class="scene"><div class="stage"><svg viewBox="0 0 400 354" role="img" aria-label="Четыре полки. Указатель нажимает Удиви меня, и огонёк останавливается на полке «Разные версии». Появляется загадка: за сколько лет до 1 сезона Алибер ушёл на покой? Сталкиваются две версии, 10 и 12 лет. Печать: решать вам. Ниже две похожие загадки: фамилия Алибера и год, когда нашли Юго.">
 <g class="in" style="--d:0.0s"><g class="act" style="--go:hop;--d:3.05s;--t:0.55s"><rect class="box" x="24" y="8" width="82" height="52" rx="10"/><g transform="translate(50 19) scale(1.25)"><path class="icon" style="stroke:var(--reported);stroke-width:2" d="M10 3A9 9 0 0 0 10 21ZM14 3A9 9 0 0 1 14 21Z"/></g></g></g>
 <g class="in" style="--d:0.1s"><rect class="box" x="114" y="8" width="82" height="52" rx="10"/><g transform="translate(140 19) scale(1.25)"><path class="icon" style="stroke:var(--staff);stroke-width:2" d="M12 3C16.4 3 19.4 9.5 19.4 14.1C19.4 18.2 16.2 21 12 21C7.8 21 4.6 18.2 4.6 14.1C4.6 9.5 7.6 3 12 3ZM9.5 11.5A2.5 2.5 0 1 1 12 14V15.2M12 17.6V17.8"/></g></g>
 <g class="in" style="--d:0.2s"><rect class="box" x="204" y="8" width="82" height="52" rx="10"/><g transform="translate(230 19) scale(1.25)"><path class="icon" style="stroke:var(--community);stroke-width:2" d="M5 3H15L19 7V21H5ZM15 3V7H19M9 14H15M12 11V17"/></g></g>
 <g class="in" style="--d:0.3s"><rect class="box" x="294" y="8" width="82" height="52" rx="10"/><g transform="translate(320 19) scale(1.25)"><path class="icon" style="stroke:var(--accent);stroke-width:2" d="M6 3H18M6 21H18M7.5 3C7.5 9 16.5 15 16.5 21M16.5 3C16.5 9 7.5 15 7.5 21"/></g></g>
 <g class="move flat" style="--go:luck;--d:1.4s;--t:1.65s"><rect x="21" y="5" width="88" height="58" rx="12" fill="none" stroke="var(--accent)" stroke-width="4"/></g>
-<g class="act" style="--go:push;--d:1.15s;--t:0.4s"><rect x="120" y="76" width="160" height="36" rx="8" fill="var(--accent)" stroke="var(--edge)" stroke-width="2"/><text x="200" y="99" class="on-btn" style="fill:var(--on-accent)">Случайная загадка</text></g>
+<g class="act" style="--go:push;--d:1.15s;--t:0.4s"><rect x="120" y="76" width="160" height="36" rx="8" fill="var(--accent)" stroke="var(--edge)" stroke-width="2"/><text x="200" y="99" class="on-btn" style="fill:var(--on-accent)">Удиви меня</text></g>
 <path class="line draw" pathLength="1" style="--d:8.8s;--t:.45s;stroke:var(--staff);stroke-width:4" d="M106 262V296"/><g class="pop" style="--d:9.200000000000001s"><rect class="box" x="24" y="296" width="164" height="50" rx="10"/><g transform="translate(34.8 307.8) scale(1.1)"><path class="icon" style="stroke:var(--staff);stroke-width:2" d="M12 3C16.4 3 19.4 9.5 19.4 14.1C19.4 18.2 16.2 21 12 21C7.8 21 4.6 18.2 4.6 14.1C4.6 9.5 7.6 3 12 3ZM9.5 11.5A2.5 2.5 0 1 1 12 14V15.2M12 17.6V17.8"/></g><text class="sub left" x="70" y="317">Какая фамилия</text><text class="sub left" x="70" y="335">у Алибера?</text></g>
 <path class="line draw" pathLength="1" style="--d:9.2s;--t:.45s;stroke:var(--reported);stroke-width:4" d="M294 262V296"/><g class="pop" style="--d:9.6s"><rect class="box" x="212" y="296" width="164" height="50" rx="10"/><g transform="translate(222.8 307.8) scale(1.1)"><path class="icon" style="stroke:var(--reported);stroke-width:2" d="M10 3A9 9 0 0 0 10 21ZM14 3A9 9 0 0 1 14 21Z"/></g><text class="sub left" x="258" y="317">В каком году</text><text class="sub left" x="258" y="335">нашли Юго?</text></g>
 <g class="pop" style="--d:3.95s"><rect class="box" x="24" y="126" width="352" height="134" rx="12"/><text x="200" y="152">За сколько до 1 сезона</text><text x="200" y="172">Алибер ушёл на покой?</text></g>
@@ -445,7 +456,7 @@ try { const theme = localStorage.getItem("theme"); if (theme) document.documentE
     <div>
       <ol>
         <li>Нажмите на значок <b>телескопа</b> слева. Откроется доска, а кнопка <b>Экскурсия</b> коротко познакомит с плагином.</li>
-        <li>Выберите полку, найдите имя или нажмите <b>Случайная загадка</b>.</li>
+        <li>Выберите полку, найдите имя или нажмите <b>Удиви меня</b>.</li>
         <li>Прочитайте, что говорит каждый источник. Плагин никогда не решает, кто прав.</li>
         <li>Загляните в раздел <b>Куда это может привести</b>: там другие загадки о том же имени.</li>
       </ol>
@@ -470,16 +481,44 @@ try { const theme = localStorage.getItem("theme"); if (theme) document.documentE
 <g transform="translate(142 182)"><g class="move" style="--go:point-buttons;--d:.3s;--t:4s"><path fill="var(--hit)" stroke="var(--edge)" stroke-width="2" stroke-linejoin="round" d="M0 0V23L6 18L10 27L15 25L11 16H18Z"/></g></g></svg></div><button type="button" class="again">Ещё раз</button></div>
         <div>
           <h4>Вы здесь впервые?</h4>
-          <p>Нажмите <b>Экскурсия</b> на доске. Она покажет всё по очереди за восемь коротких шагов. Пропустить можно в любой момент.</p>
-          <p>Потом нажмите <b>Случайная загадка</b> и посмотрите, куда это приведёт.</p>
+          <p>Нажмите <b>Экскурсия</b> вверху справа. Эта кнопка всегда на виду и знакомит с открытой страницей. Она покажет всё по очереди за восемь коротких шагов. Пропустить можно в любой момент.</p>
+          <p>Потом нажмите <b>Удиви меня</b> и посмотрите, куда это приведёт.</p>
         </div>
       </div>
     </div>
   </article>
 
+  <article class="guide" id="guide-calendar">
+    <header><h3>Узнайте, какой сегодня день</h3><p>Третий плагин, Lore Calendar, рассказывает, чем известен каждый день в Мире Двенадцати: праздники, дни рождения, давние события и маленькая история. <a href="explore/?lang=ru#calendar">Попробовать в браузере</a>.</p></header>
+    <div class="scene"><div class="stage"><svg viewBox="0 0 400 296" role="img" aria-label="Две недели месяца Descendre в виде клеток с числами. Клетка 12 загорается, и открывается карточка: праздник дня, основание Бракмара в 24 году и Меридия дня по имени Mig.">
+<text class="left" x="27" y="28">Descendre</text>
+<g class="in" style="--d:0.10s"><rect class="box" x="27" y="44" width="44" height="44" rx="8"/><text x="49" y="71">6</text></g><g class="in" style="--d:0.15s"><rect class="box" x="77" y="44" width="44" height="44" rx="8"/><text x="99" y="71">7</text></g><g class="in" style="--d:0.20s"><rect class="box" x="127" y="44" width="44" height="44" rx="8"/><text x="149" y="71">8</text></g><g class="in" style="--d:0.25s"><rect class="box" x="177" y="44" width="44" height="44" rx="8"/><text x="199" y="71">9</text></g><g class="in" style="--d:0.30s"><rect class="box" x="227" y="44" width="44" height="44" rx="8"/><text x="249" y="71">10</text></g><g class="in" style="--d:0.35s"><rect class="box" x="277" y="44" width="44" height="44" rx="8"/><text x="299" y="71">11</text></g><g class="in" style="--d:0.40s"><rect class="box" x="327" y="44" width="44" height="44" rx="8"/><text x="349" y="71">12</text></g><g class="in" style="--d:0.45s"><rect class="box" x="27" y="94" width="44" height="44" rx="8"/><text x="49" y="121">13</text></g><g class="in" style="--d:0.50s"><rect class="box" x="77" y="94" width="44" height="44" rx="8"/><text x="99" y="121">14</text></g><g class="in" style="--d:0.55s"><rect class="box" x="127" y="94" width="44" height="44" rx="8"/><text x="149" y="121">15</text></g><g class="in" style="--d:0.60s"><rect class="box" x="177" y="94" width="44" height="44" rx="8"/><text x="199" y="121">16</text></g><g class="in" style="--d:0.65s"><rect class="box" x="227" y="94" width="44" height="44" rx="8"/><text x="249" y="121">17</text></g><g class="in" style="--d:0.70s"><rect class="box" x="277" y="94" width="44" height="44" rx="8"/><text x="299" y="121">18</text></g><g class="in" style="--d:0.75s"><rect class="box" x="327" y="94" width="44" height="44" rx="8"/><text x="349" y="121">19</text></g>
+<g class="pop" style="--d:1.6s"><rect x="327" y="44" width="44" height="44" rx="8" fill="var(--accent)" stroke="var(--edge)" stroke-width="2"/><text x="349" y="71" class="on-btn" style="fill:var(--on-accent)">12</text></g>
+<g class="pop" style="--d:2.1s"><rect class="box" x="27" y="156" width="344" height="128" rx="12"/><text class="left" x="46" y="184">12 Descendre</text></g>
+<g class="in" style="--d:2.6s"><text class="sub left" x="46" y="212">Праздник: The Brakmarathon</text></g>
+<g class="in" style="--d:3.2s"><text class="sub left" x="46" y="238">24 год: основан Бракмар</text></g>
+<g class="in" style="--d:3.8s"><text class="sub left" x="46" y="264">Меридия дня: Mig</text></g></svg></div><button type="button" class="again">Ещё раз</button></div>
+    <div>
+      <ol>
+        <li>Нажмите на значок <b>календаря</b> слева. Откроется сегодняшний день, а кнопка <b>Экскурсия</b> коротко познакомит с плагином.</li>
+        <li>Нажмите на любой день. Значки показывают праздник, день рождения или событие.</li>
+        <li>Нажмите на имя, чтобы открыть заметку.</li>
+      </ol>
+      <div class="example"><p><b>Эта дата рождения официальная?</b> У каждой указано, взята она из материалов Ankama или только из фанатской вики. Большинство дат из вики не подтверждены источником.</p><p>Плагин только читает заметки этой базы, а <a href="../.obsidian/plugins/lore-calendar/main.js">его код</a> открыт для всех. Если значка нет, включите <b>Lore Calendar</b> в разделе <b>Community plugins</b>.</p></div>
+    </div>
+  </article> <article class="guide" id="guide-quests"><header><h3>Читайте квесты по порядку</h3><p>Плагин Lore Quests показывает квесты из игр по историям: почему они начинаются, что нужно сделать, какая награда, кто связан с квестом и где всё происходит. <a href="explore/?lang=ru#quests">Попробовать в браузере</a>.</p></header><div class="scene"><div class="stage"><svg viewBox="0 0 400 296" role="img" aria-label="Три квеста подряд, соединённые линиями. Третий, Still Alive, загорается, и открывается карточка с причиной и задачей."><g class="in" style="--d:0.2s"><rect class="box" x="80" y="20" width="240" height="36" rx="10"/><text x="200" y="43">Brakmar... to relax more!</text></g><path class="line draw" style="--d:0.7s;--t:0.4s" pathLength="1" d="M200 56V78"/><g class="in" style="--d:1.1s"><rect class="box" x="80" y="78" width="240" height="36" rx="10"/><text x="200" y="101">The Sadida Kingdom</text></g><path class="line draw" style="--d:1.6s;--t:0.4s" pathLength="1" d="M200 114V136"/><g class="in" style="--d:2s"><rect class="box" x="80" y="136" width="240" height="36" rx="10"/><text x="200" y="159">Still Alive</text></g><g class="pop" style="--d:2.6s"><rect x="80" y="136" width="240" height="36" rx="10" fill="var(--accent)" stroke="var(--edge)" stroke-width="2"/><text x="200" y="159" class="on-btn" style="fill:var(--on-accent)">Still Alive</text></g><g class="pop" style="--d:3.1s"><rect class="box" x="27" y="190" width="346" height="88" rx="12"/><text class="sub left" x="46" y="222">Причина: кого-то держат в Срамбаде</text><text class="sub left" x="46" y="252">Задача: освободить пленника</text></g></svg></div><button type="button" class="again">Ещё раз</button></div><div><ol><li>Нажмите на значок <b>свитка</b> слева и откройте историю, например Eliocalypse.</li><li>Нажмите на квест. Линия между двумя квестами значит, что второй идёт сразу после первого.</li><li>Нажмите на квест в разделе <b>Место в сюжете</b>, чтобы перейти на шаг назад или вперёд.</li></ol><div class="example"><p><b>Ищете персонажа?</b> Введите имя, например <code>Ogrest</code>, и останутся только квесты, которые с ним связаны. Пока здесь только квесты из WAKFU.</p></div></div></article> <article class="guide" id="guide-map"><header><h3>Нажмите на место на карте</h3><p>Плагин Lore Map показывает карты WAKFU, DOFUS и Waven. Нажмите на место, и рядом с картой появится его лор. <a href="explore/?lang=ru#map">Попробовать в браузере</a>.</p></header><div class="scene"><div class="stage"><svg viewBox="0 0 400 296" role="img" aria-label="Карта с четырьмя местами: Бонта, Аструб, Бракмар и Суфокия. Бонта загорается, и открывается карточка: что там произошло и кто связан с этим местом."><path class="line draw" style="--d:0.2s;--t:0.8s" pathLength="1" d="M200 12L380 96L200 180L20 96Z"/><g class="pop" style="--d:0.9s"><rect class="box" x="158" y="33" width="84" height="30" rx="10"/><text x="200" y="53">Бонта</text></g><g class="pop" style="--d:1.1s"><rect class="box" x="250" y="75" width="84" height="30" rx="10"/><text x="292" y="95">Аструб</text></g><g class="pop" style="--d:1.3s"><rect class="box" x="58" y="81" width="92" height="30" rx="10"/><text x="104" y="101">Бракмар</text></g><g class="pop" style="--d:1.5s"><rect class="box" x="154" y="127" width="92" height="30" rx="10"/><text x="200" y="147">Суфокия</text></g><g class="pop" style="--d:2.2s"><rect x="158" y="33" width="84" height="30" rx="10" fill="var(--accent)" stroke="var(--edge)" stroke-width="2"/><text x="200" y="53" class="on-btn" style="fill:var(--on-accent)">Бонта</text></g><g class="pop" style="--d:2.8s"><rect class="box" x="27" y="194" width="346" height="88" rx="12"/><text class="sub left" x="46" y="226">26 год: Crimson Dawn</text><text class="sub left" x="46" y="256">С этим местом связан Жорис</text></g></svg></div><button type="button" class="again">Ещё раз</button></div><div><ol><li>Нажмите на значок <b>карты</b> слева.</li><li>Нажмите на название или точку. Карточка покажет, что там произошло, кто связан с этим местом и какие там квесты.</li><li>Нажмите <b>Открыть его карту</b>, чтобы попасть внутрь. Строка над картой ведёт обратно.</li></ol><div class="example"><p><b>Ищете канализацию или шахту?</b> Многих маленьких карт нет на большой. Кнопка <b>Все карты</b> показывает все картинки, а поиск находит любое место по названию.</p></div></div></article> <article class="guide" id="guide-sources"><header><h3>Посмотрите, на чём основан лор</h3><p>Плагин Lore Sources показывает все игры, сериалы, комиксы и книги и заметки, где они используются. <a href="explore/?lang=ru#sources">Попробовать в браузере</a>.</p></header><div class="scene"><div class="stage"><svg viewBox="0 0 400 216" role="img" aria-label="Три произведения в порядке выхода: DOFUS в 2004 году, WAKFU в 2012 и Waven в 2023. WAKFU загорается, и открывается карточка с заметками, где это используется: Chad, Pandora и Merkator."><g class="pop" style="--d:0.2s"><rect class="box" x="20" y="24" width="108" height="64" rx="10"/><text x="74" y="52">DOFUS</text><text class="sub" x="74" y="74">2004</text></g><g class="pop" style="--d:0.5s"><rect class="box" x="146" y="24" width="108" height="64" rx="10"/><text x="200" y="52">WAKFU</text><text class="sub" x="200" y="74">2012</text></g><g class="pop" style="--d:0.8s"><rect class="box" x="272" y="24" width="108" height="64" rx="10"/><text x="326" y="52">Waven</text><text class="sub" x="326" y="74">2023</text></g><g class="pop" style="--d:1.5s"><rect x="146" y="24" width="108" height="64" rx="10" fill="var(--accent)" stroke="var(--edge)" stroke-width="2"/><text x="200" y="62" class="on-btn" style="fill:var(--on-accent)">WAKFU</text></g><g class="pop" style="--d:2s"><rect class="box" x="20" y="108" width="360" height="98" rx="12"/><text class="left" x="38" y="138">Заметки, где это используется</text></g><g class="pop" style="--d:2.5s"><rect class="box" x="38" y="156" width="98" height="36" rx="18"/><text x="87" y="179">Chad</text></g><g class="pop" style="--d:2.7s"><rect class="box" x="151" y="156" width="98" height="36" rx="18"/><text x="200" y="179">Pandora</text></g><g class="pop" style="--d:2.9s"><rect class="box" x="264" y="156" width="98" height="36" rx="18"/><text x="313" y="179">Merkator</text></g></svg></div><button type="button" class="again">Ещё раз</button></div><div><ol><li>Нажмите на значок <b>книжной полки</b> слева.</li><li>Выберите игру, сериал или книгу, чтобы узнать, когда они вышли, кто их создал и относятся ли они к основной истории.</li><li>Ниже находятся заметки, где они используются. Нажмите на название, чтобы открыть заметку.</li></ol></div></article>
+
   <article class="guide" id="guide-ai">
     <header><h3>Спросите ИИ о лоре по-русски</h3><p>Заметки на английском, но ИИ может ответить по-русски. Дайте ему ссылку в браузере или всю папку на компьютере.</p></header>
-    <div class="scene"><div class="stage"><div class="chat"><p class="ask in" style="--d:0.2s">На сколько Нокс повернул время вспять?</p>
+    <div class="chats">
+      <div class="tabs" id="chat-tabs" role="tablist" aria-label="Примеры чатов">
+        <button type="button" role="tab" id="tab-again" aria-controls="chat-again">Проверь ещё раз</button>
+        <button type="button" role="tab" id="tab-picture" aria-controls="chat-picture">С картинкой</button>
+        <button type="button" role="tab" id="tab-versions" aria-controls="chat-versions">Разные версии</button>
+        <button type="button" role="tab" id="tab-none" aria-controls="chat-none">Ответа нет</button>
+        <button type="button" role="tab" id="tab-theory" aria-controls="chat-theory">Теория фанатов</button>
+      </div>
+    <div class="scene" id="chat-again" role="tabpanel" aria-labelledby="tab-again"><div class="stage"><div class="chat"><p class="ask in" style="--d:0.2s">На сколько Нокс повернул время вспять?</p>
 <ul aria-label="Заметки, в которых он ищет"><li class="in" style="--d:1.2s">Eliacube</li><li class="in" style="--d:1.5s">Yugo</li><li class="hit in" style="--d:1.8s">Nox</li></ul>
 <div class="turn"><span class="typing" style="--d:2.4s;--t:1.2s" aria-hidden="true"><i></i><i></i><i></i></span><p class="say in" style="--d:3.6s">Всего на 20 минут. Он хотел на 200 лет.<br>Источник: заметка Nox, факт 9.</p></div>
 <p class="ask in" style="--d:6.4s">Всего 20?? Что-то не верится. Проверишь ещё раз?</p>
@@ -487,20 +526,91 @@ try { const theme = localStorage.getItem("theme"); if (theme) document.documentE
 <div class="turn"><span class="typing" style="--d:8.6s;--t:1.4s" aria-hidden="true"><i></i><i></i><i></i></span><p class="say in" style="--d:10s">Проверено: всё те же 20 минут. Статус: <span class="tag reported">reported</span>. Это из вики, и в заметке есть ссылка на нужную страницу.</p></div>
 <p class="ask in" style="--d:14.2s">И всё это ради 20 минут? На чтение о нём ушло не меньше!</p>
 <p class="ask in" style="--d:16s">Отлично, верните мои 20 минут.</p>
-<div class="turn"><span class="typing" style="--d:17.6s;--t:1.8s" aria-hidden="true"><i></i><i></i><i></i></span><p class="say in" style="--d:19.4s">Нокс тоже этого хотел. Видите, чем кончилось.</p></div></div></div><button type="button" class="again">Ещё раз</button></div>
+<div class="turn"><span class="typing" style="--d:17.6s;--t:1.8s" aria-hidden="true"><i></i><i></i><i></i></span><p class="say in" style="--d:19.4s">Нокс тоже этого хотел. Видите, чем кончилось.</p></div></div></div>
+<p class="why">Если вы сомневаетесь в ответе, ИИ должен снова открыть заметку, а не просто соглашаться.</p>
+<button type="button" class="again">Ещё раз</button></div>
+    <div class="scene" id="chat-picture" role="tabpanel" aria-labelledby="tab-picture"><div class="stage"><div class="chat">
+<p class="ask in" style="--d:0.2s">Кто такой Юго? Как он выглядит?</p>
+<ul aria-label="Заметки, в которых он ищет">
+<li class="hit in" style="--d:1.2s">Yugo</li>
+</ul>
+<div class="turn"><span class="typing" style="--d:1.8s;--t:1.2s" aria-hidden="true"><i></i><i></i><i></i></span><p class="say in" style="--d:3s">
+<span class="shot pop" style="--d:3.3s"><svg viewBox="0 0 144 96" aria-hidden="true"><rect class="box" x="2" y="2" width="140" height="92" rx="8"/><circle class="icon" cx="106" cy="28" r="9"/><path class="icon" d="M14 80L52 36L78 66L94 50L130 80"/></svg></span>
+<small>Юго в WAKFU 1.80, © Ankama</small>
+Элиатроп, близнец дракона Адамая и главный герой сериала «Вакфу».
+</p></div>
+<p class="ask in" style="--d:6s">А когда он переродился?</p>
+<div class="turn"><span class="typing" style="--d:7s;--t:1.2s" aria-hidden="true"><i></i><i></i><i></i></span><p class="say in" style="--d:8.2s">
+В 969 году по календарю Мира Двенадцати. Так указано в хронологии самой Ankama.
+</p></div>
+</div></div>
+<p class="why">Картинка нужна, когда вы спрашиваете, кто это или как он выглядит. Для даты она ни к чему.</p>
+<button type="button" class="again">Ещё раз</button></div>
+    <div class="scene" id="chat-versions" role="tabpanel" aria-labelledby="tab-versions"><div class="stage"><div class="chat">
+<p class="ask in" style="--d:0.2s">Когда родился Огрест?</p>
+<ul aria-label="Заметки, в которых он ищет">
+<li class="in" style="--d:1.2s">Ogrest</li>
+<li class="hit in" style="--d:1.5s">Ogrest's year of creation</li>
+</ul>
+<div class="turn"><span class="typing" style="--d:2.1s;--t:1.2s" aria-hidden="true"><i></i><i></i><i></i></span><p class="say in" style="--d:3.3s">
+Источники расходятся. В одной фанатской вики указан 626 год, в другой 635. Точного ответа пока нет.
+</p></div>
+<p class="ask in" style="--d:6.3s">Просто выбери один!</p>
+<div class="turn"><span class="typing" style="--d:7.3s;--t:1.2s" aria-hidden="true"><i></i><i></i><i></i></span><p class="say in" style="--d:8.5s">
+Это будет моя догадка, а не лор. А в одном тексте Ankama есть намёк на 790 год.
+</p></div>
+<p class="ask in" style="--d:11.5s">То есть теперь их три?!</p>
+<div class="turn"><span class="typing" style="--d:12.5s;--t:1.2s" aria-hidden="true"><i></i><i></i><i></i></span><p class="say in" style="--d:13.7s">
+Добро пожаловать в хронологию.
+</p></div>
+</div></div>
+<p class="why">Если источники расходятся, вы увидите все версии. ИИ не должен выбирать за вас.</p>
+<button type="button" class="again">Ещё раз</button></div>
+    <div class="scene" id="chat-none" role="tabpanel" aria-labelledby="tab-none"><div class="stage"><div class="chat">
+<p class="ask in" style="--d:0.2s">Кто родители Нокса?</p>
+<ul aria-label="Заметки, в которых он ищет">
+<li class="hit in" style="--d:1.2s">Nox</li>
+</ul>
+<div class="turn"><span class="typing" style="--d:1.8s;--t:1.2s" aria-hidden="true"><i></i><i></i><i></i></span><p class="say in" style="--d:3s">
+В заметках этого нет. Там названы его жена Галанта и дети, но не родители.
+</p></div>
+<p class="ask in" style="--d:6s">Придумай что-нибудь, я никому не скажу.</p>
+<div class="turn"><span class="typing" style="--d:7s;--t:1.2s" aria-hidden="true"><i></i><i></i><i></i></span><p class="say in" style="--d:8.2s">
+Нет. Лучше честное «неизвестно», чем неверное имя.
+</p></div>
+</div></div>
+<p class="why">Если в заметках нет ответа, ИИ должен так и сказать, а не выдумывать.</p>
+<button type="button" class="again">Ещё раз</button></div>
+    <div class="scene" id="chat-theory" role="tabpanel" aria-labelledby="tab-theory"><div class="stage"><div class="chat">
+<p class="ask in" style="--d:0.2s">Юго — бог?</p>
+<ul aria-label="Заметки, в которых он ищет">
+<li class="in" style="--d:1.2s">Yugo</li>
+<li class="hit in" style="--d:1.5s">Is Yugo a god</li>
+</ul>
+<div class="turn"><span class="typing" style="--d:2.1s;--t:1.2s" aria-hidden="true"><i></i><i></i><i></i></span><p class="say in" style="--d:3.3s">
+Это теория фанатов. В 2017 году игроки писали, что Дофусы Элиатропов ненадолго сделали его богом. Другие не согласились, а ответа Ankama в заметках нет.
+</p></div>
+<p class="ask in" style="--d:7.8s">Значит, молиться ему не надо?</p>
+<div class="turn"><span class="typing" style="--d:8.8s;--t:1.2s" aria-hidden="true"><i></i><i></i><i></i></span><p class="say in" style="--d:10s">
+По этой теории сильнее он от этого всё равно не станет.
+</p></div>
+</div></div>
+<p class="why">Теории фанатов здесь тоже есть, но ИИ должен всегда называть их теориями.</p>
+<button type="button" class="again">Ещё раз</button></div>
+    </div>
     <div>
       <h4>Быстрый способ: просто ссылка</h4>
       <p>Для чата в браузере, если помощник умеет открывать страницы. Вставьте этот текст и добавьте свой вопрос.</p>
       <div class="example">
 <pre id="prompt-link">Используй только этот проект для вопросов о лоре WAKFU и DOFUS:
 https://github.com/Toru8P/KrosmozLorePoint
-Сначала открой Rules.md и Home.md, потом нужные заметки. Они на английском.
+Сначала открой AGENTS.md и следуй ему. Там написано, как искать заметки, как отвечать и когда показывать картинку. Заметки на английском:
+https://github.com/Toru8P/KrosmozLorePoint/blob/HEAD/AGENTS.md
 
 - Отвечай по-русски. Бери русские имена из заметок (name_ru) и добавляй в скобках английское название заметки. Если name_ru_from равно "ours", предупреди, что это неофициальный перевод имени.
-- Для каждого ответа называй заметку, источник и статус.
-- Если тему разбирает заметка из Conflicts/ и её "ruling" равен "open", приведи обе версии.
-- Всё из Community/ подавай как мнение фанатов, а не как факт.
-- Закончи списком "Источники": ссылки на точные страницы вики или сайтов, откуда взяты факты.
+- Сначала дай ответ в нескольких предложениях и простыми словами скажи, насколько он надёжен.
+- Если источники расходятся, приведи обе версии. Теорию фанатов называй теорией, а не фактом.
+- Закончи списком "Источники": заметка, затем ссылки на точные страницы вики или сайтов, откуда взяты факты.
 - Если умеешь открывать страницы, сначала проверь эти ссылки. Пометь каждую: открылась, исчезла или не проверена.
 - Если не можешь открыть заметки проекта или в них нет ответа, так и скажи. Не угадывай.
 - Если не открылась только ссылка на источник, всё равно ответь по заметкам и пометь эту ссылку.</pre>
@@ -523,13 +633,12 @@ https://github.com/Toru8P/KrosmozLorePoint
       </div>
       <div class="example">
 <pre id="prompt">Отвечай на вопросы о лоре WAKFU и DOFUS только по заметкам из этой папки.
-Сначала прочитай Rules.md, потом ориентируйся по Home.md. Заметки на английском.
+Сначала прочитай AGENTS.md и следуй ему. Там написано, как искать заметки, как отвечать и когда показывать картинку. Заметки на английском.
 
 - Отвечай по-русски. Бери русские имена из заметок (name_ru) и добавляй в скобках английское название заметки. Если name_ru_from равно "ours", предупреди, что это неофициальный перевод имени.
-- Для каждого ответа называй заметку, источник и статус.
-- Если тему разбирает заметка из Conflicts/ и её "ruling" равен "open", приведи обе версии.
-- Всё из Community/ подавай как мнение фанатов, а не как факт.
-- Закончи списком "Источники": ссылки на точные страницы вики или сайтов, откуда взяты факты.
+- Сначала дай ответ в нескольких предложениях и простыми словами скажи, насколько он надёжен.
+- Если источники расходятся, приведи обе версии. Теорию фанатов называй теорией, а не фактом.
+- Закончи списком "Источники": заметка, затем ссылки на точные страницы вики или сайтов, откуда взяты факты.
 - Если умеешь открывать страницы, сначала проверь эти ссылки. Пометь каждую: открылась, исчезла или не проверена.
 - Если в заметках нет ответа, так и скажи. Не угадывай.</pre>
         <button type="button" data-copy="prompt" aria-live="polite">Скопировать инструкции</button>
@@ -569,7 +678,7 @@ https://github.com/Toru8P/KrosmozLorePoint
   </article>
 
   <article class="guide" id="guide-issues">
-    <header><h3>Напишите нам через GitHub issue</h3><p>Issue — это открытое сообщение проекту. Каждое посвящено чему-то одному и имеет свою страницу, где можно отвечать. Писать можно по-русски.</p></header>
+    <header><h3>Участвуйте через GitHub issue</h3><p>Это один из главных способов участвовать в проекте. Issue, или обращение, — это открытое сообщение о чём-то одном: об ошибке, находке или вопросе. У него есть своя страница, где можно отвечать. Писать можно по-русски.</p></header>
     <div class="scene"><div class="stage"><svg viewBox="0 0 400 262" role="img" aria-label="Пример обращения об опечатке в заметке. Оно открыто. Кто-то спрашивает, где именно, автор отвечает: факт 3. Обращение закрыто, ошибка исправлена."><g class="pop" style="--d:.1s"><rect class="box" x="15" y="12" width="370" height="50" rx="10"/><text x="32" y="43" style="text-anchor:start">Опечатка в заметке</text></g><g class="pop" style="--d:.8s"><rect x="306" y="23" width="66" height="28" rx="14" fill="var(--accent)"/><text x="339" y="42" style="fill:var(--on-accent)">Открыт</text></g><path class="line draw" style="--d:1.2s;--t:2.6s" pathLength="1" d="M40 66V204"/><g class="pop" style="--d:1.6s"><rect class="box" x="66" y="80" width="150" height="42" rx="10"/><text x="141" y="106">Где именно?</text></g><g class="pop" style="--d:2.6s"><rect class="box" x="235" y="136" width="150" height="42" rx="10"/><text x="310" y="162">Факт 3</text></g><g class="pop" style="--d:3.8s"><rect x="15" y="206" width="180" height="38" rx="19" fill="var(--staff)"/><text x="105" y="231" style="fill:var(--bg)">Закрыт: готово</text></g></svg></div><button type="button" class="again">Ещё раз</button></div>
     <div>
       <ol>
@@ -579,7 +688,7 @@ https://github.com/Toru8P/KrosmozLorePoint
         <li>Напишите, что знаете, и отправьте. Коротко тоже хорошо.</li>
       </ol>
       <p><b>Что дальше?</b> Обращение остаётся <b>открытым</b>, пока его обсуждают или ищут источник. Когда всё готово, оно становится <b>закрытым</b>. Ничего не удаляется, его можно прочитать и потом.</p>
-      <p>Самим ничего исправлять не нужно. Обращения видны всем, поэтому не пишите в них ничего личного.</p>
+      <p>Самим ничего исправлять не нужно. Можно ответить и на чужое обращение: источник или номер страницы очень помогут. Обращения видны всем, поэтому не пишите в них ничего личного.</p>
       <p><a href="#help">Открыть форму</a></p>
     </div>
     <div class="wide">
@@ -624,20 +733,20 @@ https://github.com/Toru8P/KrosmozLorePoint
 
 <section id="help"><div class="wrap">
   <h2>Помочь</h2>
-  <p>Не нужно быть знатоком лора или знать английский. Форма на русском. Впервые на GitHub? Посмотрите, <a href="#guide-issues">как работают обращения</a>.</p>
+  <p>Участвовать можно двумя главными способами: <b>написать обращение</b> или <a href="#guide-edit">исправить заметку самостоятельно</a>. Оба одинаково важны.</p><p>Начать проще всего с обращения. Не нужно быть знатоком лора или знать английский. Форма на русском. Плагин «Написать нам» (Lore Report) в Obsidian и в онлайн-версии подберёт нужную форму и заполнит её вместе с вами. Впервые на GitHub? Посмотрите, <a href="#guide-issues">как работают обращения</a>.</p>
   <div class="jobs">
     <a href="../README.ru.md#помочь" data-issue="5-russian.yml"><strong>Сообщить об ошибке</strong>Неверный факт, опечатка, нерабочая ссылка или плохой перевод.</a>
     <a href="../README.ru.md#помочь" data-issue="5-russian.yml"><strong>Поделиться лором</strong>Факт, имя или источник, которого нет в базе.</a>
     <a href="../README.ru.md#помочь" data-issue="5-russian.yml"><strong>Предложить тему</strong>Открытый вопрос, который стоит изучить.</a>
   </div>
-  <p>Ищете, чем заняться? Нажмите <b>Случайная загадка</b> в <a href="#guide-mysteries">загадках лора</a> или откройте <a href="../Research help/Gaps.md">Gaps</a>, список того, чего ещё не хватает. На GitHub ищите обращения с меткой <a href="../README.ru.md#помочь" data-label="research">research</a> или <a href="../README.ru.md#помочь" data-label="needs source">needs source</a>. <a href="../Rules.md">Rules</a> объясняет (на английском), как пишутся заметки.</p>
+  <p>Ищете, чем заняться? Нажмите <b>Удиви меня</b> в <a href="#guide-mysteries">загадках лора</a> или откройте <a href="../Research help/Gaps.md">Gaps</a>, список того, чего ещё не хватает. На GitHub ищите обращения с меткой <a href="../README.ru.md#помочь" data-label="research">research</a> или <a href="../README.ru.md#помочь" data-label="needs source">needs source</a>. <a href="../Rules.md">Rules</a> объясняет (на английском), как пишутся заметки.</p>
 </div></section>
 </main>
 
 <footer><div class="wrap">
   <p>Построено на труде добровольцев: <a href="https://krosmoz.fandom.com/fr/wiki/Wiki_Krosmoz">французская вики Krosmoz</a>, <a href="https://wakfu.wiki.gg/">вики по Wakfu</a>, Википедия, <a href="https://dofusdb.fr/">DofusDB</a> и многие другие. <a href="../Credits.md">Все, кого мы благодарим</a>.</p>
   <p>Это фанатский проект, Ankama его не создавала и не одобряла. WAKFU, DOFUS и их миры принадлежат Ankama.</p>
-  <p>Текст этой базы можно свободно использовать и менять по лицензии <a href="../LICENSE">CC BY-SA 4.0</a>. Укажите источник и делитесь своей версией на тех же условиях.</p>
+  <p>Текст этой базы можно свободно использовать и менять по лицензии <a href="../LICENSE">CC BY-SA 4.0</a>. Укажите источник и делитесь своей версией на тех же условиях. Изображения из игр принадлежат Ankama.</p>
 </div></footer>
 
 <script>
@@ -652,15 +761,15 @@ const repo = REPO || (() => {
   return owner[1] + "/" + (name && !name.endsWith(".html") ? name : location.hostname);
 })();
 
-if (repo) {
-  const base = "https://github.com/" + repo;
-  for (const a of document.querySelectorAll('a[href^="../"]')) {
-    const path = a.getAttribute("href").slice(3);
-    if (a.dataset.issue) a.href = base + "/issues/new?template=" + a.dataset.issue;
-    else if (a.dataset.label) a.href = base + "/issues?q=" + encodeURIComponent(`is:issue is:open label:"${a.dataset.label}"`);
-    else if ("repoHome" in a.dataset) a.href = base;
-    else a.href = base + (path.endsWith("/") ? "/tree/HEAD/" : "/blob/HEAD/") + path;
-  }
+// Opened from a computer there is no page address to read, so project and issue links use the
+// main repository, and links to notes keep opening the files next to this page.
+const base = "https://github.com/" + (repo || "Toru8P/KrosmozLorePoint");
+for (const a of document.querySelectorAll('a[href^="../"]')) {
+  const path = a.getAttribute("href").slice(3);
+  if (a.dataset.issue) a.href = base + "/issues/new?template=" + a.dataset.issue;
+  else if (a.dataset.label) a.href = base + "/issues?q=" + encodeURIComponent(`is:issue is:open label:"${a.dataset.label}"`);
+  else if ("repoHome" in a.dataset) a.href = base;
+  else if (repo) a.href = base + (path.endsWith("/") ? "/tree/HEAD/" : "/blob/HEAD/") + path;
 }
 
 const picks = document.querySelectorAll("[data-pick]");
@@ -685,6 +794,30 @@ const seen = new IntersectionObserver((entries) => {
   }
 }, { rootMargin: "0px 0px -30% 0px" });
 for (const scene of document.querySelectorAll(".scene")) seen.observe(scene);
+
+// Example chats: one at a time. Opening a tab plays its chat from the start.
+const tabs = [...document.querySelectorAll("#chat-tabs button")];
+const openTab = (tab, play) => {
+  for (const other of tabs) {
+    const mine = other === tab, scene = document.getElementById(other.getAttribute("aria-controls"));
+    other.setAttribute("aria-selected", mine);
+    other.tabIndex = mine ? 0 : -1;
+    scene.hidden = !mine;
+    if (play) scene.classList.toggle("on", mine);
+  }
+};
+tabs.forEach((tab, i) => {
+  tab.addEventListener("click", () => openTab(tab, true));
+  tab.addEventListener("keydown", (event) => {
+    const to = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: tabs.length - 1 }[event.key];
+    if (to === undefined) return;
+    event.preventDefault();
+    const next = tabs[(to + tabs.length) % tabs.length];
+    openTab(next, true);
+    next.focus();
+  });
+});
+openTab(tabs[0], false);
 
 for (const button of document.querySelectorAll(".again")) button.addEventListener("click", () => {
   const scene = button.closest(".scene");

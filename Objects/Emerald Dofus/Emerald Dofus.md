@@ -39,7 +39,7 @@ Laid by the wind dragon [[Aerafal]] out of love for the doll Razeriane. Listed k
 |---|---|---|---|---|---|---|
 | 1 | Egg of [[Aerafal]], linked to the air element, nicknamed the Windy One | [[Aerafal]] | Unknown | Unknown | official | [DOFUS book 750](https://api.dofusdb.fr/documents/750) (DOFUS book, via DofusDB) |
 | 2 | Past owners listed by the book: Dark Vlad, Kerub, Nomekop Wodly | [[Dark Vlad]], [[Kerubim Crepin\|Kerub]], [[Nomekop]] | Unknown | Unknown | official | [DOFUS book 750](https://api.dofusdb.fr/documents/750) (DOFUS book, via DofusDB) |
-| 3 | It overflows with infinite and eternal skies | Unknown | Unknown | Unknown | official | WAKFU 1.63 game text, key content.67.924 |
+| 3 | It overflows with infinite and eternal skies | Unknown | Unknown | Unknown | official | WAKFU 1.63 game text, document “Encyclopedia of the six Primordial Dofus” |
 
 ## Names and translations
 

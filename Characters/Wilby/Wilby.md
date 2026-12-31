@@ -15,6 +15,8 @@ status: alive
 era: "Era of Wakfu"
 first_seen: "[[WAKFU (MMORPG)]]"
 summary: "Dark Master of Srambad"
+in_wakfu: only named
+in_dofus: not checked
 ---
 # Wilby
 
@@ -24,6 +26,8 @@ summary: "Dark Master of Srambad"
 
 | | |
 |---|---|
+| In WAKFU | Named in texts. We found no place where you meet them |
+| In DOFUS | Not checked |
 | Kind | Unknown |
 | People or class | Unknown |
 | Family | Unknown |
@@ -42,11 +46,11 @@ The former leader of the Tethdrap gang spied on [[Pandora]]'s group for him. In 
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Had the former leader of the Tethdrap gang spy on Pandora's group | [[Wilby]], [[Pandora]] | To watch their movements | Before the MMO present | official | WAKFU 1.80 game text, key companionBackgroundText.3084 |
-| 2 | Decided to eliminate the group, and his spy stepped in | [[Wilby]], [[Pandora]] | Unknown | Unknown | official | WAKFU 1.80 game text, key companionBackgroundText.3084 |
-| 3 | Tamed and locked up the beast Mangelâme, alone and unarmed | [[Wilby]], Mangelâme | Unknown | Before the MMO present | official | WAKFU 1.55 game text, key content.63.2388 |
-| 4 | Followers of Captain Ekarlatte seem to be organising to overthrow him | Followers of Captain Ekarlatte | To put a "spiritual son" of the captain in his place | MMO present | official | WAKFU 1.55 game text, key content.63.2391 |
-| 5 | The plotters mean to free Mangelâme in the lower town | The plotters | To force Wilby to step in himself | MMO present | official | WAKFU 1.55 game text, key content.63.2388 |
+| 1 | Had the former leader of the Tethdrap gang spy on Pandora's group | [[Wilby]], [[Pandora]] | To watch their movements | Before the MMO present | official | WAKFU 1.80 game text, background of a sidekick |
+| 2 | Decided to eliminate the group, and his spy stepped in | [[Wilby]], [[Pandora]] | Unknown | Unknown | official | WAKFU 1.80 game text, background of a sidekick |
+| 3 | Tamed and locked up the beast Mangelâme, alone and unarmed | [[Wilby]], Mangelâme | Unknown | Before the MMO present | official | WAKFU 1.55 game text, an old quest about Wilby |
+| 4 | Followers of Captain Ekarlatte seem to be organising to overthrow him | Followers of Captain Ekarlatte | To put a "spiritual son" of the captain in his place | MMO present | official | WAKFU 1.55 game text, an old quest about Wilby |
+| 5 | The plotters mean to free Mangelâme in the lower town | The plotters | To force Wilby to step in himself | MMO present | official | WAKFU 1.55 game text, an old quest about Wilby |
 
 ## Names and translations
 
@@ -71,6 +75,5 @@ None found.
 
 ## Sources
 
-- WAKFU 1.80 game text, key companionBackgroundText.3084 ([WAKFU](https://www.wakfu.com/))
-- WAKFU 1.55 game text, key content.63.2388 ([WAKFU](https://www.wakfu.com/))
-- WAKFU 1.55 game text, key content.63.2391 ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, background of a sidekick ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.55 game text, an old quest about Wilby ([WAKFU](https://www.wakfu.com/))

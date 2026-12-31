@@ -20,7 +20,7 @@ where:
   - "[[Brakmar]]"
 why: "To stop paying the miners when the mine was empty"
 status: official
-source: "WAKFU 1.80 game text, key content.75.4726 ([WAKFU](https://www.wakfu.com/))"
+source: "WAKFU 1.80 game text, a talk about Charles-Henri ([WAKFU](https://www.wakfu.com/))"
 summary: "Charles-Henri has his miners killed when the dark carbon runs out"
 ---
 # Massacre of the Sidimote miners
@@ -51,10 +51,18 @@ The miners worked fifteen hours a day until no dark carbon was left. The section
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | The village of the miners is burned and the survivors are killed | [[Charles-Henri]], guards of Sidimotes & Co. | To stop paying miners when the dark carbon ran out | Before the MMO present | official | WAKFU 1.80 game text, key content.75.4726 |
-| 2 | The guards are locked in the Neplopolis with the bodies | [[Charles-Henri]] | To remove every witness | Right after the massacre | official | WAKFU 1.80 game text, key content.75.4727 |
-| 3 | The written order asks for no survivors and promises gold | C.H.V. | The rebel miners had a network | Before the massacre | official | WAKFU 1.80 game text, key content.67.1025 |
-| 4 | Chafers rise there under Chaferfu, until the adventurer beats him | Chaferfu, The adventurer | Unknown | MMO present | official | WAKFU 1.80 game text, key content.75.4720, content.75.4729 |
+| 1 | The village of the miners is burned and the survivors are killed | [[Charles-Henri]], guards of Sidimotes & Co. | To stop paying miners when the dark carbon ran out | Before the MMO present | official | WAKFU 1.80 game text, a talk about Charles-Henri |
+| 2 | The guards are locked in the Neplopolis with the bodies | [[Charles-Henri]] | To remove every witness | Right after the massacre | official | WAKFU 1.80 game text, a talk about Charles-Henri |
+| 3 | The written order asks for no survivors and promises gold | C.H.V. | The rebel miners had a network | Before the massacre | official | WAKFU 1.80 game text, a document about Massacre of the Sidimote miners |
+| 4 | Chafers rise there under Chaferfu, until the adventurer beats him | Chaferfu, The adventurer | Unknown | MMO present | official | WAKFU 1.80 game text, a talk about Massacre of the Sidimote miners |
+
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[Papers from the Sidimote Mines]] | Miners of Brakmar are worked to death and then removed | No |
 
 ## Names and translations
 
@@ -78,7 +86,6 @@ None found.
 
 ## Sources
 
-- WAKFU 1.80 game text, key content.75.4726 ([WAKFU](https://www.wakfu.com/))
-- WAKFU 1.80 game text, key content.75.4727 ([WAKFU](https://www.wakfu.com/))
-- WAKFU 1.80 game text, key content.67.1025 ([WAKFU](https://www.wakfu.com/))
-- WAKFU 1.80 game text, key content.75.4720, content.75.4729 ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, a talk about Charles-Henri ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, a document about Massacre of the Sidimote miners ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, a talk about Massacre of the Sidimote miners ([WAKFU](https://www.wakfu.com/))

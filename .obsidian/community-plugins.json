@@ -1,4 +1,11 @@
 [
   "lore-timeline",
-  "lore-mysteries"
+  "lore-map",
+  "lore-mysteries",
+  "lore-calendar",
+  "lore-connections",
+  "lore-quests",
+  "lore-sources",
+  "lore-report",
+  "lore-home"
 ]

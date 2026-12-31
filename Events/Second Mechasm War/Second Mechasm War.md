@@ -48,6 +48,8 @@ Follows the reactivation in -10000.
 | 1 | Orgonax and his armies ravage the colony | [[Orgonax]], [[Eliatropes]] | Orgonax hunted the Eliacube | -10000 | reported | [Krosmoz wiki FR: -10000](https://krosmoz.fandom.com/fr/wiki/-10000) |
 | 2 | The Lu-Fu fought in Orgonax's army | [[Orgonax]] | Enslaved peoples | -10000 | reported | [Krosmoz wiki FR: Orgonax](https://krosmoz.fandom.com/fr/wiki/Orgonax) |
 | 3 | [[Qilby]] is unmasked and fights the council with [[Shinonome]] | [[Qilby]], [[Shinonome]] | Unknown | -10000 | official | [Ankama timeline board, photo 1](https://wakfu.fandom.com/zh/wiki/Timeline) |
+| 4 | The attack comes with a falling rock of [[Stasis]] and flowers called Rozens that drink [[Wakfu]]. Soldiers called Lu-Fus follow and take the Wakfu of the Eliatropes | Lu-Fus, Rozens, [[Orgonax]] | They hunger for Wakfu | Time of [[Islands of Wakfu]] | official | [[Islands of Wakfu]] (2011) game text, talks and quest texts |
+| 5 | Amalama, a friend of [[Nora]] and [[Efrim]], sings against the Goddess when the Stasis has taken his voice, and calls out for [[Orgonax]] | Amalama | Stasis has taken hold of him | Time of [[Islands of Wakfu]] | official | [[Islands of Wakfu]] (2011) game text, talks of Amalama |
 
 ## Names and translations
 

@@ -51,7 +51,7 @@ The French wiki and the timeline page put season 1 in 981. It is episode 18.
 |---|---|---|---|---|---|---|
 | 1 | The group takes the name and a feather of Az as symbol | [[Az]] | To unite them | 981 | reported | [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) |
 | 2 | They split up for two quests | [[Yugo]], [[Amalia Sheran Sharm\|Amalia]] | Two goals | 981 | reported | [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) |
-| 3 | Game text calls its friends the Brotherhood's ally | [[Brotherhood of the Tofu]] | Unknown | Era of Wakfu | official | [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, key content.34.443 |
+| 3 | Game text calls its friends the Brotherhood's ally | [[Brotherhood of the Tofu]] | Unknown | Era of Wakfu | official | [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, name of the title “Ally of the Brotherhood of the Tofu” |
 | 4 | Season 1 of [[Wakfu (TV series)]] takes place | [[Yugo]], [[Adamai]], [[Nox]] | Unknown | 981 | reported | [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline), citing Ankama's studio timeline (Wakfu) |
 
 ## Names and translations
@@ -77,5 +77,5 @@ None found.
 ## Sources
 
 - [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes)
-- [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, key content.34.443
+- [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, name of the title “Ally of the Brotherhood of the Tofu”
 - [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline), citing Ankama's studio timeline (Wakfu)

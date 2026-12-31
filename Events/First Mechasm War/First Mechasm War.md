@@ -46,7 +46,7 @@ It follows the theft in -10201 and precedes the escape around -10200.
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
 | 1 | The Mechasms attack and overwhelm the Eliatropes | [[Mechasms]], [[Eliatropes]] | The stolen heart of Orgonax | -10201 to -10200 | reported | [Krosmoz wiki FR: Orgonax](https://krosmoz.fandom.com/fr/wiki/Orgonax) |
-| 2 | [[Efrim]] died in this war | [[Efrim]] | Unknown | Unknown | official | WAKFU 1.63 game text, key worldDescription.efrim |
+| 2 | [[Efrim]] died in this war | [[Efrim]] | Unknown | Unknown | official | WAKFU 1.63 game text, description of Efrim |
 
 ## Names and translations
 
@@ -71,4 +71,4 @@ None found.
 ## Sources
 
 - [Krosmoz wiki FR: Orgonax](https://krosmoz.fandom.com/fr/wiki/Orgonax)
-- WAKFU 1.63 game text, key worldDescription.efrim
+- WAKFU 1.63 game text, description of Efrim

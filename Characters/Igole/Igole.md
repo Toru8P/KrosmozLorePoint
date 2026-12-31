@@ -15,6 +15,8 @@ status: alive
 era: "Era of Wakfu"
 first_seen: "[[Wakfu (TV series)]]"
 summary: "The family dog that Nox turned into a hunting beast; later adopted as Crazy Eye."
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Igole
 
@@ -24,6 +26,8 @@ summary: "The family dog that Nox turned into a hunting beast; later adopted as 
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | Bow wow (dog) |
 | People or class | Unknown |
 | Family | Former pet of [[Galanthe]] and the children |
@@ -33,6 +37,14 @@ summary: "The family dog that Nox turned into a hunting beast; later adopted as 
 | Died | Unknown |
 | Powers | Speed, swallowing by suction |
 | Appears in | [[Wakfu (TV series)]], [[Noximilien the Watchmaker (special)]] |
+
+## In the games
+
+| The model in Waven | The portrait |
+|---|---|
+| ![Igole in Waven](<Igole - Waven model.webp>) | ![Igole's portrait in Waven](<Igole - Waven dialogue.webp>) |
+
+*Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files. In Waven, the hero of the player can summon this character in a fight, as a companion. You do not play as them.*
 
 ## Story
 
@@ -47,6 +59,14 @@ summary: "The family dog that Nox turned into a hunting beast; later adopted as 
 | 3 | Hunts [[Yugo]] and [[Adamai]] and swallows [[Adamai]] | [[Igole]] | Nox's orders | 981 | reported | [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) |
 | 4 | Is nursed by Lotie and renamed Crazy Eye | [[Igole]] | He was hurt after a fall | 981 | reported | [Wakfu wiki: Igôle](https://wakfu.fandom.com/wiki/Igôle) |
 | 5 | Looks like a different animal in the special | [[Igole]] | Another art style | Unknown | reported | [Wakfu wiki: Igôle](https://wakfu.fandom.com/wiki/Igôle) |
+
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[Almanax - Every Day of the Year\|Almanax, 9 Flovor]] | The power of the [[Eliacube]] made [[Igole\|Igol]] a killing machine that also turned against [[Nox]] | No |
 
 ## Names and translations
 

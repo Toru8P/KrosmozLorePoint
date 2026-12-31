@@ -8,7 +8,7 @@ severity: major
 version_a: "Ogrest sets off in 788 and succeeds; the Chaos starts in 789"
 source_a: "[Krosmoz.com (Ankama, archived): La quête des 6 Dofus](https://web.archive.org/web/2016/http://www.krosmoz.com/fr/4-dofus/10-geste-ogrest/86-quete-6-dofus)"
 version_b: "In the year 665, while Ogrest was on his quest for the 6 Primordial Dofus, balance was already disturbed"
-source_b: "WAKFU 1.63 game text, key content.67.835"
+source_b: "WAKFU 1.63 game text, extracts from a history of the world"
 official_answer: "None found"
 suggestion: "Check whether the WAKFU text is an in-world chronicle that is wrong on purpose, or a typo for another year"
 ruling: open
@@ -31,7 +31,7 @@ Source: [Krosmoz.com (Ankama, archived): La quête des 6 Dofus](https://web.arch
 
 A WAKFU 1.63 game text says that in 665, while [[Ogrest]] was on the quest, conflicts and fake Dofus spread before the Chaos.
 
-Source: WAKFU 1.63 game text, key content.67.835
+Source: WAKFU 1.63 game text, extracts from a history of the world
 
 ## Possible explanations
 
@@ -39,7 +39,7 @@ Official: none found. The WAKFU text is a fragment with a missing start.
 
 ## What the owner could check
 
-The WAKFU book of the chaos (content.67.835 and 836) in the game, and any Ankama Live article on the Ogrest timeline.
+The WAKFU book of the chaos (extracts from a history of the world) in the game, and any Ankama Live article on the Ogrest timeline.
 
 ## Added from Ankama's timeline board
 

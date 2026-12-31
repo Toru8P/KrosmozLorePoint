@@ -44,9 +44,11 @@ The year comes from [WAKFU wiki.gg: Timeline](https://wakfu.wiki.gg/wiki/Timelin
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
 | 1 | In the story of [[WAKFU (MMORPG)]], Pandora makes a time loop that stops time from moving on | [[Pandora]] | Unknown | 977 | reported | [WAKFU wiki.gg: Timeline](https://wakfu.wiki.gg/wiki/Timeline) |
-| 2 | The adventurer, not Pandora, enters the loop and becomes a prisoner of 977 | The adventurer | Only a change of time could beat the [[Last Voyager]] | 977 | official | WAKFU 1.80 game text, key quest.chuchoku.07.16, quest.chuchoku.07.182, quest.chuchoku.07.188, content.75.5152 |
-| 3 | The idea was Pandora's, but she had planned to do it herself | [[Pandora]] | To win time before the [[Eliocalypse]] | 977 | official | WAKFU 1.80 game text, key content.75.5137, content.75.5142, content.75.5143, content.76.12300 |
-| 4 | For the world one year passes, for the adventurer perhaps several centuries, until the energy of the Dofus runs out | [[Pandora]], The adventurer | Unknown | From 977 | official | WAKFU 1.80 game text, key content.75.5154 |
+| 2 | The adventurer, not Pandora, enters the loop and becomes a prisoner of 977 | The adventurer | Only a change of time could beat the [[Last Voyager]] | 977 | official | WAKFU 1.80 game text, scene in the Shhhudoku Kingdom and talk of Pandora |
+| 3 | The idea was Pandora's, but she had planned to do it herself | [[Pandora]] | To win time before the [[Eliocalypse]] | 977 | official | WAKFU 1.80 game text, talk of Pandora and answer of the hero in a talk about Who made the time loop of 977 |
+| 4 | For the world one year passes, for the adventurer perhaps several centuries, until the energy of the Dofus runs out | [[Pandora]], The adventurer | Unknown | From 977 | official | WAKFU 1.80 game text, talk of Pandora |
+| 5 | At each year's end the adventurer goes back to early 977, and what they changed by their own direct actions stays changed: a felled tree stays felled | The hero | Unknown | 977 | official | WAKFU 1.94 game text, narration to the adventurer at the portal ([WAKFU](https://www.wakfu.com/)) |
+| 6 | The hero realises that the whole Krosmoz, every world and dimension, has been overtaken by alternate consciousnesses, while the hero stays unaffected | The hero | The hero is an exception to the phenomenon | MMO present | official | WAKFU 1.94 game text, narration to the adventurer at the portal ([WAKFU](https://www.wakfu.com/)) |
 
 ## Names and translations
 
@@ -71,6 +73,7 @@ None found.
 ## Sources
 
 - [WAKFU wiki.gg: Timeline](https://wakfu.wiki.gg/wiki/Timeline)
-- WAKFU 1.80 game text, key quest.chuchoku.07.16, quest.chuchoku.07.182, quest.chuchoku.07.188, content.75.5152 ([WAKFU](https://www.wakfu.com/))
-- WAKFU 1.80 game text, key content.75.5137, content.75.5142, content.75.5143, content.76.12300 ([WAKFU](https://www.wakfu.com/))
-- WAKFU 1.80 game text, key content.75.5154 ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, scene in the Shhhudoku Kingdom and talk of Pandora ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, talk of Pandora and answer of the hero in a talk about Who made the time loop of 977 ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, talk of Pandora ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.94 game text: talks, scenes and quests, in English and French ([WAKFU](https://www.wakfu.com/))

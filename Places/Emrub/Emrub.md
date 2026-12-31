@@ -25,7 +25,7 @@ summary: "Timeless dimension where the Eliatrope children wait"
 |---|---|
 | Part of | [[Krosmoz]] |
 | Ruler | [[Balthazar]] (guardian) |
-| Inhabitants | Eliatrope children |
+| Inhabitants | Eliatrope children: [[Children of Emrub]] |
 | Founded | Unknown |
 | Fate | Still inhabited |
 | State in the Dofus era | Unknown |
@@ -41,8 +41,19 @@ summary: "Timeless dimension where the Eliatrope children wait"
 |---|---|---|---|---|---|---|
 | 1 | A dimension where time does not exist | Unknown | Unknown | Unknown | reported | [WAKFU wiki.gg: Emrub](https://wakfu.wiki.gg/wiki/Emrub) |
 | 2 | Home to thousands of orphaned Eliatrope children | [[Balthazar]] | To shelter them from [[Orgonax]] | -10000 | reported | [WAKFU wiki.gg: Emrub](https://wakfu.wiki.gg/wiki/Emrub) |
-| 3 | The Archives mention sending the children back to the dimension that kept them safe | [[Balthazar]], [[Yugo]] | A new catastrophe | Unknown | official | WAKFU 1.63 game text, key content.67.912 |
+| 3 | The Archives mention sending the children back to the dimension that kept them safe | [[Balthazar]], [[Yugo]] | A new catastrophe | Unknown | official | WAKFU 1.63 game text, document “A New Catastrophe” |
 | 4 | In the manga the children sleep in a Wakfu tree protected by the cube | [[Balthazar]] | He feared the outside world | 983 | reported | [Krosmoz wiki FR: Baltazar](https://krosmoz.fandom.com/fr/wiki/Baltazar) |
+| 5 | Balthazar says that he made Emrub to protect his children. N says that it never existed and is an illusion | [[Balthazar]], [[N]] | They quarrel about the truth | First version of [[Wakfu The Guardians]] | reported | [[Wakfu The Guardians]], first version, French game text in the files of [[ASHES]] |
+| 6 | It breaks into islands, and the children wake up there without their memories | [[N]], [[Balthazar]], [[Children of Emrub]] | The fight of N and Balthazar | Second version of [[Wakfu The Guardians]] | reported | [[Wakfu The Guardians]], second version, French game text in the files of [[ASHES]] |
+| 7 | A pillar of Balthazar stands in the city Aspira and may show the way out | Cyd, Enola, [[Balthazar]] | A phrase on it says that the key is in Emrub | Second version of [[Wakfu The Guardians]] | reported | [[Wakfu The Guardians]], second version, French game text in the files of [[ASHES]] |
+
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[Almanax - Every Day of the Year\|Almanax, 23 Javian]] | Boa is the best of the children on [[Emrub]] at Wakfung, but too modest to be called master | No |
 
 ## Names and translations
 
@@ -58,7 +69,7 @@ None found.
 
 ## Community
 
-None found.
+- [[ASHES]]: a fan project whose wiki tells a long, unproven story about [[N]], Emrub and Balthazar.
 
 ## Not known
 
@@ -67,4 +78,4 @@ None found.
 ## Sources
 
 - [WAKFU wiki.gg: Emrub](https://wakfu.wiki.gg/wiki/Emrub)
-- WAKFU 1.63 game text, key content.67.912
+- WAKFU 1.63 game text, document “A New Catastrophe”

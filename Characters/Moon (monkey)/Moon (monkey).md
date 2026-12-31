@@ -15,6 +15,8 @@ status: unknown
 era: "Era of Wakfu"
 first_seen: "[[Wakfu (TV series)]]"
 summary: "Small monkey god of the Kanniballs with a great hammer."
+in_wakfu: met
+in_dofus: met
 ---
 # Moon (monkey)
 
@@ -24,6 +26,8 @@ summary: "Small monkey god of the Kanniballs with a great hammer."
 
 | | |
 |---|---|
+| In WAKFU | You meet them |
+| In DOFUS | You meet them |
 | Kind | A benevolent god, a smart monkey |
 | People or class | Unknown |
 | Family | Unknown |
@@ -33,6 +37,25 @@ summary: "Small monkey god of the Kanniballs with a great hammer."
 | Died | Unknown |
 | Powers | A hammer that raises totem towers |
 | Appears in | [[Wakfu (TV series)]] S1E14 |
+
+## In the games
+
+| The model | When you talk to them |
+|---|---|
+| ![Moon in WAKFU](<Moon (monkey) - WAKFU model.webp>) | ![Moon's portrait in WAKFU](<Moon (monkey) - WAKFU dialogue.webp>) |
+
+*Pictures: WAKFU 1.80, © Ankama. Not under the vault's license. The model was put together from the game's files, and the portrait is the one kept there for dialogues.*
+
+| The picture in DOFUS |
+|---|
+| ![Moon (monkey) in DOFUS](<Moon (monkey) - DOFUS picture.webp>) |
+
+*Picture: DOFUS 1.24, July 2008, © Ankama. Not under the vault’s license. Drawn from the game’s own file. The file has only a number: players told us the name.*
+
+| Game and version | Where you meet them | Name of the map | What they do there | What they tell you |
+|---|---|---|---|---|
+| WAKFU 1.80 | [[Moon Island]] | Top of Giant Totem | Fights his own shadow, together with the hero | He has beaten his shadow once, protects the land from it and asks the hero for help |
+| DOFUS 1.24 | [[Moon Island]] | Unknown | You can talk to them | Unknown |
 
 ## Story
 
@@ -45,6 +68,12 @@ summary: "Small monkey god of the Kanniballs with a great hammer."
 | 1 | Is worshipped by the Kanniballs | [[Moon (monkey)\|Moon]] | Godly power | Era of Wakfu | reported | [Krosmoz FR wiki: Île de Moon](https://krosmoz.fandom.com/fr/wiki/Île_de_Moon) |
 | 2 | Owns a hammer that summons tiki totems | [[Moon (monkey)\|Moon]] | Unknown | 981 | reported | [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) |
 | 3 | Helps restore [[Botan Ficus]] | [[Moon (monkey)\|Moon]] | Unknown | 981 | reported | [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) |
+| 4 | Has a dark side, Darkli Moon. In time of danger he let it loose on thieves, who were shut away on top of holy totems | [[Moon (monkey)\|Moon]] | To protect the Kanniball village | MMO present | official | WAKFU 1.80 game text, talk of [[Botan Ficus]] ([WAKFU](https://www.wakfu.com/)) |
+| 5 | Lives beyond the Great Door in the north of the island. It opens only after a great ritual that is seldom held | [[Moon (monkey)\|Moon]] | Unknown | MMO present | official | WAKFU 1.80 game text, talk of [[Botan Ficus]] ([WAKFU](https://www.wakfu.com/)) |
+| 6 | His evil double, Sham Moon, slips past his watch and says that he is replacing him. In the fight the double fuses their two bodies and takes control | [[Moon (monkey)\|Moon]], Sham Moon | Unknown | MMO present | official | WAKFU 1.80 game text, words of the two in the fights beyond the Great Door ([WAKFU](https://www.wakfu.com/)) |
+| 7 | Fighting his dark double, Moon says that he has beaten him once before. The double answers that Moon cheated that time | Moon, Darkli Moon | Unknown | MMO present | official | WAKFU 1.80 game text, words of Moon and his double in a fight ([WAKFU](https://www.wakfu.com/)) |
+| 8 | It is said that the god Moon created Moon Island and took flesh as the chief of its people to watch over it | [[Moon (monkey)\|Moon]] | To watch over the island | Unknown | official | DOFUS 1.24 (July 2008) game text, talk of a holiday agent and of a castaway on Moon Island ([DOFUS](https://www.dofus.com/)) |
+| 9 | [[Moon (monkey)\|Moon]] says he sometimes gets bored up in his tree with only plants and Dough-Doughs for company, and warns that visitors who stay too long upset his worshippers | [[Moon (monkey)\|Moon]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Moon Meeting](https://dofuswiki.fandom.com/wiki/Moon_Meeting) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -68,5 +97,7 @@ None found.
 
 ## Sources
 
+- DOFUS 1.24 (July 2008), the list of the people and monsters of the game ([DOFUS](https://www.dofus.com/))
 - [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes)
 - [Krosmoz FR wiki: Île de Moon](https://krosmoz.fandom.com/fr/wiki/Île_de_Moon)
+- [DOFUS quest dialogue: Moon Meeting](https://dofuswiki.fandom.com/wiki/Moon_Meeting) (game text copied on the Dofus Wiki)

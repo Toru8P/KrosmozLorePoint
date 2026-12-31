@@ -15,6 +15,8 @@ status: alive
 era: "Era of Wakfu"
 first_seen: "[[Wakfu (TV series)]]"
 summary: "Very old, very stingy Enutrof treasure hunter and Alibert's old partner who guides Yugo."
+in_wakfu: met
+in_dofus: not checked
 ---
 # Ruel Stroud
 
@@ -24,6 +26,8 @@ summary: "Very old, very stingy Enutrof treasure hunter and Alibert's old partne
 
 | | |
 |---|---|
+| In WAKFU | You meet them |
+| In DOFUS | Not checked |
 | Kind | Unknown |
 | People or class | [[Enutrofs\|Enutrof]] (demigod, season 3) |
 | Family | [[Moumoune Stroud]] (grandmother), [[Arpagone]] (estranged wife or fiancee) |
@@ -32,7 +36,32 @@ summary: "Very old, very stingy Enutrof treasure hunter and Alibert's old partne
 | Born | About 770, birthday 8 July |
 | Died | Unknown |
 | Powers | Shovel fighting, a Haven Bag with a huge room, earth magic |
-| Appears in | [[Wakfu (TV series)]], [[Wakfu (manga)]] |
+| Appears in | [[Wakfu (TV series)]], [[Wakfu (manga)]], [[Waven]] |
+
+## In the games
+
+| The model | When you talk to them |
+|---|---|
+| ![Ruel Stroud in WAKFU](<Ruel Stroud - WAKFU model.webp>) | ![Ruel Stroud's portrait in WAKFU](<Ruel Stroud - WAKFU dialogue.webp>) |
+
+*Pictures: WAKFU 1.80, © Ankama. Not under the vault's license. The model was put together from the game's files, and the portrait is the one kept there for dialogues.*
+
+| The model in Waven | When you talk to them | As a Drhellzerker |
+|---|---|---|
+| ![Ruel Stroud in Waven](<Ruel Stroud - Waven model.webp>) | ![Ruel Stroud speaks in Waven](<Ruel Stroud - Waven dialogue.webp>) | ![Ruel Stroud in Waven, as a Drhellzerker](<Ruel Stroud - Waven look 2.webp>) |
+
+*Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files. In Waven, the hero of the player can summon this character in a fight, as a companion. You do not play as them.*
+
+| Game and version | Where you meet them | Name of the map | What they do there | What they tell you |
+|---|---|---|---|---|
+| WAKFU 1.80 | [[Astrub]] | Astrub | Hunts a thief together with the hero | The hero could make a bounty hunter |
+
+### Quests
+
+| Quest | The reason | What you are asked to do | What you get |
+|---|---|---|---|
+| [[The hunt for the kama thief (quest)\|The hunt for the kama thief]] | A thief lost kamas on the way, and there is a bounty | Follow the trail with Ruel to the hideout of [[Ogrest's Cult]] and find the guilty one of three | 10,808 experience |
+| [[First Bounty (quest)\|First Bounty]] | The thief is with the guard | Meet Ruel in front of the bounty board | the title Bounty Hunter, an emote, 3,000 kamas, 7,000 experience |
 
 ## Story
 
@@ -42,15 +71,45 @@ summary: "Very old, very stingy Enutrof treasure hunter and Alibert's old partne
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Comes from a family of shovel users who turned to earning and guarding kamas; still has a heart of gold | [[Ruel Stroud\|Ruel]] | Unknown | Era of Wakfu | official | [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, key content.133.5 |
-| 2 | Has trouble with drhellers, as a game quest shows | [[Ruel Stroud\|Ruel]] | Unknown | Era of Wakfu | official | [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, key quest.ruel.phorreur.cine.13 |
+| 1 | Comes from a family of shovel users who turned to earning and guarding kamas; still has a heart of gold | [[Ruel Stroud\|Ruel]] | Unknown | Era of Wakfu | official | [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, description card of Ruel Stroud |
+| 2 | Has trouble with drhellers, as a game quest shows | [[Ruel Stroud\|Ruel]] | Unknown | Era of Wakfu | official | [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, scene with Ruel Stroud |
 | 3 | Junior's Collar once sat around the neck of Ruel's drheller | [[Ruel Stroud\|Ruel]], [[Kamasu-Tar Junior]] | Unknown | Unknown | official | [[WAKFU (MMORPG)]]: WAKFU 1.94 item text, item 21534 |
-| 4 | Once hired a mercenary to find a Dofus-era treasure in drheller tunnels on [[Mount Zinit]] | [[Ruel Stroud\|Ruel]] | Loot | Era of Wakfu; no year | official | [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, key content.67.889 |
+| 4 | Once hired a mercenary to find a Dofus-era treasure in drheller tunnels on [[Mount Zinit]] | [[Ruel Stroud\|Ruel]] | Loot | Era of Wakfu; no year | official | [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, a document about Ruel Stroud |
 | 5 | Is born about 770, raised by [[Moumoune Stroud]] | [[Ruel Stroud\|Ruel]] | Unknown | About 770 | reported | [Krosmoz FR wiki: Ruel Stroud](https://krosmoz.fandom.com/fr/wiki/Ruel_Stroud) |
 | 6 | Leaves [[Arpagone]] rather than pay for a family | [[Ruel Stroud\|Ruel]] | Greed | Before 981 | reported | [Wakfu wiki: Ruel Stroud](https://wakfu.fandom.com/wiki/Ruel_Stroud) |
 | 7 | Is 211 in season 1 | [[Ruel Stroud\|Ruel]] | Unknown | 981 | reported | [Wakfu wiki: Ruel Stroud](https://wakfu.fandom.com/wiki/Ruel_Stroud) |
 | 8 | Adopts [[Kamasu-Tar Junior]] after escaping a Sadida prison | [[Ruel Stroud\|Ruel]] | Junior saved him | 981 | reported | [Wikipedia: Wakfu (TV series)](https://en.wikipedia.org/wiki/Wakfu_(TV_series)) |
 | 9 | Destroys [[XII Razortime]] with [[Joris Jurgen\|Joris]] | [[Ruel Stroud\|Ruel]], [[Joris Jurgen\|Joris]] | To stop the army | 981 | reported | [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) |
+| 10 | Has a birthday on 8 July. The page names no source, see [[Birthdays]] | [[Ruel Stroud]] | Unknown | Every year | reported | [WAKFU wiki (wiki.gg): Ruel Stroud](https://wakfu.wiki.gg/wiki/Ruel_Stroud) |
+| 11 | Had his Haven Bag torn from his arms by a bomb blast near Zinit. Rascal, King of the Drhellers, is said to live in a stolen Haven Bag hidden there | [[Ruel Stroud]], Rascal | A bomb went off in the Drheller tunnels | MMO present | official | WAKFU 1.80 game text, talk about Ruel's Haven Bag on [[Mount Zinit]] ([WAKFU](https://www.wakfu.com/)) |
+| 16 | An explosion caused by Yoh Low, of the [[Mount Zinit]] Mercenary Post, sent [[Ruel Stroud]] flying off to nobody knows where | [[Ruel Stroud]], Yoh Low | Unknown | MMO present | official | WAKFU 1.80 game text, quest “Mount Zinit - Lower Slope - Contract Rank 3 - Father Drheller” ([WAKFU](https://www.wakfu.com/)) |
+| 12 | Mercenaries say that [[Drhellers]] have settled in the Stroud manor in [[Bonta]], and that [[Ruel Stroud\|Ruel]]’s Haven Bag leads straight to Kara | [[Ruel Stroud]], [[Drhellers]] | The Drhellers found out about the Haven Bag | MMO present | official | WAKFU 1.80 game text, quest “Mount Zinit - Lower Slope - Contract Rank 3 - Father Drheller” ([WAKFU](https://www.wakfu.com/)) |
+| 13 | Yoh Low, treasurer and bookkeeper of the Mercenary Post, vanished after leaving with [[Ruel Stroud\|Ruel]], who had come to hire a mercenary and would not pay in advance | Yoh Low, [[Ruel Stroud]] | Ruel wanted to talk in secret about an adventure | Three weeks before the task, MMO present | official | WAKFU 1.80 game text, quest “Mount Zinit - Lower Slope - Contract Rank 1 - Maintenance” ([WAKFU](https://www.wakfu.com/)) |
+| 14 | An unnamed speaker says the Strouds are the most important, and above all the richest, family of the Village of the Winds | Strouds | Unknown | MMO present | official | WAKFU 1.80 game text, talk about the Stroud family, speaker unnamed ([WAKFU](https://www.wakfu.com/)) |
+| 15 | An unnamed speaker says they lived in luxury in [[Bonta]] and lost it all when the Stroud family threw them out on the street | Strouds, unnamed speaker | Unknown | Before the MMO present | official | WAKFU 1.80 game text, talk about the Chafers of the Brakmar mines, speaker not named ([WAKFU](https://www.wakfu.com/)) |
+| 17 | He finds the god Enutrof in a chest on the beach of [[Astrub]] | [[Ruel Stroud]], [[Enutrof (god)\|Enutrof]], [[Kamasu-Tar Junior]] | [[Kamasu-Tar Junior]] smelled something and got lost | Waven era, about 1010 | official | Waven game text, the scene [[Waven - Ruel finds Enutrof in a chest]] ([Waven](https://www.waven-game.com)) |
+| 18 | He is taken in the tunnels under [[Brakmar]] and nearly becomes an offering to the Chest-King. His grandmother saves him | [[Ruel Stroud]], [[Moumoune Stroud]] | Unknown | Waven era, about 1010 | official | Waven game text, the scene [[Waven - Moumoune and the cult of the Chest-King]] ([Waven](https://www.waven-game.com)) |
+| 19 | In a special fight [[Goultard]] calls [[Ruel Stroud]] to help him against [[Ignemikhal]] | [[Goultard]], [[Ruel Stroud]], [[Ignemikhal]] | The dragon is a very strong opponent | MMO present | official | WAKFU 1.94 game text, help page about the fight against Ignemikhal ([WAKFU](https://www.wakfu.com/)) |
+
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[Posters of the Nations and Early Adventure Reports]] | How the four nations advertise, and what adventurers brought home from their caves | No |
+| [[Almanax - Every Day of the Year\|Almanax, 25 Javian]] | [[Ruel Stroud]] once faked his own death to get a treasure in a cemetery | No |
+| [[Almanax - Every Day of the Year\|Almanax, 15 Flovor]] | The friends of [[Ruel Stroud]] think that he already lived at the time of [[Ogrest's Chaos]] | No |
+| [[Almanax - Every Day of the Year\|Almanax, 6 Maysial]] | When [[Ruel Stroud]] crushed a [[Noxines\|Noxine]], a giant tree grew in the middle of [[Emelka]] | No |
+
+## Dialogues
+
+| Transcription | Work | With whom | What it is about |
+|---|---|---|---|
+| [[MaxiMini - Vinz challenges the riders]] | [[MaxiMini]] | [[Yugo]], [[Evangelyne]] | He has no money left, and rides against Vinz. A joke, no part of the story |
+| [[Waven - Ruel finds Enutrof in a chest]] | [[Waven]] | [[Enutrof (god)]], [[Evangelyne]] | Enutrof is found in a chest |
+| [[Waven - Moumoune and the cult of the Chest-King]] | [[Waven]] | [[Moumoune Stroud]], [[Evangelyne]] | She uncovers the cult of Brakmar |
+| [[Waven - Mirage is unmasked]] | [[Waven]] | [[Mirage]], [[Evangelyne]], [[Enutrof (god)]], [[Moumoune Stroud]] | The false Enutrof is uncovered |
 
 ## Names and translations
 
@@ -62,6 +121,7 @@ None found.
 
 ## Canon conflicts
 
+- [[Birthdays on two fan pages]]
 - [[Who destroyed XII Razortime]]
 
 ## Community
@@ -74,7 +134,9 @@ None found.
 
 ## Sources
 
-- [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, key content.133.5
+- [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, description card of Ruel Stroud
 - [Krosmoz FR wiki: Ruel Stroud](https://krosmoz.fandom.com/fr/wiki/Ruel_Stroud): birth and youth
 - [Wakfu wiki: Ruel Stroud](https://wakfu.fandom.com/wiki/Ruel_Stroud): biography
 - [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes): episodes
+- [WAKFU wiki (wiki.gg): Ruel Stroud](https://wakfu.wiki.gg/wiki/Ruel_Stroud)
+- WAKFU 1.94 game text: talks, scenes, items and quests, in English and French ([WAKFU](https://www.wakfu.com/))

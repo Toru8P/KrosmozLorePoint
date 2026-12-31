@@ -15,6 +15,8 @@ status: alive
 era: "Age of the Dofus"
 first_seen: "[[Goultard the Barbarian]]"
 summary: "Iop demigod, Percedal's master, who becomes the Iop god at the end of season 2."
+in_wakfu: met
+in_dofus: named
 ---
 # Goultard
 
@@ -24,6 +26,8 @@ summary: "Iop demigod, Percedal's master, who becomes the Iop god at the end of 
 
 | | |
 |---|---|
+| In WAKFU | You meet them |
+| In DOFUS | Named in quests or books. Nobody has checked if you can meet them |
 | Kind | Demigod, later god |
 | People or class | [[Iops\|Iop]] |
 | Family | Cabotine (mother); the Iop god (father), reborn as [[Percedal]]; three wives and his children, killed by [[Katar]]; beloved [[Algathe]] |
@@ -32,11 +36,38 @@ summary: "Iop demigod, Percedal's master, who becomes the Iop god at the end of 
 | Born | -1111 |
 | Died | Unknown |
 | Powers | Godly strength, a chain sword, the alternate personality Dark Vlad |
-| Appears in | [[Goultard the Barbarian]], [[Wakfu (TV series)]] S1E22 and S2E23-26 |
+| Appears in | [[Goultard the Barbarian]], [[Wakfu (TV series)]] S1E22 and S2E23-26, [[Waven]] |
+
+## In the games
+
+| The model | When you talk to them |
+|---|---|
+| ![Goultard in WAKFU](<Goultard - WAKFU model.webp>) | ![Goultard's portrait in WAKFU](<Goultard - WAKFU dialogue.webp>) |
+
+*Pictures: WAKFU 1.80, © Ankama. Not under the vault's license. The model was put together from the game's files, and the portrait is the one kept there for dialogues.*
+
+| The model in Waven | When you talk to them |
+|---|---|
+| ![Goultard in Waven](<Goultard - Waven model.webp>) | ![Goultard speaks in Waven](<Goultard - Waven dialogue.webp>) |
+
+*Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files. In Waven, the hero of the player can summon this character in a fight, as a companion. You do not play as them.*
+
+| Game and version | Where you meet them | Name of the map | What they do there | What they tell you |
+|---|---|---|---|---|
+| WAKFU 1.80 | [[Dementya]], in the [[Shustuft Crust]] | Dementya | Trains the hero there | He guesses that the whole island is one single [[Shushus\|Shushu]] |
+
+### Quests
+
+| Quest | The reason | What you are asked to do | What you get |
+|---|---|---|---|
+| [[Three Little Kitties I to III (quest)\|Three Little Kitties I to III]] | The hero looks for a piece of [[Rushu]]'s key, and nothing in Dementya is stable | Defeat ten Streyes, study the steles in strange places, defeat Dementya and talk to him again | 36 Infernal Token, 480,181,818 experience |
+| [[Percedal's Training (quest)\|Percedal's Training]] | Goultard has taken [[Percedal]] as a pupil | Go and fight a given monster beside Percedal | 1 Almoken and up to 8,164 experience for each monster |
 
 ## Story
 
 In the [[DOFUS (MMORPG)]] books he is a rowdy boy of Gisgoul who drove off the monster Lagoon. His wider life fills the short film [[Goultard the Barbarian]] and [[DOFUS (MMORPG)]] quests. In [[Wakfu (TV series)]] he returns from the grave to help [[Percedal]] tame [[Rubilax]]. At the [[Crimson Claw Archipelago]] he fights [[Rushu]] as the new Iop god and drags him back through the portal.
+
+In WAKFU 1.94: [[Goultard trains Percedal in Astrub]].
 
 ## Facts
 
@@ -56,10 +87,43 @@ In the [[DOFUS (MMORPG)]] books he is a rowdy boy of Gisgoul who drove off the m
 | 12 | He stopped Rushu's first invasion in the personality of [[Dark Vlad]] | [[Goultard]], [[Rushu]] | Rushu broke the pact to invade | 24 | official | [krosmoz.com: L'invasion des Shushus de Rushu](http://web.archive.org/web/20161017150941/http://www.krosmoz.com/fr/4-dofus/6-confrontation-bien-mal/79-invasion-shushus-rushu) |
 | 13 | He is immortal and made several personalities, Dark Vlad and Vald among them | [[Goultard]], [[Dark Vlad]] | To bear eternity, as the page suggests | Unknown | official | [krosmoz.com: Goultard](http://web.archive.org/web/20160821045917/http://www.krosmoz.com/fr/3-primitive/1-genese/82-arty-vald/64-goultard) |
 | 14 | The defeated Rushu lies under his feet and serves him as a foot rest | [[Goultard]], [[Rushu]] | Rushu lost their long fight | 988 | reported | [Krosmoz wiki FR: Rushu](https://krosmoz.fandom.com/fr/wiki/Rushu) |
-| 15 | Trains the adventurer in the territory of Dementya and guesses that the whole island is one Shushu | [[Goultard]], The adventurer, [[Dementya]] | All the eyes there seem to belong to one being | MMO present | official | WAKFU 1.80 game text, key content.75.5355, content.75.5368, content.63.4987 |
-| 16 | Has a small illness and thinks of a few quiet years, or of visiting Rushu | [[Goultard]] | Unknown | MMO present, while Dally is almost old enough to travel | official | WAKFU 1.80 game text, key content.75.5378, content.75.5379 |
+| 15 | Trains the adventurer in the territory of Dementya and guesses that the whole island is one Shushu | [[Goultard]], The adventurer, [[Dementya]] | All the eyes there seem to belong to one being | MMO present | official | WAKFU 1.80 game text, a talk about Goultard, talk of Goultard and quest “Three Little Kitties I” |
+| 16 | Has a small illness and thinks of a few quiet years, or of visiting Rushu | [[Goultard]] | Unknown | MMO present, while Dally is almost old enough to travel | official | WAKFU 1.80 game text, talk of Goultard |
 | 17 | When Dark Vlad is beaten, with Prysmaradoth's talisman as the key, Goultard is freed and calls Dark Vlad Goultard's evil double | [[Goultard]], [[Dark Vlad]] | Unknown | Unknown | reported | [DOFUS quest dialogue: A Trip Back in Time](https://dofuswiki.fandom.com/wiki/A_Trip_Back_in_Time) (game text copied on the Dofus Wiki) |
 | 18 | Freed of Dark Vlad, Goultard gives up the Emerald Dofus because it brings back bad memories | [[Goultard]], [[Emerald Dofus]] | Unknown | Unknown | reported | [DOFUS quest dialogue: A Trip Back in Time](https://dofuswiki.fandom.com/wiki/A_Trip_Back_in_Time) (game text copied on the Dofus Wiki) |
+| 19 | A rumour says that he saw [[Brakmar]] destroyed at least twice, mostly worked for [[Bonta]], and in a dark time of his life killed whole Bontarian regiments | [[Goultard]] | Unknown | Long before [[Ogrest's Chaos]] | reported | WAKFU 1.80 game text, a rumour sold by Tonguetwist in Brakmar ([WAKFU](https://www.wakfu.com/)) |
+| 20 | His card in the game gives [[Gisgoul]] as his place of birth | [[Goultard]], [[Gisgoul]] | Unknown | Unknown | official | WAKFU 1.80 game text, the card about him ([WAKFU](https://www.wakfu.com/)) |
+| 21 | When the demon Médoroziam possesses him, [[Goultard]] kills the greatest warriors and also attacks innocent people | [[Goultard]], [[Mongrelamus]] | He can no longer tell good from bad | Unknown | official | [krosmaster.com (Ankama, archived): Goultard, barbarian](https://web.archive.org/web/20151116222856/http://www.krosmaster.com/fr/figurines/42-goultard-barbare) |
+| 22 | He saves a survivor from a Shushu that would have taken over their body, and brings them to [[Astrub]] | [[Goultard]], the hero of the player | Unknown | Waven era, about 1010 | official | Waven game text, talks of Goultard at the start of the game ([Waven](https://www.waven-game.com)) |
+| 23 | He kept the powers of the god Iop | [[Goultard]], [[Iop (god)\|Iop]] | Unknown | After 990 | official | Waven game text, the text about the god Iop in the Temple of Scriptures ([Waven](https://www.waven-game.com)) |
+| 24 | He hunts the Major Shushus Dambala, Abral, Molar and Arpok from island to island, and finds out that [[Diobla]] brings them back to life | [[Goultard]], [[Diobla]] | [[Evangelyne]] asked for his help | Waven era, about 1010 | official | Waven game text, the scene [[Waven - Goultard hunts the Major Shushus]] ([Waven](https://www.waven-game.com)) |
+| 25 | Was a friend of the hunter [[Karn]] for a time, Karn says. It ended when Karn tried to bite his triceps | [[Goultard]], [[Karn]] | Unknown | Unknown | official | [Karn, Founder of the Guild of Hunters](https://api.dofusdb.fr/documents/539) (DOFUS book, via DofusDB) |
+| 26 | In the new Astrub opening the hero finds Goultard by the sound of fighting at a fishermen's hamlet south of the city | [[Goultard]] | Unknown | MMO present | official | WAKFU 1.94 game text, Astrub opening scene ([WAKFU](https://www.wakfu.com/)) |
+| 27 | In Astrub young Percedal is Goultard's disciple; Goultard calls him Daldal (French Pipoune) | [[Percedal]], [[Goultard]] | Unknown | MMO present | official | WAKFU 1.94 game text, talk of Goultard ([WAKFU](https://www.wakfu.com/)) |
+| 28 | Goultard quickly brings down a gigantic Nekark, leaving Percedal none of the fight, and then says the Fishermen's Hamlet will be calmer thanks to his two helpers | [[Goultard]], [[Percedal]] | Unknown | MMO present | official | WAKFU 1.94 game text, scene and talk in Astrub ([WAKFU](https://www.wakfu.com/)) |
+| 29 | Goultard goes back to training Percedal alone, finding two full-time disciples too much | [[Goultard]], [[Percedal]] | Two disciples at once are a pain | MMO present | official | WAKFU 1.94 game text, talk of Goultard ([WAKFU](https://www.wakfu.com/)) |
+| 30 | Goultard says that of all he has fought, Rushu probably gave him the most trouble | [[Goultard]], [[Rushu]] | Unknown | MMO present | official | WAKFU 1.94 game text, talk the hero's line addresses to Goultard ([WAKFU](https://www.wakfu.com/)) |
+| 31 | Goultard says he visited Karn and gave him one of his hairs as a keepsake; Karn's admiration grew into a hungry madness that coveted Goultard's powers, so Goultard left | [[Goultard]], [[Karn]] | Unknown | Unknown | official | WAKFU 1.94 game text, talk of Goultard ([WAKFU](https://www.wakfu.com/)) |
+| 32 | Goultard has a friend, Melmac, whom he asked to give the hero a dragoturkey | [[Goultard]], Melmac | So the hero can travel faster | MMO present | official | WAKFU 1.94 game text, talk of Goultard ([WAKFU](https://www.wakfu.com/)) |
+| 33 | In a special fight [[Goultard]] calls [[Ruel Stroud]] to help him against [[Ignemikhal]] | [[Goultard]], [[Ruel Stroud]], [[Ignemikhal]] | The dragon is a very strong opponent | MMO present | official | WAKFU 1.94 game text, help page about the fight against Ignemikhal ([WAKFU](https://www.wakfu.com/)) |
+
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[Almanax - Every Day of the Year\|Almanax, 21 Flovor]] | A dark force and the loss of his family made [[Goultard]] the cruel fighter that he became | No |
+| [[Almanax - Every Day of the Year\|Almanax, 26 Frauguctor]] | As a child [[Goultard]] saved [[Gisgoul]] from a Taur. The people drove him and his mother out, because they feared revenge | No |
+| [[Almanax - Every Day of the Year\|Almanax, 29 Octolliard]] | The Sacrier [[Katar]] came back from the dead and held on to life. Now he hangs on [[Goultard]]'s belt | No |
+
+## Dialogues
+
+| Transcription | Work | With whom | What it is about |
+|---|---|---|---|
+| [[Waven - Cra is carried off]] | [[Waven]] | [[Evangelyne]], [[Percedal]], [[Cra (god)]] | The goddess Cra is found and lost |
+| [[Waven - Ogrest and the singing peonies]] | [[Waven]] | [[Ogrest]], [[Otomai]] | He guards the singing peonies |
+| [[Waven - Goultard hunts the Major Shushus]] | [[Waven]] | Unknown | He hunts the Major Shushus |
 
 ## Names and translations
 
@@ -67,7 +131,7 @@ None found.
 
 ## Changes by version
 
-None found.
+- WAKFU: in 1.63 he stands with folded arms and no weapon. In 1.80 he stands ready with his sword. No text says why.
 
 ## Canon conflicts
 
@@ -90,6 +154,9 @@ None found.
 - [krosmoz.com: Goultard](http://web.archive.org/web/20160821045917/http://www.krosmoz.com/fr/3-primitive/1-genese/82-arty-vald/64-goultard)
 - [krosmoz.com: L'invasion des Shushus de Rushu](http://web.archive.org/web/20161017150941/http://www.krosmoz.com/fr/4-dofus/6-confrontation-bien-mal/79-invasion-shushus-rushu)
 - [Krosmoz wiki FR: Rushu](https://krosmoz.fandom.com/fr/wiki/Rushu)
-- WAKFU 1.80 game text, key content.75.5355, content.75.5368, content.63.4987 ([WAKFU](https://www.wakfu.com/))
-- WAKFU 1.80 game text, key content.75.5378, content.75.5379 ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, a talk about Goultard, talk of Goultard and quest “Three Little Kitties I” ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, talk of Goultard ([WAKFU](https://www.wakfu.com/))
 - [DOFUS quest dialogue: A Trip Back in Time](https://dofuswiki.fandom.com/wiki/A_Trip_Back_in_Time) (game text copied on the Dofus Wiki)
+- [krosmaster.com (Ankama, archived): Goultard, barbarian](https://web.archive.org/web/20151116222856/http://www.krosmaster.com/fr/figurines/42-goultard-barbare)
+- [Karn, Founder of the Guild of Hunters](https://api.dofusdb.fr/documents/539) (DOFUS book, via DofusDB)
+- WAKFU 1.94 game text: talks, scenes and quests, in English and French ([WAKFU](https://www.wakfu.com/))

@@ -15,6 +15,8 @@ status: "alive"
 era: "Creation"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Curious healing goddess whose magic works through words"
+in_wakfu: only named
+in_dofus: named
 ---
 
 # Eniripsa (god)
@@ -25,6 +27,8 @@ summary: "Curious healing goddess whose magic works through words"
 
 | | |
 |---|---|
+| In WAKFU | Named in texts. We found no place where you meet them |
+| In DOFUS | Named in quests, books or items. Nobody has checked if you can meet them |
 | Kind | Goddess |
 | People or class | [[Gods]]; patron of [[Eniripsas]] |
 | Family | Unknown |
@@ -33,7 +37,15 @@ summary: "Curious healing goddess whose magic works through words"
 | Born | Unknown (see [[Births of the gods]]) |
 | Died | Unknown |
 | Powers | Healing words |
-| Appears in | Unknown |
+| Appears in | [[Krosmaga]] |
+
+## In the games
+
+| The god in KROSMAGA |
+|---|
+| ![Eniripsa in KROSMAGA, after winning a match](<Eniripsa (god) - KROSMAGA.webp>) |
+
+*Picture: KROSMAGA, © Ankama. Not under the vault's license.*
 
 ## Story
 
@@ -52,6 +64,15 @@ Eniripsa is one of the gods who first took shape at [[Incarnam]] ([[Arrival of t
 | 7 | She flew to the young souls praying on Incarnam and later gave Enutrof her elixir flask | [[Eniripsa (god)\|Eniripsa]] | He was wasting away from greed | When [[Incarnam]] was young | official | [Eniripsa's Flask](https://api.dofusdb.fr/documents/282) (DOFUS book, via DofusDB) |
 | 8 | She doubted that black-magic gods create worlds | [[Eniripsa (god)\|Eniripsa]] | They usually destroy | At the founding | official | [The Choice of the Gods](https://api.dofusdb.fr/documents/102) (DOFUS book, via DofusDB) |
 | 9 | The wiki names [[Echo]] and [[Harcelo Estep]] as her demigod children | [[Eniripsa (god)\|Eniripsa]] | Unknown | Unknown | reported | [Krosmoz wiki FR: Demi-Dieux](https://krosmoz.fandom.com/fr/wiki/Demi-Dieux) |
+| 10 | The Clans think that she may help survivors in one of the refuges. They have begun to look for her | [[Eniripsa (god)]] | Unknown | 1010 | official | Waven game text, the text about the goddess Eniripsa in the Temple of Scriptures ([Waven](https://www.waven-game.com)) |
+
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[Lines of the Gods and Rushu in KROSMAGA]] | What the gods and [[Rushu]] say to each other during a match, mostly jokes | No |
 
 ## Names and translations
 
@@ -83,3 +104,4 @@ None found.
 - [Eniripsa's Flask](https://api.dofusdb.fr/documents/282) (DOFUS book, via DofusDB)
 - [Krosmoz wiki FR: Demi-Dieux](https://krosmoz.fandom.com/fr/wiki/Demi-Dieux)
 - [Xelor's Divine Clock](https://api.dofusdb.fr/documents/105) (DOFUS book, via DofusDB)
+- KROSMAGA game text in English and French, the lines of the gods and Rushu ([KROSMAGA](https://store.steampowered.com/app/609940/))

@@ -18,7 +18,7 @@ where:
   - "[[Externam]]"
 why: "Unknown"
 status: official
-source: "WAKFU 1.63 game text, key content.67.964"
+source: "WAKFU 1.63 game text, a document about Great disturbance of the Black Fire"
 summary: "Souls rush toward an unknown drain and the Black Fire spreads faster"
 ---
 # Great disturbance of the Black Fire
@@ -45,9 +45,9 @@ WAKFU game text dates the note in 645 (letters are missing from the text).
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | A great disturbance is felt in the Black Fire of Externam | An observer | Unknown | 645 | official | WAKFU 1.63 game text, key content.67.964 |
-| 2 | Souls rush toward some kind of drain | Souls | Unknown | 645 | official | WAKFU 1.63 game text, key content.67.964 |
-| 3 | The Black Fire spreads much faster in the World of Twelve | The Black Fire | Unknown | 645 | official | WAKFU 1.63 game text, key content.67.964 |
+| 1 | A great disturbance is felt in the Black Fire of Externam | An observer | Unknown | 645 | official | WAKFU 1.63 game text, a document about Great disturbance of the Black Fire |
+| 2 | Souls rush toward some kind of drain | Souls | Unknown | 645 | official | WAKFU 1.63 game text, a document about Great disturbance of the Black Fire |
+| 3 | The Black Fire spreads much faster in the World of Twelve | The Black Fire | Unknown | 645 | official | WAKFU 1.63 game text, a document about Great disturbance of the Black Fire |
 
 ## Names and translations
 
@@ -71,5 +71,5 @@ None found.
 
 ## Sources
 
-- WAKFU 1.63 game text, key content.67.964
+- WAKFU 1.63 game text, a document about Great disturbance of the Black Fire
 - [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline)

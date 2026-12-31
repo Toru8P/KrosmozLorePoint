@@ -15,6 +15,8 @@ status: "alive"
 era: "Creation"
 first_seen: "[[Islands of WAKFU]]"
 summary: "Incarnation of Wakfu who created the Krosmoz with the Great Dragon"
+in_wakfu: only named
+in_dofus: not checked
 ---
 
 # Great Goddess
@@ -25,6 +27,8 @@ summary: "Incarnation of Wakfu who created the Krosmoz with the Great Dragon"
 
 | | |
 |---|---|
+| In WAKFU | Named in texts. We found no place where you meet them |
+| In DOFUS | Not checked |
 | Kind | Goddess |
 | People or class | Primordial being of [[Wakfu]] |
 | Family | Partner of the [[Great Dragon]]; mother of the [[Council of Six]] |
@@ -52,6 +56,19 @@ She and the [[Great Dragon]] danced out of boredom and the [[Krosmoz]] was born 
 | 7 | Her children [[Nora]] and [[Efrim]] freed her, at the cost of Efrim | [[Nora]], [[Efrim]], [[Great Goddess]] | To end her torture | After thousands of years | reported | [Krosmoz wiki FR: Nécromonde](https://krosmoz.fandom.com/fr/wiki/N%C3%A9cromonde) |
 | 8 | A DOFUS book describes an Eliatrope rite to see her body through three veils | [[Chibi]], [[Eliatropes]] | To contemplate the Goddess | Unknown | official | [On Wakfu](https://api.dofusdb.fr/documents/192) (DOFUS book, via DofusDB) |
 | 9 | The wiki says she was the mother whom the first gods asked for a fair share of souls | [[Great Goddess]], [[Gods]] | Faith gives gods power | Primitive Age | reported | [Krosmoz wiki FR: La Seconde Danse](https://krosmoz.fandom.com/fr/wiki/La_Seconde_Danse) |
+| 10 | A text about a dark land says that had she made an even universe, nothing would have a goal or a reason; order is born from opposites | [[Great Goddess]] | Opposites give things a purpose | Unknown | official | WAKFU 1.80 game text, thoughts in an oppressive land ([WAKFU](https://www.wakfu.com/)) |
+| 11 | She says that her people was cursed long ago in another world, fled a terrible end and founded a new world | [[Great Goddess]], [[Eliatropes]] | Unknown | Time of [[Islands of Wakfu]] | official | [[Islands of Wakfu]] (2011) game text, talks of the Goddess |
+| 12 | [[Balthazar]] says that she will leave this plane of existence if nobody believes in her any more. She herself says that she exists through those who believe | [[Great Goddess]], [[Balthazar]] | Unknown | Time of [[Islands of Wakfu]] | official | [[Islands of Wakfu]] (2011) game text, words of Balthazar before a level, talk of the Goddess |
+| 13 | Initiates bring her three gifts: a feather for her face, bark for her tears and a scale to comb her hair | [[Great Goddess]], Initiates | Each opens a Veil | Time of [[Islands of Wakfu]] | official | [[Islands of Wakfu]] (2011) game text, talks of Mina and the Goddess |
+| 14 | She invites [[Nora]] and [[Efrim]] to the top of [[Mount Zinit]] and says that their world is ending and another will be born from its ashes | [[Great Goddess]], [[Nora]], [[Efrim]] | Unknown | End of [[Islands of Wakfu]] | official | [[Islands of Wakfu]] (2011) game text, talk of the Goddess |
+
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[The Dance of the First Breath]] | The dance with which the Eliatropes retell the creation of the Krosmoz | No |
 
 ## Names and translations
 

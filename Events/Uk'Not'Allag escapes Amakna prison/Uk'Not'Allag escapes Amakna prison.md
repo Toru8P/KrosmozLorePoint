@@ -53,6 +53,7 @@ The official book dates it to Aperirel 636. A French wiki page says 634: see [[Y
 | 5 | A French wiki puts the escape in 634 | [[Rogues]] | Unknown | 634 | reported | [French Krosmoz wiki: Roublards](https://krosmoz.fandom.com/fr/wiki/Roublards) |
 | 6 | The demon escapes from [[Astrub]] prison to the tower of Gisgoul | [[Esra'Ruoy'Dnim\|Uk'Not'Allag]], [[Vil Smisse]], [[Lethaline Sigisbul]] | Unknown | 636 | reported | [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline), citing Ankama's studio timeline (Dofus) |
 | 7 | The demon gets out with the help of Lethaline Sigisbul | [[Esra'Ruoy'Dnim\|Uk'Not'Allag]], [[Lethaline Sigisbul]], [[Vil Smisse]] | Unknown | 636 | official | [Ankama timeline board, photo 5](https://wakfu.fandom.com/zh/wiki/Timeline) |
+| 8 | Chik says that over a century after the capture of Esra'Ruoy'Dnim he also inspired the people who helped the demon escape | [[Meridia]], Chik, [[Esra'Ruoy'Dnim]] | Unknown | Over a century after the capture | reported | [DOFUS quest dialogue: Offering for Chik](https://dofuswiki.fandom.com/wiki/Offering_for_Chik) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -80,3 +81,4 @@ None found.
 - [French Krosmoz wiki: Roublards](https://krosmoz.fandom.com/fr/wiki/Roublards): the year 634
 - [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline), citing Ankama's studio timeline (Dofus)
 - [[Ankama timeline board]], photo 5: the year
+- [DOFUS quest dialogue: Offering for Chik](https://dofuswiki.fandom.com/wiki/Offering_for_Chik) (game text copied on the Dofus Wiki)

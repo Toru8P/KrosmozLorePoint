@@ -20,7 +20,7 @@ where:
   - "from [[Mount Zinit]]"
 why: "Grief after losing Dathura"
 status: official
-source: "WAKFU 1.63 game text, key fresco.description.0.6, content.67.836"
+source: "WAKFU 1.63 game text, text of a mural and extracts from a history of the world"
 summary: "Ogrest's tears drown the World of Twelve"
 ---
 # The great flood
@@ -47,11 +47,11 @@ It follows the gathering of the Dofus and starts the Era of Wakfu.
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | A terrible flood left the world underwater | [[Ogrest]] | Sorrow and rage | At [[Ogrest's Chaos]] | official | WAKFU 1.63 game text, key fresco.description.0.6 |
-| 2 | Cities were lost beneath the waves for ever | [[Ogrest]] | Tears raised the sea | At the great flood | official | WAKFU 1.63 game text, key fresco.description.1.1 |
-| 3 | Thousands died in quakes, storms, waves and raids; islands vanished and appeared | [[Ogrest]] | Power of the reunited Dofus | 790 | official | WAKFU 1.63 game text, key content.67.836 |
-| 4 | Incarnam overflowed with souls and was rebuilt | Souls | So many deaths | During the flood | official | WAKFU 1.63 game text, key content.75.3492 |
-| 5 | The gods were powerless against it | The gods | Unknown | At the great flood | official | WAKFU 1.63 game text, key fresco.description.1.3 |
+| 1 | A terrible flood left the world underwater | [[Ogrest]] | Sorrow and rage | At [[Ogrest's Chaos]] | official | WAKFU 1.63 game text, text of a mural |
+| 2 | Cities were lost beneath the waves for ever | [[Ogrest]] | Tears raised the sea | At the great flood | official | WAKFU 1.63 game text, text of a mural |
+| 3 | Thousands died in quakes, storms, waves and raids; islands vanished and appeared | [[Ogrest]] | Power of the reunited Dofus | 790 | official | WAKFU 1.63 game text, extracts from a history of the world |
+| 4 | Incarnam overflowed with souls and was rebuilt | Souls | So many deaths | During the flood | official | WAKFU 1.63 game text, talk of Otomai |
+| 5 | The gods were powerless against it | The gods | Unknown | At the great flood | official | WAKFU 1.63 game text, text of a mural |
 
 ## Names and translations
 

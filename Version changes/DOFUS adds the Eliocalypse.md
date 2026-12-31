@@ -11,6 +11,7 @@ about: ["[[Eliocalypse]]", "[[Four Horsemen of the Eliocalypse]]", "[[Draconiros
 status: reported
 source: "[Gamosaurus: DOFUS 2.54](https://www.gamosaurus.com/?p=19128)"
 summary: "DOFUS adds the four Horsemen of the Eliocalypse."
+big: true
 ---
 # DOFUS adds the Eliocalypse
 

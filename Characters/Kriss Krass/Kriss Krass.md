@@ -15,6 +15,8 @@ status: alive
 era: "Era of Wakfu"
 first_seen: "[[Wakfu (TV series)]]"
 summary: "Sacrier Gobbowl star and captain of Lamechester United."
+in_wakfu: only named
+in_dofus: not checked
 ---
 # Kriss Krass
 
@@ -24,6 +26,8 @@ summary: "Sacrier Gobbowl star and captain of Lamechester United."
 
 | | |
 |---|---|
+| In WAKFU | Named in texts. We found no place where you meet them |
+| In DOFUS | Not checked |
 | Kind | Unknown |
 | People or class | [[Sacriers\|Sacrier]] |
 | Family | Love: [[Maude]] |
@@ -33,6 +37,14 @@ summary: "Sacrier Gobbowl star and captain of Lamechester United."
 | Died | Unknown |
 | Powers | Unknown |
 | Appears in | [[Wakfu (TV series)]] S1E10-12 and season 2 |
+
+## In the games
+
+| The model in Waven | The portrait |
+|---|---|
+| ![Kriss Krass in Waven](<Kriss Krass - Waven model.webp>) | ![Kriss Krass's portrait in Waven](<Kriss Krass - Waven dialogue.webp>) |
+
+*Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files. In Waven, the hero of the player can summon this character in a fight, as a companion. You do not play as them.*
 
 ## Story
 

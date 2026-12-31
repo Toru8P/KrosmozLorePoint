@@ -11,6 +11,7 @@ about: ["[[Huppermages]]"]
 status: official
 source: "[DOFUS patch notes: 2.32](https://www.dofus.com/fr/mmorpg/actualites/maj/445089-affaire-havre-sac)"
 summary: "The Huppermage class is added."
+big: true
 ---
 # DOFUS adds Huppermages
 

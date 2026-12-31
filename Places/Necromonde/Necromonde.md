@@ -44,6 +44,8 @@ The gods created or used it to incarnate souls that would worship them. Its hero
 | 2 | Toross Mordal was the first to unite its six Dofus, and it destroyed his world | [[Toross Mordal]] | A thirst for power | Unknown | reported | [Krosmoz wiki FR: Nécromonde](https://krosmoz.fandom.com/fr/wiki/N%C3%A9cromonde) |
 | 3 | The gods locked the Great Goddess there to draw her Wakfu | [[Great Goddess]], [[Toross Mordal]] | To revive their old disciples | Unknown | reported | [Krosmoz wiki FR: Nécromonde](https://krosmoz.fandom.com/fr/wiki/N%C3%A9cromonde) |
 | 4 | The Goddess's captivity lasted thousands of years until Nora and Efrim freed her | [[Nora]], [[Efrim]] | Rescue | Era of Wakfu | reported | [Krosmoz wiki FR: Nécromonde](https://krosmoz.fandom.com/fr/wiki/N%C3%A9cromonde) |
+| 5 | English texts call it the Necroworld. It has four quarters and the castle of [[Toross Mordal]] | [[Toross Mordal]] | Unknown | Unknown | official | Waven game text, talk of a Paladir and names of places ([Waven](https://www.waven-game.com)) |
+| 6 | The world behind the stele is the Necroworld. The hero escapes from it just before Toross can hurt them badly | The hero, [[Toross Mordal]] | The stele brings the hero back | MMO present | official | WAKFU 1.94 game text, words of the hero after the fight ([WAKFU](https://www.wakfu.com/)) |
 
 ## Names and translations
 
@@ -68,3 +70,4 @@ None found.
 ## Sources
 
 - [Krosmoz wiki FR: Nécromonde](https://krosmoz.fandom.com/fr/wiki/N%C3%A9cromonde)
+- WAKFU 1.94 game text: talks, scenes, items and quests, in English and French ([WAKFU](https://www.wakfu.com/))

@@ -40,6 +40,14 @@ The [[Eliatropes]] and their dragon brothers build a civilisation, fight the [[M
 | 2 | It ends when the six Dofus are laid and the Age of the Dofus begins | [[Sadida (god)]] | Dofus make harmony | Unknown | official | [Krosmoz.com (Ankama, archived): Les Dofus Primordiaux](https://web.archive.org/web/2016/http://www.krosmoz.com/fr/4-dofus/4-harmonie/17-dofus-primordiaux) |
 | 3 | The wiki dates the laying to -211 | [[Primordial Dofus]] | Unknown | -211 | reported | [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline) |
 
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[Extracts from a History of the World]] | Four dates: the first kama, the Primordial Dofus, Ogrest's quest and the Chaos | No |
+
 ## Names and translations
 
 None found.

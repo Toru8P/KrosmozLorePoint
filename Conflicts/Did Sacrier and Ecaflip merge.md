@@ -7,7 +7,7 @@ severity: "minor"
 version_a: "In the WAKFU plan, the two gods fused into one, the Ecrieur"
 source_a: "[JeuxOnLine interview of Tot, 2006-03-06](https://dofus.jeuxonline.info/article/2048/projets-ankama-interview-tot)"
 version_b: "Released WAKFU text treats Ecaflip and Sacrier as separate gods"
-source_b: "WAKFU 1.63 game text, key fresco.description.1.6"
+source_b: "WAKFU 1.63 game text, text of a mural"
 official_answer: "None found"
 suggestion: "Treat the 2006 merge as dropped"
 ruling: explained
@@ -27,7 +27,7 @@ Tot, March 2006 ([[Tot on the gods in WAKFU (2006)]]): gods fused to survive, gi
 
 ## Version B
 
-WAKFU fresco lists the god Ecaflip and the goddess Sacrier separately (WAKFU 1.63 game text, key fresco.description.1.6).
+WAKFU fresco lists the god Ecaflip and the goddess Sacrier separately (WAKFU 1.63 game text, text of a mural).
 
 ## Possible explanations
 

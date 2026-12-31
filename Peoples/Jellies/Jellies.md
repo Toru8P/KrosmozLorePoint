@@ -33,13 +33,40 @@ summary: "Slime-like creatures ruled by King Jellix."
 
 Royal Jelly is a secretion of the head of King Jellix. He appears in Astrub books and in a WAKFU show on [[Bilbiza]].
 
+## In the games
+
+| Mint Jelly | Strawberry Jelly | Lemon Jelly |
+|---|---|---|
+| ![Mint Jelly in WAKFU](<Mint Jelly - WAKFU model.webp>) | ![Strawberry Jelly in WAKFU](<Strawberry Jelly - WAKFU model.webp>) | ![Lemon Jelly in WAKFU](<Lemon Jelly - WAKFU model.webp>) |
+
+| Licorice Jelly | Prince Jellu | Emperor Jellix |
+|---|---|---|
+| ![Licorice Jelly in WAKFU](<Licorice Jelly - WAKFU model.webp>) | ![Prince Jellu in WAKFU](<Prince Jellu - WAKFU model.webp>) | ![Emperor Jellix in WAKFU](<Emperor Jellix - WAKFU model.webp>) |
+
+| Blue Raspberry Jelly |
+|---|
+| ![Blue Raspberry Jelly in WAKFU](<Blue Raspberry Jelly - WAKFU model.webp>) |
+
+*Pictures: WAKFU 1.80, © Ankama. Not under the vault's license. Put together from the game's files.*
+
+| Monster | Name of the map (WAKFU 1.80) |
+|---|---|
+| Mint Jelly | Jelly Dungeon |
+| Strawberry Jelly | Jelly Dungeon |
+| Lemon Jelly | Jelly Dungeon |
+| Licorice Jelly | Jelly Dungeon |
+| Prince Jellu | Jelly Dungeon |
+| Emperor Jellix | Jelly Dungeon |
+| Blue Raspberry Jelly | Jelly Dungeon |
+
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Royal Jelly is a secretion of the glands of King Jellix | [[King Jellix]] | Unknown | Unknown | official | WAKFU 1.63 game text, key content.16.9722 |
+| 1 | Royal Jelly is a secretion of the glands of King Jellix | [[King Jellix]] | Unknown | Unknown | official | WAKFU 1.63 game text, description of the item “Royal Jelly” |
 | 2 | King Jellix has a mention in a book of year 642 | [[King Jellix]] | Unknown | 642 | official | [The Legend of Jeff Stobbs](https://api.dofusdb.fr/documents/307) (DOFUS book, via DofusDB) |
-| 3 | A Jelly Dungeon opened on [[Bilbiza]] in WAKFU | [[Jellies]] | Unknown | Unknown | official | WAKFU 1.63 game text, key news.newdungeon.gelee.description |
+| 3 | A Jelly Dungeon opened on [[Bilbiza]] in WAKFU | [[Jellies]] | Unknown | Unknown | official | WAKFU 1.63 game text, news message about a new dungeon |
+| 4 | Emperor Jellix absorbs the power of the Jellies that the intruders have killed, such as Strawberry, Mint, Lemon and Raspberry | [[Jellies]], Emperor Jellix | Unknown | MMO present | official | WAKFU 1.80 game text, description of a fight effect ([WAKFU](https://www.wakfu.com/)) |
 
 ## Names and translations
 
@@ -63,6 +90,6 @@ None found.
 
 ## Sources
 
-- WAKFU 1.63 game text, key content.16.9722: used in the facts table
+- WAKFU 1.63 game text, description of the item “Royal Jelly”: used in the facts table
 - [The Legend of Jeff Stobbs](https://api.dofusdb.fr/documents/307) (DOFUS book, via DofusDB): used in the facts table
-- WAKFU 1.63 game text, key news.newdungeon.gelee.description: used in the facts table
+- WAKFU 1.63 game text, news message about a new dungeon: used in the facts table

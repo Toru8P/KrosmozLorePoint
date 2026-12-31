@@ -15,6 +15,8 @@ status: alive
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Dragon of the Archipelago of Scales haunted by a nightmare"
+in_wakfu: not named
+in_dofus: named
 ---
 # Tylezia
 
@@ -24,6 +26,8 @@ summary: "Dragon of the Archipelago of Scales haunted by a nightmare"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Named in quests or books. Nobody has checked if you can meet them |
 | Kind | Dragon |
 | People or class | Unknown |
 | Family | Daughter of [[Terrakourial]], adopted by [[Osamodas (god)\|Osamodas]]; mother of [[Tyzerion]] |

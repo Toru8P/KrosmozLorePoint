@@ -11,6 +11,7 @@ about: ["[[Eliotropes]]"]
 status: reported
 source: "[wiki.gg: Update 1.39](https://wakfu.wiki.gg/wiki/Update_1.39)"
 summary: "Eliotropes playable"
+big: true
 ---
 # Eliotrope class added
 

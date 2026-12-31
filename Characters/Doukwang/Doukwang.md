@@ -15,6 +15,8 @@ first_seen: "[[DOFUS (MMORPG)]]"
 kind: spirit
 status: unknown
 summary: "Spirit who says he is much older than the goddess Pandawa"
+in_wakfu: not named
+in_dofus: named
 ---
 # Doukwang
 
@@ -24,6 +26,8 @@ summary: "Spirit who says he is much older than the goddess Pandawa"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Named in quests or books. Nobody has checked if you can meet them |
 | Kind | Spirit |
 | People or class | Unknown |
 | Family | Unknown |

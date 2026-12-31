@@ -15,6 +15,8 @@ status: alive
 era: Age of the Dofus
 first_seen: "[[Dofus - The Treasures of Kerubim]]"
 summary: "The Shushu who is Kerubim's living house"
+in_wakfu: not named
+in_dofus: named
 ---
 # Luis
 
@@ -24,6 +26,8 @@ summary: "The Shushu who is Kerubim's living house"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Named in quests or books. Nobody has checked if you can meet them |
 | Kind | Shushu in a prison-object |
 | People or class | [[Shushus\|Shushu]] |
 | Family | Unknown |

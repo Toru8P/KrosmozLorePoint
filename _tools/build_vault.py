@@ -9,6 +9,7 @@ import hashlib
 import os
 import re
 import sys
+import urllib.parse
 
 import yaml
 
@@ -17,7 +18,8 @@ FOLDERS = {
     "Characters": "character", "Peoples": "people", "Groups": "group", "Places": "place", "Events": "event",
     "Objects": "object", "Phenomena": "phenomenon", "Sources": "source", "Statements": "statement",
     "Conflicts": "conflict", "Version changes": "version-change", "Community": "community",
-    "Creators": "creator", "Companies": "company",
+    "Creators": "creator", "Companies": "company", "Transcriptions": "transcription", "Quests": "quest", "Items": "item", "Spells": "spells",
+    "Maps": "map",
 }
 DOSSIERS = {"character", "people", "group", "place", "event", "object", "phenomenon", "creator", "company"}
 NEEDED = {
@@ -29,11 +31,25 @@ NEEDED = {
     "community": ["kind", "author", "official_reaction"],
     "creator": ["kind", "role", "works"],
     "company": ["kind", "role", "works"],
+    "transcription": ["kind", "part", "language", "status"],
+    "quest": ["work", "part", "when", "status"],
+    "item": ["work", "kind", "when", "status"],
+    "spells": ["work", "people", "status"],
+    "map": ["work", "version", "kind", "picture", "status"],
+    "character": ["in_wakfu", "in_dofus"],
 }
+SPOKEN = ["work", "speakers", "speakers_from"]
+NEEDED_BY_KIND = {
+    "scene": SPOKEN, "game dialogue": SPOKEN, "music": ["work", "performers"],
+    "stream": ["date", "speakers", "saved_on", "source_state"], "document": ["work", "author"],
+}
+MARKS = {"not canon", "removed from game"}
 LANGS = ["fr", "es", "de", "pt", "ja"]
 FACT_STATUS = {"official", "staff", "reported"}
 LINK = re.compile(r"\[\[([^\]|#\\]+)(?:#[^\]|\\]*)?(?:\\?\|[^\]]*)?\]\]")
 CELL = re.compile(r"(?<!\\)\|")
+PICTURE = re.compile(r"!\[[^\]]*\]\((?:<([^>\n]+)>|((?:[^\s()<>]|\([^\s()]*\))+))(?:\s+\"[^\"\n]*\")?\)")
+PICTURE_FILES = (".png", ".jpg", ".jpeg", ".webp", ".gif")
 
 
 def load():
@@ -86,13 +102,22 @@ def check(notes, problems):
             problems.append((rel, f"type is {kind}, the folder needs {FOLDERS[top]}"))
         if kind in DOSSIERS and rel != f"{top}/{name}/{name}.md":
             problems.append((rel, "a dossier must be in a folder with its own name"))
-        for field in ["summary"] + NEEDED.get(kind, []):
+        by_kind = NEEDED_BY_KIND.get(str(props.get("kind")), []) if kind == "transcription" else []
+        for field in ["summary"] + NEEDED.get(kind, []) + by_kind:
             if props.get(field) in (None, "", []):
                 problems.append((rel, f"property {field} is empty"))
         for field, value in props.items():
             for item in value if isinstance(value, list) else [value]:
                 if isinstance(item, str) and re.match(r"\[\[.*\[\[.*\]\]$", item.strip(), re.S):
                     problems.append((rel, f"property {field} has several links in one text, make it a list"))
+        for field in ("in_wakfu", "in_dofus") if kind == "character" else ():
+            if props.get(field) not in ("met", "only named", "named", "not named", "not checked"):
+                problems.append((rel, f"{field} must be met, only named, named, not named or not checked"))
+        marks = props.get("mark") or []
+        if not set(marks if isinstance(marks, list) else [marks]) <= MARKS:
+            problems.append((rel, "mark must be not canon or removed from game"))
+        if "not canon" in marks and (props.get("mark_by") not in ("official", "opinion") or not props.get("mark_reason")):
+            problems.append((rel, "not canon needs mark_by, official or opinion, and mark_reason"))
         if kind == "event" and not isinstance(props.get("sort_year"), (int, float)):
             problems.append((rel, "sort_year must be a number"))
         if kind == "event" and props.get("precision") not in ("exact", "approx", "placed"):
@@ -109,6 +134,13 @@ def check(notes, problems):
         if kind in DOSSIERS:
             section = re.search(r"^## Facts\s*\n(.*?)(?=^## |\Z)", body, re.S | re.M)
             rows = [r for r in (section.group(1).splitlines() if section else []) if re.match(r"\|\s*\d+", r)]
+            table = re.search(r"^\| # \|.*\n\|.*\n((?:\|.*\n?)*)", section.group(1) if section else "", re.M)
+            for row in table.group(1).splitlines() if table else []:
+                if not re.match(r"\|\s*\d+\s*\|", row):
+                    problems.append((rel, "a fact has no number: " + row[:60]))
+            numbers = [re.match(r"\|\s*(\d+)", r).group(1) for r in rows]
+            if len(set(numbers)) != len(numbers):
+                problems.append((rel, "two facts have the same number"))
             if not rows:
                 problems.append((rel, "no facts table"))
             for row in rows:
@@ -126,7 +158,135 @@ def check(notes, problems):
             target = target.strip().split("/")[-1]
             if target.lower() not in known and not target.endswith(".base"):
                 missing[target] += 1
+    check_dialogues(notes, problems, owners)
+    check_quests(notes, problems)
+    check_documents(notes, problems)
+    check_maps(notes, problems)
+    check_pictures(notes, problems)
     return missing, owners, unknown, facts
+
+
+def linked(text):
+    return {target.strip().split("/")[-1].lower() for target in LINK.findall(text)}
+
+
+def names_in(value):
+    """The names a property links to. YAML reads [[Ann]] without quotes as a list in a list."""
+    if isinstance(value, list):
+        if len(value) == 1 and isinstance(value[0], list):
+            return {str(item).lower() for item in value[0]}
+        return set().union(*(names_in(item) for item in value))
+    return linked(str(value or ""))
+
+
+def check_dialogues(notes, problems, owners):
+    """Characters and creators link to the transcriptions they speak in, and the transcriptions name them."""
+    speakers = {}
+    real = {name.lower(): name for name in notes}
+    for name, note in notes.items():
+        props = note["props"]
+        if props.get("type") != "transcription":
+            continue
+        speakers[name.lower()] = {who if who in real else owners.get(who, who).lower() for who in names_in(props.get("speakers"))}
+        if props.get("kind") and str(props["kind"]) not in NEEDED_BY_KIND:
+            problems.append((note["rel"], "kind must be scene, game dialogue, music, stream or document"))
+        if str(props.get("speakers_from") or "shown") not in ("shown", "inferred"):
+            problems.append((note["rel"], "speakers_from must be shown or inferred"))
+        if props.get("status") and str(props["status"]) not in FACT_STATUS:
+            problems.append((note["rel"], "status must be official, staff or reported"))
+    for name, note in notes.items():
+        if note["props"].get("type") not in ("character", "creator"):
+            continue
+        listed = linked(section_of(note["body"], "Dialogues")) & set(speakers)
+        spoken = {talk for talk, people in speakers.items() if name.lower() in people}
+        for talk in sorted(spoken - listed):
+            problems.append((note["rel"], f"speaks in [[{real[talk]}]], but has no link to it under Dialogues"))
+        for talk in sorted(listed - spoken):
+            problems.append((note["rel"], f"Dialogues links [[{real[talk]}]], but it does not name {name} in speakers"))
+
+
+def check_quests(notes, problems):
+    """A quest has its reason, task and reward, and a table that names a quest links to its note."""
+    for name, note in notes.items():
+        if note["props"].get("type") == "quest":
+            if not name.endswith(" (quest)"):
+                problems.append((note["rel"], "the name of a quest note ends with (quest)"))
+            rows = [r for r in section_of(note["body"], "The quest").splitlines() if r.startswith("| ")][1:]
+            if len(rows) != 1 or len(CELL.split(rows[0].strip().strip("|"))) != 3:
+                problems.append((note["rel"], "The quest needs one row: the reason, the task, the reward"))
+            if str(note["props"].get("status")) not in FACT_STATUS:
+                problems.append((note["rel"], "status must be official, staff or reported"))
+        for row, back in (("Comes after", "Leads to"), ("Leads to", "Comes after")):
+            line = re.search(rf"^\| {row} \|(.*)$", note["body"], re.M) if note["props"].get("type") == "quest" else None
+            for other in linked(line.group(1)) if line else ():
+                found = next((n for n in notes if n.lower() == other), None)
+                answer = re.search(rf"^\| {back} \|(.*)$", notes[found]["body"], re.M) if found else None
+                if found and (not answer or name.lower() not in linked(answer.group(1))):
+                    problems.append((note["rel"], f"{row} names [[{found}]], but that note does not say {back} this one"))
+        for table in re.findall(r"^\| Quest \|.*\n\|[-| ]+\n((?:\|.*\n?)+)", note["body"], re.M):
+            for row in table.strip().splitlines():
+                if "(quest)" not in CELL.split(row.strip().strip("|"))[0] and "|" in row:
+                    problems.append((note["rel"], f"this quest has no link to its note: {row[:60]}"))
+
+
+def check_documents(notes, problems):
+    """A character who wrote a book, diary or letter links to it under Documents."""
+    real = {name.lower(): name for name in notes}
+    for name, note in notes.items():
+        if note["props"].get("type") != "transcription" or note["props"].get("kind") != "document":
+            continue
+        for who in names_in(note["props"].get("author")):
+            writer = notes.get(real.get(who))
+            if writer and writer["props"].get("type") in ("character", "creator") \
+                    and name.lower() not in linked(section_of(writer["body"], "Documents")):
+                problems.append((writer["rel"], f"wrote [[{name}]], but has no link to it under Documents"))
+
+
+def check_maps(notes, problems):
+    """Every point of a map has a name, a known place, a known map and four numbers in percent of the picture."""
+    for note in notes.values():
+        if note["props"].get("type") != "map":
+            continue
+        rel, props = note["rel"], note["props"]
+        if not os.path.isfile(os.path.join(VAULT, os.path.dirname(rel), str(props.get("picture")))):
+            problems.append((rel, f"picture {props.get('picture')} does not exist"))
+        for point in props.get("points") or []:
+            cells = [c.strip() for c in str(point).split("|")]
+            if len(cells) not in (7, 8) or not cells[0]:
+                problems.append((rel, f"a point needs name, place, map, x, y, width, height: {point}"))
+                continue
+            for name, kind in ((cells[1], "place"), (cells[2], "map")):
+                if name and notes.get(name, {"props": {}})["props"].get("type") != kind:
+                    problems.append((rel, f"point {cells[0]}: there is no {kind} called {name}"))
+            try:
+                inside = all(0 <= float(c) <= 100 for c in cells[3:5]) and all(0 < float(c) <= 100 for c in cells[5:7])
+            except ValueError:
+                inside = False
+            if not inside:
+                problems.append((rel, f"point {cells[0]}: the four numbers must be percent of the picture"))
+
+
+def check_pictures(notes, problems):
+    """Every picture a note shows exists, and every picture beside a character is shown."""
+    shown = set()
+    for note in notes.values():
+        folder = os.path.dirname(os.path.join(VAULT, note["rel"]))
+        if len(PICTURE.findall(note["text"])) < len(re.findall(r"!\[[^\]]*\]\(", note["text"])):
+            problems.append((note["rel"], "a picture link with spaces needs < > around the path"))
+        for target in (a or b for a, b in PICTURE.findall(note["text"])):
+            if target.startswith("http"):
+                continue
+            path = os.path.normpath(os.path.join(folder, urllib.parse.unquote(target)))
+            shown.add(os.path.normcase(path))
+            if not os.path.isfile(path):
+                problems.append((note["rel"], f"picture {target} does not exist"))
+            elif os.path.basename(os.path.realpath(path)) != os.path.basename(path):  # Windows does not mind, GitHub does
+                problems.append((note["rel"], f"picture {target} is written {os.path.basename(os.path.realpath(path))} on disk"))
+    for root, _, files in os.walk(os.path.join(VAULT, "Characters")):
+        for file in files:
+            path = os.path.normpath(os.path.join(root, file))
+            if file.lower().endswith(PICTURE_FILES) and os.path.normcase(path) not in shown:
+                problems.append((os.path.relpath(path, VAULT).replace(os.sep, "/"), "no note shows this picture"))
 
 
 def link(name, text=None):
@@ -346,7 +506,9 @@ def credits_page(sites, notes, fan_sites):
          "[their wiki](https://krosmoz.fandom.com/fr/wiki/Wiki_Krosmoz).** Do not use this vault to replace it or to copy their pages.\n\n"
          "If you wrote for any of these wikis and want something credited differently, changed or removed, please open an issue.\n\n"
          "## Ankama and its team\n\nWAKFU, DOFUS and the World of Twelve are Ankama's creation. Names, characters, artwork and quoted texts belong to Ankama or their other owners. "
-         "The people behind the works are in [Creators and Companies](Creators%20and%20Companies.md).\n\nPages used: " + said["ankama"]
+         "The people behind the works are in [Creators and Companies](Creators%20and%20Companies.md).\n\n"
+         "**Pictures from the games**, in the notes and on the maps, are screenshots or renders of Ankama's art. They belong to Ankama and are not under this vault's license. "
+         "If Ankama asks us to remove one, we will.\n\nPages used: " + said["ankama"]
          + ".\n\n## Fan databases, forums and sites\n\nUsed as a source, or checked during the research:\n\n" + "\n".join(fans)
          + "\n\nSpecial thanks to DofusDB and the Dofus Ingame Library, which make the in-game books and quests readable outside the games.\n\n"
          "## Press, shops, databases and personal pages\n\n" + said["other"]
@@ -442,6 +604,8 @@ def outdated():
 
 
 def main():
+    import build_site  # the website is made from the same notes
+
     sys.stdout.reconfigure(encoding="utf-8")
     notes, problems = load()
     generated = {n for n, x in notes.items() if x["props"].get("type") == "generated"}
@@ -452,6 +616,7 @@ def main():
     if "--check" not in sys.argv:
         write_pages(notes, missing, unknown)
         links_page(notes)
+        build_site.write()
     kinds = collections.Counter(x["props"].get("type") for x in notes.values())
     print(datetime.date.today(), dict(kinds), "facts:", facts)
     for target, owner in sorted(alias_hits.items()):
@@ -460,7 +625,13 @@ def main():
         print(f"PROBLEM {rel}: {text}")
     for page_name, english, now in outdated():
         print(f"OUTDATED {page_name}: {english} has changed. Update the translation, then write {now} in its 'translated from' line")
+    if "--check" in sys.argv:
+        for name in build_site.late():
+            problems.append(("docs/explore/" + name, "out of date"))
+            print(f"PROBLEM docs/explore/{name}: out of date. Run python _tools/build_vault.py")
     print(f"{len(problems)} problems, {len(missing)} names without a note, {len(alias_hits)} links by alias")
+    if "--check" in sys.argv and problems:
+        sys.exit(1)  # so that a script that runs the check sees it
 
 
 if __name__ == "__main__":

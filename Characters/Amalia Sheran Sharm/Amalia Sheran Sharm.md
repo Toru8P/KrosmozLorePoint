@@ -15,6 +15,8 @@ status: alive
 era: "Era of Wakfu"
 first_seen: "[[Wakfu (TV series)]]"
 summary: "Sadida princess, later queen, who runs away and joins Yugo's quest."
+in_wakfu: met
+in_dofus: not checked
 ---
 # Amalia Sheran Sharm
 
@@ -24,6 +26,8 @@ summary: "Sadida princess, later queen, who runs away and joins Yugo's quest."
 
 | | |
 |---|---|
+| In WAKFU | You meet them |
+| In DOFUS | Not checked |
 | Kind | Unknown |
 | People or class | [[Sadidas\|Sadida]] |
 | Family | [[Oakheart Sheran Sharm]] (father), [[Queen Sheran Sharm]] (mother), [[Armand Sheran Sharm]] (brother), [[Yugo]] (husband, season 4) |
@@ -33,6 +37,24 @@ summary: "Sadida princess, later queen, who runs away and joins Yugo's quest."
 | Died | 981, undone by [[Nox's Time Rewind]] |
 | Powers | Plant control, Sadida dolls, help from the [[Tree of Life]] |
 | Appears in | [[Wakfu (TV series)]], [[Wakfu (manga)]] |
+
+## In the games
+
+| The model | When you talk to them |
+|---|---|
+| ![Amalia Sheran Sharm in WAKFU](<Amalia Sheran Sharm - WAKFU model.webp>) | ![Amalia Sheran Sharm's portrait in WAKFU](<Amalia Sheran Sharm - WAKFU dialogue.webp>) |
+
+*Pictures: WAKFU 1.80, © Ankama. Not under the vault's license. The model was put together from the game's files, and the portrait is the one kept there for dialogues.*
+
+| The model in Waven | The portrait |
+|---|---|
+| ![Amalia Sheran Sharm in Waven](<Amalia Sheran Sharm - Waven model.webp>) | ![Amalia Sheran Sharm's portrait in Waven](<Amalia Sheran Sharm - Waven dialogue.webp>) |
+
+*Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files. In Waven, the hero of the player can summon this character in a fight, as a companion. You do not play as them.*
+
+| Game and version | Where you meet them | Name of the map | What they do there | What they tell you |
+|---|---|---|---|---|
+| WAKFU 1.80 | Unknown | Unknown | Is one of the characters of the series in the game | She has made a crown of flowers and plans a whole collection with her name |
 
 ## Story
 
@@ -44,8 +66,8 @@ After the queen's death [[Amalia Sheran Sharm|Amalia]] felt boxed in at court. S
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Is described as a princess who wants to live the dream and uses brambles first | [[Amalia Sheran Sharm\|Amalia]] | Unknown | Era of Wakfu | official | [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, key content.133.2 |
-| 2 | Has a Krosmaster figurine labelled Princess Sheran Sharm | [[Amalia Sheran Sharm\|Amalia]] | Unknown | Era of Wakfu | official | [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, key content.16.14395 |
+| 1 | Is described as a princess who wants to live the dream and uses brambles first | [[Amalia Sheran Sharm\|Amalia]] | Unknown | Era of Wakfu | official | [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, description card of Amalia Sheran Sharm |
+| 2 | Has a Krosmaster figurine labelled Princess Sheran Sharm | [[Amalia Sheran Sharm\|Amalia]] | Unknown | Era of Wakfu | official | [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, description of the item “Amalia” |
 | 3 | Runs away from the [[Sadida Kingdom]] with [[Evangelyne]] | [[Amalia Sheran Sharm\|Amalia]] | Lack of warmth at court since her mother died | 981 | reported | [Krosmoz FR wiki: Amalia Sheran Sharm](https://krosmoz.fandom.com/fr/wiki/Amalia_Sheran_Sharm) |
 | 4 | Heals the [[Soft Oak]] and turns the village back to normal | [[Amalia Sheran Sharm\|Amalia]] | To show not all humans harm forests | 981 | reported | [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) |
 | 5 | Turns to wood with her people when [[Nox]] drains the [[Tree of Life]] | [[Nox]] | He needed wakfu | 981 | reported | [Wakfu wiki: Amalia Sheran Sharm](https://wakfu.fandom.com/wiki/Amalia_Sheran_Sharm) |
@@ -53,6 +75,17 @@ After the queen's death [[Amalia Sheran Sharm|Amalia]] felt boxed in at court. S
 | 7 | Accepts, then refuses, a marriage with [[Count Harebourg]] | [[Amalia Sheran Sharm\|Amalia]] | To save her kingdom from [[Ogrest]]'s flood | Special episodes | reported | [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) |
 | 8 | Becomes queen after her father and brother die, and marries [[Yugo]] | [[Amalia Sheran Sharm\|Amalia]] | Succession | Season 4 | reported | [Wikipedia: Wakfu (TV series)](https://en.wikipedia.org/wiki/Wakfu_(TV_series)) |
 | 9 | Is 13 in season 1 and 22 or 23 by seasons 3 and 4 | [[Amalia Sheran Sharm\|Amalia]] | Unknown | Series years | reported | [Wikipedia: Wakfu (TV series)](https://en.wikipedia.org/wiki/Wakfu_(TV_series)) |
+| 10 | Has a birthday on 27 May. The page names no source, see [[Birthdays]] | [[Amalia Sheran Sharm]] | Unknown | Every year | reported | [WAKFU wiki (wiki.gg): Amalia Sheran Sharm](https://wakfu.wiki.gg/wiki/Amalia_Sheran_Sharm) |
+| 11 | Wolfram says a young Sadida's lingering memories of crozolilies, a flower erased from history, brought them back into existence in his dimension | [[Wolfram]], Amalia | Unknown | MMO present | official | WAKFU 1.94 game text, talk of Wolfram (quest “The Lost Prophecy”) ([WAKFU](https://www.wakfu.com/)) |
+
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[Almanax - Every Day of the Year\|Almanax, 7 Octolliard]] | The death of his friend [[Soft Oak]] turned the dream of the [[Tree of Life]] into a nightmare, with [[Evangelyne]] and [[Amalia Sheran Sharm\|Amalia]] in it | No |
+| [[Almanax - Every Day of the Year\|Almanax, 12 Octolliard]] | The late queen of the [[Sadida Kingdom]], [[Amalia Sheran Sharm\|Amalia]]'s mother, was admired for her grace | No |
 
 ## Names and translations
 
@@ -64,6 +97,7 @@ None found.
 
 ## Canon conflicts
 
+- [[Birthdays on two fan pages]]
 - [[Amalia's age in season 2]]
 - [[Armand or Armant]]
 - [[Ages in seasons 3 and 4]]
@@ -78,7 +112,9 @@ None found.
 
 ## Sources
 
-- [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, key content.133.2
+- [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, description card of Amalia Sheran Sharm
 - [Wakfu wiki: Amalia Sheran Sharm](https://wakfu.fandom.com/wiki/Amalia_Sheran_Sharm): biography
 - [Krosmoz FR wiki: Amalia Sheran Sharm](https://krosmoz.fandom.com/fr/wiki/Amalia_Sheran_Sharm): flight from court
 - [Wakfu wiki: Timeline](https://wakfu.fandom.com/wiki/Timeline): born 968
+- [WAKFU wiki (wiki.gg): Amalia Sheran Sharm](https://wakfu.wiki.gg/wiki/Amalia_Sheran_Sharm)
+- WAKFU 1.94 game text: talks, scenes and quests, in English and French ([WAKFU](https://www.wakfu.com/))

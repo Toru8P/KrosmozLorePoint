@@ -12,32 +12,52 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 
 | English | French | Russian | Russian from | Other languages | Explained |
 |---|---|---|---|---|---|
+| [[Acidrik Fenlapanse]] | Acidrik Fenlapanse | ? | - | - | - |
 | [[Adale]] | Adale | Адаль | ours | - | - |
 | [[Adamai]] | Adamaï | Адамай | game, dub | - | - |
 | [[Aerafal]] | Aerafal | Аэрафаль | game | - | - |
 | [[Aermyne]] | Aermyne 'Braco' Scalptaras | Эрмина | ours | - | - |
 | [[Agony the Necromancer]] | ? | Агония Некромант | ours | - | - |
 | [[Aguabrial]] | Aguabrial | Агуабриаль | game | - | - |
+| [[Ahabar Bar'Habi]] | Habar Bar'Habi | ? | - | - | yes |
+| [[Ahr Khayuh]] | Arh Kayuh | ? | - | - | yes |
 | [[Aiguille]] | Aiguille | Эгюий | ours | - | - |
+| [[Akumo]] | Akumo | ? | - | - | yes |
+| [[Akwanokima]] | Akwanokima | ? | - | - | - |
+| [[Alfie Asco]] | Alfie Asco | ? | - | - | yes |
+| [[Alfredo Bebel]] | Alfredo Bebel | ? | - | - | yes |
 | [[Algathe]] | ? | Альгата | ours | - | - |
+| [[Alia]] | Alia | ? | - | - | - |
 | [[Alibert]] | Alibert | Алибер / Альберт | game / dub | - | - |
+| [[Aligias]] | Aligias | ? | - | - | yes |
 | [[Allister]] | Allister | Аллистер | game | - | - |
 | [[Allisterine]] | Allisterine | Аллистерина | ours | - | yes |
 | [[Alraune]] | Alraune | Альрауна | ours | - | - |
 | [[Amalia Sheran Sharm]] | Amalia Sheran Sharm | Амалия / Амалия Шеран Шарм | game / dub | - | - |
 | [[Amara]] | ? | Амара | game | - | - |
+| [[Amara (baker)]] | Amara | ? | - | - | yes |
 | [[Amayiro]] | Amayiro | Амайиро | ours | - | - |
+| [[Amelia Hartlyss]] | Amélia Sancœur | ? | - | - | yes |
 | [[Anathar]] | Anathar | Анатар | dub | - | - |
+| [[Anja]] | Anja | ? | - | - | yes |
+| [[Ansoh]] | Ansôh | ? | - | - | - |
+| [[Antyklime Ax]] | Théodoran Ax | ? | - | - | yes |
 | [[Ar'Nan]] | Ar'Nan | ? | - | - | - |
 | [[Arak'Imperitax]] | ? | ? | - | - | - |
+| [[Araknas]] | Araknas | ? | - | - | - |
+| [[Ariachnee]] | Ariakne | ? | - | - | yes |
 | [[Arlemia Tchatch]] | Arlémia Tchatch | ? | - | - | - |
 | [[Armand Sheran Sharm]] | Armant Sheran Sharm | Арманд Шеран Шарм | dub | - | yes |
 | [[Arpagone]] | Arpagone | Арпагона / Арпагоне | game / dub | - | yes |
 | [[Arthodan]] | Arthodan | Артодан | ours | - | - |
+| [[Arti Huggett]] | Artus Huguette | ? | - | - | yes |
+| [[Astrub Knight]] | Chevalier d'Astrub | ? | - | - | yes |
 | [[Atcham Crepin]] | Atcham Crépin | Ачам Крепен | ours | - | - |
+| [[Aton]] | Atone | ? | - | - | yes |
 | [[Aure]] | ? | ? | - | - | - |
 | [[Aurora]] | Aurora | Аврора | ours | - | - |
 | [[Autumn Knight]] | Chevalier de l'automne | Рыцарь Осени | ours | - | - |
+| [[Ava]] | Ava | ? | - | - | yes |
 | [[Ax]] | Mage Ax | Маг Акс | game | - | - |
 | [[Az]] | Az | Аз | dub | - | - |
 | [[Azra]] | Azra | Азра | ours | - | - |
@@ -47,119 +67,205 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[Balthazar]] | Baltazar | Балтазар | dub | - | yes |
 | [[Barik Waite]] | Barik Waïte | Барик Уайт | ours | - | - |
 | [[Baron]] | Baron | Барон | ours | - | - |
+| [[Baron Romero]] | Baron Roméro | ? | - | - | yes |
 | [[Bash Squale]] | Bash squale | Баш Скваль | ours | - | - |
+| [[Beelzebug]] | Scoreur | ? | - | - | yes |
+| [[Beldarion]] | Beldarion | ? | - | - | - |
 | [[Berylbell Copperbeard]] | Barbéryl Clochecuivre | ? | - | - | - |
 | [[Bethel Akarna]] | Bethel Akarna | Бетель Акарна | ours | - | - |
 | [[Bilby]] | Bilby | Билби | game | - | - |
+| [[Bill Durr]] | Gaspard Paing | ? | - | - | yes |
+| [[Bill MacMorgal]] | Bill McPlouk | ? | - | - | yes |
 | [[Bill Tell]] | ? | Билл Телл | game | - | - |
+| [[Birgit Bejo]] | Birgit Béjo | ? | - | - | yes |
 | [[Black Bump]] | Black Bump | Чёрный Бамп | dub | - | - |
 | [[Black Ink]] | Encre Noire | Чёрная Тушь | ours | - | - |
 | [[Black Knight]] | Chevalier Noir | Чёрный Рыцарь | ours | - | yes |
+| [[Black Knight (Whisperer)]] | Chevalier Noir | ? | - | - | yes |
 | [[Blood Stinger]] | ? | ? | - | - | - |
+| [[Boddy the Whisperer]] | Boddy le Chuchoteur | ? | - | - | yes |
 | [[Bolgrot]] | Bolgrot | Болгрот | ours | - | - |
+| [[Bonk]] | Bonk | ? | - | - | yes |
+| [[Booba Yaga]] | Booba Yaga | ? | - | - | yes |
+| [[Bordegann]] | Bordegann | ? | - | - | yes |
+| [[Borden the Prestigious]] | Borden Le Prestigieux | ? | - | - | yes |
+| [[Boris Eca]] | Félinor | ? | - | - | yes |
 | [[Botan Ficus]] | Botan Ficus | Ботан Фикус | game | - | - |
+| [[Bouillon]] | Bouillon | ? | - | - | - |
 | [[Brokkr]] | ? | Броккр | ours | - | - |
+| [[Brossar]] | Brössar | ? | - | - | - |
+| [[Bruce Boulgoure]] | Brouce Boulgoure | ? | - | - | yes |
 | [[Brumaire]] | Brumaire | Брюмер | game | - | yes |
+| [[Brumen Tinctorias]] | Brumen Tinctorias | ? | - | - | yes |
 | [[Brutas]] | Brutas | Брутас | game | - | - |
+| [[Bulak Shub'Tan]] | Bulak Shub'Tan | ? | - | - | - |
 | [[Bworkana]] | Bworkana | Бворкана | ours | - | - |
 | [[Cabotine]] | Cabotine | Каботина | ours | - | - |
+| [[Cam Arilla]] | ? | ? | - | - | - |
+| [[Cancane]] | Cancane | ? | - | - | yes |
 | [[Cantile]] | Cantile | Майор Кантайл | game | - | - |
 | [[Captain Amakna]] | Captain Amakna | Капитан Амакна | game | - | - |
+| [[Captain Fury]] | Capitaine Fury | ? | - | - | yes |
+| [[Captain Meno]] | Capitaine Meno | ? | - | - | - |
+| [[Captain Raskass]] | Capitaine Raskass | ? | - | - | yes |
+| [[Captain Sabock]] | Capitaine Sabock | ? | - | - | yes |
 | [[Capucine]] | Capucine | Капуцина | ours | - | - |
 | [[Cebeyon]] | Cébeyon | Себейон | ours | - | - |
+| [[Chad]] | Chad | ? | - | - | yes |
+| [[Chafer Eeka]] | Chafer Ecca | ? | - | - | yes |
 | [[Charles-Henri]] | Charles-Aigri | ? | - | - | yes |
 | [[Chester Copperpot]] | Chester Cuivrepot | Честер Копперпот | ours | - | - |
 | [[Chibi]] | Chibi | Чиби | ours | - | - |
 | [[Chokao]] | ? | ? | - | - | - |
+| [[Chomper]] | Grignoteur | ? | - | - | yes |
 | [[Cire Momore]] | Cire Momore | ? | - | - | - |
+| [[Claudia]] | Claudia | ? | - | - | yes |
 | [[Cleophee]] | Cléophée | Клеофина | dub | - | yes |
 | [[Clustus Sheran Sharm]] | Clustus Sheran Sharm | Клустус Шеран Шарм | game | - | - |
-| [[Coqueline]] | Coqueline | Мишель | game, dub | - | yes |
+| [[Convolvula]] | Volubilis | ? | - | - | yes |
 | [[Cornu Mollu]] | Cornu Mollu | Корню Моллю | ours | - | - |
+| [[Corporal Rookie]] | Caporal Bleusaille | ? | - | - | yes |
 | [[Corruption]] | Corruption | Порча | ours | - | yes |
 | [[Corvus Corbeau]] | ? | Корвус Корбо | ours | - | - |
 | [[Count Harebourg]] | Comte Harebourg | Граф Хэбург / Граф Харибург | game / dub | - | yes |
+| [[Count Vlad Drago]] | Comte Vlad Drago | ? | - | - | yes |
 | [[Cra (god)]] | Crâ | Кра | game | - | - |
 | [[Crail]] | Crail | Край | ours | - | - |
 | [[Crateros]] | Cratéros | ? | - | - | - |
+| [[Creuzard the Crevar]] | Creuzard le Creuvar | ? | - | - | yes |
 | [[Crocabulia]] | Crocabulia | Крокабулия | game | - | - |
 | [[Crocahualpa]] | Crocahualpa | Крокауальпа | ours | - | yes |
 | [[Crocatzin]] | Crocatzin | Крокатцин | ours | - | - |
 | [[Crocoburio]] | Crocoburio | Крокобурио | game | - | - |
 | [[Crocosec]] | Crocosec | Крокосек | ours | - | - |
 | [[Cyross]] | Ciross | ? | - | - | yes |
+| [[Cywus]] | Cywus | ? | - | - | - |
+| [[Dafnis Ruddy]] | Dafnis Sanguin | ? | - | - | yes |
 | [[Damadrya]] | ? | ? | - | - | - |
+| [[Dan Joss]] | Dan Joss | ? | - | - | yes |
 | [[Danathor]] | Danathor | Данатор | ours | - | - |
+| [[Danny Zepig]] | Danny Zepig | ? | - | - | yes |
 | [[Dardondakal]] | Dardondakal | Дардондакаль | game | - | - |
 | [[Dark Vlad]] | Dark Vlad | Тёмный Влад | dub | - | - |
 | [[Darma]] | Darma | Дарма | ours | - | - |
+| [[Daryl]] | Didier | ? | - | - | yes |
 | [[Dathura]] | Dathura | Датура | game, dub | - | - |
 | [[Dayatsu]] | Dayatsu | Даятсу | ours | - | - |
 | [[Death Slayer]] | Tueur de Mort | ? | - | - | - |
 | [[Dementya]] | Démentia | Деменция | ours | - | - |
+| [[Diobla]] | Diobla | ? | - | - | yes |
+| [[Djamal Brecht]] | Djamal Brecht | ? | - | - | - |
+| [[Django]] | Django | ? | - | - | yes |
 | [[Djaul]] | Djaul | Джаул | game | es: Djaul, de: Djaul, pt: Djaul | yes |
 | [[Docteur Dark]] | Docteur Dark | Доктор Дарк | ours | - | - |
 | [[Dodge]] | Dodge | Додж | game | - | - |
+| [[Domen]] | Domen | ? | - | - | - |
+| [[Don Quishhhote]] | Don Quichuchotte | ? | - | - | yes |
+| [[Don Santo]] | Don Santo | ? | - | - | yes |
+| [[Donalangelo]] | Donallangelo | ? | - | - | yes |
 | [[Doukwang]] | ? | ? | - | - | - |
+| [[Dove]] | Colombe | ? | - | - | yes |
+| [[Dr. Frances Tinea]] | Dr. Francès Teigne | ? | - | - | yes |
+| [[Dr. Kykill]] | Dr Kykill | ? | - | - | yes |
+| [[Dr. Vik Taurenstein]] | Dr. Vik Taurestein | ? | - | - | yes |
 | [[Draconiros]] | Draconiros | Драконирос | ours | - | - |
-| [[Dragon Pig]] | Dragon Cochon | Дракон Свинья | game | - | - |
+| [[Dragon Pig]] | Dragon Cochon | Дракон Свинья | game | - | yes |
+| [[Drainacask]] | Dranipoch | ? | - | - | yes |
+| [[Dualine]] | Dualine | ? | - | - | yes |
 | [[Durandial]] | ? | Дюрандиаль | ours | - | - |
 | [[Ecaflip (god)]] | Ecaflip | Экафлип | game | - | - |
 | [[Echo]] | Echo | Леди Эхо | dub | - | - |
+| [[Edith Piwaf]] | Edith Piouf | ? | - | - | yes |
 | [[Efrim]] | Efrim | Эфрим | game | - | - |
 | [[Eitri]] | ? | Эйтри | ours | - | - |
 | [[Ejipe]] | Ejipe | Эжип | ours | - | - |
 | [[Elaine]] | Elaine | Элейн | ours | - | - |
+| [[Elbor]] | Elbor | ? | - | - | - |
 | [[Elely]] | Elely | Элили | dub | - | - |
+| [[Ellen]] | Ellen | ? | - | - | yes |
 | [[Elliot Nagrond]] | ? | Эллиот Нагронд | ours | - | - |
+| [[Elturt]] | Turorte | ? | - | - | - |
+| [[Eminerell Lebbocq]] | Renémille Lebbocq | ? | - | - | yes |
+| [[Emperor Goetta]] | Empereur Guéméné | ? | - | - | yes |
+| [[Empress Galantine]] | Impératrice Galantine | ? | - | - | yes |
 | [[Eniripsa (god)]] | Eniripsa | Энирипса | game | - | - |
 | [[Enutrof (god)]] | Enutrof | Энутроф | game | - | - |
 | [[Ephedra]] | Éphèdre | ? | - | - | - |
 | [[Eratz]] | Eratz le Revendicateur | Эратц | ours | - | - |
 | [[Ereziah Melkewel]] | Ereziah Melkewel | Эрезия Мелкевел | ours | - | - |
+| [[Ergo]] | Ergo | ? | - | - | yes |
 | [[Erzal]] | Archevêque Erazal | Эрзаль | game | - | - |
 | [[Esra'Ruoy'Dnim]] | Uk'Not'Allag' | Ук'Нот'Аллаг | ours | - | yes |
 | [[Etnop]] | Etnop | Этноп | game | - | - |
 | [[Evangelyne]] | Evangelyne | Эванжелина / Евангелина | game / dub | - | - |
 | [[Excarnus]] | Excarnus | ? | - | - | - |
 | [[Fallanster]] | Fallanster | Фалланстер | ours | - | - |
+| [[Father Deepboar]] | Père Doby | ? | - | - | yes |
 | [[Father Kwismas]] | Père Nowel | Отец Квождества | game | - | - |
 | [[Feca (god)]] | Féca | Фека | game | - | - |
+| [[Felix]] | Félix | ? | - | - | - |
 | [[Feuille]] | Feuille | Фёй | ours | - | - |
 | [[Fire Spirit]] | ? | ? | - | - | - |
+| [[Flayed King]] | Roi Écorché | ? | - | - | yes |
 | [[Flopin]] | Flopin | Флопин | dub | - | - |
+| [[Fodor Smackins]] | Frobon Claquet | ? | - | - | yes |
+| [[Fran Kassel]] | Fran Kassel | ? | - | - | yes |
 | [[Funestaro]] | ? | ? | - | - | - |
+| [[Furye]] | Furye | ? | - | - | - |
 | [[Galanthe]] | Galanthe | Галанта | ours | - | - |
+| [[Ganymede]] | Ganymède | ? | - | - | yes |
+| [[Gargoylar]] | Gargoylar | ? | - | - | yes |
 | [[Gein]] | Gein | Гейн | ours | - | - |
+| [[Geoff Grobst]] | Didier Grognard | ? | - | - | yes |
+| [[Gerard Ofedge]] | Gérard Dubord | ? | - | - | yes |
+| [[Giles Mapit]] | Gilles Lacarte | ? | - | - | yes |
 | [[Glip]] | Glip | Глип | game | - | - |
+| [[Glovis]] | Glovis | ? | - | - | - |
 | [[Gobball War Chief]] | Chef de Guerre Bouftou | Военный Вождь Гоббаллов | game | - | - |
 | [[God-King]] | Dieu-Roi | Бог-Король | ours | - | - |
+| [[Goldester Sterone]] | Goldester Sterone | ? | - | - | yes |
+| [[Goomy]] | Gumi | ? | - | - | yes |
 | [[Goultard]] | Goultard | Гултард / Голтард | game / dub | - | - |
 | [[Gragrantwa]] | ? | Грагрантва | game | - | - |
 | [[Grampar]] | Grampar | ? | - | - | - |
+| [[Grand Korvishus]] | Grand Korbalad | ? | - | - | yes |
+| [[Grand Orrok]] | Grand Orrok | ? | - | - | - |
 | [[Grand Puddah]] | ? | ? | - | - | - |
 | [[Grandapan]] | Le Grandapan | Грандапан | ours | - | - |
+| [[Granny May Nopause]] | Mémé Nopause | ? | - | - | yes |
 | [[Grany Smisse]] | Grany Smisse | Грэни Смисс | dub | - | - |
 | [[Grasmera]] | Grasmera | Грасмера | ours | - | - |
 | [[Great Dragon]] | Grand Dragon | Великий Дракон | ours | - | yes |
 | [[Great Goddess]] | Grande Déesse Eliatrope | Великая Богиня | ours | - | yes |
 | [[Great Smith]] | ? | Великий Кузнец | ours | - | - |
+| [[Green Katy]] | Green Katy | ? | - | - | yes |
+| [[Grossanto]] | Grossanto | ? | - | - | - |
 | [[Grougaloragran]] | Grougaloragran | Гругалорагран | dub | - | - |
 | [[Grougalorasalar]] | Grougalorasalar | Гругалорасалар | game | - | yes |
 | [[Grozilla]] | Grozilla | Грозилла | ours | - | - |
 | [[Grufon]] | Grufon | Груфон | game, dub | - | yes |
 | [[Grym Tooff]] | Gryme Touss | Грим Туфф | ours | - | - |
+| [[Gus Ofild]] | Gus Ofild | ? | - | - | yes |
+| [[Hadibal Toot]] | Hadibal Toot | ? | - | - | - |
+| [[Hal Skoll]] | Hal Skoll | ? | - | - | yes |
 | [[Hank Skivin]] | ? | Хэнк Скивин | ours | - | - |
 | [[Harcelo Estep]] | Harcelo Estep | Арсело Эстеп | ours | - | - |
+| [[Hargnok]] | Hargnok le Fracasseur | ? | - | - | - |
 | [[Hazieff Taroun]] | Hazieff Taroun | Хазифф Тарун | game | - | - |
 | [[He Who Must Not Be Named]] | Celui dont on tait le nom | Тот, Чьё Имя Нельзя Называть | ours | - | - |
 | [[Hecate]] | Hécate | Геката | game | es: Hécate, de: Hécate, pt: Hecate | yes |
 | [[Hel Munster]] | Hel Munster | Хель Мюнстер | ours | - | - |
 | [[Helioboros]] | Helioboros | Гелиоборос | ours | - | - |
+| [[Hellebore]] | Hellébore | ? | - | - | yes |
 | [[Helsephine]] | Helséphine | Хельсефина | ours | - | - |
 | [[Helzbeth]] | Helzbeth | ? | - | - | yes |
+| [[Henry Curry]] | Henri Curry | ? | - | - | yes |
 | [[Hero of the Twelve]] | ? | Герой Двенадцати | ours | - | - |
+| [[Hildegard]] | Hildegarde | ? | - | - | yes |
+| [[Hippolyre]] | Hippolyre | ? | - | - | - |
 | [[Homar Cherif]] | Homar Chérif | Гомар Шериф | game | - | - |
+| [[Hu-Sed-Tusei-Bald]] | Ki-Adi-Dedir-Ardi | ? | - | - | yes |
+| [[Hugo Tydal]] | Hugo Surlo | ? | - | - | yes |
 | [[Hyrkul]] | Hyrkul | Гиркуль | ours | - | - |
 | [[Ignemikhal]] | Ignemikhal | Игнемикхаль | game | - | - |
 | [[Igole]] | Igôle | Игол | dub | - | - |
@@ -167,19 +273,32 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[Imagiro]] | Imagiro | Имагиро | ours | - | - |
 | [[Imagirorukam]] | Imagirorukam | Имагирорукам | ours | - | - |
 | [[Imaguni]] | Imaguni | Имагуни | ours | - | yes |
+| [[Inali]] | Inali | ? | - | - | yes |
 | [[Indie]] | Indie | Инди | ours | - | yes |
 | [[Iop (god)]] | Iop | Иоп | game | - | - |
+| [[Ipomoea]] | Ipomée | ? | - | - | yes |
+| [[Isabelle Mont]] | Isabelle Mont | ? | - | - | yes |
 | [[Issering the Handyman]] | Issering le Bricoleur | Иссеринг Мастер на все руки | ours | - | - |
 | [[Ixchelonia]] | Ixchelonia | Ишелония | ours | - | - |
+| [[Jabberwooky]] | ? | ? | - | - | - |
+| [[Jacky Lilye Tstrong]] | Jacky Péti Mécousto | ? | - | - | yes |
 | [[Jade Bloodlord]] | ? | Нефритовый Кровавый Владыка | ours | - | - |
 | [[Jahash Jurgen]] | Jahash Jurgen | Джахаш Юрген | ours | - | yes |
 | [[Jalcas]] | Chalcas | Шалькас | ours | - | - |
+| [[Jang Offett]] | Jang Haufait | ? | - | - | yes |
+| [[Janine Soleau]] | Janine Saule-Haut | ? | - | - | yes |
 | [[Jason]] | Jason | Джейсон | ours | - | - |
+| [[Jems Blond]] | Jems Blond | Джемс Блонд | ours | - | yes |
 | [[Jenry Hones]] | ? | Генри Хонс | game | - | - |
+| [[Jet Leeway]] | Jet Ecri | ? | - | - | yes |
 | [[Jiva]] | Jiva | Джива | game | es: Jiva, de: Jiva, pt: Jiva | yes |
+| [[Joe Searchall]] | Joe Fouilletou | ? | - | - | yes |
+| [[Jojo Bigtooth]] | Jojo la Dent | ? | - | - | yes |
+| [[Jonk Lees]] | Géror Jugnol | ? | - | - | yes |
 | [[Joris Jurgen]] | Joris Jurgen | Жорис | game, dub | es: Joris Jurgen, de: Joris Jürgen, pt: Joris Jurgen | yes |
 | [[Julith Jurgen]] | Julith Jurgen | Джулит | dub | - | yes |
 | [[Jullier]] | Joullier | Жюльер | game | - | yes |
+| [[Julpi]] | Julpi | ? | - | - | yes |
 | [[Juspark]] | Juspark | ? | - | - | yes |
 | [[Justice Knight]] | Chevalier Justice | Рыцарь правосудия / Рыцарь Справедливость | game / dub | - | yes |
 | [[Kabaal]] | Kabahal | Кабаль | ours | - | - |
@@ -192,67 +311,100 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[Kannell]] | ? | Каннель | ours | - | - |
 | [[Karai]] | ? | Карай | ours | - | - |
 | [[Karibd]] | Karibd | Карибд | ours | - | - |
+| [[Karl Berg]] | Karl Bergue | ? | - | - | yes |
+| [[Karn]] | Karn | ? | - | - | yes |
 | [[Katar]] | Katar | Катар | ours | - | - |
 | [[Katigger]] | Katigrou | Катигру | ours | - | - |
 | [[Kerubim Crepin]] | Kérubim Crépin | Керуб | dub | - | yes |
 | [[Ketzakwet]] | Ketzakwet | Кетцаквет | ours | - | - |
 | [[Khan Karkass]] | Khan Karkass | Кхан Каркас | game | - | - |
+| [[Khida]] | Khida | ? | - | - | - |
 | [[Kian Zhi]] | ? | ? | - | - | - |
 | [[King Agon]] | ? | Король Агон | ours | - | - |
 | [[King Dazahk]] | Roi Dazak | Король Дазак | ours | - | - |
 | [[King Jellix]] | Roi Gelax | Король Желликс | game | - | - |
 | [[King Shhhudoku]] | ? | Король Шшшудоку | game | - | - |
 | [[Kinichinti]] | Kinichinti | Киничинти | ours | - | - |
+| [[Klap-beak the Meteomancer]] | Klap-bec le Météomancien | ? | - | - | yes |
+| [[Klap-Klap]] | Klap-Klap | ? | - | - | - |
 | [[Klime]] | Klime | Клим | game | - | - |
 | [[Klobar]] | Klobar | Клобар | ours | - | - |
 | [[Korog]] | Kohr | ? | - | - | - |
 | [[Koumiho]] | Koumiho | Кумихо | ours | - | - |
 | [[Kouto Smisse]] | Kouto Smisse | Куто Смисс | ours | - | - |
+| [[Koutoulou]] | Koutoulou | ? | - | - | - |
 | [[Kriss Krass]] | Kriss la Krass | Крисс Красс | dub | - | - |
+| [[Krobax]] | Korbax | ? | - | - | yes |
 | [[Kroketh]] | ? | ? | - | - | - |
 | [[Lacrima]] | Lacrima | Лакрима | ours | - | - |
 | [[Lady Jhessica]] | ? | ? | - | - | - |
+| [[Laetitia Jocasta Nuk]] | Lætitia Jocasta Nuk | ? | - | - | yes |
 | [[Lance Dur]] | Lance Dur | Ланс Дур | dub | - | yes |
+| [[Lanfist Twofist]] | Lanfist Dedeux | ? | - | - | yes |
 | [[Last Voyager]] | Le dernier Voyageur | ? | - | - | - |
+| [[Laura Craft]] | Laura Craft | ? | - | - | - |
+| [[Leanor]] | Leanor | ? | - | - | - |
 | [[LeChouque]] | Le Chouque | Капитан Лешук | game | - | yes |
 | [[Leorictus]] | Léorictus | Леориктус | ours | - | - |
 | [[Lethaline Sigisbul]] | Léthaline Sigisbul | Леталина Сигисбюль | ours | - | - |
 | [[Lilotte]] | Lilotte | Лилотта | ours | es: Lilota, pt: Lilota | yes |
 | [[Lily]] | Lily | Лили | ours | - | - |
+| [[Lin Shi]] | Lin Shi | ? | - | - | yes |
+| [[Little-Feet]] | Petits-Pieds | ? | - | - | yes |
+| [[Liz]] | Liz | ? | - | - | - |
+| [[Liz Oprano]] | Cara Sonore | ? | - | - | yes |
 | [[Lokus]] | Lokus | Локус | ours | - | - |
-| [[Lou]] | Lou | Лу | ours | - | - |
+| [[Loti]] | Loti | ? | - | - | yes |
+| [[Lou]] | Lou | Лу | ours | - | yes |
+| [[Louise Bowdoo]] | Louise Baudu | ? | - | - | yes |
+| [[Loyal Lenald]] | Loi Lenald | ? | - | - | yes |
 | [[Luis]] | Luis | Луис | ours | - | - |
+| [[Lumino]] | Lumino | ? | - | - | - |
 | [[Lupa]] | Lupa | Люпа | ours | - | - |
+| [[Lupyn]] | Lupyn | ? | - | - | yes |
+| [[Ma Ercenary]] | Mère Senair | ? | - | - | yes |
 | [[Maewin]] | ? | ? | - | - | - |
 | [[Magmog]] | Magmog | Магмог | ours | - | yes |
 | [[Mahiya]] | Mahiya | Махия | game | - | - |
 | [[Maimane]] | Maïmane | Майман | game | es: Maimane, de: Maimane, pt: Maimane | yes |
+| [[Mamie Muffin]] | Mamie Depain | ? | - | - | yes |
+| [[Mammy Pal]] | Mémé Pâle | ? | - | - | yes |
 | [[Mandhal]] | Mandhal | Мандхал | game | - | - |
+| [[Mano]] | Mano | ? | - | - | yes |
 | [[Many]] | Many | Мани | ours | - | - |
+| [[Marco Meltone]] | Marco Meltone | ? | - | - | yes |
 | [[Marquis of Lhambadda]] | Marquis de Lhambadda | ? | - | - | - |
 | [[Martalo]] | Martalo | Марталь | game | - | yes |
 | [[Martero]] | ? | ? | - | - | - |
+| [[Martot]] | Martot | ? | - | - | yes |
 | [[Maskemane]] | Maskemane | Маскеман | ours | - | - |
 | [[Master Bossowl]] | ? | Мастер Боссоул | game | - | - |
 | [[Master Kano]] | Maître Kano | ? | - | - | - |
 | [[Mastigator]] | Ali Grothor | Мастигатор | ours | - | yes |
 | [[Maude]] | Maude | Мод | ours | - | - |
+| [[Max Arturo]] | Max Arturo | ? | - | - | yes |
 | [[Maysial]] | ? | ? | - | - | - |
 | [[Mazic]] | Mazic | Мазик | ours | - | - |
+| [[Meccanox]] | Meccanox | ? | - | - | - |
 | [[Menalt]] | Ménalt | Меналт | game | es: Menalt, de: Menalt, pt: Menalt | yes |
 | [[Meriana]] | Mériana | Мериана | ours | - | - |
 | [[Merina]] | Mérina | Мерина | ours | - | - |
 | [[Merkator]] | Merkator | Меркатор | game | - | - |
 | [[Messer]] | Messer | Мессер | ours | - | - |
 | [[Methea]] | Méthée | ? | - | - | - |
+| [[Mike the Antenna]] | Mike L'Antenne | ? | - | - | yes |
 | [[Milo Tchatch]] | Milo Tchatch | ? | - | - | - |
+| [[Milora]] | Milora | ? | - | - | yes |
+| [[Mimi the Marvelous]] | Mimi la Merveilleuse | ? | - | - | yes |
 | [[Mina]] | Mina | Мина | game | - | - |
 | [[Minotoror]] | Minotoror | Миноторор | game | - | - |
 | [[Minuit]] | Démone Minuit | Минюи | ours | - | - |
+| [[Mirage]] | Mirage | ? | - | - | yes |
 | [[Miranda]] | Miranda | Миранда | game | - | - |
 | [[Misery]] | Misère | Нищета | ours | - | - |
-| [[Mishell]] | ? | Мишель | game | - | - |
+| [[Mishell]] | Coqueline | Мишель | game, dub | es: Kaskarina, pt: Conchita | yes |
 | [[Missiz Freezz]] | Missiz Frizz | Миссиз Фризз | game | - | - |
+| [[Moe Kneetorks]] | Lefwick Cechick | ? | - | - | yes |
 | [[Mongrelamus]] | Médoroziam | Монгреламус | ours | - | yes |
 | [[Moon (monkey)]] | Moon | Мун | game | - | - |
 | [[Moowolf]] | Meulou | Муволк | game | - | - |
@@ -260,21 +412,35 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[Morld Anozer]] | Morld Anozer | Морлд Анозер | ours | - | - |
 | [[Mother of the Destroyers]] | Mère des Ravageurs | Мать Разрушителей | ours | - | - |
 | [[Moumoune Stroud]] | Moumoune Stroud | Мумун | dub | - | - |
+| [[Moze]] | Mooze | ? | - | - | yes |
 | [[Myamowa Musashwan]] | ? | ? | - | - | - |
+| [[N]] | N | ? | - | - | yes |
 | [[Nabur]] | Nabur | ? | - | - | - |
+| [[Nao (boy)]] | Nao | ? | - | - | - |
 | [[Nascherite]] | Nascherite | ? | - | - | - |
+| [[Nathan Arker]] | Nathan Arqué | ? | - | - | yes |
+| [[Nausica]] | Nauséa | ? | - | - | yes |
+| [[Nekineko]] | Nékinéko | ? | - | - | - |
 | [[Nell]] | Nell | Нелл | ours | - | - |
+| [[Neo Jonk]] | Néo-Géror | ? | - | - | - |
 | [[Nevark]] | Nevark | Неварк | ours | - | - |
+| [[Nick-No-Body]] | Nick-sans-corps | ? | - | - | yes |
 | [[Nidas]] | Roi Nidas | Нидас | game | - | - |
+| [[Niels Laren]] | Niels Laren | ? | - | - | yes |
 | [[Nileza]] | Nileza | Нилеза | game | - | - |
+| [[Nogord Wungleezared]] | Nogord l'Ezarélé | ? | - | - | yes |
 | [[Noir Jack]] | Noir Jack | Нуар Жак | ours | - | - |
 | [[Nomekop]] | Nomekop le Crapoteur | Номекоп | ours | - | - |
 | [[Nora]] | Nora | Нора | game | - | - |
+| [[Nosilla Budois]] | ? | ? | - | - | - |
 | [[Nox]] | Nox | Нокс | game, dub | - | yes |
 | [[Oakheart Sheran Sharm]] | Roi Sheran Sharm | Король Шеран Шарм / Окхарт Шеран Шарм | game / dub | - | yes |
+| [[Oblero]] | Obléro | ? | - | - | yes |
+| [[Odo]] | Odo | ? | - | - | - |
 | [[Ogivol Scalarcin]] | Ogivol Scalarcin | Огивол Скаларсен | ours | - | - |
 | [[Ogrest]] | Ogrest | Огрест | game, dub | - | - |
 | [[Oktapodas]] | Oktapodas | Октаподас | game | - | - |
+| [[Old Joe]] | Vieux Joe | ? | - | - | yes |
 | [[Ombrage]] | Ombrage | Шадофанг / Амбаж | game / dub | - | yes |
 | [[Orgonax]] | Orgonax | Аргонакс | dub | - | - |
 | [[Oropo]] | Oropo | Оропо | dub | - | - |
@@ -285,54 +451,82 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[Ougicle]] | Ougicle | ? | - | - | - |
 | [[Ouginak (god)]] | Ouginak | Угинак | game | es: Uginak, de: Ouginak, pt: Kilorf | yes |
 | [[Ouronigride]] | Ouronigride | Уронигрида | game | - | - |
+| [[Oyukipoca]] | Oyukipoca | ? | - | - | - |
 | [[Pandawa (god)]] | Pandawa | Пандава | game | - | - |
 | [[Pandhravan]] | Pandhravan | Пандраван | ours | - | - |
+| [[Pandiego de la Vega]] | Pandiego de la Vega | ? | - | - | yes |
 | [[Pandora]] | Pandora | Пандора | game | - | yes |
 | [[Pappy Pal]] | ? | Паппи Пал | game | - | - |
+| [[Patwick]] | Patwiche | ? | - | - | - |
+| [[Paul Ack]] | Ash Polak | ? | - | - | yes |
 | [[Percedal]] | Tristepin de Percedal | Персидаль / Сэр Персидаль (Сэдлигроув) | game / dub | - | yes |
 | [[Percimol]] | Percimol | Персимоль | game | - | - |
 | [[Phaeris]] | Phaéris | Фэрис / Фаэрис | game / dub | - | - |
 | [[Phil Harmonic]] | Phil Harmonic | Фил Гармоник | game | - | - |
+| [[Piglette]] | Cochonnette | ? | - | - | yes |
 | [[Pin]] | Pin | Пин | dub | - | - |
+| [[Polo Nyan]] | Polo Nyan | ? | - | - | yes |
+| [[Polver the Hate]] | Polver la Haine | ? | - | - | yes |
 | [[Poo]] | Poo | Пу | dub | - | - |
 | [[Pouchecot]] | Pouchecot | Пушеко | game | es: Pouchecot, de: Pouchecot, pt: Puchecot | yes |
 | [[Poupo Mogrovejo]] | ? | Пупо Могровехо | ours | - | yes |
 | [[Prince Adal]] | Prince Adal | Принц Адаль | game | - | - |
+| [[Princess Piggy]] | Princesse Cochonne | ? | - | - | yes |
 | [[Prosperus Elementor]] | Prosperus Elementor | Просперус Элементор | ours | - | - |
+| [[Prov Olone]] | Roch le Fort | ? | - | - | yes |
 | [[Prysmaradoth]] | Prysmaradoth | Призмарадот | ours | - | - |
 | [[Pulsar]] | Pulsar | Пульсар | ours | - | - |
 | [[Pupuce]] | Pupuce | Пюпюс | ours | - | yes |
 | [[Pym Eoliath]] | Pym Eoliath | Пим Эолиат | ours | - | - |
+| [[Père Lachaise]] | Père Lachaise | ? | - | - | yes |
 | [[Qil Bil]] | Qil Bil | Кил Бил | ours | - | - |
 | [[Qilby]] | Qilby | Килби | dub | - | - |
+| [[Qu'Tan]] | Qu'Tan | ? | - | - | - |
 | [[Quartz]] | Quartz | Кварц | ours | - | - |
+| [[Queen Dantinea]] | ? | ? | - | - | - |
 | [[Queen of Thieves]] | Reine des Voleurs | Королева Воров | ours | - | - |
 | [[Queen Sheran Sharm]] | Reine Sheran Sharm | Королева Шеран Шарм | game | - | - |
+| [[Queen Viktoria]] | Reine Viktorie | ? | - | - | - |
+| [[Quentin Flush]] | Quentin Flush | Квентин Флеш | ours | - | yes |
 | [[Ramona]] | Ramona | Рамона | ours | - | - |
+| [[Raphl Lalen]] | Raphl Lalen | ? | - | - | yes |
 | [[Rasha]] | Rasha | Раша | ours | - | - |
 | [[Ratathrosk]] | Rathrosk | Рататроск | ours | - | - |
 | [[Raval]] | Raval | Раваль | game | es: Raval, de: Raval, pt: Raval | yes |
 | [[Razad]] | Razad | Разад | ours | - | - |
+| [[Red Jack]] | Red Jack | ? | - | - | yes |
 | [[Remington Smisse]] | Remington Smisse | Ремингтон Смисс | game, dub | - | - |
+| [[Remy Crepin]] | Rémi Crépin | ? | - | - | yes |
 | [[Renate]] | Renate | Рената | ours | - | - |
+| [[Reskue]] | Espeha | ? | - | - | yes |
 | [[Rimanda]] | ? | ? | - | - | - |
 | [[Rob Mirbelec]] | ? | ? | - | - | - |
+| [[Ronald]] | Ronald | ? | - | - | yes |
 | [[Rosal]] | Rosal | Розаль | game | es: Rosal, de: Rosal, pt: Rosal | yes |
+| [[Rosehip]] | Églantine | ? | - | - | yes |
 | [[Royal Gobball]] | Bouftou Royal | Королевский Гоббалл | game | - | - |
+| [[Royal Puddly]] | Flaque Royale | ? | - | - | yes |
 | [[Royal Tofu]] | Tofu Royal | Королевский Тофу | game | - | - |
 | [[Rubilax]] | Rubilax | Рубилакс | dub | - | - |
 | [[Ruel Stroud]] | Ruel Stroud | Руэль Струд | game, dub | - | - |
 | [[Rushu]] | Rushu | Рушу | dub | - | - |
+| [[Rya Kirira]] | Rya Kirira | ? | - | - | yes |
 | [[Rykke Errel]] | Rykke Errel | Рикки Эррел | game | - | - |
 | [[Rynwi]] | ? | ? | - | - | - |
 | [[Sacrier (god)]] | Sacrieur | Сакриер | game | - | yes |
 | [[Sadida (god)]] | Sadida | Садида | game | - | - |
+| [[Sam O'Lala]] | Sam O'Lala | ? | - | - | yes |
+| [[Sasha]] | Chasa | Саша | ours | - | yes |
+| [[Savara]] | Savara | ? | - | - | yes |
+| [[Scar]] | Scar | ? | - | - | yes |
 | [[Scarapocalypto]] | Scarapocalypto | ? | - | - | - |
 | [[Sebklav]] | Sebklav | Себклав | ours | - | - |
 | [[Senga Rettun]] | ? | Сенга Реттун | ours | - | - |
 | [[Septangel (Watcher)]] | Septange | Септангель | game | - | yes |
+| [[Servi Val]] | Servi Val | ? | - | - | yes |
 | [[Servitude]] | Servitude | Рабство | ours | - | - |
-| [[Shadow]] | ? | ? | - | - | - |
+| [[Shadow]] | Ombre | ? | - | - | - |
+| [[Shamipus]] | Chamipus | ? | - | - | - |
 | [[Shariva]] | Shariva | ? | - | - | yes |
 | [[Shedar]] | Shedar | Шедар | ours | - | - |
 | [[Shhhudomoan]] | Chuchorâle | Шшшудомоан | ours | - | yes |
@@ -344,10 +538,18 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[Silar]] | Silar | Силар | ours | - | - |
 | [[Silouate]] | Silouate | Силуат | game | es: Siluate, de: Silouate, pt: Siluate | yes |
 | [[Silvosse]] | Silvosse | Сильвосс | game | es: Silvosse, de: Silvosse, pt: Silvosse | yes |
+| [[Sim Gameja]] | Sim Gameja | ? | - | - | yes |
 | [[Simone]] | Simone | Симона | ours | - | - |
+| [[Sindrya]] | Sindrya | ? | - | - | - |
+| [[Sine]] | Sine | ? | - | - | - |
 | [[Sipho]] | Sipho | Сифо | dub | - | - |
+| [[Sir Hector]] | Sir Hector | ? | - | - | yes |
+| [[Skale]] | Skale | ? | - | - | - |
 | [[Skeunk]] | Skeunk | Скёнк | ours | - | - |
 | [[Skori Whitebeerd]] | Skori Blanchebière | Скори Белопив | ours | - | - |
+| [[Smashem]] | Tapdhur | ? | - | - | yes |
+| [[Smisse World]] | Smisse Monde | ? | - | - | yes |
+| [[Snedon]] | ? | ? | - | - | - |
 | [[Soft Oak]] | Chêne Mou | Мягкий Дуб | ours | - | - |
 | [[Solar]] | Solar | Солар | game | - | - |
 | [[Sphincter Cell]] | Sphincter Cell | Сфинктер Целл | game | - | - |
@@ -355,42 +557,65 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[Spriggiss]] | Spriggiss | ? | - | - | - |
 | [[Sram (god)]] | Sram | Срам | game | - | yes |
 | [[Sthulhu]] | Sthulhu | ? | - | - | - |
+| [[Stook]] | Stook | ? | - | - | - |
 | [[Storclout]] | Sicogne | Сторклаут | ours | - | - |
+| [[Styffen Chillberg]] | S. Bill Sberg | ? | - | - | yes |
+| [[Stynk]] | ? | ? | - | - | - |
 | [[Sumens]] | Sumens | Саменс | game | es: Sumens, de: Sumens, pt: Sumens | yes |
 | [[Sumorse]] | Sumorse | Суморж | ours | - | - |
 | [[Sylargh]] | Sylargh | Силар | game | - | - |
+| [[Synosore]] | Malosinus | ? | - | - | yes |
 | [[Sériane-Kerm]] | Sériane-Kerm | ? | - | - | - |
 | [[Tal Kasha]] | Tal Kasha | Таль Каша | ours | - | - |
 | [[Tatak]] | Tatak | Татак | ours | - | - |
+| [[Tatty Campington]] | Tatty Campington | ? | - | - | yes |
+| [[Tendynite]] | Tendynite | ? | - | - | yes |
 | [[Tenebre]] | Ténèbre | Тенебра | ours | - | - |
 | [[Terrakourial]] | Terrakourial | Терракуриаль | game | - | - |
 | [[Thanatena]] | Thanatena | Танатена | ours | - | - |
 | [[Theo Broma]] | ? | ? | - | - | - |
 | [[Thud Ymero]] | ? | Туд Имеро | ours | - | - |
 | [[Tiama]] | Tiama | Тиама | ours | - | - |
+| [[Tibia-Thrasher]] | Brise-Tibias | ? | - | - | yes |
+| [[Tim Vik]] | Tim Vik | ? | - | - | yes |
+| [[Timo]] | Timö | ? | - | - | - |
 | [[Tiva]] | ? | Тива | game | - | - |
+| [[Tom Eyto]] | Tom Hâte | ? | - | - | yes |
+| [[Toma Tonion]] | Thomas Tonion | ? | - | - | yes |
 | [[Toross Mordal]] | Toross Mordal | Торосс Мордаль | ours | - | - |
 | [[Toxine]] | Toxine | Токсин | dub | - | - |
+| [[Trank]] | Masse | ? | - | - | yes |
 | [[Tressa Yerg]] | Tressa Vert-de-gris | Тресса Йерг | ours | - | - |
 | [[Tylezia]] | Tylezia | Тилезия | ours | - | - |
 | [[Tyzerion]] | Tyzerion | Тизерион | ours | - | - |
 | [[Ulgrude]] | Ulgrude | Улгруд | game | - | yes |
-| [[Ullu]] | ? | Уллу | game | - | - |
+| [[Ullu]] | Ullu | Уллу | game | - | - |
+| [[Uncle Serge]] | Tonton Serge | ? | - | - | yes |
 | [[Ush Galesh]] | Ush Galesh | Уш Галеш | game | - | yes |
 | [[Utu]] | Utu | Уту | ours | - | - |
 | [[Vaal'Enthia]] | Vaal'Enthia | Вааль'Энтия | ours | - | - |
 | [[Val'Ture]] | Charon'Gnard | ? | - | - | yes |
+| [[Valia]] | Valia | ? | - | - | yes |
 | [[Vampyro]] | Vampyro | Вампиро | game, dub | - | yes |
 | [[Vil Smisse]] | Vil Smisse | Виль Смисс | ours | - | - |
+| [[Vilenya]] | Vilenya | ? | - | - | - |
+| [[Virulent Treacherose]] | Euphourbe Virulente | ? | - | - | yes |
 | [[Viziew]] | Viziw | Визив | ours | - | yes |
 | [[Volkaragnar]] | ? | ? | - | - | - |
 | [[Vortex]] | Vortex | Вихрь | game | - | - |
+| [[Vorti the Rebel]] | Vorti le Rebelle | ? | - | - | yes |
 | [[Wa Wabbit]] | Wa Wabbit | Кво-Кволик | game | - | - |
+| [[Wabbit Kween]] | Weine Wabbit | ? | - | - | yes |
 | [[War]] | Guerre | Война | ours | - | - |
 | [[Welsh]] | Welsh | Уэлш | ours | - | - |
 | [[Wilby]] | Sèra | ? | - | - | yes |
+| [[William John Jr]] | William John JR | ? | - | - | yes |
+| [[Willy the Sailor]] | Willy le Marin | ? | - | - | yes |
 | [[Wind Spirit]] | ? | ? | - | - | - |
+| [[Windy Rowbell]] | Wendy Roubelle | ? | - | - | yes |
+| [[Winterlapse]] | Winterlapse | ? | - | - | - |
 | [[Wish]] | Wish | Виш | ours | - | - |
+| [[Wolfram]] | Gargalou | ? | - | - | - |
 | [[Wood Spirit]] | ? | ? | - | - | - |
 | [[Xav]] | Xav | Пекарь Ксав | game, dub | - | - |
 | [[Xelor (god)]] | Xélor | Кселор | game, dub | - | - |
@@ -399,6 +624,7 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[Yugo]] | Yugo | Юго | game, dub | - | - |
 | [[Zabelle]] | Zabelle | Забель | ours | - | - |
 | [[Zatoishwan]] | Zatoïshwan | Затоишван | ours | - | - |
+| [[Zeurg]] | Zeurg | ? | - | - | - |
 | [[Zuart]] | ? | ? | - | - | - |
 | [[Zulnara]] | Zulnara | Зульнара | ours | - | - |
 
@@ -412,17 +638,24 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[Amakna]] | Amakna | Амакна | game | - | - |
 | [[Archipelago of Scales]] | Archipel des Écailles | Архипелаг Чешуи | ours | - | - |
 | [[Astrub]] | Astrub | Аструб | game | - | - |
+| [[Bellaphone Island]] | Île des Bellaphones | ? | - | - | - |
 | [[Bilbiza]] | ? | Билбиза | game | - | - |
+| [[Bloody Catacombs]] | Catacombes sanglants | ? | - | - | yes |
 | [[Bonta]] | Bonta | Бонта | game, dub | - | - |
 | [[Boundwons Village]] | ? | Деревня Баундвонс | game | - | - |
 | [[Brakmar]] | Brâkmar | Бракмар | game, dub | - | - |
+| [[Bwork Island]] | Île des Bworks | ? | - | - | yes |
 | [[Calamar Island]] | ? | Остров Каламар | game | - | - |
 | [[Cania Plains]] | Plaines de Cania | Равнины Каниа | game | - | - |
 | [[Ch'Tyx]] | Ch'Tyx | ? | - | - | yes |
+| [[Chafer Island]] | Île des Chafers | ? | - | - | yes |
 | [[Citadel of Horror]] | Citadelle de l'horreur | ? | - | - | - |
+| [[City of the Sandglass]] | Cité du Sablier | ? | - | - | - |
+| [[Crackler Island]] | Île des Craqueleurs | ? | - | - | yes |
 | [[Crackler Mountain]] | Montagne des Craqueleurs | Гора Краклеров | ours | - | - |
 | [[Crimson Claw Archipelago]] | Les Griffes Pourpres | Остров Багрового Когтя / Багровый коготь | game / dub | - | - |
 | [[Crocuzko]] | Crocuzko | Крокуско | ours | - | yes |
+| [[Dimension of Iop]] | Dimension Iop | ? | - | - | yes |
 | [[Divine dimensions]] | Dimensions divines | Божественные измерения | game | - | yes |
 | [[Dreggon Peninsula]] | Presqu'île des Dragœufs | Полуостров Дреггонов | ours | - | - |
 | [[Ecaflip City]] | Ecaflip City | Экафлип-Сити | ours | - | - |
@@ -431,22 +664,29 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[Emrub]] | Emrub | Эмруб | game | - | - |
 | [[Enipsia]] | Enipsia | Энипсия | game | - | - |
 | [[Enurado]] | Enutrosor | Энурадо | game | - | yes |
+| [[Ephedrya]] | Ephedrya | ? | - | - | yes |
 | [[Ereboria]] | Ereboria | ? | - | - | - |
+| [[Evil Forest]] | Forêt Maléfique | ? | - | - | - |
 | [[Externam]] | Externam | Экстернам | game | - | - |
 | [[Fallen Souls' Crossing]] | Croisée des âmes déchues | ? | - | - | - |
 | [[Feudala]] | Feudala | Феудала | ours | - | - |
 | [[Fleaster Island]] | ? | ? | - | - | - |
 | [[Frigost Island]] | Île de Frigost | Остров Фригост | game | - | - |
+| [[Fungus Cavern]] | Caverne fongique | ? | - | - | yes |
 | [[Gisgoul]] | Gisgoul | Гисгуль | ours | - | - |
 | [[Gnashville]] | Macheville | ? | - | - | - |
+| [[Gobball Island]] | Île des Bouftous | ? | - | - | yes |
+| [[Hamm's Sanctuary]] | Le Sanctuaire de Jamon | ? | - | - | yes |
 | [[Havreport]] | HavrePort | Аврепор | ours | - | - |
 | [[Hormonde]] | Hormonde | Ормонд | ours | - | - |
+| [[Horned Peaks (Kardia)]] | Les Pics Cornus | ? | - | - | yes |
 | [[Huppermage Island]] | Île des Huppermages | Остров Хуппермагов | ours | - | - |
 | [[Huppermagic School]] | ? | Школа Хуппермагии | game | - | - |
 | [[Immaterial University of Bonta]] | ? | Духовный Университет Бонты | game | - | - |
 | [[Incarnam]] | Incarnam | Инкарнам | game | - | - |
 | [[Ingloriom]] | Ingloriom | Инглориом | game | - | yes |
 | [[Iopabagar]] | Iopabagar | Иопабагар | ours | - | - |
+| [[Kardia]] | Kardia | ? | - | - | - |
 | [[Katrepat]] | Katrepat | Катропат | dub | - | yes |
 | [[Kelba]] | Kelba | Кельба | game | - | - |
 | [[Kerub's Shop]] | Boutique de Kerubim | Дом Керуба | game | - | yes |
@@ -456,12 +696,14 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[Koalak Mountain]] | Montagne des Koalaks | Гора Коалаков | ours | - | - |
 | [[Krosmoz]] | Krosmoz | Кросмоз | game | - | - |
 | [[Kwismas Island]] | Île de Nowel | Квождественский Остров | game | - | - |
+| [[Mineral Tower]] | Tour Minérale | ? | - | - | - |
 | [[Misty Isle]] | Île des brumes | Туманный остров | ours | - | - |
+| [[Monk Island]] | Île aux Moines | ? | - | - | - |
 | [[Moon Island]] | Île de la Lune | Остров Луна / Остров Луны | game / dub | - | - |
 | [[Mount Zinit]] | Mont Zinit | Гора Зинит | game, dub | - | - |
 | [[Nao]] | ? | Нао | ours | - | yes |
 | [[Necromonde]] | Nécromonde | Некромонд | ours | - | yes |
-| [[Nimotopia]] | Nimotopia | Нимотопия | ours | - | - |
+| [[Nimaltopia]] | Nimotopia | Нимотопия | ours | - | yes |
 | [[Ohwymi]] | Saharach | Охвайми | game | - | yes |
 | [[Oma Island]] | Île d'Oma | Остров Ома | dub | - | - |
 | [[Oropo's Tower]] | Tour d'Oropo | Башня Оропо | ours | - | - |
@@ -471,35 +713,49 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[Otomai Island]] | Île d'Otomaï | Остров Отомаи | game | - | - |
 | [[Pandala]] | Île de Pandala | Пандала | game | - | - |
 | [[Pandalucia]] | Pandalousie | ? | - | - | yes |
+| [[Pig Island]] | Île des Cochons | ? | - | - | yes |
 | [[Plantala]] | Plantala | Плантала | ours | - | - |
+| [[Pyramid of Tal Kasha]] | Pyramide de Tal Kasha | ? | - | - | - |
+| [[Rii]] | Rii | ? | - | - | - |
 | [[Rocky Plains]] | Plaines Rocheuses | Скалистые равнины | ours | - | - |
 | [[Rogue Den]] | Antre des Roublards | Логово Роугов | ours | - | - |
 | [[Rok Island]] | Île de Rok | Остров Рок | game | - | - |
 | [[Route of the Dead]] | Route des morts | ? | - | - | - |
+| [[Royal Necropolis (Kardia)]] | Nécropole Royale | ? | - | - | yes |
 | [[Rubilaxia]] | Rubilaxia | Рубилаксия | dub | - | - |
 | [[Sadida Kingdom]] | Royaume Sadida | Королевство Садид / Королевство Садида | game / dub | - | - |
-| [[Saharash]] | ? | Сахараш | ours | - | - |
 | [[Sakai Island]] | Île de Sakaï | Остров Сакай | game | - | - |
 | [[Sanctuary of Last Hope]] | Sanctuaire du Dernier Espoir | Святилище Последней Надежды | ours | - | - |
 | [[Shhhudoku Island]] | ? | Королевство Шшшудоку | game | - | - |
+| [[Shusnitch Reef]] | Récif des Shushardes | ? | - | - | - |
 | [[Shustuft Crust]] | Shukrute | Разлом Шустафта | game | - | - |
 | [[Sidimote Moors]] | Landes de Sidimote | Болота Сидимоут | game | - | - |
+| [[Spectral Woods]] | Le Bois Spectral | ? | - | - | yes |
 | [[Srambad]] | Srambad | Срамбад | game | - | - |
+| [[Strawmerry Fields]] | Les Champs Alizés | ? | - | - | yes |
 | [[Submerged Sufokia]] | ? | Затонувшая Суфокия | ours | - | - |
 | [[Sufokia]] | Sufokia | Суфокия | game | - | - |
 | [[Sufokia Bay]] | Baie de Sufokia | Залив Суфокии | ours | - | - |
 | [[Sunken Temple of Sufokia]] | ? | Затопленный Храм Суфокии | game | - | - |
+| [[Tainela]] | Tainéla | ? | - | - | yes |
+| [[Taur Island]] | Île des Taures | ? | - | - | yes |
+| [[Temple of Scriptures]] | Bibliotemple | ? | - | - | yes |
 | [[Terrdala]] | Terrdala | Террдала | ours | - | - |
 | [[The Maelstrom]] | Maelström | ? | - | - | - |
 | [[The Source]] | La Source | Источник | ours | - | - |
+| [[Tofu Island]] | Île des Tofus | ? | - | - | yes |
 | [[Treechnid Forest]] | Forêt des Abraknydes | Лес Трихнидов | ours | - | - |
 | [[Trool Fair]] | Foire du Trool | Ярмарка Трулей | game | - | - |
 | [[Vili Colony]] | Colonie Vili | Колония Вили | ours | - | - |
 | [[Void Spiral]] | Spirale du vide | ? | - | - | - |
 | [[Wabbit Island]] | Île des Wabbits | Остров Кволиков | game | - | - |
+| [[Wakanu]] | Wakanu | ? | - | - | - |
 | [[Warm Seas]] | Eaux Tièdes | Тёплые моря | ours | - | - |
+| [[Whisperer Island]] | Île des Chuchoteurs | ? | - | - | yes |
 | [[White Dimension]] | Dimension Blanche | Белое измерение | ours | - | yes |
+| [[Wild Estate]] | Domaine Sauvage | ? | - | - | - |
 | [[World of Twelve]] | Monde des Douze | Мир Двенадцати | game, dub | - | yes |
+| [[World-Boat of the Vampyres]] | Bateau Vampyre | ? | - | - | yes |
 | [[Wounds of War]] | Blessures de Guerre | Раны Войны | ours | - | yes |
 | [[Xelorium]] | Xélorium | Кселориум | game | - | - |
 | [[Zabel's Tower]] | Tour de Zabel | Башня Забель | ours | - | - |
@@ -512,14 +768,19 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[Arachnees]] | Arakne | Арахны | game | es: Arakna, pt: Arakne | yes |
 | [[Bearbarians]] | ? | ? | - | - | - |
 | [[Bellaphones]] | Bellaphone | Беллафоны | game | es: Belíade, de: Bellaphon, pt: Beléfone | yes |
+| [[Boons]] | Boune | ? | - | es: Bun, pt: Boon | yes |
 | [[Boowolves]] | Mulou | Буволки | game | es: Milubo, pt: Milobo | yes |
+| [[Bow Meows]] | Chacha | ? | - | - | yes |
+| [[Brrrblis]] | Glagla | ? | - | - | yes |
 | [[Bworks]] | Bwork | Бворки | game | es: Bwork, pt: Bwork | - |
 | [[Chafers]] | Chafer | Чаферы | game | es: Chafer, pt: Chafer | - |
 | [[Cracklers]] | Craqueleur | Краклеры | game | es: Crujidor | - |
 | [[Cras]] | Crâ | Кра | game, dub | es: Ocra, de: Crâ, pt: Cra | yes |
 | [[Crocodyls]] | Crocodaille | Крокодайлы | game | - | yes |
+| [[Deathburns]] | Mort-brûlé | ? | - | - | yes |
 | [[Demigods]] | Demi-Dieux | Полубог | game | - | - |
 | [[Demons]] | Démons | Демоны | game | - | yes |
+| [[Dopples]] | Dopeuls | ? | - | - | yes |
 | [[Dragons (people)]] | Dragons | Драконы | game | - | - |
 | [[Dragoturkeys]] | Dragodinde | Драгоиндюшки | game | es: Dragopavo, pt: Dragoperu | yes |
 | [[Dreggons]] | Dragœufs | Дреггоны | game | - | - |
@@ -528,8 +789,10 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[Eliatropes]] | Eliatrope | Элиотроп / Элиатропы | game / dub | - | - |
 | [[Eliotropes]] | Eliotrope | Элиотропы | ours | - | yes |
 | [[Eniripsas]] | Eniripsa | Энирипса / Энирипсы | game / dub | es: Aniripsa, de: Eniripsa, pt: Eniripsa | yes |
+| [[Enutoughs]] | Enutrofors | ? | - | - | - |
 | [[Enutrofs]] | Enutrof | Энутроф / Энутрофы | game / dub | es: Anutrof, de: Enutrof, pt: Enutrof | yes |
 | [[Excarnates]] | Excarnés | ? | - | - | - |
+| [[Falistos]] | Falistos | ? | - | - | - |
 | [[Fecas]] | Féca | Фека / Феки | game / dub | es: Feca, de: Feca, pt: Feca | - |
 | [[Firefoux]] | Firefoux | Файрфу | ours | - | - |
 | [[Foggernauts]] | ? | Фоггернауты | game | - | - |
@@ -537,20 +800,26 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[Gemlin]] | ? | Гемлин | game | - | - |
 | [[Gobballs]] | Bouftou | Гоббаллы | game | es: Jalató, de: Fresssack, pt: Papatudo | yes |
 | [[Goblins]] | Gobelin | Гоблины | ours | - | - |
+| [[Godrons]] | Godron | ? | - | es: Gongón, pt: Gadrão | yes |
 | [[Gods]] | Dieux | Боги | game | - | yes |
+| [[Grambos]] | Grouilleux | ? | - | - | - |
+| [[Hominidoids]] | Hominideux | ? | - | - | - |
 | [[Huppermages]] | Huppermage | Хуппермаг / Хуппермаги | game / dub | - | - |
-| [[Imps]] | Farfadets | Импы | game | - | - |
+| [[Imps]] | Brigandins | Импы | game | - | yes |
 | [[Iops]] | Iop | Иоп / Иопы | game / dub | es: Yopuka, de: Iop, pt: Iop | yes |
 | [[Jellies]] | Gelée | Желе | game | - | - |
+| [[Kanigs]] | ? | ? | - | - | - |
 | [[Kanniballs]] | Kanniboul | Каннибаллы | game | es: Kaníbola, pt: Kanibola | yes |
 | [[Kitsous]] | Kitsou | Кицу | ours | - | - |
 | [[Koalaks]] | Koalak | Коалаки | game | - | - |
+| [[Kokokos]] | Kokokos | ? | - | - | yes |
 | [[Kozaru]] | Kozaru | ? | - | - | - |
 | [[Kraloves]] | Kralamour | Краловы | game | - | yes |
 | [[Kwaks]] | ? | Кваки | ours | - | - |
 | [[Kwismas creatures]] | ? | Существа Квождества | ours | - | - |
 | [[Larvae]] | Larve | Личинки | game | - | - |
 | [[Lenalds]] | Lénald | Ленальды | game | - | yes |
+| [[Lu-Fus]] | Lu-Fus | ? | - | - | - |
 | [[Masqueraiders]] | Zobal | Маскарейдеры | game | es: Zobal, de: Maskerador, pt: Zobal | yes |
 | [[Mechasms]] | Méchasmes | Мехазмы | dub | - | - |
 | [[Mimics]] | ? | Мимики | game | - | - |
@@ -558,7 +827,9 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[Moogrrs]] | ? | Мугрр | game | - | - |
 | [[Moskitos]] | Moskito | Москиты | game | es: Moskito, pt: Moskito | - |
 | [[Mushds]] | ? | Машды | ours | - | - |
+| [[Muvegitants]] | Légumutants | ? | - | - | yes |
 | [[Necromes]] | Nécromes | Некромы | ours | - | - |
+| [[Okarus]] | Okarus | ? | - | - | yes |
 | [[Osamodas]] | Osamodas | Осамодас / Озамодас | game / dub | es: Osamodas, de: Osamodas, pt: Osamodas | yes |
 | [[Ouginaks]] | Ouginak | Угинак | game | es: Uginak, de: Ouginak, pt: Kilorf | yes |
 | [[Pandawas]] | Pandawa | Пандава / Пандавы | game / dub | es: Pandawa, de: Pandawa, pt: Pandawa | - |
@@ -566,29 +837,40 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[Piwis]] | Piou | Пиви | game | pt: Piu | yes |
 | [[Polters]] | Polter | Полтеры | game | - | - |
 | [[Porkass]] | ? | Поркассы | ours | - | yes |
+| [[Poultragons]] | Poultragon | ? | - | - | yes |
 | [[Prespics]] | Prespic | Преспики | game | - | - |
 | [[Primordial Dragons]] | Dragons Primordiaux | Первородные Драконы | ours | - | - |
 | [[Puddlies]] | Flaqueux | Кляксы | game | es: Charcoso, de: Pfützchen, pt: Charcoso | yes |
+| [[Puginokos]] | Puginoko | ? | - | - | yes |
+| [[Raskaws]] | Kroapules | ? | - | - | yes |
 | [[Rats]] | Rats | Крысы | game | - | - |
+| [[Rhinobutos]] | Rhinobuto | ? | - | - | yes |
 | [[Rhoarim]] | ? | ? | - | - | - |
 | [[Rogues]] | Roublard | Роуги | game | es: Tymador, de: Halsabschneider, pt: Ladino | yes |
+| [[Ryusalars]] | Ryusalar | ? | - | - | yes |
 | [[Sacriers]] | Sacrieur | Сакриер / Сакриеры | game / dub | es: Sacrógrito, de: Sacrieur, pt: Sacrier | yes |
 | [[Sadidas]] | Sadida | Садида / Садиды | game / dub | es: Sadida, de: Sadida, pt: Sadida | yes |
+| [[Sandyoptera]] | Sabléoptères | ? | - | - | yes |
 | [[Scaraleaves]] | Scarafeuille | Скаралисты | game | es: Escarahoja, pt: Scarafolha | - |
 | [[Shushus]] | Shushus | Шушу | game, dub | - | - |
 | [[Sidoas]] | Sidoas | Сидоа | ours | - | - |
+| [[Sludgemongers]] | Verts de vase | ? | - | - | yes |
 | [[Snappers]] | Pichon | Снапперы | game | es: Pischi, de: Fischlein, pt: Pesk | - |
 | [[Srams]] | Sram | Срам / Срамы | game / dub | es: Sram, de: Sram, pt: Sram | yes |
+| [[Starvannahs]] | Savanastraux | ? | - | - | yes |
 | [[Stubbyobs]] | Nimbos | Стаббиобы | ours | es: Taponanos, de: Nimbos, pt: Brutanões | yes |
 | [[Tanukis]] | Tanukis | ? | - | - | - |
 | [[Taurs]] | Taures | Тавры | game | - | - |
 | [[Tofus]] | Tofu | Тофу | game, dub | es: Tofu, pt: Tofu | yes |
 | [[Treechnids]] | Abraknyde | Трихниды | game | es: Abráknido, pt: Arvraknídeo | yes |
+| [[Trituns]] | Trithons | ? | - | - | - |
 | [[Trools]] | Trool | Трули | game | - | - |
+| [[Vampyres]] | Vampyres | ? | - | - | yes |
 | [[Wabbits]] | Wabbit | Кволики | game | es: Wabbit, pt: Wabbit | - |
 | [[Whisperers]] | Chuchoteur | Шептуны | game | - | yes |
 | [[Xelors]] | Xélor | Кселор / Кселоры | game / dub | es: Xelor, de: Xélor, pt: Xelor | yes |
 | [[Zoths]] | Zoth | Зоты | ours | es: Zoth, pt: Zoth | - |
+| [[Zurikats]] | Zurikats | ? | - | - | - |
 
 ## Groups
 
@@ -597,25 +879,37 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[Allister's Guild]] | ? | Гильдия Аллистера | ours | - | - |
 | [[Aprophetics]] | ? | Апрофетики | game | - | - |
 | [[Band of Brutas]] | ? | Отряд Брутаса | ours | - | - |
+| [[Bellaphone Sisters]] | Sœurs Bellaphones | ? | - | - | yes |
 | [[Brotherhood of the Forgotten]] | Fratrie des Oubliés | Братство Забытых | dub | - | yes |
 | [[Brotherhood of the Tofu]] | Confrérie du Tofu | Братство Тофу | dub | - | - |
 | [[Bworkana Clan]] | Clan de Bworkana | Клан Бворканы | ours | - | - |
+| [[Children of Emrub]] | ? | ? | - | - | yes |
 | [[Children of Many]] | ? | ? | - | - | - |
 | [[Chtiger's Fist]] | ? | ? | - | - | - |
 | [[Clan Members]] | Membres de Clan | Представители Клана | game | - | - |
 | [[Clans of Astrub]] | Clans d'Astrub | ? | - | - | yes |
+| [[Clans of Waven]] | Clans de Waven | ? | - | - | yes |
+| [[Council of Nations]] | Conseil des Nations | ? | - | - | yes |
 | [[Council of Six]] | Conseil des Six | Совет Шести | game | - | - |
+| [[Cult of the Chest-King]] | Culte du Roi-Coffre | ? | - | - | yes |
+| [[Cult of the Tridon]] | ? | ? | - | - | - |
+| [[Dark Knights]] | Chevaliers Noirs | ? | - | - | yes |
 | [[Demons of the Hours]] | Démons des Heures | Демоны Часов | ours | - | yes |
 | [[Destroyers]] | Ravageurs | Разрушители | ours | - | - |
 | [[Dimensional Travellers]] | Voyageurs Dimensionnels | Путешественники по измерениям | ours | - | yes |
+| [[Farle and Shika Ingalsse]] | Farle et Shika Ingalsse | ? | - | - | - |
 | [[Final Sentry]] | ? | Последний Часовой | game | - | - |
 | [[Four Horsemen of the Eliocalypse]] | Cavaliers de l'Éliocalypse | Четыре Всадника Элиокалипсиса | ours | - | - |
 | [[Guardians of Amakna]] | ? | ? | - | - | - |
 | [[Guardians of Osamodas]] | ? | Стражи Осамодаса | ours | - | - |
+| [[Hoodlums]] | Encapuchonnés | ? | - | - | yes |
 | [[Last Hope]] | Dernier Espoir | Последняя Надежда | ours | - | - |
 | [[Meridia]] | Mérydes | Меридии | game | es: Santos de los días, de: Hapideid, pt: Merida | yes |
 | [[Militia of Bonta]] | Milice de Bonta | Ополчение Бонты | ours | - | - |
 | [[Militia of Brakmar]] | Milice de Brâkmar | Ополчение Бракмара | ours | - | - |
+| [[Misses Ugly]] | Miss Moches | ? | - | - | yes |
+| [[Multimen]] | Multiman | ? | - | - | yes |
+| [[Neo Raid]] | Néo-Raid | ? | - | - | - |
 | [[Norrai]] | Nordes | ? | - | - | yes |
 | [[Nox's Army]] | Armée de Nox | Армия Нокса | ours | - | - |
 | [[Ogrest's Cult]] | Culte d'Ogrest | Культ Огреста | game | - | - |
@@ -628,13 +922,17 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[Otomai's Disciples]] | Disciples d'Otomaï | Последователи Отомаи | game | - | - |
 | [[Protectors of the Months]] | Protecteurs des mois | Хранители Месяцев | ours | es: Protectores de los Meses, de: Beschützer der Monate, pt: Protetores dos Meses | - |
 | [[Riktus Clan]] | Clan Riktus | Клан Риктусов | game | - | - |
+| [[Servants of the Unspeakable]] | Serviteurs de l’indicible | ? | - | - | - |
 | [[Sheran Sharm family]] | ? | Семья Шеран Шарм | ours | - | - |
 | [[Shushu Guardians]] | Ordre des Gardiens de Shushu | Стражи Шушу | ours | - | - |
 | [[Sisters of Dathura]] | Sœurs de Dathura | Сёстры Датуры | game | - | - |
+| [[Stasurvivors]] | ? | ? | - | - | - |
 | [[Tangomango]] | Tangomango | Тангоманго | ours | - | yes |
 | [[Terra family]] | ? | ? | - | - | - |
 | [[Three Eds]] | ? | ? | - | - | - |
+| [[Umphialla Corporation]] | Corporation Parafiole | ? | - | - | - |
 | [[Watchers]] | Veilleurs | Наблюдатели | game | - | yes |
+| [[Webels]] | Webelles | ? | - | - | yes |
 | [[Wild Hunt]] | ? | ? | - | - | - |
 
 ## Objects
@@ -642,12 +940,15 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | English | French | Russian | Russian from | Other languages | Explained |
 |---|---|---|---|---|---|
 | [[Abyssal Dofus]] | Dofus Abyssal | Бездонный Дофус | ours | - | - |
+| [[Black Dofus]] | Dofus Noir | ? | - | - | yes |
 | [[Cawwot Dofus]] | Dofus Cawotte | Мавковный Дофус | game | - | - |
 | [[Cloudy Dofus]] | Dofus Nébuleux | Облачный Дофус | ours | - | - |
 | [[Crimson Dofus]] | Dofus Pourpre | Румяный Дофус | game | - | - |
+| [[Crocobur]] | Crocobur | ? | - | - | yes |
 | [[Dofus]] | Dofus | Дофус | game | - | - |
 | [[Dofus of Chibi and Grougaloragran]] | ? | Дофус Чиби и Гругалораграна | ours | - | - |
 | [[Dofus of Glip and Balthazar]] | ? | Дофус Глипа и Бальтазара | ours | - | - |
+| [[Dofus of Kings]] | Dofus des Rois | ? | - | - | - |
 | [[Dofus of Mina and Phaeris]] | ? | Дофус Мины и Фэриса | ours | - | - |
 | [[Dofus of Nora and Efrim]] | ? | Дофус Норы и Эфрима | ours | - | - |
 | [[Dofus of Qilby and Shinonome]] | ? | Дофус Килби и Шинономе | ours | - | - |
@@ -661,12 +962,16 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[Eliasphere]] | Eliasphère | Элиасфера | ours | - | - |
 | [[Eliatrope Dofus]] | Dofus Eliatropes | Дофусы Элиатропов | ours | - | - |
 | [[Emerald Dofus]] | Dofus Émeraude | Изумрудный Дофус | game | - | - |
+| [[Fogornleg Horn]] | Corne Edfrit | ? | - | - | - |
 | [[Hyperzaap]] | Hyperzaap | Гиперзаап | ours | - | - |
 | [[Ice Dofus]] | Dofus des Glaces | Ледяной Дофус | game | - | - |
 | [[Infernal Hourglass]] | Sablier Infernal | Адские Песочные Часы | ours | - | - |
 | [[Ivory Dofus]] | Dofus Ivoire | Бледный Дофус | game | - | - |
+| [[Krosmoglob]] | Krosmoglob | ? | - | - | - |
 | [[Livid hearts]] | ? | Мертвенные сердца | ours | - | - |
 | [[Menologium]] | Ménologium | Менологиум | ours | - | - |
+| [[Mirror of Light and Darkness]] | Miroir du clair-obscur | ? | - | - | - |
+| [[Necronyx]] | Nécronyx | ? | - | - | - |
 | [[Nightmarish Dofus]] | ? | Кошмарный Дофус | ours | - | - |
 | [[Noa]] | Noa | Ноа | ours | - | - |
 | [[Nox's Clock]] | Horloge de Nox | Часы Нокса | ours | - | - |
@@ -677,7 +982,11 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[Orichalcum]] | ? | Орихалк | game | - | - |
 | [[Original Lance]] | Lance Originelle | Изначальное Копьё | ours | - | - |
 | [[Primordial Dofus]] | Dofus Primordiaux | Первородные Дофусы | game | - | - |
+| [[Protoflex]] | Protoflex | ? | - | - | yes |
 | [[Sadida dolls]] | Poupées Sadida | Куклы Садиды | game | - | - |
+| [[Scepter of Eternity]] | Sceptre de l'éternité | ? | - | - | - |
+| [[Silos]] | Silos | ? | - | - | yes |
+| [[Spice]] | Épice | ? | - | - | - |
 | [[Tormentor]] | Tourmenteur | Мучитель | game | - | yes |
 | [[Tree of Life]] | Arbre de Vie | Древо Жизни | game | - | - |
 | [[Turquoise Dofus]] | Dofus Turquoise | Бирюзовый Дофус | game | - | - |
@@ -692,6 +1001,7 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[Age of the Dofus]] | Âge des Dofus | Эпоха Дофусов | ours | - | - |
 | [[Al Howin]] | Halouine | Аль-Гувин | game | es: Haluín, de: Höll O'Feen, pt: Relouin | yes |
 | [[Almanax]] | Almanax | Альманакс | game | es: Almanax, de: Almanax, pt: Almanax | - |
+| [[Birthdays]] | Anniversaires | ? | - | - | - |
 | [[Calendar of the Twelve]] | Calendrier des Douze | Календарь Двенадцати | ours | - | yes |
 | [[Divine faith]] | Foi | Вера в богов | ours | - | - |
 | [[Ecaflip's Trials]] | ? | Испытания Экафлипа | ours | - | - |
@@ -702,6 +1012,7 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[Iop's Wrath]] | Colère de Iop | Гнев Иопа | ours | - | - |
 | [[Javian]] | Javian | Явиан | game | - | - |
 | [[Knowledge of the gods]] | La connaissance des dieux | ? | - | - | - |
+| [[Krosmaster (game in the World of Twelve)]] | Le Krosmaster | Кросмастер (игра в Мире Двенадцати) | ours | - | yes |
 | [[Krosmic Balance]] | Balance Krosmique | Кросмическое равновесие | ours | es: Balanza Krósmica, de: Krosmische Balance, pt: Balança Krósmica | yes |
 | [[Kwismas]] | Nowel | Квождество | game | es: Nawidad, de: Weißnachten, pt: Nataw | yes |
 | [[Orichor]] | Orichor | Орихор | ours | - | - |
@@ -712,6 +1023,7 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[Pwak]] | Pwâk | Фасха | game | es: Pazcuak, de: Ostewn, pt: Paskwak | yes |
 | [[Quadramental Breeze]] | Brise Quadramentale | ? | - | - | - |
 | [[Rifts]] | ? | Разломы | ours | - | - |
+| [[Spring Has Sprung]] | La Fête du Printemps | ? | - | - | yes |
 | [[Stasis]] | Stasis | Стазис | game | - | - |
 | [[Temporis]] | Temporis | Темпорис | ours | - | - |
 | [[Time Rewind of Nox]] | ? | Перемотка времени Нокса | ours | - | - |
@@ -766,12 +1078,15 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[Islands of Wakfu]] | Islands of Wakfu | Острова Вакфу | ours | - | - |
 | [[Julith & Jahash]] | Julith & Jahash | Джулит и Джахаш | ours | - | - |
 | [[King Tongue]] | King Tongue | King Tongue | ours | - | - |
+| [[Krosfighter]] | Krosfighter | Krosfighter | ours | - | - |
 | [[Krosmaga]] | Krosmaga | Кросмага | ours | - | - |
 | [[Krosmaster]] | Krosmaster | Кросмастер | ours | - | - |
 | [[Krosmaster Arena]] | Krosmaster Arena | Кросмастер: Арена | ours | - | - |
-| [[Krosmaster Blast]] | ? | Кросмастер: Бласт | ours | - | - |
-| [[Krosmaster Junior]] | ? | Кросмастер: Джуниор | ours | - | - |
-| [[Krosmaster Quest]] | ? | Кросмастер: Квест | ours | - | - |
+| [[Krosmaster Arena 2.0]] | Krosmaster Arena 2.0 | Кросмастер: Арена 2.0 | ours | - | - |
+| [[Krosmaster Blast]] | Krosmaster Blast | Кросмастер: Бласт | ours | - | - |
+| [[Krosmaster Frigost]] | Krosmaster Frigost | Кросмастер: Фригост | ours | - | - |
+| [[Krosmaster Junior]] | Krosmaster Junior | Кросмастер: Джуниор | ours | - | - |
+| [[Krosmaster Quest]] | Krosmaster Quest | Кросмастер: Квест | ours | - | - |
 | [[Krosmoz 25th Anniversary Artbook]] | Unknown | Артбук Кросмоза – 25 лет | ours | - | - |
 | [[Krosmoz app]] | Krosmoz (application) | Кросмоз (приложение) | ours | - | - |
 | [[Krosmoz Artbook 15 Years]] | Artbook Krosmoz - 15 ans | Артбук Кросмоза – 15 лет | ours | - | - |
@@ -780,6 +1095,7 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[Making Of Wakfu]] | Making Of Wakfu - Saison 1 | Как создавался Вакфу | ours | - | - |
 | [[Maskemane (comic)]] | Maskemane | Маскеман (комикс) | ours | - | - |
 | [[MaxiMini]] | MaxiMini | МаксиМини | ours | - | - |
+| [[MiFuChi]] | MiFuChi | МиФуЧи | ours | - | - |
 | [[Mini-Wakfu]] | Mini Wakfu | Мини-Вакфу | ours | - | - |
 | [[Mini-Wakfu Mag]] | Mini-Wakfu Mag | Журнал Мини-Вакфу | ours | - | - |
 | [[Morshiken]] | Morshiken | Morshiken | ours | - | - |
@@ -792,12 +1108,14 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[Planete Wakfu]] | Planète Wakfu | Планета Вакфу | ours | - | - |
 | [[Princess Dragon]] | Princesse Dragon | Принцесса Дракон | ours | - | - |
 | [[Remington (comic)]] | Remington | Ремингтон (комикс) | ours | - | - |
+| [[Savara (video game)]] | Savara | Savara | ours | - | - |
 | [[Shak Shaka]] | Wakfu Shak Shaka | Шак Шака | ours | - | - |
 | [[Slage]] | Slage | Slage | ours | - | - |
 | [[The Art of Waven]] | The Art of Waven | Искусство Вейвен | ours | - | - |
 | [[The Chronicles of Ecaron]] | Les Chroniques d'Ecaron | Хроники Экарона | ours | - | - |
 | [[The Chronicles of Wakfu]] | Les Chroniques de Wakfu | Хроники Вакфу | ours | - | - |
 | [[The Underside of Dofus]] | Les Dessous de Dofus | Изнанка Дофуса | ours | - | - |
+| [[Trool Park]] | Trool Park | Трул Парк | ours | - | - |
 | [[Wakfu (film)]] | ? | Вакфу (фильм) | ours | - | - |
 | [[Wakfu (manga)]] | Wakfu | Вакфу (манга) | dub | - | - |
 | [[WAKFU (MMORPG)]] | Wakfu | Вакфу (игра) | ours | - | - |
@@ -809,6 +1127,7 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[Wakfu Raiders]] | Wakfu Raiders | Вакфу Рейдерс | ours | - | - |
 | [[Wakfu season 5]] | Saison 5 de Wakfu | Вакфу: Пятый сезон | dub | - | - |
 | [[WAKFU soundtracks]] | Bande originale de la série Wakfu | Музыка Вакфу | ours | - | - |
+| [[WAKFU Stories]] | WAKFU Stories | Вакфу: Истории | ours | - | - |
 | [[Wakfu TCG]] | Wakfu TCG | Вакфу (карточная игра) | ours | - | - |
 | [[Wakfu Tears of Blood]] | Wakfu, les larmes de sang | Вакфу: Кровавые слёзы | ours | - | - |
 | [[Wakfu The Adventure Game]] | Wakfu, le jeu d'aventure | Вакфу: Приключенческая игра | ours | - | - |
@@ -819,4 +1138,5 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[Wakfu The Series (comic)]] | Wakfu, la Série | Вакфу: Сериал (комикс) | ours | - | - |
 | [[Waven]] | Waven | Вейвен | dub | - | - |
 | [[Waven (TV series)]] | Waven | Вейвен (сериал) | ours | - | - |
+| [[Waven Concerts]] | Waven Concerts | ? | - | - | - |
 | [[Welsh & Shedar]] | Welsh & Shedar | Уэлш и Шедар | ours | - | - |

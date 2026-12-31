@@ -11,6 +11,7 @@ about: ["[[Foggernauts]]"]
 status: official
 source: "[DOFUS patch notes: 2.7](https://www.dofus.com/fr/mmorpg/actualites/maj/418576-mise-jour-2-7)"
 summary: "The Steamer class comes out of the ocean."
+big: true
 ---
 # DOFUS adds Steamers
 

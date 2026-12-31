@@ -15,6 +15,8 @@ status: unknown
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "A man adopted as a child who turned evil"
+in_wakfu: only named
+in_dofus: not checked
 ---
 # Homar Cherif
 
@@ -24,6 +26,8 @@ summary: "A man adopted as a child who turned evil"
 
 | | |
 |---|---|
+| In WAKFU | Named in texts. We found no place where you meet them |
+| In DOFUS | Not checked |
 | Kind | Unknown |
 | People or class | Unknown |
 | Family | Unknown |
@@ -44,7 +48,7 @@ A loving family adopted him; ten years later he had become evil. The [[WAKFU (MM
 |---|---|---|---|---|---|---|
 | 1 | A loving family adopted him | [[Homar Cherif]] | Unknown | 320 | reported | [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline) |
 | 2 | He became evil | [[Homar Cherif]] | Unknown | 330 | reported | [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline) |
-| 3 | A game line says he would be delighted by a building that reeks of lovesick fish | [[Homar Cherif]] | Unknown | Unknown | official | WAKFU 1.63 game text, key content.123.99 |
+| 3 | A game line says he would be delighted by a building that reeks of lovesick fish | [[Homar Cherif]] | Unknown | Unknown | official | WAKFU 1.63 game text, description of a building or place about Homar Cherif |
 
 ## Names and translations
 
@@ -70,4 +74,4 @@ None found.
 ## Sources
 
 - [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline)
-- WAKFU 1.63 game text, key content.123.99
+- WAKFU 1.63 game text, description of a building or place about Homar Cherif

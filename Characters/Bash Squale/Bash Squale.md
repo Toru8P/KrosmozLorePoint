@@ -15,6 +15,8 @@ status: unknown
 era: Age of the Dofus
 first_seen: "[[Dofus - The Treasures of Kerubim]]"
 summary: "Kerubim's old friend, later a tavern keeper in Astrub"
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Bash Squale
 
@@ -24,6 +26,8 @@ summary: "Kerubim's old friend, later a tavern keeper in Astrub"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | Mortal |
 | People or class | Unknown |
 | Family | Wife Mimine; son [[Tatak]]; earlier love Hélène |

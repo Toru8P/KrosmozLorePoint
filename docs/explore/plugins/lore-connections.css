@@ -1,0 +1,342 @@
+/* Colours follow the guide page of the vault (docs/index.html) and the other lore plugins. */
+.lore-connections {
+  --lk-bg: #edf5f3; --lk-panel: #fff; --lk-ink: #12302f; --lk-soft: #48625f; --lk-line: #c3d8d3;
+  --lk-accent: #08756b; --lk-on: #fff; --lk-edge: #0f3b39; --lk-focus: #8a5300;
+}
+.theme-dark .lore-connections {
+  --lk-bg: #0c1d1d; --lk-panel: #142a2a; --lk-ink: #e2f0ec; --lk-soft: #a3bfb9; --lk-line: #2b4745;
+  --lk-accent: #5fd3c1; --lk-on: #06201e; --lk-edge: #030c0c; --lk-focus: #f0b45c;
+}
+/* One colour for each kind. The icon in the circle says the same without colour. */
+.lore-connections .is-character { --lk-kind: #08756b; }
+.lore-connections .is-people { --lk-kind: #3f7a1f; }
+.lore-connections .is-place { --lk-kind: #2a62ad; }
+.lore-connections .is-event { --lk-kind: #5746a8; }
+.lore-connections .is-quest { --lk-kind: #6b6600; }
+.lore-connections .is-spells { --lk-kind: #a01f86; }
+.lore-connections .is-map { --lk-kind: #56701a; }
+.lore-connections .is-item { --lk-kind: #9c3b1b; }
+.lore-connections .is-object { --lk-kind: #8a5300; }
+.lore-connections .is-text { --lk-kind: #a03a68; }
+.lore-connections .is-question { --lk-kind: #b03a2a; }
+.lore-connections .is-work { --lk-kind: #48625f; }
+.lore-connections .is-maker { --lk-kind: #006270; }
+.lore-connections .is-version { --lk-kind: #555a86; }
+.lore-connections .is-monster { --lk-kind: #6d4534; }
+.lore-connections .is-other { --lk-kind: #6a6a6a; }
+.theme-dark .lore-connections .is-character { --lk-kind: #5fd3c1; }
+.theme-dark .lore-connections .is-people { --lk-kind: #9fd673; }
+.theme-dark .lore-connections .is-place { --lk-kind: #82b7ff; }
+.theme-dark .lore-connections .is-event { --lk-kind: #b6a8ff; }
+.theme-dark .lore-connections .is-quest { --lk-kind: #dede5a; }
+.theme-dark .lore-connections .is-spells { --lk-kind: #ff8fe6; }
+.theme-dark .lore-connections .is-map { --lk-kind: #bfe070; }
+.theme-dark .lore-connections .is-item { --lk-kind: #ff9f7d; }
+.theme-dark .lore-connections .is-object { --lk-kind: #f0b45c; }
+.theme-dark .lore-connections .is-text { --lk-kind: #f29ac0; }
+.theme-dark .lore-connections .is-question { --lk-kind: #ff9d8c; }
+.theme-dark .lore-connections .is-work { --lk-kind: #a3bfb9; }
+.theme-dark .lore-connections .is-maker { --lk-kind: #6ccbd9; }
+.theme-dark .lore-connections .is-version { --lk-kind: #b3b8ea; }
+.theme-dark .lore-connections .is-monster { --lk-kind: #dcb09c; }
+.theme-dark .lore-connections .is-other { --lk-kind: #b5b5b5; }
+
+.workspace-leaf-content[data-type="lore-connections"] .view-content.lore-connections { position: relative; display: flex; flex-direction: column; padding: 0; overflow: hidden; background: var(--lk-bg); color: var(--lk-ink); container-type: inline-size; }
+.lore-connections h2, .lore-connections h3 { font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif; color: var(--lk-ink); line-height: 1.25; }
+.lore-connections h2 { font-size: 1.5em; margin: 0 0 .25em; overflow-wrap: anywhere; }
+.lore-connections h3 { font-size: 1.05em; margin: 1.2em 0 .4em; }
+.lore-connections p { margin: 0 0 .5em; overflow-wrap: anywhere; }
+.lk-soft { color: var(--lk-soft); }
+.lk-hear { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.lk-icon { display: inline-flex; color: var(--lk-kind); }
+.lk-icon svg { width: 16px; height: 16px; }
+
+.lore-connections button { height: auto; padding: 6px 14px; background: var(--lk-panel); color: var(--lk-ink); border: 1px solid var(--lk-edge); border-radius: 8px; box-shadow: none; font-size: 1em; cursor: pointer; }
+.theme-dark .lore-connections button { border-color: var(--lk-line); }
+.lore-connections button:disabled { opacity: .5; cursor: default; }
+.lore-connections button.lk-main-btn { background: var(--lk-accent); color: var(--lk-on); border-color: var(--lk-edge); font-weight: 600; box-shadow: 2px 3px 0 var(--lk-edge); }
+.lore-connections button.lk-main-btn:active { transform: translate(2px, 3px); box-shadow: none; }
+.lore-connections button.lk-name { display: inline; padding: 0; background: none; border: 0; border-radius: 2px; color: var(--lk-accent); font: inherit; white-space: normal; text-align: start; text-decoration: underline; text-underline-offset: .18em; }
+.lore-connections :is(button, input, summary):focus-visible { outline: 3px solid var(--lk-focus); outline-offset: 2px; }
+
+.lk-bar { flex: none; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; padding: 10px 14px; background: var(--lk-panel); border-bottom: 1px solid var(--lk-line); }
+.lore-connections button.lk-back { padding: 6px 8px; }
+.lore-connections input.lk-search { flex: 1 1 220px; min-width: 0; max-width: 420px; height: auto; padding: 7px 12px; background: var(--lk-bg); color: var(--lk-ink); border: 1px solid var(--lk-edge); border-radius: 8px; font-size: 1em; }
+.lore-connections input.lk-search::placeholder { color: var(--lk-soft); }
+.lk-langs { display: flex; gap: 2px; margin-inline-start: auto; }
+.lore-connections .lk-langs button { padding: 4px 8px; font-size: .8em; border-color: var(--lk-line); }
+.lore-connections .lk-langs button[aria-pressed="true"] { background: var(--lk-accent); color: var(--lk-on); font-weight: 600; }
+.lore-connections button.lk-set-btn { display: inline-flex; padding: 6px 8px; }
+.lore-connections button.lk-set-btn[aria-expanded="true"] { background: var(--lk-accent); color: var(--lk-on); }
+.lk-settings { position: absolute; right: 14px; z-index: 7; display: flex; flex-direction: column; width: min(320px, calc(100% - 28px)); padding: 6px; background: var(--lk-panel); border: 2px solid var(--lk-edge); border-radius: 12px; box-shadow: 4px 5px 0 var(--lk-edge); }
+.theme-dark .lk-settings { border-color: var(--lk-accent); }
+.lore-connections button.lk-switch { display: flex; align-items: center; justify-content: space-between; gap: 14px; width: 100%; padding: 9px 10px; background: none; border: 0; text-align: start; white-space: normal; }
+.lore-connections button.lk-switch:hover { background: var(--lk-bg); }
+.lk-switch-text { display: flex; flex-direction: column; font-size: .92em; line-height: 1.35; }
+.lk-switch-name { font-weight: 600; font-size: 1.08em; }
+.lk-by { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; padding: 2px 10px 10px; font-size: .88em; }
+.lk-by.is-off { display: none; }
+.lk-by > span { flex: 1 0 100%; }
+.lore-connections .lk-by button { padding: 4px 10px; border-color: var(--lk-line); }
+.lore-connections .lk-by button[aria-pressed="true"] { background: var(--lk-accent); color: var(--lk-on); border-color: var(--lk-accent); font-weight: 600; }
+.lk-knob { flex: none; position: relative; width: 40px; height: 22px; border-radius: 11px; background: var(--lk-bg); border: 2px solid var(--lk-soft); }
+.lk-knob::after { content: ""; position: absolute; left: 2px; top: 2px; width: 14px; height: 14px; border-radius: 50%; background: var(--lk-soft); }
+.lk-switch[aria-checked="true"] .lk-knob { background: var(--lk-accent); border-color: var(--lk-accent); }
+.lk-switch[aria-checked="true"] .lk-knob::after { transform: translateX(18px); background: var(--lk-on); }
+.lk-row { display: flex; flex-wrap: wrap; gap: 10px 12px; margin-top: 12px; }
+
+.lk-main { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 1fr); }
+.lk-main.has-side { grid-template-columns: minmax(0, 1fr) minmax(250px, 320px); }
+.lk-hello { align-self: center; justify-self: center; max-width: 560px; padding: 24px 20px; }
+
+.lk-map { position: relative; min-width: 0; min-height: 0; }
+.lk-stage { position: absolute; inset: 0; overflow: hidden; touch-action: none; cursor: grab; user-select: none; }
+.lk-stage.is-moving, .lk-stage.is-moving button { cursor: grabbing; }
+.lk-world { position: absolute; left: 0; top: 0; width: 0; height: 0; transform-origin: 0 0; }
+.lk-zone { fill: var(--lk-kind); fill-opacity: .1; fill-rule: evenodd; stroke: var(--lk-kind); stroke-opacity: .45; stroke-width: 1.5; vector-effect: non-scaling-stroke; }
+.theme-dark .lk-zone { fill-opacity: .13; }
+.lore-connections .is-group { --lk-kind: var(--lk-soft); }
+.lk-zone-name { position: absolute; display: flex; align-items: center; gap: 5px; padding: 3px 10px; background: var(--lk-panel); color: var(--lk-ink); border: 1.5px solid var(--lk-kind); border-radius: 999px; font-size: 13.5px; font-weight: 600; white-space: nowrap; pointer-events: none; transform-origin: 0 0; transform: translate(calc(var(--lk-mx, 0px) * var(--lk-back)), calc(var(--lk-my, 0px) * var(--lk-back))) scale(max(clamp(1, var(--lk-back), 2), .85 * var(--lk-back))) translate(var(--lk-sx), var(--lk-sy)); }
+.is-far .lk-zone-name { z-index: 1; }
+/* The reader points at one zone: the others step back. */
+.lk-zone { pointer-events: fill; }
+.lore-connections .lk-zone-name { pointer-events: auto; }
+div.lk-group { position: absolute; left: 0; top: 0; width: 0; height: 0; }
+.lk-group.is-away { opacity: .22; }
+.lk-zone.is-away { opacity: .4; }
+.lk-zone-name.is-away { opacity: .25; }
+.is-animated :is(.lk-group, .lk-zone, .lk-zone-name) { transition: opacity .2s ease-out; }
+.lk-zones, .lk-lines { position: absolute; left: 0; top: 0; width: 1px; height: 1px; overflow: visible; pointer-events: none; }
+.lk-lines line { stroke: var(--lk-kind); stroke-width: 1.5; stroke-opacity: .35; vector-effect: non-scaling-stroke; }
+.lk-lines line.is-on { stroke-width: 3; stroke-opacity: 1; }
+/* Two notes: one ribbon for each zone. The two lines of a circle show when the reader points at it. */
+.lk-lines.is-pair.is-pair line:not(.is-on) { stroke-opacity: 0; }
+.lk-ribbon { fill: none; stroke: var(--lk-kind); stroke-opacity: .42; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+.lk-frame { fill: var(--lk-soft); fill-opacity: .06; stroke: var(--lk-soft); stroke-opacity: .35; stroke-width: 1.5; vector-effect: non-scaling-stroke; }
+.lore-connections button.lk-node { position: absolute; width: 40px; height: 40px; margin: -20px 0 0 -20px; padding: 0; display: block; overflow: visible; background: none; border: 0; border-radius: 50%; }
+.lk-dot { display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 50%; background: var(--lk-panel); color: var(--lk-kind); border: 2.5px solid var(--lk-kind); }
+.lk-dot svg { width: 18px; height: 18px; }
+.lk-node:hover .lk-dot, .lk-node.is-picked .lk-dot { background: var(--lk-kind); color: var(--lk-on); }
+.lk-sign { position: absolute; right: -5px; top: -5px; display: flex; align-items: center; justify-content: center; width: 20px; height: 20px; border-radius: 50%; background: var(--lk-panel); color: var(--lk-ink); border: 1.5px solid var(--lk-kind); }
+.lk-sign svg { width: 12px; height: 12px; }
+.lk-sign.is-mark { background: var(--lk-ink); color: var(--lk-bg); border-color: var(--lk-ink); }
+.lk-node.is-picked .lk-sign { right: -14px; top: -14px; }
+.is-far .lk-sign:not(.is-mark) { display: none; }
+.lore-connections .lk-mark { display: flex; align-items: center; gap: 6px; margin: 6px 0; padding: 4px 10px; border: 1.5px solid var(--lk-ink); border-radius: 8px; font-weight: 600; --lk-kind: var(--lk-ink); }
+.lk-node.is-picked { z-index: 2; }
+.lk-node.is-picked .lk-dot { width: 60px; height: 60px; margin: -10px; box-shadow: 3px 4px 0 var(--lk-edge); }
+.lk-node.is-picked .lk-dot svg { width: 28px; height: 28px; }
+.lk-label { position: absolute; left: 50%; top: 43px; width: 104px; margin-left: -52px; max-height: 4.6em; overflow: hidden; color: var(--lk-ink); font-size: 11.5px; line-height: 1.2; text-align: center; white-space: normal; overflow-wrap: anywhere; }
+.is-dense .lk-node:not(.is-picked) .lk-label { width: 84px; margin-left: -42px; font-size: 10.5px; max-height: 3.6em; }
+.lk-node.is-picked .lk-label { top: 54px; font-size: 13.5px; font-weight: 700; }
+.lk-as { display: block; color: var(--lk-soft); font-style: italic; }
+.is-far .lk-node:not(.is-picked) .lk-label { visibility: hidden; }
+.lk-node:is(:hover, :focus-visible) { z-index: 3; }
+.lk-node:not(.is-picked):is(:hover, :focus-visible) .lk-label { visibility: visible; max-height: none; padding: 3px 6px; background: var(--lk-panel); border: 1px solid var(--lk-line); border-radius: 6px; }
+.is-far .lk-node:is(:hover, :focus-visible, .is-picked) .lk-label { width: 150px; margin-left: -75px; font-size: 13px; transform: scale(var(--lk-back)); transform-origin: 50% 0; }
+
+/* Why it is here, under the name of the circle the reader points at. */
+.lk-hint { display: none; margin-top: 3px; padding-top: 3px; border-top: 1px solid var(--lk-line); color: var(--lk-ink); font-weight: 400; text-align: start; }
+.lk-node:not(.is-picked):is(:hover, :focus-visible) .lk-label:has(.lk-hint) { width: 210px; margin-left: -105px; z-index: 1; }
+.lk-node:is(:hover, :focus-visible) .lk-hint { display: block; }
+/* The closest names on a small map: one line each, readable over the lines. */
+.is-far .lk-node.is-named:not(.is-picked, :hover, :focus-visible, .is-hit, .is-faded) .lk-label { visibility: visible; width: 128px; margin-left: -64px; max-height: none; font-size: 12.5px; font-weight: 600; white-space: nowrap; text-overflow: ellipsis; transform: scale(var(--lk-back)); transform-origin: 50% 0; text-shadow: 0 0 3px var(--lk-bg), 0 0 3px var(--lk-bg), 0 0 5px var(--lk-bg), 0 0 5px var(--lk-bg); }
+.is-far .lk-node.is-named:not(:hover, :focus-visible, .is-held) { z-index: 1; }
+.is-far .lk-node.is-named[data-side="right"]:not(.is-picked, :hover, :focus-visible, .is-hit, .is-faded) .lk-label { left: 43px; top: 20px; margin-left: 0; text-align: start; transform: scale(var(--lk-back)) translateY(-50%); transform-origin: 0 0; }
+.is-far .lk-node.is-named[data-side="left"]:not(.is-picked, :hover, :focus-visible, .is-hit, .is-faded) .lk-label { left: auto; right: 43px; top: 20px; margin-left: 0; text-align: end; transform: scale(var(--lk-back)) translateY(-50%); transform-origin: 100% 0; }
+.is-far .lk-node.is-named[data-side="above"]:not(.is-picked, :hover, :focus-visible, .is-hit, .is-faded) .lk-label { top: auto; bottom: 43px; transform-origin: 50% 100%; }
+.lk-lines line.is-close:not(.is-on, .is-faded) { stroke-width: 3; stroke-opacity: .7; }
+
+.lk-row-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
+.lore-connections button.lk-both { flex: none; display: inline-flex; padding: 3px 5px; border-color: var(--lk-line); color: var(--lk-soft); }
+.lore-connections button.lk-both:hover { color: var(--lk-accent); border-color: var(--lk-accent); }
+.lk-both svg { width: 14px; height: 14px; }
+.lore-connections .lk-because { margin: 1px 0 0; font-size: .92em; line-height: 1.4; }
+.lk-told { display: inline-block; margin-inline-start: 6px; padding: 0 7px; border: 1px solid var(--lk-line); border-radius: 999px; color: var(--lk-soft); font-size: .86em; white-space: nowrap; }
+.lk-from { display: block; font-size: .92em; }
+.lk-reasons .lk-because { padding: 7px 0; border-bottom: 1px solid var(--lk-line); }
+.lore-connections .lk-side ul.lk-near { margin: 0; padding: 0; list-style: none; }
+.lore-connections .lk-side li:has(.lk-because) { margin: 0 0 11px; }
+
+.lk-node.is-faded:not(:hover, :focus-visible, .is-held) { opacity: .42; }
+.lk-lines line.is-faded:not(.is-on) { stroke-opacity: .1; }
+.lk-node.is-hit .lk-dot { box-shadow: 0 0 0 4px color-mix(in srgb, var(--lk-kind) 30%, transparent); }
+.is-far.has-few .lk-node.is-hit .lk-label { visibility: visible; z-index: 1; max-height: none; width: 130px; margin-left: -65px; padding: 2px 5px; background: var(--lk-panel); border: 1px solid var(--lk-line); border-radius: 6px; font-size: 12.5px; transform: scale(var(--lk-back)); transform-origin: 50% 0; }
+.has-few .lk-node.is-hit { z-index: 2; }
+.lk-node.is-held { z-index: 4; }
+.lk-node.is-held .lk-dot { background: var(--lk-kind); color: var(--lk-on); box-shadow: 4px 6px 0 var(--lk-edge); }
+
+/* Animations. The settings menu switches them all off by taking "is-animated" away. Nothing moves by itself, so a quiet map costs nothing. */
+.is-animated .lk-dot { transition: transform .16s ease-out, box-shadow .16s ease-out, background-color .16s, color .16s; }
+.is-animated .lk-node:is(:hover, :focus-visible, .is-held) .lk-dot { transform: scale(1.14); }
+.is-animated .lk-node { transition: opacity .2s; }
+.is-animated .lk-lines line { transition: stroke-opacity .16s, stroke-width .16s; }
+.is-animated .lk-lines line.is-on { stroke-dasharray: 9 6; animation: lk-flow .6s linear infinite; }
+.is-animated .lk-world.is-gliding { transition: transform .42s cubic-bezier(.2, .75, .25, 1); }
+.is-animated .lk-world.is-growing .lk-node { animation: lk-arrive .42s cubic-bezier(.2, .75, .25, 1) var(--lk-late, 0ms) backwards; }
+.is-animated .lk-world.is-growing .lk-lines line:not(.is-on) { animation: lk-reach .42s cubic-bezier(.2, .75, .25, 1) var(--lk-late, 0ms) backwards; }
+.is-animated .lk-world.is-growing :is(.lk-zones, .lk-zone-name) { animation: lk-show .5s ease-out .12s backwards; }
+.is-animated .lk-world.is-arriving .lk-node { animation: lk-arrive .42s cubic-bezier(.2, .75, .25, 1) backwards; }
+.is-animated .lk-world.is-arriving .lk-lines line:not(.is-on) { animation: lk-reach .42s cubic-bezier(.2, .75, .25, 1) backwards; }
+.is-animated .lk-world.is-arriving.is-arriving .lk-zones { animation: none; }
+.is-animated .lk-world.is-arriving .lk-zone { animation: lk-grow var(--lk-long, .5s) cubic-bezier(.2, .7, .3, 1) var(--lk-late, 0ms) backwards; }
+.is-animated .lk-world.is-arriving.is-arriving .lk-zone-name { animation: lk-show .35s ease-out calc(var(--lk-late, 0ms) + var(--lk-long, .5s) * .4) backwards; }
+.is-animated .lk-world.is-shifting:not(.is-arriving) .lk-node { animation: lk-slide .42s cubic-bezier(.2, .75, .25, 1); }
+.is-animated .lk-world.is-shifting .lk-node.is-new { animation-name: lk-arrive; }
+.is-animated .lk-world.is-shifting:not(.is-arriving) .lk-lines line:not(.is-on) { animation: lk-show .3s ease-out .25s backwards; }
+.is-animated .lk-world.is-shifting :is(.lk-zones, .lk-zone-name) { animation: lk-show .4s ease-out .15s backwards; }
+.is-animated .is-growing .lk-side { animation: lk-side .3s ease-out; }
+.is-animated .lk-settings { animation: lk-drop .16s ease-out; }
+.is-animated .lk-knob, .is-animated .lk-knob::after { transition: transform .16s, background-color .16s, border-color .16s; }
+@keyframes lk-arrive { from { opacity: 0; transform: translate(var(--lk-dx, 0), var(--lk-dy, 0)) scale(.2); } }
+@keyframes lk-grow { from { opacity: 0; transform: scale(.3); } }
+@keyframes lk-slide { from { transform: translate(var(--lk-dx, 0), var(--lk-dy, 0)); } }
+@keyframes lk-reach { from { transform: scale(0); } }
+@keyframes lk-show { from { opacity: 0; } }
+@keyframes lk-side { from { opacity: 0; transform: translateX(16px); } }
+@keyframes lk-drop { from { opacity: 0; transform: translateY(-8px); } }
+@keyframes lk-flow { to { stroke-dashoffset: -15; } }
+
+.lk-count { position: absolute; left: 12px; top: 10px; max-width: calc(100% - 24px); padding: 4px 10px; background: var(--lk-panel); border: 1px solid var(--lk-line); border-radius: 8px; font-size: .92em; }
+.lk-kinds { position: absolute; left: 10px; right: 10px; top: 10px; display: flex; flex-wrap: wrap; gap: 6px; pointer-events: none; }
+.lore-connections .lk-kinds button { pointer-events: auto; display: inline-flex; align-items: center; gap: 6px; box-sizing: border-box; height: 32px; padding: 0 11px; border-color: var(--lk-kind); font-size: 14px; line-height: 1; }
+.lore-connections .lk-kinds button[aria-pressed="false"] { border-style: dashed; color: var(--lk-soft); text-decoration: line-through; }
+.lk-low { position: absolute; left: 12px; bottom: 12px; display: flex; flex-direction: column; align-items: flex-start; gap: 6px; max-width: calc(100% - 80px); pointer-events: none; }
+.lk-find { pointer-events: auto; box-sizing: border-box; height: 36px; display: flex; align-items: center; gap: 6px; padding: 0 10px; background: var(--lk-panel); border: 1px solid var(--row-line); border-radius: 8px; --lk-kind: var(--lk-soft); font-size: .92em; }
+.theme-dark .lk-find { border-color: var(--lk-line); }
+.lk-find:focus-within { outline: 3px solid var(--lk-focus); outline-offset: 2px; }
+.lore-connections .lk-find input { width: 170px; min-width: 0; height: auto; padding: 7px 0; background: none; color: var(--lk-ink); border: 0; box-shadow: none; outline: 0; font-size: 1em; }
+.lore-connections .lk-find input::placeholder { color: var(--lk-soft); }
+.lore-connections .lk-far { display: none; margin: 0; padding: 3px 10px; background: var(--lk-panel); border: 1px solid var(--lk-line); border-radius: 8px; color: var(--lk-soft); font-size: .88em; }
+.lore-connections .lk-far.is-on { display: block; }
+.lk-zoom { position: absolute; right: 12px; bottom: 12px; display: flex; flex-direction: column; gap: 6px; }
+.lore-connections .lk-zoom button { padding: 7px; }
+
+.lk-side { overflow: auto; padding: 18px 18px 40px; background: var(--lk-panel); border-inline-start: 1px solid var(--lk-line); }
+.lk-side h2 { font-size: 1.3em; }
+.lk-kind { display: flex; align-items: center; gap: 6px; }
+.lk-facts { margin-top: 16px; font-size: .92em; }
+.lk-part { margin-bottom: 8px; }
+.lk-part summary { display: flex; align-items: center; gap: 6px; cursor: pointer; font-weight: 600; border-radius: 4px; }
+.lk-part ul { margin: 4px 0 10px; padding: 0 0 0 22px; list-style: none; }
+.lk-part li { margin: 0 0 3px; }
+.lk-turn { display: none; }
+.lk-foot { margin-top: 16px; font-size: .92em; }
+
+.lk-tour { position: absolute; inset: 0; z-index: 8; overflow: hidden; }
+.lk-spot { position: absolute; border-radius: 10px; outline: 3px solid var(--lk-accent); box-shadow: 0 0 0 9999px rgba(3, 12, 12, .62); }
+.lk-bubble { position: absolute; width: min(360px, calc(100% - 16px)); padding: 16px 18px; background: var(--lk-panel); border: 2px solid var(--lk-edge); border-radius: 12px; box-shadow: 4px 5px 0 var(--lk-edge); }
+.theme-dark .lk-bubble { border-color: var(--lk-accent); }
+.lore-connections .lk-bubble h2 { font-size: 1.2em; margin: 2px 0 .3em; }
+
+@container (max-width: 640px) {
+  .lore-connections .lk-far.is-on { display: none; }
+  .lk-main.has-side { grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 1fr) minmax(0, 236px); }
+  .lk-main.has-side.is-list { grid-template-rows: minmax(0, 1fr); }
+  .lk-main.has-side.is-list > .lk-map { display: none; }
+  .lore-connections button.lk-turn { position: sticky; top: -14px; z-index: 1; display: flex; align-items: center; justify-content: center; gap: 8px; width: calc(100% + 28px); height: 44px; margin: -14px -14px 12px; background: var(--lk-panel); color: var(--lk-accent); border: 0; border-bottom: 1px solid var(--lk-line); border-radius: 0; box-shadow: none; font-weight: 600; }
+  .lk-side { padding: 14px 14px 30px; border-inline-start: 0; border-top: 1px solid var(--lk-line); }
+  .lk-kinds { flex-wrap: nowrap; overflow-x: auto; pointer-events: auto; right: 0; padding-bottom: 4px; }
+  .lore-connections .lk-kinds button { flex: none; }
+}
+/* Trebuchet MS has weak Cyrillic letters */
+.lore-connections.is-ru :is(h2, h3) { font-family: "Segoe UI Variable Display", "Segoe UI", system-ui, Roboto, sans-serif; }
+
+/* The corner at the top right: the same rules in all lore plugins, so the tour button never moves. */
+.lk-bar { align-items: flex-start; }
+.lk-bar-left { flex: 1 1 0; min-width: 0; min-height: 36px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; }
+.lk-bar-end { flex: none; height: 36px; display: flex; align-items: center; gap: 10px; }
+.lore-connections .lk-bar-end button.lk-around { display: inline-flex; align-items: center; gap: 6px; height: 34px; padding: 0 12px; font-size: 15px; line-height: 1; }
+.lk-around span { display: inline-flex; }
+.lk-around svg { width: 17px; height: 17px; }
+.lore-connections .lk-bar-end button.lk-theme { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 34px; padding: 0; }
+.lk-theme svg { width: 17px; height: 17px; }
+.lore-connections .lk-bar-end .lk-langs button { height: 28px; padding: 0 8px; font-size: 13px; line-height: 1; }
+.lore-connections button.lk-set-btn { height: 34px; padding: 0 9px; align-items: center; }
+@container (max-width: 700px) {
+  .lk-bar-end { order: -1; flex: 1 0 100%; justify-content: flex-end; }
+  .lk-bar-left { flex: 1 0 100%; }
+}
+.lore-connections .lk-bar-end .lk-langs { margin: 0; }
+.lore-connections .lk-kinds .lk-more { --lk-kind: var(--lk-soft); font-weight: 600; }
+.lk-why { display: block; font-weight: 400; font-size: .92em; }
+.lk-ask { display: block; padding: 4px; background: none; }
+.lk-ask textarea { width: 100%; margin-top: 12px; padding: 8px 10px; background: var(--lk-bg); color: var(--lk-ink); border: 1px solid var(--lk-edge); border-radius: 8px; font: inherit; resize: vertical; }
+.lore-connections.lk-ask button[aria-pressed="true"] { background: var(--lk-accent); color: var(--lk-on); }
+.lore-connections button:disabled { opacity: .5; }
+
+/* The light of the tour travels to the next part. */
+.is-animated .lk-spot { transition: left .34s ease-out, top .34s ease-out, width .34s ease-out, height .34s ease-out; }
+
+/* The way between two names: one step under the other, joined by a line that draws itself. */
+.lk-way { grid-column: 1 / -1; box-sizing: border-box; width: 100%; max-width: 760px; min-height: 0; max-height: 100%; margin: 0 auto; padding: 24px 20px 48px; overflow: auto; }
+.lk-way-form { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 14px; margin: 14px 0 6px; }
+.lk-way-form label { position: relative; display: block; font-weight: 600; }
+.lore-connections .lk-way-form input { box-sizing: border-box; width: 100%; height: 40px; margin-top: 4px; padding: 0 12px; background: var(--lk-panel); color: var(--lk-ink); border: 1px solid var(--lk-soft); border-radius: 8px; box-shadow: none; font: inherit; font-weight: 400; }
+.lk-way-form :is(.lk-row, .lk-way-say) { grid-column: 1 / -1; margin: 0; }
+.lk-way-say:empty { display: none; }
+.lk-way-hits:empty { display: none; }
+.lk-way-hits { position: absolute; inset: calc(100% + 4px) 0 auto; z-index: 5; overflow: hidden; background: var(--lk-panel); border: 1px solid var(--lk-soft); border-radius: 8px; box-shadow: 0 8px 24px rgb(0 0 0 / .2); font-weight: 400; }
+.lk-way-hit { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 12px; padding: 8px 12px; cursor: pointer; }
+.lk-way-hit:is(.is-on, :hover) { background: color-mix(in srgb, var(--lk-accent) 18%, var(--lk-panel)); }
+.lk-way-steps { margin-top: 20px; }
+.lk-way-steps ol { margin: 0 0 18px; padding: 0; list-style: none; }
+.lk-way-stop { position: relative; display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 14px; margin: 0; padding-bottom: 22px; }
+.lk-way-stop:not(:last-child)::before { content: ""; position: absolute; left: 20px; top: 44px; bottom: 0; width: 4px; background: var(--lk-accent); border-radius: 2px; }
+.lk-way-dot { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; background: var(--lk-panel); color: var(--lk-accent); border: 2px solid var(--lk-accent); border-radius: 50%; }
+.lk-way-dot svg { width: 20px; height: 20px; }
+.lk-way-stop p { margin: 2px 0 0; }
+.lore-connections .lk-way-stop button.lk-name { font-size: 1.15em; font-weight: 700; }
+.lk-way-stop .lk-way-why { margin-top: 12px; padding: 9px 13px; background: var(--lk-panel); border: 1px solid var(--lk-line); border-radius: 8px; }
+.lk-way-why .lk-from { display: block; }
+.lore-connections button.lk-to-way { display: flex; align-items: center; gap: 7px; height: auto; min-height: 32px; margin: 8px 0; white-space: normal; }
+.is-animated .lk-way-stop > * { animation: lk-way-in .3s ease-out calc(var(--turn) * 520ms) backwards; }
+.is-animated .lk-way-stop .lk-way-why { animation: lk-way-in .3s ease-out calc(var(--turn) * 520ms + 260ms) backwards; }
+.is-animated .lk-way-stop::before { transform-origin: 0 0; animation: lk-way-line .3s ease-out calc(var(--turn) * 520ms + 220ms) backwards; }
+@keyframes lk-way-in { from { opacity: 0; transform: translateY(8px); } }
+@keyframes lk-way-line { from { transform: scaleY(0); } }
+@media (prefers-reduced-motion: reduce) { .lore-connections .lk-way-stop, .lore-connections .lk-way-stop::before, .lore-connections .lk-way-stop * { animation: none !important; } }
+@container (max-width: 560px) { .lk-way-form { grid-template-columns: 1fr; } }
+@media (max-width: 560px) { .lk-way-form { grid-template-columns: 1fr; } .lk-way { padding: 16px 14px 40px; } .lore-connections .lk-way .lk-row button { min-height: 40px; } }
+
+/* >>> One height and one shape for every row of buttons. The same lines stand in all eight lore plugins (rows.css).
+   The menu row is 36 px high, the rows below it 32 px. What belongs together is joined into one piece. */
+.lore-connections.lore-connections.lore-connections :is(.lk-bar, .lk-filters, .lk-thread, .lk-hint, .lk-tools, .lk-zoom) :is(button:not(.lk-name, .lk-work), select, input:not([type="checkbox"])) { box-sizing: border-box; height: 36px; min-height: 0; margin: 0; padding: 0 13px; background-color: var(--lk-panel); color: var(--lk-ink); border: 1px solid var(--row-line); border-radius: 8px; box-shadow: none; font: 400 15px/1 "Segoe UI", system-ui, sans-serif; transform: none; }
+.lore-connections.lore-connections.lore-connections :is(.lk-bar, .lk-filters, .lk-thread, .lk-hint, .lk-tools, .lk-zoom) button:not(.lk-name, .lk-work) { display: inline-flex; align-items: center; justify-content: center; gap: 7px; white-space: nowrap; cursor: pointer; }
+.lore-connections.lore-connections.lore-connections :is(.lk-bar, .lk-filters, .lk-thread, .lk-hint, .lk-tools, .lk-zoom) :is(button.is-square, .is-square button) { width: 36px; padding: 0; }
+.lore-connections.lore-connections.lore-connections :is(.lk-bar, .lk-filters, .lk-thread, .lk-hint, .lk-tools, .lk-zoom) button svg { width: 18px; height: 18px; }
+.lore-connections.lore-connections.lore-connections :is(.lk-bar, .lk-filters) input:not([type="checkbox"]) { background-color: var(--lk-bg); }
+.lore-connections.lore-connections.lore-connections :is(.lk-bar, .lk-filters) select:not(.lk-name) { flex: none; width: auto; max-width: none; appearance: none; padding-inline-end: 34px; background-image: linear-gradient(45deg, transparent 50%, var(--lk-soft) 50%), linear-gradient(-45deg, transparent 50%, var(--lk-soft) 50%); background-position: right 17px center, right 12px center; background-size: 5px 5px; background-repeat: no-repeat; cursor: pointer; }
+.lore-connections.lore-connections.lore-connections :is(.lk-bar, .lk-filters, .lk-thread, .lk-hint, .lk-tools, .lk-zoom) :is(button:not(.lk-name, .lk-work), select, input):hover:not(:disabled) { border-color: var(--lk-accent); }
+.lore-connections.lore-connections.lore-connections :is(.lk-bar, .lk-thread) button:disabled { opacity: 1; color: var(--row-line); cursor: default; }
+.lore-connections.lore-connections.lore-connections .lk-bar button.lk-main:not(.lk-name, .lk-work), .lore-connections.lore-connections.lore-connections .lk-bar button[aria-pressed="true"]:not(.lk-name, .lk-work), .lore-connections.lore-connections.lore-connections .lk-bar button[aria-expanded="true"]:not(.lk-name, .lk-work) { background-color: var(--lk-accent); color: var(--lk-on); border-color: var(--lk-accent); font-weight: 600; }
+.lore-connections.lore-connections.lore-connections .lk-bar button.lk-main:hover { filter: brightness(1.08); }
+.lore-connections .lk-bar.lk-bar, .lore-connections .lk-bar-left.lk-bar-left { align-items: center; gap: 8px 10px; }
+.lore-connections .lk-bar-end.lk-bar-end { gap: 10px; }
+.lore-connections.lore-connections.lore-connections :is(.lk-thread, .lk-hint) :is(button:not(.lk-name, .lk-work)) { height: 32px; font-size: 14px; }
+
+.lore-connections { --row-line: color-mix(in srgb, var(--lk-soft) 70%, var(--lk-panel)); }
+.lore-connections .lk-bar label { display: inline-flex; align-items: center; gap: 9px; }
+.lore-connections .lore-joined { display: inline-flex; flex: none; gap: 0; }
+.lore-connections.lore-connections.lore-connections .lore-joined.lore-joined > :is(button, select) { position: relative; border-radius: 0; }
+.lore-connections.lore-connections.lore-connections .lore-joined.lore-joined:not(.is-tall) > :is(button, select) + :is(button, select) { margin-inline-start: -1px; }
+.lore-connections.lore-connections.lore-connections .lore-joined.lore-joined:not(.is-tall) > :first-child { border-start-start-radius: 8px; border-end-start-radius: 8px; }
+.lore-connections.lore-connections.lore-connections .lore-joined.lore-joined:not(.is-tall) > :last-child { border-start-end-radius: 8px; border-end-end-radius: 8px; }
+.lore-connections .lore-joined.is-tall { flex-direction: column; }
+.lore-connections.lore-connections.lore-connections .lore-joined.lore-joined.is-tall > button + button { margin-top: -1px; }
+.lore-connections.lore-connections.lore-connections .lore-joined.lore-joined.is-tall > :first-child { border-radius: 8px 8px 0 0; }
+.lore-connections.lore-connections.lore-connections .lore-joined.lore-joined.is-tall > :last-child { border-radius: 0 0 8px 8px; }
+.lore-connections .lore-joined > :hover { z-index: 1; }
+.lore-connections .lore-joined > :is([aria-pressed="true"], .lk-main) { z-index: 2; }
+.lore-connections .lore-joined > :focus-visible { z-index: 3; }
+.lore-connections.lore-connections.lore-connections .lk-langs > button { padding: 0 10px; font-size: 14px; }
+/* <<< */
+button.lore-easy-button.lore-easy-button { font: 700 15px/1 "Trebuchet MS", "Segoe UI", sans-serif; }
+button.lore-easy-button.lore-easy-button.lore-easy-button[aria-pressed="true"] { text-decoration: underline 2px; text-underline-offset: 4px; }
+body:not(.lore-can-easy) button.lore-easy-button.lore-easy-button { display: none !important; }
+
+/* The line that fills while the notes are read. It waits a moment, so that a quick start shows no flash. */
+.lore-connections .lore-load { position: absolute; left: 50%; top: 45%; z-index: 2; width: min(360px, 70%); height: 6px; margin: 0; overflow: hidden; background: var(--lk-line); border-radius: 999px; transform: translateX(-50%); animation: lore-load .2s ease-out .25s backwards; pointer-events: none; }
+.lore-connections .lore-load-part { width: 100%; height: 100%; background: var(--lk-accent); transform: scaleX(0); transform-origin: 0 0; transition: transform .16s linear; }
+@keyframes lore-load { from { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .lore-connections .lore-load-part { transition: none; } }

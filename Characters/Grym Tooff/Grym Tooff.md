@@ -15,6 +15,8 @@ status: unknown
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Trap maker born in 548 who wrote riddles for prisoners"
+in_wakfu: not named
+in_dofus: named
 ---
 # Grym Tooff
 
@@ -24,6 +26,8 @@ summary: "Trap maker born in 548 who wrote riddles for prisoners"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Named in quests or books. Nobody has checked if you can meet them |
 | Kind | Unknown |
 | People or class | Unknown |
 | Family | Unknown |

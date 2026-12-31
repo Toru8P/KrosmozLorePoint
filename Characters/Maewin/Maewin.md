@@ -15,6 +15,8 @@ first_seen: "[[DOFUS (MMORPG)]]"
 kind: god
 status: unknown
 summary: "Goddess in the form of a seagull"
+in_wakfu: not named
+in_dofus: named
 ---
 # Maewin
 
@@ -24,6 +26,8 @@ summary: "Goddess in the form of a seagull"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Named in quests or books. Nobody has checked if you can meet them |
 | Kind | God |
 | People or class | Unknown |
 | Family | Sister of Galaethiel |

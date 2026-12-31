@@ -28,6 +28,10 @@ The French Krosmoz wiki says Iop enjoyed mortal life, later recovered his powers
 
 The wiki.gg page says he turned his powers down right after [[Cornu Mollu]] was stopped, gave them to Goultard and was reborn again and again since. Reported.
 
+## What the games say
+
+In [[Savara (video game)|Savara]] (official) Iop is still a god after the fight against [[Ogrest]]. He gives his dimension to [[Dualine]] and leaves, because he wants to start again from nothing. This speaks for version A. The game does not name [[Percedal]] and does not say what became of the god: see [[Savara - The heir of the god Iop]].
+
 ## Possible explanations
 
 The two wikis may sum up different works (manga, OVA, series). Neither names its source on this point in the text we read.

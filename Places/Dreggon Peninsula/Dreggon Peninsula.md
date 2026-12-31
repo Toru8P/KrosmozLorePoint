@@ -43,6 +43,7 @@ The first village of [[Amakna]] stood here and was destroyed. Its people bred Dr
 | 2 | Its old village of [[Amakna]] is ruins left by a divine punishment | [[Amakna]] | The people were too proud | Unknown | official | [DOFUS book: How to Travel Without Ever Losing Your Way](https://api.dofusdb.fr/documents/146) (DOFUS book, via DofusDB) |
 | 3 | Under the ruins is the Dreggon Sanctuary, where Dreggons once lived in peace | [[Dreggon Peninsula]] | Unknown | Unknown | official | [DOFUS book: How to Travel Without Ever Losing Your Way](https://api.dofusdb.fr/documents/146) (DOFUS book, via DofusDB) |
 | 4 | [[Grozilla]] and [[Grasmera]] came out after many Sauroshells were destroyed there | [[Grozilla]], [[Grasmera]] | The destruction of the eggs | 639 | official | [DOFUS book: The Legend of Grozilla and Grasmera](https://api.dofusdb.fr/documents/243) (DOFUS book, via DofusDB) |
+| 5 | The entrance to the Dreggon Sanctuary was sealed and a Kanojedo built on top to hide the breeders’ deeds | Dreggon breeders | To hide their guilty activity | Long ago | official | DOFUS 1.24 (July 2008) game text, book “How to Travel Without Ever Losing Your Way” by Wally Elconom ([DOFUS](https://www.dofus.com/)) |
 
 ## Names and translations
 
@@ -50,7 +51,7 @@ None found.
 
 ## Changes by version
 
-None found.
+- DOFUS: in version 1.24 (2008) a Kanojedo was built over the entrance of the Dreggon Sanctuary to hide it. In another talk Ziho says that [[Amakna]] village was built on top of it. No text says why it differs.
 
 ## Canon conflicts
 

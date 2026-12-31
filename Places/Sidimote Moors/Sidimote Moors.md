@@ -44,6 +44,21 @@ The moors are south of the Cania Plains, with [[Brakmar]] in their south-west an
 | 3 | The Firebrand clan halted the Jade Bloodlord's invasion to the south of the moors | [[Stubbyobs]] | To stop the Jade Bloodlord's conquest | Before the Dofus | official | [Forged by Our Fathers](https://api.dofusdb.fr/documents/566) (DOFUS book, via DofusDB) |
 | 4 | Demons settled in the Magmatic Steps and warred with Brakmar | [[Shushus]], [[Brakmar]] | They coveted the Dark City | While the demons were overrunning Amakna | official | [The War of the Steps](https://api.dofusdb.fr/documents/545) (DOFUS book, via DofusDB) |
 | 5 | The Cemetery of the Tortured holds ghosts, vampires and Chafers | [[Sidimote Moors]] | Unknown | Age of the Dofus | official | [How to Travel Without Ever Losing Your Way](https://api.dofusdb.fr/documents/128) (DOFUS book, via DofusDB) |
+| 6 | Adventurers who fell in battle on the [[Sidimote Moors]] have turned into Ghostofs | Adventurers | Resentment over their deaths, the text supposes | MMO present | official | WAKFU 1.80 game text, task text on the Sidimote Moors ([WAKFU](https://www.wakfu.com/)) |
+| 7 | The Winceys own most mines here through a company named “Le Véreux”. Their foreman Hainebelle does not like brigands to move stolen goods through the mines | The Wincey family (French: Mondar), Hainebelle | Unknown | MMO present | official | WAKFU 1.55 game text, text of a mercenary contract. The names of the company and the foreman are French. 1.80 no longer has this text ([WAKFU](https://www.wakfu.com/)) |
+| 8 | A contract of [[Brakmar]] says that the curse of the King of the Chafers draws the troubles to the [[Sidimote Moors]], such as the attacks of wild Drhellers | King of the Chafers | His curse, says the contract | MMO present | official | WAKFU 1.55 game text, text of a mercenary contract. 1.80 no longer has this text ([WAKFU](https://www.wakfu.com/)) |
+| 9 | The Gorge of Sidimote (French: Gorge de Sidimote) is a narrow strip of land, almost the only way between [[Bonta]] and [[Brakmar]], so fights there are common | [[Bonta]], [[Brakmar]] | Unknown | MMO present | official | DOFUS 1.24 (July 2008) game text, a talk, speaker without a name ([DOFUS](https://www.dofus.com/)) |
+| 10 | A speaker says the ground under Brakmar and the Sidimote Moors is full of minerals, unlike Bonta, which makes smuggling them to Bonta profitable | [[Sidimote Moors]], [[Brakmar]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Research on the Horn](https://dofuswiki.fandom.com/wiki/Research_on_the_Horn) (game text copied on the Dofus Wiki) |
+| 11 | Mulic Bere says Foreman Burin led miners for Brakmar under Sidimote, and all of them perished after they roused an ancient creature in a volcano | Mulic Bere, Foreman Burin, [[Brakmar]] | The miners dug too deep | Unknown | reported | [DOFUS quest dialogue: Burin's Dane](https://dofuswiki.fandom.com/wiki/Burin%27s_Dane) (game text copied on the Dofus Wiki) |
+
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[Almanax - Every Day of the Year\|Almanax, 28 Septangel]] | [[Brakmar]] left its young recruits alone on the [[Sidimote Moors]]. Whoever found the way back became a soldier | No |
+| [[Almanax - Every Day of the Year\|Almanax, 2 Novamaire]] | The [[Sidimote Moors]] twisted the body and soul of the Eniripsa Brumen Tinctorias into a monster | No |
 
 ## Names and translations
 
@@ -70,3 +85,5 @@ None found.
 - [How to Travel Without Ever Losing Your Way](https://api.dofusdb.fr/documents/128): facts above
 - [Forged by Our Fathers](https://api.dofusdb.fr/documents/566): facts above
 - [The War of the Steps](https://api.dofusdb.fr/documents/545): facts above
+- [DOFUS quest dialogue: Research on the Horn](https://dofuswiki.fandom.com/wiki/Research_on_the_Horn) (game text copied on the Dofus Wiki)
+- [DOFUS quest dialogue: Burin's Dane](https://dofuswiki.fandom.com/wiki/Burin%27s_Dane) (game text copied on the Dofus Wiki)

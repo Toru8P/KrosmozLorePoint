@@ -5,7 +5,7 @@ about: ["[[Yugo]]", "[[Qilby]]", "[[Orgonax]]"]
 kind: story
 severity: major
 version_a: "WAKFU game text: King Yugo defeats and banishes Qilby and dies in that battle"
-source_a: "WAKFU 1.63 game text, key content.67.913 ([WAKFU](https://www.wakfu.com/))"
+source_a: "WAKFU 1.63 game text, document “Last Page” ([WAKFU](https://www.wakfu.com/))"
 version_b: "Official page: Yugo shuts Qilby away, then dies fighting the leader of the Mechasms"
 source_b: "[krosmoz.com: Yugo (Age Primitif)](http://web.archive.org/web/20170915083953/http://www.krosmoz.com/fr/3-primitive/1-genese/11-premiers-nes/26-yugo-age-primitif)"
 official_answer: "None found"
@@ -30,7 +30,7 @@ The web page says Yugo first shut [[Qilby]] in the [[White Dimension]] and shelt
 
 ## Possible explanations
 
-The journal may treat the whole war as one battle. That is our reading.
+No source explains the difference.
 
 ## What the owner could check
 

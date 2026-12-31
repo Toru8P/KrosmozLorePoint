@@ -39,9 +39,9 @@ Its demons, the Voidivions, trade their bodies and minds for power and follow [[
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Falls apart under a kind of black hole at its centre | [[Ar'Nan]] | An unknown entity of great power, the text says | MMO present | official | WAKFU 1.80 game text, key content.63.4962 |
-| 2 | Demons go to a temple there to trade part of their existence for powers | Voidivions | Unknown | MMO present | official | WAKFU 1.80 game text, key content.75.5209 |
-| 3 | Two pillars hold a barrier that slows the ruin | [[Arlemia Tchatch]], [[Milo Tchatch]] | Unknown | MMO present | official | WAKFU 1.80 game text, key quest.shukrute.zone.020.16, content.75.5294 |
+| 1 | Falls apart under a kind of black hole at its centre | [[Ar'Nan]] | An unknown entity of great power, the text says | MMO present | official | WAKFU 1.80 game text, quest “Nothingness Shall Prevail I” |
+| 2 | Demons go to a temple there to trade part of their existence for powers | Voidivions | Unknown | MMO present | official | WAKFU 1.80 game text, talk of Arlemia Tchatch |
+| 3 | Two pillars hold a barrier that slows the ruin | [[Arlemia Tchatch]], [[Milo Tchatch]] | Unknown | MMO present | official | WAKFU 1.80 game text, scene in the Shustuft Crust and a talk about Ar'Nan |
 
 ## Names and translations
 
@@ -65,6 +65,6 @@ None found.
 
 ## Sources
 
-- WAKFU 1.80 game text, key content.63.4962 ([WAKFU](https://www.wakfu.com/))
-- WAKFU 1.80 game text, key content.75.5209 ([WAKFU](https://www.wakfu.com/))
-- WAKFU 1.80 game text, key quest.shukrute.zone.020.16, content.75.5294 ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, quest “Nothingness Shall Prevail I” ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, talk of Arlemia Tchatch ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.80 game text, scene in the Shustuft Crust and a talk about Ar'Nan ([WAKFU](https://www.wakfu.com/))

@@ -15,6 +15,8 @@ status: unknown
 era: "Age of the Dofus"
 first_seen: "[[Welsh & Shedar]]"
 summary: "Prince of Bonta, son of Queen Zabelle"
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Shedar
 
@@ -24,6 +26,8 @@ summary: "Prince of Bonta, son of Queen Zabelle"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | Mortal |
 | People or class | Unknown |
 | Family | Mother [[Zabelle]] |

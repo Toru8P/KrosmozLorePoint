@@ -15,6 +15,8 @@ status: "dead"
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Daughter of Eniripsa, public head of the Brotherhood of the Forgotten"
+in_wakfu: only named
+in_dofus: named
 ---
 # Echo
 
@@ -24,6 +26,8 @@ summary: "Daughter of Eniripsa, public head of the Brotherhood of the Forgotten"
 
 | | |
 |---|---|
+| In WAKFU | Named in texts. We found no place where you meet them |
+| In DOFUS | Named in quests or books. Nobody has checked if you can meet them |
 | Kind | [[Demigods\|Demigod]] |
 | People or class | [[Eniripsas]] |
 | Family | [[Eniripsa (god)\|Eniripsa]] (mother), [[Harcelo Estep]] (half-brother) |
@@ -32,7 +36,15 @@ summary: "Daughter of Eniripsa, public head of the Brotherhood of the Forgotten"
 | Born | Unknown |
 | Died | About 990 |
 | Powers | Healing and reanimation |
-| Appears in | [[DOFUS (MMORPG)]], [[Ogrest (manga)]], [[Wakfu (manga)]], [[Wakfu The Quest for the Six Eliatrope Dofus]], [[Wakfu (TV series)]] |
+| Appears in | [[DOFUS (MMORPG)]], [[Ogrest (manga)]], [[Wakfu (manga)]], [[Wakfu The Quest for the Six Eliatrope Dofus]], [[Wakfu (TV series)]], [[Krosmaga]] |
+
+## In the games
+
+| The model in Waven | The portrait |
+|---|---|
+| ![Echo in Waven](<Echo - Waven model.webp>) | ![Echo's portrait in Waven](<Echo - Waven dialogue.webp>) |
+
+*Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files. In Waven, the hero of the player can summon this character in a fight, as a companion. You do not play as them.*
 
 ## Story
 
@@ -50,6 +62,24 @@ As the Explorancienne she founded an order of dimension travellers to steal god 
 | 6 | Turns on Oropo and dies with him after sending the others into [[Ingloriom]] | [[Echo]] | She stops the bomb from reaching the gods | 990 | reported | [Krosmoz wiki (FR): Echo](https://krosmoz.fandom.com/fr/wiki/Echo); [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) |
 | 7 | Arthur Coward says the Explorancient hides behind a disguise and is really Echo, leader of a mysterious guild with dark ambitions | [[Echo]], [[Arthur Coward]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Sufokia's Missing Person](https://dofuswiki.fandom.com/wiki/Sufokia%27s_Missing_Person) (game text copied on the Dofus Wiki) |
 | 8 | Arthur Coward says the Explorancient provided all Arthur needed to uncover an underwater sanctuary of a vanished civilisation, then abandoned Arthur there, locked in | [[Echo]], [[Arthur Coward]] | To keep him from revealing her secret, Arthur thinks | Unknown | reported | [DOFUS quest dialogue: Sufokia's Missing Person](https://dofuswiki.fandom.com/wiki/Sufokia%27s_Missing_Person) (game text copied on the Dofus Wiki) |
+| 9 | She was sure that [[Oropo]] still lived somewhere, and speaks to him in Kardia through a clairvoyant and through rifts | [[Echo]], [[Oropo]] | To bring him back | Time of [[One More Gate]] | official | One More Gate game text, talks of Echo ([One More Gate](https://store.steampowered.com/app/1832950/)) |
+| 10 | She tells him to strengthen his ties with the people of Kardia, even if they are illusions | [[Echo]], [[Oropo]] | To grow in power until he finds the way out | End of [[One More Gate]] | official | One More Gate game text, last talk of Echo ([One More Gate](https://store.steampowered.com/app/1832950/)) |
+| 11 | Gein writes that the rune cut into Orichor matches the symbols of the Dodecariam and that Echo wants a box to take the powers of Sram and other gods | [[Echo]], [[Gein]], [[Sram (god)\|Sram]] | To take the gods' powers | MMO present | reported | [DOFUS quest dialogue: Identity Crisis](https://dofuswiki.fandom.com/wiki/Identity_Crisis) (game text copied on the Dofus Wiki) |
+| 12 | Mishell says that Echo spends a lot of time settling disagreements in the Brotherhood, and that without Echo many brothers and sisters would be long gone | [[Echo]], [[Mishell]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Magypus Rescue](https://dofuswiki.fandom.com/wiki/Magypus_Rescue) (game text copied on the Dofus Wiki) |
+
+## Dialogues
+
+| Transcription | Work | With whom | What it is about |
+|---|---|---|---|
+| [[One More Gate - Echo and the Eliacube speak to Oropo]] | [[One More Gate]] | [[Oropo]], the Eliacube | She calls Oropo back from [[Kardia]] |
+
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[Lines of the Gods and Rushu in KROSMAGA]] | Short lines of the members of the Brotherhood in the card game | No |
 
 ## Names and translations
 
@@ -78,3 +108,6 @@ None found.
 - [Krosmoz wiki (FR): Livre II : Ush](https://krosmoz.fandom.com/fr/wiki/Livre_II_:_Ush): used for the facts above
 - [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes): used for the facts above
 - [DOFUS quest dialogue: Sufokia's Missing Person](https://dofuswiki.fandom.com/wiki/Sufokia%27s_Missing_Person) (game text copied on the Dofus Wiki)
+- KROSMAGA game text in English and French, the lines of the gods and Rushu ([KROSMAGA](https://store.steampowered.com/app/609940/))
+- [DOFUS quest dialogue: Identity Crisis](https://dofuswiki.fandom.com/wiki/Identity_Crisis) (game text copied on the Dofus Wiki)
+- [DOFUS quest dialogue: Magypus Rescue](https://dofuswiki.fandom.com/wiki/Magypus_Rescue) (game text copied on the Dofus Wiki)

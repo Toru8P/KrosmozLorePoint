@@ -9,7 +9,7 @@ before: "Aguabrial introduces himself as primordial dragon and guardian of water
 after: "At the same place he greets the adventurer as someone he has met before. The old introduction moved to a cutscene."
 about: ["[[Aguabrial]]"]
 status: official
-source: "WAKFU 1.63 game text, key content.75.4025; WAKFU 1.80 game text, key content.75.4025, quest.zinit.ch4.cine.colere.ogrest.12, quest.zinit.ch4.cine.colere.ogrest.13, quest.zinit.ch4.cine.colere.ogrest.14 ([WAKFU](https://www.wakfu.com/))"
+source: "WAKFU 1.63 game text, talk of Aguabrial; WAKFU 1.80 game text, talk of Aguabrial and scene on Mount Zinit ([WAKFU](https://www.wakfu.com/))"
 summary: "The first words of Aguabrial change"
 ---
 # WAKFU rewrites the greeting of Aguabrial
@@ -32,4 +32,4 @@ Ankama. Who decided it, why and the exact update are Unknown.
 
 ## Sources
 
-- WAKFU 1.63 game text, key content.75.4025; WAKFU 1.80 game text, key content.75.4025, quest.zinit.ch4.cine.colere.ogrest.12, quest.zinit.ch4.cine.colere.ogrest.13, quest.zinit.ch4.cine.colere.ogrest.14 ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.63 game text, talk of Aguabrial; WAKFU 1.80 game text, talk of Aguabrial and scene on Mount Zinit ([WAKFU](https://www.wakfu.com/))

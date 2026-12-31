@@ -15,6 +15,8 @@ status: unknown
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "One of the four Horsemen of the Eliocalypse"
+in_wakfu: not named
+in_dofus: named
 ---
 # Misery
 
@@ -24,6 +26,8 @@ summary: "One of the four Horsemen of the Eliocalypse"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Named in quests or books. Nobody has checked if you can meet them |
 | Kind | Horseman of the Eliocalypse (not a god or mortal by any source read) |
 | People or class | Unknown |
 | Family | Unknown |
@@ -49,6 +53,12 @@ The prophecy of Senga Rettun names four bringers of the end: [[War]], [[Misery]]
 | 5 | An old woman, whom the hero suspects is Allisterine, got into Misery's private chambers and stole a powerful item from her Reliquary | [[Misery]], [[Allisterine]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Storm Warning](https://dofuswiki.fandom.com/wiki/Storm_Warning) (game text copied on the Dofus Wiki) |
 | 6 | Misery threatens to use the other Horsemen on the thief, including having War make a copy of her from her blood | [[Misery]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Storm Warning](https://dofuswiki.fandom.com/wiki/Storm_Warning) (game text copied on the Dofus Wiki) |
 | 7 | Misery's people, the Miserites, are tried by her Judgement of the Scales, which she says always weighs in her favour | [[Misery]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Storm Warning](https://dofuswiki.fandom.com/wiki/Storm_Warning) (game text copied on the Dofus Wiki) |
+| 8 | A speaker in charge of provisions says Misery does not open the water valves often, and Miserites must fill barrels to drink and to pay the tax collectors | [[Misery]], a speaker without a name | Unknown | Unknown | reported | [DOFUS quest dialogue: Changing Winds](https://dofuswiki.fandom.com/wiki/Changing_Winds) (game text copied on the Dofus Wiki) |
+| 9 | A speaker who controls entry to the Oasis says many Miserites try to become tax collectors, but places are limited because each new collector is another mouth to feed, which Misery dislikes | [[Misery]], a speaker without a name | Misery is not happy to feed more mouths | Unknown | reported | [DOFUS quest dialogue: Changing Winds](https://dofuswiki.fandom.com/wiki/Changing_Winds) (game text copied on the Dofus Wiki) |
+| 10 | Councillor Delaroka says that with its last source destroyed, the Felling Wind will no longer blow in Misery's Desert | [[Misery]], Councillor Delaroka | The last source of the wind was destroyed | Unknown | reported | [DOFUS quest dialogue: Changing Winds](https://dofuswiki.fandom.com/wiki/Changing_Winds) (game text copied on the Dofus Wiki) |
+| 11 | Councillor Delaroka says Misery herself sends the desert winds, and that entry to the Oasis starts with 30 days and nights alone in that wind | [[Misery]], Delaroka | Unknown | Unknown | reported | [DOFUS quest dialogue: The Wind Is Picking Up](https://dofuswiki.fandom.com/wiki/The_Wind_Is_Picking_Up) (game text copied on the Dofus Wiki) |
+| 12 | Speakers say the tax collectors are Miserites who made it into the Oasis; they rank far above the others, and their old village keeps water ready to pay them | Miserites | Unknown | Unknown | reported | [DOFUS quest dialogue: The Wind Is Picking Up](https://dofuswiki.fandom.com/wiki/The_Wind_Is_Picking_Up) (game text copied on the Dofus Wiki) |
+| 13 | Reg Chanamo recalls a childhood story, told by Siv Striknos: Miserites once destroyed the sources of the other desert winds, all but the Felling Wind, losing people each time | Reg Chanamo, Siv Striknos, Miserites | Unknown | Unknown | reported | [DOFUS quest dialogue: The Wind Is Picking Up](https://dofuswiki.fandom.com/wiki/The_Wind_Is_Picking_Up) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -77,3 +87,5 @@ None found.
 - [DOFUS book: Sanctuary Register](https://api.dofusdb.fr/documents/621) (DOFUS book, via DofusDB): the war against them
 - [Krosmoz wiki FR: Guerre](https://krosmoz.fandom.com/fr/wiki/Guerre): gender and update
 - [DOFUS quest dialogue: Storm Warning](https://dofuswiki.fandom.com/wiki/Storm_Warning) (game text copied on the Dofus Wiki)
+- [DOFUS quest dialogue: Changing Winds](https://dofuswiki.fandom.com/wiki/Changing_Winds) (game text copied on the Dofus Wiki)
+- [DOFUS quest dialogue: The Wind Is Picking Up](https://dofuswiki.fandom.com/wiki/The_Wind_Is_Picking_Up) (game text copied on the Dofus Wiki)

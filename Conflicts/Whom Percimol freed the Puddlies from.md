@@ -5,7 +5,7 @@ about: ["[[Percimol]]"]
 kind: "story"
 severity: "minor"
 version_a: "From Chinopet and the false Great Water"
-source_a: "WAKFU 1.63 game text;  key gelutin.amakna.grandeEau"
+source_a: "WAKFU 1.63 game text, text about the Great Water of the Puddlies"
 version_b: "From a Taur family that had robbed the village for decades"
 source_b: "[Ankama Shop: Percimol](https://www.ankama-shop.com/en/wakfu/431-wakfu-heroes-percimol-volume-2.html)"
 official_answer: "None found"
@@ -24,7 +24,7 @@ The MMO and the comic name different enemies
 
 The game says Percimol exposed the fountain used by Chinopet's henchmen and freed his people by breaking a dam.
 
-Source: WAKFU 1.63 game text;  key gelutin.amakna.grandeEau
+Source: WAKFU 1.63 game text, text about the Great Water of the Puddlies
 
 ## Version B
 

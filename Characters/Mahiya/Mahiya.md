@@ -15,6 +15,8 @@ status: unknown
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Goddess of calendars who told Ax about the Meridia"
+in_wakfu: only named
+in_dofus: not checked
 ---
 # Mahiya
 
@@ -24,6 +26,8 @@ summary: "Goddess of calendars who told Ax about the Meridia"
 
 | | |
 |---|---|
+| In WAKFU | Named in texts. We found no place where you meet them |
+| In DOFUS | Not checked |
 | Kind | Goddess |
 | People or class | Unknown |
 | Family | Unknown |
@@ -42,7 +46,7 @@ She appeared to [[Ax]] to share the secret of who keeps the days. A book wonders
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | She appeared to [[Ax]] and shared a great secret | [[Mahiya]], [[Ax]] | She heard of his research | Unknown | official | WAKFU 1.63 game text, key content.67.293 |
+| 1 | She appeared to [[Ax]] and shared a great secret | [[Mahiya]], [[Ax]] | She heard of his research | Unknown | official | WAKFU 1.63 game text, document “The Almanax” |
 | 2 | Nobody knows whether she was involved when the [[Pazteks]] gave up their old dating system | [[Pazteks]], [[Mahiya]] | Unknown | Unknown | official | [DOFUS book: The Pazteks: Customs and Anecdotes](https://api.dofusdb.fr/documents/582) (DOFUS book, via DofusDB) |
 | 3 | The French wiki says she gave [[Ax]] the answer about the [[Meridia]] | [[Mahiya]], [[Ax]] | Unknown | Unknown | reported | [Krosmoz wiki FR: Mérydes](https://krosmoz.fandom.com/fr/wiki/M%C3%A9rydes) |
 
@@ -68,6 +72,6 @@ None found.
 
 ## Sources
 
-- WAKFU 1.63 game text, key content.67.293
+- WAKFU 1.63 game text, document “The Almanax”
 - [DOFUS book: The Pazteks: Customs and Anecdotes](https://api.dofusdb.fr/documents/582) (DOFUS book, via DofusDB)
 - [Krosmoz wiki FR: Mérydes](https://krosmoz.fandom.com/fr/wiki/M%C3%A9rydes)

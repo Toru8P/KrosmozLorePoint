@@ -5,9 +5,9 @@ about: ["[[Ogrest's Chaos]]", "[[Otomai]]"]
 kind: date
 severity: minor
 version_a: "200 years ago"
-source_a: "WAKFU 1.63 game text, key content.75.3505"
+source_a: "WAKFU 1.63 game text, talk of Otomai"
 version_b: "Over 150 years ago (a meeting on Zinit)"
-source_b: "WAKFU 1.63 game text, key content.75.3506"
+source_b: "WAKFU 1.63 game text, talk of Otomai"
 official_answer: "Gazette of 970 implies about 180 years since 789"
 suggestion: "Treat both as round figures."
 ruling: open

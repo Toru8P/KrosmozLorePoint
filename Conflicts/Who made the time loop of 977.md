@@ -7,7 +7,7 @@ severity: major
 version_a: "Pandora makes the loop"
 source_a: "[WAKFU wiki.gg: Timeline](https://wakfu.wiki.gg/wiki/Timeline)"
 version_b: "The adventurer makes it, on Pandora's idea, and is trapped in it"
-source_b: "WAKFU 1.80 game text, key quest.chuchoku.07.16, quest.chuchoku.07.188"
+source_b: "WAKFU 1.80 game text, scene in the Shhhudoku Kingdom"
 official_answer: "None found"
 suggestion: "Follow the game text."
 ruling: open
@@ -26,11 +26,11 @@ The wiki timeline names [[Pandora]]. ([WAKFU wiki.gg: Timeline](https://wakfu.wi
 
 ## Version B
 
-The hero says that they entered a time loop and are now a prisoner of 977. The French uses the player's own gender in both lines (rentré/rentrée, prisonnier/prisonnière), so the player is the one speaking. (WAKFU 1.80 game text, key quest.chuchoku.07.16, quest.chuchoku.07.188)
+The hero says that they entered a time loop and are now a prisoner of 977. The French uses the player's own gender in both lines (rentré/rentrée, prisonnier/prisonnière), so the player is the one speaking. (WAKFU 1.80 game text, scene in the Shhhudoku Kingdom)
 
 ## Possible explanations
 
-The wiki may mean that the plan was hers: she explained it first and wanted to do it alone (content.75.5142, content.76.12300).
+The wiki may mean that the plan was hers: she explained it first and wanted to do it alone (talk of Pandora and the answer of the hero).
 
 ## What the owner could check
 

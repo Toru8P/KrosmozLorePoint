@@ -104,11 +104,11 @@ test('pick: no repeats until all were shown; one or no case is fine', () => {
   assert.equal(L.pick([], new Set(), null, () => 0), null);
 });
 
-test('random problem: every problem shelf, never discovery', () => {
+test('random mystery: every open shelf, never discovery or a name without a note', () => {
   const seen = new Set();
   const shelves = new Set();
   for (let i = 0; i < 300; i++) { const c = L.randomProblem(index, seen, null, Math.random); seen.add(c.id); shelves.add(c.shelf); }
-  assert.deepEqual([...shelves].sort(), ['conflict', 'missing', 'unknown', 'year']);
+  assert.deepEqual([...shelves].sort(), ['conflict', 'unknown', 'year']);
   assert.equal(L.randomProblem(L.buildIndex([]), new Set(), null, Math.random), null);
 });
 
@@ -126,6 +126,9 @@ test('narrow: text, folder, kind and severity', () => {
   assert.equal(L.narrow(index.shelves.conflict, { kind: 'date', text: 'YEAR apart' }).length, 1);
   assert.equal(L.narrow(index.shelves.unknown, { folder: 'Events' }).length, 1);
   assert.equal(L.narrow(index.shelves.unknown, {}).length, 2);
+  // A name shown in French or Russian can be typed too.
+  assert.equal(L.narrow(index.shelves.unknown, { text: 'Огрест' }).length, 0);
+  assert.equal(L.narrow(index.shelves.unknown, { text: 'Огрест' }, () => 'Огрест').length, 2);
 });
 
 test('GitHub address: right form, short enough, whole characters', () => {

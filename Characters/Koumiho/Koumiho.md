@@ -15,6 +15,9 @@ status: unknown
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Kitsoune whose fire was kept in a globe"
+in_wakfu: not named
+in_dofus: named
+monster: true
 ---
 # Koumiho
 
@@ -24,6 +27,8 @@ summary: "Kitsoune whose fire was kept in a globe"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Named in quests or books. Nobody has checked if you can meet them |
 | Kind | Unknown |
 | People or class | [[Kitsous]] |
 | Family | Unknown |
@@ -50,6 +55,7 @@ When the Kitsoune died, the globe with her fire vanished and its flames paled.
 | 6 | The errant guide says he was a samurai of Tofugawa who fell in love with Koumiho, broke his oath to free her with a Bakeneko's help, then became a ronin | [[Koumiho]], [[Tofugawa]] | He fell in love with her | Unknown | reported | [DOFUS quest dialogue: To the Last Sigh](https://dofuswiki.fandom.com/wiki/To_the_Last_Sigh) (game text copied on the Dofus Wiki) |
 | 7 | The errant guide says Koumiho drowned in the sea, driven to sacrifice by Tofugawa, who had gone back to haunt Nolifis Island | [[Koumiho]], [[Tofugawa]] | Unknown | Unknown | reported | [DOFUS quest dialogue: To the Last Sigh](https://dofuswiki.fandom.com/wiki/To_the_Last_Sigh) (game text copied on the Dofus Wiki) |
 | 8 | The errant guide says he became a sentinel on the Akeranzu river, saved Koumiho's soul from Lemures without telling her who he was, and kept her Hoshinotama until giving it to the adventurer | [[Koumiho]] | Unknown | Unknown | reported | [DOFUS quest dialogue: To the Last Sigh](https://dofuswiki.fandom.com/wiki/To_the_Last_Sigh) (game text copied on the Dofus Wiki) |
+| 9 | A speaker says a nine-tailed Kitsoune who commands the Yokai of Nolifis is friendly to mortals, up to a point | [[Koumiho]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Feisty Spirits](https://dofuswiki.fandom.com/wiki/Feisty_Spirits) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
 
@@ -77,3 +83,4 @@ None found.
 - [DOFUS book 296](https://api.dofusdb.fr/documents/296) (DOFUS book, via DofusDB)
 - [DOFUS quest dialogue: Requiem for a Yokai](https://dofuswiki.fandom.com/wiki/Requiem_for_a_Yokai) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: To the Last Sigh](https://dofuswiki.fandom.com/wiki/To_the_Last_Sigh) (game text copied on the Dofus Wiki)
+- [DOFUS quest dialogue: Feisty Spirits](https://dofuswiki.fandom.com/wiki/Feisty_Spirits) (game text copied on the Dofus Wiki)

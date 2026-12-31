@@ -15,6 +15,8 @@ status: unknown
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Protector of Javian, the month number 1 of the calendar of the Twelve"
+in_wakfu: only named
+in_dofus: named
 ---
 # Jiva
 
@@ -24,6 +26,8 @@ summary: "Protector of Javian, the month number 1 of the calendar of the Twelve"
 
 | | |
 |---|---|
+| In WAKFU | Named in texts. We found no place where you meet them |
+| In DOFUS | Named in quests, books or items. Nobody has checked if you can meet them |
 | Kind | Protector of a month |
 | People or class | Unknown |
 | Family | Unknown |
@@ -52,10 +56,24 @@ summary: "Protector of Javian, the month number 1 of the calendar of the Twelve"
 | 9 | She told the Bontarian council she was on duty for [[Xelor (god)]] | [[Jiva]] | Her task | 551 to 552 | official | [DOFUS book: Mission Orders](https://api.dofusdb.fr/documents/189) (DOFUS book, via DofusDB) |
 | 10 | A Bontarian Order of the Salvatory Spirit has her as Protector | [[Jiva]] | Unknown | Unknown | official | [DOFUS book: Order of the Salvatory Spirit](https://api.dofusdb.fr/documents/252) (DOFUS book, via DofusDB) |
 | 11 | The wiki timeline says she kills [[Phaeris]] while claiming the Eliatrope [[Dofus]] | [[Jiva]] | She wants the eggs | 983 | reported | [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline) |
-| 12 | A costume shows the beautiful and wise [[Jiva]], formidable Protector of Javian | [[Jiva]] | Unknown | Unknown | official | WAKFU 1.63 game text, key content.16.14463 |
+| 12 | A costume shows the beautiful and wise [[Jiva]], formidable Protector of Javian | [[Jiva]] | Unknown | Unknown | official | WAKFU 1.63 game text, description of the item “Jiva Costume” |
 | 13 | Protector of Javian, who has to beat [[Djaul]] again every year | [[Jiva]], [[Djaul]] | To end the cold of Descendre | Every year | official | [Krosmoz Almanax (Ankama): 1 Javian](https://www.krosmoz.com/en/almanax/2026-01-01) |
 | 14 | [[Djaul]] passes himself off as [[Xelor (god)]] to capture [[Jiva]] | [[Djaul]], [[Jiva]] | Unknown | 132 | official | [krosmoz.com: Jiva](http://web.archive.org/web/20161225183615/http://www.krosmoz.com/fr/4-dofus/7-apogee-brakmar/7-apogee-brakmar/123-jiva) |
 | 15 | A tale says Djaul once flung Jiva into the southern seas; a Seadragon saved her and Jiva made its constellation from seawater drops | [[Jiva]], [[Djaul]] | To thank the Seadragon | Unknown | official | [DOFUS book: Seadragon](https://api.dofusdb.fr/documents/331) (DOFUS book, via DofusDB) |
+| 16 | Thomahon, Meridia of the North, says he stands up to Djaul and can count on Jiva when the Protector of Descendre comes threatening | Thomahon, [[Jiva]], [[Djaul]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Offering for Thomahon](https://dofuswiki.fandom.com/wiki/Offering_for_Thomahon) (game text copied on the Dofus Wiki) |
+
+## Documents
+
+Books, diaries and other papers in the games.
+
+| Document | What it is about | Written by them |
+|---|---|---|
+| [[Jacquemart's Manuscript]] | Count Harebourg on his false succession, his plan of centuries and the Others | No |
+| [[Tree Slugger, by Baul Punyan]] | A lumberjack sees Jiva and Djaul fight, and her blood freezes the forest | No |
+| [[Abecedarius Daemonica - Djaul]] | How Djaul became a Protector and killed Solar | No |
+| [[The Signs of the Doziak, by Yova Etna]] | How each of the twelve star signs came into the sky | No |
+| [[Almanax - Every Day of the Year\|Almanax, 22 Maysial]] | [[Jiva]] caught [[Grougaloragran]] and [[Chibi]]. For their freedom she wants the six [[Eliatrope Dofus]] | No |
+| [[Almanax - Every Day of the Year\|Almanax, 8 Descendre]] | The weather follows the mood of [[Jiva]]. She brought snow in the middle of a sunny day | No |
 
 ## Names and translations
 
@@ -88,6 +106,7 @@ None found.
 - [DOFUS book: Mission Orders](https://api.dofusdb.fr/documents/189) (DOFUS book, via DofusDB)
 - [DOFUS book: Order of the Salvatory Spirit](https://api.dofusdb.fr/documents/252) (DOFUS book, via DofusDB)
 - [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline)
-- WAKFU 1.63 game text, key content.16.14463
+- WAKFU 1.63 game text, description of the item “Jiva Costume”
 - [krosmoz.com: Jiva](http://web.archive.org/web/20161225183615/http://www.krosmoz.com/fr/4-dofus/7-apogee-brakmar/7-apogee-brakmar/123-jiva): read in the saved copy
 - [DOFUS book: Seadragon](https://api.dofusdb.fr/documents/331) (DOFUS book, via DofusDB)
+- [DOFUS quest dialogue: Offering for Thomahon](https://dofuswiki.fandom.com/wiki/Offering_for_Thomahon) (game text copied on the Dofus Wiki)

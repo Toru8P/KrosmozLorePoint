@@ -39,7 +39,7 @@ summary: "Islands where Qilby's Dofus is sought and the second Shushu invasion h
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Has a place name in game text, Crimson Claw Island | [[Crimson Claw Archipelago]] | Unknown | Era of Wakfu | official | [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, key content.54.946 |
+| 1 | Has a place name in game text, Crimson Claw Island | [[Crimson Claw Archipelago]] | Unknown | Era of Wakfu | official | [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, name of the place “Crimson Claw Island” |
 | 2 | Is where the second Shushu invasion happens | [[Rushu]] | [[Qilby]] opened the way | 982 | reported | [Krosmoz FR wiki: Les Griffes Pourpres](https://krosmoz.fandom.com/fr/wiki/Les_Griffes_Pourpres) |
 | 3 | Is claimed by [[Sufokia]] | [[Sufokia]] | Unknown | 982 | reported | [Krosmoz FR wiki: Les Griffes Pourpres](https://krosmoz.fandom.com/fr/wiki/Les_Griffes_Pourpres) |
 | 4 | Is where [[Qilby]] says his Dofus is | [[Qilby]] | To regain it | 982 | reported | [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) |
@@ -67,7 +67,7 @@ None found.
 
 ## Sources
 
-- [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, key content.54.946
+- [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, name of the place “Crimson Claw Island”
 - [Krosmoz FR wiki: Les Griffes Pourpres](https://krosmoz.fandom.com/fr/wiki/Les_Griffes_Pourpres)
 - [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes)
 - [krosmoz.com: L'archipel des Griffes Pourpres](http://web.archive.org/web/20151210151459/http://www.krosmoz.com/fr/3-primitive/1-genese/97-retours-fracassants/76-archipel-griffes-pourpres): read in the saved copy

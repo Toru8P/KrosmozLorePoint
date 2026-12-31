@@ -8,7 +8,7 @@
  * Part 1: logic, without any screen. Part 2: the screen.
  */
 const obsidian = require('obsidian');
-const { Plugin, ItemView, debounce } = obsidian;
+const { Plugin, ItemView, debounce, setIcon } = obsidian;
 
 /* ------------------------------------------------------------------ Languages */
 
@@ -34,7 +34,7 @@ function readLang(app) {
 }
 
 function langButtons(parent, app, cls) {
-  const box = parent.createDiv({ cls, attr: { role: 'group', 'aria-label': tr('Language') } });
+  const box = parent.createDiv({ cls: cls + ' lore-joined', attr: { role: 'group', 'aria-label': tr('Language') } });
   for (const code in LANGS) {
     const b = box.createEl('button', { text: code.toUpperCase(), attr: { 'aria-label': LANGS[code], 'aria-pressed': String(code === lang), lang: code } });
     b.onclick = () => {
@@ -42,6 +42,28 @@ function langButtons(parent, app, cls) {
       app.workspace.trigger('lore-language', code); // the other lore plugin listens too
     };
   }
+}
+
+/** Light or dark, for the whole of Obsidian, so the notes and the plugins always match. This is Obsidian's own command. */
+function themeButton(parent, app, cls) {
+  const b = parent.createEl('button', { cls: cls + ' is-square', attr: { 'aria-label': tr('Switch between light and dark') } });
+  setIcon(b, 'sun-moon');
+  b.onclick = () => app.commands.executeCommandById('theme:toggle-light-dark');
+  // The font for readers with dyslexia. Lore Home owns it, so without Lore Home this button is hidden.
+  const easy = parent.createEl('button', { cls: cls + ' is-square lore-easy-button', text: 'Aa', attr: { 'aria-label': tr('OpenDyslexic: a font for readers with dyslexia'), 'aria-pressed': String(!!app.loadLocalStorage('lore-easy')) } });
+  easy.onclick = () => app.workspace.trigger('lore-pick-font');
+}
+
+/** The corner at the top right. It is the same in all lore plugins, so the tour is always in the same place. */
+function helpCorner(bar, app, cls, tour) {
+  const end = bar.createDiv({ cls: cls + '-bar-end' });
+  const around = end.createEl('button', { cls: cls + '-around' });
+  setIcon(around.createSpan(), 'help-circle');
+  around.appendText(tr('Show me around'));
+  around.onclick = tour;
+  themeButton(end, app, cls + '-theme');
+  langButtons(end, app, cls + '-langs');
+  return around;
 }
 
 /** A cell or date that holds only a fixed word, such as "Unknown", in the reader's language. */
@@ -61,13 +83,16 @@ function sayDate(text) {
 
 // The languages an English text has: [French, Russian]. Unreviewed translations: corrections are welcome.
 const WORDS = {
+  'OpenDyslexic: a font for readers with dyslexia': ['OpenDyslexic : une police pour les lecteurs dyslexiques', 'OpenDyslexic: шрифт для людей с дислексией'],
+  'Switch between light and dark': ['Passer du clair au sombre', 'Светлая или тёмная тема'],
   'Language': ['Langue', 'Язык'],
   'Back': ['Retour', 'Назад'],
   'Next': ['Suivant', 'Далее'],
   'Previous': ['Précédent', 'Предыдущее'],
-  'Skip': ['Passer', 'Пропустить'],
-  'Open note': ['Ouvrir la note', 'Открыть заметку'],
+  'Stop the tour': ['Arrêter la visite', 'Закончить экскурсию'],
+  'Open the note': ['Ouvrir la note', 'Открыть заметку'],
   'Show me around': ['Visite guidée', 'Экскурсия'],
+  'Reading the notes…': ['Lecture des notes…', 'Читаем заметки…'],
   'Start exploring': ['Commencer à explorer', 'Начать исследовать'],
   '{0} of {1}': ['{0} sur {1}', '{0} из {1}'],
   'Unknown': ['Inconnu', 'Неизвестно'],
@@ -89,9 +114,9 @@ const WORDS = {
   'nothing open': ['rien à résoudre', 'ничего открытого'],
   'No name like this': ['Aucun nom de ce genre', 'Такого имени нет'],
   'Random from this list': ['Au hasard dans cette liste', 'Случайное из списка'],
-  'Random problem': ['Mystère au hasard', 'Случайная загадка'],
+  'Surprise me': ['Surprise !', 'Удиви меня'],
   'What is still unsolved?': ['Qu\'est-ce qui n\'est pas encore résolu ?', 'Что ещё не разгадано?'],
-  'Pick a shelf, search a name or press Random problem. You see the evidence and decide for yourself what to believe.': ['Choisissez une étagère, cherchez un nom ou cliquez sur Mystère au hasard. Vous voyez les indices et décidez vous-même quoi croire.', 'Выберите полку, найдите имя или нажмите «Случайная загадка». Сравните версии и решите сами.'],
+  'Pick a shelf, search a name or press Surprise me. You see the evidence and decide for yourself what to believe.': ['Choisissez une étagère, cherchez un nom ou cliquez sur Surprise ! Vous voyez les indices et décidez vous-même quoi croire.', 'Выберите полку, найдите имя или нажмите «Удиви меня». Сравните версии и решите сами.'],
   'Nothing open here.': ['Rien à résoudre ici.', 'Здесь ничего открытого.'],
   'Just to discover': ['À découvrir', 'Просто из интереса'],
   'On GitHub': ['Sur GitHub', 'На GitHub'],
@@ -144,11 +169,11 @@ const WORDS = {
   'Weigh the evidence': ['Pesez les indices', 'Сравните версии'],
   'Each side is shown with its source. Nobody tells you who is right: you decide.': ['Chaque version est donnée avec sa source. Personne ne vous dit qui a raison : à vous de voir.', 'У каждой версии указан источник. Никто не скажет, кто прав: решать вам.'],
   'Read more, or tell us': ['Lisez la suite, ou écrivez-nous', 'Читайте дальше или напишите нам'],
-  'Open note shows all we have. If you know more, the link opens our form on GitHub, and nothing is sent until you send it there.': ['Ouvrir la note montre tout ce que nous avons. Si vous en savez plus, le lien ouvre notre formulaire sur GitHub, et rien n\'est envoyé tant que vous ne l\'envoyez pas là-bas.', '«Открыть заметку» покажет всё, что у нас есть. Если вы знаете больше, ссылка откроет нашу форму на GitHub. Ничего не отправится, пока вы сами не отправите.'],
+  'Open the note shows all we have. If you know more, the link opens our form on GitHub, and nothing is sent until you send it there.': ['Ouvrir la note montre tout ce que nous avons. Si vous en savez plus, le lien ouvre notre formulaire sur GitHub, et rien n\'est envoyé tant que vous ne l\'envoyez pas là-bas.', '«Открыть заметку» покажет всё, что у нас есть. Если вы знаете больше, ссылка откроет нашу форму на GitHub. Ничего не отправится, пока вы сами не отправите.'],
   'Other cases about the same names. Follow them as far as you like: Back brings you home.': ['D\'autres cas sur les mêmes noms. Suivez-les aussi loin que vous voulez : Retour vous ramène.', 'Другие загадки о тех же именах. Идите по ним сколько угодно: «Назад» вернёт вас обратно.'],
   'Looking for someone?': ['Vous cherchez quelqu\'un ?', 'Ищете кого-то?'],
   'Type a character, place or event to see all that is open about it. Names in other languages work too.': ['Tapez un personnage, un lieu ou un événement pour voir tout ce qui reste à résoudre. Les noms français marchent aussi.', 'Введите имя персонажа, место или событие, чтобы увидеть все загадки о нём. Русские имена тоже подходят.'],
-  'Random problem picks a case you have not seen yet. That is all: enjoy the mysteries!': ['Mystère au hasard choisit un cas que vous n\'avez pas encore vu. C\'est tout : bonne exploration !', '«Случайная загадка» выберет то, чего вы ещё не видели. Вот и всё: приятных загадок!'],
+  'Surprise me picks a case you have not seen yet. That is all: enjoy the mysteries!': ['Surprise ! choisit un cas que vous n\'avez pas encore vu. C\'est tout : bonne exploration !', '«Удиви меня» выберет загадку, которой вы ещё не видели. Вот и всё: приятных загадок!'],
   'Two versions of the same story. Weigh them yourself.': ['Deux versions de la même histoire. À vous de les peser.', 'Две версии одной истории. Сравните их сами.'],
   'Nobody knows yet': ['Personne ne sait', 'Никто пока не знает'],
   'Questions that no source we read has answered.': ['Des questions auxquelles aucune source lue n\'a répondu.', 'Вопросы, на которые не ответил ни один прочитанный источник.'],
@@ -214,7 +239,6 @@ function asText(v) {
 
 const parseLinks = text => [...asText(text).matchAll(LINK)].map(m => m[1].trim().split('/').pop());
 const baseName = path => path.split('/').pop().replace(/\.md$/, '');
-const fold = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’‘]/g, "'").toLowerCase().trim();
 
 /** Splits text into plain text, links to notes and links to web pages. */
 function tokens(text) {
@@ -384,7 +408,7 @@ function finish(parts, notes, find) {
   const byName = new Map();
   for (const c of cases) for (const n of c.names) byName.has(n) ? byName.get(n).push(c) : byName.set(n, [c]);
   const names = [...new Set([...[...info].filter(([, n]) => LORE.includes(n.folder)).map(([name]) => name), ...byName.keys()])].map(name => ({
-    name, keys: [name, ...((info.get(name) || {}).other || [])].map(fold),
+    name, keys: [name, ...((info.get(name) || {}).other || [])],
     open: (byName.get(name) || []).filter(c => c.shelf !== 'discover').length, told: (byName.get(name) || []).filter(c => c.shelf === 'discover').length }));
   return { cases, shelves, byName, names, notes: info, find };
 }
@@ -428,29 +452,192 @@ function pick(list, seen, current, rand = Math.random) {
 
 /** Chooses the kind first, so that many open questions do not hide the few events without a year. */
 function randomProblem(index, seen, current, rand = Math.random) {
-  const full = PROBLEMS.filter(k => index.shelves[k].length);
+  const full = PROBLEMS.filter(k => k !== 'missing' && index.shelves[k].length); // a name without a note is a job for helpers, not a mystery
   return full.length ? pick(index.shelves[full[Math.floor(rand() * full.length)]], seen, current, rand) : null;
 }
 
-function search(index, query, max = 12) {
-  const q = fold(query);
-  if (!q) return [];
-  const rank = n => {
-    let best = 9;
-    n.keys.forEach((k, i) => {
-      const r = k === q ? 0 : k.startsWith(q) ? 1 : k.includes(' ' + q) ? 2 : k.includes(q) ? 3 : 9;
-      best = Math.min(best, r + (i ? .5 : 0));
-    });
-    return best;
-  };
-  return index.names.map(n => ({ n, r: rank(n) })).filter(x => x.r < 9)
-    .sort((a, b) => a.r - b.r || b.n.open - a.n.open || b.n.told - a.n.told || a.n.name.localeCompare(b.n.name)).slice(0, max).map(x => x.n);
+/* >>> The search of the lore plugins. The same lines stand in all eight, so a name is found by the same rules everywhere. */
+
+const plainKeys = new Map();
+/** Letters and numbers only: "Xélor's" and "xelor s" are the same, and so are "Ёж" and "еж". */
+function plainKey(text) {
+  if (!plainKeys.has(text)) plainKeys.set(text, asText(text).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/œ/g, 'oe').replace(/æ/g, 'ae').replace(/[^\p{L}\p{N}]+/gu, ' ').trim());
+  return plainKeys.get(text);
 }
 
-function narrow(list, { text = '', folder = '', kind = '', severity = '' } = {}) {
-  const q = fold(text);
-  return list.filter(c => (!folder || c.folder === folder) && (!kind || c.kind === kind) && (!severity || c.severity === severity)
-    && (!q || fold(`${c.title} ${c.sub} ${c.note}`).includes(q)));
+/** How many slips lie between two words, up to `most`: a wrong, a missing or an extra letter, or two that changed places. */
+function slips(a, b, most) {
+  if (Math.abs(a.length - b.length) > most) return most + 1;
+  let older = [], old = Array.from({ length: b.length + 1 }, (_, j) => j);
+  for (let i = 1; i <= a.length; i++) {
+    const now = [i];
+    for (let j = 1; j <= b.length; j++) {
+      now[j] = Math.min(old[j] + 1, now[j - 1] + 1, old[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+      if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) now[j] = Math.min(now[j], older[j - 2] + 1);
+    }
+    if (Math.min(...now) > most) return most + 1;
+    older = old;
+    old = now;
+  }
+  return Math.min(old[b.length], most + 1);
+}
+
+/** The slips in a typed word, for the word of these that is nearest, or 9. Short words and numbers must be right. */
+function nearestWord(typed, words) {
+  const most = /\d/.test(typed) || typed.length < 4 ? 0 : typed.length < 8 ? 1 : 2;
+  let best = 9;
+  for (const w of words) {
+    if (w.startsWith(typed)) return 0;
+    if (!most) continue;
+    best = Math.min(best, slips(typed, w, most), w.length > typed.length ? slips(typed, w.slice(0, typed.length), most) : 9);
+  }
+  return best > most ? 9 : best;
+}
+
+/** How well a typed text fits one of the names: { rank, as }, or null. A lower rank is better. `loose` forgives slips. */
+function fitNames(names, typed, loose = false) {
+  const q = plainKey(typed), words = q.split(' ');
+  if (!q) return null;
+  let found = null;
+  names.forEach((name, i) => {
+    const k = plainKey(name), own = k.split(' ');
+    let rank = k === q ? 0 : k.startsWith(q) ? 2 : (' ' + k).includes(' ' + q) ? 4 : words.every(w => own.some(o => o.startsWith(w))) ? 5 : k.includes(q) ? 6 : words.every(w => k.includes(w)) ? 7 : 99;
+    if (rank === 99 && loose) {
+      const off = words.map(w => nearestWord(w, own));
+      if (!off.includes(9)) rank = 10 + off.reduce((a, b) => a + b, 0) + (words.length === own.length ? 0 : .3);
+    }
+    if (rank < 99 && (!found || rank + (i ? .5 : 0) < found.rank)) found = { rank: rank + (i ? .5 : 0), as: name };
+  });
+  return found;
+}
+
+/** The things with a fitting name, the best first: [{ item, rank, as, loose }]. Slips are only forgiven when nothing else fits. */
+function findNamed(items, typed, namesOf, then = () => 0) {
+  items = [...items]; // some lists can only be walked through once
+  for (const loose of [false, true]) {
+    const out = [];
+    for (const item of items) { const fit = fitNames(namesOf(item), typed, loose); if (fit) out.push({ item, ...fit, loose }); }
+    if (out.length) return out.sort((a, b) => a.rank - b.rank || then(a.item, b.item));
+  }
+  return [];
+}
+
+/** The things with every typed word somewhere in their text, in the order they had. Slips again only when nothing else fits. */
+function siftBy(items, typed, textOf) {
+  const words = plainKey(typed).split(' ').filter(Boolean);
+  if (!words.length) return items;
+  const strict = items.filter(x => { const k = plainKey(textOf(x)); return words.every(w => k.includes(w)); });
+  return strict.length ? strict : items.filter(x => { const own = plainKey(textOf(x)).split(' '); return words.every(w => nearestWord(w, own) < 9); });
+}
+/* ---- One game at a time. Lore Home holds the choice, and every plugin asks here what belongs to it. ---- */
+
+const GAMES = ['WAKFU', 'DOFUS', 'Waven'];
+/** Works whose name does not say to which game they belong. Works of all games, such as Krosmaster, are left out on purpose. */
+const WORLD_OF = {
+  WAKFU: ['Boufbowl (comic)', 'Lance Dur (series)', 'Maskemane (comic)', 'Noximilien the Watchmaker (special)', 'Ogrest (manga)', 'Ogrest the Legend', 'One More Gate', 'Oropo Battle for the Eliacube', 'Remington (comic)', 'Shak Shaka', 'Goultard Bazar'],
+  DOFUS: ['Eliocalypse - L\'enfant lumiere', 'Goultard Bazar', 'Goultard the Barbarian', 'Hyrkul le tendancieux', 'Julith & Jahash', 'MaxiMini', 'Pandala (comic)', 'The Chronicles of Ecaron', 'Trool Park', 'Welsh & Shedar'],
+  Waven: ['Lance Dur (series)'],
+};
+
+/** The game the reader picked, or '' for all of them. */
+function chosenGame(app) {
+  const game = app.loadLocalStorage && app.loadLocalStorage('lore-game');
+  return GAMES.includes(game) ? game : '';
+}
+
+/** The games a text names. The names of the ages do not count: "Era of Wakfu" is a time, not the game. */
+function gamesNamed(text) {
+  const words = [text].flat(3).map(v => v == null ? '' : String(v)).join(' | ').replace(/\b(age|era) of (the )?(wakfu|dofus|waven)\b/gi, '');
+  return GAMES.filter(g => new RegExp(g, 'i').test(words) || WORLD_OF[g].some(work => words.includes(work)));
+}
+
+/** The games a note belongs to: what its properties say, else the works it links to, else the age it is about. */
+function gamesOf(app, file, deep = true) {
+  const { metadataCache: mc } = app;
+  const fm = (mc.getFileCache(file) || {}).frontmatter || {};
+  const age = String(fm.era || '');
+  const byAge = /creation|primitive/i.test(age) ? GAMES : [/dofus/i.test(age) && 'DOFUS', /wakfu/i.test(age) && 'WAKFU', (/waven/i.test(age) || Number(fm.sort_year) >= 1000) && 'Waven'].filter(Boolean);
+  const linked = () => gamesNamed(Object.keys((mc.resolvedLinks || {})[file.path] || {}).filter(p => p.startsWith('Sources/')).map(p => p.split('/').pop().slice(0, -3)));
+  const one = (...lists) => [...new Set(lists.flat())];
+  switch (fm.type) {
+    case 'quest': case 'item': case 'spells': case 'map': case 'transcription': return gamesNamed(fm.work);
+    case 'version-change': return gamesNamed(fm.game);
+    case 'source': return gamesNamed(file.basename);
+    case 'creator': case 'company': return one(gamesNamed(fm.works), linked());
+    case 'event': return one(byAge, gamesNamed([file.basename, fm.source, fm.first_seen]), linked()); // the beginning belongs to all
+    case 'conflict': case 'statement': case 'community': {
+      const about = deep ? [fm.about].flat(2).map(a => String(a || '').match(/\[\[([^\]|#]+)/)).filter(Boolean).map(m => mc.getFirstLinkpathDest(m[1], file.path)).filter(Boolean) : [];
+      return one(linked(), ...about.map(f => gamesOf(app, f, false)));
+    }
+  }
+  const shown = ((mc.getFileCache(file) || {}).embeds || []).map(e => (String(e.link).match(/ - (WAKFU|DOFUS|Waven) (?:model|dialogue)/) || [])[1]).filter(Boolean); // a picture out of that game
+  const met = value => value && !['not checked', 'not named'].includes(String(value));
+  const said = one(met(fm.in_wakfu) ? ['WAKFU'] : [], met(fm.in_dofus) ? ['DOFUS'] : [], shown, gamesNamed(fm.first_seen));
+  if (said.length) return said;
+  const cited = linked();
+  if (cited.length || !deep) return cited.length ? cited : byAge;
+  const told = Object.keys(mc.resolvedLinks || {}).filter(p => /^(Quests|Items|Spells|Transcriptions)\//.test(p) && mc.resolvedLinks[p][file.path]).map(p => app.vault.getFileByPath && app.vault.getFileByPath(p)).filter(Boolean);
+  return one(byAge, ...told.map(f => gamesOf(app, f, false))); // the quests and scenes that speak of it
+}
+
+/** No big movements: the reader picked the light mode on the home page, or the device asks for it. */
+const isCalm = doc => doc.body.classList.contains('lore-light') || doc.defaultView.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/** Only the notes of the picked game, or all of them. */
+function ofGame(app, files) {
+  const game = chosenGame(app);
+  return game ? files.filter(file => gamesOf(app, file).includes(game)) : files;
+}
+
+/* ---- The line that fills while the notes are read. No numbers and no text, a screen reader hears what it is. ---- */
+
+/** Fills the line up to this share, from 0 to 1. It never goes back. */
+function fillLine(view, share) {
+  if (!view.lineEl || !view.lineEl.isConnected) {
+    view.lineEl = view.contentEl.createDiv({ cls: 'lore-load', attr: { role: 'progressbar', 'aria-label': tr('Reading the notes…'), 'aria-valuemin': '0', 'aria-valuemax': '100' } });
+    view.lineEl.createDiv({ cls: 'lore-load-part' });
+  }
+  view.lineAt = Math.max(view.lineAt || 0, Math.min(share, 1));
+  view.lineEl.setAttribute('aria-valuenow', String(Math.round(view.lineAt * 100)));
+  view.lineEl.firstElementChild.style.transform = `scaleX(${view.lineAt})`;
+}
+
+function endLine(view) {
+  if (view.lineEl) view.lineEl.remove();
+  view.lineEl = null;
+  view.lineAt = 0;
+}
+
+/** How many of the notes Obsidian knows already, from 0 to 1. Before the window stands, it has not even counted them. */
+function shareKnown(app) {
+  const files = app.vault.getMarkdownFiles();
+  if (app.workspace.layoutReady === false) return Math.min(files.length ? files.filter(f => app.metadataCache.getFileCache(f)).length / files.length : 0, .99);
+  return files.length ? files.filter(f => app.metadataCache.getFileCache(f)).length / files.length : 1;
+}
+
+/** Waits until Obsidian knows every note. `most` is the part of the line this fills, when the plugin has more to read afterwards. */
+async function waitForNotes(view, most = 1) {
+  if (view.notesKnown) return;
+  let share = shareKnown(view.app), last = -1, still = 0;
+  while (share < 1 && still < 60) { // a file that can never be read must not hold the page for more than some seconds
+    fillLine(view, share * most);
+    still = share === last ? still + 1 : 0;
+    last = share;
+    await new Promise(done => window.setTimeout(done, 80));
+    if (!view.contentEl.isConnected) break; // the tab was closed
+    share = shareKnown(view.app);
+  }
+  view.notesKnown = true;
+}
+/* <<< */
+
+function search(index, query, max = 12) {
+  return findNamed(index.names, query, n => n.keys, (a, b) => b.open - a.open || b.told - a.told || a.name.localeCompare(b.name)).slice(0, max).map(x => x.item);
+}
+
+/** `call` gives the name the reader sees, so that a French or Russian name on the screen can be typed too. */
+function narrow(list, { text = '', folder = '', kind = '', severity = '' } = {}, call = name => name) {
+  return siftBy(list.filter(c => (!folder || c.folder === folder) && (!kind || c.kind === kind) && (!severity || c.severity === severity)), text, c => `${c.title} ${c.sub} ${c.note} ${call(c.title)} ${call(c.note)}`);
 }
 
 /** The project's own form for research questions, filled in. Nothing is sent until the reader does it there. */
@@ -564,26 +751,36 @@ class MysteriesView extends ItemView {
   async load_() {
     const { metadataCache: mc, vault } = this.app;
     const run = this.run = (this.run || 0) + 1;
+    this.reading = true; // until this is over, show() waits: the notes here may still be those of another game
+    await waitForNotes(this, .6);
+    if (run !== this.run) return; // a newer reading has started
     const notes = [];
     let step = 0;
     for (const f of vault.getMarkdownFiles()) {
       const fm = (mc.getFileCache(f) || {}).frontmatter || {};
       const wanted = MENTIONS.includes(f.path.split('/')[0]) || PEOPLE.includes(f.path.split('/')[0]);
       notes.push({ path: f.path, fm, text: wanted ? await vault.cachedRead(f) : '' });
-      if (run !== this.run) return; // a newer reading has started
+      if (run !== this.run) return;
     }
     const find = readNames(notes);
     const parts = [];
     for (const n of notes) {
       parts.push(readNote(n, find));
-      if (++step % 100 === 0) { await pause(); if (run !== this.run) return; }
+      if (++step % 100 === 0) { if (!this.index) fillLine(this, .6 + .4 * step / notes.length); await pause(); if (run !== this.run) return; }
     }
+    // All notes are read, or names would look as if they had no note. Only the problems of the picked game are shown.
+    const ours = new Set(ofGame(this.app, vault.getMarkdownFiles()).map(f => f.path));
+    parts.forEach((part, i) => { if (!ours.has(notes[i].path)) part.cases = part.missing = []; });
     const next = finish(parts, notes, find);
+    endLine(this);
     const mark = JSON.stringify([next.cases, [...next.notes]]);
-    if (mark === this.mark) { this.index = next; return; } // nothing that is shown here has changed
+    this.reading = false;
+    const same = mark === this.mark; // nothing that is shown here has changed
     this.mark = mark;
     this.index = next;
-    this.redraw();
+    if (!same) this.redraw();
+    const spot = this.wantedSpot; // another plugin sent the reader here before the notes were read
+    if (spot) { this.wantedSpot = ''; this.show(spot); }
   }
 
   /* ---- moving around ---- */
@@ -615,7 +812,7 @@ class MysteriesView extends ItemView {
   /** The list that Previous, Next and Random move in: a shelf with its filters. */
   listOf(screen) {
     const at = screen.type === 'list' ? screen : screen.list;
-    return at && this.index ? narrow(this.index.shelves[at.shelf], at.filters) : null;
+    return at && this.index ? narrow(this.index.shelves[at.shelf], at.filters, name => this.call(name)) : null;
   }
 
   random() {
@@ -630,22 +827,37 @@ class MysteriesView extends ItemView {
 
   openNote(path) { this.app.workspace.openLinkText(path, '', 'tab'); }
 
+  /** The row under a card: the same thing in the other lore plugins, the way back, and the bookmark. Lore Home draws it. */
+  seeIn(el, path, key = path, label = '', only = null) { this.app.workspace.trigger('lore-places', { el, path, key, label, only, view: VIEW }); }
+
+  /** Another lore plugin sends the reader to one question, or to everything open about a name. */
+  show(key) {
+    if (!this.index || this.reading) { this.wantedSpot = key; return; }
+    const id = key.startsWith('case:') ? key.slice(5) : `conflict|${key}|`;
+    const item = this.index.cases.find(c => c.id === id);
+    if (item) this.openCase(item);
+    else if (!key.startsWith('case:')) this.openName(baseName(key));
+  }
+
+
   /* ---- drawing ---- */
 
   build() {
     const root = this.contentEl;
     root.empty();
     root.addClass('lore-mysteries');
-    const bar = this.bar = root.createDiv({ cls: 'lm-bar' });
-    this.backBtn = bar.createEl('button', { text: tr('Back') });
+    this.bar = root.createDiv({ cls: 'lm-bar' });
+    const bar = this.bar.createDiv({ cls: 'lm-bar-left' });
+    const pair = bar.createDiv({ cls: 'lore-joined' });
+    this.backBtn = pair.createEl('button', { text: tr('Back') });
     this.backBtn.onclick = () => this.back();
-    this.homeBtn = bar.createEl('button', { text: tr('Board') });
+    this.homeBtn = pair.createEl('button', { text: tr('Board') });
     this.homeBtn.onclick = () => this.home();
     root.toggleClass('is-ru', lang === 'ru');
     this.buildSearch(bar.createDiv({ cls: 'lm-search' }));
     this.randomBtn = bar.createEl('button', { cls: 'lm-main' });
     this.randomBtn.onclick = () => this.random();
-    langButtons(bar, this.app, 'lm-langs');
+    this.aroundBtn = helpCorner(this.bar, this.app, 'lm', () => this.startTour());
     this.main = root.createDiv({ cls: 'lm-page' });
     this.tourEl = root.createDiv({ cls: 'lm-tour' });
     this.tourEl.hide();
@@ -655,7 +867,7 @@ class MysteriesView extends ItemView {
   /** Draws everything again in the language that was picked. */
   speak() {
     const had = this.bar.contains(this.bar.ownerDocument.activeElement);
-    if (this.tour) { this.screen = this.tour.home; this.tour = null; }
+    if (this.tour) { this.screen = this.tour.home; this.tour = null; this.app.workspace.trigger('lore-tour'); }
     const top = this.main.scrollTop;
     this.build();
     this.draw();
@@ -736,8 +948,9 @@ class MysteriesView extends ItemView {
     this.main.scrollTop = 0;
     this.backBtn.disabled = !this.past.length;
     this.homeBtn.disabled = s.type === 'board';
-    this.randomBtn.disabled = !this.index;
-    this.randomBtn.setText(s.type === 'list' || s.list ? tr('Random from this list') : tr('Random problem'));
+    this.randomBtn.disabled = this.aroundBtn.disabled = !this.index;
+    this.randomBtn.setText(s.type === 'list' || s.list ? tr('Random from this list') : tr('Surprise me'));
+    if (!this.index) return; // until then the loading line stands here
     const inner = this.main.createDiv({ cls: 'lm-inner' });
     if (s.type === 'board') this.drawBoard(inner);
     else if (s.type === 'list') this.drawList(inner, s);
@@ -750,7 +963,7 @@ class MysteriesView extends ItemView {
 
   drawBoard(root) {
     root.createEl('h2', { text: tr('What is still unsolved?') });
-    root.createEl('p', { cls: 'lm-soft', text: tr('Pick a shelf, search a name or press Random problem. You see the evidence and decide for yourself what to believe.') });
+    root.createEl('p', { cls: 'lm-soft', text: tr('Pick a shelf, search a name or press Surprise me. You see the evidence and decide for yourself what to believe.') });
     if (lang !== 'en') root.createEl('p', { cls: 'lm-soft', text: tr('The notes themselves are in English.') });
     const shelf = (parent, key) => {
       const count = this.index ? this.index.shelves[key].length : null;
@@ -762,9 +975,6 @@ class MysteriesView extends ItemView {
       b.disabled = !count;
       b.onclick = () => this.go({ type: 'list', shelf: key, filters: {}, shown: PAGE });
     };
-    const around = root.createEl('button', { cls: 'lm-around', text: tr('Show me around') });
-    around.disabled = !this.index;
-    around.onclick = () => this.startTour();
     const problems = root.createDiv({ cls: 'lm-shelves' });
     for (const key of PROBLEMS) shelf(problems, key);
     root.createEl('h3', { cls: 'lm-apart', text: tr('Just to discover') });
@@ -787,7 +997,7 @@ class MysteriesView extends ItemView {
     const count = root.createDiv({ cls: 'lm-soft', attr: { 'aria-live': 'polite' } });
     const rows = root.createDiv({ cls: 'lm-rows' });
     const fill = () => {
-      const list = narrow(all, s.filters);
+      const list = narrow(all, s.filters, name => this.call(name));
       rows.empty();
       count.setText(list.length === all.length ? tr('{0} in total', all.length) : tr('{0} of {1}', list.length, all.length));
       for (const c of list.slice(0, s.shown)) this.row(rows, c, () => this.openCase(c, s));
@@ -807,6 +1017,7 @@ class MysteriesView extends ItemView {
     input.oninput = () => change('text', input.value);
     const choice = (key, label, name = v => v) => {
       const values = [...new Set(all.map(c => c[key]).filter(Boolean))].sort();
+      if (s.filters[key] && !values.includes(s.filters[key])) s.filters = { ...s.filters, [key]: '' }; // left over from another game: no box would be there to clear it
       if (values.length < 2) return;
       const el = tools.createEl('select', { cls: 'dropdown', attr: { 'aria-label': label } });
       el.createEl('option', { text: label, value: '' });
@@ -838,6 +1049,7 @@ class MysteriesView extends ItemView {
     const note = this.index.notes.get(name);
     if (note && note.summary) this.rich(root.createEl('p'), note.summary);
     if (note) this.noteButton(root.createDiv({ cls: 'lm-actions' }), note.path);
+    this.seeIn(root, note ? note.path : '', note ? note.path : 'name:' + name, this.call(name));
     const cases = this.index.byName.get(name) || [];
     if (!cases.length) root.createEl('p', { text: tr('The vault has nothing open about this name.') });
     for (const key of [...PROBLEMS, 'discover']) {
@@ -875,6 +1087,7 @@ class MysteriesView extends ItemView {
     if (d.what) this.rich(card.createEl('h2'), d.what); // facts and questions can hold links to names
     else if (d.question) this.rich(card.createEl('h2'), d.question);
     else card.createEl('h2', { text: c.shelf === 'year' ? this.call(c.title) : c.title });
+    this.seeIn(card, c.path || '', 'case:' + c.id, c.title);
     this[{ conflict: 'caseConflict', unknown: 'caseUnknown', missing: 'caseMissing', year: 'caseYear', discover: d.person !== undefined ? 'caseQuote' : 'caseFact' }[c.shelf]](card, c, d);
 
     const actions = card.createDiv({ cls: 'lm-actions' });
@@ -939,7 +1152,7 @@ class MysteriesView extends ItemView {
     const list = card.createEl('ul');
     const add = m => {
       const li = list.createEl('li');
-      const b = li.createEl('button', { cls: 'lm-name', text: this.call(m.note) });
+      const b = li.createEl('button', { cls: 'lm-name', text: this.call(m.note), attr: { 'data-lore': m.path } });
       b.onclick = () => this.openNote(m.path);
       this.rich(li.createDiv(), m.text);
     };
@@ -982,10 +1195,10 @@ class MysteriesView extends ItemView {
       [board, $('.lm-shelf.is-discover'), tr('Just to discover'), tr('Nothing is wrong with these. Others tell them, and we have not checked the original yet.')],
       star && [show(list), $('.lm-filters'), tr('Inside a shelf'), tr('Type a word or choose a kind to make the list shorter. Click a row to open its case.')],
       star && [open, $('.lm-versions'), tr('Weigh the evidence'), tr('Each side is shown with its source. Nobody tells you who is right: you decide.')],
-      star && [open, $('.lm-actions'), tr('Read more, or tell us'), tr('Open note shows all we have. If you know more, the link opens our form on GitHub, and nothing is sent until you send it there.')],
+      star && [open, $('.lm-actions'), tr('Read more, or tell us'), tr('Open the note shows all we have. If you know more, the link opens our form on GitHub, and nothing is sent until you send it there.')],
       star && [open, $('.lm-near'), tr('Where this could lead'), tr('Other cases about the same names. Follow them as far as you like: Back brings you home.')],
       [board, $('.lm-search'), tr('Looking for someone?'), tr('Type a character, place or event to see all that is open about it. Names in other languages work too.')],
-      [board, () => this.randomBtn, tr('Or let luck decide'), tr('Random problem picks a case you have not seen yet. That is all: enjoy the mysteries!')],
+      [board, () => this.randomBtn, tr('Or let luck decide'), tr('Surprise me picks a case you have not seen yet. That is all: enjoy the mysteries!')],
     ].filter(Boolean);
     this.tour = { steps, at: 0, home: this.screen };
     this.bar.inert = this.main.inert = true; // the keyboard stays with the tour
@@ -994,14 +1207,17 @@ class MysteriesView extends ItemView {
 
   showStep() {
     const { steps, at } = this.tour;
+    this.app.workspace.trigger('lore-tour'); // Lore Home shows a stop button while a tour runs
     const [prepare, target, title, text] = steps[at];
     prepare();
     const part = target();
     if (part && this.main.contains(part)) part.scrollIntoView({ block: part.offsetHeight > this.main.clientHeight * .6 ? 'start' : 'center' });
     const el = this.tourEl;
+    const from = this.spotEl && this.spotEl.isConnected ? this.spotEl.style.cssText : '';
     el.empty();
     el.show();
     this.spotEl = el.createDiv({ cls: 'lm-spot' });
+    if (from) { this.spotEl.style.cssText = from; void this.spotEl.offsetWidth; } // the light travels from the last part to this one
     this.bubbleEl = el.createDiv({ cls: 'lm-bubble', attr: { role: 'dialog', 'aria-label': title, 'aria-describedby': 'lm-tour-text' } });
     this.bubbleEl.createDiv({ cls: 'lm-soft', text: tr('{0} of {1}', at + 1, steps.length) });
     this.bubbleEl.createEl('h2', { text: title });
@@ -1012,7 +1228,7 @@ class MysteriesView extends ItemView {
     const next = buttons.createEl('button', { cls: 'lm-main', text: last ? tr('Start exploring') : tr('Next') });
     next.onclick = () => last ? this.endTour() : go(1);
     if (at) buttons.createEl('button', { text: tr('Back') }).onclick = () => go(-1);
-    if (!last) buttons.createEl('button', { text: tr('Skip') }).onclick = () => this.endTour();
+    if (!last) buttons.createEl('button', { text: tr('Stop the tour') }).onclick = () => this.endTour();
     this.placeTour();
     next.focus({ preventScroll: true });
   }
@@ -1039,6 +1255,7 @@ class MysteriesView extends ItemView {
   endTour() {
     this.screen = this.tour.home;
     this.tour = null;
+    this.app.workspace.trigger('lore-tour');
     this.tourEl.empty();
     this.tourEl.hide();
     this.bar.inert = this.main.inert = false;
@@ -1055,7 +1272,7 @@ class MysteriesView extends ItemView {
   }
 
   noteButton(parent, path) {
-    const b = parent.createEl('button', { cls: 'lm-main', text: tr('Open note') });
+    const b = parent.createEl('button', { cls: 'lm-main', text: tr('Open the note') });
     b.onclick = () => this.openNote(path);
   }
 
@@ -1108,7 +1325,7 @@ class MysteriesView extends ItemView {
     const known = this.index.byName.has(name) || LORE.includes((this.index.notes.get(name) || {}).folder);
     const file = !known && this.app.metadataCache.getFirstLinkpathDest(link, '');
     if (!known && !file) return parent.appendText(text);
-    const b = parent.createEl('button', { cls: 'lm-name', text });
+    const b = parent.createEl('button', { cls: 'lm-name', text, attr: { 'data-lore': file ? file.path : name } });
     b.onclick = () => known ? this.openName(name) : this.openNote(file.path);
   }
 }
@@ -1118,6 +1335,7 @@ class LoreMysteries extends Plugin {
     readLang(this.app);
     this.registerView(VIEW, leaf => new MysteriesView(leaf, this));
     this.registerEvent(this.app.workspace.on('lore-language', code => this.speak(code)));
+    this.registerEvent(this.app.workspace.on('lore-game', () => { for (const leaf of this.app.workspace.getLeavesOfType(VIEW)) if (leaf.view.load_) leaf.view.load_(); }));
     this.addRibbonIcon('telescope', tr('Open lore mysteries'), () => this.open());
     this.addCommand({ id: 'open', name: tr('Open lore mysteries'), callback: () => this.open() });
   }
@@ -1135,7 +1353,8 @@ class LoreMysteries extends Plugin {
       leaf = workspace.getLeaf('tab');
       await leaf.setViewState({ type: VIEW, active: true });
     }
-    workspace.revealLeaf(leaf);
+    await workspace.revealLeaf(leaf);
+    if (workspace.setActiveLeaf) workspace.setActiveLeaf(leaf, { focus: true }); // to show a tab is not yet to work in it
   }
 }
 

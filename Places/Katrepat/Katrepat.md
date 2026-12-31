@@ -42,6 +42,10 @@ The group stops here; [[Evangelyne]] is taken by ghouls and the others follow to
 | 1 | Is a town where the group stops and [[Evangelyne]] is kidnapped | [[Evangelyne]], [[Vampyro]] | Vampyro wanted a host | 981 | reported | [Krosmoz FR wiki: Vampyro](https://krosmoz.fandom.com/fr/wiki/Vampyro) |
 | 2 | Is ruled by [[Vampyro\|Wagnar]] | [[Vampyro]] | Unknown | 981 | reported | [Wakfu wiki: Vampyro (TV Series)](https://wakfu.fandom.com/wiki/Vampyro_%28TV_Series%29) |
 | 3 | Was where [[Ombrage]] was sealed in a ring in year 25 | [[Ombrage]] | Unknown | 25 | reported | [Krosmoz FR wiki: Ombrage](https://krosmoz.fandom.com/fr/wiki/Ombrage) |
+| 4 | Zoogeymen who come from [[Katrepat]] are cutting down the Chafers and use their bones to grow stronger | Zoogeymen, [[Chafers]] | To gain strength | MMO present | official | WAKFU 1.80 game text, task text ([WAKFU](https://www.wakfu.com/)) |
+| 5 | Mamaliga is a food speciality of the village of [[Katrepat]], very unpleasant but eaten by the hungry | People of [[Katrepat]] | Unknown | Unknown | official | WAKFU 1.80 game text, description of the item “Mamaliga” ([WAKFU](https://www.wakfu.com/)) |
+| 6 | In the village of [[Katrepat]], what brings luck is not Wodent feet but an amulet of Borbat fibre | People of [[Katrepat]] | Unknown | Unknown | official | WAKFU 1.80 game text, description of the item “Neckfut” ([WAKFU](https://www.wakfu.com/)) |
+| 7 | Rumour says that the library of [[Katrepat]] holds some of the oldest encyclopaedias | Unknown | Unknown | Unknown | official | WAKFU beta of October 2016, game text, text of an old quest. 1.80 no longer has this text ([WAKFU](https://www.wakfu.com/)) |
 
 ## Names and translations
 

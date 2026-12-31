@@ -33,7 +33,7 @@ summary: "Qilby studies a stele full of Wakfu, fails to activate it and hides it
 | What | Qilby studies a stele full of Wakfu, fails to activate it and hides it in the Zinit |
 | Why | He believed it opened the way to another world |
 | When | During the great wandering of the Eliatropes; no year given |
-| Where | [[Zinit (vessel)|Zinit]] |
+| Where | [[Zinit (vessel)\|Zinit]] |
 | Before it | [[Eliatrope Exodus]] |
 | After it | [[Founding of the Vili Colony]] |
 
@@ -69,7 +69,7 @@ None found.
 ## Not known
 
 - Who made the stele.
-- Which world it leads to: that word is erased in the notes.
+- Which world Qilby wrote down: that word is erased in the notes. In WAKFU 1.94 the stele leads the hero to the Necroworld: [[Otomai seals the stele of Qilby]].
 
 ## Sources
 

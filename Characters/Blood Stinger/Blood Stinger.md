@@ -15,6 +15,8 @@ first_seen: "[[DOFUS (MMORPG)]]"
 kind: mortal
 status: dead
 summary: "Lieutenant of Astrub who fought invisible Crocodyls"
+in_wakfu: not named
+in_dofus: not checked
 ---
 # Blood Stinger
 
@@ -24,6 +26,8 @@ summary: "Lieutenant of Astrub who fought invisible Crocodyls"
 
 | | |
 |---|---|
+| In WAKFU | Not named in the texts of WAKFU 1.80 |
+| In DOFUS | Not checked |
 | Kind | Mortal |
 | People or class | Unknown |
 | Family | Unknown |

@@ -1,0 +1,9 @@
+{
+  "id": "lore-home",
+  "name": "Lore Home",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "The start page of this vault. It opens when Obsidian starts or the last tab is closed, leads to everything, and keeps the buttons on the left short and in one order. Never changes a note.",
+  "author": "KrosmozLorePoint",
+  "isDesktopOnly": false
+}

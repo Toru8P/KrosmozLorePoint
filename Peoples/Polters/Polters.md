@@ -33,6 +33,19 @@ summary: "Night beings born of fears, led by Soft Oak."
 
 A French wiki says they are born from the torments and doubts of Twelvians in the Forest Teeth and are led by [[Soft Oak]].
 
+## In the games
+
+| Evil Polter | Pernicious Polter |
+|---|---|
+| ![Evil Polter in WAKFU](<Evil Polter - WAKFU model.webp>) | ![Pernicious Polter in WAKFU](<Pernicious Polter - WAKFU model.webp>) |
+
+*Pictures: WAKFU 1.80, © Ankama. Not under the vault's license. Put together from the game's files.*
+
+| Monster | Name of the map (WAKFU 1.80) |
+|---|---|
+| Evil Polter | Bonta |
+| Pernicious Polter | Bonta |
+
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
@@ -64,4 +77,4 @@ None found.
 ## Sources
 
 - [French Krosmoz wiki: Polters](https://krosmoz.fandom.com/fr/wiki/Polters): used in the facts table
-- WAKFU 1.63 game text, key content.3.1996: used in the facts table
+- WAKFU 1.63 game text, name of the spell effect “Polterization”: used in the facts table

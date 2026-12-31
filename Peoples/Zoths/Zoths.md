@@ -39,6 +39,7 @@ They call Darma a semi-divine being and believe her parents died before naming h
 |---|---|---|---|---|---|---|
 | 1 | The Zoths name the semi-divine [[Darma]] and help her judge strangers | [[Zoths]], [[Darma]] | Unknown | Unknown | official | [Wanted: Darma](https://api.dofusdb.fr/documents/509) (DOFUS book, via DofusDB) |
 | 2 | Zoth warrior equipment exists in WAKFU | [[Zoths]] | Unknown | Unknown | official | WAKFU 1.94 item 27819 |
+| 3 | The Zoths are said to be former tourists of the island who went a little mad from drinking the water of the foul peat bog | [[Zoths]] | They drank the bog water | After they came to see the island | official | DOFUS 1.24 (July 2008) game text, a talk, speaker without a name on Otomai Island ([DOFUS](https://www.dofus.com/)) |
 
 ## Names and translations
 

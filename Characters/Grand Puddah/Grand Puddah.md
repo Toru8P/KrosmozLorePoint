@@ -15,6 +15,8 @@ first_seen: "[[DOFUS (MMORPG)]]"
 kind: mortal
 status: unknown
 summary: "Monk of Pandala who reached a higher consciousness"
+in_wakfu: only named
+in_dofus: named
 ---
 # Grand Puddah
 
@@ -24,6 +26,8 @@ summary: "Monk of Pandala who reached a higher consciousness"
 
 | | |
 |---|---|
+| In WAKFU | Named in texts. We found no place where you meet them |
+| In DOFUS | Named in quests or books. Nobody has checked if you can meet them |
 | Kind | Mortal |
 | People or class | Unknown |
 | Family | Unknown |

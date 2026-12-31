@@ -11,6 +11,7 @@ about: ["[[Eliotropes]]", "[[Eliatropes]]", "[[Yugo]]"]
 status: official
 source: "[DOFUS patch notes: 2.26](https://www.dofus.com/fr/mmorpg/actualites/maj/426951-enfants-roi-dieu)"
 summary: "The Eliotrope class appears in DOFUS as in WAKFU."
+big: true
 ---
 # DOFUS adds Eliotropes
 

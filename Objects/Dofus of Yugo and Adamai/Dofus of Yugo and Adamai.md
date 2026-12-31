@@ -37,8 +37,8 @@ When both twins die their Wakfu returns here and they are reborn. Its colour is 
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Holds [[Yugo]] and [[Adamai]] | [[Great Goddess]], [[Great Dragon]] | Creation | At the end of the Dance of Creation | official | WAKFU 1.63 game text, key content.67.905-906 |
-| 2 | Named as the first egg in the dance account | Unknown | Unknown | Unknown | official | WAKFU 1.63 game text, key content.67.905-906 |
+| 1 | Holds [[Yugo]] and [[Adamai]] | [[Great Goddess]], [[Great Dragon]] | Creation | At the end of the Dance of Creation | official | WAKFU 1.63 game text, archives of the Eliatropes |
+| 2 | Named as the first egg in the dance account | Unknown | Unknown | Unknown | official | WAKFU 1.63 game text, archives of the Eliatropes |
 | 3 | Called the Emerald Dofus in [[Eliatrope Dofus\|the Eliatrope]] set | Unknown | Unknown | Unknown | reported | [WAKFU wiki.gg: Timeline](https://wakfu.wiki.gg/wiki/Timeline) |
 | 4 | Guarded by [[Grougaloragran]] until it hatched | [[Grougaloragran]] | To protect the twins | 969 | reported | [WAKFU wiki.gg: Timeline](https://wakfu.wiki.gg/wiki/Timeline) |
 | 5 | Carried away before the destruction | [[Grougaloragran]] | To save it | -10000 | reported | [Krosmoz wiki FR: Phaéris](https://krosmoz.fandom.com/fr/wiki/Pha%C3%A9ris) |
@@ -65,6 +65,6 @@ None found.
 
 ## Sources
 
-- WAKFU 1.63 game text, key content.67.905-906
+- WAKFU 1.63 game text, archives of the Eliatropes
 - [WAKFU wiki.gg: Council of Six](https://wakfu.wiki.gg/wiki/Council_of_Six)
 - [WAKFU wiki.gg: Timeline](https://wakfu.wiki.gg/wiki/Timeline)
