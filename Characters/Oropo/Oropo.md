@@ -77,6 +77,7 @@ When [[Yugo]] used the six [[Eliatrope Dofus]] against [[Ogrest]], a whole peopl
 | 13 | Aton and Bouillon were his companions. Both die in the fight against [[Grougaloragran]] and [[Chibi]], and he forgets them until Echo reminds him | [[Oropo]], [[Aton]], [[Bouillon]] | Unknown | [[Oropo's battle for the Eliacube\|The battle for the Eliacube]] | official | One More Gate game text, talks of Echo and the Eliacube ([One More Gate](https://store.steampowered.com/app/1832950/)) |
 | 14 | He defeats the Eliacube for a moment, but that is not enough to leave. He stays trapped, with his memories back | [[Oropo]], [[Eliacube]] | The artifact is too powerful | End of [[One More Gate]] | official | One More Gate game text, talks of Echo ([One More Gate](https://store.steampowered.com/app/1832950/)) |
 | 15 | A Brotherhood member calls Oropo its guide and mentor. Oropo says Toxine acted on her own and against orders, as the Brotherhood never aimed to endanger the Temple Masters | [[Oropo]], [[Brotherhood of the Forgotten]], [[Toxine]] | Unknown | Unknown | reported | [DOFUS quest dialogue: The Trap Closes](https://dofuswiki.fandom.com/wiki/The_Trap_Closes) (game text copied on the Dofus Wiki) |
+| 16 | He tells [[Yugo]] that they are one: the [[Eliotropes]] are versions of Yugo, and he is the last of them | [[Oropo]], [[Yugo]] | Yugo used the six [[Eliatrope Dofus]] | 990 | official | [Wakfu S03E11: Oropo](https://www.youtube.com/watch?v=QHTHlXhlCtY&t=555s) |
 
 ## Documents
 
@@ -106,10 +107,11 @@ None found.
 ## Not known
 
 - The exact years of the Brotherhood's long plan.
-- Whether Ankama officially says Oropo gave the Eliotropes their name.
+- Who chose the name. [[Oropo]] says that the Eliotropes gave it to themselves.
 
 ## Sources
 
+- [Wakfu S03E11: Oropo](https://www.youtube.com/watch?v=QHTHlXhlCtY&t=555s) (Ankama Animations on YouTube)
 - [Krosmoz wiki (FR): Oropo](https://krosmoz.fandom.com/fr/wiki/Oropo): used for the facts above
 - [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes): used for the facts above
 - [Wakfu wiki (EN): Oropo](https://wakfu.fandom.com/wiki/Oropo): used for the facts above

@@ -30,6 +30,8 @@ DOFUS book: 'It is said they have been around since the dawn of time'. Hearsay w
 
 ## Possible explanations
 
+**Our reading:** both can be true. [[Yugo]] made the Eliotropes by accident, and they were scattered through time ([Tot’s blog, answer of 22 September 2017](https://totaime.wordpress.com/2017/09/19/premier-article-de-blog-2/comment-page-2/#comment-124)). So Yugo is their beginning, but some of them lived long before him. This is a circle: [[Oropo]] helped to cause [[Ogrest's Chaos]], and the fight against [[Ogrest]] made Oropo. [[Tot]] compares it with the Terminator films, see [[Tot on the time loop of Oropo]]. [[Oropo]] himself says that they were born at the dawn of time ([Wakfu S03E11: Oropo](https://www.youtube.com/watch?v=QHTHlXhlCtY&t=555s)), which is close to the words of the DOFUS book.
+
 DOFUS and WAKFU are different eras and the book hedges. See also the theory [[Eliotropes as echoes of Yugo]].
 
 ## What the owner could check

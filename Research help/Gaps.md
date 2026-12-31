@@ -97,7 +97,7 @@ What is still open, one row per name, the biggest gaps first. The numbers under 
 | [[Bworks]] | Peoples | facts not complete, open questions | - | 1, 2, 3, 4, 5, 10, 11, 12, 13, 14, 19, 21, 24, 25, 27, 28 | 1, 3, 4, 5, 9, 10, 11, 12, 15, 16, 18, 19, 24, 25, 26, 27 | Their origin and god. | 84 |
 | [[Brakmar]] | Places | facts not complete, open questions | 7, 8, 9 | 6, 17, 10, 11, 12, 15, 19, 21, 22, 23, 26, 27, 28, 29, 32, 33, 35, 36 | 17, 12, 13, 15, 18, 23, 25, 27, 28, 34 | Nothing more was found in the sources opened. | 397 |
 | [[Lenalds]] | Peoples | facts not complete, open questions | - | 1, 2, 3, 4, 5, 6, 11, 12, 13, 14, 15, 16, 18, 19, 21, 23, 24, 25, 26 | 1, 2, 3, 4, 6, 7, 8, 9, 17, 18, 19, 21 | Their history before the Wabbit war. | 119 |
-| [[Nox]] | Characters | facts not complete, open questions | - | 2, 3, 4, 5, 12, 14, 15, 17, 20, 22, 23, 24, 25, 26, 28, 29, 31, 32, 33, 37, 39, 40, 43, 44, 46 | 4, 44, 45, 46 | Who his parents were.<br>Exactly how he survived two centuries.<br>What he took from the heart of the [[Misty Isle]], and where he went from there. | 385 |
+| [[Nox]] | Characters | facts not complete, open questions | - | 2, 3, 4, 5, 12, 14, 15, 17, 20, 22, 23, 24, 25, 26, 28, 29, 31, 32, 33, 37, 39, 40, 43, 44, 46 | 4, 44, 45, 46 | Who his parents were.<br>Exactly how he survived two centuries.<br>What he took from the heart of the [[Misty Isle]], and where he went from there. | 394 |
 | [[Count Harebourg]] | Characters | facts not complete, open questions | - | 4, 7, 8, 11, 15, 16, 18, 19, 20, 23, 25, 26, 27, 30, 37, 38 | 9, 11, 15, 16, 19, 20, 21, 24, 30, 34, 38, 39 | How he escapes before season 5.<br>Whether he really is the son of [[Xelor (god)]]: this is his own word, and no other source we read says it. | 293 |
 | [[Pandala]] | Places | facts not complete, open questions | - | 1, 9, 11, 12, 13, 15, 16, 17, 18, 20, 21, 22, 23, 24, 27, 31, 32 | 3, 8, 9, 14, 15, 16, 17, 18, 19, 20, 21, 29 | Year of the island's creation. | 124 |
 | [[Pandawas]] | Peoples | facts not complete, open questions | - | 1, 3, 4, 5, 7, 8, 10, 11, 14, 15, 16, 22, 26 | 1, 3, 4, 5, 6, 7, 8, 9, 10, 14, 17, 19, 20, 21, 24 | When the island opened.<br>Why some of the wiki lists a move from Pandala to Pandalousie. | 97 |
@@ -127,7 +127,7 @@ What is still open, one row per name, the biggest gaps first. The numbers under 
 | [[Xelors]] | Peoples | facts not complete, open questions | - | 1, 3, 4, 5, 6, 8, 10, 12 | 1, 2, 3, 4, 6, 7, 8, 9, 11, 12, 13, 14 | The date the class appeared. | 67 |
 | [[Zaaps]] | Phenomena | facts not complete, open questions | 1, 3, 4, 12 | 2, 3, 4, 6, 7, 10, 12 | 1, 2, 3, 4, 5, 6, 7, 8, 9 | When they were built | 7 |
 | [[Dardondakal]] | Characters | facts not complete | 4 | 4, 7, 8, 9, 10, 11, 12, 13, 14, 17, 18, 19 | 5, 7, 8, 9, 10, 12, 16 | - | 57 |
-| [[Gods]] | Peoples | facts not complete, open questions | - | 4, 7, 8, 9, 10, 11, 12, 13, 14, 15 | 4, 7, 8, 9, 10, 13, 14, 15, 16 | Why exactly ten came first. | 160 |
+| [[Gods]] | Peoples | facts not complete, open questions | - | 4, 7, 8, 9, 10, 11, 12, 13, 14, 15 | 4, 7, 8, 9, 10, 13, 14, 15, 16 | Why exactly ten came first. | 161 |
 | [[Mount Zinit]] | Places | facts not complete, open questions | - | 4, 9, 10, 13, 14, 15, 16, 17, 18, 19, 20, 21, 23, 24, 27 | 7, 9, 10, 25 | Nothing more was found in the sources opened. | 208 |
 | [[Tylezia]] | Characters | facts not complete, open questions | - | 1, 2, 4, 5, 6, 7, 8, 9, 10 | 1, 2, 3, 4, 5, 6, 8, 9, 10 | Where the nightmare comes from.<br>Her parents. | 25 |
 | [[Volkaragnar]] | Characters | facts not complete, open questions | - | 1, 2, 3, 4, 7, 8, 9, 10 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11 | The French name in the game. | 17 |
@@ -158,10 +158,11 @@ What is still open, one row per name, the biggest gaps first. The numbers under 
 | [[Koumiho]] | Characters | facts not complete, open questions | - | 1, 2, 3, 4, 7, 8, 9 | 1, 2, 3, 4, 5, 6, 7, 8, 9 | Whether Koumiho returns. | 13 |
 | [[Meriana]] | Characters | facts not complete, open questions | - | 1, 6, 7, 8, 11 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11 | Whether the quest sorceress and Enutrof's daughter are one person (same name, not proven by the official text). | 28 |
 | [[Riktus Clan]] | Groups | facts not complete, open questions | - | 3, 5, 6, 7, 9, 10, 12, 13, 18, 19 | 10, 14, 15, 16, 17, 20 | Nothing more was found in the sources opened. | 35 |
-| [[Sadidas]] | Peoples | facts not complete, open questions | - | 1, 2, 4, 5, 6, 7, 8, 9 | 1, 2, 3, 4, 5, 7, 8 | The origin of the curse of the Evil Forest.<br>When the class appeared. | 61 |
+| [[Sadidas]] | Peoples | facts not complete, open questions | - | 1, 2, 4, 5, 6, 7, 8, 9 | 1, 2, 3, 4, 5, 7, 8 | The origin of the curse of the Evil Forest.<br>When the class appeared. | 64 |
 | [[Ulgrude]] | Characters | facts not complete, open questions | - | 3, 4, 5, 6, 7, 8, 10, 11, 12 | 3, 4, 5, 7, 9, 11, 12 | Which spring month the English, French and game texts mean by "herald of spring" beyond Martalo. | 79 |
 | [[World of Twelve]] | Places | facts not complete, open questions | 9 | 8, 11, 13, 15, 16, 17, 18 | 1, 2, 4, 8, 9, 11, 12, 18 | The exact year of its first creation, before the Eliatropes. | 247 |
 | [[Boowolves]] | Peoples | facts not complete, open questions | - | 2, 3, 6, 7, 8, 9, 10, 11 | 2, 3, 4, 5, 6, 7, 9 | Origin. | 35 |
+| [[Eliotropes]] | Peoples | facts not complete, open questions | - | 1, 3, 7, 8, 9, 11, 12, 13, 15 | 1, 3, 5, 9 | If people forget an Eliotrope who dies. Fan pages say so without a source from Ankama. We found no text by Ankama that says it clearly, only a joke in a DOFUS quest that hints at it ([Question of Reputation](https://dofuswiki.fandom.com/wiki/Question_of_Reputation)), so it is not a fact here. When [[Oropo]] tells their story, he only says that nobody cared ([Wakfu S03E11: Oropo](https://www.youtube.com/watch?v=QHTHlXhlCtY&t=555s)).<br>What Ripulse did. We only know the drawing and the name.<br>If the twins are both called Sidaire. | 76 |
 | [[Fallanster]] | Characters | facts not complete, open questions | - | 2, 3, 4, 7, 8, 9, 10 | 1, 3, 4, 5, 6, 7, 9, 10 | Whether the arena master is the same person as the brother of [[Allister]] or a namesake. | 30 |
 | [[Father Kwismas]] | Characters | facts not complete, open questions | - | 2, 3, 4, 9, 11 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 11 | His link to [[Nicholas Kwismas]]. | 24 |
 | [[Four Horsemen of the Eliocalypse]] | Groups | facts not complete, open questions | - | 2, 6, 7, 8, 9, 10, 11, 12 | 5, 6, 7, 8, 10, 11, 12 | No open question beyond the Unknown cells above. | 33 |
@@ -173,13 +174,13 @@ What is still open, one row per name, the biggest gaps first. The numbers under 
 | [[Captain Amakna]] | Characters | facts not complete, open questions | - | 1, 2, 3, 5, 7 | 1, 2, 3, 4, 5, 6, 7, 8, 9 | His identity. | 25 |
 | [[Crocobur is destroyed]] | Events | no year in any source, facts not complete, open questions | - | 1, 2, 3, 5, 6, 9, 10, 12 | 3, 6, 7, 10, 14 | Whether this [[Ebony Dofus]] is a new egg or the old one. | 11 |
 | [[Demons of the Hours]] | Groups | facts not complete, open questions | - | 5, 9, 10 | 1, 3, 4, 5, 6, 7, 8, 9, 10 | Their names one by one; only a few were read.<br>How the Demons of the Minutes differ from them.<br>Whether the arena of [[Krosmaster]] is the [[Hormonde]]. The rulebooks only speak of the Outerworld. | 37 |
-| [[Eliatropes]] | Peoples | facts not complete, open questions | - | 4, 5, 7, 10, 11, 12, 14, 15 | 2, 3, 5, 6, 7 | Their number<br>The name of their home planet in any official text | 154 |
+| [[Eliatropes]] | Peoples | facts not complete, open questions | - | 4, 5, 7, 10, 11, 12, 14, 15 | 2, 3, 5, 6, 7 | Their number<br>The name of their home planet in any official text | 159 |
 | [[Felix]] | Characters | facts not complete, open questions | - | 1, 2, 4, 5, 6, 7, 8 | 3, 4, 5, 6, 7, 8 | How he died.<br>Whether his journal is the one in the game about a shipwrecked traveller. It tells of Sylvenor too, but we found no text that says so. | 12 |
 | [[Fleaster Island]] | Places | facts not complete, open questions | 1 | 1, 2, 4, 5, 6, 7, 8 | 1, 2, 3, 4, 5, 6 | What no text above answers. | 7 |
 | [[Norrai]] | Groups | facts not complete, open questions | - | 1, 3, 4, 5, 6, 7, 8 | 1, 2, 3, 4, 5, 6, 8 | What no text above answers. | 5 |
-| [[Osamodas]] | Peoples | facts not complete, open questions | - | 1, 3, 4, 5, 7, 8, 9, 10 | 1, 2, 4, 5, 7, 8 | Whether the kinship with dragons is real (the book only says they claim it). | 81 |
+| [[Osamodas]] | Peoples | facts not complete, open questions | - | 1, 3, 4, 5, 7, 8, 9, 10 | 1, 2, 4, 5, 7, 8 | Whether the kinship with dragons is real (the book only says they claim it). | 82 |
 | [[Porkass]] | Peoples | facts not complete, open questions | - | 3, 4, 7, 8, 9, 10 | 2, 3, 4, 5, 6, 7, 8, 9 | Why they needed to be exiled. | 46 |
-| [[Qilby]] | Characters | facts not complete, open questions | 3 | 2, 11, 13, 23, 25, 27, 29, 30, 31, 32 | 24, 25 | Whether Shinonome shares his memory: sources disagree in wording<br>How many lives he has lived | 242 |
+| [[Qilby]] | Characters | facts not complete, open questions | 3 | 2, 11, 13, 23, 25, 27, 29, 30, 31, 32 | 24, 25 | Whether Shinonome shares his memory: sources disagree in wording<br>How many lives he has lived | 258 |
 | [[Rogues]] | Peoples | facts not complete, open questions | - | 1, 2, 3, 4, 5, 6, 7, 8, 10 | 1, 3, 4, 5, 11 | When Sram revealed himself. | 81 |
 | [[Rushu]] | Characters | facts not complete, open questions | - | 1, 7, 12, 13, 16, 19, 20 | 1, 5, 7, 8, 14, 15, 16 | His origin. | 355 |
 | [[Aligias]] | Characters | facts not complete, open questions | - | 1, 4, 5, 7, 8, 9, 11, 12 | 2, 3, 4, 12 | The name of his father.<br>What becomes of his soul in the end. | 48 |
@@ -197,7 +198,7 @@ What is still open, one row per name, the biggest gaps first. The numbers under 
 | [[Spring Has Sprung]] | Phenomena | facts not complete, open questions | 2, 3, 4, 5, 7 | 1, 2, 3, 5 | 4, 5 | When the festival began.<br>How it is tied to the cult of the quests.<br>The vault's pages on the calendar and the [[Almanax - Every Day of the Year\|Almanax days]] say nothing about it. | 5 |
 | [[Watchers]] | Groups | facts not complete, open questions | - | 2, 3, 4, 6, 10, 12 | 1, 2, 3, 4, 5, 7, 10 | When they were founded. | 30 |
 | [[Whisperers]] | Peoples | facts not complete, open questions | - | 1, 2, 3, 4, 5, 6, 11 | 2, 3, 4, 5, 6, 8 | Their origin. | 60 |
-| [[Yugo]] | Characters | facts not complete, open questions | 6, 12 | 6, 7, 13, 16, 17, 18, 19 | 2, 3, 7, 12 | How many times Yugo had been reborn before 969 | 369 |
+| [[Yugo]] | Characters | facts not complete, open questions | 6, 12 | 6, 7, 13, 16, 17, 18, 19 | 2, 3, 7, 12 | How many times Yugo had been reborn before 969 | 417 |
 | [[Zeurg]] | Characters | facts not complete, open questions | - | 1, 2, 3, 4, 5, 6, 8 | 3, 5, 6, 7, 8 | What people he belongs to.<br>How he became master of the temple. | 23 |
 | [[Bellaphone Island]] | Places | facts not complete, open questions | - | 1, 2, 3, 4, 6, 7, 8, 9, 10 | 2 | Which Bellaphone raised the temple. The book does not name her, and does not name the island.<br>What keeps the old Bellaphones here.<br>How the story goes on. In 1.94 the game says that the next part and the dungeon of the sisters come later. | 36 |
 | [[Cra (god)]] | Characters | facts not complete, open questions | - | 1, 8, 10, 12, 14, 15, 16 | 1, 3, 6, 9, 10 | When and how Cra was born. | 58 |
@@ -215,8 +216,8 @@ What is still open, one row per name, the biggest gaps first. The numbers under 
 | [[Julith Jurgen]] | Characters | facts not complete, open questions | - | 1, 2, 11, 12, 13 | 1, 2, 3, 12, 13, 14 | Her parents.<br>Who stole the Ebony Dofus in the version where she is innocent. | 85 |
 | [[Kanniballs]] | Peoples | facts not complete, open questions | - | 1, 2, 3, 4, 9, 11 | 1, 2, 3, 4, 9, 11 | Origin and god. | 19 |
 | [[Klime]] | Characters | facts not complete | - | 4, 5, 7, 8, 9 | 1, 2, 3, 4, 6, 8, 11, 12 | - | 15 |
-| [[Ogrest]] | Characters | facts not complete, open questions | - | 4, 9, 11, 14, 16, 17, 19 | 2, 9, 12, 17 | Which of his two origin stories the MMO follows.<br>What happened to him after the series. | 408 |
-| [[Oktapodas]] | Characters | facts not complete, open questions | - | 1, 2, 3, 4, 5, 6 | 1, 2, 3, 4, 5, 6 | When the Foggernauts first worshipped him. | 30 |
+| [[Ogrest]] | Characters | facts not complete, open questions | - | 4, 9, 11, 14, 16, 17, 19 | 2, 9, 12, 17 | Which of his two origin stories the MMO follows.<br>What happened to him after the series. | 412 |
+| [[Oktapodas]] | Characters | facts not complete, open questions | - | 1, 2, 3, 4, 5, 6 | 1, 2, 3, 4, 5, 6 | When the Foggernauts first worshipped him. | 31 |
 | [[Otomai Island]] | Places | facts not complete | - | 1, 7, 8, 9, 11 | 2, 3, 6, 7, 9, 10, 11, 12 | - | 19 |
 | [[Quadramental Breeze]] | Phenomena | facts not complete, open questions | 2 | 1, 2, 3, 4, 5, 6 | 1, 2, 3, 4, 5 | What no text above answers. | 7 |
 | [[Queen of Thieves]] | Characters | facts not complete, open questions | - | 2, 3, 4, 6, 7 | 1, 2, 3, 4, 5, 6, 7 | Her name, origin and reign. | 15 |
@@ -230,7 +231,7 @@ What is still open, one row per name, the biggest gaps first. The numbers under 
 | [[The pyramid of Ohwymi rises beside Wabbit Island]] | Events | no year in any source, facts not complete, open questions | - | 5, 6, 7, 8, 9, 10 | 2, 4, 5, 6 | Who runs the corporation that wanted the spice.<br>What became of the companions of Sindrya. She calls them lost. Alia says that the one she loved now serves Tal Kasha. | 7 |
 | [[Timo]] | Characters | facts not complete, open questions | - | 1, 2, 3, 4, 5, 7, 8, 9, 10, 11 | 6, 7 | How long he was held. He had not aged like his brother, but no text says why. | 32 |
 | [[Tyzerion]] | Characters | facts not complete, open questions | - | 1, 2, 3, 4, 5, 7 | 2, 3, 4, 5, 6 | The cause of death.<br>Whether the dated page gives the day of death or only remembers it. | 14 |
-| [[Wakfu]] | Phenomena | facts not complete, open questions | 3, 5, 6 | 1, 3, 4, 5, 6 | 4, 6, 7, 8 | Where it comes from. | 106 |
+| [[Wakfu]] | Phenomena | facts not complete, open questions | 3, 5, 6 | 1, 3, 4, 5, 6 | 4, 6, 7, 8 | Where it comes from. | 107 |
 | [[Alraune]] | Characters | facts not complete, open questions | - | 1, 2, 4, 6, 7, 9, 12, 13 | 5, 7, 8 | Who sealed her, and why. | 37 |
 | [[Brotherhood of the Forgotten]] | Groups | facts not complete, open questions | 2, 4 | 2, 3, 8, 9, 10 | 4, 8, 9, 10 | The founding year. | 82 |
 | [[Dreggons]] | Peoples | facts not complete | - | 6, 7, 8, 10, 11 | 1, 5, 7, 8, 9, 10, 11 | - | 33 |
@@ -257,7 +258,7 @@ What is still open, one row per name, the biggest gaps first. The numbers under 
 | [[Senga Rettun]] | Characters | facts not complete, open questions | 2 | 2, 4, 5, 6 | 1, 2, 3, 4, 5, 6 | Who the scribe is and when the books were written. | 4 |
 | [[Sram (god)]] | Characters | facts not complete, open questions | - | 1, 6, 7, 15 | 1, 3, 6, 7, 9, 15, 16 | When and how Sram was born. | 100 |
 | [[Sumens]] | Characters | facts not complete, open questions | - | 6, 7, 9, 10 | 2, 4, 6, 7, 8, 9, 10 | No open question beyond the Unknown cells above. | 30 |
-| [[Sunken Temple of Sufokia]] | Places | facts not complete, open questions | 3 | 1, 2, 3, 5, 6, 7, 8 | 1, 5, 7 | Nothing more was found in the sources opened. | 20 |
+| [[Sunken Temple of Sufokia]] | Places | facts not complete, open questions | 3 | 1, 2, 3, 5, 6, 7, 8 | 1, 5, 7 | Nothing more was found in the sources opened. | 21 |
 | [[Vulbis Dofus]] | Objects | facts not complete | 3 | 1, 3, 4, 7 | 1, 2, 3, 4, 5, 6, 7 | - | 13 |
 | [[Wa Wabbit]] | Characters | facts not complete, open questions | - | 1, 4, 6, 8, 9, 13, 20 | 6, 7, 21, 22 | Year of the coronation. | 130 |
 | [[War and peace on Wabbit Island]] | Events | no year in any source, facts not complete, open questions | - | 1, 5, 17, 20, 21 | 1, 6, 9 | How long the alliance holds.<br>What became of the [[Viziew]] after the fight.<br>What took the power of the [[Ivory Dofus]]. The Grand Master of the Huppermages thinks of a mirror of [[Lady Jhessica]], but it is not proven. | 24 |
@@ -289,7 +290,7 @@ What is still open, one row per name, the biggest gaps first. The numbers under 
 | [[Mineral Tower]] | Places | facts not complete, open questions | 1, 7 | 1, 2, 3, 4, 6, 7, 8 | - | What artifact blesses the incantations.<br>Who built the tower. [[Raval]] writes that he raised towers for the [[Livid hearts]], but the text does not name this one. | 8 |
 | [[Muvegitants]] | Peoples | facts not complete, open questions | - | 2, 4, 5, 7, 8, 9, 10, 11 | 1, 11 | Why only some of them can think. | 27 |
 | [[Ochre Dofus]] | Objects | facts not complete | - | 1, 2, 3, 6, 7 | 1, 2, 3, 5, 6, 7 | - | 9 |
-| [[Oropo]] | Characters | facts not complete, open questions | - | 9, 13, 15 | 2, 3, 4, 9, 10, 15 | The exact years of the Brotherhood's long plan.<br>Whether Ankama officially says Oropo gave the Eliotropes their name. | 210 |
+| [[Oropo]] | Characters | facts not complete, open questions | - | 9, 13, 15 | 2, 3, 4, 9, 10, 15 | The exact years of the Brotherhood's long plan.<br>Who chose the name. [[Oropo]] says that the Eliotropes gave it to themselves. | 236 |
 | [[Osamosa]] | Places | facts not complete, open questions | - | 1, 2, 3, 6, 8, 10 | 1, 2, 3, 10 | When it appeared. | 25 |
 | [[Patwick]] | Characters | facts not complete, open questions | - | 1, 2, 4, 5, 6, 9, 12, 13, 15 | 3 | What illness he has. A later talk at a monument seems to speak of a recovery, but it is not said plainly whose. | 49 |
 | [[Pazteks]] | Peoples | facts not complete, open questions | - | 1, 2, 3, 4, 5 | 1, 2, 3, 5, 6 | Why they left the continent. | 11 |
@@ -363,9 +364,9 @@ What is still open, one row per name, the biggest gaps first. The numbers under 
 | [[Drhellers]] | Peoples | facts not complete, open questions | - | 2, 3, 4, 5 | 1, 2, 3, 4 | Where they come from. | 20 |
 | [[Eminerell Lebbocq]] | Characters | facts not complete, open questions | 3 | 1, 2, 3, 4, 7, 8 | - | What happened inside the Bwork vault.<br>Who bought the Orichalcum. | 32 |
 | [[Eniripsa (god)]] | Characters | facts not complete, open questions | - | 1, 6, 9, 10 | 1, 3, 6, 9 | When and how Eniripsa was born. | 32 |
-| [[Evangelyne]] | Characters | facts not complete, open questions | - | 1, 8, 9, 10, 12, 14 | 10 | Her mother's name and how she died.<br>Who made her bow (one wiki says Amalia's father did). | 205 |
+| [[Evangelyne]] | Characters | facts not complete, open questions | - | 1, 8, 9, 10, 12, 14 | 10 | Her mother's name and how she died.<br>Who made her bow (one wiki says Amalia's father did). | 211 |
 | [[Gifts of the gods after the flood]] | Events | no year in any source, facts not complete, open questions | - | 2, 4 | 1, 2, 3, 4, 5 | Nothing more was found in the sources opened. | 2 |
-| [[God-King]] | Characters | facts not complete, open questions | - | 1, 2, 3 | 1, 2, 3, 4, 5 | His true name and nature; no source read here links him to [[Yugo]]. | 17 |
+| [[God-King]] | Characters | facts not complete, open questions | - | 1, 2, 3 | 1, 2, 3, 4, 5 | His true name and nature. No text that we read says directly that he is [[Yugo]]. | 21 |
 | [[Grandapan]] | Characters | facts not complete, open questions | - | 1, 2, 4, 5 | 1, 2, 3, 4 | The name behind the title. | 12 |
 | [[Ice Dofus]] | Objects | facts not complete | 1 | 1, 3, 6 | 1, 2, 3, 4, 6 | - | 3 |
 | [[Imagiro]] | Characters | facts not complete, open questions | - | 2, 3, 4, 5 | 2, 3, 4, 5 | No open question beyond the Unknown cells above. | 25 |
@@ -406,7 +407,7 @@ What is still open, one row per name, the biggest gaps first. The numbers under 
 | [[War]] | Characters | facts not complete, open questions | - | 2, 3, 6, 7, 8 | 8, 9 | Where War comes from.<br>Whether the Horseman survives the time travel of the Last Hope. | 29 |
 | [[Yor Solismynao]] | Characters | facts not complete, open questions | - | 1, 2, 4, 6 | 2, 4, 5, 6 | The French name in the game. | 3 |
 | [[Arthodan]] | Characters | facts not complete, open questions | - | 1, 4, 5 | 1, 2, 3, 4 | No open question beyond the Unknown cells above. | 11 |
-| [[Balthazar]] | Characters | facts not complete, open questions | 6 | 6, 9 | 2, 3, 6, 7 | Where he is after his fight with [[N]] in [[Wakfu The Guardians]]. | 86 |
+| [[Balthazar]] | Characters | facts not complete, open questions | 6 | 6, 9 | 2, 3, 6, 7 | Where he is after his fight with [[N]] in [[Wakfu The Guardians]]. | 90 |
 | [[Brossar]] | Characters | facts not complete, open questions | - | 1, 2, 4, 5, 6, 8 | - | Who the lady in the drawing is.<br>Whether the brothers are the two [[Zurikats]] who woke in the heart of the island nearly a century ago. | 21 |
 | [[Bworkana Clan]] | Groups | facts not complete, open questions | - | 2, 6, 10, 11, 15 | 16, 17 | Whether the curse can be lifted. | 52 |
 | [[Capucine]] | Characters | facts not complete, open questions | - | 1, 2, 3, 4 | 2, 3, 4 | Her story beyond the announcement. | 9 |
@@ -418,6 +419,7 @@ What is still open, one row per name, the biggest gaps first. The numbers under 
 | [[Dofus of Qilby and Shinonome]] | Objects | facts not complete | 2, 3 | 2, 3, 4 | 2, 3, 4 | - | 1 |
 | [[Domen]] | Characters | facts not complete, open questions | - | 1, 2, 3, 4, 5 | 4, 5 | How Domen died. When asked, Domen says that it is not important. | 12 |
 | [[Draconiros]] | Characters | facts not complete | - | 1, 4, 5 | 1, 3, 4, 5, 8 | - | 32 |
+| [[Eliacube]] | Objects | facts not complete, open questions | 2 | 2, 13, 14 | 2 | Who the hooded figure is that [[Yugo]] sees when he holds the cube. Fans say [[Qilby]] ([Wakfu wiki: Qilby](https://wakfu.fandom.com/wiki/Qilby)). In the two scenes nobody names it.<br>Who the dragon, the figure in a cape and the winged beast are.<br>Whether anyone ever sees the inside of the cube in the series. We looked for it and found no such scene with [[Yugo]]. The portal that he falls through in season 2 leads into the [[White Dimension]], a plain white space, and a second portal leads from there to [[Emrub]]. | 134 |
 | [[Elturt]] | Characters | facts not complete, open questions | - | 1, 2, 3, 5 | 1, 2, 4 | How Elturt came to keep the Fogornleg Horn. | 12 |
 | [[Enipsia]] | Places | facts not complete, open questions | - | 1, 2, 3 | 1, 2, 3 | What it looks like.<br>When it appeared. | 2 |
 | [[Enurado]] | Places | facts not complete, open questions | - | 1, 3, 5, 6 | 4, 5, 6 | Nothing more was found in the sources opened. | 39 |
@@ -436,8 +438,9 @@ What is still open, one row per name, the biggest gaps first. The numbers under 
 | [[Necromes]] | Peoples | facts not complete, open questions | - | 4, 5 | 2, 3, 4, 5, 6 | Where they came from before the gods' sins | 15 |
 | [[Nicolas Devos]] | Creators | facts not complete, open questions | - | 1, 2, 3, 4 | 1, 4 | The alias rests on one Bedetheque excerpt. The Arena 4 interview lists a Fullcanelli among reinforcements, apart from Devos.<br>Dates of the job. | 9 |
 | [[Noir Jack]] | Characters | facts not complete, open questions | - | 1, 4 | 1, 2, 3, 4, 5 | His family and fate. | 9 |
-| [[Ogrest's Chaos]] | Events | facts not complete, open questions | 3 | 1, 3, 4, 5, 7, 8 | - | Nothing more was found in the sources opened. | 178 |
+| [[Ogrest's Chaos]] | Events | facts not complete, open questions | 3 | 1, 3, 4, 5, 7, 8 | - | Nothing more was found in the sources opened. | 179 |
 | [[Original Lance]] | Objects | facts not complete, open questions | - | 1, 2 | 1, 2, 3, 4, 5 | No open question beyond the Unknown cells above. | 20 |
+| [[Oropo's battle for the Eliacube]] | Events | no year in any source, facts not complete, open questions | - | 3 | 1, 2, 4, 5, 6 | The year, and how Oropo left the cube. | 13 |
 | [[Percimol]] | Characters | facts not complete, open questions | - | 3 | 1, 2, 3, 4, 6 | Dates of his deeds.<br>Whether the statue hero and the 988 player are alive today. | 26 |
 | [[Phoenix]] | Phenomena | facts not complete, open questions | 3, 6 | 2, 3, 6 | 3, 6 | How the revival points relate to the firebirds. | 1 |
 | [[Plantala]] | Places | facts not complete | - | 1, 2, 4, 7 | 1, 4, 5, 6 | - | 7 |
@@ -451,7 +454,7 @@ What is still open, one row per name, the biggest gaps first. The numbers under 
 | [[Spiritia]] | Characters | facts not complete | 4 | 2, 4, 5, 6 | 4, 5, 6 | - | 21 |
 | [[The Source]] | Places | facts not complete, open questions | 4 | 1, 4 | 2, 3, 4, 6 | The relation with the gods who placed the eggs; the press says the gods placed them there. | 36 |
 | [[Tormentor]] | Objects | facts not complete, open questions | - | 1, 2, 3, 4 | 2, 3, 4 | What it does. | 10 |
-| [[Toxine]] | Characters | facts not complete, open questions | - | 1, 2, 6, 7, 8 | 7, 8 | Whether she survived the well. | 30 |
+| [[Toxine]] | Characters | facts not complete, open questions | - | 1, 2, 6, 7, 8 | 7, 8 | Whether she survived the well. | 33 |
 | [[Unknown fighters attack the pillars of the dragons]] | Events | no year in any source, facts not complete, open questions | - | 1, 2, 3, 5, 7 | 5 | Who the fighters are, and who sent them. | 0 |
 | [[Vaal'Enthia]] | Characters | facts not complete, open questions | - | 2, 3, 4, 7 | 1, 2, 3 | What she wants, now that she cannot leave her palace. | 29 |
 | [[Vampyres]] | Peoples | facts not complete, open questions | - | 1, 2, 3, 4, 5, 6 | - | Where they come from.<br>Whether [[Dark Vlad]], [[Vampyro]] or [[Ombrage]] belong to them. | 17 |
@@ -483,7 +486,7 @@ What is still open, one row per name, the biggest gaps first. The numbers under 
 | [[Dragons (people)]] | Peoples | facts not complete | - | 5, 6, 7 | 1, 4, 5, 7 | - | 53 |
 | [[Echo]] | Characters | facts not complete, open questions | - | 2, 7, 12 | 7, 8, 12 | Her birth year. | 105 |
 | [[Elaine]] | Characters | facts not complete, open questions | - | 1, 2, 3, 4 | 1 | Whether she does not age (a wiki guess).<br>Her birth parents. | 18 |
-| [[Eliatrope Dofus]] | Objects | facts not complete, open questions | 6 | 3, 6 | 2, 3, 6 | Official colours of the Mina and Glip eggs | 37 |
+| [[Eliatrope Dofus]] | Objects | facts not complete, open questions | 6 | 3, 6 | 2, 3, 6 | Official colours of the Mina and Glip eggs | 42 |
 | [[Emerald Dofus]] | Objects | facts not complete | 3 | 1, 2, 3 | 1, 2, 3 | - | 11 |
 | [[Etnop]] | Characters | facts not complete, open questions | - | 1, 5, 6 | 2, 3, 6 | Exact date of the Cocoa Dofus. | 26 |
 | [[Evil Forest]] | Places | facts not complete, open questions | - | 1, 2, 3, 4 | 1, 2 | What the buried evil is. | 5 |
@@ -526,14 +529,15 @@ What is still open, one row per name, the biggest gaps first. The numbers under 
 | [[Terra family]] | Groups | facts not complete, open questions | - | 1, 2, 3 | 1, 2, 3 | What no text above answers. | 1 |
 | [[Thanatena]] | Characters | facts not complete | - | 1, 3, 4 | 1, 2, 3, 5 | - | 32 |
 | [[Tom Eyto]] | Characters | facts not complete, open questions | - | 1, 2, 3, 4, 5, 7 | - | Why he can think and most others cannot. | 13 |
-| [[Tot]] | Creators | facts not complete, open questions | - | 2, 9 | - | What the Krosmonote and Twitch streams and the three Millenium video interviews of 2019 contain: videos were not watched.<br>His posts on X beyond the two read here; X shows no full list without signing in.<br>The second blog, tot-prod.blog, did not open (certificate error) and was not read; the same posts may differ there.<br>The DOFUS forum thread 'Resumer Dofus Tot' now leads to the forum index.<br>Whether the DOFUS Cube board game, the Oropo comic and the Monster Slaughter series still exist. | 133 |
+| [[Tot]] | Creators | facts not complete, open questions | - | 2, 9 | - | What the Krosmonote and Twitch streams and the three Millenium video interviews of 2019 contain: videos were not watched.<br>His posts on X beyond the two read here; X shows no full list without signing in.<br>The second blog, tot-prod.blog, did not open (certificate error) and was not read; the same posts may differ there.<br>The DOFUS forum thread 'Resumer Dofus Tot' now leads to the forum index.<br>Whether the DOFUS Cube board game, the Oropo comic and the Monster Slaughter series still exist. | 142 |
 | [[Ush Galesh]] | Characters | facts not complete, open questions | - | 2, 3, 7 | 2, 3, 7 | How he came to die and be reborn in 979. | 57 |
 | [[Viziew]] | Characters | facts not complete, open questions | - | 3 | 1, 2, 3, 7 | Whether the plot succeeded.<br>Whether he has a link to the Gwand Viziew Wabbit, a monster of the Wabbit Dungeon. Only the title is alike. | 35 |
 | [[War of the Steps]] | Events | no year in any source, facts not complete, open questions | 3 | 3, 4 | 1, 4 | No open question beyond the Unknown cells above. | 6 |
+| [[White Dimension]] | Places | facts not complete | 1 | 1, 2, 5, 6 | 1, 2 | - | 23 |
 | [[Zatoishwan]] | Characters | facts not complete, open questions | - | 4, 5 | 1, 2, 3, 4 | His fate. | 12 |
 | [[Zulnara]] | Characters | facts not complete, open questions | - | 1, 5, 6, 8, 11 | 4 | Who her father is. | 57 |
 | [[Éric Hérenguel]] | Creators | facts not complete, open questions | - | 1, 2, 3, 4 | 2, 3 | His share against Elrico on Remington arcs 2 and 3. | 7 |
-| [[Adamai]] | Characters | facts not complete, open questions | 8 | 2, 8, 11 | 8 | His current whereabouts after season four | 115 |
+| [[Adamai]] | Characters | facts not complete, open questions | 8 | 2, 8, 11 | 8 | His current whereabouts after season four | 118 |
 | [[Adrián]] | Creators | facts not complete, open questions | - | 1, 2, 3 | 3 | His full name.<br>Stories of Tangomango volumes 2 and 3. | 5 |
 | [[Antyklime Ax]] | Characters | facts not complete, open questions | - | 4 | 1, 2, 4, 5 | Whether he is the traveller Theodoran Ax who visited Saharash in 635 ([[Saharash turns to desert]]). The name is the same, but no text says it. | 44 |
 | [[Arrival of the first adventurers]] | Events | facts not complete, open questions | - | 1, 5 | 1, 2, 3 | No open question beyond the Unknown cells above. | 1 |
@@ -547,7 +551,7 @@ What is still open, one row per name, the biggest gaps first. The numbers under 
 | [[Bworkana]] | Characters | facts not complete, open questions | - | 1, 2, 4, 5, 6 | - | How a member of a barren clan could have a child. | 32 |
 | [[Cabotine]] | Characters | facts not complete, open questions | - | 1, 3 | 1, 2, 3 | Whether she is still alive. | 9 |
 | [[Camille Chafer]] | Creators | facts not complete, open questions | - | 1, 3, 4, 5 | - | Which parts of the lore, if any, Chafer wrote.<br>Exact role on each later game. | 19 |
-| [[Children of Emrub]] | Groups | facts not complete, open questions | - | - | 4 | How Lune lost her sight, and what Kouett had to do with it.<br>Why Lou stands beside N in the memory, and beside Balthazar in the end.<br>What Barron read in the old books.<br>Whether the "mad scholar" whose house Cyd moved to a small island is Samÿ. The note gives no name.<br>What became of Boa, Kouett, Lock, Lou, Lune, Lëon and Samÿ after the fight. | 5 |
+| [[Children of Emrub]] | Groups | facts not complete, open questions | - | - | 4 | How Lune lost her sight, and what Kouett had to do with it.<br>Why Lou stands beside N in the memory, and beside Balthazar in the end.<br>What Barron read in the old books.<br>Whether the "mad scholar" whose house Cyd moved to a small island is Samÿ. The note gives no name.<br>What became of Boa, Kouett, Lock, Lou, Lune, Lëon and Samÿ after the fight. | 8 |
 | [[Clans of Astrub]] | Groups | facts not complete, open questions | - | 1, 2, 4, 5 | - | Who leads Respite. Captain Panddock speaks in its dungeon, but no text calls him its leader.<br>How the quarrel ended. | 4 |
 | [[Clans of Waven]] | Groups | facts not complete, open questions | - | 2, 3, 4, 5, 6 | - | Who leads each Clan. | 15 |
 | [[Coming of the Destroyers]] | Events | facts not complete, open questions | - | 1, 3 | 1, 2, 3 | No open question beyond the Unknown cells above. | 2 |
@@ -569,7 +573,7 @@ What is still open, one row per name, the biggest gaps first. The numbers under 
 | [[Harcelo Estep]] | Characters | facts not complete, open questions | - | 1, 2 | 1, 2, 3 | His deeds and fate. | 4 |
 | [[Helzbeth]] | Characters | facts not complete, open questions | - | 1, 2, 3, 4 | - | Where she is now.<br>Whether she is the [[Mother of the Destroyers]] of DOFUS. | 10 |
 | [[Homar Cherif]] | Characters | facts not complete, open questions | - | 1, 2, 3 | 3 | Why he turned evil.<br>Who his adoptive family was. | 18 |
-| [[Jahash Jurgen]] | Characters | facts not complete, open questions | - | 1, 2, 3 | 1, 2 | His parents beyond Juvence. | 46 |
+| [[Jahash Jurgen]] | Characters | facts not complete, open questions | - | 1, 2, 3 | 1, 2 | His parents beyond Juvence. | 47 |
 | [[Kardia]] | Places | facts not complete, open questions | 3 | 1, 2, 3 | - | Whether the village is real or made by the Eliacube. The texts say both.<br>Where it lies. | 25 |
 | [[Khan Karkass's travels with Joris]] | Events | no year in any source, facts not complete, open questions | - | 2, 3 | 2, 3 | The year. | 0 |
 | [[Klap-Klap]] | Characters | facts not complete, open questions | - | 1, 2, 3, 4 | - | What the censored project is.<br>What the Harebourg Pearl is. | 5 |
@@ -596,7 +600,6 @@ What is still open, one row per name, the biggest gaps first. The numbers under 
 | [[Nora]] | Characters | facts not complete, open questions | - | 2, 5 | 2, 3, 6 | The year of her rebirth after -10000 | 77 |
 | [[Noxines]] | Objects | facts not complete, open questions | - | 1, 2, 3, 4, 5 | - | How many were built. | 18 |
 | [[One More Gate events]] | Events | facts not complete, open questions | - | 1 | 2, 3, 4, 5 | No open question beyond the Unknown cells above. | 2 |
-| [[Oropo's battle for the Eliacube]] | Events | no year in any source, facts not complete, open questions | - | 3 | 1, 2, 4 | The year, and how Oropo left the cube. | 12 |
 | [[Otomai's Disciples]] | Groups | facts not complete, open questions | - | 4, 9 | 7, 8, 9 | Nothing more was found in the sources opened. | 17 |
 | [[Piwis]] | Peoples | facts not complete, open questions | - | 1, 2, 3 | 1, 3 | Origin. | 3 |
 | [[Prosperus Elementor]] | Characters | facts not complete, open questions | - | 3 | 1, 2, 3, 4 | His life dates. | 13 |
@@ -624,7 +627,6 @@ What is still open, one row per name, the biggest gaps first. The numbers under 
 | [[Trools]] | Peoples | facts not complete, open questions | - | 1, 2, 3 | 1, 3 | Origin and society. | 6 |
 | [[Uk'Not'Allag escapes Amakna prison]] | Events | facts not complete, open questions | - | 3, 5, 6, 7, 8 | - | Whether the year is 634 or 636. | 1 |
 | [[Wabbit Kween]] | Characters | facts not complete, open questions | - | 4, 11 | 8, 13 | Her own name.<br>From which country she comes. | 45 |
-| [[White Dimension]] | Places | facts not complete | 1 | 1, 2, 5 | 1, 2 | - | 19 |
 | [[Winterlapse]] | Characters | facts not complete, open questions | - | 2, 3, 4 | 4 | How he and [[Convolvula]] were parted.<br>If he is alive. | 11 |
 | [[Zabelle]] | Characters | facts not complete, open questions | - | 1 | 2, 3, 5, 6 | How her story ends (the ten chapters read stop with the Tale of the Burning Heart). | 49 |
 | [[Abyssal Dofus]] | Objects | facts not complete | 2 | 2 | 1, 2, 3 | - | 0 |
@@ -634,7 +636,7 @@ What is still open, one row per name, the biggest gaps first. The numbers under 
 | [[Alia]] | Characters | facts not complete, open questions | - | 4, 6, 7, 8 | - | Whether she is the Alia of the [[Almanax - Every Day of the Year\|Almanax]], who was engaged to a warrior called Bordegann and forgotten through a curse. | 14 |
 | [[Allister's Guild]] | Groups | facts not complete, open questions | - | 1, 4 | 1, 4 | Its other members. | 5 |
 | [[Almanax]] | Phenomena | facts not complete, open questions | - | 1, 4 | 2, 3 | Whether the Almanax pages of older years had other stories. The pages of 2026 were read in full. | 14 |
-| [[Amalia Sheran Sharm]] | Characters | facts not complete, open questions | - | 1, 2, 9, 11 | - | The name of her mother, the queen. | 105 |
+| [[Amalia Sheran Sharm]] | Characters | facts not complete, open questions | - | 1, 2, 9, 11 | - | The name of her mother, the queen. | 107 |
 | [[Ansoh]] | Characters | facts not complete, open questions | - | 1, 2 | 1, 2 | How a piece of the Eye came to Sufokia. | 11 |
 | [[Arachnees]] | Peoples | facts not complete, open questions | - | 2, 3 | 1, 2 | Their origin. | 15 |
 | [[Arak'Imperitax]] | Characters | facts not complete, open questions | - | 1, 2 | 1, 2 | What no text above answers. | 2 |
@@ -647,6 +649,7 @@ What is still open, one row per name, the biggest gaps first. The numbers under 
 | [[Birth of the Percedal twins]] | Events | facts not complete, open questions | - | 1, 3, 4 | 2 | No source read says more. | 3 |
 | [[Births of the gods]] | Events | no year in any source, facts not complete, open questions | - | 2, 3, 4 | - | Each god's birth. | 13 |
 | [[Black Dofus]] | Objects | facts not complete, open questions | - | 1, 3 | 1, 3 | What is inside, and when Gargoylone laid it. | 11 |
+| [[Bouillon]] | Characters | facts not complete, open questions | - | 3, 4 | 3, 4 | How old he was, and when he joined [[Oropo]]. | 21 |
 | [[Brokkr]] | Characters | facts not complete, open questions | 4 | 3, 4 | 5 | Their later life. | 17 |
 | [[Cancane]] | Characters | facts not complete, open questions | - | 1, 2 | 1, 2 | Whose Gobgob it is. In WAKFU [[Mishell]] of the same group has a Gobgob as a companion, but no text says that this one is Cancane. | 5 |
 | [[Captain Meno]] | Characters | facts not complete, open questions | - | 1, 2, 3 | 1 | Why he left the Foggernauts. | 12 |
@@ -661,9 +664,7 @@ What is still open, one row per name, the biggest gaps first. The numbers under 
 | [[Divine dimensions]] | Places | facts not complete, open questions | - | 2, 5 | 1, 3 | Names of the other gods' dimensions; no Enurado dimension entry found. | 8 |
 | [[Ecaflip City]] | Places | facts not complete, open questions | - | 2 | 1, 2, 3 | Where it lies. | 8 |
 | [[Eitri]] | Characters | facts not complete, open questions | 4 | 3, 4 | 5 | Their later life. | 15 |
-| [[Elely]] | Characters | facts not complete, open questions | - | 1, 2 | 1, 3 | No in-world date for her birth is shown by any official source we read. | 24 |
-| [[Eliacube]] | Objects | facts not complete | 2 | 2, 13, 14 | 2 | - | 119 |
-| [[Eliotropes]] | Peoples | facts not complete | - | 1, 4 | 1, 2, 4 | - | 54 |
+| [[Elely]] | Characters | facts not complete, open questions | - | 1, 2 | 1, 3 | No in-world date for her birth is shown by any official source we read. | 27 |
 | [[Enutoughs]] | Peoples | facts not complete, open questions | - | 1, 3 | 3, 4 | What the accident in the deep galleries was. | 5 |
 | [[Eratz]] | Characters | facts not complete, open questions | - | 1, 2 | 1, 3 | When he lived. | 8 |
 | [[Etatim]] | Places | facts not complete, open questions | 2, 3 | 2 | 2 | What became of Etatim. The story of the game stops without an end: see [[Wakfu Raiders - The shards of the gods]]. | 15 |
@@ -766,7 +767,7 @@ What is still open, one row per name, the biggest gaps first. The numbers under 
 | [[Alexandre Papet]] | Creators | facts not complete, open questions | - | 1, 2 | 2 | Other works. | 6 |
 | [[Amelia Hartlyss]] | Characters | facts not complete, open questions | - | 3, 5, 6 | - | Which events made the [[Riktus Clan]] lose face. | 9 |
 | [[Archipelago of Scales]] | Places | facts not complete, open questions | - | 2, 3 | 3 | No open question beyond the Unknown cells above. | 5 |
-| [[Armand Sheran Sharm]] | Characters | facts not complete, open questions | - | 4, 7 | 7 | His birth year. | 37 |
+| [[Armand Sheran Sharm]] | Characters | facts not complete, open questions | - | 4, 7 | 7 | His birth year. | 39 |
 | [[Arrival in the ruined Ingloriom]] | Events | no year in any source, facts not complete, open questions | 1 | 1 | - | Who wrecked Ingloriom: see [[Gods' fate]]. | 2 |
 | [[Arrival of the Ouginaks]] | Events | no year in any source, facts not complete, open questions | - | - | 1, 2 | No open question beyond the Unknown cells above. | 2 |
 | [[Ascent of Mount Zinit]] | Events | no year in any source, facts not complete, open questions | - | 2, 4 | - | Nothing more was found in the sources opened. | 4 |
@@ -815,7 +816,7 @@ What is still open, one row per name, the biggest gaps first. The numbers under 
 | [[Durandial]] | Characters | facts not complete, open questions | - | 1, 2 | 1 | His life after the contest. | 10 |
 | [[Elbor]] | Characters | facts not complete, open questions | - | 3 | 1, 2 | When he lived, and whether [[Rushu]] himself sent the plant. The name only suggests it. | 6 |
 | [[Emmanuel Darras]] | Creators | facts not complete, open questions | - | 1, 2 | - | Any creative work on the games or the lore.<br>Current role. | 7 |
-| [[Emrub]] | Places | facts not complete | 1 | 1 | 1, 3 | - | 53 |
+| [[Emrub]] | Places | facts not complete | 1 | 1 | 1, 3 | - | 54 |
 | [[End of the Long Descendre]] | Events | facts not complete, open questions | - | 2, 3, 4 | - | No open question beyond the Unknown cells above. | 1 |
 | [[Fallanster carries the shackles to Astrub]] | Events | facts not complete, open questions | - | 3 | 1, 2 | The wiki puts this 100 years after the capture; no Ankama text read here explains the gap. | 2 |
 | [[Faouz.b]] | Creators | facts not complete, open questions | - | 1, 2 | 2 | Civil name and other works. | 4 |
@@ -884,7 +885,7 @@ What is still open, one row per name, the biggest gaps first. The numbers under 
 | [[Penal code of the year 911]] | Events | facts not complete, open questions | 1 | 1 | 2 | No open question beyond the Unknown cells above. | 3 |
 | [[Pet plague of 463]] | Events | facts not complete, open questions | - | 1, 5 | 5 | What caused the plague. | 0 |
 | [[Phaeris]] | Characters | facts not complete | - | 2, 7 | 2, 7 | - | 56 |
-| [[Primitive Age]] | Phenomena | facts not complete, open questions | - | 1, 3 | 2 | No open question beyond the Unknown cells above. | 4 |
+| [[Primitive Age]] | Phenomena | facts not complete, open questions | - | 1, 3 | 2 | No open question beyond the Unknown cells above. | 3 |
 | [[Protoflex]] | Objects | facts not complete, open questions | - | 1, 3 | - | Where its power comes from.<br>Why the first Foggernauts built so many. | 2 |
 | [[Pupuce]] | Characters | facts not complete, open questions | - | 1, 4 | 1 | Nothing further noted. | 6 |
 | [[Pwak]] | Phenomena | facts not complete, open questions | - | 1, 2 | 2 | No open question beyond the Unknown cells above. | 2 |
@@ -919,7 +920,7 @@ What is still open, one row per name, the biggest gaps first. The numbers under 
 | [[Stook]] | Characters | facts not complete, open questions | - | 2, 3 | 2 | What becomes of Stook. | 0 |
 | [[Storclout]] | Characters | facts not complete, open questions | - | - | 1, 2, 3 | No open question beyond the Unknown cells above. | 10 |
 | [[Stynk]] | Characters | facts not complete, open questions | - | 1 | 1, 2 | The French name. | 5 |
-| [[Sufokia Bay]] | Places | facts not complete, open questions | - | 1 | 1, 2 | When the temple was built. | 2 |
+| [[Sufokia Bay]] | Places | facts not complete, open questions | - | 1 | 1, 2 | When the temple was built. | 4 |
 | [[Sériane-Kerm]] | Characters | facts not complete, open questions | - | 1 | 1, 5 | What no text above answers. | 1 |
 | [[Tatak]] | Characters | facts not complete, open questions | - | 1, 3 | 1 | His mother is given as Mimine; more is unknown. | 4 |
 | [[Temporis]] | Phenomena | facts not complete, open questions | - | - | 2, 3, 4 | Whether any season story is canon. | 2 |
@@ -955,6 +956,7 @@ What is still open, one row per name, the biggest gaps first. The numbers under 
 | [[Arpagone]] | Characters | facts not complete, open questions | - | 6 | 1 | Her age and family of origin. | 27 |
 | [[Arrival of the Mechasms]] | Events | facts not complete | - | 2, 3, 4 | - | - | 3 |
 | [[Arrival of the gods in the Krosmoz]] | Events | no year in any source, facts not complete, open questions | - | 5 | - | The year. | 12 |
+| [[Aton]] | Characters | facts not complete, open questions | - | 1, 3 | - | If Aton is an [[Eliotropes\|Eliotrope]] in the words of Ankama. Only fans say it so far. | 13 |
 | [[Ava]] | Characters | facts not complete, open questions | - | 1, 2 | - | What happened to them after the quest. | 23 |
 | [[Banishment of the Great Goddess]] | Events | no year in any source, open questions | - | - | - | The year.<br>How she could act for Nora while banished. | 2 |
 | [[Birgit Bejo]] | Characters | facts not complete, open questions | - | 1, 2 | - | What happened to them after the quest. | 5 |
@@ -968,7 +970,7 @@ What is still open, one row per name, the biggest gaps first. The numbers under 
 | [[Births of Ruel and Alibert]] | Events | facts not complete, open questions | - | 1, 2 | - | No open question beyond the Unknown cells above. | 1 |
 | [[Bonk]] | Characters | facts not complete, open questions | - | 2, 3 | - | The name of his mother. | 42 |
 | [[Booba Yaga]] | Characters | facts not complete, open questions | - | 2, 3 | - | What happens to them after the game. | 6 |
-| [[Brotherhood of the Tofu]] | Groups | facts not complete, open questions | - | 1, 2 | - | Whether it was ever formally disbanded. | 65 |
+| [[Brotherhood of the Tofu]] | Groups | facts not complete, open questions | - | 1, 2 | - | Whether it was ever formally disbanded. | 66 |
 | [[Bwork Island]] | Places | facts not complete, open questions | - | 1, 2 | - | Where it lies. | 14 |
 | [[Captain Raskass]] | Characters | facts not complete, open questions | - | 1, 2 | - | What happened to them after the quest. | 9 |
 | [[Cebeyon]] | Characters | facts not complete, open questions | - | 1 | 2 | Which calendar date is hers beyond the excerpt. | 13 |
@@ -1013,7 +1015,7 @@ What is still open, one row per name, the biggest gaps first. The numbers under 
 | [[Fall of the old Bellaphones]] | Events | no year in any source, open questions | - | - | - | The year.<br>Which dragon each of the fallen served. | 3 |
 | [[Feuille]] | Characters | facts not complete, open questions | - | 1, 2 | - | What happened after the visit. | 6 |
 | [[Firefoux's adventure]] | Events | facts not complete, open questions | - | 1, 2 | - | No open question beyond the Unknown cells above. | 2 |
-| [[Flopin]] | Characters | facts not complete, open questions | - | 3, 4 | - | What he does after season 4 was not found. | 22 |
+| [[Flopin]] | Characters | facts not complete, open questions | - | 3, 4 | - | What he does after season 4 was not found. | 25 |
 | [[Flovor]] | Phenomena | facts not complete, open questions | - | 4 | 4 | No open question beyond the Unknown cells above. | 0 |
 | [[Foggernauts discover Stasis]] | Events | facts not complete, open questions | - | 1, 3 | - | Whether an official devblog moves this to year 790, as a community list claims. | 2 |
 | [[Founding of the Brotherhood of the Forgotten]] | Events | no year in any source, facts not complete, open questions | - | - | 1 | No source read says more. | 1 |
@@ -1031,7 +1033,7 @@ What is still open, one row per name, the biggest gaps first. The numbers under 
 | [[Godrons]] | Peoples | facts not complete, open questions | - | 2 | 1 | If Godrons are related to the [[Dragons (people)\|dragons]]. No text read says it. | 4 |
 | [[Goomy]] | Characters | facts not complete, open questions | - | 2, 3 | - | The parents' names and fate. | 7 |
 | [[Granny May Nopause]] | Characters | facts not complete, open questions | - | 1, 4 | - | What happens to them after the game. | 16 |
-| [[Grougaloragran]] | Characters | facts not complete | - | 3, 11 | 4 | - | 132 |
+| [[Grougaloragran]] | Characters | facts not complete | - | 3, 11 | 4 | - | 137 |
 | [[Grym Tooff]] | Characters | facts not complete, open questions | - | 2 | 3 | Whom the traps are made for. | 5 |
 | [[Guardians of Osamodas]] | Groups | facts not complete | - | 3 | 2, 3 | - | 2 |
 | [[Guillaume Pervieux]] | Creators | facts not complete, open questions | - | 1, 2 | - | Work on the WAKFU MMORPG: one unofficial site names Pervieux for it, others name [[Guillaume Pladys]]. | 5 |
@@ -1178,7 +1180,6 @@ What is still open, one row per name, the biggest gaps first. The numbers under 
 | [[Anja]] | Characters | facts not complete, open questions | - | 1 | - | What happened to them after the quest. | 11 |
 | [[Antoine Thiebaut]] | Creators | facts not complete, open questions | - | 1 | - | Other works. | 3 |
 | [[Arti Huggett]] | Characters | facts not complete, open questions | - | 1 | - | What happened to them after the quest. | 2 |
-| [[Aton]] | Characters | facts not complete, open questions | - | 1 | - | What people he belonged to. | 8 |
 | [[Badd'Luk]] | Characters | facts not complete, open questions | - | 4 | - | Where he met the adventurer before. | 13 |
 | [[Band of Brutas]] | Groups | facts not complete | - | 2 | 1 | - | 9 |
 | [[Battle of Mount Zinit]] | Events | facts not complete, open questions | - | 5 | - | Nothing more was found in the sources opened. | 6 |
@@ -1209,6 +1210,7 @@ What is still open, one row per name, the biggest gaps first. The numbers under 
 | [[Corporal Rookie]] | Characters | facts not complete, open questions | - | 1 | - | What happened to them after the quest. | 7 |
 | [[Corvus Corbeau]] | Characters | facts not complete, open questions | - | 1 | - | Who the character was and how he died. | 3 |
 | [[Count Vlad Drago]] | Characters | facts not complete, open questions | - | 1 | - | What happened to them after the quest. | 4 |
+| [[Creation of the Eliotropes]] | Events | facts not complete, open questions | - | - | 4 | No source read says more. | 4 |
 | [[Crocahualpa]] | Characters | facts not complete, open questions | - | - | 4 | How a quest can quote him long after his death. | 10 |
 | [[Cult of the Chest-King]] | Groups | open questions | - | - | - | How the cult found the chest.<br>What became of the Mage-Priest. | 11 |
 | [[Cyross]] | Characters | facts not complete, open questions | - | 4 | - | No open question beyond the Unknown cells above. | 18 |
@@ -1325,7 +1327,7 @@ What is still open, one row per name, the biggest gaps first. The numbers under 
 | [[Pandiego de la Vega]] | Characters | facts not complete, open questions | - | 4 | - | Which year it really is for him. | 11 |
 | [[Phil Harmonic]] | Characters | facts not complete, open questions | - | 4 | - | His age. | 10 |
 | [[Pictanovo]] | Companies | facts not complete, open questions | - | 1 | - | The amounts and conditions of its support. | 10 |
-| [[Pin]] | Characters | facts not complete, open questions | - | - | 4 | His French or other official name beyond Pin was not seen in Ankama text. | 32 |
+| [[Pin]] | Characters | facts not complete, open questions | - | - | 4 | His French or other official name beyond Pin was not seen in Ankama text. | 39 |
 | [[Poultragons]] | Peoples | facts not complete, open questions | - | - | 1 | If they live anywhere else today. No other work was checked for them. | 7 |
 | [[Poupo becomes Governor of Nao]] | Events | facts not complete, open questions | - | 1 | - | No open question beyond the Unknown cells above. | 1 |
 | [[Prince Adal]] | Characters | facts not complete, open questions | - | - | 2 | Nothing more was found in the sources opened. | 26 |
@@ -1382,11 +1384,9 @@ What is still open, one row per name, the biggest gaps first. The numbers under 
 | [[Battle of Mount Zinit (981)]] | Events | open questions | - | - | - | Nothing else found. | 0 |
 | [[Birth of Bolgrot]] | Events | facts not complete | - | 4 | - | - | 2 |
 | [[Birth of Pin]] | Events | open questions | - | - | - | No source read says more. | 2 |
-| [[Bouillon]] | Characters | open questions | - | - | - | What people he belonged to. | 8 |
 | [[Chad]] | Characters | open questions | - | - | - | Which choice is the real one. The game has a version for each. | 13 |
 | [[Clan Members]] | Groups | open questions | - | - | - | Nothing more was found in the sources opened. | 6 |
 | [[Council of Nations]] | Groups | open questions | - | - | - | Which nations have a seat, and who speaks for them. | 1 |
-| [[Creation of the Eliotropes]] | Events | open questions | - | - | - | No source read says more. | 4 |
 | [[Death and rebirth of Kerubim]] | Events | open questions | - | - | - | When exactly he is reborn: the film summary and the wiki profile tell it differently in detail. | 2 |
 | [[Death of Grougaloragran]] | Events | facts not complete | - | 3 | - | - | 1 |
 | [[Defeat of Ogrest on Mount Zinit (OVA)]] | Events | open questions | - | - | - | Whether the baby form is the final word on Ogrest: see [[Where Ogrest is after the MMO and the series]]. | 2 |

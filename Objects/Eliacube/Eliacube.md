@@ -66,6 +66,9 @@ The [[Eliacube]] takes the shape of [[Grougaloragran]] to fight [[Oropo]]. It ca
 | 15 | It speaks to [[Oropo]] and wants to keep him. It says that he came to it of his own will and that it gave him the power he dreamed of | [[Eliacube]], [[Oropo]] | It says that they are made to exist side by side | Time of [[One More Gate]] | official | One More Gate game text, talks of the Eliacube ([One More Gate](https://store.steampowered.com/app/1832950/)) |
 | 16 | It warns [[Oropo]] that [[Echo]] only wants to use him and would make him her puppet | [[Eliacube]], [[Echo]] | To keep him in Kardia | Time of [[One More Gate]] | official | One More Gate game text, talk of the Eliacube ([One More Gate](https://store.steampowered.com/app/1832950/)) |
 | 17 | In the last fight it takes the shape of [[Grougaloragran]] | [[Eliacube]], [[Oropo]] | To show him the one who killed his companions | End of [[One More Gate]] | official | One More Gate game text, talk of the Eliacube ([One More Gate](https://store.steampowered.com/app/1832950/)) |
+| 18 | When [[Yugo]] grabs it in the clock of [[Nox]], pictures flash before him. He does not go inside. There are five pictures: [[Eliatropes]] before a huge rock, a sign with six arms around a blue cube, a dark hooded figure, a dragon that breathes fire, and a figure in a cape before a giant winged beast | [[Yugo]] | Nobody explains the pictures | 981 | official | [Wakfu S01E26: Mount Zinit](https://www.youtube.com/watch?v=cpr70dV-6eQ&t=508s) |
+| 19 | Four of these pictures come back when [[Yugo]] uses it with [[Adamai]]. Only the sign with six arms is missing. Then [[Qilby]] appears | [[Yugo]], [[Adamai]], [[Qilby]] | They want to know more about their people | 982 | official | [Wakfu S02E06: Qilby](https://www.youtube.com/watch?v=3CwzxDf-nKo&t=446s) |
+| 20 | [[Qilby]] opens a portal with it and his Dofus. He says that only the cube keeps him and [[Yugo]] from getting lost on the way through the [[White Dimension]] | [[Qilby]], [[Yugo]] | To reach the [[Eliatropes]] | 982 | official | [Wakfu S02E25: The White Dimension](https://www.youtube.com/watch?v=bN2QB2481_0&t=1235s) |
 
 ## Documents
 
@@ -95,10 +98,15 @@ None found.
 
 ## Not known
 
-- None recorded.
+- Who the hooded figure is that [[Yugo]] sees when he holds the cube. Fans say [[Qilby]] ([Wakfu wiki: Qilby](https://wakfu.fandom.com/wiki/Qilby)). In the two scenes nobody names it.
+- Who the dragon, the figure in a cape and the winged beast are.
+- Whether anyone ever sees the inside of the cube in the series. We looked for it and found no such scene with [[Yugo]]. The portal that he falls through in season 2 leads into the [[White Dimension]], a plain white space, and a second portal leads from there to [[Emrub]].
 
 ## Sources
 
+- [Wakfu S01E26: Mount Zinit](https://www.youtube.com/watch?v=cpr70dV-6eQ&t=508s) (Ankama Animations on YouTube)
+- [Wakfu S02E06: Qilby](https://www.youtube.com/watch?v=3CwzxDf-nKo&t=446s) (Ankama Animations on YouTube)
+- [Wakfu S02E25: The White Dimension](https://www.youtube.com/watch?v=bN2QB2481_0&t=1235s) (Ankama Animations on YouTube)
 - [Krosmoz wiki FR: Eliacube](https://krosmoz.fandom.com/fr/wiki/Eliacube)
 - [WAKFU wiki.gg: Eliacube](https://wakfu.wiki.gg/wiki/Eliacube)
 - [WAKFU wiki.gg: Timeline](https://wakfu.wiki.gg/wiki/Timeline)

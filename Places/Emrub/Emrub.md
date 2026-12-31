@@ -46,6 +46,7 @@ summary: "Timeless dimension where the Eliatrope children wait"
 | 5 | Balthazar says that he made Emrub to protect his children. N says that it never existed and is an illusion | [[Balthazar]], [[N]] | They quarrel about the truth | First version of [[Wakfu The Guardians]] | reported | [[Wakfu The Guardians]], first version, French game text in the files of [[ASHES]] |
 | 6 | It breaks into islands, and the children wake up there without their memories | [[N]], [[Balthazar]], [[Children of Emrub]] | The fight of N and Balthazar | Second version of [[Wakfu The Guardians]] | reported | [[Wakfu The Guardians]], second version, French game text in the files of [[ASHES]] |
 | 7 | A pillar of Balthazar stands in the city Aspira and may show the way out | Cyd, Enola, [[Balthazar]] | A phrase on it says that the key is in Emrub | Second version of [[Wakfu The Guardians]] | reported | [[Wakfu The Guardians]], second version, French game text in the files of [[ASHES]] |
+| 8 | [[Yugo]] wakes up here among the children, and they welcome him as their king | [[Yugo]], [[Children of Emrub]] | [[Qilby]] brought him with the [[Eliacube]] | 982 | official | [Wakfu S02E26: The Eliatropes](https://www.youtube.com/watch?v=8rb04TlHRxc&t=70s) |
 
 ## Documents
 
@@ -77,5 +78,6 @@ None found.
 
 ## Sources
 
+- [Wakfu S02E26: The Eliatropes](https://www.youtube.com/watch?v=8rb04TlHRxc&t=70s) (Ankama Animations on YouTube)
 - [WAKFU wiki.gg: Emrub](https://wakfu.wiki.gg/wiki/Emrub)
 - WAKFU 1.63 game text, document “A New Catastrophe”

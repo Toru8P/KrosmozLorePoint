@@ -51,6 +51,7 @@ Season 2, episode 6.
 | 3 | Qilby claims his Dofus is at Crimson Claw | [[Qilby]] | To get back his strength | 982 | reported | [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) |
 | 4 | Season 2 of [[Wakfu (TV series)]] takes place | [[Yugo]], [[Qilby]] | Unknown | 982 | reported | [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline), citing Ankama's studio timeline (Wakfu) |
 | 5 | With the [[Eliacube]], [[Yugo]] and [[Adamai]] free [[Qilby]] | [[Yugo]], [[Adamai]], [[Qilby]] | Unknown | 982 | official | [Ankama timeline board, photo 6](https://wakfu.fandom.com/zh/wiki/Timeline) |
+| 6 | While he uses the cube, [[Yugo]] sees four of the pictures again that he saw in the clock of [[Nox]]: a figure in a cape before a winged beast, a dark hooded figure, the [[Eliatropes]] before a huge rock, and a dragon that breathes fire | [[Yugo]], [[Eliacube]] | Nobody explains it | 982 | official | [Wakfu S02E06: Qilby](https://www.youtube.com/watch?v=3CwzxDf-nKo&t=446s) |
 
 ## Names and translations
 
@@ -74,6 +75,7 @@ None found.
 
 ## Sources
 
+- [Wakfu S02E06: Qilby](https://www.youtube.com/watch?v=3CwzxDf-nKo&t=446s) (Ankama Animations on YouTube)
 - [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes)
 - [Wakfu wiki: Timeline](https://wakfu.fandom.com/wiki/Timeline)
 - [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline), citing Ankama's studio timeline (Wakfu)

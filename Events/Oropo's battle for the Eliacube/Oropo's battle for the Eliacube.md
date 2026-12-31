@@ -50,6 +50,10 @@ The special Battle for the Eliacube (released 2023-11-17) gives no year; it is p
 | 2 | His spirit is trapped in the cube while his body rests in the tower | [[Oropo]] | He set off a Wakfu explosion | Unknown | reported | [Wikipedia (FR): Saison 4 de Wakfu](https://fr.wikipedia.org/wiki/Saison_4_de_Wakfu) |
 | 3 | The wiki lists the story of [[Oropo Battle for the Eliacube]] as before 718, without a year | [[Oropo]] | Unknown | Before 718 | reported | [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline), no source given |
 | 4 | Bouillon falls first, because he wants to fight. Aton gives his life for [[Oropo]] | [[Bouillon]], [[Aton]] | Bouillon longed to fight, Aton wanted to save Oropo | Unknown | official | One More Gate game text, talks of Echo, text of the Aton statue ([One More Gate](https://store.steampowered.com/app/1832950/)) |
+| 5 | [[Grougaloragran]] kills half of the group and becomes blind in the fight | [[Grougaloragran]], [[Oropo]] | To protect the Eliacube | Unknown | staff | [Iro Sef: interview with Tot, 2019](https://www.youtube.com/watch?v=6Ry2zHP7qNs), from 6:03 |
+| 6 | He throws the [[Eliacube]] far away. It falls into the water, and [[Nox]] picks it up | [[Grougaloragran]], [[Nox]] | Oropo's group was winning | Unknown | staff | [Iro Sef: interview with Tot, 2019](https://www.youtube.com/watch?v=6Ry2zHP7qNs), from 6:19 |
+
+*Facts 5 and 6 are what [[Tot]] told in 2019, before the special was made.*
 
 ## Names and translations
 
@@ -73,6 +77,7 @@ None found.
 
 ## Sources
 
+- [Iro Sef: interview with Tot, 2019](https://www.youtube.com/watch?v=6Ry2zHP7qNs): all points are in [[Iro Sef - Tot talks about season 4 of Wakfu]]
 - [Wikipedia (FR): Saison 4 de Wakfu](https://fr.wikipedia.org/wiki/Saison_4_de_Wakfu): used for the facts above
 - [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes): used for the facts above
 - [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline), no source given

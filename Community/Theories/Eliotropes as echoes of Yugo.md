@@ -6,7 +6,7 @@ author: "Gunnerwolfang and others (Ankama forums)"
 date: 2016-08-17
 url: "https://www.wakfu.com/en/forum/537-general-discussions/208138-how-eliotropes-come"
 about: ["[[Eliotropes]]", "[[Yugo]]", "[[Ogrest]]"]
-official_reaction: confirmed
+official_reaction: unclear
 summary: "Fans explain how the Eliotropes appeared and whether they are people."
 ---
 # Eliotropes as echoes of Yugo
@@ -27,7 +27,8 @@ summary: "Fans explain how the Eliotropes appeared and whether they are people."
 
 - The official announcement used cautious wording: the class 'might be the result of a freak accident'.
 - Some players in the [Q&A thread](https://www.wakfu.com/en/forum/533-news/177816-q-eliotrope-lore) called it a late addition made for a new class.
+- That people forget an Eliotrope who dies is only told by fans. We found no text by Ankama that says it.
 
 ## Official reaction
 
-Partly. The 2014 announcement says [[Yugo]] is responsible for their creation, see [[Ankama on the Eliotrope questions]]. The details of the theory were not answered in that thread.
+Partly. The 2014 announcement says [[Yugo]] is responsible for their creation, see [[Ankama on the Eliotrope questions]]. The details of the theory were not answered in that thread. Later [[Tot]] said that Yugo gave life to them with the six Dofus and that they were scattered through time, see [[Tot on the time loop of Oropo]].

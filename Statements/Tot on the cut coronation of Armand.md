@@ -3,12 +3,12 @@ tags: [statement]
 type: statement
 person: "Anthony 'Tot' Roux"
 role: "Creator and director of Wakfu at Ankama"
-date: Unknown
+date: 2019-02-08
 where_said: "Interview published by the YouTube channel Iro Sef"
 url: "https://www.youtube.com/watch?v=6Ry2zHP7qNs"
 language: fr
-checked: false
-saved_on: 2026-12-28
+checked: true
+saved_on: 2026-12-31
 source_state: online
 about: ["[[Armand Sheran Sharm]]", "[[Oakheart Sheran Sharm]]"]
 summary: "A scene showing Armand's coronation was cut from season 3 episode 13"
@@ -17,13 +17,13 @@ summary: "A scene showing Armand's coronation was cut from season 3 episode 13"
 
 ## What was said
 
-According to the French wiki, Tot said that a scene of [[Armand Sheran Sharm|Armand]]'s coronation was removed from season 3, episode 13.
+Tot says that a finished, animated scene was cut from the end of season 3, episode 13. The Sadidas celebrate, and [[Armand Sheran Sharm|Armand]] comes with his queen. He is crowned because the sick king is no more.
 
-No original words kept: known only through the French Krosmoz wiki.
+[Source, from 10:45](https://www.youtube.com/watch?v=6Ry2zHP7qNs&t=645s)
 
 ## Who, why, when
 
-Tot, the series creator. The date and the question asked are Unknown; we did not watch the video.
+Tot, the series creator, in an interview by Iro Sef published on 8 February 2019.
 
 ## What it means for the lore
 
@@ -31,4 +31,4 @@ It suggests [[Armand Sheran Sharm|Armand]] became king during season 3 even thou
 
 ## How sure we are
 
-Low: only quoted by the French wiki ([Krosmoz FR: Roi Sheran Sharm](https://krosmoz.fandom.com/fr/wiki/Roi_Sheran_Sharm)). The video link is given but was not opened.
+Tot says it himself. Read in the English subtitles of the video. All points of the talk are in [[Iro Sef - Tot talks about season 4 of Wakfu]].

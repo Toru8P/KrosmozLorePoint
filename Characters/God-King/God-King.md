@@ -41,7 +41,7 @@ in_dofus: not checked
 
 ## Story
 
-Theologians do not know whether he is a mortal who reached [[Ingloriom]], a minor god grown strong, or an older being. Some tales say the [[Eliotropes]] are fragments of a hero who became a god. His identity is not stated by the books read here.
+Theologians do not know whether he is a mortal who reached [[Ingloriom]], a minor god grown strong, or an older being. Some tales say the [[Eliotropes]] are fragments of a hero who became a god. His identity is not stated by the books read here. **Our reading:** he is [[Yugo]], see below.
 
 ## Facts
 
@@ -52,6 +52,10 @@ Theologians do not know whether he is a mortal who reached [[Ingloriom]], a mino
 | 3 | The symbol of his disciples is the portal; his magic is [[Wakfu]] | [[God-King]] | Unknown | Unknown | official | [THE GOD-KING](https://api.dofusdb.fr/documents/409) (DOFUS book, via DofusDB) |
 | 4 | He is called the creator of the Eliotropes, who reflect him | [[Eliotropes]], [[God-King]] | They appeared by accident | Unknown | official | WAKFU 1.63 game text, class description of the God-King |
 | 5 | He entrusted the Eliocalypse revelation to dreams | [[God-King]], [[Senga Rettun]] | To show his disciples what is to come | Unknown | official | [The Nice and Not So Nice Prophecies](https://api.dofusdb.fr/documents/614) (DOFUS book, via DofusDB) |
+
+## Is he Yugo?
+
+**Our reading: yes.** The games call him the creator of the [[Eliotropes]]. [[Tot]] says that [[Yugo]] gave life to them ([Tot’s blog, 8 December 2017](https://totaime.wordpress.com/2017/12/08/dofus-cube-note-10-2-qr/)). Put together, both are the same. A book of [[DOFUS (MMORPG)|DOFUS]] also knows rare tales about a hero who became a god.
 
 ## Names and translations
 
@@ -71,9 +75,10 @@ None found.
 
 ## Not known
 
-- His true name and nature; no source read here links him to [[Yugo]].
+- His true name and nature. No text that we read says directly that he is [[Yugo]].
 
 ## Sources
 
+- [Tot’s blog, 8 December 2017](https://totaime.wordpress.com/2017/12/08/dofus-cube-note-10-2-qr/)
 - [Eliotrope's Portal](https://api.dofusdb.fr/documents/408) (DOFUS book, via DofusDB)
 - [THE GOD-KING](https://api.dofusdb.fr/documents/409) (DOFUS book, via DofusDB)

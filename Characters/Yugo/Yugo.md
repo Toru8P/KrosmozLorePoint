@@ -90,6 +90,9 @@ He was reborn from his Dofus in the [[Era of Wakfu]]. [[Grougaloragran]] gave th
 | 17 | In a journey to the past, little [[Yugo]] says he wishes he could travel and meet a princess, but [[Alibert]] says he is too small | [[Yugo]], [[Alibert]] | Unknown | The past, reached by time travel | official | WAKFU 1.80 game text, quest talk at Alibert’s inn ([WAKFU](https://www.wakfu.com/)) |
 | 18 | The king is dead and his palace burns after the betrayal of [[Qilby]]. He must be born again from his egg with [[Adamai]]. The text does not say who killed him | [[Yugo]], [[Adamai]], [[Qilby]] | Unknown | Time of [[Islands of Wakfu]] | official | [[Islands of Wakfu]] (2011) game text, talk of [[Grougaloragran]] and words of [[Glip]] |
 | 19 | Statues in Wakanu show the whole council. The cube calls Yugo the Great and the favourite of [[Chibi]] | [[Yugo]], [[Chibi]] | Unknown | Time of [[Islands of Wakfu]] | official | [[Islands of Wakfu]] (2011) game text, talk of the cube |
+| 20 | He holds the [[Eliacube]] and sees pictures of the [[Eliatropes]], a dragon, a dark hooded figure and more. See the page of the [[Eliacube]] | [[Yugo]], [[Eliacube]] | Nobody explains it | 981 and 982 | official | [Wakfu S01E26: Mount Zinit](https://www.youtube.com/watch?v=cpr70dV-6eQ&t=508s); [Wakfu S02E06: Qilby](https://www.youtube.com/watch?v=3CwzxDf-nKo&t=446s) |
+| 21 | He meets the Eliatrope children and [[Balthazar]] for the first time in this life, and they call him their king | [[Yugo]], [[Balthazar]] | [[Qilby]] took him along | 982 | official | [Wakfu S02E26: The Eliatropes](https://www.youtube.com/watch?v=8rb04TlHRxc&t=70s) |
+| 22 | [[Oropo]] calls him the father of the [[Eliotropes]]. Yugo himself says that the people he saw when he used the Dofus were versions of him | [[Yugo]], [[Oropo]] | He used the six [[Eliatrope Dofus]] against [[Ogrest]] | Told in 990 | official | [Wakfu S03E11: Oropo](https://www.youtube.com/watch?v=QHTHlXhlCtY&t=555s) |
 
 ## Documents
 
@@ -131,6 +134,10 @@ None found.
 
 ## Sources
 
+- [Wakfu S01E26: Mount Zinit](https://www.youtube.com/watch?v=cpr70dV-6eQ&t=508s) (Ankama Animations on YouTube)
+- [Wakfu S02E06: Qilby](https://www.youtube.com/watch?v=3CwzxDf-nKo&t=446s) (Ankama Animations on YouTube)
+- [Wakfu S02E26: The Eliatropes](https://www.youtube.com/watch?v=8rb04TlHRxc&t=70s) (Ankama Animations on YouTube)
+- [Wakfu S03E11: Oropo](https://www.youtube.com/watch?v=QHTHlXhlCtY&t=555s) (Ankama Animations on YouTube)
 - [WAKFU wiki.gg: Timeline](https://wakfu.wiki.gg/wiki/Timeline)
 - [WAKFU wiki.gg: Yugo](https://wakfu.wiki.gg/wiki/Yugo)
 - [WAKFU Fandom: Yugo](https://wakfu.fandom.com/wiki/Yugo)

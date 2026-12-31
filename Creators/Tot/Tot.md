@@ -144,6 +144,12 @@ Plans are listed as announcements, not as broken promises: he warns that nothing
 - Krozmotion praised the frankness with which he described animation money in 2025. [Krozmotion](https://www.krozmotion.com/en/2025/02/wakfu-facing-the-economic-realities-of-french-animation/)
 - According to Pauline Plaisant of Ankama, Guillermo del Toro told him at Annecy in 2026 that the studio is the only one doing what it does. [ActuGaming](https://www.actugaming.net/ankama-25-ans-sans-renoncer-a-experimenter-nous-avons-ouvert-nos-chakras-au-maximum-814274/)
 
+## Dialogues
+
+| Transcription | Work | With whom | What it is about |
+|---|---|---|---|
+| [[Iro Sef - Tot talks about season 4 of Wakfu]] | [[Wakfu (TV series)]] | The YouTuber Iro Sef | The group of [[Oropo]], the [[Eliacube]], [[Nox]] and the plans after season 3 |
+
 ## Not known
 
 - What the Krosmonote and Twitch streams and the three Millenium video interviews of 2019 contain: videos were not watched.

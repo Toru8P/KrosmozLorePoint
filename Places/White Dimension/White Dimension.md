@@ -44,6 +44,7 @@ Only the [[Eliacube]] opens it, and whoever holds the cube controls its rules. T
 | 3 | [[Qilby]] was locked in by [[Yugo]] after the betrayal | [[Yugo]] | Punishment | -10000 | reported | [WAKFU wiki.gg: Council of Six](https://wakfu.wiki.gg/wiki/Council_of_Six) |
 | 4 | He was locked in again | [[Yugo]] | To stop him | 982 | reported | [Krosmoz wiki FR: La Dimension Blanche](https://krosmoz.fandom.com/fr/wiki/La_Dimension_Blanche) |
 | 5 | The [[Great Goddess]] and [[Nora]] freed him | [[Great Goddess]], [[Nora]] | Unknown | 991 | reported | [WAKFU wiki.gg: White Dimension](https://wakfu.wiki.gg/wiki/White_Dimension) |
+| 6 | It is plain white on all sides. [[Yugo]] and [[Qilby]] fall into it through a round portal and leave it through a second one. It lies on the way to the place where the Eliatrope children are, says [[Qilby]] | [[Qilby]], [[Yugo]] | Unknown | 982 | official | [Wakfu S02E25: The White Dimension](https://www.youtube.com/watch?v=bN2QB2481_0&t=1235s) |
 
 ## Documents
 
@@ -76,5 +77,6 @@ None found.
 
 ## Sources
 
+- [Wakfu S02E25: The White Dimension](https://www.youtube.com/watch?v=bN2QB2481_0&t=1235s) (Ankama Animations on YouTube)
 - [WAKFU wiki.gg: White Dimension](https://wakfu.wiki.gg/wiki/White_Dimension)
 - [Krosmoz wiki FR: La Dimension Blanche](https://krosmoz.fandom.com/fr/wiki/La_Dimension_Blanche)

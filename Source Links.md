@@ -4,7 +4,7 @@ type: generated
 ---
 # Source Links
 
-Every web page that the notes cite: 2651 pages on 151 sites. Click a page to open it, or a note to see what was taken from it. Look here first to see whether a site was used before. *Kind*: `Ankama` = a site of the publisher, `staff blog` = Tot's own blog, `fan site` = has a note in `Community/`, `not used` = a site we chose not to use, `other` = not sorted by us. For the works themselves see [[World of Twelve Sources]].
+Every web page that the notes cite: 2688 pages on 151 sites. Click a page to open it, or a note to see what was taken from it. Look here first to see whether a site was used before. *Kind*: `Ankama` = a site of the publisher, `staff blog` = Tot's own blog, `fan site` = has a note in `Community/`, `not used` = a site we chose not to use, `other` = not sorted by us. For the works themselves see [[World of Twelve Sources]].
 
 *Written by `_tools/build_vault.py`. Change the notes, not this page.*
 
@@ -14,21 +14,21 @@ Every web page that the notes cite: 2651 pages on 151 sites. Click a page to ope
 |---|---|---|---|---|---|
 | [api.dofusdb.fr](https://dofusdb.fr/) | fan site | [[DofusDB]] | [[#api.dofusdb.fr\|857]] | 523 | A fan database of Dofus game data, used by this vault to read Ankama's in-game books and quests. |
 | [krosmoz.com](https://www.krosmoz.com/) | Ankama | - | [[#krosmoz.com\|433]] | 109 | - |
-| [dofuswiki.fandom.com](https://dofuswiki.fandom.com/) | fan site | [[Dofus wiki (English)]], [[Dofus wiki (French)]] | [[#dofuswiki.fandom.com\|378]] | 272 | The biggest Dofus wiki, good for quests and in-game books.; A small French Dofus wiki. |
-| [krosmoz.fandom.com](https://krosmoz.fandom.com/) | fan site | [[Krosmoz wiki (English)]], [[Krosmoz wiki (French)]] | [[#krosmoz.fandom.com\|250]] | 634 | A small but well sourced English wiki with a referenced timeline.; The richest fan wiki for story and years; some pages were removed in 2026. |
-| [wakfu.fandom.com](https://wakfu.fandom.com/) | fan site | [[Wakfu wiki (Fandom English)]], [[Wakfu wiki (Fandom French)]], [[Wakfu wiki (Fandom German)]], [[Wakfu wiki (Fandom Spanish)]] | [[#wakfu.fandom.com\|77]] | 263 | The older Wakfu wiki, kept on Fandom after wiki.gg appeared.; A small French Wakfu wiki.; A small German Wakfu wiki.; A Spanish Wakfu wiki. |
+| [dofuswiki.fandom.com](https://dofuswiki.fandom.com/) | fan site | [[Dofus wiki (English)]], [[Dofus wiki (French)]] | [[#dofuswiki.fandom.com\|379]] | 273 | The biggest Dofus wiki, good for quests and in-game books.; A small French Dofus wiki. |
+| [krosmoz.fandom.com](https://krosmoz.fandom.com/) | fan site | [[Krosmoz wiki (English)]], [[Krosmoz wiki (French)]] | [[#krosmoz.fandom.com\|250]] | 633 | A small but well sourced English wiki with a referenced timeline.; The richest fan wiki for story and years; some pages were removed in 2026. |
+| [wakfu.fandom.com](https://wakfu.fandom.com/) | fan site | [[Wakfu wiki (Fandom English)]], [[Wakfu wiki (Fandom French)]], [[Wakfu wiki (Fandom German)]], [[Wakfu wiki (Fandom Spanish)]] | [[#wakfu.fandom.com\|77]] | 265 | The older Wakfu wiki, kept on Fandom after wiki.gg appeared.; A small French Wakfu wiki.; A small German Wakfu wiki.; A Spanish Wakfu wiki. |
 | [wakfu.wiki.gg](https://wakfu.wiki.gg/) | fan site | [[Wakfu wiki (wiki.gg)]] | [[#wakfu.wiki.gg\|73]] | 147 | The largest and most active English Wakfu wiki. |
-| [fr.wikipedia.org](https://fr.wikipedia.org/) | other | - | [[#fr.wikipedia.org\|60]] | 195 | - |
+| [fr.wikipedia.org](https://fr.wikipedia.org/) | other | - | [[#fr.wikipedia.org\|60]] | 196 | - |
+| [youtube.com](https://www.youtube.com/) | other | - | [[#youtube.com\|56]] | 25 | - |
 | [dofus.com](https://www.dofus.com/) | Ankama | [[Dofus RP lore forum]] | [[#dofus.com\|47]] | 212 | The official French forum section where role-players collect background and theories. |
-| [wakfu.com](https://www.wakfu.com/) | Ankama | [[General lore thread]] | [[#wakfu.com\|46]] | 1168 | A pinned English forum thread of 135 pages, 2013 onward, where an Ankama writer answered questions. |
+| [wakfu.com](https://www.wakfu.com/) | Ankama | [[General lore thread]] | [[#wakfu.com\|47]] | 1169 | A pinned English forum thread of 135 pages, 2013 onward, where an Ankama writer answered questions. |
 | [wtcg-return.fr](https://www.wtcg-return.fr/) | other | - | [[#wtcg-return.fr\|37]] | 15 | - |
 | [krosmaster.com](http://www.krosmaster.com/) | other | - | [[#krosmaster.com\|28]] | 18 | - |
 | [dofus.jeuxonline.info](https://dofus.jeuxonline.info/) | other | - | [[#dofus.jeuxonline.info\|27]] | 48 | - |
-| [youtube.com](https://www.youtube.com/) | other | - | [[#youtube.com\|22]] | 8 | - |
 | [music.apple.com](https://music.apple.com/) | other | - | [[#music.apple.com\|18]] | 8 | - |
+| [totaime.wordpress.com](https://totaime.wordpress.com/) | staff blog | - | [[#totaime.wordpress.com\|18]] | 23 | - |
 | [ankama-shop.com](https://www.ankama-shop.com/) | Ankama | - | [[#ankama-shop.com\|17]] | 28 | - |
 | [deezer.com](https://www.deezer.com/) | other | - | [[#deezer.com\|17]] | 6 | - |
-| [totaime.wordpress.com](https://totaime.wordpress.com/) | staff blog | - | [[#totaime.wordpress.com\|17]] | 19 | - |
 | [krozmotion.com](https://www.krozmotion.com/en/) | fan site | [[Krozmotion]] | [[#krozmotion.com\|10]] | 16 | A fan news site on Ankama in French, English and Spanish. |
 | [ankama.com](https://www.ankama.com/) | Ankama | - | [[#ankama.com\|9]] | 8 | - |
 | [bedetheque.com](https://www.bedetheque.com/) | other | - | [[#bedetheque.com\|9]] | 23 | - |
@@ -116,7 +116,7 @@ Every web page that the notes cite: 2651 pages on 151 sites. Click a page to ope
 | [gematsu.com](https://www.gematsu.com/) | other | - | [[#gematsu.com\|1]] | 1 | - |
 | [gesellschaftsspiele.spielen.de](https://gesellschaftsspiele.spielen.de/) | other | - | [[#gesellschaftsspiele.spielen.de\|1]] | 2 | - |
 | [guidactik.com](https://guidactik.com/) | other | - | [[#guidactik.com\|1]] | 4 | - |
-| [guilde-ensemble.github.io](https://guilde-ensemble.github.io/) | other | - | [[#guilde-ensemble.github.io\|1]] | 1 | - |
+| [guilde-ensemble.github.io](https://guilde-ensemble.github.io/) | other | - | [[#guilde-ensemble.github.io\|1]] | 5 | - |
 | [igromania.ru](https://www.igromania.ru/) | other | - | [[#igromania.ru\|1]] | 1 | - |
 | [imdb.com](https://www.imdb.com/) | other | - | [[#imdb.com\|1]] | 3 | - |
 | [itnews.com.ua](http://itnews.com.ua/) | other | - | [[#itnews.com.ua\|1]] | 1 | - |
@@ -1732,6 +1732,7 @@ Every web page that the notes cite: 2651 pages on 151 sites. Click a page to ope
 | [DOFUS quest dialogue: Production Secret](https://dofuswiki.fandom.com/wiki/Production_Secret) | [[Nidas]], [[Orichor]] |
 | [DOFUS quest dialogue: Pyramid of Fear](https://dofuswiki.fandom.com/wiki/Pyramid_of_Fear) | [[Xelor (god)]] |
 | [DOFUS quest dialogue: Qu'Tan's Ascent](https://dofuswiki.fandom.com/wiki/Qu%27Tan%27s_Ascent) | [[Qu'Tan]] |
+| [Question of Reputation](https://dofuswiki.fandom.com/wiki/Question_of_Reputation) | [[Eliotropes]] |
 | [DOFUS quest dialogue: Raising the Grade](https://dofuswiki.fandom.com/wiki/Raising_the_Grade) | [[Submerged Sufokia]] |
 | [DOFUS quest dialogue: Ranswim](https://dofuswiki.fandom.com/wiki/Ranswim) | [[Queen Viktoria]], [[Sufokia]] |
 | [DOFUS quest dialogue: Real Triton Strategy](https://dofuswiki.fandom.com/wiki/Real_Triton_Strategy) | [[Trituns]] |
@@ -2044,7 +2045,7 @@ Every web page that the notes cite: 2651 pages on 151 sites. Click a page to ope
 | [Krosmoz FR wiki: Renate](https://krosmoz.fandom.com/fr/wiki/Renate) | [[Renate]] |
 | [Krosmoz wiki FR: Roi Allister](https://krosmoz.fandom.com/fr/wiki/Roi_Allister) | [[Allister]] |
 | [Krosmoz wiki FR: Roi Nidas](https://krosmoz.fandom.com/fr/wiki/Roi_Nidas) | [[Nidas]] |
-| [Krosmoz FR wiki: Roi Sheran Sharm](https://krosmoz.fandom.com/fr/wiki/Roi_Sheran_Sharm) | [[Armand Sheran Sharm]], [[Oakheart Sheran Sharm]], [[Queen Sheran Sharm]], [[Sheran Sharm family]], [[Tot on the cut coronation of Armand]] |
+| [Krosmoz FR wiki: Roi Sheran Sharm](https://krosmoz.fandom.com/fr/wiki/Roi_Sheran_Sharm) | [[Armand Sheran Sharm]], [[Oakheart Sheran Sharm]], [[Queen Sheran Sharm]], [[Sheran Sharm family]] |
 | [French Krosmoz wiki: Roublards](https://krosmoz.fandom.com/fr/wiki/Roublards) | [[Kouto Smisse]], [[Masqueraiders]], [[Rogue Den]], [[Rogues]], [[Rogues destroy the statues of the Twelve]], [[Uk'Not'Allag escapes Amakna prison]], [[Year Uk'Not'Allag escaped]] |
 | [Krosmoz FR wiki: Rubilax](https://krosmoz.fandom.com/fr/wiki/Rubilax) | [[Death of Percedal]], [[Ombrage]], [[Percedal]], [[Percedal as first name or surname]], [[Return of Percedal]], [[Rubilax]], [[Which arm Percedal lost]] |
 | [Krosmoz FR wiki: Rubilaxia](https://krosmoz.fandom.com/fr/wiki/Rubilaxia) | [[Rubilaxia]] |
@@ -2164,10 +2165,10 @@ Every web page that the notes cite: 2651 pages on 151 sites. Click a page to ope
 | [WAKFU wiki: Ogrest](https://wakfu.fandom.com/wiki/Ogrest) | [[Did Sufokia sink or survive]], [[How Ogrest was made]], [[Ogrest]], [[Ogrest's age of a thousand]], [[Sufokia]] |
 | [WAKFU wiki: Ogrest's Chaos](https://wakfu.fandom.com/wiki/Ogrest%27s_Chaos) | [[Ogrest's Chaos]] |
 | [WAKFU wiki: Ogrine](https://wakfu.fandom.com/wiki/Ogrine) | [[Ogrines]] |
-| [Wakfu wiki (EN): Oropo](https://wakfu.fandom.com/wiki/Oropo) | [[Gods' fate]], [[Hyperzaap]], [[Oropo]] |
+| [Wakfu wiki (EN): Oropo](https://wakfu.fandom.com/wiki/Oropo) | [[Aton]], [[Gods' fate]], [[Hyperzaap]], [[Oropo]] |
 | [English WAKFU wiki: Osamodas](https://wakfu.fandom.com/wiki/Osamodas_%28Race%29) | [[Osamodas]] |
 | [WAKFU wiki: Otomaï](https://wakfu.fandom.com/wiki/Otoma%C3%AF) | [[Otomai]] |
-| [WAKFU Fandom: Qilby](https://wakfu.fandom.com/wiki/Qilby) | [[Death of Qilby]], [[Eliasphere]], [[Qilby]], [[Who made the Eliasphere]] |
+| [WAKFU Fandom: Qilby](https://wakfu.fandom.com/wiki/Qilby) | [[Death of Qilby]], [[Eliacube]], [[Eliasphere]], [[Qilby]], [[Who made the Eliasphere]] |
 | [Wakfu wiki: Queen Sheran Sharm](https://wakfu.fandom.com/wiki/Queen_Sheran_Sharm) | [[Queen Sheran Sharm]] |
 | [Wakfu wiki: Remington Smisse](https://wakfu.fandom.com/wiki/Remington_Smisse) | [[Remington Smisse]] |
 | [WAKFU wiki: Riktus Clan](https://wakfu.fandom.com/wiki/Riktus_Clan) | [[Riktus Clan]] |
@@ -2318,7 +2319,7 @@ Every web page that the notes cite: 2651 pages on 151 sites. Click a page to ope
 | [French Wikipedia, Wakfu season 1](https://fr.wikipedia.org/wiki/Saison_1_de_Wakfu) | [[Death of Nox]], [[Eunyoung Choi]], [[Fafah Togora]], [[Julien Bachelet]], [[Nox's fate after the time rewind]], [[Noximilien the Watchmaker (special)]], [[Olivier Thulliez]], [[Olivier Vannelle]], [[The series brings the Eliatropes]], [[Wakfu (TV series)]] |
 | [French Wikipedia, Wakfu season 2](https://fr.wikipedia.org/wiki/Saison_2_de_Wakfu) | [[Ogrest the Legend]], [[Olivier Vannelle]], [[Wakfu (TV series)]] |
 | [Wikipedia FR: Saison 3 de Wakfu](https://fr.wikipedia.org/wiki/Saison_3_de_Wakfu) | [[Fabrice Nzinzi]], [[France Télévisions]], [[Netflix]], [[Pictanovo]], [[Wakfu (TV series)]], [[Xavier Houssin]] |
-| [Wikipedia (FR): Saison 4 de Wakfu](https://fr.wikipedia.org/wiki/Saison_4_de_Wakfu) | [[Aurora]], [[Count Harebourg]], [[Defeat of Toross Mordal]], [[Is Count Harebourg dead after season 3]], [[Malec]], [[Oropo]], [[Oropo Battle for the Eliacube]], [[Oropo's battle for the Eliacube]], [[Tot on a fifth season of Wakfu]], [[Tot on where season 5 takes place]], [[Wakfu (TV series)]], [[Wedding of Yugo and Amalia]], [[What Yugo rules after season 4]], [[When the Oropo battle for the Eliacube happens]], [[Where The Great Wave sits]] |
+| [Wikipedia (FR): Saison 4 de Wakfu](https://fr.wikipedia.org/wiki/Saison_4_de_Wakfu) | [[Aurora]], [[Bouillon]], [[Count Harebourg]], [[Defeat of Toross Mordal]], [[Is Count Harebourg dead after season 3]], [[Malec]], [[Oropo]], [[Oropo Battle for the Eliacube]], [[Oropo's battle for the Eliacube]], [[Tot on a fifth season of Wakfu]], [[Tot on where season 5 takes place]], [[Wakfu (TV series)]], [[Wedding of Yugo and Amalia]], [[What Yugo rules after season 4]], [[When the Oropo battle for the Eliacube happens]], [[Where The Great Wave sits]] |
 | [French Wikipedia, Slage](https://fr.wikipedia.org/wiki/Slage) | [[Dofus Arena]], [[Slage]] |
 | [Wikipedia FR: Wakfu, les larmes de sang](https://fr.wikipedia.org/wiki/Wakfu,_les_larmes_de_sang) | [[Gregory Charlet]], [[Wakfu Tears of Blood]] |
 | [Wikipedia FR: Wakfu (bande dessinée)](https://fr.wikipedia.org/wiki/Wakfu_%28bande_dessin%C3%A9e%29) | [[Mig]], [[Saturax]], [[Shak Shaka]], [[Tom Gobart]], [[Wakfu The Series (comic)]], [[Wuye Changjie]] |
@@ -2333,6 +2334,67 @@ Every web page that the notes cite: 2651 pages on 151 sites. Click a page to ope
 | [French Wikipedia, Wakfu TCG](https://fr.wikipedia.org/wiki/Wakfu_TCG) | [[Wakfu TCG]] |
 | [French Wikipedia, Waven](https://fr.wikipedia.org/wiki/Waven) | [[Waven]] |
 | [French Wikipedia, Welsh & Shedar](https://fr.wikipedia.org/wiki/Welsh_%26_Shedar) | [[Pierre-Jean Beaudoin]], [[Shedar]], [[Welsh]], [[Welsh & Shedar]] |
+
+## youtube.com
+
+| Page | Cited in |
+|---|---|
+| [Playlist of the channel Ankama Audio on YouTube](https://www.youtube.com/playlist?list=PLc8h3LOqOSHW2rYrSrYcimmlH2t5yQa1W) | [[Waven - A horned band plays in the rift of Albuera]], [[Waven - A skeleton band plays in Brakmar]], [[Waven - Green Katy sings in Amakna]], [[Waven - The head of Cra sings in Astrub]], [[Waven - The Whisperer orchestra plays in Bonta]], [[Waven Concerts]] |
+| [Waven All Astrub Nation Songs, video by the player RageFilledAni](https://www.youtube.com/watch?v=-_uKIjg_iBs) | [[Waven - The head of Cra sings in Astrub]] |
+| [YouTube](https://www.youtube.com/watch?v=2KV95c_PKOo) | [[Waven - A horned band plays in the rift of Albuera]] |
+| [Wakfu S02E06: Qilby](https://www.youtube.com/watch?v=3CwzxDf-nKo&t=446s) | [[Eliacube]], [[Qilby's Release]], [[Yugo]] |
+| [Waven Nation of Brakmar Songs, video by the player RageFilledAni](https://www.youtube.com/watch?v=4utEjRUWC1k) | [[Waven - A skeleton band plays in Brakmar]] |
+| [Iro Sef: interview with Tot, 2019](https://www.youtube.com/watch?v=6Ry2zHP7qNs) | [[Bouillon]], [[Eliotropes]], [[Iro Sef - Tot talks about season 4 of Wakfu]], [[Oropo's battle for the Eliacube]], [[Tot on Oropo, the Eliacube and Nox]], [[Tot on the cut coronation of Armand]] |
+| [16:54](https://www.youtube.com/watch?v=6Ry2zHP7qNs&t=1014s) | [[Iro Sef - Tot talks about season 4 of Wakfu]] |
+| [2:05](https://www.youtube.com/watch?v=6Ry2zHP7qNs&t=125s) | [[Iro Sef - Tot talks about season 4 of Wakfu]] |
+| [2:23](https://www.youtube.com/watch?v=6Ry2zHP7qNs&t=143s) | [[Iro Sef - Tot talks about season 4 of Wakfu]] |
+| [2:48](https://www.youtube.com/watch?v=6Ry2zHP7qNs&t=168s) | [[Iro Sef - Tot talks about season 4 of Wakfu]] |
+| [3:24](https://www.youtube.com/watch?v=6Ry2zHP7qNs&t=204s) | [[Iro Sef - Tot talks about season 4 of Wakfu]] |
+| [3:59](https://www.youtube.com/watch?v=6Ry2zHP7qNs&t=239s) | [[Iro Sef - Tot talks about season 4 of Wakfu]] |
+| [4:08](https://www.youtube.com/watch?v=6Ry2zHP7qNs&t=248s) | [[Iro Sef - Tot talks about season 4 of Wakfu]] |
+| [5:01](https://www.youtube.com/watch?v=6Ry2zHP7qNs&t=301s) | [[Iro Sef - Tot talks about season 4 of Wakfu]] |
+| [Source, from 5:08](https://www.youtube.com/watch?v=6Ry2zHP7qNs&t=308s) | [[Tot on Oropo, the Eliacube and Nox]] |
+| [5:34](https://www.youtube.com/watch?v=6Ry2zHP7qNs&t=334s) | [[Iro Sef - Tot talks about season 4 of Wakfu]] |
+| [5:46](https://www.youtube.com/watch?v=6Ry2zHP7qNs&t=346s) | [[Iro Sef - Tot talks about season 4 of Wakfu]] |
+| [5:55](https://www.youtube.com/watch?v=6Ry2zHP7qNs&t=355s) | [[Iro Sef - Tot talks about season 4 of Wakfu]] |
+| [6:03](https://www.youtube.com/watch?v=6Ry2zHP7qNs&t=363s) | [[Iro Sef - Tot talks about season 4 of Wakfu]] |
+| [6:19](https://www.youtube.com/watch?v=6Ry2zHP7qNs&t=379s) | [[Iro Sef - Tot talks about season 4 of Wakfu]] |
+| [6:34](https://www.youtube.com/watch?v=6Ry2zHP7qNs&t=394s) | [[Iro Sef - Tot talks about season 4 of Wakfu]] |
+| [Source](https://www.youtube.com/watch?v=6Ry2zHP7qNs&t=405s) | [[Iro Sef - Tot talks about season 4 of Wakfu]], [[Tot on a dropped past for Evangelyne]] |
+| [8:12](https://www.youtube.com/watch?v=6Ry2zHP7qNs&t=492s) | [[Iro Sef - Tot talks about season 4 of Wakfu]] |
+| [9:29](https://www.youtube.com/watch?v=6Ry2zHP7qNs&t=569s) | [[Iro Sef - Tot talks about season 4 of Wakfu]] |
+| [10:09](https://www.youtube.com/watch?v=6Ry2zHP7qNs&t=609s) | [[Iro Sef - Tot talks about season 4 of Wakfu]] |
+| [10:20](https://www.youtube.com/watch?v=6Ry2zHP7qNs&t=620s) | [[Iro Sef - Tot talks about season 4 of Wakfu]] |
+| [10:40](https://www.youtube.com/watch?v=6Ry2zHP7qNs&t=640s) | [[Iro Sef - Tot talks about season 4 of Wakfu]] |
+| [Source, from 10:45](https://www.youtube.com/watch?v=6Ry2zHP7qNs&t=645s) | [[Tot on the cut coronation of Armand]] |
+| [11:34](https://www.youtube.com/watch?v=6Ry2zHP7qNs&t=694s) | [[Iro Sef - Tot talks about season 4 of Wakfu]] |
+| [13:02](https://www.youtube.com/watch?v=6Ry2zHP7qNs&t=782s) | [[Iro Sef - Tot talks about season 4 of Wakfu]] |
+| [Source](https://www.youtube.com/watch?v=6Ry2zHP7qNs&t=805s) | [[Iro Sef - Tot talks about season 4 of Wakfu]], [[Tot on Pin and a sequel with the children]] |
+| [13:37](https://www.youtube.com/watch?v=6Ry2zHP7qNs&t=817s) | [[Iro Sef - Tot talks about season 4 of Wakfu]] |
+| [14:25](https://www.youtube.com/watch?v=6Ry2zHP7qNs&t=865s) | [[Iro Sef - Tot talks about season 4 of Wakfu]] |
+| [15:03](https://www.youtube.com/watch?v=6Ry2zHP7qNs&t=903s) | [[Iro Sef - Tot talks about season 4 of Wakfu]] |
+| [1:33](https://www.youtube.com/watch?v=6Ry2zHP7qNs&t=93s) | [[Iro Sef - Tot talks about season 4 of Wakfu]] |
+| [Wakfu S02E26: The Eliatropes](https://www.youtube.com/watch?v=8rb04TlHRxc&t=70s) | [[Emrub]], [[Qilby's Second Imprisonment]], [[Yugo]] |
+| [YouTube](https://www.youtube.com/watch?v=AVuzbg6D_-0) | [[Waven - The Whisperer orchestra plays in Bonta]] |
+| [Wakfu S02E25: The White Dimension](https://www.youtube.com/watch?v=bN2QB2481_0&t=1235s) | [[Eliacube]], [[Qilby's Second Imprisonment]], [[White Dimension]] |
+| [YouTube](https://www.youtube.com/watch?v=cLtKKTMmaK4) | [[Waven - A skeleton band plays in Brakmar]] |
+| [Wakfu S01E26: Mount Zinit](https://www.youtube.com/watch?v=cpr70dV-6eQ&t=508s) | [[Battle of Mount Zinit (981)]], [[Eliacube]], [[Yugo]] |
+| [YouTube](https://www.youtube.com/watch?v=cQZlLXrP6QY) | [[Waven - A skeleton band plays in Brakmar]] |
+| [YouTube](https://www.youtube.com/watch?v=D0B-9vzggJI) | [[Waven - Green Katy sings in Amakna]] |
+| [YouTube](https://www.youtube.com/watch?v=ESZ_2jvpdyA) | [[Waven - Green Katy sings in Amakna]] |
+| [YouTube](https://www.youtube.com/watch?v=EZVjEhtqRn0) | [[Waven - The Whisperer orchestra plays in Bonta]] |
+| [YouTube](https://www.youtube.com/watch?v=FPQD9rovj6k) | [[Waven - The head of Cra sings in Astrub]] |
+| [YouTube](https://www.youtube.com/watch?v=jIW74imFkA4) | [[Waven - A skeleton band plays in Brakmar]] |
+| [YouTube](https://www.youtube.com/watch?v=K0OYwskipOY) | [[Waven - The Whisperer orchestra plays in Bonta]] |
+| [YouTube](https://www.youtube.com/watch?v=k7j-woWYX10) | [[Waven - A horned band plays in the rift of Albuera]] |
+| [YouTube](https://www.youtube.com/watch?v=lSEUGSSjUSo) | [[Waven - The head of Cra sings in Astrub]] |
+| [Waven Astrub Song, video by the player Wivert](https://www.youtube.com/watch?v=mcxCG45ahfk) | [[Waven - The head of Cra sings in Astrub]] |
+| [Wakfu S03E11: Oropo](https://www.youtube.com/watch?v=QHTHlXhlCtY&t=555s) | [[Creation of the Eliotropes]], [[Eliotropes]], [[Eliotropes born by accident or older than Xelor's Clock]], [[Oropo]], [[Yugo]] |
+| [YouTube](https://www.youtube.com/watch?v=vWSGUfV3vT4) | [[Waven - A horned band plays in the rift of Albuera]] |
+| [YouTube](https://www.youtube.com/watch?v=wjwJFbGPuI8) | [[Waven - Green Katy sings in Amakna]] |
+| [YouTube: Ankama Live DOFUS Retro FAQ](https://www.youtube.com/watch?v=wk3yW376saM) | [[Dofus Retro]] |
+| [YouTube](https://www.youtube.com/watch?v=WNt_NVfkYmQ) | [[Waven - The head of Cra sings in Astrub]] |
+| [YouTube](https://www.youtube.com/watch?v=zNWgPwCv1Sg) | [[Waven - The head of Cra sings in Astrub]] |
 
 ## dofus.com
 
@@ -2404,6 +2466,7 @@ Every web page that the notes cite: 2651 pages on 151 sites. Click a page to ope
 | [Gods thread](https://www.wakfu.com/en/forum/537-general-discussions/212817-gods-krosmos) | [[Is Yugo a god]], [[Mongrelamus behind the Ouginak god]] |
 | [same thread](https://www.wakfu.com/en/forum/537-general-discussions/82517-ogrest-story) | [[Ogrest's story is an unreliable tale]], [[Who turned Dathura evil]] |
 | [Official Wakfu forum: RyF farewell, 2016-11-15](https://www.wakfu.com/en/forum/8-general-discussion/210524-team-wakfu-only-goodbye-dear-twelvians-wakfusians) | [[RyF]], [[Slage]], [[WAKFU (MMORPG)]] |
+| [WAKFU: class page of the Eliotropes](https://www.wakfu.com/en/mmorpg/encyclopedia/classes/18-eliotrope) | [[Eliotropes]] |
 | [broadcast page](https://www.wakfu.com/en/mmorpg/media/shows/421713-wakfu-live-q-with-ryf) | [[RyF's 2013 Wakfu Live on the background]] |
 | [Ankama: notice of publisher change (read as a search excerpt)](https://www.wakfu.com/en/mmorpg/news/announcements/320487-wakfu-notice-north-american-publisher-change) | [[Ankama]], [[Square Enix]] |
 | [Source](https://www.wakfu.com/en/mmorpg/news/announcements/847053-tot-few-sweet-nothings) | [[Tot on Yugo ageing slowly]] |
@@ -2544,33 +2607,6 @@ Every web page that the notes cite: 2651 pages on 151 sites. Click a page to ope
 | [JeuxOnLine: interview of lichen, part 2](https://dofus.jeuxonline.info/article/9601/interview-communautaire-lichen-2) | [[Lichen]], [[Lichen on telling the story of Frigost]] |
 | [JeuxOnLine: interview of lichen, part 1](https://dofus.jeuxonline.info/article/9602/interview-communautaire-lichen-1) | [[DOFUS (MMORPG)]], [[Lichen]] |
 
-## youtube.com
-
-| Page | Cited in |
-|---|---|
-| [Playlist of the channel Ankama Audio on YouTube](https://www.youtube.com/playlist?list=PLc8h3LOqOSHW2rYrSrYcimmlH2t5yQa1W) | [[Waven - A horned band plays in the rift of Albuera]], [[Waven - A skeleton band plays in Brakmar]], [[Waven - Green Katy sings in Amakna]], [[Waven - The head of Cra sings in Astrub]], [[Waven - The Whisperer orchestra plays in Bonta]], [[Waven Concerts]] |
-| [Waven All Astrub Nation Songs, video by the player RageFilledAni](https://www.youtube.com/watch?v=-_uKIjg_iBs) | [[Waven - The head of Cra sings in Astrub]] |
-| [YouTube](https://www.youtube.com/watch?v=2KV95c_PKOo) | [[Waven - A horned band plays in the rift of Albuera]] |
-| [Waven Nation of Brakmar Songs, video by the player RageFilledAni](https://www.youtube.com/watch?v=4utEjRUWC1k) | [[Waven - A skeleton band plays in Brakmar]] |
-| [https://www.youtube.com/watch?v=6Ry2zHP7qNs](https://www.youtube.com/watch?v=6Ry2zHP7qNs) | [[Tot on the cut coronation of Armand]] |
-| [YouTube](https://www.youtube.com/watch?v=AVuzbg6D_-0) | [[Waven - The Whisperer orchestra plays in Bonta]] |
-| [YouTube](https://www.youtube.com/watch?v=cLtKKTMmaK4) | [[Waven - A skeleton band plays in Brakmar]] |
-| [YouTube](https://www.youtube.com/watch?v=cQZlLXrP6QY) | [[Waven - A skeleton band plays in Brakmar]] |
-| [YouTube](https://www.youtube.com/watch?v=D0B-9vzggJI) | [[Waven - Green Katy sings in Amakna]] |
-| [YouTube](https://www.youtube.com/watch?v=ESZ_2jvpdyA) | [[Waven - Green Katy sings in Amakna]] |
-| [YouTube](https://www.youtube.com/watch?v=EZVjEhtqRn0) | [[Waven - The Whisperer orchestra plays in Bonta]] |
-| [YouTube](https://www.youtube.com/watch?v=FPQD9rovj6k) | [[Waven - The head of Cra sings in Astrub]] |
-| [YouTube](https://www.youtube.com/watch?v=jIW74imFkA4) | [[Waven - A skeleton band plays in Brakmar]] |
-| [YouTube](https://www.youtube.com/watch?v=K0OYwskipOY) | [[Waven - The Whisperer orchestra plays in Bonta]] |
-| [YouTube](https://www.youtube.com/watch?v=k7j-woWYX10) | [[Waven - A horned band plays in the rift of Albuera]] |
-| [YouTube](https://www.youtube.com/watch?v=lSEUGSSjUSo) | [[Waven - The head of Cra sings in Astrub]] |
-| [Waven Astrub Song, video by the player Wivert](https://www.youtube.com/watch?v=mcxCG45ahfk) | [[Waven - The head of Cra sings in Astrub]] |
-| [YouTube](https://www.youtube.com/watch?v=vWSGUfV3vT4) | [[Waven - A horned band plays in the rift of Albuera]] |
-| [YouTube](https://www.youtube.com/watch?v=wjwJFbGPuI8) | [[Waven - Green Katy sings in Amakna]] |
-| [YouTube: Ankama Live DOFUS Retro FAQ](https://www.youtube.com/watch?v=wk3yW376saM) | [[Dofus Retro]] |
-| [YouTube](https://www.youtube.com/watch?v=WNt_NVfkYmQ) | [[Waven - The head of Cra sings in Astrub]] |
-| [YouTube](https://www.youtube.com/watch?v=zNWgPwCv1Sg) | [[Waven - The head of Cra sings in Astrub]] |
-
 ## music.apple.com
 
 | Page | Cited in |
@@ -2593,6 +2629,29 @@ Every web page that the notes cite: 2651 pages on 151 sites. Click a page to ope
 | [Apple Music](https://music.apple.com/fr/song/1717318082) | [[Waven - Green Katy sings in Amakna]] |
 | [Apple Music](https://music.apple.com/fr/song/1717318091) | [[Waven - Green Katy sings in Amakna]] |
 | [Apple Music: Wakfu season 4 soundtrack](https://music.apple.com/gb/album/wakfu-the-series-season-4-the-original-soundtrack/1739924369) | [[Guillaume Houzé]], [[WAKFU soundtracks]] |
+
+## totaime.wordpress.com
+
+| Page | Cited in |
+|---|---|
+| [blog](https://totaime.wordpress.com/) | [[Tot]] |
+| [Source](https://totaime.wordpress.com/2017/09/19/premier-article-de-blog-2/) | [[Tot]], [[Tot on mortal heroes and the end of the DOFUS manga]], [[Tot on the season 3 ending]], [[Tot on the season 3 ending in his blog]], [[Tot on the time loop of Oropo]], [[Tot on what season 3 planted for a sequel]], [[Tot on why season 3 ends as it does]] |
+| [Tot’s blog, answer of 22 September 2017](https://totaime.wordpress.com/2017/09/19/premier-article-de-blog-2/comment-page-2/#comment-124) | [[Creation of the Eliotropes]], [[Eliotropes]], [[Eliotropes born by accident or older than Xelor's Clock]] |
+| [Source](https://totaime.wordpress.com/2017/09/20/princesse-dragon-2/) | [[Tot]], [[Tot on Princess Dragon and the Krosmoz]] |
+| [blog](https://totaime.wordpress.com/2017/09/21/dofus-cube-note-01/) | [[Tot]], [[Tot on the world of DOFUS Cube]] |
+| [Source](https://totaime.wordpress.com/2017/09/21/dofus-cube-note-01/comment-page-2/) | [[Tot on how much he writes of the games' lore]] |
+| [Source](https://totaime.wordpress.com/2017/09/28/ca-me-touche/) | [[Tot on Nox not being Oropo's pawn]] |
+| [Source](https://totaime.wordpress.com/2017/10/09/la-cible/) | [[Tot on how he writes]] |
+| [Source](https://totaime.wordpress.com/2017/10/13/dofus-cube-note-04-bonta/) | [[Tot on the world of DOFUS Cube]] |
+| [blog](https://totaime.wordpress.com/2017/11/02/dofus-cube-note-07-les-fragments/) | [[Tot]] |
+| [Tot’s blog, 8 December 2017](https://totaime.wordpress.com/2017/12/08/dofus-cube-note-10-2-qr/) | [[Creation of the Eliotropes]], [[Eliotropes]], [[God-King]], [[Tot on clashes between games, series and comics]], [[Tot on the time loop of Oropo]] |
+| [blog, 2018-01-16](https://totaime.wordpress.com/2018/01/16/ce-que-2018-nous-reserve/) | [[Tot]], [[Tot on the world of DOFUS Cube]] |
+| [Source](https://totaime.wordpress.com/2018/02/01/dofus-cube-note-11-musiques/) | [[Tot on freezing the timeline after Cube]], [[Tot on his mistakes with the games]] |
+| [Source](https://totaime.wordpress.com/2018/05/17/dofus-cube-note-15-le-retour/) | [[Tot on critics and fans]], [[Tot on freezing the timeline after Cube]] |
+| [blog, 2018-08-14](https://totaime.wordpress.com/2018/08/14/point-sur-lanimation/) | [[Tot]], [[Tot on the future of the animated series after Netflix]] |
+| [6 February 2019](https://totaime.wordpress.com/2019/02/06/pardon/) | [[Tot on apologising to DOFUS players]] |
+| [Source](https://totaime.wordpress.com/2019/10/02/points-sur-les-projets/) | [[Tot]], [[Tot on his blog not being a set of promises]], [[Tot on the future of the animated series after Netflix]] |
+| [October 2019](https://totaime.wordpress.com/2019/10/06/dofus-unity/) | [[Tot]], [[Tot on his mistakes with the games]], [[Tot on how much he writes of the games' lore]] |
 
 ## ankama-shop.com
 
@@ -2637,28 +2696,6 @@ Every web page that the notes cite: 2651 pages on 151 sites. Click a page to ope
 | [Deezer](https://www.deezer.com/track/2549663212) | [[Waven - Green Katy sings in Amakna]] |
 | [Deezer](https://www.deezer.com/track/2549663222) | [[Waven - Green Katy sings in Amakna]] |
 | [Deezer](https://www.deezer.com/track/2549663232) | [[Waven - Green Katy sings in Amakna]] |
-
-## totaime.wordpress.com
-
-| Page | Cited in |
-|---|---|
-| [blog](https://totaime.wordpress.com/) | [[Tot]] |
-| [Source](https://totaime.wordpress.com/2017/09/19/premier-article-de-blog-2/) | [[Tot]], [[Tot on mortal heroes and the end of the DOFUS manga]], [[Tot on the season 3 ending]], [[Tot on the season 3 ending in his blog]], [[Tot on the time loop of Oropo]], [[Tot on what season 3 planted for a sequel]], [[Tot on why season 3 ends as it does]] |
-| [Source](https://totaime.wordpress.com/2017/09/20/princesse-dragon-2/) | [[Tot]], [[Tot on Princess Dragon and the Krosmoz]] |
-| [blog](https://totaime.wordpress.com/2017/09/21/dofus-cube-note-01/) | [[Tot]], [[Tot on the world of DOFUS Cube]] |
-| [Source](https://totaime.wordpress.com/2017/09/21/dofus-cube-note-01/comment-page-2/) | [[Tot on how much he writes of the games' lore]] |
-| [Source](https://totaime.wordpress.com/2017/09/28/ca-me-touche/) | [[Tot on Nox not being Oropo's pawn]] |
-| [Source](https://totaime.wordpress.com/2017/10/09/la-cible/) | [[Tot on how he writes]] |
-| [Source](https://totaime.wordpress.com/2017/10/13/dofus-cube-note-04-bonta/) | [[Tot on the world of DOFUS Cube]] |
-| [blog](https://totaime.wordpress.com/2017/11/02/dofus-cube-note-07-les-fragments/) | [[Tot]] |
-| [Source](https://totaime.wordpress.com/2017/12/08/dofus-cube-note-10-2-qr/) | [[Tot on clashes between games, series and comics]], [[Tot on the time loop of Oropo]] |
-| [blog, 2018-01-16](https://totaime.wordpress.com/2018/01/16/ce-que-2018-nous-reserve/) | [[Tot]], [[Tot on the world of DOFUS Cube]] |
-| [Source](https://totaime.wordpress.com/2018/02/01/dofus-cube-note-11-musiques/) | [[Tot on freezing the timeline after Cube]], [[Tot on his mistakes with the games]] |
-| [Source](https://totaime.wordpress.com/2018/05/17/dofus-cube-note-15-le-retour/) | [[Tot on critics and fans]], [[Tot on freezing the timeline after Cube]] |
-| [blog, 2018-08-14](https://totaime.wordpress.com/2018/08/14/point-sur-lanimation/) | [[Tot]], [[Tot on the future of the animated series after Netflix]] |
-| [6 February 2019](https://totaime.wordpress.com/2019/02/06/pardon/) | [[Tot on apologising to DOFUS players]] |
-| [Source](https://totaime.wordpress.com/2019/10/02/points-sur-les-projets/) | [[Tot]], [[Tot on his blog not being a set of promises]], [[Tot on the future of the animated series after Netflix]] |
-| [October 2019](https://totaime.wordpress.com/2019/10/06/dofus-unity/) | [[Tot]], [[Tot on his mistakes with the games]], [[Tot on how much he writes of the games' lore]] |
 
 ## krozmotion.com
 
@@ -3299,7 +3336,7 @@ Every web page that the notes cite: 2651 pages on 151 sites. Click a page to ope
 
 | Page | Cited in |
 |---|---|
-| [Source](https://guilde-ensemble.github.io/blog/ankama%20animation/Wakfu-saison-4/) | [[Tot on Oropo, the Eliacube and Nox]] |
+| [Guilde Ensemble: Wakfu season 4](https://guilde-ensemble.github.io/blog/ankama%20animation/Wakfu-saison-4/) | [[Aton]], [[Bouillon]], [[Eliotropes]], [[Iro Sef - Tot talks about season 4 of Wakfu]], [[Tot on Oropo, the Eliacube and Nox]] |
 
 ## igromania.ru
 
@@ -3671,6 +3708,9 @@ Mostly texts from the game files, which have no web page of their own. `through 
 | DOFUS 1.24 (July 2008) game text, spells named after Djaul (no description of where they are used) | **missing** | [[Djaul]] |
 | DOFUS 1.24 (July 2008) game text, spells named after Hécate (no description of where they are used) | **missing** | [[Hecate]] |
 | DOFUS 1.24 (July 2008) game text, spells named after Silouate (no description of where they are used) | **missing** | [[Silouate]] |
+| DOFUS book “Eliotrope's Portal” | **missing** | [[Eliotropes]] |
+| DOFUS book “Eliotrope's Portal”, the class guide in their temple, in English and French | **missing** | [[Eliotropes]] |
+| DOFUS game text, “The God-King” | **missing** | [[Eliotropes]] |
 | King Tongue 1.2.4 for Android, game files | **missing** | [[King Tongue]] |
 | krosmaster.com (Ankama), saved by the Internet Archive between 2015 and 2018. Each line of the table links its page | **missing** | [[Lore Told by the Krosmaster Figures]] |
 | The game itself (Xbox 360, 2011) | **missing** | [[Islands of Wakfu]] |
@@ -3701,6 +3741,7 @@ Mostly texts from the game files, which have no web page of their own. `through 
 | WAKFU 1.55 game text, an old quest about Srambad | game files, no web page | [[Srambad]] |
 | WAKFU 1.55 game text, an old quest about Wilby | game files, no web page | [[Srambad]], [[Wilby]] |
 | WAKFU 1.55 game text, area task about Excarnates | game files, no web page | [[Excarnates]] |
+| WAKFU 1.63 and 1.94 game text, class description of the God-King | game files, no web page | [[Eliotropes]] |
 | WAKFU 1.63 game text | game files, no web page | [[Arpagone]], [[Black Ink]], [[Maskemane]], [[Moon Island]], [[Ogrest's Cult]], [[Percimol]], [[Sadida dolls]], [[Sunken Temple of Sufokia]], [[Ullu]], [[Ush Galesh]] |
 | WAKFU 1.63 game text (keys in the facts) | game files, no web page | [[Rebuilding of the nations]], [[Return of the Huppermages]] |
 | WAKFU 1.63 game text, a document about Bworks | game files, no web page | [[Bworks]] |

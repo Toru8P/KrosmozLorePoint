@@ -50,6 +50,7 @@ The French wiki and the timeline page put season 1 in 981. It is episode 26, the
 | 1 | Touching the cube sends them to a lonely mountain | [[Yugo]], [[Adamai]], [[Nox]] | Power of the [[Eliacube]] | 981 | reported | [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) |
 | 2 | Ogrest briefly interrupts the fight | [[Ogrest]] | His home | 981 | reported | [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) |
 | 3 | Nox drains Yugo | [[Nox]] | Wakfu | 981 | reported | [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) |
+| 4 | [[Yugo]] holds the [[Eliacube]] and sees five pictures: [[Eliatropes]] before a huge rock, a sign with six arms around a blue cube, a dark hooded figure, a dragon that breathes fire, and a figure in a cape before a giant winged beast. Then the whole clock of [[Nox]] stands on the mountain | [[Yugo]], [[Eliacube]] | Nobody explains it | 981 | official | [Wakfu S01E26: Mount Zinit](https://www.youtube.com/watch?v=cpr70dV-6eQ&t=508s) |
 
 ## Names and translations
 
@@ -73,4 +74,5 @@ None found.
 
 ## Sources
 
+- [Wakfu S01E26: Mount Zinit](https://www.youtube.com/watch?v=cpr70dV-6eQ&t=508s) (Ankama Animations on YouTube)
 - [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes)
