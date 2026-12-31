@@ -4,7 +4,7 @@ type: generated
 ---
 # World of Twelve Sources
 
-Every work set in the World of Twelve, with a link to its specification. Canon level: main 27, side 44, unclear 23, parody 7. The canon level is our reading unless the note names an official statement.
+Every work set in the World of Twelve, with a link to its specification. Canon level: main 27, side 45, unclear 23, parody 7. The canon level is our reading unless the note names an official statement.
 
 *Written by `_tools/build_vault.py`. Change the notes, not this page.*
 
@@ -46,7 +46,7 @@ Every work set in the World of Twelve, with a link to its specification. Canon l
 | 2011-06 | [[Boufbowl (comic)]] | Boufbowl | comic | side | 969 (Ankama timeline board) | Four-part comic on Kriss Krass's start in Gobbowl | Unknown |
 | 2011-10-26 | [[Boufbowl (video game)]] | Boufbowl | video game | side | Unknown | Free browser game about Gobbowl, released in October 2011 and closed in 2014. | Unknown |
 | 2011-10-27 | [[Wakfu The Series (comic)]] | Wakfu, la Série | comic | side | Era of Wakfu, during the search for Yugo's family | Five albums of new adventures of the Brotherhood, the official comic of the TV series. | Unknown |
-| 2011-11 | [[Wakfu The Adventure Game]] | Wakfu, le jeu d'aventure | board game | unclear | Unknown | Board game by Tot in which players build their own adventures in the Wakfu setting. | Unknown |
+| 2011-11 | [[Wakfu The Adventure Game]] | Wakfu, le jeu d'aventures | board game | unclear | Unknown | Board game of 2011 in which the heroes of the Wakfu series solve seven tasks together. | Unknown |
 | 2012 | [[Krosmaster]] | Krosmaster | board game | unclear | Outside time: the fighters come from all eras | Collectible miniatures battle game designed by Tot and Jérôme Peschard. | Unknown |
 | 2012 | [[Krosmaster Arena]] | Krosmaster Arena | video game | unclear | Unknown | Online version of the Krosmaster figurine game. | Unknown |
 | 2012-02-29 | [[WAKFU (MMORPG)]] | Wakfu | mmorpg | main | 969 to 977 (Krosmoz wiki infobox) | Ankama's online game of the Era of Wakfu, after Ogrest's Chaos. | https://www.wakfu.com |
@@ -74,6 +74,7 @@ Every work set in the World of Twelve, with a link to its specification. Canon l
 | 2016 | [[Krosmaster Arena 2.0]] | Krosmaster Arena 2.0 | board game | unclear | Unknown | Second base box of Krosmaster Arena, with the heroes of the film Dofus Book 1: Julith. | Unknown |
 | 2016 | [[The Underside of Dofus]] | Les Dessous de Dofus | comic | parody | Age of the Dofus | Short funny strips around the characters of the Julith film. | Unknown |
 | 2016-02-03 | [[Dofus Book 1 - Julith]] | Dofus, livre I : Julith | film | main | 400, with the war of the cities before it | Feature film: Joris learns his parentage when Julith returns to Bonta | Unknown |
+| 2016-02-03 | [[Dofus Pogo]] | Dofus Pogo | video game | side | Unknown | Free mobile game of the film Julith: Tofus defend the Ebony Dofus against waves of monsters. | Unknown |
 | 2016-07-21 | [[Dofus Touch]] | Dofus Touch | mmorpg | side | Age of the Dofus (no single year read for this work) | Mobile version of DOFUS, based on an earlier state of the game and since diverged. | Unknown |
 | 2017-02-22 | [[Krosmaga]] | Krosmaga | video game | unclear | Unknown | Tower-defence card game in which the player is a god and fights with creatures. | http://www.krosmaga.com |
 | 2017-07-03 | [[Dofus Pets (game)]] | Dofus Pets | video game | parody | Unknown | Mobile game in which you raise a creature of Otomai from the egg. | Unknown |

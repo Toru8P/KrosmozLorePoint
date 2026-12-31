@@ -4,7 +4,7 @@ type: generated
 ---
 # Source Links
 
-Every web page that the notes cite: 2804 pages on 153 sites. Click a page to open it, or a note to see what was taken from it. Look here first to see whether a site was used before. *Kind*: `Ankama` = a site of the publisher, `staff blog` = Tot's own blog, `fan site` = has a note in `Community/`, `not used` = a site we chose not to use, `other` = not sorted by us. For the works themselves see [[World of Twelve Sources]].
+Every web page that the notes cite: 2812 pages on 157 sites. Click a page to open it, or a note to see what was taken from it. Look here first to see whether a site was used before. *Kind*: `Ankama` = a site of the publisher, `staff blog` = Tot's own blog, `fan site` = has a note in `Community/`, `not used` = a site we chose not to use, `other` = not sorted by us. For the works themselves see [[World of Twelve Sources]].
 
 *Written by `_tools/build_vault.py`. Change the notes, not this page.*
 
@@ -39,6 +39,7 @@ Every web page that the notes cite: 2804 pages on 153 sites. Click a page to ope
 | [krosmaga.com](http://www.krosmaga.com/) | other | - | [[#krosmaga.com\|8]] | 6 | - |
 | [otakia.com](https://www.otakia.com/) | other | - | [[#otakia.com\|7]] | 18 | - |
 | [store.steampowered.com](https://store.steampowered.com/) | other | - | [[#store.steampowered.com\|5]] | 221 | - |
+| [boardgamegeek.com](https://boardgamegeek.com/) | other | - | [[#boardgamegeek.com\|4]] | 8 | - |
 | [cdn.1j1ju.com](https://cdn.1j1ju.com/) | other | - | [[#cdn.1j1ju.com\|4]] | 7 | - |
 | [dofus-rp.fandom.com](https://dofus-rp.fandom.com/fr/wiki/Wiki_Role_Play_Dofus) | fan site | [[Dofus RP wiki (French)]] | [[#dofus-rp.fandom.com\|4]] | 4 | A French wiki on the lore of DOFUS, made for role play. |
 | [en.1jour-1jeu.com](https://en.1jour-1jeu.com/) | other | - | [[#en.1jour-1jeu.com\|4]] | 6 | - |
@@ -46,7 +47,6 @@ Every web page that the notes cite: 2804 pages on 153 sites. Click a page to ope
 | [planetebd.com](https://www.planetebd.com/) | other | - | [[#planetebd.com\|4]] | 16 | - |
 | [vkplay.ru](https://vkplay.ru/) | other | - | [[#vkplay.ru\|4]] | 1 | - |
 | [afjv.com](https://afjv.com/) | other | - | [[#afjv.com\|3]] | 3 | - |
-| [boardgamegeek.com](https://boardgamegeek.com/) | other | - | [[#boardgamegeek.com\|3]] | 7 | - |
 | [breakflip.com](https://www.breakflip.com/) | other | - | [[#breakflip.com\|3]] | 4 | - |
 | [dl.ak.ankama.com](http://www.dl.ak.ankama.com/) | Ankama | - | [[#dl.ak.ankama.com\|3]] | 2 | - |
 | [dofuspourlesnoobs.com](https://www.dofuspourlesnoobs.com/) | fan site | [[Dofus pour les Noobs]] | [[#dofuspourlesnoobs.com\|3]] | 2 | A French Dofus guide site with almost all quests; no lore section. |
@@ -62,11 +62,14 @@ Every web page that the notes cite: 2804 pages on 153 sites. Click a page to ope
 | [engadget.com](https://www.engadget.com/) | other | - | [[#engadget.com\|2]] | 1 | - |
 | [gamedeveloper.com](https://www.gamedeveloper.com/) | other | - | [[#gamedeveloper.com\|2]] | 2 | - |
 | [jeuvideo.afjv.com](https://jeuvideo.afjv.com/) | other | - | [[#jeuvideo.afjv.com\|2]] | 1 | - |
+| [jeuxonline.info](https://www.jeuxonline.info/) | other | - | [[#jeuxonline.info\|2]] | 3 | - |
 | [ludovox.fr](https://ludovox.fr/) | other | - | [[#ludovox.fr\|2]] | 2 | - |
 | [manga-news.com](https://www.manga-news.com/) | other | - | [[#manga-news.com\|2]] | 5 | - |
 | [mobygames.com](https://www.mobygames.com/) | other | - | [[#mobygames.com\|2]] | 4 | - |
 | [news.17173.com](http://news.17173.com/) | other | - | [[#news.17173.com\|2]] | 1 | - |
+| [play.google.com](https://play.google.com/) | other | - | [[#play.google.com\|2]] | 2 | - |
 | [pocketgamer.com](https://www.pocketgamer.com/) | other | - | [[#pocketgamer.com\|2]] | 4 | - |
+| [scifi-universe.com](https://www.scifi-universe.com/) | other | - | [[#scifi-universe.com\|2]] | 1 | - |
 | [sephyka.com](https://sephyka.com/) | other | - | [[#sephyka.com\|2]] | 2 | - |
 | [static.ankama.com](https://static.ankama.com/) | Ankama | - | [[#static.ankama.com\|2]] | 6 | - |
 | [tvtropes.org](https://tvtropes.org/) | other | - | [[#tvtropes.org\|2]] | 6 | - |
@@ -84,6 +87,7 @@ Every web page that the notes cite: 2804 pages on 153 sites. Click a page to ope
 | [awn.com](https://www.awn.com/) | other | - | [[#awn.com\|1]] | 3 | - |
 | [babelio.com](https://www.babelio.com/) | other | - | [[#babelio.com\|1]] | 1 | - |
 | [behance.net](https://www.behance.net/) | other | - | [[#behance.net\|1]] | 1 | - |
+| [blackgate.com](https://www.blackgate.com/) | other | - | [[#blackgate.com\|1]] | 1 | - |
 | [bleedingcool.com](https://www.bleedingcool.com/) | other | - | [[#bleedingcool.com\|1]] | 2 | - |
 | [blog.jbriguet.com](https://blog.jbriguet.com/) | other | - | [[#blog.jbriguet.com\|1]] | 1 | - |
 | [blog.sakugabooru.com](https://blog.sakugabooru.com/) | other | - | [[#blog.sakugabooru.com\|1]] | 2 | - |
@@ -122,8 +126,8 @@ Every web page that the notes cite: 2804 pages on 153 sites. Click a page to ope
 | [igromania.ru](https://www.igromania.ru/) | other | - | [[#igromania.ru\|1]] | 1 | - |
 | [imdb.com](https://www.imdb.com/) | other | - | [[#imdb.com\|1]] | 3 | - |
 | [itnews.com.ua](http://itnews.com.ua/) | other | - | [[#itnews.com.ua\|1]] | 1 | - |
+| [jedisjeux.net](https://www.jedisjeux.net/) | other | - | [[#jedisjeux.net\|1]] | 1 | - |
 | [jeu.video](https://jeu.video/) | other | - | [[#jeu.video\|1]] | 5 | - |
-| [jeuxonline.info](https://www.jeuxonline.info/) | other | - | [[#jeuxonline.info\|1]] | 1 | - |
 | [jeuxvideo.com](https://www.jeuxvideo.com/) | other | - | [[#jeuxvideo.com\|1]] | 2 | - |
 | [journaldujapon.com](https://www.journaldujapon.com/) | other | - | [[#journaldujapon.com\|1]] | 3 | - |
 | [journalventilo.fr](https://www.journalventilo.fr/) | other | - | [[#journalventilo.fr\|1]] | 3 | - |
@@ -132,6 +136,7 @@ Every web page that the notes cite: 2804 pages on 153 sites. Click a page to ope
 | [mangaupdates.com](https://www.mangaupdates.com/) | other | - | [[#mangaupdates.com\|1]] | 2 | - |
 | [massivelyop.com](https://massivelyop.com/) | other | - | [[#massivelyop.com\|1]] | 1 | - |
 | [maximegoulet.com](https://maximegoulet.com/) | other | - | [[#maximegoulet.com\|1]] | 1 | - |
+| [metacritic.com](https://www.metacritic.com/) | other | - | [[#metacritic.com\|1]] | 1 | - |
 | [millenium.org](https://www.millenium.org/) | other | - | [[#millenium.org\|1]] | 1 | - |
 | [mmofallout.com](https://mmofallout.com/) | other | - | [[#mmofallout.com\|1]] | 1 | - |
 | [mobile.jeuxonline.info](https://mobile.jeuxonline.info/) | other | - | [[#mobile.jeuxonline.info\|1]] | 2 | - |
@@ -141,16 +146,15 @@ Every web page that the notes cite: 2804 pages on 153 sites. Click a page to ope
 | [nokazu.com](https://nokazu.com/) | other | - | [[#nokazu.com\|1]] | 1 | - |
 | [ntamak.artstation.com](https://ntamak.artstation.com/) | other | - | [[#ntamak.artstation.com\|1]] | 2 | - |
 | [onrpg.com](https://www.onrpg.com/) | other | - | [[#onrpg.com\|1]] | 2 | - |
-| [play.google.com](https://play.google.com/) | other | - | [[#play.google.com\|1]] | 1 | - |
 | [playday.one](https://playday.one/) | other | - | [[#playday.one\|1]] | 4 | - |
 | [qobuz.com](https://www.qobuz.com/) | other | - | [[#qobuz.com\|1]] | 3 | - |
 | [ru.wikipedia.org](https://ru.wikipedia.org/) | other | - | [[#ru.wikipedia.org\|1]] | 2 | - |
-| [scifi-universe.com](https://www.scifi-universe.com/) | other | - | [[#scifi-universe.com\|1]] | 1 | - |
 | [senscritique.com](https://www.senscritique.com/) | other | - | [[#senscritique.com\|1]] | 1 | - |
 | [sfmag.net](https://www.sfmag.net/) | other | - | [[#sfmag.net\|1]] | 3 | - |
 | [simonandschuster.com](https://www.simonandschuster.com/) | other | - | [[#simonandschuster.com\|1]] | 1 | - |
 | [staticns.ankama.com](https://staticns.ankama.com/) | Ankama | - | [[#staticns.ankama.com\|1]] | 3 | - |
 | [support.na.square-enix.com](https://support.na.square-enix.com/) | other | - | [[#support.na.square-enix.com\|1]] | 1 | - |
+| [tapsmart.com](https://www.tapsmart.com/) | other | - | [[#tapsmart.com\|1]] | 1 | - |
 | [tentonhammer.com](https://www.tentonhammer.com/) | other | - | [[#tentonhammer.com\|1]] | 1 | - |
 | [terminalgamer.com](https://terminalgamer.com/) | other | - | [[#terminalgamer.com\|1]] | 1 | - |
 | [themovienerds.com](https://www.themovienerds.com/) | other | - | [[#themovienerds.com\|1]] | 4 | - |
@@ -2927,6 +2931,15 @@ Every web page that the notes cite: 2804 pages on 153 sites. Click a page to ope
 | [Savara](https://store.steampowered.com/app/3021630/) | [[Astrub]], [[Black Dofus]], [[Bonk]], [[Bonta]], [[Brakmar]], [[Cabotine]], [[Demigods]], [[Dimension of Iop]], [[Dofus]], [[Dragons (people)]], [[Dragoturkeys]], [[Dualine]], [[Frigost Island]], [[Gargoylar]], [[Gods]], [[Iop (god)]], [[Karn]], [[Moowolf]], [[Okarus]], [[Osamodas (god)]], [[Poultragons]], [[Puginokos]], [[Rhinobutos]], [[Ryusalars]], [[Savara]], [[Savara (video game)]], [[Savara - Talks with Bonk]], [[Savara - Talks with Dualine]], [[Savara - Talks with Karn]], [[Savara - Talks with Tim]], [[Savara - The heir of the god Iop]], [[Scaraleaves]], [[Stories of the Badges in Savara]], [[Tim Vik]] |
 | [KROSMAGA](https://store.steampowered.com/app/609940/) | [[Adamai]], [[Alibert]], [[Amalia Sheran Sharm]], [[Anathar]], [[Arachnees]], [[Arpagone]], [[Atcham Crepin]], [[Az]], [[Bakara Jurgen]], [[Beelzebug]], [[Bellaphones]], [[Bill Tell]], [[Black Bump]], [[Boowolves]], [[Boris Eca]], [[Bow Meows]], [[Brotherhood of the Forgotten]], [[Bworks]], [[Cancane]], [[Chafers]], [[Cleophee]], [[Count Harebourg]], [[Cra (god)]], [[Cracklers]], [[Crail]], [[Cras]], [[Dark Vlad]], [[Dathura]], [[Dragon Pig]], [[Drhellers]], [[Ecaflip (god)]], [[Ecaflips]], [[Echo]], [[Ejipe]], [[Elely]], [[Empress Galantine]], [[Eniripsa (god)]], [[Eniripsas]], [[Enutrof (god)]], [[Eratz]], [[Evangelyne]], [[Excarnus]], [[Feca (god)]], [[Fecas]], [[Flopin]], [[Gobball War Chief]], [[Gobballs]], [[Gods]], [[Goultard]], [[Grambos]], [[Grany Smisse]], [[Grougaloragran]], [[Grufon]], [[Ignemikhal]], [[Indie]], [[Ingloriom]], [[Iop (god)]], [[Iops]], [[Jahash Jurgen]], [[Jellies]], [[Jems Blond]], [[Joris Jurgen]], [[Julith Jurgen]], [[Justice Knight]], [[Kabrok]], [[Katar]], [[Kerubim Crepin]], [[Khan Karkass]], [[King Jellix]], [[Kokokos]], [[Kraloves]], [[Kriss Krass]], [[Krobax]], [[Krosmaga]], [[KROSMAGA - Ecaflip invents a game for the gods]], [[Larvae]], [[Lilotte]], [[Lines of the Gods and Rushu in KROSMAGA]], [[Lou]], [[Lumino]], [[Magmog]], [[Mandhal]], [[Many]], [[Maskemane]], [[Maude]], [[Merkator]], [[Miranda]], [[Mishell]], [[Misses Ugly]], [[Missiz Freezz]], [[Moogrrs]], [[Moon (monkey)]], [[Moskitos]], [[Moumoune Stroud]], [[Necromes]], [[Nomekop]], [[Nox]], [[Noxines]], [[Ogivol Scalarcin]], [[Ogrest]], [[Oropo]], [[Otomai]], [[Percedal]], [[Phaeris]], [[Piwis]], [[Polters]], [[Poo]], [[Porkass]], [[Prespics]], [[Protoflex]], [[Puddlies]], [[Pupuce]], [[Qilby]], [[Rats]], [[Remington Smisse]], [[Renate]], [[Royal Gobball]], [[Royal Tofu]], [[Ruel Stroud]], [[Rushu]], [[Sacrier (god)]], [[Sacriers]], [[Sadida (god)]], [[Sadidas]], [[Scaraleaves]], [[Shadow]], [[Shushus]], [[Sigrun]], [[Silos]], [[Sipho]], [[Skale]], [[Snappers]], [[Sphincter Cell]], [[Sram (god)]], [[Srams]], [[Taurs]], [[Tofus]], [[Toxine]], [[Trank]], [[Treechnids]], [[Trools]], [[Ush Galesh]], [[Vampyro]], [[Wa Wabbit]], [[Wabbits]], [[Welsh]], [[Whisperers]], [[Xelor (god)]], [[Xelors]], [[XII Razortime]], [[Yugo]] |
 
+## boardgamegeek.com
+
+| Page | Cited in |
+|---|---|
+| [BoardGameGeek: Krosmaster Arena credits](https://boardgamegeek.com/boardgame/112138/krosmaster-arena/credits) | [[Alexandre Papet]], [[Krosmaster Arena]], [[Murat Célébi]], [[Nicolas Degouy]], [[Édouard Guiton]] |
+| [BoardGameGeek: Krosmaster Quest](https://boardgamegeek.com/boardgame/155827/krosmaster-quest) | [[Krosmaster Quest]] |
+| [BoardGameGeek: Krosmaster Blast](https://boardgamegeek.com/boardgame/256940/krosmaster-blast) | [[Krosmaster Blast]] |
+| [BoardGameGeek: Wakfu, le jeu d'aventure](https://boardgamegeek.com/boardgame/305679/wakfu-le-jeu-daventure) | [[Wakfu The Adventure Game]] |
+
 ## cdn.1j1ju.com
 
 | Page | Cited in |
@@ -2988,14 +3001,6 @@ Every web page that the notes cite: 2804 pages on 153 sites. Click a page to ope
 | [AFJV, 2011-10-14](https://afjv.com/news/257_wakfu-serie-tv.htm) | [[MaxiMini]] |
 | [AFJV: Ankama opens an office in Singapore, 2014-01](https://afjv.com/news/3303_ankama-ouvre-un-bureau-a-singapour.htm) | [[Speedy Bird]] |
 | [AFJV: gumi and Ankama press release, 2014-03](https://afjv.com/news/3517_partenariat-strategique-sur-le-mobile-entre-ankama-et-gumi.htm) | [[Gumi Asia]] |
-
-## boardgamegeek.com
-
-| Page | Cited in |
-|---|---|
-| [BoardGameGeek: Krosmaster Arena credits](https://boardgamegeek.com/boardgame/112138/krosmaster-arena/credits) | [[Alexandre Papet]], [[Krosmaster Arena]], [[Murat Célébi]], [[Nicolas Degouy]], [[Édouard Guiton]] |
-| [web page](https://boardgamegeek.com/boardgame/155827/krosmaster-quest) | [[Krosmaster Quest]] |
-| [BoardGameGeek: Krosmaster Blast](https://boardgamegeek.com/boardgame/256940/krosmaster-blast) | [[Krosmaster Blast]] |
 
 ## breakflip.com
 
@@ -3114,6 +3119,13 @@ Every web page that the notes cite: 2804 pages on 153 sites. Click a page to ope
 | [AFJV, June 2011: Boufbowl is announced](https://jeuvideo.afjv.com/news/3077_boufbowl.htm) | [[Boufbowl (video game)]] |
 | [AFJV, 2011-10-27: Boufbowl is out](https://jeuvideo.afjv.com/news/4212_boufbowl.htm) | [[Boufbowl (video game)]] |
 
+## jeuxonline.info
+
+| Page | Cited in |
+|---|---|
+| [JeuxOnLine, Boufbowl](https://www.jeuxonline.info/jeu/Boufbowl) | [[Boufbowl (video game)]] |
+| [JeuxOnLine: Dofus Pogo](https://www.jeuxonline.info/jeu/Dofus_Pogo) | [[Dofus Pogo]], [[Ebony Dofus]] |
+
 ## ludovox.fr
 
 | Page | Cited in |
@@ -3142,12 +3154,26 @@ Every web page that the notes cite: 2804 pages on 153 sites. Click a page to ope
 | [17173 (Chinese), 2014-03-26](http://news.17173.com/content/2014-03-26/20140326120302361_all.shtml) | [[Speedy Bird]] |
 | [17173 (Chinese), 2014-04-11](http://news.17173.com/content/2014-04-11/20140411114825580_all.shtml) | [[Speedy Bird]] |
 
+## play.google.com
+
+| Page | Cited in |
+|---|---|
+| [https://play.google.com/store/apps/details?id=com.ankama.krosmoz](https://play.google.com/store/apps/details?id=com.ankama.krosmoz) | [[Krosmoz app]] |
+| [Google Play: DOFUS Pogo, saved copy of June 2022](https://web.archive.org/web/20220608091417/https://play.google.com/store/apps/details?id=com.ankama.dofuspogo) (archived copy) | [[Dofus Pogo]] |
+
 ## pocketgamer.com
 
 | Page | Cited in |
 |---|---|
 | [Pocket Gamer: Dofus Touch interview, 2024-04-10](https://www.pocketgamer.com/dofus-touch/interview/) | [[Dofus Touch]] |
 | [Pocket Gamer: Antoine Thiebaut interview, 2023](https://www.pocketgamer.com/waven/antoine-thiebaut-interview/) | [[Antoine Thiebaut]], [[Antoine Thiebaut on the Waven writing team]], [[Waven]] |
+
+## scifi-universe.com
+
+| Page | Cited in |
+|---|---|
+| [SciFi-Universe: Wakfu, le jeu d'aventures](https://www.scifi-universe.com/critiques/7033/wakfu-le-jeu-d-aventures) | [[Wakfu The Adventure Game]] |
+| [SciFi-Universe: game sheet](https://www.scifi-universe.com/jeux/33614/wakfu-le-jeu-d-aventures) | [[Wakfu The Adventure Game]] |
 
 ## sephyka.com
 
@@ -3255,6 +3281,12 @@ Every web page that the notes cite: 2804 pages on 153 sites. Click a page to ope
 | Page | Cited in |
 |---|---|
 | [Behance: Joachim Leclercq, Waven](https://www.behance.net/gallery/113827921/WAVEN) | [[Waven]] |
+
+## blackgate.com
+
+| Page | Cited in |
+|---|---|
+| [Black Gate: Krosmaster Quest](https://www.blackgate.com/2017/09/03/dungeon-delving-with-colorful-characters-krosmaster-quest/) | [[Krosmaster Quest]] |
 
 ## bleedingcool.com
 
@@ -3484,17 +3516,17 @@ Every web page that the notes cite: 2804 pages on 153 sites. Click a page to ope
 |---|---|
 | [ITnews: launch release, 2011-12-14](http://itnews.com.ua/news/62590-legendarnaya-onlajn-igra-quotdofusquot-zapushhena-v-rossii) | [[Mail.Ru Group]] |
 
+## jedisjeux.net
+
+| Page | Cited in |
+|---|---|
+| [Jedisjeux: Wakfu, le jeu d'aventures](https://www.jedisjeux.net/jeu-de-societe/wakfu-le-jeu-d-aventures) | [[Wakfu The Adventure Game]] |
+
 ## jeu.video
 
 | Page | Cited in |
 |---|---|
 | [Jeu.video: interview of Camille Chafer, 2018](https://jeu.video/interview/rencontre-camille-chafer-cofondateur-dankama/) | [[Camille Chafer]], [[Camille Chafer on Waven and the flood]], [[Krosmaga]], [[Waven]], [[What flooded the world of Waven]] |
-
-## jeuxonline.info
-
-| Page | Cited in |
-|---|---|
-| [JeuxOnLine, Boufbowl](https://www.jeuxonline.info/jeu/Boufbowl) | [[Boufbowl (video game)]] |
 
 ## jeuxvideo.com
 
@@ -3543,6 +3575,12 @@ Every web page that the notes cite: 2804 pages on 153 sites. Click a page to ope
 | Page | Cited in |
 |---|---|
 | [Maxime Goulet: One More Gate](https://maximegoulet.com/one-more-gate-a-wakfu-legend/) | [[One More Gate]] |
+
+## metacritic.com
+
+| Page | Cited in |
+|---|---|
+| [Metacritic: Dofus Pogo](https://www.metacritic.com/game/dofus-pogo/) | [[Dofus Pogo]] |
 
 ## millenium.org
 
@@ -3598,12 +3636,6 @@ Every web page that the notes cite: 2804 pages on 153 sites. Click a page to ope
 |---|---|
 | [OnRPG: Wakfu interview](https://www.onrpg.com/news/wakfu-interview-what-makes-wakfu-unique/) | [[Camille Chafer]], [[WAKFU (MMORPG)]] |
 
-## play.google.com
-
-| Page | Cited in |
-|---|---|
-| [https://play.google.com/store/apps/details?id=com.ankama.krosmoz](https://play.google.com/store/apps/details?id=com.ankama.krosmoz) | [[Krosmoz app]] |
-
 ## playday.one
 
 | Page | Cited in |
@@ -3621,12 +3653,6 @@ Every web page that the notes cite: 2804 pages on 153 sites. Click a page to ope
 | Page | Cited in |
 |---|---|
 | [Wikipedia RU: Dofus](https://ru.wikipedia.org/wiki/Dofus) | [[DOFUS (MMORPG)]], [[Mail.Ru Group]] |
-
-## scifi-universe.com
-
-| Page | Cited in |
-|---|---|
-| [SciFi-Universe: Wakfu, le jeu d'aventures](https://www.scifi-universe.com/critiques/7033/wakfu-le-jeu-d-aventures) | [[Wakfu The Adventure Game]] |
 
 ## senscritique.com
 
@@ -3657,6 +3683,12 @@ Every web page that the notes cite: 2804 pages on 153 sites. Click a page to ope
 | Page | Cited in |
 |---|---|
 | [Square Enix support: change of publisher](https://support.na.square-enix.com/faqarticle.php?kid=66440&id=1527) | [[Square Enix]] |
+
+## tapsmart.com
+
+| Page | Cited in |
+|---|---|
+| [TapSmart: Micro Review: Dofus Pogo](https://www.tapsmart.com/games/micro-review-dofus-pogo-quick-fire-chick-flicking-action/) | [[Dofus Pogo]] |
 
 ## tentonhammer.com
 
@@ -3841,6 +3873,7 @@ Mostly texts from the game files, which have no web page of their own. `through 
 | DOFUS game text, “The God-King” | **missing** | [[Eliotropes]] |
 | King Tongue 1.2.4 for Android, game files | **missing** | [[King Tongue]] |
 | Krosmaster Arena 1.9.4 for Android (March 2016), game text and names of its scenes | **missing** | [[Krosmaster Arena]] |
+| Krosmaster Arena 1.9.4 game text | **missing** | [[Krosmaster Quest]] |
 | Krosmaster Arena 1.9.4, the mobile game of 2016 | **missing** | [[Lore Told by the Krosmaster Figures]] |
 | Krosmaster Arena 1.9.4, the mobile game of 2016, French text of the figure Joris - Maître | **missing** | [[Joris Jurgen]] |
 | krosmaster.com (Ankama), saved by the Internet Archive between 2015 and 2018. Each line of the table links its page | **missing** | [[Lore Told by the Krosmaster Figures]] |

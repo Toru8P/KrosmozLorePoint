@@ -1069,6 +1069,7 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[Dofus Pets]] | Dofus Pets | Питомцы Дофус (комикс) | ours | - | - |
 | [[Dofus Pets (game)]] | Dofus Pets | Питомцы Дофус (игра) | ours | - | - |
 | [[Dofus Pocket]] | Dofus Pocket | Дофус Покет | ours | - | - |
+| [[Dofus Pogo]] | Dofus Pogo | Dofus Pogo | ours | - | - |
 | [[Dofus Quest]] | Dofus Quest : Les Mains d'Eniripsa | Дофус Квест: Руки Энирипсы | ours | - | - |
 | [[Dofus Retro]] | Dofus Rétro | Дофус Ретро | ours | - | - |
 | [[DOFUS soundtracks]] | Bande originale Dofus | Музыка Дофус | ours | - | - |
@@ -1134,7 +1135,7 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[WAKFU Stories]] | WAKFU Stories | Вакфу: Истории | ours | - | - |
 | [[Wakfu TCG]] | Wakfu TCG | Вакфу (карточная игра) | ours | - | - |
 | [[Wakfu Tears of Blood]] | Wakfu, les larmes de sang | Вакфу: Кровавые слёзы | ours | - | - |
-| [[Wakfu The Adventure Game]] | Wakfu, le jeu d'aventure | Вакфу: Приключенческая игра | ours | - | - |
+| [[Wakfu The Adventure Game]] | Wakfu, le jeu d'aventures | Вакфу: Приключенческая игра | ours | - | - |
 | [[Wakfu The Brotherhood]] | Wakfu : La Confrérie | Вакфу: Братство | ours | - | - |
 | [[Wakfu The Great Wave]] | Wakfu : La Grande Vague | Вакфу: Великая Волна | dub | - | - |
 | [[Wakfu The Guardians]] | Wakfu : Les Gardiens | Вакфу: Стражи | ours | - | - |

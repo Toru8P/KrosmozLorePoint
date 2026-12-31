@@ -44,6 +44,7 @@ summary: "Feature film: Joris learns his parentage when Julith returns to Bonta"
 - [[Joris Jurgen]] is the son of [[Julith Jurgen]] and [[Jahash Jurgen]] and hosts [[Grougalorasalar]].
 - The [[Gobbowl match massacre of Bonta]].
 - The first stadium of Bonta and the [[Kerub's Temple|temple]] of the Ecaflip dimension.
+- The mobile game [[Dofus Pogo]] came out on the same day as the film.
 - Sales of about 85,000 tickets ended the planned trilogy.
 
 ## Parts

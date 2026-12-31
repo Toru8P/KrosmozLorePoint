@@ -56,6 +56,7 @@ On the [[Misty Isle]] the hero wins an Ebony Dofus that appears in a fight with 
 | 15 | Seeing the sooty Dofus, Arlemia feels something calling her in the unfathomable, and says the object seems to have always been somewhere in a corner of her mind | [[Arlemia Tchatch]] | Unknown | MMO present | official | WAKFU 1.94 game text, talk of Arlemia ([WAKFU](https://www.wakfu.com/)) |
 | 16 | After the fight the incomparable power of the hero's Ebony Dofus seems sealed, yet it still seems to hold immense darkness | The hero | Unknown | MMO present | official | WAKFU 1.94 game text, scene narration ([WAKFU](https://www.wakfu.com/)) |
 | 17 | Gazing into the new Ebony Dofus, the hero is seized by a vision of a sunny beach, which the text calls the Reminiscence | The hero | Unknown | MMO present | official | WAKFU 1.94 game text, scene narration ([WAKFU](https://www.wakfu.com/)) |
+| 18 | In the mobile game [[Dofus Pogo]], a team of [[Tofus]] hides it and defends it against hordes of monsters | [[Tofus]] | Whoever takes it will rule the [[World of Twelve]] | Unknown | reported | [JeuxOnLine: Dofus Pogo](https://www.jeuxonline.info/jeu/Dofus_Pogo) (presentation by Ankama) |
 
 ## Names and translations
 
