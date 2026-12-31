@@ -69,6 +69,15 @@ test('a picture is shown only with its credit', () => {
   assert.deepEqual(L.pictureOf("![A](<A b.png>)\n*Pictures: WAKFU 1.80, © Ankama. Not under the licence.*"), { file: 'A b.png', credit: 'WAKFU 1.80, © Ankama' });
 });
 
+test('the picture follows the chosen game, else the first one stays', () => {
+  const text = '![A](<A - WAKFU model.webp>)\n*Picture: WAKFU 1.80, © Ankama.*\n![A](<A - Waven model.webp>)\n*Picture: Waven, © Ankama.*';
+  assert.deepEqual(L.pictureOf(text, 'Waven'), { file: 'A - Waven model.webp', credit: 'Waven, © Ankama' });
+  assert.equal(L.pictureOf(text, 'DOFUS').file, 'A - WAKFU model.webp');
+  assert.equal(L.pictureOf(text).file, 'A - WAKFU model.webp');
+  const cra = read('Characters/Cra (god)/Cra (god).md');
+  assert.deepEqual(['', 'Waven', 'DOFUS'].map(g => L.pictureOf(cra, g).file), ['Cra (god) - KROSMAGA.webp', 'Cra (god) - Waven singing head model.webp', 'Cra (god) - KROSMAGA.webp']);
+});
+
 test('notes that speak of a note: sites stay out, the closest come first', () => {
   const n = (path, type, medium) => ({ path, name: path, type, fm: { type, medium }, names: [path] });
   const got = L.speakersOf('me', [n('me', 'character'), n('a', 'event'), n('b', 'event'), n('c', 'source', 'website'), n('d', 'place')], { a: { me: 1 }, b: { me: 3 }, c: { me: 1 } });

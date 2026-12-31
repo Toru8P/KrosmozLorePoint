@@ -57,7 +57,7 @@ How sure we are: the game's files name this music after Albuera and Las Aves, wi
 |---|---|---|
 | Death Parade | Only a little | Someone has lost control. There is fire in the eyes, and a call to spread the wings and fly |
 | I Fear Nothing | Well in part | Someone no longer feels like themselves and seems to be in another place. A heart lies buried under a tree, near the darkness. The singer asks for your greatest fear and your greatest dream, and longs for love |
-| Interlude | No words understood | Unknown |
+| Interlude | Unknown | Unknown |
 
 We had a speech recognition program listen to the music from the game's files, some pieces once and most of them several times, and kept what made sense. Singing is hard for such a program, so single points can be wrong. The descriptions are in our own words, because the lyrics belong to the musicians.
 

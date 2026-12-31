@@ -55,9 +55,9 @@ How sure we are: certain. The scene of Amakna holds the concert and its musician
 
 | Piece | How well it was understood | What it is about |
 |---|---|---|
-| Réminiscence | No words understood | Voices sing, but neither the words nor the language could be made out. The title means a memory that comes back |
-| Tourment | No words understood | The same. The title means torment |
-| Résilience | No words understood | The same. The title means the strength to recover |
+| Réminiscence | Unknown | Unknown. Voices sing. The title means a memory that comes back |
+| Tourment | Unknown | Unknown. Voices sing. The title means torment |
+| Résilience | Unknown | Unknown. Voices sing. The title means the strength to recover |
 
 We had a speech recognition program listen to the music from the game's files, some pieces once and most of them several times, and kept what made sense. Singing is hard for such a program, so single points can be wrong. The descriptions are in our own words, because the lyrics belong to the musicians.
 

@@ -48,7 +48,7 @@ Bands from the real world lend their music to singers and musicians who stand in
 | [[Astrub]] | The head of the goddess [[Cra (god)\|Cra]] | Canine | [[Waven - The head of Cra sings in Astrub]] |
 | [[Amakna]] | [[Green Katy]], a pianist, Green DJ and a Tofu | [[Pierre-Jean Beaudoin]] | [[Waven - Green Katy sings in Amakna]] |
 | [[Bonta]] | Six [[Whisperers]] | Mermonte | [[Waven - The Whisperer orchestra plays in Bonta]] |
-| [[Brakmar]] | A skeleton without a name | Bukowski | [[Waven - A skeleton sings in Brakmar]] |
+| [[Brakmar]] | Four skeletons without names: a singer, a guitarist, a bassist and a drummer | Bukowski | [[Waven - A skeleton band plays in Brakmar]] |
 | [[Albuera]] | Four horned musicians without names | Las Aves | [[Waven - A horned band plays in the rift of Albuera]] |
 
 What the songs are about:
@@ -56,8 +56,8 @@ What the songs are about:
 - **Astrub:** shelter in nature, a world on fire, and water that rises everywhere.
 - **Brakmar:** a lost friend, dark thoughts and guilt, and anger at a selfish person and the world.
 - **Albuera:** loss of control, and no longer feeling like oneself.
-- **Bonta:** singing and silence. Two pieces could not be understood.
-- **Amakna:** Unknown, the words could not be understood.
+- **Bonta:** singing and silence. A World Drowned in Tears and Telesphorine: Unknown.
+- **Amakna:** Unknown.
 
 The game never explains the songs, so none of this is history of the world.
 

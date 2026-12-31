@@ -56,8 +56,8 @@ How sure we are: the scene of Bonta holds the concert, and its musicians stand t
 | Piece | How well it was understood | What it is about |
 |---|---|---|
 | Sound of Thrill | Only a little | It speaks of singing and silence, and of being free to be oneself. Whoever forgets what is true will not reach this place |
-| A World Drowned in Tears | No words understood | Voices sing, but no words could be made out. Only the title speaks: a world drowned in tears |
-| Telesphorine | No words understood | Unknown |
+| A World Drowned in Tears | Unknown | Unknown. Voices sing |
+| Telesphorine | Unknown | Unknown |
 
 We had a speech recognition program listen to the music from the game's files, some pieces once and most of them several times, and kept what made sense. Singing is hard for such a program, so single points can be wrong. The descriptions are in our own words, because the lyrics belong to the musicians.
 

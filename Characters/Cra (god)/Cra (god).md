@@ -41,17 +41,17 @@ in_dofus: named
 
 ## In the games
 
-| The model in Waven | The portrait | As a floating head |
-|---|---|---|
-| ![Cra in Waven](<Cra (god) - Waven model.webp>) | ![Cra's portrait in Waven](<Cra (god) - Waven dialogue.webp>) | ![Cra in Waven, as a floating head](<Cra (god) - Waven look 2.webp>) |
-
-*Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files.*
-
-| Another look, in KROSMAGA |
+| In KROSMAGA |
 |---|
 | ![Cra in KROSMAGA, after winning a match](<Cra (god) - KROSMAGA.webp>) |
 
 *Picture: KROSMAGA, © Ankama. Not under the vault's license.*
+
+| Her giant head that sings in Astrub | With a Shushu in control of her | The portrait | As a floating head |
+|---|---|---|---|
+| ![The singing head of Cra in Waven](<Cra (god) - Waven singing head model.webp>) | ![Cra in Waven, with a Shushu in control of her](<Cra (god) - Waven model.webp>) | ![Cra's portrait in Waven](<Cra (god) - Waven dialogue.webp>) | ![Cra in Waven, as a floating head](<Cra (god) - Waven look 2.webp>) |
+
+*Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files.*
 
 ## Story
 

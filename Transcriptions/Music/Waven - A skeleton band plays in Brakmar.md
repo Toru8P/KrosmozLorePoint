@@ -16,11 +16,11 @@ status: official
 url: "https://www.deezer.com/album/514471662"
 saved_on: 2026-12-31
 source_state: online
-summary: "A skeleton with a red headband sings beside a skull that works as a loudspeaker"
+summary: "A skeleton singer and three skeleton musicians play in Brakmar"
 ---
-# Waven - A skeleton sings in Brakmar
+# Waven - A skeleton band plays in Brakmar
 
-> A skeleton with long white hair sings in [[Brakmar]].
+> A band of four skeletons plays in [[Brakmar]].
 
 ## What happened before
 
@@ -30,14 +30,16 @@ Unknown. No talk in the game tells about this concert.
 
 | | |
 |---|---|
-| Who performs it in the world | A singer without a name |
+| Who performs it in the world | A singer and three musicians without names |
 | Who made the real music | Bukowski |
 | Where it plays | Brakmar |
 | Album | [[Waven Concerts]] |
-| What you see | One singer: a skeleton with white hair and a red headband. A large skull stands before him like a loudspeaker. The game only calls him Singer |
+| What you see | Four skeletons. The singer has white hair, a red headband and a large skull in front like a loudspeaker. The guitarist wears a top hat, the bassist has black hair and a red headband, and both play instruments made of bone. The drummer has red hair and sits on a giant skull. They play on a small stage between loudspeakers shaped like coffins. The game only calls them Singer, Guitarist, Bassist and Drummer |
 | What the words are about | See below. The game shows no written words |
 
-![The singer of Brakmar](<Waven - A skeleton sings in Brakmar.webp>)
+![The singer, The guitarist, The bassist, The drummer](<Waven - A skeleton band plays in Brakmar.webp>)
+
+From left to right: the singer, the guitarist, the bassist, the drummer.
 
 *Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files.*
 
@@ -47,7 +49,7 @@ Unknown. No talk in the game tells about this concert.
 | Black Clouds | 4:16 | [YouTube](https://www.youtube.com/watch?v=jIW74imFkA4), [Apple Music](https://music.apple.com/fr/song/1717317680), [Deezer](https://www.deezer.com/track/2549663132) |
 | About You | 3:39 | [YouTube](https://www.youtube.com/watch?v=cQZlLXrP6QY), [Apple Music](https://music.apple.com/fr/song/1717317687), [Deezer](https://www.deezer.com/track/2549663142) |
 
-How sure we are: the scene of Brakmar holds the concert of Bukowski, and the singer stands in Brakmar. The game splits the music into three parts without titles. The titles come from the album.
+How sure we are: the scene of Brakmar holds the concert of Bukowski, and all four musicians stand in that scene. The game splits the music into three parts without titles. The titles come from the album.
 
 ### What the songs tell
 
@@ -66,7 +68,7 @@ None found.
 ## Why it matters
 
 - It is one of five concerts in the nations of [[Waven]].
-- The Night of the Goat is about death and mourning, and a skeleton sings it. No text says that the song tells the skeleton's own story.
+- The Night of the Goat is about death and mourning, and a skeleton sings it. No text says that the song tells the singer's own story.
 - It speaks of an apocalypse. The song does not name the [[Great Wave]].
 
 ## Sources
@@ -74,4 +76,5 @@ None found.
 - Waven game files: the concert, its place and the names of its musicians ([Waven](https://www.waven-game.com))
 - [Waven Concerts, album page on Deezer](https://www.deezer.com/album/514471662): titles, musicians and lengths
 - [Waven Concerts, playlist of the channel Ankama Audio on YouTube](https://www.youtube.com/playlist?list=PLc8h3LOqOSHW2rYrSrYcimmlH2t5yQa1W): the official videos
+- [Waven Nation of Brakmar Songs, video by the player RageFilledAni](https://www.youtube.com/watch?v=4utEjRUWC1k): shows the band on its stage in the game
 - Waven game files: the sound of the pieces, heard on 31 December 2026 ([Waven](https://www.waven-game.com))

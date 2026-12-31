@@ -34,10 +34,12 @@ A giant head came out of a rift in [[Astrub]]. [[Evangelyne]] recognises the god
 | Who made the real music | Canine |
 | Where it plays | Astrub |
 | Album | [[Waven Concerts]] |
-| What you see | The head, singing plants, birds, butterflies and a bubble of water. The game's files have a separate show for each of the four pieces, and one more setting for the flowers |
+| What you see | The head, singing plants, birds, butterflies and a bubble of water. The game's files have a separate show for each of the four pieces, and one more setting for the flowers. In the game the head glows green over a round stage in the park. Lit flowers stand around it in Nature, flames in Fire, whirls of air in the Interlude, and rain falls in Wetland |
 | What the words are about | See below. The game shows no written words |
 
-A picture of the head stands on the page of [[Cra (god)|Cra]].
+![The singing head of Cra](<Waven - The head of Cra sings in Astrub.webp>)
+
+*Picture: Waven, © Ankama. Not under the vault's license. The model was put together from the game's files.*
 
 | Piece | Length on the album | Listen (official) |
 |---|---|---|
@@ -54,12 +56,12 @@ How sure we are: certain. The scene of Astrub holds the concert, the head of Cra
 |---|---|---|
 | Nature | Well in part | A gentle voice promises shelter: tree, creatures and moonlight protect you, and the singer will be there too. Your questions have answers. The sea calls, and you are asked to come and see how beautiful it is |
 | Fire | In part | Everything is on fire, and there is no escape. Still, the singer says that all is okay, and that a new day begins |
-| Wetland | Only a little | Water rises everywhere. It all happened very fast. There is hope for a better day |
-| Interlude | Only a few words | Someone does not feel free and is in trouble |
+| Wetland | Well | Water rises everywhere, and soon there will be no air. The singer fell and could not take someone's hand. It all happened very fast. There is hope for a better day and a new green land |
+| Interlude | Well in part | The singer speaks of doubts and fears, gives thanks to someone, and feels that the heart is saved |
 
 We had a speech recognition program listen to the music from the game's files, some pieces once and most of them several times, and kept what made sense. Singing is hard for such a program, so single points can be wrong. The descriptions are in our own words, because the lyrics belong to the musicians.
 
-The words of Wetland come from the automatic subtitles of a video by a player instead.
+For Wetland and the Interlude we went by the words that a player wrote down under a video instead.
 
 ## Language differences
 
@@ -78,5 +80,6 @@ None found.
 - Waven game files: the concert, its place and the names of its musicians ([Waven](https://www.waven-game.com))
 - [Waven Concerts, album page on Deezer](https://www.deezer.com/album/514471662): titles, musicians and lengths
 - [Waven Concerts, playlist of the channel Ankama Audio on YouTube](https://www.youtube.com/playlist?list=PLc8h3LOqOSHW2rYrSrYcimmlH2t5yQa1W): the official videos
-- [Waven Astrub Song, video by the player Wivert](https://www.youtube.com/watch?v=mcxCG45ahfk): calls it the song of the goddess Cra; its automatic subtitles gave the words of Wetland
+- [Waven Astrub Song, video by the player Wivert](https://www.youtube.com/watch?v=mcxCG45ahfk): calls it the song of the goddess Cra
+- [Waven All Astrub Nation Songs, video by the player RageFilledAni](https://www.youtube.com/watch?v=-_uKIjg_iBs): shows the concert in the game, with the words as the player heard them
 - Waven game files: the sound of the pieces, heard on 31 December 2026 ([Waven](https://www.waven-game.com))

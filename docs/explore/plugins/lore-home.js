@@ -1016,8 +1016,14 @@ function factsOf(name, fm) {
   return out;
 }
 
-/** The first picture of a note, but only together with its credit: { file, credit }, or null. */
-function pictureOf(text) {
+/** The picture of a note, but only together with its credit: { file, credit }, or null. The first one out of `game`, else the first of all. */
+function pictureOf(text, game = '') {
+  if (game) for (const m of text.matchAll(/!\[[^\]]*\]\((?:<([^>]+)>|([^)\s]+))\)/g)) {
+    const file = decodeURIComponent(m[1] || m[2]);
+    if (!new RegExp(` - ${game}\\b`).test(file)) continue;
+    const under = text.slice(m.index).match(/\bPictures?: ([^\n]*?© ?[^.\n*]+)/);
+    if (under && under[1].includes(game)) return { file, credit: plainText(under[1]).trim() };
+  }
   const picture = text.match(/!\[[^\]]*\]\((?:<([^>]+)>|([^)\s]+))\)/);
   const credit = text.match(/\bPictures?: ([^\n]*?© ?[^.\n*]+)/);
   return picture && credit ? { file: decodeURIComponent(picture[1] || picture[2]), credit: plainText(credit[1]).trim() } : null;
@@ -2321,7 +2327,7 @@ class View extends LoreView {
         if (!question) continue;
         const { others, clues } = question;
         this.asked.push(note.path);
-        Object.assign(round, { note, clues, shown: 2, options: shuffled([note, ...others]), picture: pictureOf(text), given: '' });
+        Object.assign(round, { note, clues, shown: 2, options: shuffled([note, ...others]), picture: pictureOf(text, chosenGame(this.app)), given: '' });
         break;
       }
     } catch (error) { // online, when a note does not arrive
@@ -2473,7 +2479,7 @@ class View extends LoreView {
   /** Puts the picture of a character into a box and gives its credit, or draws a figure when there is none. */
   async photo(box, path) {
     const { vault, metadataCache: mc } = this.app, note = vault.getFileByPath(path);
-    const picture = note && vault.getResourcePath && pictureOf(await vault.cachedRead(note));
+    const picture = note && vault.getResourcePath && pictureOf(await vault.cachedRead(note), chosenGame(this.app));
     const file = picture && mc.getFirstLinkpathDest(picture.file, path);
     if (!file) { this.drawIcon(box, 'user'); return ''; }
     box.createEl('img', { attr: { src: vault.getResourcePath(file), alt: '' } });
@@ -2885,7 +2891,7 @@ class View extends LoreView {
     const people = this.data.notes.filter(n => n.type === 'character' && ((mc.getFileCache(vault.getFileByPath(n.path)) || {}).embeds || []).length).sort((a, b) => (known[b.path] || 0) - (known[a.path] || 0));
     const faces = [];
     for (const note of people) {
-      const picture = pictureOf(await vault.cachedRead(vault.getFileByPath(note.path)));
+      const picture = pictureOf(await vault.cachedRead(vault.getFileByPath(note.path)), chosenGame(this.app));
       if (picture) faces.push([note, picture]);
       if (faces.length === 12) break;
       if (!box.isConnected) return; // the reader has gone on
@@ -3052,7 +3058,7 @@ class NoteSide {
       const old = el.querySelector(':scope > .lore-side');
       el.toggleClass('lore-noted', !!note);
       if (!note) { if (old) old.remove(); el.removeClass('lore-slim', 'lore-shut', 'lore-props'); continue; }
-      const mark = JSON.stringify([note.path, note.fm, lang, note.used, this.plugin.guard.watched, !!this.plugin.facts_, this.plugin.lifeOf(note.path)]);
+      const mark = JSON.stringify([note.path, note.fm, lang, chosenGame(this.app), note.used, this.plugin.guard.watched, !!this.plugin.facts_, this.plugin.lifeOf(note.path)]);
       if (!old || old.dataset.mark !== mark) {
         if (old) old.remove();
         if (!old || old.dataset.path !== note.path) el.removeClass('lore-props');
@@ -3156,7 +3162,7 @@ class NoteSide {
 
   /** The picture that stands in the note, always with the credit that stands under it there. */
   async photo(box, note) {
-    const found = pictureOf(await this.plugin.textOf(note.path));
+    const found = pictureOf(await this.plugin.textOf(note.path), chosenGame(this.app));
     const file = found && this.app.metadataCache.getFirstLinkpathDest(found.file, note.path);
     if (!file || !this.app.vault.getResourcePath) return box.remove();
     box.createEl('img', { attr: { src: this.app.vault.getResourcePath(file), alt: note.names[0] } });
@@ -3262,7 +3268,7 @@ class Peek {
     const file = this.app.vault.getFileByPath(link) || this.app.metadataCache.getFirstLinkpathDest(link, '');
     const note = file && plugin.known().find(n => n.path === file.path);
     if (!note) return;
-    const found = pictureOf(await plugin.textOf(note.path));
+    const found = pictureOf(await plugin.textOf(note.path), chosenGame(this.app));
     if (this.on !== el || !el.isConnected) return; // the pointer has moved on
     const doc = el.ownerDocument, { fm } = note;
     const box = this.box = doc.body.createDiv({ cls: 'lore-peek', attr: { 'aria-hidden': 'true' } });
