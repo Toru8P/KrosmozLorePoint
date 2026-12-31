@@ -37,9 +37,11 @@ A giant head came out of a rift in [[Astrub]]. [[Evangelyne]] recognises the god
 | What you see | The head, singing plants, birds, butterflies and a bubble of water. The game's files have a separate show for each of the four pieces, and one more setting for the flowers. In the game the head glows green over a round stage in the park. Lit flowers stand around it in Nature, flames in Fire, whirls of air in the Interlude, and rain falls in Wetland |
 | What the words are about | See below. The game shows no written words |
 
-![The singing head of Cra](<Waven - The head of Cra sings in Astrub.webp>)
+| In the game, while Nature plays | The model |
+|---|---|
+| ![The head of Cra sings in the park of Astrub](<Waven - The head of Cra sings in Astrub - in the game.webp>) | ![The singing head of Cra](<Waven - The head of Cra sings in Astrub.webp>) |
 
-*Picture: Waven, © Ankama. Not under the vault's license. The model was put together from the game's files.*
+*Pictures: Waven, © Ankama. Not under the vault's license. Left: a moment from a [video by the player RageFilledAni](https://www.youtube.com/watch?v=-_uKIjg_iBs) of October 2023. Right: the model, put together from the game's files.*
 
 | Piece | Length on the album | Listen (official) |
 |---|---|---|
