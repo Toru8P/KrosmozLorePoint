@@ -56,6 +56,8 @@ A book in the game says that [[Iop (god)|Iop]] punished Brumen, for reasons that
 
 The wiki retells the comic. As a boy he loved Sacha, a young Iop. She died in a battle after Rish Claymore put the young Iops in the front line. He looked for a flower to bring her back and made a potion that worked, but her body had been burned. See [[Story of Brumen Tinctorias]].
 
+We read the last episode of the comic itself. In a tavern a woman named Tassa Ivy tells soldiers of Rish Claymore what she knows. Brumen hides in the moors from the militia of Iop. He heals people without asking for money, and they bring him what he needs to live. He stole the urn of Sacha from Claymore. What he hoped for could not be done, and he lost everything. Since then a storm of ashes shows that he is near. Tassa thinks that it is the soul of Sacha, who follows him.
+
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
@@ -68,6 +70,11 @@ The wiki retells the comic. As a boy he loved Sacha, a young Iop. She died in a 
 | 6 | Made a potion that brings back the dead, but could not use it on Sacha | [[Brumen Tinctorias]], Sacha | Her body had been burned | Unknown | reported | [Dofus RP wiki (French): Brumen Tinctorias](https://dofus-rp.fandom.com/fr/wiki/Brumen_Tinctorias), citing the comic [[Dofus Monster]] |
 | 7 | Raised from the dead several Macians killed by Rish Claymore's henchmen, says a Macian | [[Brumen Tinctorias]], Macians | The speaker believes that he meant no harm | Unknown | reported | [DOFUS quest dialogue: Memory Lapse](https://dofuswiki.fandom.com/wiki/Memory_Lapse) (game text copied on the Dofus Wiki) |
 | 8 | Has a hidden laboratory. The [[Umphialla Corporation]] wants samples and notes from it | [[Brumen Tinctorias]], Penny Sprout | It thinks that his knowledge would help many people | Unknown | reported | [DOFUS quest dialogue: Living Dead](https://dofuswiki.fandom.com/wiki/Living_Dead) (game text copied on the Dofus Wiki) |
+| 9 | Heals the people of the moors for free, and they give him things to live on, says Tassa Ivy | [[Brumen Tinctorias]], Tassa Ivy | He hides there from the militia of Iop | Unknown | official | [DOFUS Magazine 7, Spanish edition](https://www.slideshare.net/slideshow/revista-dofus-gua-para-el-dofus-de-los-hielos/49007704) (last episode of the comic) |
+| 10 | Brought the dead cat of Tassa Ivy back to life | [[Brumen Tinctorias]], Tassa Ivy | She was about to bury it | Unknown | official | [DOFUS Magazine 7, Spanish edition](https://www.slideshare.net/slideshow/revista-dofus-gua-para-el-dofus-de-los-hielos/49007704) (last episode of the comic) |
+| 11 | Stole the urn of the soldier Sacha from Rish Claymore. Six guards died | [[Brumen Tinctorias]], Sacha, Rish Claymore | He wanted to see her again | Unknown | official | [DOFUS Magazine 7, Spanish edition](https://www.slideshare.net/slideshow/revista-dofus-gua-para-el-dofus-de-los-hielos/49007704) (last episode of the comic) |
+| 12 | A storm of ashes shows that he is near. Tassa thinks that it is the soul of Sacha, others call it his curse | [[Brumen Tinctorias]], Sacha | Unknown | After the theft of the urn | official | [DOFUS Magazine 7, Spanish edition](https://www.slideshare.net/slideshow/revista-dofus-gua-para-el-dofus-de-los-hielos/49007704) (last episode of the comic) |
+| 13 | Wanted peace, which would weaken the influence of the god [[Iop (god)\|Iop]]. The god took it for an attack on the cosmic order. The speaker adds that this may be only what Rish Claymore made of it | [[Brumen Tinctorias]], [[Iop (god)]], Rish Claymore | In memory of Sacha | Unknown | official | [DOFUS Magazine 7, Spanish edition](https://www.slideshare.net/slideshow/revista-dofus-gua-para-el-dofus-de-los-hielos/49007704) (last episode of the comic) |
 
 ## Names and translations
 
@@ -87,7 +94,7 @@ None found.
 
 ## Not known
 
-- Why [[Iop (god)|Iop]] punished him. The book calls the reasons unclear.
+- Why [[Iop (god)|Iop]] punished him. The book calls the reasons unclear. The comic gives one, but doubts it itself.
 - His fate.
 
 ## Sources
@@ -96,5 +103,6 @@ None found.
 - [Wanted: Brumen Tinctorias](https://api.dofusdb.fr/documents/68) (DOFUS book, via DofusDB)
 - DOFUS 1.24 (July 2008) game text, the quest “Find Brumen Tinctorias” ([DOFUS](https://www.dofus.com/))
 - [Dofus RP wiki (French): Brumen Tinctorias](https://dofus-rp.fandom.com/fr/wiki/Brumen_Tinctorias), citing the comic [[Dofus Monster]]: the story of the comic
+- [DOFUS Magazine 7, Spanish edition](https://www.slideshare.net/slideshow/revista-dofus-gua-para-el-dofus-de-los-hielos/49007704) (last episode of the comic): his life in the moors, the urn, the storm of ashes
 - [DOFUS quest dialogue: Memory Lapse](https://dofuswiki.fandom.com/wiki/Memory_Lapse) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: Living Dead](https://dofuswiki.fandom.com/wiki/Living_Dead) (game text copied on the Dofus Wiki)

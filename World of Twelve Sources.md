@@ -4,7 +4,7 @@ type: generated
 ---
 # World of Twelve Sources
 
-Every work set in the World of Twelve, with a link to its specification. Canon level: main 27, side 45, unclear 23, parody 7. The canon level is our reading unless the note names an official statement.
+Every work set in the World of Twelve, with a link to its specification. Canon level: main 27, side 46, unclear 23, parody 7. The canon level is our reading unless the note names an official statement.
 
 *Written by `_tools/build_vault.py`. Change the notes, not this page.*
 
@@ -76,6 +76,7 @@ Every work set in the World of Twelve, with a link to its specification. Canon l
 | 2016-02-03 | [[Dofus Book 1 - Julith]] | Dofus, livre I : Julith | film | main | 400, with the war of the cities before it | Feature film: Joris learns his parentage when Julith returns to Bonta | Unknown |
 | 2016-02-03 | [[Dofus Pogo]] | Dofus Pogo | video game | side | Unknown | Free mobile game of the film Julith: Tofus defend the Ebony Dofus against waves of monsters. | Unknown |
 | 2016-07-21 | [[Dofus Touch]] | Dofus Touch | mmorpg | side | Age of the Dofus (no single year read for this work) | Mobile version of DOFUS, based on an earlier state of the game and since diverged. | Unknown |
+| 2017-02-17 | [[GAMAKNA]] | GAMAKNA | website | side | Unknown | Free digital magazine by Ankama about all its works, 2017 to 2018, no longer online. | Unknown |
 | 2017-02-22 | [[Krosmaga]] | Krosmaga | video game | unclear | Unknown | Tower-defence card game in which the player is a god and fights with creatures. | http://www.krosmaga.com |
 | 2017-07-03 | [[Dofus Pets (game)]] | Dofus Pets | video game | parody | Unknown | Mobile game in which you raise a creature of Otomai from the egg. | Unknown |
 | 2018 | [[Wakfu The Brotherhood]] | Wakfu : La Confrérie | video game | side | 981 | Small mobile skill game retelling the first season of the Wakfu series. | Unknown |

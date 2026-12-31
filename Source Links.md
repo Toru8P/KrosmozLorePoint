@@ -4,7 +4,7 @@ type: generated
 ---
 # Source Links
 
-Every web page that the notes cite: 2812 pages on 157 sites. Click a page to open it, or a note to see what was taken from it. Look here first to see whether a site was used before. *Kind*: `Ankama` = a site of the publisher, `staff blog` = Tot's own blog, `fan site` = has a note in `Community/`, `not used` = a site we chose not to use, `other` = not sorted by us. For the works themselves see [[World of Twelve Sources]].
+Every web page that the notes cite: 2828 pages on 159 sites. Click a page to open it, or a note to see what was taken from it. Look here first to see whether a site was used before. *Kind*: `Ankama` = a site of the publisher, `staff blog` = Tot's own blog, `fan site` = has a note in `Community/`, `not used` = a site we chose not to use, `other` = not sorted by us. For the works themselves see [[World of Twelve Sources]].
 
 *Written by `_tools/build_vault.py`. Change the notes, not this page.*
 
@@ -21,11 +21,11 @@ Every web page that the notes cite: 2812 pages on 157 sites. Click a page to ope
 | [wakfu.wiki.gg](https://wakfu.wiki.gg/) | fan site | [[Wakfu wiki (wiki.gg)]] | [[#wakfu.wiki.gg\|73]] | 147 | The largest and most active English Wakfu wiki. |
 | [fr.wikipedia.org](https://fr.wikipedia.org/) | other | - | [[#fr.wikipedia.org\|60]] | 196 | - |
 | [youtube.com](https://www.youtube.com/) | other | - | [[#youtube.com\|56]] | 25 | - |
-| [dofus.com](https://www.dofus.com/) | Ankama | [[Dofus RP lore forum]] | [[#dofus.com\|47]] | 212 | The official French forum section where role-players collect background and theories. |
-| [wakfu.com](https://www.wakfu.com/) | Ankama | [[General lore thread]] | [[#wakfu.com\|47]] | 1169 | A pinned English forum thread of 135 pages, 2013 onward, where an Ankama writer answered questions. |
+| [dofus.com](https://www.dofus.com/) | Ankama | [[Dofus RP lore forum]] | [[#dofus.com\|52]] | 214 | The official French forum section where role-players collect background and theories. |
+| [wakfu.com](https://www.wakfu.com/) | Ankama | [[General lore thread]] | [[#wakfu.com\|49]] | 1170 | A pinned English forum thread of 135 pages, 2013 onward, where an Ankama writer answered questions. |
 | [wtcg-return.fr](https://www.wtcg-return.fr/) | other | - | [[#wtcg-return.fr\|37]] | 15 | - |
+| [dofus.jeuxonline.info](https://dofus.jeuxonline.info/) | other | - | [[#dofus.jeuxonline.info\|31]] | 50 | - |
 | [krosmaster.com](http://www.krosmaster.com/) | other | - | [[#krosmaster.com\|28]] | 18 | - |
-| [dofus.jeuxonline.info](https://dofus.jeuxonline.info/) | other | - | [[#dofus.jeuxonline.info\|27]] | 48 | - |
 | [music.apple.com](https://music.apple.com/) | other | - | [[#music.apple.com\|18]] | 8 | - |
 | [totaime.wordpress.com](https://totaime.wordpress.com/) | staff blog | - | [[#totaime.wordpress.com\|18]] | 23 | - |
 | [ankama-shop.com](https://www.ankama-shop.com/) | Ankama | - | [[#ankama-shop.com\|17]] | 28 | - |
@@ -33,10 +33,10 @@ Every web page that the notes cite: 2812 pages on 157 sites. Click a page to ope
 | [krozmotion.com](https://www.krozmotion.com/en/) | fan site | [[Krozmotion]] | [[#krozmotion.com\|10]] | 16 | A fan news site on Ankama in French, English and Spanish. |
 | [ankama.com](https://www.ankama.com/) | Ankama | - | [[#ankama.com\|9]] | 8 | - |
 | [bedetheque.com](https://www.bedetheque.com/) | other | - | [[#bedetheque.com\|9]] | 23 | - |
+| [krosmaga.com](https://www.krosmaga.com/) | other | - | [[#krosmaga.com\|9]] | 7 | - |
 | [ashes.wakfulesgardiens.com](https://ashes.wakfulesgardiens.com/en/home) | fan site | [[ASHES]] | [[#ashes.wakfulesgardiens.com\|8]] | 3 | A fan project that rebuilt the closed game Wakfu The Guardians, with a wiki about its story. |
 | [en.wikipedia.org](https://en.wikipedia.org/) | other | - | [[#en.wikipedia.org\|8]] | 110 | - |
 | [gamosaurus.com](https://www.gamosaurus.com/) | other | - | [[#gamosaurus.com\|8]] | 27 | - |
-| [krosmaga.com](http://www.krosmaga.com/) | other | - | [[#krosmaga.com\|8]] | 6 | - |
 | [otakia.com](https://www.otakia.com/) | other | - | [[#otakia.com\|7]] | 18 | - |
 | [store.steampowered.com](https://store.steampowered.com/) | other | - | [[#store.steampowered.com\|5]] | 221 | - |
 | [boardgamegeek.com](https://boardgamegeek.com/) | other | - | [[#boardgamegeek.com\|4]] | 8 | - |
@@ -56,6 +56,7 @@ Every web page that the notes cite: 2812 pages on 157 sites. Click a page to ope
 | [icv2.com](https://icv2.com/) | other | - | [[#icv2.com\|3]] | 4 | - |
 | [mmorpg.com](https://www.mmorpg.com/) | other | - | [[#mmorpg.com\|3]] | 4 | - |
 | [newtales.com](https://www.newtales.com/) | other | - | [[#newtales.com\|3]] | 2 | - |
+| [nokazu.com](https://nokazu.com/) | other | - | [[#nokazu.com\|3]] | 3 | - |
 | [prnewswire.com](https://www.prnewswire.com/) | other | - | [[#prnewswire.com\|3]] | 1 | - |
 | [wakfu.jeuxonline.info](https://wakfu.jeuxonline.info/) | fan site | [[JeuxOnLine Dofus and Wakfu portals]] | [[#wakfu.jeuxonline.info\|3]] | 3 | French press-style portals with old news and articles on both games. |
 | [wakfulesgardiens.fandom.com](https://wakfulesgardiens.fandom.com/) | other | - | [[#wakfulesgardiens.fandom.com\|3]] | 1 | - |
@@ -80,6 +81,7 @@ Every web page that the notes cite: 2812 pages on 157 sites. Click a page to ope
 | [allocine.fr](https://www.allocine.fr/) | other | - | [[#allocine.fr\|1]] | 2 | - |
 | [allthetropes.org](https://allthetropes.org/) | other | - | [[#allthetropes.org\|1]] | 1 | - |
 | [animenewsnetwork.com](https://www.animenewsnetwork.com/) | other | - | [[#animenewsnetwork.com\|1]] | 1 | - |
+| [ankama-group.com](http://www.ankama-group.com/) | other | - | [[#ankama-group.com\|1]] | 1 | - |
 | [apk4fun.com](https://www.apk4fun.com/) | other | - | [[#apk4fun.com\|1]] | 12 | - |
 | [apps.apple.com](https://apps.apple.com/) | other | - | [[#apps.apple.com\|1]] | 1 | - |
 | [artstation.com](https://www.artstation.com/) | other | - | [[#artstation.com\|1]] | 1 | - |
@@ -143,7 +145,6 @@ Every web page that the notes cite: 2812 pages on 157 sites. Click a page to ope
 | [monster-slaughter.com](https://www.monster-slaughter.com/) | other | - | [[#monster-slaughter.com\|1]] | 1 | - |
 | [myfigurecollection.net](https://myfigurecollection.net/) | other | - | [[#myfigurecollection.net\|1]] | 2 | - |
 | [nintendo.com](https://www.nintendo.com/) | other | - | [[#nintendo.com\|1]] | 1 | - |
-| [nokazu.com](https://nokazu.com/) | other | - | [[#nokazu.com\|1]] | 1 | - |
 | [ntamak.artstation.com](https://ntamak.artstation.com/) | other | - | [[#ntamak.artstation.com\|1]] | 2 | - |
 | [onrpg.com](https://www.onrpg.com/) | other | - | [[#onrpg.com\|1]] | 2 | - |
 | [playday.one](https://playday.one/) | other | - | [[#playday.one\|1]] | 4 | - |
@@ -152,6 +153,7 @@ Every web page that the notes cite: 2812 pages on 157 sites. Click a page to ope
 | [senscritique.com](https://www.senscritique.com/) | other | - | [[#senscritique.com\|1]] | 1 | - |
 | [sfmag.net](https://www.sfmag.net/) | other | - | [[#sfmag.net\|1]] | 3 | - |
 | [simonandschuster.com](https://www.simonandschuster.com/) | other | - | [[#simonandschuster.com\|1]] | 1 | - |
+| [slideshare.net](https://www.slideshare.net/) | other | - | [[#slideshare.net\|1]] | 2 | - |
 | [staticns.ankama.com](https://staticns.ankama.com/) | Ankama | - | [[#staticns.ankama.com\|1]] | 3 | - |
 | [support.na.square-enix.com](https://support.na.square-enix.com/) | other | - | [[#support.na.square-enix.com\|1]] | 1 | - |
 | [tapsmart.com](https://www.tapsmart.com/) | other | - | [[#tapsmart.com\|1]] | 1 | - |
@@ -2521,8 +2523,12 @@ Every web page that the notes cite: 2812 pages on 157 sites. Click a page to ope
 | [thread](https://www.dofus.com/en/forum/1065-off-topic-discussion/327427-let-discuss-anything-eliatropes-eliotropes) | [[Eliotropes as echoes of Yugo]], [[Is Yugo a god]], [[Mechasms as children of the Stasis dragon]], [[Qilby stole the Eliacube to save his people]] |
 | [DOFUS forum: Dofus moves to Ankama's management (read as a search excerpt)](https://www.dofus.com/en/forum/1096-nomarow-%D0%BD%D0%B8%D0%B3%D1%80%D1%83%D1%81%D1%82/238456-%D0%B4%D0%BE%D1%84%D1%83%D1%81-%D0%BF%D0%B5%D1%80%D0%B5%D1%85%D0%BE%D0%B4%D0%B8%D1%82-%D0%BF%D0%BE%D0%B4-%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8-ankama) | [[Mail.Ru Group]] |
 | [https://www.dofus.com/en/forum/2-general-discussion/319789-keeping-track-story](https://www.dofus.com/en/forum/2-general-discussion/319789-keeping-track-story) | [[N was retconned out of the canon]], [[The Dofus manga as the cause of timeline errors]] |
+| [DOFUS forum, 2016](https://www.dofus.com/en/forum/2-general-discussion/322216-can-i-subscribe-dofus-magazine) | [[Dofus Mag]] |
 | [DOFUS news: DOFUS on Unity, artistic direction](https://www.dofus.com/en/mmorpg/news/announcements/1713040-dofus-unity-artistic-direction) | [[Dofus 3]], [[Lorko]] |
 | [DOFUS news: the Krosmoz exhibition in Annecy](https://www.dofus.com/en/mmorpg/news/announcements/1767751-krosmoz-annecy-ankama-sketch-saga) | [[Krosmoz 25th Anniversary Artbook]] |
+| [26 June 2012](https://www.dofus.com/en/mmorpg/news/announcements/290216-dofus-mag-1-available-now) | [[Dofus Mag]] |
+| [Issue 8](https://www.dofus.com/en/mmorpg/news/announcements/405220-dofus-mag-8-available-now) | [[Dofus Mag]] |
+| [DOFUS news, 17 February 2017](https://www.dofus.com/en/mmorpg/news/announcements/624489-gamakna-digital-magazine-ankama-universes) | [[GAMAKNA]] |
 | [DOFUS devblog: Crocuzko Island](https://www.dofus.com/en/mmorpg/news/devblog/tickets/1008591-crocuzko-island) | [[DOFUS adds the Vulbis quest and Crocuzko]], [[DOFUS Touch has Orado Island]] |
 | [DOFUS devblog: The Four Horsemen of the Eliocalypse](https://www.dofus.com/en/mmorpg/news/devblog/tickets/1071584-devblog-four-horsemen-eliocalypse) | [[Ankama team on the first Eliocalypse chapter]], [[DOFUS starts the temporal anomalies]], [[Eliocalypse]] |
 | [DOFUS devblog: A New Day for Pandala](https://www.dofus.com/en/mmorpg/news/devblog/tickets/1200540-new-day-pandala) | [[Pandala]], [[Pandala Island Rework]] |
@@ -2564,6 +2570,7 @@ Every web page that the notes cite: 2812 pages on 157 sites. Click a page to ope
 | [DOFUS patch notes: 2.46](https://www.dofus.com/fr/mmorpg/actualites/maj/860219-cite-mercenaires) | [[DOFUS rebuilds Astrub as a mercenary city]] |
 | [DOFUS patch notes: 2.49](https://www.dofus.com/fr/mmorpg/actualites/maj/940032-songes-infinis) | [[DOFUS adds the Ebony Dofus]] |
 | [DOFUS patch notes: 2.51](https://www.dofus.com/fr/mmorpg/actualites/maj/986122-eliocalypse-resonance) | [[DOFUS starts the temporal anomalies]] |
+| [DOFUS news, 5 September 2024](https://www.dofus.com/fr/mmorpg/actualites/news/1737206-dofus-mag-20-ans) | [[Dofus Mag]] |
 
 ## wakfu.com
 
@@ -2574,6 +2581,8 @@ Every web page that the notes cite: 2812 pages on 157 sites. Click a page to ope
 | [Ankama forum: Wakfu China migration](https://www.wakfu.com/en/forum/36-technical-issues/198143-migration-wakfu-china-faq) | [[Speedy Bird]] |
 | [announcement](https://www.wakfu.com/en/forum/533-news/177816-q-eliotrope-lore) | [[Ankama on the Eliotrope questions]], [[Eliotrope lore Q&A of 2014]], [[Eliotropes as echoes of Yugo]], [[Eliotropes born by accident or older than Xelor's Clock]], [[Eliotropes changed the timeline]], [[RyF on Corvus Corbeau]], [[RyF on demigods and godhood]], [[RyF on Otomai in the Wakfu era]], [[RyF on the gods concept art]], [[RyF on the Harebourg and Dragon Pig story]], [[RyF on the primordial Dofus staying with Ogrest]] |
 | [Source](https://www.wakfu.com/en/forum/533-news/245731-wakfu-s5-season-talk-episode-one-online) | [[Ankama on the unanswered season 5 questions]] |
+| [WAKFU forum: Wakfu Mag 2](https://www.wakfu.com/en/forum/533-news/47683-wakfu-mag-2-preview-foggernauts-article) | [[Wakfu Mag]] |
+| [Wakfu Mag 3](https://www.wakfu.com/en/forum/533-news/56023-wakfu-mag-3-now-available) | [[Wakfu Mag]] |
 | [Official Wakfu forum: General lore thread](https://www.wakfu.com/en/forum/537-general-discussions/140261-general-lore-thread) | [[Corvus Corbeau]], [[Eliotropes as echoes of Yugo]], [[Harebourg and the Dragon Pig]], [[RyF in the General lore thread]], [[Where the Xelor god's schemer line leads]] |
 | [https://www.wakfu.com/en/forum/537-general-discussions/140261-general-lore-thread?page=16](https://www.wakfu.com/en/forum/537-general-discussions/140261-general-lore-thread?page=16) | [[RyF on demigods and godhood]], [[RyF on Otomai in the Wakfu era]], [[RyF on the Harebourg and Dragon Pig story]], [[RyF on the primordial Dofus staying with Ogrest]] |
 | [https://www.wakfu.com/en/forum/537-general-discussions/140261-general-lore-thread?page=85](https://www.wakfu.com/en/forum/537-general-discussions/140261-general-lore-thread?page=85) | [[RyF on the gods concept art]] |
@@ -2659,6 +2668,42 @@ Every web page that the notes cite: 2812 pages on 157 sites. Click a page to ope
 | [Wakfu TCG, card “Ulgrude, Protecteur de Martalo” of the set Pandala](https://www.wtcg-return.fr/cartes/pandala/ulgrude-protecteur-de-martalo) | [[Lore Told by the Wakfu TCG Cards]], [[Ulgrude]] |
 | [Wakfu TCG Return: list of sets](https://www.wtcg-return.fr/extensions/liste) | [[Lore Told by the Wakfu TCG Cards]], [[Wakfu TCG]] |
 
+## dofus.jeuxonline.info
+
+| Page | Cited in |
+|---|---|
+| [JeuxOnLine: Dofus Mag 3](https://dofus.jeuxonline.info/actualite/18212/dofus-mag-3-kiosques-15-avril) | [[Dofus Mag]] |
+| [JeuxOnline, Inside Ankama on Goultard](https://dofus.jeuxonline.info/actualite/27107/inside-ankama-hors-serie-goultard) | [[Fafah Togora]], [[Goultard the Barbarian]], [[Kim Etinoff]], [[Kuri (director)]] |
+| [JeuxOnLine, 2011-02-13](https://dofus.jeuxonline.info/actualite/30057/maximini-projet-transmedia-ankama) | [[MaxiMini]] |
+| [JeuxOnline: Roublards et Zobals disponibles pour tous](https://dofus.jeuxonline.info/actualite/30652/roublards-zobals-disponibles) | [[DOFUS adds Rogues and Masqueraiders]], [[Masqueraiders]], [[Rogues]] |
+| [JeuxOnline: MàJ 2.40 Brutal Canin](https://dofus.jeuxonline.info/actualite/52157/maj-240-brutal-canin) | [[DOFUS adds Ouginaks]], [[Ouginaks]] |
+| [issue 3](https://dofus.jeuxonline.info/actualite/53167/gamakna-3-disponible) | [[GAMAKNA]] |
+| [JeuxOnline: update 2.43](https://dofus.jeuxonline.info/actualite/53195/maj-243-ilyzaelle-dofus-ivoire) | [[DOFUS adds Ilyzaelle and the Ivory Dofus]], [[Ilyzaelle]] |
+| [JeuxOnline: Temporis](https://dofus.jeuxonline.info/actualite/54352/serveur-temporis-informations-preinscriptions) | [[Temporis]] |
+| [JeuxOnline: Temporis opening](https://dofus.jeuxonline.info/actualite/54396/serveurs-temporis-ouverture-portes) | [[Temporis]] |
+| [issue 8](https://dofus.jeuxonline.info/actualite/54732/gamakna-8-disponible-voici-resume) | [[GAMAKNA]] |
+| [issue 10](https://dofus.jeuxonline.info/actualite/55674/gamakna-10-ultime-edition-disponible) | [[GAMAKNA]] |
+| [JeuxOnline: Temporis 3](https://dofus.jeuxonline.info/actualite/56586/dofus-pre-inscriptions-ouvertes-temporis-saison-3) | [[Temporis]] |
+| [JeuxOnLine: interview of Logan, 2019](https://dofus.jeuxonline.info/actualite/56783/interview-quinzaine-logan-producer-dofus) | [[DOFUS (MMORPG)]], [[Logan (producer)]], [[Logan on the Eliocalypse arc]] |
+| [JeuxOnLine: Anthony Roux on Ankama's projects](https://dofus.jeuxonline.info/actualite/56937/projets-ankama-anthony-roux-prend-parole) | [[DOFUS Retro restores the old game]], [[Krosmaga]], [[Tot on his blog not being a set of promises]] |
+| [JeuxOnLine, 5 June 2020](https://dofus.jeuxonline.info/actualite/58010/refonte-ile-pandala-premieres-informations) | [[Akwadala]], [[DOFUS reworks Pandala]], [[Feudala]], [[Plantala]], [[Terrdala]] |
+| [JeuxOnline: update 2.56](https://dofus.jeuxonline.info/actualite/58048/mise-jour-256-refonte-pandala-resume-informations) | [[DOFUS reworks Pandala]], [[Orukam]], [[Pandala Island Rework]], [[Which Dofus belongs to Pandala's dragon]] |
+| [JeuxOnline: update 2.57](https://dofus.jeuxonline.info/actualite/58445/dofus-257-presentation-mise-jour-grobe-beta-8-septembre) | [[DOFUS reworks Pandala]], [[Dorigami]] |
+| [JeuxOnline: Temporis 6](https://dofus.jeuxonline.info/actualite/60165/dofus-temporis-6-informations-nouvelle-saison) | [[Temporis]] |
+| [JeuxOnline: Osatopia Temporis VII](https://dofus.jeuxonline.info/actualite/61336/nouvelle-experience-dofus-osatopia-temporis-vii) | [[Osatopia]], [[Temporis]] |
+| [JeuxOnline: Almanax et Mérydes](https://dofus.jeuxonline.info/article/11508/almanax-merydes) | [[Almanax]] |
+| [JeuxOnline: Divine Dimensions](https://dofus.jeuxonline.info/article/14043/dimensions-divines) | [[DOFUS adds the Osamodas Dimension]], [[DOFUS opens the Divine Dimensions]], [[Opening of Srambad]] |
+| [JeuxOnLine interview of Tot, 2008-06-21](https://dofus.jeuxonline.info/article/2048/projets-ankama-interview-tot) | [[Did Sacrier and Ecaflip merge]], [[Ecaflip (god)]], [[Gods]], [[Osamodas (god)]], [[Tot]], [[Tot on the gods in WAKFU (2006)]], [[Tot on the open world he planned for WAKFU]], [[WAKFU dropped the Ecrieur fusion]] |
+| [JeuxOnLine, Tot's first WAKFU sketches](https://dofus.jeuxonline.info/article/2182/wakfu-premiers-croquis-tot) | [[Divine faith]], [[Tot on the gods in WAKFU (2006)]], [[WAKFU dropped the Ecrieur fusion]] |
+| [November 2006](https://dofus.jeuxonline.info/article/3007) | [[Tot]], [[Tot on the open world he planned for WAKFU]] |
+| [list of interviews](https://dofus.jeuxonline.info/article/47/interviews) | [[Tot on the gods in WAKFU (2006)]] |
+| [JeuxOnLine interviews 2004](https://dofus.jeuxonline.info/article/48) | [[Tot]] |
+| [JeuxOnline: Hyrkul le Tendancieux](https://dofus.jeuxonline.info/article/7762/hyrkul-tendancieux) | [[Hyrkul le tendancieux]] |
+| [JeuxOnline: Goultard le Barbare](https://dofus.jeuxonline.info/article/7944/goultard-barbare) | [[Goultard the Barbarian]] |
+| [JeuxOnline: DOFUS over time](https://dofus.jeuxonline.info/article/8593/dofus-fil-temps) | [[Arrival of the Ouginaks]], [[DOFUS adds Ilyzaelle and the Ivory Dofus]], [[DOFUS opens the Divine Dimensions]], [[Kanigroula]], [[Submerged Sufokia]] |
+| [JeuxOnLine: interview of lichen, part 2](https://dofus.jeuxonline.info/article/9601/interview-communautaire-lichen-2) | [[Lichen]], [[Lichen on telling the story of Frigost]] |
+| [JeuxOnLine: interview of lichen, part 1](https://dofus.jeuxonline.info/article/9602/interview-communautaire-lichen-1) | [[DOFUS (MMORPG)]], [[Lichen]] |
+
 ## krosmaster.com
 
 | Page | Cited in |
@@ -2691,38 +2736,6 @@ Every web page that the notes cite: 2812 pages on 157 sites. Click a page to ope
 | [krosmaster.com (Ankama, archived): Rugerdas Merkator](https://web.archive.org/web/20171106005725/http://www.krosmaster.com/fr/figurines/46-kristombo) (archived copy) | [[Lore Told by the Krosmaster Figures]], [[Merkator]] |
 | [Globule la Crapule](https://web.archive.org/web/20181113081918/http://www.krosmaster.com/fr/figurines/27-clot-crapulous) (archived copy) | [[Lore Told by the Krosmaster Figures]] |
 | [Dani O'Shun](https://web.archive.org/web/20181113082426/http://www.krosmaster.com/fr/figurines/18-dani-o-shun) (archived copy) | [[Lore Told by the Krosmaster Figures]] |
-
-## dofus.jeuxonline.info
-
-| Page | Cited in |
-|---|---|
-| [JeuxOnline, Inside Ankama on Goultard](https://dofus.jeuxonline.info/actualite/27107/inside-ankama-hors-serie-goultard) | [[Fafah Togora]], [[Goultard the Barbarian]], [[Kim Etinoff]], [[Kuri (director)]] |
-| [JeuxOnLine, 2011-02-13](https://dofus.jeuxonline.info/actualite/30057/maximini-projet-transmedia-ankama) | [[MaxiMini]] |
-| [JeuxOnline: Roublards et Zobals disponibles pour tous](https://dofus.jeuxonline.info/actualite/30652/roublards-zobals-disponibles) | [[DOFUS adds Rogues and Masqueraiders]], [[Masqueraiders]], [[Rogues]] |
-| [JeuxOnline: MàJ 2.40 Brutal Canin](https://dofus.jeuxonline.info/actualite/52157/maj-240-brutal-canin) | [[DOFUS adds Ouginaks]], [[Ouginaks]] |
-| [JeuxOnline: update 2.43](https://dofus.jeuxonline.info/actualite/53195/maj-243-ilyzaelle-dofus-ivoire) | [[DOFUS adds Ilyzaelle and the Ivory Dofus]], [[Ilyzaelle]] |
-| [JeuxOnline: Temporis](https://dofus.jeuxonline.info/actualite/54352/serveur-temporis-informations-preinscriptions) | [[Temporis]] |
-| [JeuxOnline: Temporis opening](https://dofus.jeuxonline.info/actualite/54396/serveurs-temporis-ouverture-portes) | [[Temporis]] |
-| [JeuxOnline: Temporis 3](https://dofus.jeuxonline.info/actualite/56586/dofus-pre-inscriptions-ouvertes-temporis-saison-3) | [[Temporis]] |
-| [JeuxOnLine: interview of Logan, 2019](https://dofus.jeuxonline.info/actualite/56783/interview-quinzaine-logan-producer-dofus) | [[DOFUS (MMORPG)]], [[Logan (producer)]], [[Logan on the Eliocalypse arc]] |
-| [JeuxOnLine: Anthony Roux on Ankama's projects](https://dofus.jeuxonline.info/actualite/56937/projets-ankama-anthony-roux-prend-parole) | [[DOFUS Retro restores the old game]], [[Krosmaga]], [[Tot on his blog not being a set of promises]] |
-| [JeuxOnLine, 5 June 2020](https://dofus.jeuxonline.info/actualite/58010/refonte-ile-pandala-premieres-informations) | [[Akwadala]], [[DOFUS reworks Pandala]], [[Feudala]], [[Plantala]], [[Terrdala]] |
-| [JeuxOnline: update 2.56](https://dofus.jeuxonline.info/actualite/58048/mise-jour-256-refonte-pandala-resume-informations) | [[DOFUS reworks Pandala]], [[Orukam]], [[Pandala Island Rework]], [[Which Dofus belongs to Pandala's dragon]] |
-| [JeuxOnline: update 2.57](https://dofus.jeuxonline.info/actualite/58445/dofus-257-presentation-mise-jour-grobe-beta-8-septembre) | [[DOFUS reworks Pandala]], [[Dorigami]] |
-| [JeuxOnline: Temporis 6](https://dofus.jeuxonline.info/actualite/60165/dofus-temporis-6-informations-nouvelle-saison) | [[Temporis]] |
-| [JeuxOnline: Osatopia Temporis VII](https://dofus.jeuxonline.info/actualite/61336/nouvelle-experience-dofus-osatopia-temporis-vii) | [[Osatopia]], [[Temporis]] |
-| [JeuxOnline: Almanax et Mérydes](https://dofus.jeuxonline.info/article/11508/almanax-merydes) | [[Almanax]] |
-| [JeuxOnline: Divine Dimensions](https://dofus.jeuxonline.info/article/14043/dimensions-divines) | [[DOFUS adds the Osamodas Dimension]], [[DOFUS opens the Divine Dimensions]], [[Opening of Srambad]] |
-| [JeuxOnLine interview of Tot, 2008-06-21](https://dofus.jeuxonline.info/article/2048/projets-ankama-interview-tot) | [[Did Sacrier and Ecaflip merge]], [[Ecaflip (god)]], [[Gods]], [[Osamodas (god)]], [[Tot]], [[Tot on the gods in WAKFU (2006)]], [[Tot on the open world he planned for WAKFU]], [[WAKFU dropped the Ecrieur fusion]] |
-| [JeuxOnLine, Tot's first WAKFU sketches](https://dofus.jeuxonline.info/article/2182/wakfu-premiers-croquis-tot) | [[Divine faith]], [[Tot on the gods in WAKFU (2006)]], [[WAKFU dropped the Ecrieur fusion]] |
-| [November 2006](https://dofus.jeuxonline.info/article/3007) | [[Tot]], [[Tot on the open world he planned for WAKFU]] |
-| [list of interviews](https://dofus.jeuxonline.info/article/47/interviews) | [[Tot on the gods in WAKFU (2006)]] |
-| [JeuxOnLine interviews 2004](https://dofus.jeuxonline.info/article/48) | [[Tot]] |
-| [JeuxOnline: Hyrkul le Tendancieux](https://dofus.jeuxonline.info/article/7762/hyrkul-tendancieux) | [[Hyrkul le tendancieux]] |
-| [JeuxOnline: Goultard le Barbare](https://dofus.jeuxonline.info/article/7944/goultard-barbare) | [[Goultard the Barbarian]] |
-| [JeuxOnline: DOFUS over time](https://dofus.jeuxonline.info/article/8593/dofus-fil-temps) | [[Arrival of the Ouginaks]], [[DOFUS adds Ilyzaelle and the Ivory Dofus]], [[DOFUS opens the Divine Dimensions]], [[Kanigroula]], [[Submerged Sufokia]] |
-| [JeuxOnLine: interview of lichen, part 2](https://dofus.jeuxonline.info/article/9601/interview-communautaire-lichen-2) | [[Lichen]], [[Lichen on telling the story of Frigost]] |
-| [JeuxOnLine: interview of lichen, part 1](https://dofus.jeuxonline.info/article/9602/interview-communautaire-lichen-1) | [[DOFUS (MMORPG)]], [[Lichen]] |
 
 ## music.apple.com
 
@@ -2857,6 +2870,20 @@ Every web page that the notes cite: 2812 pages on 157 sites. Click a page to ope
 | [Bedetheque: Dofus Monster](https://www.bedetheque.com/serie-16937-BD-Dofus-Monster.html) | [[Crounchann]], [[Dofus Monster]], [[Faouz.b]], [[Gilles Aris]], [[Jonat]], [[Mig]], [[oTTami]], [[Saturax]], [[Tom Gobart]] |
 | [Bedetheque: Dofus Pets](https://www.bedetheque.com/serie-57057-BD-Dofus-Pets.html) | [[Dofus Pets]], [[Mig]] |
 
+## krosmaga.com
+
+| Page | Cited in |
+|---|---|
+| [http://www.krosmaga.com](http://www.krosmaga.com) | [[Krosmaga]] |
+| [Ankama: Focus Dieu Sadida, 16 September 2016](https://web.archive.org/web/20161017221314/https://www.krosmaga.com/fr/actualites/news/586677-focus-dieu-sadida) (archived copy) | [[Sadida (god)]] |
+| [Ankama: Focus Dieu Sacrieur, 9 September 2016](https://web.archive.org/web/20161017221400/https://www.krosmaga.com/fr/actualites/news/586529-focus-dieu-sacrieur) (archived copy) | [[Sacrier (god)]] |
+| [Ankama: La pelle des profondeurs, parts 1](https://web.archive.org/web/20170525134806/https://www.krosmaga.com/fr/actualites/news/694425-pelle-profondeurs) (archived copy) | [[Enutrofs]], [[Krosmaga]], [[Necromes]], [[The Deep Shovel - How the Necromes Were Freed]] |
+| [Ankama: Deep Shovel, part 1 (English, archived)](https://web.archive.org/web/20170611024935/https://www.krosmaga.com/fr/actualites/news/694433-deep-shovel) (archived copy) | [[The Deep Shovel - How the Necromes Were Freed]] |
+| [2](https://web.archive.org/web/20170617060106/https://www.krosmaga.com/fr/actualites/news/694841-pelle-profondeurs-libere-delivre) (archived copy) | [[Enutrofs]], [[Krosmaga]], [[Necromes]], [[The Deep Shovel - How the Necromes Were Freed]] |
+| [Ankama: Deep Shovel, part 2 (English, archived)](https://web.archive.org/web/20170702182537/https://www.krosmaga.com/fr/actualites/news/694840-deep-shovel-released-delivered) (archived copy) | [[The Deep Shovel - How the Necromes Were Freed]] |
+| [Ankama: Nécromes et Paladirs, 28 June 2017](https://web.archive.org/web/20170703111711/https://www.krosmaga.com/fr/actualites/news/714663-necromes-paladirs-ligne) (archived copy) | [[Krosmaga]], [[Necromes]], [[The Deep Shovel - How the Necromes Were Freed]] |
+| [Krosmaga news, 24 April 2017](https://www.krosmaga.com/fr/actualites/news/680514-decouvrez-sommaire-gamakna-1) | [[GAMAKNA]] |
+
 ## ashes.wakfulesgardiens.com
 
 | Page | Cited in |
@@ -2895,19 +2922,6 @@ Every web page that the notes cite: 2812 pages on 157 sites. Click a page to ope
 | [Gamosaurus: DOFUS 2.66](https://www.gamosaurus.com/jeux/dofus/dofus-2-66-resume-de-la-mise-a-jour-et-date-de-sortie) | [[DOFUS adds Forgelances]], [[Forgelances]] |
 | [Gamosaurus: interview of Kewl, 2022](https://www.gamosaurus.com/jeux/dofus/un-nouveau-jeu-a-linterieur-de-dofus-kewl-game-designer-ankama) | [[DOFUS (MMORPG)]], [[Krosmaga]], [[Lorko]] |
 | [Gamosaurus, 2021-04-14](https://www.gamosaurus.com/jeux/dofus/wakfu-les-gardiens-le-mmorpg-est-de-retour) | [[Wakfu The Guardians]] |
-
-## krosmaga.com
-
-| Page | Cited in |
-|---|---|
-| [http://www.krosmaga.com](http://www.krosmaga.com) | [[Krosmaga]] |
-| [Ankama: Focus Dieu Sadida, 16 September 2016](https://web.archive.org/web/20161017221314/https://www.krosmaga.com/fr/actualites/news/586677-focus-dieu-sadida) (archived copy) | [[Sadida (god)]] |
-| [Ankama: Focus Dieu Sacrieur, 9 September 2016](https://web.archive.org/web/20161017221400/https://www.krosmaga.com/fr/actualites/news/586529-focus-dieu-sacrieur) (archived copy) | [[Sacrier (god)]] |
-| [Ankama: La pelle des profondeurs, parts 1](https://web.archive.org/web/20170525134806/https://www.krosmaga.com/fr/actualites/news/694425-pelle-profondeurs) (archived copy) | [[Enutrofs]], [[Krosmaga]], [[Necromes]], [[The Deep Shovel - How the Necromes Were Freed]] |
-| [Ankama: Deep Shovel, part 1 (English, archived)](https://web.archive.org/web/20170611024935/https://www.krosmaga.com/fr/actualites/news/694433-deep-shovel) (archived copy) | [[The Deep Shovel - How the Necromes Were Freed]] |
-| [2](https://web.archive.org/web/20170617060106/https://www.krosmaga.com/fr/actualites/news/694841-pelle-profondeurs-libere-delivre) (archived copy) | [[Enutrofs]], [[Krosmaga]], [[Necromes]], [[The Deep Shovel - How the Necromes Were Freed]] |
-| [Ankama: Deep Shovel, part 2 (English, archived)](https://web.archive.org/web/20170702182537/https://www.krosmaga.com/fr/actualites/news/694840-deep-shovel-released-delivered) (archived copy) | [[The Deep Shovel - How the Necromes Were Freed]] |
-| [Ankama: Nécromes et Paladirs, 28 June 2017](https://web.archive.org/web/20170703111711/https://www.krosmaga.com/fr/actualites/news/714663-necromes-paladirs-ligne) (archived copy) | [[Krosmaga]], [[Necromes]], [[The Deep Shovel - How the Necromes Were Freed]] |
 
 ## otakia.com
 
@@ -3074,6 +3088,14 @@ Every web page that the notes cite: 2812 pages on 157 sites. Click a page to ope
 | [New Tales, 2024-05-16](https://www.newtales.com/news/ankama-and-new-tales-team-up-dofus-unity) | [[DOFUS (MMORPG)]], [[New Tales]] |
 | [New Tales, 2022-07-11](https://www.newtales.com/news/new-tales-announces-partnership-with-ankama) | [[New Tales]] |
 
+## nokazu.com
+
+| Page | Cited in |
+|---|---|
+| [Nokazu: Dofus Mag](https://nokazu.com/encyclopedie/krosllection/dofus_mag) | [[Dofus Mag]] |
+| [web page](https://nokazu.com/encyclopedie/krosllection/krosmaster) | [[Krosmaster Blast]] |
+| [Nokazu: Wakfu Mag](https://nokazu.com/encyclopedie/krosllection/wakfu_mag) | [[Wakfu Mag]] |
+
 ## prnewswire.com
 
 | Page | Cited in |
@@ -3239,6 +3261,12 @@ Every web page that the notes cite: 2812 pages on 157 sites. Click a page to ope
 | Page | Cited in |
 |---|---|
 | [Ankama press release, 2009-09-15 (summary at Anime News Network)](https://www.animenewsnetwork.com/press-release/2009-09-16/dofus-2.0-to-be-introduced-in-japan-at-tokyo-game-show) | [[Ankama]] |
+
+## ankama-group.com
+
+| Page | Cited in |
+|---|---|
+| [Ankama Group, February 2011](https://web.archive.org/web/20130521202435/http://www.ankama-group.com/en/news/details/dofus-magazine-will-be-available-in-digital-format-in-partnership-with-cranberry-publishing-ltd) (archived copy) | [[Dofus Mag]] |
 
 ## apk4fun.com
 
@@ -3618,12 +3646,6 @@ Every web page that the notes cite: 2812 pages on 157 sites. Click a page to ope
 |---|---|
 | [Nintendo France: Krosfighter](https://www.nintendo.com/fr-fr/Jeux/Jeux-a-telecharger-sur-Nintendo-Switch/Krosfighter-2626173.html) | [[Krosfighter]] |
 
-## nokazu.com
-
-| Page | Cited in |
-|---|---|
-| [web page](https://nokazu.com/encyclopedie/krosllection/krosmaster) | [[Krosmaster Blast]] |
-
 ## ntamak.artstation.com
 
 | Page | Cited in |
@@ -3671,6 +3693,12 @@ Every web page that the notes cite: 2812 pages on 157 sites. Click a page to ope
 | Page | Cited in |
 |---|---|
 | [Simon & Schuster: Wakfu Manga Vol. 1-2 (read as a search excerpt)](https://www.simonandschuster.com/books/WAKFU-MANGA-VOL-1-2-COLLECTED-SET/Azra-Azra/9781684973651) | [[Ablaze]] |
+
+## slideshare.net
+
+| Page | Cited in |
+|---|---|
+| [DOFUS Magazine 7, Spanish edition](https://www.slideshare.net/slideshow/revista-dofus-gua-para-el-dofus-de-los-hielos/49007704) | [[Brumen Tinctorias]], [[Dofus Mag]] |
 
 ## staticns.ankama.com
 

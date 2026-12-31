@@ -1077,6 +1077,7 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[Dofus The Treasures of Kerubim (novels)]] | Dofus : Aux trésors de Kerubim (romans) | Дофус: Сокровища Керуба (романы) | ours | - | - |
 | [[Dofus Touch]] | Dofus Touch | Дофус Тач | ours | - | - |
 | [[Eliocalypse - L'enfant lumiere]] | Eliocalypse : l'enfant lumière | Элиокалипсис: Дитя света | ours | - | - |
+| [[GAMAKNA]] | GAMAKNA | GAMAKNA | ours | - | - |
 | [[Goultard Bazar]] | Dofus Hors-Série : Goultard Bazar | Базар Голтарда | ours | - | - |
 | [[Goultard the Barbarian]] | Goultard le Barbare | Голтард Варвар | ours | - | - |
 | [[Hyrkul le tendancieux]] | Hyrkul le tendancieux | Гиркуль Предвзятый | ours | - | - |

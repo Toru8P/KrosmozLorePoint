@@ -465,6 +465,12 @@ WIKIPEDIA = [("Wikipedia (French)", "fr.wikipedia.org"), ("Wikipedia (English)",
 CC = "https://creativecommons.org/licenses/"
 
 
+# Readers who helped, in the order they came: name, their page, what they sent, their issues on GitHub.
+CONTRIBUTORS = [
+    ("kayner1004", "https://github.com/kayner1004", "Another date for the creation of the Primordial Dofus, and three sources about the lore", [1, 2]),
+]
+
+
 def credits_page(sites, notes, fan_sites):
     """Credits: everybody whose pages the notes use. The wikis come first, because their licence asks for credit."""
     language = lambda url: (re.search(r"fandom\.com/(fr|es|de)/", url) or [None, "en"])[1]
@@ -509,7 +515,11 @@ def credits_page(sites, notes, fan_sites):
          "AI helped write this vault, and the vault uses their wiki a lot, so we want to be open about it. **For the full story, please read "
          "[their wiki](https://krosmoz.fandom.com/fr/wiki/Wiki_Krosmoz).** Do not use this vault to replace it or to copy their pages.\n\n"
          "If you wrote for any of these wikis and want something credited differently, changed or removed, please open an issue.\n\n"
-         "## Ankama and its team\n\nWAKFU, DOFUS and the World of Twelve are Ankama's creation. Names, characters, artwork and quoted texts belong to Ankama or their other owners. "
+         "## Contributors\n\nReaders who sent us a find, a correction or a translation. To join them, open an issue or use Lore Report.\n\n"
+         + table(["Who", "What they sent", "Where"],
+                 [[f"[{cell(n)}]({u})", cell(w), ", ".join(f"[Issue {i}](https://github.com/Toru8P/KrosmozLorePoint/issues/{i})" for i in found)]
+                  for n, u, w, found in CONTRIBUTORS])
+         + "\n\n## Ankama and its team\n\nWAKFU, DOFUS and the World of Twelve are Ankama's creation. Names, characters, artwork and quoted texts belong to Ankama or their other owners. "
          "The people behind the works are in [Creators and Companies](Creators%20and%20Companies.md).\n\n"
          "**Pictures from the games**, in the notes and on the maps, are screenshots or renders of Ankama's art. They belong to Ankama and are not under this vault's license. "
          "If Ankama asks us to remove one, we will.\n\nPages used: " + said["ankama"]

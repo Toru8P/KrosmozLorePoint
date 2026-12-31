@@ -66,8 +66,8 @@ in_dofus: not checked
 
 *Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files. In KROSMAGA, the player is a god and summons this character with a card. You do not play as them.*
 
-| Card “Cleome” | Card “Cleome” | Card “Cleome” |
-|---|---|---|
+| Card “Cleome”                                                              | Card “Cleome”                                                                | Card “Cleome”                                                                |
+| -------------------------------------------------------------------------- | ---------------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
 | ![Cleophee on the KROSMAGA card “Cleome”](<Cleophee - KROSMAGA card.webp>) | ![Cleophee on the KROSMAGA card “Cleome”](<Cleophee - KROSMAGA card 2.webp>) | ![Cleophee on the KROSMAGA card “Cleome”](<Cleophee - KROSMAGA card 3.webp>) |
 
 *Drawings on the cards: KROSMAGA, © Ankama. Not under the vault's license.*
