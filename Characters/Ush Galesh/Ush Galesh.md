@@ -30,7 +30,7 @@ in_dofus: named
 | In DOFUS | Named in quests or books. Nobody has checked if you can meet them |
 | Kind | [[Demigods\|Demigod]] |
 | People or class | [[Ecaflips]] |
-| Family | [[Ecaflip (god)\|Ecaflip]] (father), [[Kerubim Crepin]] and [[Atcham Crepin]] (half-brothers) |
+| Family | [[Ecaflip (god)\|Ecaflip]] (father), [[Kerubim Crepin]], [[Atcham Crepin]] and [[Yakusha]] (half-brothers) |
 | Groups | [[Brotherhood of the Forgotten]], Bonta notables |
 | Home | [[Bonta]] |
 | Born | Before 646, reborn in 979 |
@@ -77,6 +77,10 @@ A powerful Bontarian who curses card decks. In [[WAKFU (MMORPG)]] he rules mount
 | 4 | Plays [[Yugo]], [[Joris Jurgen]] and his sons for two Eliatrope Dofus and loses | [[Ush Galesh]] | A wager for the eggs | 988 | reported | [Krosmoz wiki (FR): Livre II : Ush](https://krosmoz.fandom.com/fr/wiki/Livre_II_:_Ush); [Krosmoz wiki (FR): Ush Galesh](https://krosmoz.fandom.com/fr/wiki/Ush_Galesh) |
 | 5 | Keeps the Ecaflip floor in the tower and honours the heroes' win | [[Ush Galesh]] | He follows [[Oropo]] | 990 | reported | [Krosmoz wiki (FR): Ush Galesh](https://krosmoz.fandom.com/fr/wiki/Ush_Galesh) |
 | 7 | Ush says Ashante is like a little sister, and admits helping Toxine by passing messages, arranging ambushes and paying bribes, but says he was not behind the plot | [[Ush Galesh]], Ashante, [[Toxine]] | Unknown | Unknown | reported | [DOFUS quest dialogue: The Trap Closes](https://dofuswiki.fandom.com/wiki/The_Trap_Closes) (game text copied on the Dofus Wiki) |
+
+## Facts from the news of Ankama
+
+His father did not acknowledge him as a child, and he has another mother than [[Yakusha]], [[Kerubim Crepin]] and [[Atcham Crepin]] ([WAKFU devblog: Yakusha, 2015-10-07](https://www.wakfu.com/en/mmorpg/news/devblog/tickets/443668-wakfu-raiders-yakusha)).
 
 ## Documents
 

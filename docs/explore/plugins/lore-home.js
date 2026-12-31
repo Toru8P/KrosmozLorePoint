@@ -443,6 +443,7 @@ const WORDS = {
   'Creation': ['Création', 'Сотворение'],
   'Not canon': ['Non canonique', 'Не канон'],
   'Removed from the game': ['Retiré du jeu', 'Удалено из игры'],
+  'Alternative story': ['Histoire alternative', 'Альтернативная история'],
   'Other notes': ['Autres notes', 'Другие заметки'],
   'Works': ['Œuvres', 'Произведения'],
   'See it in': ['Voir dans', 'Показать в разделе'],
@@ -3103,7 +3104,7 @@ class NoteSide {
     const line = body.createEl('p', { cls: 'lore-side-kind' });
     setIcon(line.createSpan(), icon);
     line.appendText(tr(kind));
-    for (const m of listOf(fm.mark).map(asText)) body.createEl('p', { cls: 'lore-side-mark', text: tr(m === 'not canon' ? 'Not canon' : 'Removed from the game') });
+    for (const m of listOf(fm.mark).map(asText)) body.createEl('p', { cls: 'lore-side-mark', text: tr(m === 'not canon' ? 'Not canon' : m === 'alternative story' ? 'Alternative story' : 'Removed from the game') });
     const table = body.createEl('dl');
     for (const [name, text] of factsOf(note.name, fm)) {
       table.createEl('dt', { text: tr(name) });

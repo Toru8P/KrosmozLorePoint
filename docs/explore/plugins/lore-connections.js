@@ -5,7 +5,7 @@ loreSite.plugin('lore-connections', (require, module) => {
  *
  * Type a word and get a circle for every note with that word in its name. Pick one, and only that note and what is
  * connected to it are drawn. That is why it stays fast. Everything is read live from the notes. This plugin holds no lore,
- * and never goes online. The only thing it can write into a note is a mark (not canon, removed from game), and only when you
+ * and never goes online. The only thing it can write into a note is a mark (not canon, removed from game, alternative story), and only when you
  * choose it in a menu. The language and the settings you picked are saved on this device.
  *
  * Part 1: logic, without any screen. Part 2: the screen.
@@ -155,6 +155,9 @@ const WORDS = {
   'Not characters': ['Autres que les personnages', 'Не персонажи'],
   'Not canon': ['Non canonique', 'Не канон'],
   'Removed from the game': ['Retiré du jeu', 'Удалено из игры'],
+  'Alternative story': ['Histoire alternative', 'Альтернативная история'],
+  'Mark as an alternative story': ['Marquer comme histoire alternative', 'Отметить: альтернативная история'],
+  'Take off the mark: alternative story': ['Enlever la marque : histoire alternative', 'Снять отметку: альтернативная история'],
   'Why is it not canon?': ['Pourquoi n\'est-ce pas canonique ?', 'Почему это не канон?'],
   'Say where you read it, or why you think so.': ['Dites où vous l\'avez lu, ou pourquoi vous le pensez.', 'Напишите, где вы это прочитали или почему так считаете.'],
   'An official source says so': ['Une source officielle le dit', 'Так говорит официальный источник'],
@@ -272,6 +275,7 @@ const MET = {
 const MARKS = {
   'not canon': ['ban', 'Not canon', 'Mark as not canon', 'Take off the mark: not canon'],
   'removed from game': ['archive-x', 'Removed from the game', 'Mark as removed from the game', 'Take off the mark: removed from the game'],
+  'alternative story': ['git-branch', 'Alternative story', 'Mark as an alternative story', 'Take off the mark: alternative story'],
 };
 const marksOf = fm => asList(fm && fm.mark).filter(m => MARKS[m]);
 /** What the zones can be separated by: its name, how a note finds its zone, and the name and icon of each zone. */

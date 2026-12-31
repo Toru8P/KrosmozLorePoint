@@ -31,7 +31,7 @@ in_dofus: named
 | In DOFUS | Named in quests, books or items. Nobody has checked if you can meet them |
 | Kind | God |
 | People or class | [[Gods]]; patron of [[Ecaflips]] |
-| Family | Demigod children: [[Kerubim Crepin\|Kerubim]], [[Atcham Crepin\|Atcham]], [[Ush Galesh]] and others (wiki) |
+| Family | Demigod children: [[Kerubim Crepin\|Kerubim]], [[Atcham Crepin\|Atcham]], [[Ush Galesh]], [[Yakusha]] and others (wiki) |
 | Groups | The first ten [[Gods]], later the Twelve |
 | Home | [[Ingloriom]], [[Ecaflipus]] |
 | Born | Unknown (see [[Births of the gods]]) |

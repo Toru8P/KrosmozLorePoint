@@ -65,7 +65,7 @@ Every work set in the World of Twelve, with a link to its specification. Canon l
 | 2014-04-03 | [[Dofus The Treasures of Kerubim (novels)]] | Dofus : Aux trésors de Kerubim (romans) | novel | side | Age of the Dofus | Five youth novels by Christophe Lambert after the Kerubim series. | Unknown |
 | 2014-07-10 | [[Ogrest (manga)]] | Ogrest | manga | main | End of the Age of the Dofus (no year read) | Darker manga continuing the Ogrest special, up to the Chaos. | Unknown |
 | 2014-11-15 | [[Wakfu The Quest for the Six Eliatrope Dofus]] | Wakfu : La quête des six Dofus Eliatropes | special | main | 988 (Krosmoz wiki) | Three special episodes where the brotherhood hunts the Eliatrope Dofus to stop Ogrest's flood. | Unknown |
-| 2015-06-29 | [[Wakfu Raiders]] | Wakfu Raiders | video game | side | Alternate world Etatim | Mobile tactical game set in an alternate version of the World of Twelve, closed in 2016. | Unknown |
+| 2015-06-29 | [[Wakfu Raiders]] | Wakfu Raiders | video game | side | 980, in the alternate world Etatim | Mobile tactical game set in an alternate version of the World of Twelve, closed in 2016. | Unknown |
 | 2015-07-03 | [[Dofus Pets]] | Dofus Pets | comic | parody | Age of the Dofus | Two humorous albums on an old Eniripsa's animal refuge | Unknown |
 | 2016 | [[Dofus Book 1 Julith (artbook)]] | The Art of Dofus, livre 1 : Julith | artbook | side | 400 (film) | Art book of the Julith film. | Unknown |
 | 2016 | [[Dofus Book 1 Julith (novel)]] | Dofus, livre 1 : Julith (roman) | novel | side | 400 (from the film) | Christophe Lambert's novel from the Julith film. | Unknown |
@@ -105,7 +105,7 @@ Every work set in the World of Twelve, with a link to its specification. Canon l
 | Unknown | [[Krosmoz website]] | Krosmoz | website | main | All eras | Ankama's site on the universe, cited for its articles on how the Krosmoz began. | http://www.krosmoz.com |
 | Unknown | [[Morshiken]] | Morshiken | series | parody | Age of the Dofus or unknown; the page only says the World of Twelve | Parody series about a Sram trying to run a smelly dungeon | https://www.ankama.com/en/animations/project-morshiken |
 | Unknown | [[Shak Shaka]] | Wakfu Shak Shaka | comic | side | 981 (Ankama timeline board); Era of Wakfu | Wakfu comic: the Brotherhood of the Tofu at the Shakapark on Oma Island | Unknown |
-| Unknown | [[Slage]] | Slage | video game | side | Unknown | Cancelled hack-and-slash about a prisoner of demons, developed 2009 to 2012. | Unknown |
+| Unknown | [[Slage]] | Slage | video game | side | The Hormonde, outside of time | Cancelled hack-and-slash about a prisoner of demons, developed 2009 to 2012. | Unknown |
 | Unknown | [[WAKFU soundtracks]] | Bande originale de la série Wakfu | music | side | Era of Wakfu | Music of the Wakfu series and game. | Unknown |
 | Unknown | [[Wakfu (film)]] | Unknown | film | unclear | Unknown | A cinema sequel to the Wakfu series announced in 2010 and not released. | Unknown |
 | Unknown | [[Wakfu season 5]] | Saison 5 de Wakfu | series | main | After season 4 (no year given) | Fifth and final season of Wakfu, in development: 26 episodes | https://www.ankama.com/en/animations/project-wakfu-s5 |

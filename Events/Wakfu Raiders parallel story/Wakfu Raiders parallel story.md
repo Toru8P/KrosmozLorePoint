@@ -1,6 +1,7 @@
 ---
 tags: [event]
 type: event
+mark: [alternative story]
 aliases: []
 name_en: "Wakfu Raiders parallel story"
 name_fr:
@@ -12,38 +13,41 @@ sort_year: 980.5
 when: "980"
 precision: exact
 era: "Era of Wakfu"
-who: "Unknown"
-where: "A parallel universe"
-why: "Unknown"
-status: reported
-source: "[Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline), no source given"
-summary: "The story of Wakfu Raiders takes place, in a parallel universe"
+who: "[[Yakusha]]"
+where: "[[Etatim]], a parallel world"
+why: "Yakusha wants more power and more believers"
+status: official
+source: "[WAKFU devblog: Yakusha, 2015-10-07](https://www.wakfu.com/en/mmorpg/news/devblog/tickets/443668-wakfu-raiders-yakusha)"
+summary: "The young demigod Yakusha makes a first try for more power, in the parallel world of Wakfu Raiders"
 ---
 # Wakfu Raiders parallel story
 
-> The story of [[Wakfu Raiders]] takes place, in a parallel universe.
+> The young demigod [[Yakusha]] makes a first try for more power, in the parallel world of [[Wakfu Raiders]].
+
+> [!note] An alternative story
+> This happens in a parallel world, not in the main [[World of Twelve]].
 
 ## Who, what, why, when
 
 | | |
 |---|---|
-| Who | Unknown |
+| Who | [[Yakusha]] |
 | What | The story of [[Wakfu Raiders]] takes place, in a parallel universe |
-| Why | Unknown |
+| Why | Yakusha wants more power and more believers |
 | When | 980 |
-| Where | A parallel universe |
-| Before it | [[Alibert tells the Ogrest legend]] |
+| Where | [[Etatim]], a parallel world |
+| Before it | [[Ush Galesh meets Yakusha]] |
 | After it | [[Nox's Attack on Emelka]] |
 
 ## Why it is at this place in the timeline
 
-The year comes from [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline), no source given.
+Ankama gives the year 980 in [WAKFU devblog: Yakusha, 2015-10-07](https://www.wakfu.com/en/mmorpg/news/devblog/tickets/443668-wakfu-raiders-yakusha). The month is not known, so its place beside other events of that year is ours. It comes after [[Ush Galesh meets Yakusha]], because Etatim appears after that meeting.
 
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | The story of [[Wakfu Raiders]] takes place, in a parallel universe | Unknown | Unknown | 980 | reported | [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline), no source given |
+| 1 | Makes a first try to grow in power, in a parallel world full of strange events | [[Yakusha]] | To win more power and more believers | 980 | official | [WAKFU devblog: Yakusha, 2015-10-07](https://www.wakfu.com/en/mmorpg/news/devblog/tickets/443668-wakfu-raiders-yakusha) |
 
 ## Names and translations
 
@@ -67,4 +71,5 @@ None found.
 
 ## Sources
 
+- [WAKFU devblog: Yakusha, 2015-10-07](https://www.wakfu.com/en/mmorpg/news/devblog/tickets/443668-wakfu-raiders-yakusha)
 - [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline), no source given

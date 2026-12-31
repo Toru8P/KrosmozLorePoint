@@ -43,7 +43,7 @@ NEEDED_BY_KIND = {
     "scene": SPOKEN, "game dialogue": SPOKEN, "music": ["work", "performers"],
     "stream": ["date", "speakers", "saved_on", "source_state"], "document": ["work", "author"],
 }
-MARKS = {"not canon", "removed from game"}
+MARKS = {"not canon", "removed from game", "alternative story"}
 LANGS = ["fr", "es", "de", "pt", "ja"]
 FACT_STATUS = {"official", "staff", "reported"}
 LINK = re.compile(r"\[\[([^\]|#\\]+)(?:#[^\]|\\]*)?(?:\\?\|[^\]]*)?\]\]")
@@ -115,7 +115,7 @@ def check(notes, problems):
                 problems.append((rel, f"{field} must be met, only named, named, not named or not checked"))
         marks = props.get("mark") or []
         if not set(marks if isinstance(marks, list) else [marks]) <= MARKS:
-            problems.append((rel, "mark must be not canon or removed from game"))
+            problems.append((rel, "mark must be not canon, removed from game or alternative story"))
         if "not canon" in marks and (props.get("mark_by") not in ("official", "opinion") or not props.get("mark_reason")):
             problems.append((rel, "not canon needs mark_by, official or opinion, and mark_reason"))
         if kind == "event" and not isinstance(props.get("sort_year"), (int, float)):

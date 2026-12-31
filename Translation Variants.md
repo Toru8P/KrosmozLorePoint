@@ -182,6 +182,7 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[Elaine]] | Elaine | Элейн | ours | - | - |
 | [[Elbor]] | Elbor | ? | - | - | - |
 | [[Elely]] | Elely | Элили | dub | - | - |
+| [[Elish Tolahs]] | Elish Tolahs | Элиш Толас | ours | - | yes |
 | [[Ellen]] | Ellen | ? | - | - | yes |
 | [[Elliot Nagrond]] | ? | Эллиот Нагронд | ours | - | - |
 | [[Elturt]] | Turorte | ? | - | - | - |
@@ -566,6 +567,7 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[Sylargh]] | Sylargh | Силар | game | - | - |
 | [[Synosore]] | Malosinus | ? | - | - | yes |
 | [[Sériane-Kerm]] | Sériane-Kerm | ? | - | - | - |
+| [[Tachye]] | Tachye | Тачи | ours | - | - |
 | [[Tal Kasha]] | Tal Kasha | Таль Каша | ours | - | - |
 | [[Tatak]] | Tatak | Татак | ours | - | - |
 | [[Tatty Campington]] | Tatty Campington | ? | - | - | yes |
@@ -620,6 +622,7 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[Xav]] | Xav | Пекарь Ксав | game, dub | - | - |
 | [[Xelor (god)]] | Xélor | Кселор | game, dub | - | - |
 | [[XII Razortime]] | Razortemps | Часорез | dub | - | - |
+| [[Yakusha]] | Yakusha | Якуша | ours | - | yes |
 | [[Yor Solismynao]] | ? | ? | - | - | - |
 | [[Yugo]] | Yugo | Юго | game, dub | - | - |
 | [[Zabelle]] | Zabelle | Забель | ours | - | - |
@@ -666,6 +669,7 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[Enurado]] | Enutrosor | Энурадо | game | - | yes |
 | [[Ephedrya]] | Ephedrya | ? | - | - | yes |
 | [[Ereboria]] | Ereboria | ? | - | - | - |
+| [[Etatim]] | Etatim | Этатим | ours | - | - |
 | [[Evil Forest]] | Forêt Maléfique | ? | - | - | - |
 | [[Externam]] | Externam | Экстернам | game | - | - |
 | [[Fallen Souls' Crossing]] | Croisée des âmes déchues | ? | - | - | - |

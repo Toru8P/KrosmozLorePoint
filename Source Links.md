@@ -4,7 +4,7 @@ type: generated
 ---
 # Source Links
 
-Every web page that the notes cite: 2642 pages on 147 sites. Click a page to open it, or a note to see what was taken from it. Look here first to see whether a site was used before. *Kind*: `Ankama` = a site of the publisher, `staff blog` = Tot's own blog, `fan site` = has a note in `Community/`, `not used` = a site we chose not to use, `other` = not sorted by us. For the works themselves see [[World of Twelve Sources]].
+Every web page that the notes cite: 2651 pages on 151 sites. Click a page to open it, or a note to see what was taken from it. Look here first to see whether a site was used before. *Kind*: `Ankama` = a site of the publisher, `staff blog` = Tot's own blog, `fan site` = has a note in `Community/`, `not used` = a site we chose not to use, `other` = not sorted by us. For the works themselves see [[World of Twelve Sources]].
 
 *Written by `_tools/build_vault.py`. Change the notes, not this page.*
 
@@ -20,7 +20,7 @@ Every web page that the notes cite: 2642 pages on 147 sites. Click a page to ope
 | [wakfu.wiki.gg](https://wakfu.wiki.gg/) | fan site | [[Wakfu wiki (wiki.gg)]] | [[#wakfu.wiki.gg\|73]] | 147 | The largest and most active English Wakfu wiki. |
 | [fr.wikipedia.org](https://fr.wikipedia.org/) | other | - | [[#fr.wikipedia.org\|60]] | 195 | - |
 | [dofus.com](https://www.dofus.com/) | Ankama | [[Dofus RP lore forum]] | [[#dofus.com\|47]] | 212 | The official French forum section where role-players collect background and theories. |
-| [wakfu.com](https://www.wakfu.com/) | Ankama | [[General lore thread]] | [[#wakfu.com\|44]] | 1162 | A pinned English forum thread of 135 pages, 2013 onward, where an Ankama writer answered questions. |
+| [wakfu.com](https://www.wakfu.com/) | Ankama | [[General lore thread]] | [[#wakfu.com\|46]] | 1168 | A pinned English forum thread of 135 pages, 2013 onward, where an Ankama writer answered questions. |
 | [wtcg-return.fr](https://www.wtcg-return.fr/) | other | - | [[#wtcg-return.fr\|37]] | 15 | - |
 | [krosmaster.com](http://www.krosmaster.com/) | other | - | [[#krosmaster.com\|28]] | 18 | - |
 | [dofus.jeuxonline.info](https://dofus.jeuxonline.info/) | other | - | [[#dofus.jeuxonline.info\|27]] | 48 | - |
@@ -29,13 +29,13 @@ Every web page that the notes cite: 2642 pages on 147 sites. Click a page to ope
 | [ankama-shop.com](https://www.ankama-shop.com/) | Ankama | - | [[#ankama-shop.com\|17]] | 28 | - |
 | [deezer.com](https://www.deezer.com/) | other | - | [[#deezer.com\|17]] | 6 | - |
 | [totaime.wordpress.com](https://totaime.wordpress.com/) | staff blog | - | [[#totaime.wordpress.com\|17]] | 19 | - |
+| [krozmotion.com](https://www.krozmotion.com/en/) | fan site | [[Krozmotion]] | [[#krozmotion.com\|10]] | 16 | A fan news site on Ankama in French, English and Spanish. |
 | [ankama.com](https://www.ankama.com/) | Ankama | - | [[#ankama.com\|9]] | 8 | - |
 | [bedetheque.com](https://www.bedetheque.com/) | other | - | [[#bedetheque.com\|9]] | 23 | - |
-| [krozmotion.com](https://www.krozmotion.com/en/) | fan site | [[Krozmotion]] | [[#krozmotion.com\|9]] | 15 | A fan news site on Ankama in French, English and Spanish. |
 | [ashes.wakfulesgardiens.com](https://ashes.wakfulesgardiens.com/en/home) | fan site | [[ASHES]] | [[#ashes.wakfulesgardiens.com\|8]] | 3 | A fan project that rebuilt the closed game Wakfu The Guardians, with a wiki about its story. |
 | [en.wikipedia.org](https://en.wikipedia.org/) | other | - | [[#en.wikipedia.org\|8]] | 110 | - |
 | [gamosaurus.com](https://www.gamosaurus.com/) | other | - | [[#gamosaurus.com\|8]] | 27 | - |
-| [otakia.com](https://www.otakia.com/) | other | - | [[#otakia.com\|6]] | 17 | - |
+| [otakia.com](https://www.otakia.com/) | other | - | [[#otakia.com\|7]] | 18 | - |
 | [store.steampowered.com](https://store.steampowered.com/) | other | - | [[#store.steampowered.com\|5]] | 99 | - |
 | [cdn.1j1ju.com](https://cdn.1j1ju.com/) | other | - | [[#cdn.1j1ju.com\|4]] | 7 | - |
 | [dofus-rp.fandom.com](https://dofus-rp.fandom.com/fr/wiki/Wiki_Role_Play_Dofus) | fan site | [[Dofus RP wiki (French)]] | [[#dofus-rp.fandom.com\|4]] | 4 | A French wiki on the lore of DOFUS, made for role play. |
@@ -65,6 +65,7 @@ Every web page that the notes cite: 2642 pages on 147 sites. Click a page to ope
 | [news.17173.com](http://news.17173.com/) | other | - | [[#news.17173.com\|2]] | 1 | - |
 | [pocketgamer.com](https://www.pocketgamer.com/) | other | - | [[#pocketgamer.com\|2]] | 4 | - |
 | [sephyka.com](https://sephyka.com/) | other | - | [[#sephyka.com\|2]] | 2 | - |
+| [static.ankama.com](https://static.ankama.com/) | Ankama | - | [[#static.ankama.com\|2]] | 6 | - |
 | [tvtropes.org](https://tvtropes.org/) | other | - | [[#tvtropes.org\|2]] | 6 | - |
 | [vgmdb.net](https://vgmdb.net/) | other | - | [[#vgmdb.net\|2]] | 3 | - |
 | [x.com](https://x.com/) | other | - | [[#x.com\|2]] | 2 | - |
@@ -98,6 +99,7 @@ Every web page that the notes cite: 2642 pages on 147 sites. Click a page to ope
 | [dofuspourlesnoobs.com](https://www.dofuspourlesnoobs.com/) | fan site | [[Dofus pour les Noobs]] | [[#dofuspourlesnoobs.com\|1]] | 1 | A French Dofus guide site with almost all quests; no lore section. |
 | [eurogamer.de](https://www.eurogamer.de/) | other | - | [[#eurogamer.de\|1]] | 2 | - |
 | [ewdn.com](https://www.ewdn.com/) | other | - | [[#ewdn.com\|1]] | 1 | - |
+| [fictionalcrossover.fandom.com](https://fictionalcrossover.fandom.com/) | other | - | [[#fictionalcrossover.fandom.com\|1]] | 1 | - |
 | [forum.trictrac.net](https://forum.trictrac.net/) | other | - | [[#forum.trictrac.net\|1]] | 1 | - |
 | [francetvpro.fr](https://www.francetvpro.fr/) | other | - | [[#francetvpro.fr\|1]] | 1 | - |
 | [gael-baurens.fr](https://gael-baurens.fr/) | other | - | [[#gael-baurens.fr\|1]] | 1 | - |
@@ -120,6 +122,7 @@ Every web page that the notes cite: 2642 pages on 147 sites. Click a page to ope
 | [itnews.com.ua](http://itnews.com.ua/) | other | - | [[#itnews.com.ua\|1]] | 1 | - |
 | [jeu.video](https://jeu.video/) | other | - | [[#jeu.video\|1]] | 5 | - |
 | [jeuxonline.info](https://www.jeuxonline.info/) | other | - | [[#jeuxonline.info\|1]] | 1 | - |
+| [jeuxvideo.com](https://www.jeuxvideo.com/) | other | - | [[#jeuxvideo.com\|1]] | 2 | - |
 | [journaldujapon.com](https://www.journaldujapon.com/) | other | - | [[#journaldujapon.com\|1]] | 3 | - |
 | [journalventilo.fr](https://www.journalventilo.fr/) | other | - | [[#journalventilo.fr\|1]] | 3 | - |
 | [krosmaga.com](http://www.krosmaga.com/) | other | - | [[#krosmaga.com\|1]] | 1 | - |
@@ -133,6 +136,7 @@ Every web page that the notes cite: 2642 pages on 147 sites. Click a page to ope
 | [mobile.jeuxonline.info](https://mobile.jeuxonline.info/) | other | - | [[#mobile.jeuxonline.info\|1]] | 2 | - |
 | [monster-slaughter.com](https://www.monster-slaughter.com/) | other | - | [[#monster-slaughter.com\|1]] | 1 | - |
 | [myfigurecollection.net](https://myfigurecollection.net/) | other | - | [[#myfigurecollection.net\|1]] | 2 | - |
+| [nintendo.com](https://www.nintendo.com/) | other | - | [[#nintendo.com\|1]] | 1 | - |
 | [nokazu.com](https://nokazu.com/) | other | - | [[#nokazu.com\|1]] | 1 | - |
 | [ntamak.artstation.com](https://ntamak.artstation.com/) | other | - | [[#ntamak.artstation.com\|1]] | 2 | - |
 | [onrpg.com](https://www.onrpg.com/) | other | - | [[#onrpg.com\|1]] | 2 | - |
@@ -2420,6 +2424,7 @@ Every web page that the notes cite: 2642 pages on 147 sites. Click a page to ope
 | [WAKFU devblog: KROSMOZ: The Protoflex](https://www.wakfu.com/en/mmorpg/news/devblog/tickets/416912-krosmoz-protoflex) | [[Foggernauts]] |
 | [WAKFU devblog: KROSMOZ: Saharash](https://www.wakfu.com/en/mmorpg/news/devblog/tickets/417172-krosmoz-saharash) | [[How long after DOFUS WAKFU happens]], [[Ohwymi]], [[Saharash turns to desert]], [[Tot]] |
 | [WAKFU devblog: The Dark Side of Moon](https://www.wakfu.com/en/mmorpg/news/devblog/tickets/442972-dark-side-moon) | [[Moon Island]], [[Moon Island surfaces again in WAKFU]] |
+| [WAKFU devblog: Yakusha, 2015-10-07](https://www.wakfu.com/en/mmorpg/news/devblog/tickets/443668-wakfu-raiders-yakusha) | [[Tachye]], [[Ush Galesh]], [[Wakfu Raiders]], [[Wakfu Raiders - The shards of the gods]], [[Wakfu Raiders parallel story]], [[Yakusha]] |
 | [WAKFU devblog: New Incarnam](https://www.wakfu.com/en/mmorpg/news/devblog/tickets/547454-devblog-new-incarnam) | [[Otomai takes over a new Incarnam]] |
 | [WAKFU devblog: Quest of Otomai's Disciples](https://www.wakfu.com/en/mmorpg/news/devblog/tickets/552193-devblog-quest-otomai-disciples) | [[Ogrest]], [[Ogrest's year of creation]], [[Otomai]] |
 | [WAKFU devblog: A redesigned Astrub Island](https://www.wakfu.com/en/mmorpg/news/devblog/tickets/587284-devblog-redesigned-astrub-island) | [[Astrub becomes a real island again]] |
@@ -2428,6 +2433,7 @@ Every web page that the notes cite: 2642 pages on 147 sites. Click a page to ope
 | [WAKFU devblog: Meet the Ouginaks](https://www.wakfu.com/en/mmorpg/news/devblog/tickets/771903-devblog-meet-ouginaks) | [[WAKFU adds Ouginaks]] |
 | [WAKFU devblog: Out of the Gods' Sight, Out of Mind](https://www.wakfu.com/en/mmorpg/news/devblog/tickets/808789-out-gods-sight-out-mind) | [[Agony makes the livid hearts]], [[Agony the Necromancer]], [[Livid hearts]] |
 | [French forum](https://www.wakfu.com/fr/forum/537-discussions-generales/384009-background-discussions-interrogations-spoilers) | [[Order of Goultard's lives]], [[What the Twelve gave up to lose their power]], [[Where Sufokia went]] |
+| [WAKFU devblog (French): Yakusha, 2015-10-07](https://www.wakfu.com/fr/mmorpg/actualites/devblog/billets/443667-wakfu-raiders-yakusha) | [[Wakfu Raiders]], [[Yakusha]] |
 | [Ankama, 2010-12-16: the final of Les Gardiens](https://www.wakfu.com/fr/mmorpg/actualites/news/276712-wakfu-gardiens-final) | [[N]], [[Wakfu The Guardians]] |
 | [Ankama: season 2 of Les Gardiens](https://www.wakfu.com/fr/mmorpg/actualites/news/277715-wakfu-gardiens-saison-2) | [[Wakfu The Guardians]] |
 
@@ -2654,6 +2660,21 @@ Every web page that the notes cite: 2642 pages on 147 sites. Click a page to ope
 | [Source](https://totaime.wordpress.com/2019/10/02/points-sur-les-projets/) | [[Tot]], [[Tot on his blog not being a set of promises]], [[Tot on the future of the animated series after Netflix]] |
 | [October 2019](https://totaime.wordpress.com/2019/10/06/dofus-unity/) | [[Tot]], [[Tot on his mistakes with the games]], [[Tot on how much he writes of the games' lore]] |
 
+## krozmotion.com
+
+| Page | Cited in |
+|---|---|
+| [https://www.krozmotion.com/en/2025/02/wakfu-everything-you-need-to-know-about-the-highly-anticipated-season-5-date-broadcast-funding/](https://www.krozmotion.com/en/2025/02/wakfu-everything-you-need-to-know-about-the-highly-anticipated-season-5-date-broadcast-funding/) | [[Season 5 Kickstarter live answers]], [[Tot on season 5 staying human]] |
+| [Source](https://www.krozmotion.com/en/2025/02/wakfu-facing-the-economic-realities-of-french-animation/) | [[Tot]], [[Tot on the cost of animation]] |
+| [Krozmotion, Morshiken](https://www.krozmotion.com/en/2025/07/morshiken-what-you-need-to-know-about-ankamas-new-series) | [[Malec]], [[Morshiken]] |
+| [Krozmotion: Wakfu Raiders history, 2025](https://www.krozmotion.com/en/2025/09/once-upon-a-time-there-was-wakfu-raiders-the-mobile-adaptation-that-failed-to-find-its-audience/) | [[Gumi Asia]], [[Wakfu Raiders]] |
+| [Krozmotion, 2011-10-08](https://www.krozmotion.com/fr/2011/10/quelque-image-sur-maximini-incanram-et-quelque-mots/) | [[MaxiMini]] |
+| [Krozmotion, 2013-11-14](https://www.krozmotion.com/fr/2013/11/wakfu-mmo-arrive-en-chine-en-beta-ferme-pour-linstant/) | [[Speedy Bird]] |
+| [Krozmotion: Azael leaves, 2015](https://www.krozmotion.com/fr/2015/09/azael-lead-game-designer-et-producer-wakfu-quitte-son-poste/) | [[Azael (game designer)]], [[WAKFU (MMORPG)]] |
+| [Krozmotion: Peschard leaves, 2015](https://www.krozmotion.com/fr/2015/10/ankama-products-perd-son-directeur-general-et-artistique-jerome-peschard-krosmaster-goodies/) | [[Jérôme Peschard]], [[Krosmaster]] |
+| [Krozmotion, interview announcement (June 2017)](https://www.krozmotion.com/fr/2017/06/interview-laetitia-jaeck-fabrice-nzinzi-entretien-ign-saison-3-de-wakfu/) | [[Fabrice Nzinzi]] |
+| [Krozmotion: Krosfighter, 2024-02-28](https://www.krozmotion.com/fr/2024/02/krosfighter-ankama-se-lance-sur-switch-avec-un-party-game/) | [[Krosfighter]] |
+
 ## ankama.com
 
 | Page | Cited in |
@@ -2681,20 +2702,6 @@ Every web page that the notes cite: 2642 pages on 147 sites. Click a page to ope
 | [Bedetheque: Dofus series](https://www.bedetheque.com/serie-13943-BD-Dofus__3.html) | [[Ancestral Z]], [[Hyrkul le tendancieux]], [[Mojojojo]], [[The Underside of Dofus]] |
 | [Bedetheque: Dofus Monster](https://www.bedetheque.com/serie-16937-BD-Dofus-Monster.html) | [[Crounchann]], [[Dofus Monster]], [[Faouz.b]], [[Gilles Aris]], [[Jonat]], [[Mig]], [[oTTami]], [[Saturax]], [[Tom Gobart]] |
 | [Bedetheque: Dofus Pets](https://www.bedetheque.com/serie-57057-BD-Dofus-Pets.html) | [[Dofus Pets]], [[Mig]] |
-
-## krozmotion.com
-
-| Page | Cited in |
-|---|---|
-| [https://www.krozmotion.com/en/2025/02/wakfu-everything-you-need-to-know-about-the-highly-anticipated-season-5-date-broadcast-funding/](https://www.krozmotion.com/en/2025/02/wakfu-everything-you-need-to-know-about-the-highly-anticipated-season-5-date-broadcast-funding/) | [[Season 5 Kickstarter live answers]], [[Tot on season 5 staying human]] |
-| [Source](https://www.krozmotion.com/en/2025/02/wakfu-facing-the-economic-realities-of-french-animation/) | [[Tot]], [[Tot on the cost of animation]] |
-| [Krozmotion, Morshiken](https://www.krozmotion.com/en/2025/07/morshiken-what-you-need-to-know-about-ankamas-new-series) | [[Malec]], [[Morshiken]] |
-| [Krozmotion: Wakfu Raiders history, 2025](https://www.krozmotion.com/en/2025/09/once-upon-a-time-there-was-wakfu-raiders-the-mobile-adaptation-that-failed-to-find-its-audience/) | [[Gumi Asia]], [[Wakfu Raiders]] |
-| [Krozmotion, 2011-10-08](https://www.krozmotion.com/fr/2011/10/quelque-image-sur-maximini-incanram-et-quelque-mots/) | [[MaxiMini]] |
-| [Krozmotion, 2013-11-14](https://www.krozmotion.com/fr/2013/11/wakfu-mmo-arrive-en-chine-en-beta-ferme-pour-linstant/) | [[Speedy Bird]] |
-| [Krozmotion: Azael leaves, 2015](https://www.krozmotion.com/fr/2015/09/azael-lead-game-designer-et-producer-wakfu-quitte-son-poste/) | [[Azael (game designer)]], [[WAKFU (MMORPG)]] |
-| [Krozmotion: Peschard leaves, 2015](https://www.krozmotion.com/fr/2015/10/ankama-products-perd-son-directeur-general-et-artistique-jerome-peschard-krosmaster-goodies/) | [[Jérôme Peschard]], [[Krosmaster]] |
-| [Krozmotion, interview announcement (June 2017)](https://www.krozmotion.com/fr/2017/06/interview-laetitia-jaeck-fabrice-nzinzi-entretien-ign-saison-3-de-wakfu/) | [[Fabrice Nzinzi]] |
 
 ## ashes.wakfulesgardiens.com
 
@@ -2745,6 +2752,7 @@ Every web page that the notes cite: 2642 pages on 147 sites. Click a page to ope
 | [Otakia: interview of Saïd Sassine](https://www.otakia.com/53013/produit/divers/divers-divers/interview-de-said-sassine-manga-wakfu/) | [[Said Sassine on the Wakfu manga]], [[Saïd Sassine]], [[Year of the Wakfu manga]] |
 | [Otakia: MiFuChi](https://www.otakia.com/56631/produits-derives/cartes-jeux-de-societe/mifuchi-dofus-wakfu-test-critique-analyse/) | [[MiFuChi]] |
 | [Otakia: interview of Mig](https://www.otakia.com/61074/produit/divers/divers-divers/interview-de-mig-wakfu-laurent-david/) | [[Mig]] |
+| [Otakia: Wakfu Raiders review, 2015-08-01](https://www.otakia.com/66464/produits-derives/jeux-videos/iphone-ipad-jeux-video-2/wakfu-raiders-iphone-android-test-critique-analyse/) | [[Wakfu Raiders]] |
 
 ## store.steampowered.com
 
@@ -2977,6 +2985,13 @@ Every web page that the notes cite: 2642 pages on 147 sites. Click a page to ope
 | [Sephyka, portfolio of an artist of MaxiMini](https://sephyka.com/animation/ankama-maximini/) | [[MaxiMini]] |
 | [Sephyka: Waven](https://sephyka.com/game/ankama-waven/) | [[Waven]] |
 
+## static.ankama.com
+
+| Page | Cited in |
+|---|---|
+| [Ankama: Yakusha, The Birth of a Dimension (PDF)](https://static.ankama.com/downloads/wakfu/wakfu_raiders_en.pdf) | [[Elish Tolahs]], [[Etatim]], [[Ush Galesh meets Yakusha]], [[Wakfu Raiders]], [[Yakusha]], [[Yakusha - The Birth of a Dimension]] |
+| [Ankama: Yakusha, Naissance d'une Dimension (PDF, French)](https://static.ankama.com/downloads/wakfu/wakfu_raiders_fr.pdf) | [[Elish Tolahs]], [[Etatim]], [[Ush Galesh meets Yakusha]], [[Wakfu Raiders]], [[Yakusha]], [[Yakusha - The Birth of a Dimension]] |
+
 ## tvtropes.org
 
 | Page | Cited in |
@@ -3178,6 +3193,12 @@ Every web page that the notes cite: 2642 pages on 147 sites. Click a page to ope
 |---|---|
 | [East-West Digital News, 2011-11-02](https://www.ewdn.com/2011/11/02/mail-ru-group-to-offer-mmorpg-dofus-to-russian-gamers/) | [[Mail.Ru Group]] |
 
+## fictionalcrossover.fandom.com
+
+| Page | Cited in |
+|---|---|
+| [Crossover Wiki: Krosfighter](https://fictionalcrossover.fandom.com/wiki/Krosfighter) | [[Krosfighter]] |
+
 ## forum.trictrac.net
 
 | Page | Cited in |
@@ -3310,6 +3331,12 @@ Every web page that the notes cite: 2642 pages on 147 sites. Click a page to ope
 |---|---|
 | [JeuxOnLine, Boufbowl](https://www.jeuxonline.info/jeu/Boufbowl) | [[Boufbowl (video game)]] |
 
+## jeuxvideo.com
+
+| Page | Cited in |
+|---|---|
+| [jeuxvideo.com: Wakfu Raiders preview, 2015-07-16](https://www.jeuxvideo.com/preview/434325/apercu-de-wakfu-raiders.htm) | [[Etatim]], [[Wakfu Raiders]] |
+
 ## journaldujapon.com
 
 | Page | Cited in |
@@ -3387,6 +3414,12 @@ Every web page that the notes cite: 2642 pages on 147 sites. Click a page to ope
 | Page | Cited in |
 |---|---|
 | [MyFigureCollection: Krosmaster Nox](https://myfigurecollection.net/item/2330702) | [[Damien Levaufre]], [[Krosmaster]] |
+
+## nintendo.com
+
+| Page | Cited in |
+|---|---|
+| [Nintendo France: Krosfighter](https://www.nintendo.com/fr-fr/Jeux/Jeux-a-telecharger-sur-Nintendo-Switch/Krosfighter-2626173.html) | [[Krosfighter]] |
 
 ## nokazu.com
 
@@ -4057,3 +4090,7 @@ Mostly texts from the game files, which have no web page of their own. `through 
 | WAKFU game text, quest “Raiders of the Ecaflip Artifact - The Break-in” | **missing** | [[Ush Galesh]] |
 | WAKFU game text, text about the Great Water of the Puddlies | **missing** | [[Percimol]] |
 | WAKFU game text, words of Arpagone at the Mineral Tower | **missing** | [[Arpagone]] |
+| Wakfu Raiders 3.1.1 game text | **missing** | [[Etatim]], [[Tachye]], [[Yakusha]] |
+| Wakfu Raiders 3.1.1 game text in English and French | **missing** | [[Tachye]], [[Yakusha]] |
+| Wakfu Raiders 3.1.1 game text in English and French (Android, March 2016) | **missing** | [[Wakfu Raiders - The shards of the gods]] |
+| Wakfu Raiders 3.1.1 game text, Android, March 2016, read in English and French | **missing** | [[Wakfu Raiders]] |

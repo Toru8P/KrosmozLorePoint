@@ -322,6 +322,7 @@ test('monsters, works, creators and version changes are kinds of their own', () 
 test('only known marks count, written as a list or as one word', () => {
   assert.deepEqual(L.marksOf({ mark: ['not canon', 'funny'] }), ['not canon']);
   assert.deepEqual(L.marksOf({ mark: 'removed from game' }), ['removed from game']);
+  assert.deepEqual(L.marksOf({ mark: ['alternative story'] }), ['alternative story']);
   assert.deepEqual(L.marksOf({}), []);
   assert.deepEqual(L.marksOf(undefined), []);
 });

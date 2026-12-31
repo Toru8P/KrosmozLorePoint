@@ -35,7 +35,7 @@ summary: "Alibert tells Yugo how Ogrest came to be, the frame of Ogrest the Lege
 | When | 980 |
 | Where | Unknown |
 | Before it | [[Events of Remington and Maskemane]] |
-| After it | [[Wakfu Raiders parallel story]] |
+| After it | [[Ush Galesh meets Yakusha]] |
 
 ## Why it is at this place in the timeline
 
