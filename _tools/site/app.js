@@ -61,6 +61,8 @@ const isDark = () => {
 function paint(dark = isDark()) {
   document.body.classList.toggle('theme-dark', dark);
   document.body.classList.toggle('theme-light', !dark);
+  // The icon in the browser tab has a night drawing too.
+  for (const link of document.querySelectorAll('link[rel="icon"]')) link.setAttribute('href', link.getAttribute('href').replace(/(icon|night)-(?=\d)/, dark ? 'night-' : 'icon-'));
 }
 matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => paint());
 

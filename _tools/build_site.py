@@ -100,7 +100,7 @@ def build():
     scripts = "\n".join(f'<script src="plugins/lore-{name}.js?v={stamp}" defer></script>' for name in PLUGINS)
     out["index.html"] = read(os.path.join(SOURCE, "page.html")).replace("{styles}", styles).replace("{scripts}", scripts).replace("{stamp}", stamp).replace("{size}", str(len(out["data/index.json"].encode("utf-8"))))
     # What the browser keeps to open the page without internet, and what more it keeps when the reader asks for everything.
-    shell = ["./", "app.webmanifest", *(f"{name}?v={stamp}" for name in ["app.css", "app.js", "data/index.json", *(f"plugins/lore-{p}.{end}" for p in PLUGINS for end in ("css", "js"))]), "icons/icon-32.png", "icons/icon-192.png"]
+    shell = ["./", "app.webmanifest", *(f"{name}?v={stamp}" for name in ["app.css", "app.js", "data/index.json", *(f"plugins/lore-{p}.{end}" for p in PLUGINS for end in ("css", "js"))]), *(f"icons/{look}-{size}.png" for look in ("icon", "night") for size in (16, 32, 192))]
     more = [f"{name}?v={stamp}" for name in sorted(out) if name.startswith("data/")] + sorted(name for name in fonts() if name.endswith(".woff2"))
     out["sw.js"] = read(os.path.join(SOURCE, "sw.js")).replace("{stamp}", stamp).replace("{shell}", json.dumps(shell)).replace("{notes}", json.dumps(more))
     shown = {re.sub(r"[^/]+$", "", path) + file for path, _, _, text in every for file in (a or b for a, b in PICTURE.findall(text)) if "://" not in file}

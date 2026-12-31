@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<!-- translated from docs/index.html e6c8cf810861 -->
+<!-- translated from docs/index.html 2f508f9f2b94 -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>KrosmozLorePoint : guides en français</title>
@@ -10,6 +10,10 @@
 <link rel="alternate" hreflang="fr" href="https://toru8p.github.io/KrosmozLorePoint/fr.html">
 <link rel="alternate" hreflang="ru" href="https://toru8p.github.io/KrosmozLorePoint/ru.html">
 <link rel="alternate" hreflang="x-default" href="https://toru8p.github.io/KrosmozLorePoint/">
+<link rel="icon" type="image/png" sizes="16x16" href="explore/icons/icon-16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="explore/icons/icon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="explore/icons/icon-192.png">
+<link rel="apple-touch-icon" href="explore/icons/apple-180.png">
 <style>
 :root{
   color-scheme:light;
@@ -778,6 +782,8 @@ const night = matchMedia("(prefers-color-scheme: dark)");
 const showPick = () => {
   const now = document.documentElement.dataset.theme || (night.matches ? "dark" : "light");
   for (const button of picks) button.setAttribute("aria-pressed", button.dataset.pick === now);
+  // The icon in the browser tab has a night drawing too.
+  for (const link of document.querySelectorAll('link[rel="icon"]')) link.setAttribute("href", link.getAttribute("href").replace(/(icon|night)-(?=\d)/, now === "light" ? "icon-" : "night-"));
 };
 for (const button of picks) button.addEventListener("click", () => {
   document.documentElement.dataset.theme = button.dataset.pick;
