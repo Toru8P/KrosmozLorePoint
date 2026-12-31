@@ -160,7 +160,7 @@ What is still open, one row per name, the biggest gaps first. The numbers under 
 | [[Riktus Clan]] | Groups | facts not complete, open questions | - | 3, 5, 6, 7, 9, 10, 12, 13, 18, 19 | 10, 14, 15, 16, 17, 20 | Nothing more was found in the sources opened. | 35 |
 | [[Sadidas]] | Peoples | facts not complete, open questions | - | 1, 2, 4, 5, 6, 7, 8, 9 | 1, 2, 3, 4, 5, 7, 8 | The origin of the curse of the Evil Forest.<br>When the class appeared. | 61 |
 | [[Ulgrude]] | Characters | facts not complete, open questions | - | 3, 4, 5, 6, 7, 8, 10, 11, 12 | 3, 4, 5, 7, 9, 11, 12 | Which spring month the English, French and game texts mean by "herald of spring" beyond Martalo. | 79 |
-| [[World of Twelve]] | Places | facts not complete, open questions | 9 | 8, 11, 13, 15, 16, 17, 18 | 1, 2, 4, 8, 9, 11, 12, 18 | The exact year of its first creation, before the Eliatropes. | 232 |
+| [[World of Twelve]] | Places | facts not complete, open questions | 9 | 8, 11, 13, 15, 16, 17, 18 | 1, 2, 4, 8, 9, 11, 12, 18 | The exact year of its first creation, before the Eliatropes. | 233 |
 | [[Boowolves]] | Peoples | facts not complete, open questions | - | 2, 3, 6, 7, 8, 9, 10, 11 | 2, 3, 4, 5, 6, 7, 9 | Origin. | 35 |
 | [[Fallanster]] | Characters | facts not complete, open questions | - | 2, 3, 4, 7, 8, 9, 10 | 1, 3, 4, 5, 6, 7, 9, 10 | Whether the arena master is the same person as the brother of [[Allister]] or a namesake. | 30 |
 | [[Father Kwismas]] | Characters | facts not complete, open questions | - | 2, 3, 4, 9, 11 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 11 | His link to [[Nicholas Kwismas]]. | 24 |
@@ -378,7 +378,7 @@ What is still open, one row per name, the biggest gaps first. The numbers under 
 | [[Karibd]] | Characters | facts not complete, open questions | - | 1, 2, 3, 4, 5, 6 | 4, 5 | Their fate. | 45 |
 | [[King Shhhudoku]] | Characters | facts not complete, open questions | - | 2, 3, 4, 5, 7, 10, 11 | 4 | Why he wanted the throne, and what he did with [[Shhhudomoan]]. | 29 |
 | [[Kitsous]] | Peoples | facts not complete, open questions | - | 1, 2, 3, 4 | 1, 2, 3, 4 | Where the Kitsou come from. | 4 |
-| [[Krosmoz]] | Places | facts not complete, open questions | 2, 5 | 2, 5, 7, 8 | 6, 7 | Its age and what lies beyond. | 81 |
+| [[Krosmoz]] | Places | facts not complete, open questions | 2, 5 | 2, 5, 7, 8 | 6, 7 | Its age and what lies beyond. | 82 |
 | [[Magmog]] | Characters | facts not complete, open questions | - | 1, 4, 5, 7 | 1, 2, 3, 7 | How long he had slept. | 6 |
 | [[Meccanox]] | Characters | facts not complete, open questions | - | 1, 2, 3, 7, 8, 10, 12 | 8 | What became of him. | 30 |
 | [[Minotoror]] | Characters | facts not complete, open questions | - | 1, 2, 3, 5, 6 | 3, 6 | Who entrusted the Dofus to him.<br>Link between this monster and [[Silouate]]. | 27 |
@@ -461,7 +461,7 @@ What is still open, one row per name, the biggest gaps first. The numbers under 
 | [[Ahabar Bar'Habi]] | Characters | facts not complete, open questions | - | 1, 2, 3, 5, 6 | - | Who the powerful man is.<br>Whether the expedition settles there. | 11 |
 | [[Ahr Khayuh]] | Characters | facts not complete, open questions | - | 1, 3, 5, 7, 8, 9 | - | What became of them. | 22 |
 | [[Allisterine]] | Characters | facts not complete, open questions | - | 1, 3, 4, 5 | 2, 4 | How she dies. | 19 |
-| [[Ankama]] | Companies | facts not complete, open questions | - | 7, 13 | - | Exact day of the first game release differs between sources not opened here.<br>French Wikipedia gives two founding dates for several branches (Studio 2003 or 2006, Éditions 2005 or October 2006, Animations 14 February or 13 March 2007) and ends Ankama Japan in 2011 on one page and 2014 on another.<br>The Japanese specials are credited to Ankama Japan on some pages and to Doga Kobo and Asahi Production on others.<br>No source was found for a DOFUS publisher in China, Brazil, Latin America or Japan other than Ankama itself.<br>No link with the publishers Soleil or Norma was found. | 314 |
+| [[Ankama]] | Companies | facts not complete, open questions | - | 7, 13 | - | Exact day of the first game release differs between sources not opened here.<br>French Wikipedia gives two founding dates for several branches (Studio 2003 or 2006, Éditions 2005 or October 2006, Animations 14 February or 13 March 2007) and ends Ankama Japan in 2011 on one page and 2014 on another.<br>The Japanese specials are credited to Ankama Japan on some pages and to Doga Kobo and Asahi Production on others.<br>No source was found for a DOFUS publisher in China, Brazil, Latin America or Japan other than Ankama itself.<br>No link with the publishers Soleil or Norma was found. | 315 |
 | [[Barik Waite]] | Characters | facts not complete, open questions | - | 1, 2, 3 | 1, 2, 3 | His story in detail. | 2 |
 | [[Bellaphone Sisters]] | Groups | facts not complete, open questions | - | 3, 4, 5, 6 | - | What keeps them on the island.<br>How they still charm people, although [[Convolvula]] says that their powers are gone.<br>How their story ends. The game says that their dungeon comes later. | 37 |
 | [[Blood Stinger]] | Characters | facts not complete, open questions | - | 3, 4 | 1, 2, 3, 4 | What no text above answers. | 3 |

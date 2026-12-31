@@ -4,7 +4,7 @@ type: generated
 ---
 # Source Links
 
-Every web page that the notes cite: 2640 pages on 145 sites. Click a page to open it, or a note to see what was taken from it. Look here first to see whether a site was used before. *Kind*: `Ankama` = a site of the publisher, `staff blog` = Tot's own blog, `fan site` = has a note in `Community/`, `not used` = a site we chose not to use, `other` = not sorted by us. For the works themselves see [[World of Twelve Sources]].
+Every web page that the notes cite: 2642 pages on 147 sites. Click a page to open it, or a note to see what was taken from it. Look here first to see whether a site was used before. *Kind*: `Ankama` = a site of the publisher, `staff blog` = Tot's own blog, `fan site` = has a note in `Community/`, `not used` = a site we chose not to use, `other` = not sorted by us. For the works themselves see [[World of Twelve Sources]].
 
 *Written by `_tools/build_vault.py`. Change the notes, not this page.*
 
@@ -74,6 +74,7 @@ Every web page that the notes cite: 2640 pages on 145 sites. Click a page to ope
 | [allthetropes.org](https://allthetropes.org/) | other | - | [[#allthetropes.org\|1]] | 1 | - |
 | [animenewsnetwork.com](https://www.animenewsnetwork.com/) | other | - | [[#animenewsnetwork.com\|1]] | 1 | - |
 | [apk4fun.com](https://www.apk4fun.com/) | other | - | [[#apk4fun.com\|1]] | 12 | - |
+| [apps.apple.com](https://apps.apple.com/) | other | - | [[#apps.apple.com\|1]] | 1 | - |
 | [artstation.com](https://www.artstation.com/) | other | - | [[#artstation.com\|1]] | 1 | - |
 | [aurore-noury.itch.io](https://aurore-noury.itch.io/) | other | - | [[#aurore-noury.itch.io\|1]] | 1 | - |
 | [awn.com](https://www.awn.com/) | other | - | [[#awn.com\|1]] | 3 | - |
@@ -87,6 +88,7 @@ Every web page that the notes cite: 2640 pages on 145 sites. Click a page to ope
 | [catsuka.com](https://www.catsuka.com/) | other | - | [[#catsuka.com\|1]] | 3 | - |
 | [cnc.fr](https://www.cnc.fr/) | other | - | [[#cnc.fr\|1]] | 3 | - |
 | [comnews.ru](https://www.comnews.ru/) | other | - | [[#comnews.ru\|1]] | 1 | - |
+| [cosmocover.com](https://www.cosmocover.com/) | other | - | [[#cosmocover.com\|1]] | 1 | - |
 | [damienlevaufre.artstation.com](https://damienlevaufre.artstation.com/) | other | - | [[#damienlevaufre.artstation.com\|1]] | 4 | - |
 | [destructoid.com](https://www.destructoid.com/) | other | - | [[#destructoid.com\|1]] | 1 | - |
 | [dicetower.com](https://dicetower.com/) | other | - | [[#dicetower.com\|1]] | 2 | - |
@@ -3032,6 +3034,12 @@ Every web page that the notes cite: 2640 pages on 145 sites. Click a page to ope
 |---|---|
 | [Dofus Pets](https://www.apk4fun.com/apk/151580/) | [[Boons]], [[Bow Meows]], [[Dofus Pets (game)]], [[Eniripsas]], [[Godrons]], [[Kanniballs]], [[Nimaltopia]], [[Otomai]], [[Sadida (god)]], [[Tofus]], [[Xav]], [[Xelor (god)]] |
 
+## apps.apple.com
+
+| Page | Cited in |
+|---|---|
+| [App Store, King Tongue](https://apps.apple.com/us/app/king-tongue/id1000668798) | [[King Tongue]] |
+
 ## artstation.com
 
 | Page | Cited in |
@@ -3109,6 +3117,12 @@ Every web page that the notes cite: 2640 pages on 145 sites. Click a page to ope
 | Page | Cited in |
 |---|---|
 | [ComNews, 2011-10-05](https://www.comnews.ru/content/57411) | [[Mail.Ru Group]] |
+
+## cosmocover.com
+
+| Page | Cited in |
+|---|---|
+| [Ankama's announcement, 2015-11-04](https://www.cosmocover.com/newsroom/leading-publisher-ankama-announces-king-tongue-to-be-released-november-19th/) | [[King Tongue]] |
 
 ## damienlevaufre.artstation.com
 
@@ -3624,6 +3638,7 @@ Mostly texts from the game files, which have no web page of their own. `through 
 | DOFUS 1.24 (July 2008) game text, spells named after Djaul (no description of where they are used) | **missing** | [[Djaul]] |
 | DOFUS 1.24 (July 2008) game text, spells named after Hécate (no description of where they are used) | **missing** | [[Hecate]] |
 | DOFUS 1.24 (July 2008) game text, spells named after Silouate (no description of where they are used) | **missing** | [[Silouate]] |
+| King Tongue 1.2.4 for Android, game files | **missing** | [[King Tongue]] |
 | krosmaster.com (Ankama), saved by the Internet Archive between 2015 and 2018. Each line of the table links its page | **missing** | [[Lore Told by the Krosmaster Figures]] |
 | The game itself (Xbox 360, 2011) | **missing** | [[Islands of Wakfu]] |
 | The picture | **missing** | [[Djaul]], [[Hecate]], [[Silouate]] |

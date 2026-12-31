@@ -4,7 +4,7 @@ type: generated
 ---
 # World of Twelve Sources
 
-Every work set in the World of Twelve, with a link to its specification. Canon level: main 27, side 44, unclear 24, parody 7. The canon level is our reading unless the note names an official statement.
+Every work set in the World of Twelve, with a link to its specification. Canon level: main 27, side 44, unclear 23, parody 7. The canon level is our reading unless the note names an official statement.
 
 *Written by `_tools/build_vault.py`. Change the notes, not this page.*
 
@@ -67,7 +67,6 @@ Every work set in the World of Twelve, with a link to its specification. Canon l
 | 2014-11-15 | [[Wakfu The Quest for the Six Eliatrope Dofus]] | Wakfu : La quête des six Dofus Eliatropes | special | main | 988 (Krosmoz wiki) | Three special episodes where the brotherhood hunts the Eliatrope Dofus to stop Ogrest's flood. | Unknown |
 | 2015-06-29 | [[Wakfu Raiders]] | Wakfu Raiders | video game | side | Alternate world Etatim | Mobile tactical game set in an alternate version of the World of Twelve, closed in 2016. | Unknown |
 | 2015-07-03 | [[Dofus Pets]] | Dofus Pets | comic | parody | Age of the Dofus | Two humorous albums on an old Eniripsa's animal refuge | Unknown |
-| 2015-11-19 | [[King Tongue]] | King Tongue | video game | unclear | Unknown | Mobile platform game about a monkey king who fights bananas with its tongue. | Unknown |
 | 2016 | [[Dofus Book 1 Julith (artbook)]] | The Art of Dofus, livre 1 : Julith | artbook | side | 400 (film) | Art book of the Julith film. | Unknown |
 | 2016 | [[Dofus Book 1 Julith (novel)]] | Dofus, livre 1 : Julith (roman) | novel | side | 400 (from the film) | Christophe Lambert's novel from the Julith film. | Unknown |
 | 2016 | [[Dofus Guide to the Krosmoz]] | Dofus : Le Guide du Krosmoz | artbook | unclear | Unknown | Guide book to the Krosmoz universe. | Unknown |
@@ -119,4 +118,5 @@ Works by Ankama that are not set in the World of Twelve. Never take a lore fact 
 
 | Released | Work | French title | Medium | What it is |
 |---|---|---|---|---|
+| 2015-11-19 | [[King Tongue]] | King Tongue | video game | Mobile platform game about a monkey king who fights bananas with his tongue. Not part of the lore of the World of Twelve. |
 | 2021-12-15 | [[Princess Dragon]] | Princesse Dragon | film | Ankama fairy-tale film about a girl raised by a dragon. Not part of the lore of the World of Twelve. |
