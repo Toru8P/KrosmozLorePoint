@@ -20,6 +20,7 @@ makers:
   - "[[Tot]]"
   - "[[Guillaume Pladys]]"
   - "[[Mail.Ru Group]]"
+  - "[[New Tales]]"
 languages: ["fr", "en", "es", "de", "pt"]
 official_url: "https://www.dofus.com"
 status: "reported"
@@ -67,6 +68,7 @@ History of [[Astrub]], [[Bonta]], [[Brakmar]], [[Allister]], [[Frigost Island]],
 | [[Guillaume Pladys]] | Music | [Gamosaurus: interview of Pitch, 2022-11-29](https://www.gamosaurus.com/interview/interview-de-pitch-directeur-du-pole-audio-dankama) |
 | [[Xavier Houssin]] | Backgrounds | [Geek-Art newsletter: interview of Xaxaxa](https://geekart.substack.com/p/interview-of-the-week-xaxaxa) |
 | [[Mail.Ru Group]] | Russian publisher, 2011 to 2013 | [Wikipedia RU: Dofus](https://ru.wikipedia.org/wiki/Dofus) |
+| [[New Tales]] | Partner for the worldwide launch of DOFUS Unity | [New Tales, 2024-05-16](https://www.newtales.com/news/ankama-and-new-tales-team-up-dofus-unity) |
 
 ## Canon conflicts
 

@@ -65,8 +65,8 @@ Every work set in the World of Twelve, with a link to its specification. Canon l
 | 2014-04-03 | [[Dofus The Treasures of Kerubim (novels)]] | Dofus : Aux trésors de Kerubim (romans) | novel | side | Age of the Dofus | Five youth novels by Christophe Lambert after the Kerubim series. | Unknown |
 | 2014-07-10 | [[Ogrest (manga)]] | Ogrest | manga | main | End of the Age of the Dofus (no year read) | Darker manga continuing the Ogrest special, up to the Chaos. | Unknown |
 | 2014-11-15 | [[Wakfu The Quest for the Six Eliatrope Dofus]] | Wakfu : La quête des six Dofus Eliatropes | special | main | 988 (Krosmoz wiki) | Three special episodes where the brotherhood hunts the Eliatrope Dofus to stop Ogrest's flood. | Unknown |
+| 2015-06-29 | [[Wakfu Raiders]] | Wakfu Raiders | video game | side | Alternate world Etatim | Mobile tactical game set in an alternate version of the World of Twelve, closed in 2016. | Unknown |
 | 2015-07-03 | [[Dofus Pets]] | Dofus Pets | comic | parody | Age of the Dofus | Two humorous albums on an old Eniripsa's animal refuge | Unknown |
-| 2015-07-23 | [[Wakfu Raiders]] | Wakfu Raiders | video game | side | Alternate world Etatim | Mobile tactical game set in an alternate version of the World of Twelve, closed in 2016. | Unknown |
 | 2015-11-19 | [[King Tongue]] | King Tongue | video game | unclear | Unknown | Mobile platform game about a monkey king who fights bananas with its tongue. | Unknown |
 | 2016 | [[Dofus Book 1 Julith (artbook)]] | The Art of Dofus, livre 1 : Julith | artbook | side | 400 (film) | Art book of the Julith film. | Unknown |
 | 2016 | [[Dofus Book 1 Julith (novel)]] | Dofus, livre 1 : Julith (roman) | novel | side | 400 (from the film) | Christophe Lambert's novel from the Julith film. | Unknown |

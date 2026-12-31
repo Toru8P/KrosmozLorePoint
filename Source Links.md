@@ -4,7 +4,7 @@ type: generated
 ---
 # Source Links
 
-Every web page that the notes cite: 2600 pages on 127 sites. Click a page to open it, or a note to see what was taken from it. Look here first to see whether a site was used before. *Kind*: `Ankama` = a site of the publisher, `staff blog` = Tot's own blog, `fan site` = has a note in `Community/`, `not used` = a site we chose not to use, `other` = not sorted by us. For the works themselves see [[World of Twelve Sources]].
+Every web page that the notes cite: 2636 pages on 143 sites. Click a page to open it, or a note to see what was taken from it. Look here first to see whether a site was used before. *Kind*: `Ankama` = a site of the publisher, `staff blog` = Tot's own blog, `fan site` = has a note in `Community/`, `not used` = a site we chose not to use, `other` = not sorted by us. For the works themselves see [[World of Twelve Sources]].
 
 *Written by `_tools/build_vault.py`. Change the notes, not this page.*
 
@@ -18,9 +18,9 @@ Every web page that the notes cite: 2600 pages on 127 sites. Click a page to ope
 | [krosmoz.fandom.com](https://krosmoz.fandom.com/) | fan site | [[Krosmoz wiki (English)]], [[Krosmoz wiki (French)]] | [[#krosmoz.fandom.com\|250]] | 634 | A small but well sourced English wiki with a referenced timeline.; The richest fan wiki for story and years; some pages were removed in 2026. |
 | [wakfu.fandom.com](https://wakfu.fandom.com/) | fan site | [[Wakfu wiki (Fandom English)]], [[Wakfu wiki (Fandom French)]], [[Wakfu wiki (Fandom German)]], [[Wakfu wiki (Fandom Spanish)]] | [[#wakfu.fandom.com\|77]] | 263 | The older Wakfu wiki, kept on Fandom after wiki.gg appeared.; A small French Wakfu wiki.; A small German Wakfu wiki.; A Spanish Wakfu wiki. |
 | [wakfu.wiki.gg](https://wakfu.wiki.gg/) | fan site | [[Wakfu wiki (wiki.gg)]] | [[#wakfu.wiki.gg\|73]] | 147 | The largest and most active English Wakfu wiki. |
-| [fr.wikipedia.org](https://fr.wikipedia.org/) | other | - | [[#fr.wikipedia.org\|59]] | 194 | - |
+| [fr.wikipedia.org](https://fr.wikipedia.org/) | other | - | [[#fr.wikipedia.org\|60]] | 195 | - |
 | [dofus.com](https://www.dofus.com/) | Ankama | [[Dofus RP lore forum]] | [[#dofus.com\|47]] | 212 | The official French forum section where role-players collect background and theories. |
-| [wakfu.com](https://www.wakfu.com/) | Ankama | [[General lore thread]] | [[#wakfu.com\|43]] | 1161 | A pinned English forum thread of 135 pages, 2013 onward, where an Ankama writer answered questions. |
+| [wakfu.com](https://www.wakfu.com/) | Ankama | [[General lore thread]] | [[#wakfu.com\|44]] | 1162 | A pinned English forum thread of 135 pages, 2013 onward, where an Ankama writer answered questions. |
 | [wtcg-return.fr](https://www.wtcg-return.fr/) | other | - | [[#wtcg-return.fr\|37]] | 15 | - |
 | [krosmaster.com](http://www.krosmaster.com/) | other | - | [[#krosmaster.com\|28]] | 18 | - |
 | [dofus.jeuxonline.info](https://dofus.jeuxonline.info/) | other | - | [[#dofus.jeuxonline.info\|27]] | 48 | - |
@@ -31,30 +31,38 @@ Every web page that the notes cite: 2600 pages on 127 sites. Click a page to ope
 | [totaime.wordpress.com](https://totaime.wordpress.com/) | staff blog | - | [[#totaime.wordpress.com\|17]] | 19 | - |
 | [ankama.com](https://www.ankama.com/) | Ankama | - | [[#ankama.com\|9]] | 8 | - |
 | [bedetheque.com](https://www.bedetheque.com/) | other | - | [[#bedetheque.com\|9]] | 23 | - |
+| [krozmotion.com](https://www.krozmotion.com/en/) | fan site | [[Krozmotion]] | [[#krozmotion.com\|9]] | 15 | A fan news site on Ankama in French, English and Spanish. |
 | [ashes.wakfulesgardiens.com](https://ashes.wakfulesgardiens.com/en/home) | fan site | [[ASHES]] | [[#ashes.wakfulesgardiens.com\|8]] | 3 | A fan project that rebuilt the closed game Wakfu The Guardians, with a wiki about its story. |
 | [en.wikipedia.org](https://en.wikipedia.org/) | other | - | [[#en.wikipedia.org\|8]] | 110 | - |
 | [gamosaurus.com](https://www.gamosaurus.com/) | other | - | [[#gamosaurus.com\|8]] | 27 | - |
-| [krozmotion.com](https://www.krozmotion.com/en/) | fan site | [[Krozmotion]] | [[#krozmotion.com\|8]] | 14 | A fan news site on Ankama in French, English and Spanish. |
 | [otakia.com](https://www.otakia.com/) | other | - | [[#otakia.com\|6]] | 17 | - |
+| [store.steampowered.com](https://store.steampowered.com/) | other | - | [[#store.steampowered.com\|5]] | 99 | - |
 | [cdn.1j1ju.com](https://cdn.1j1ju.com/) | other | - | [[#cdn.1j1ju.com\|4]] | 7 | - |
 | [dofus-rp.fandom.com](https://dofus-rp.fandom.com/fr/wiki/Wiki_Role_Play_Dofus) | fan site | [[Dofus RP wiki (French)]] | [[#dofus-rp.fandom.com\|4]] | 4 | A French wiki on the lore of DOFUS, made for role play. |
 | [en.1jour-1jeu.com](https://en.1jour-1jeu.com/) | other | - | [[#en.1jour-1jeu.com\|4]] | 6 | - |
 | [kickstarter.com](https://www.kickstarter.com/) | other | - | [[#kickstarter.com\|4]] | 9 | - |
 | [planetebd.com](https://www.planetebd.com/) | other | - | [[#planetebd.com\|4]] | 16 | - |
-| [store.steampowered.com](https://store.steampowered.com/) | other | - | [[#store.steampowered.com\|4]] | 98 | - |
+| [vkplay.ru](https://vkplay.ru/) | other | - | [[#vkplay.ru\|4]] | 1 | - |
+| [afjv.com](https://afjv.com/) | other | - | [[#afjv.com\|3]] | 3 | - |
 | [boardgamegeek.com](https://boardgamegeek.com/) | other | - | [[#boardgamegeek.com\|3]] | 7 | - |
 | [breakflip.com](https://www.breakflip.com/) | other | - | [[#breakflip.com\|3]] | 4 | - |
 | [dl.ak.ankama.com](http://www.dl.ak.ankama.com/) | Ankama | - | [[#dl.ak.ankama.com\|3]] | 2 | - |
 | [everybodywiki.com](https://everybodywiki.com/) | other | - | [[#everybodywiki.com\|3]] | 4 | - |
+| [gamebiz.jp](https://gamebiz.jp/) | other | - | [[#gamebiz.jp\|3]] | 2 | - |
 | [github.com](https://github.com/) | other | - | [[#github.com\|3]] | 47 | - |
 | [icv2.com](https://icv2.com/) | other | - | [[#icv2.com\|3]] | 4 | - |
+| [mmorpg.com](https://www.mmorpg.com/) | other | - | [[#mmorpg.com\|3]] | 4 | - |
+| [newtales.com](https://www.newtales.com/) | other | - | [[#newtales.com\|3]] | 2 | - |
+| [prnewswire.com](https://www.prnewswire.com/) | other | - | [[#prnewswire.com\|3]] | 1 | - |
+| [wakfu.jeuxonline.info](https://wakfu.jeuxonline.info/) | fan site | [[JeuxOnLine Dofus and Wakfu portals]] | [[#wakfu.jeuxonline.info\|3]] | 3 | French press-style portals with old news and articles on both games. |
 | [wakfulesgardiens.fandom.com](https://wakfulesgardiens.fandom.com/) | other | - | [[#wakfulesgardiens.fandom.com\|3]] | 1 | - |
+| [engadget.com](https://www.engadget.com/) | other | - | [[#engadget.com\|2]] | 1 | - |
 | [gamedeveloper.com](https://www.gamedeveloper.com/) | other | - | [[#gamedeveloper.com\|2]] | 2 | - |
 | [jeuvideo.afjv.com](https://jeuvideo.afjv.com/) | other | - | [[#jeuvideo.afjv.com\|2]] | 1 | - |
 | [ludovox.fr](https://ludovox.fr/) | other | - | [[#ludovox.fr\|2]] | 2 | - |
 | [manga-news.com](https://www.manga-news.com/) | other | - | [[#manga-news.com\|2]] | 5 | - |
-| [mmorpg.com](https://www.mmorpg.com/) | other | - | [[#mmorpg.com\|2]] | 3 | - |
-| [mobygames.com](https://www.mobygames.com/) | other | - | [[#mobygames.com\|2]] | 3 | - |
+| [mobygames.com](https://www.mobygames.com/) | other | - | [[#mobygames.com\|2]] | 4 | - |
+| [news.17173.com](http://news.17173.com/) | other | - | [[#news.17173.com\|2]] | 1 | - |
 | [pocketgamer.com](https://www.pocketgamer.com/) | other | - | [[#pocketgamer.com\|2]] | 4 | - |
 | [sephyka.com](https://sephyka.com/) | other | - | [[#sephyka.com\|2]] | 2 | - |
 | [tvtropes.org](https://tvtropes.org/) | other | - | [[#tvtropes.org\|2]] | 6 | - |
@@ -62,7 +70,6 @@ Every web page that the notes cite: 2600 pages on 127 sites. Click a page to ope
 | [x.com](https://x.com/) | other | - | [[#x.com\|2]] | 2 | - |
 | [148apps.com](https://www.148apps.com/) | other | - | [[#148apps.com\|1]] | 2 | - |
 | [actugaming.net](https://www.actugaming.net/) | other | - | [[#actugaming.net\|1]] | 2 | - |
-| [afjv.com](https://afjv.com/) | other | - | [[#afjv.com\|1]] | 1 | - |
 | [allthetropes.org](https://allthetropes.org/) | other | - | [[#allthetropes.org\|1]] | 1 | - |
 | [animenewsnetwork.com](https://www.animenewsnetwork.com/) | other | - | [[#animenewsnetwork.com\|1]] | 1 | - |
 | [apk4fun.com](https://www.apk4fun.com/) | other | - | [[#apk4fun.com\|1]] | 12 | - |
@@ -72,11 +79,13 @@ Every web page that the notes cite: 2600 pages on 127 sites. Click a page to ope
 | [babelio.com](https://www.babelio.com/) | other | - | [[#babelio.com\|1]] | 1 | - |
 | [behance.net](https://www.behance.net/) | other | - | [[#behance.net\|1]] | 1 | - |
 | [bleedingcool.com](https://www.bleedingcool.com/) | other | - | [[#bleedingcool.com\|1]] | 2 | - |
+| [blog.jbriguet.com](https://blog.jbriguet.com/) | other | - | [[#blog.jbriguet.com\|1]] | 1 | - |
 | [blog.sakugabooru.com](https://blog.sakugabooru.com/) | other | - | [[#blog.sakugabooru.com\|1]] | 2 | - |
 | [bodoi.info](http://www.bodoi.info/) | other | - | [[#bodoi.info\|1]] | 1 | - |
 | [cartoonbrew.com](https://www.cartoonbrew.com/) | other | - | [[#cartoonbrew.com\|1]] | 1 | - |
 | [catsuka.com](https://www.catsuka.com/) | other | - | [[#catsuka.com\|1]] | 3 | - |
 | [cnc.fr](https://www.cnc.fr/) | other | - | [[#cnc.fr\|1]] | 3 | - |
+| [comnews.ru](https://www.comnews.ru/) | other | - | [[#comnews.ru\|1]] | 1 | - |
 | [damienlevaufre.artstation.com](https://damienlevaufre.artstation.com/) | other | - | [[#damienlevaufre.artstation.com\|1]] | 4 | - |
 | [destructoid.com](https://www.destructoid.com/) | other | - | [[#destructoid.com\|1]] | 1 | - |
 | [dicetower.com](https://dicetower.com/) | other | - | [[#dicetower.com\|1]] | 2 | - |
@@ -85,15 +94,19 @@ Every web page that the notes cite: 2600 pages on 127 sites. Click a page to ope
 | [dofus-la-serie.com](http://www.dofus-la-serie.com/) | other | - | [[#dofus-la-serie.com\|1]] | 1 | - |
 | [dofuspourlesnoobs.com](https://www.dofuspourlesnoobs.com/) | fan site | [[Dofus pour les Noobs]] | [[#dofuspourlesnoobs.com\|1]] | 1 | A French Dofus guide site with almost all quests; no lore section. |
 | [eurogamer.de](https://www.eurogamer.de/) | other | - | [[#eurogamer.de\|1]] | 2 | - |
+| [ewdn.com](https://www.ewdn.com/) | other | - | [[#ewdn.com\|1]] | 1 | - |
 | [forum.trictrac.net](https://forum.trictrac.net/) | other | - | [[#forum.trictrac.net\|1]] | 1 | - |
 | [francetvpro.fr](https://www.francetvpro.fr/) | other | - | [[#francetvpro.fr\|1]] | 1 | - |
 | [gael-baurens.fr](https://gael-baurens.fr/) | other | - | [[#gael-baurens.fr\|1]] | 1 | - |
-| [gamatomic.com](https://www.gamatomic.com/) | other | - | [[#gamatomic.com\|1]] | 2 | - |
+| [gamatomic.com](https://www.gamatomic.com/) | other | - | [[#gamatomic.com\|1]] | 3 | - |
 | [gameblog.fr](https://www.gameblog.fr/) | other | - | [[#gameblog.fr\|1]] | 2 | - |
 | [gamehope.com](https://www.gamehope.com/) | other | - | [[#gamehope.com\|1]] | 1 | - |
+| [gameinformer.com](https://www.gameinformer.com/) | other | - | [[#gameinformer.com\|1]] | 1 | - |
+| [gamer.ru](https://www.gamer.ru/) | other | - | [[#gamer.ru\|1]] | 1 | - |
 | [gamespress.com](https://www.gamespress.com/) | other | - | [[#gamespress.com\|1]] | 2 | - |
 | [gamewave.fr](https://gamewave.fr/) | other | - | [[#gamewave.fr\|1]] | 3 | - |
 | [gamingonphone.com](https://gamingonphone.com/) | other | - | [[#gamingonphone.com\|1]] | 2 | - |
+| [gcores.com](https://www.gcores.com/) | other | - | [[#gcores.com\|1]] | 1 | - |
 | [geekart.substack.com](https://geekart.substack.com/) | other | - | [[#geekart.substack.com\|1]] | 3 | - |
 | [gematsu.com](https://www.gematsu.com/) | other | - | [[#gematsu.com\|1]] | 1 | - |
 | [gesellschaftsspiele.spielen.de](https://gesellschaftsspiele.spielen.de/) | other | - | [[#gesellschaftsspiele.spielen.de\|1]] | 2 | - |
@@ -101,6 +114,7 @@ Every web page that the notes cite: 2600 pages on 127 sites. Click a page to ope
 | [guilde-ensemble.github.io](https://guilde-ensemble.github.io/) | other | - | [[#guilde-ensemble.github.io\|1]] | 1 | - |
 | [igromania.ru](https://www.igromania.ru/) | other | - | [[#igromania.ru\|1]] | 1 | - |
 | [imdb.com](https://www.imdb.com/) | other | - | [[#imdb.com\|1]] | 3 | - |
+| [itnews.com.ua](http://itnews.com.ua/) | other | - | [[#itnews.com.ua\|1]] | 1 | - |
 | [jeu.video](https://jeu.video/) | other | - | [[#jeu.video\|1]] | 5 | - |
 | [jeuxonline.info](https://www.jeuxonline.info/) | other | - | [[#jeuxonline.info\|1]] | 1 | - |
 | [journaldujapon.com](https://www.journaldujapon.com/) | other | - | [[#journaldujapon.com\|1]] | 3 | - |
@@ -113,6 +127,7 @@ Every web page that the notes cite: 2600 pages on 127 sites. Click a page to ope
 | [maximegoulet.com](https://maximegoulet.com/) | other | - | [[#maximegoulet.com\|1]] | 1 | - |
 | [millenium.org](https://www.millenium.org/) | other | - | [[#millenium.org\|1]] | 1 | - |
 | [mmofallout.com](https://mmofallout.com/) | other | - | [[#mmofallout.com\|1]] | 1 | - |
+| [mobile.jeuxonline.info](https://mobile.jeuxonline.info/) | other | - | [[#mobile.jeuxonline.info\|1]] | 2 | - |
 | [monster-slaughter.com](https://www.monster-slaughter.com/) | other | - | [[#monster-slaughter.com\|1]] | 1 | - |
 | [myfigurecollection.net](https://myfigurecollection.net/) | other | - | [[#myfigurecollection.net\|1]] | 2 | - |
 | [nokazu.com](https://nokazu.com/) | other | - | [[#nokazu.com\|1]] | 1 | - |
@@ -120,19 +135,20 @@ Every web page that the notes cite: 2600 pages on 127 sites. Click a page to ope
 | [onrpg.com](https://www.onrpg.com/) | other | - | [[#onrpg.com\|1]] | 2 | - |
 | [play.google.com](https://play.google.com/) | other | - | [[#play.google.com\|1]] | 1 | - |
 | [playday.one](https://playday.one/) | other | - | [[#playday.one\|1]] | 4 | - |
-| [prnewswire.com](https://www.prnewswire.com/) | other | - | [[#prnewswire.com\|1]] | 1 | - |
 | [qobuz.com](https://www.qobuz.com/) | other | - | [[#qobuz.com\|1]] | 3 | - |
 | [ru.wikipedia.org](https://ru.wikipedia.org/) | other | - | [[#ru.wikipedia.org\|1]] | 2 | - |
 | [scifi-universe.com](https://www.scifi-universe.com/) | other | - | [[#scifi-universe.com\|1]] | 1 | - |
 | [senscritique.com](https://www.senscritique.com/) | other | - | [[#senscritique.com\|1]] | 1 | - |
 | [sfmag.net](https://www.sfmag.net/) | other | - | [[#sfmag.net\|1]] | 3 | - |
 | [simonandschuster.com](https://www.simonandschuster.com/) | other | - | [[#simonandschuster.com\|1]] | 1 | - |
+| [support.na.square-enix.com](https://support.na.square-enix.com/) | other | - | [[#support.na.square-enix.com\|1]] | 1 | - |
 | [tentonhammer.com](https://www.tentonhammer.com/) | other | - | [[#tentonhammer.com\|1]] | 1 | - |
+| [terminalgamer.com](https://terminalgamer.com/) | other | - | [[#terminalgamer.com\|1]] | 1 | - |
 | [themovienerds.com](https://www.themovienerds.com/) | other | - | [[#themovienerds.com\|1]] | 4 | - |
 | [thetvdb.com](https://thetvdb.com/) | other | - | [[#thetvdb.com\|1]] | 1 | - |
 | [trictrac.net](https://trictrac.net/) | other | - | [[#trictrac.net\|1]] | 1 | - |
 | [tumblr.com](https://www.tumblr.com/) | other | - | [[#tumblr.com\|1]] | 2 | - |
-| [wakfu.jeuxonline.info](https://wakfu.jeuxonline.info/) | fan site | [[JeuxOnLine Dofus and Wakfu portals]] | [[#wakfu.jeuxonline.info\|1]] | 1 | French press-style portals with old news and articles on both games. |
+| [vk.company](https://vk.company/) | other | - | [[#vk.company\|1]] | 1 | - |
 | [wakfufrance.kazeo.com](http://wakfufrance.kazeo.com/) | other | - | [[#wakfufrance.kazeo.com\|1]] | 1 | - |
 | [waooh.be](http://www.waooh.be/) | other | - | [[#waooh.be\|1]] | 1 | - |
 | [waven-game.com](https://www.waven-game.com/) | Ankama | - | [[#waven-game.com\|1]] | 363 | - |
@@ -2284,6 +2300,7 @@ Every web page that the notes cite: 2600 pages on 127 sites. Click a page to ope
 | [Wikipedia FR: Mig](https://fr.wikipedia.org/wiki/Mig_%28dessinateur%29) | [[Dofus Pets]], [[Mig]], [[Shak Shaka]], [[The Chronicles of Wakfu]] |
 | [French Wikipedia, Mini-Wakfu Mag](https://fr.wikipedia.org/wiki/Mini-Wakfu_Mag) | [[Mini-Wakfu Mag]] |
 | [French Wikipedia, Mini Wakfu](https://fr.wikipedia.org/wiki/Mini_Wakfu) | [[Mini-Wakfu]], [[WAKFU soundtracks]], [[Wakfu The Guardians]] |
+| [Wikipedia FR: New Tales](https://fr.wikipedia.org/wiki/New_Tales) | [[New Tales]] |
 | [Wikipedia FR: Ogrest](https://fr.wikipedia.org/wiki/Ogrest) | [[Mig]], [[Ogrest (manga)]] |
 | [French Wikipedia, One More Gate: A Wakfu Legend](https://fr.wikipedia.org/wiki/One_More_Gate:_A_Wakfu_Legend) | [[One More Gate]] |
 | [Wikipédia FR: Pandala](https://fr.wikipedia.org/wiki/Pandala) | [[Bertrand Hottin]], [[Pandala (comic)]], [[Pandhravan]] |
@@ -2297,7 +2314,7 @@ Every web page that the notes cite: 2600 pages on 127 sites. Click a page to ope
 | [French Wikipedia, Slage](https://fr.wikipedia.org/wiki/Slage) | [[Dofus Arena]], [[Slage]] |
 | [Wikipedia FR: Wakfu, les larmes de sang](https://fr.wikipedia.org/wiki/Wakfu,_les_larmes_de_sang) | [[Gregory Charlet]], [[Wakfu Tears of Blood]] |
 | [Wikipedia FR: Wakfu (bande dessinée)](https://fr.wikipedia.org/wiki/Wakfu_%28bande_dessin%C3%A9e%29) | [[Mig]], [[Saturax]], [[Shak Shaka]], [[Tom Gobart]], [[Wakfu The Series (comic)]], [[Wuye Changjie]] |
-| [Wikipedia FR: Wakfu (jeu vidéo)](https://fr.wikipedia.org/wiki/Wakfu_%28jeu_vid%C3%A9o%29) | [[Speedy Bird]], [[Square Enix]], [[WAKFU (MMORPG)]], [[Wakfu Mag]], [[WAKFU soundtracks]] |
+| [French Wikipedia, Wakfu (jeu vidéo)](https://fr.wikipedia.org/wiki/Wakfu_%28jeu_vid%C3%A9o%29) | [[Speedy Bird]], [[Square Enix]], [[WAKFU (MMORPG)]], [[Wakfu Mag]], [[WAKFU soundtracks]] |
 | [Wikipedia FR: Wakfu (manfra)](https://fr.wikipedia.org/wiki/Wakfu_%28manfra%29) | [[Azra (writer)]], [[Cynthia Leman]], [[Mig]], [[Saïd Sassine]], [[Tom Gobart]], [[Wakfu (manga)]], [[Year of the Wakfu manga]] |
 | [French Wikipedia, Wakfu series](https://fr.wikipedia.org/wiki/Wakfu_%28s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e_d%27animation%29) | [[Albert or Ardwin the voice thief]], [[Guillaume Houzé]], [[Olivier Thulliez]], [[Olivier Vannelle]], [[Shushu Guardians]], [[Tenebre]], [[Wakfu (TV series)]], [[Wakfu The Quest for the Six Eliatrope Dofus]], [[Where The Great Wave sits]] |
 | [Wikipedia FR: Wakfu (série)](https://fr.wikipedia.org/wiki/Wakfu_%28s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e_d'animation%29) | [[Animation Digital Network]], [[France Télévisions]], [[Pictanovo]], [[Wakfu (TV series)]] |
@@ -2367,6 +2384,7 @@ Every web page that the notes cite: 2600 pages on 127 sites. Click a page to ope
 |---|---|
 | [WAKFU](https://www.wakfu.com/) | [[1st year School's Hupper! (quest)]], [[3rd year Prisoner of Sorrows (quest)]], [[70% of Archaosology is Done in the Library (quest)]], [[A Battle of Poinkpoink Proportions (quest)]], [[A Cog in the Wheel of Betrayal (quest)]], [[A Deserted Camp (quest)]], [[A Diplomatic Visit (quest)]], [[A Disciple against Sacrier]], [[A Green to Disagree (quest)]], [[A League Under the Sea (quest)]], [[A Legendary Artifact (quest)]], [[A Lip-Smacking Lecipe (quest)]], [[A New World (Main Quest) (quest)]], [[A New World (quest)]], [[A Pirate's Retreat (quest)]], [[A Spiced Remedy (quest)]], [[A Story Of The Past (quest)]], [[A Tale From The Crypt (quest)]], [[A Treasure of a Map (quest)]], [[Abecedarius Daemonica - Djaul]], [[Action in the Sadida Kingdom (quest)]], [[Adale]], [[Adamai]], [[Adventurers of Kokokobana (quest)]], [[Aerafal]], [[Against the Clock (quest)]], [[Agony the Necromancer]], [[Aguabrial]], [[Aguabrial Scales]], [[Ahabar Bar'Habi]], [[Ahr Khayuh]], [[Albuera]], [[Alia]], [[Alibert]], [[Aligias]], [[All for One (quest)]], [[Alraune]], [[Amakna]], [[Amakna's Sworn Enemy (quest)]], [[Amalia Sheran Sharm]], [[Amelia Hartlyss]], [[An Ancestral Spirit Named Aguabrial (quest)]], [[An Old Belt (quest)]], [[Anathar Armor Fragment]], [[Ancestral Daggers]], [[Ancient Path (quest)]], [[Ancient Struggle I (quest)]], [[Ancient Struggle II (quest)]], [[Ancient Struggle III (quest)]], [[Ankama adds Bellaphones]], [[Another Deserted Camp (quest)]], [[Another Missive from Otomai (quest)]], [[Antimawosis (quest)]], [[Aperture Science (quest)]], [[Ar'Nan]], [[Archives of the Eliatrope People]], [[Arlemia Tchatch]], [[Armand Sheran Sharm]], [[Ashenshield]], [[Astrub]], [[Astrub - City - Contract Rank 1 - Mercenary Tributes (quest)]], [[Astrub - City - Contract Rank 2 - Soothing Spirits (quest)]], [[Astrub - City - Contract Rank 3 - Bad... But... The bone! (quest)]], [[Astrub - Plains - Contract Rank 1 - Hunger Is The Best Sauce (quest)]], [[Astrub Knight]], [[Aunt's Teak Wardrobe]], [[Badd'Luk]], [[Bamboo Milk for Everyone! (quest)]], [[Bandit Hunt! (quest)]], [[Beelzebug]], [[Bellaphone Island]], [[Bellaphone Island - Prologue (quest)]], [[Bellaphone Sisters]], [[Bellaphones]], [[Bellaphones become champions of the dragons]], [[Berylbell Copperbeard]], [[Best-Laid Plans (quest)]], [[Betrayed (quest)]], [[Beware - Gorila (quest)]], [[Beyond a Shadow of a Doubt (quest)]], [[Beyond Golden Anvil (quest)]], [[Beyond Time (quest)]], [[Beyond-the-Grave Champion - Khaaaaaaan! (quest)]], [[Beyond-the-Grave Champion - The Goddess (quest)]], [[Beyond-the-Grave Champion - Venerable Spirit (quest)]], [[Bilbiza]], [[Black Bump]], [[Black Ink]], [[Bleeding Heart (quest)]], [[Bloody Asceticism (quest)]], [[Bolgrot]], [[Bonta]], [[Bonta Torn Apart (quest)]], [[Bontarian Tiramisoup]], [[Book of the Bellaphones]], [[Books of the World of Starless Skies]], [[Boons]], [[Boowolf Encyclopedia and Diary of a Sadida Guard]], [[Boowolves]], [[Bordegann]], [[Bovis, the Rockwooled, take two! (quest)]], [[Bow Meow Paté]], [[Bow Meows]], [[Brag and Boast (quest)]], [[Brainsporing Session (quest)]], [[Brakmar]], [[Brakmar... to relax more! (quest)]], [[Bring Back Your Golden Api (quest)]], [[Brossar]], [[Brrrblis]], [[Brutas]], [[Bubbling Cauldron (quest)]], [[Building of Qilby's hidden island]], [[Bulak Shub'Tan]], [[Business Pal (quest)]], [[Bwork Diplomacy (quest)]], [[Bwork Foo Zero - I (quest)]], [[Bwork Foo Zero - IV (quest)]], [[Bworkana]], [[Bworkana Clan]], [[Bworks]], [[Calendar of the Twelve]], [[Call of the Scientomage (quest)]], [[Cania Plains]], [[Cantile]], [[Cap'n Amakna's Amulet]], [[Cap'n LeChouque's Boots]], [[Captain Amakna]], [[Captain Birdsigh (quest)]], [[Careless Whisper (quest)]], [[Casting the First Stone (quest)]], [[Cawwot Dofus]], [[Ch'Tyx]], [[Chad]], [[Chafers]], [[Change of Heart (quest)]], [[Charles-Henri]], [[Charles-Henri of Vileardent (quest)]], [[Cire Momore]], [[Citadel of Horror]], [[City of the Sandglass]], [[Clan Members]], [[Clans of Astrub]], [[Clearing the Way (quest)]], [[Connect Three (quest)]], [[Contaminated Wheat (quest)]], [[Convolvula]], [[Corruption]], [[Count Harebourg]], [[Count Harebourg's Amulet]], [[Count Harebourg's Hat]], [[Count Harebourg's Ring]], [[Cra (god)]], [[Cracklers]], [[Cras]], [[Crateros]], [[Crawling With Mechanics (quest)]], [[Creation of the kama]], [[Crimson Dofus]], [[Crocatzin]], [[Crocobur]], [[Crocobur is destroyed]], [[Crocoburio]], [[Crocodyls]], [[Cross Examination (quest)]], [[Cultus Occultos (quest)]], [[Cyross]], [[Cywus]], [[Dardondakal]], [[Dark Knights]], [[Dark Research (quest)]], [[Dark Secrets (quest)]], [[Darkness is spreading... (quest)]], [[Deactivation of the Dimensional System (quest)]], [[Death is a Way of Life (quest)]], [[Deathburns]], [[Dementya]], [[Demons]], [[Destroyers]], [[Details of the Agricultural Competition, by Hugo Frost]], [[Devastation of the Eliatrope planet]], [[Diaries of the Hunter and the Gamekeeper of Bonta]], [[Diary of a Hoodlum]], [[Dimensional Backpacker's Guide (quest)]], [[Dimensional Travellers]], [[Dishonest Competition (quest)]], [[Distant Whispers (quest)]], [[Divine dimensions]], [[Django]], [[Django Unwestwained (quest)]], [[Djaul]], [[Djaul Dagger]], [[Do the Lenalds rule Wabbit Island]], [[Dofus]], [[Dofus Are Fowever (quest)]], [[Dofus Pets (game)]], [[Donalangelo]], [[Dragon Pig]], [[Dragoturkeys]], [[Drainacask]], [[Dreggon Encyclopedia of the Mount Zinit Mercenaries]], [[Drhellers]], [[Déjà Vu (quest)]], [[Ebony Dofus]], [[Ecaflips]], [[Ecaflipus]], [[Ecalisor]], [[Echo of an Ebony Night (quest)]], [[Edith Piwaf]], [[Elbor]], [[Elementary, My Dear Lebbocq (quest)]], [[Eliatropes]], [[Eliocalypse]], [[Eliotropes born by accident or older than Xelor's Clock]], [[Emelka]], [[Eminerell Lebbocq]], [[En Route to Pandalucia! (quest)]], [[Encyclopedia of the Six Primordial Dofus]], [[Endless Feast (quest)]], [[Eniripsa's Wand]], [[Eniripsas]], [[Enurado]], [[Enutrof (god)]], [[Enutrofs]], [[Ephedra]], [[Ereboria]], [[Eterny Tea]], [[Etnop]], [[Etnop's Challenge (quest)]], [[Excarnates]], [[Excarnus]], [[Excarnus's Crystal]], [[Externam]], [[Extracts from a History of the World]], [[Face to Face (quest)]], [[Facing a Boss (quest)]], [[Faint Memories (quest)]], [[Fall of the Crocodyls of the Misty Isle]], [[Fall of the old Bellaphones]], [[Fallen Souls' Crossing]], [[Fateful Whisp (quest)]], [[Father Deepboar]], [[Father Deepboar I (quest)]], [[Father Deepboar II (quest)]], [[Father Kwismas]], [[Feathery Feather (quest)]], [[Felix]], [[Find the White Puddly (quest)]], [[Find Youl Centel, You Ale Sule to Win (quest)]], [[First Bounty (quest)]], [[First round of dungeons (quest)]], [[Five-finger Diss Count (quest)]], [[Flaxhid Talisman (quest)]], [[Flight of the Crocodyls to the Misty Isle]], [[Fodder's Guide to Frigost]], [[Foggernauts]], [[Foggernauts and Stasis I (quest)]], [[Foggernauts and Stasis II (quest)]], [[Foggernauts and Stasis III (quest)]], [[Follow the Path (quest)]], [[Follow Your Heart (quest)]], [[Forest of Fire (quest)]], [[Forest of Fire III (quest)]], [[Forfut - Contract Rank 1 - Charmande Visit (quest)]], [[Forfut - Contract Rank 2 - Croc-Mimi (quest)]], [[Forfut - Contract Rank 3 - Buried Half-Alive (quest)]], [[Forgelances]], [[Forty the Barrels (quest)]], [[Freezing of Frigost]], [[Frigost Island]], [[Galon d'Orf Epaulettes]], [[Garbage Day! (quest)]], [[Gather the Gods' Knowledge (quest)]], [[Gemlin]], [[Geoff Grobst]], [[Getting Even (quest)]], [[Gisgoul]], [[Glovis]], [[Gnashville]], [[Gobball War Chief]], [[Gobballs]], [[Godrons]], [[Gods]], [[Goomy]], [[Goomy's Family's Gone I (quest)]], [[Goomy's Family's Gone II (quest)]], [[Goomy's Family's Gone III (quest)]], [[Goultard]], [[Goultard trains Percedal in Astrub]], [[Grambos]], [[Grampar]], [[Grand Korvishus]], [[Grand Korvishus (quest)]], [[Grand Orrok]], [[Grazor (quest)]], [[Great Goddess]], [[Grossanto]], [[Grougalorasalar]], [[Growl of the Thunder Dragon (quest)]], [[Grumpy Awakening (quest)]], [[Guild Contracts of Srambad]], [[Gunsho Amulet]], [[Hadibal Toot]], [[Hadibal Toot tells all (quest)]], [[Hank Skivin]], [[Harebourg's campaign against the nations]], [[Hazieff Taroun]], [[Heart of Gold (quest)]], [[Heart of the Swarm (quest)]], [[Heavy Metal (quest)]], [[Hellebore]], [[Help the Puddlies Leave Sufokia (quest)]], [[Help Thy Neighbor (quest)]], [[Help! (quest)]], [[Helzbeth]], [[Hippolyre]], [[Hominidoids]], [[Honor Among Thieves (quest)]], [[Hoodlums]], [[Hope Springs Eternal (quest)]], [[How Bellaphones are born]], [[How Now, Drowned Tower (quest)]], [[How the Crimson Dofus was born]], [[How Vaal'Enthia died]], [[Hu-Sed-Tusei-Bald]], [[Hugo Tydal]], [[Huppermages]], [[Huppermagic School]], [[Ice Knight Sword]], [[Ice Knight Sword (quest)]], [[Ice Warrior Costume]], [[Ignemikhal]], [[Ignemikhal ends the crimes of Aligias]], [[Imps]], [[In Search of Answers (quest)]], [[In Search of Immortality, by Nileza]], [[In Taroun's Workshop (quest)]], [[In the Heart of the Cavern (quest)]], [[Inali]], [[Incacnito (quest)]], [[Incarnam]], [[Ingloriom]], [[Introduction - A Mysterious Message (quest)]], [[Iop's Wrath]], [[Ipomoea]], [[Is Rushu a god]], [[Is Rushu a Shushu or a demon]], [[Is the Clan Member of the swamps the real Crocoburio]], [[It was Tomorrow (quest)]], [[It's Grim Up North! (quest)]], [[Ivory Dofus]], [[J.A.R.N.O]], [[Jacky Lilye Tstrong]], [[Jacquemart's Manuscript]], [[Jade Bloodlord]], [[Jailbreak (quest)]], [[Jang Offett]], [[Janine Soleau]], [[Jellies]], [[Jems Blond]], [[Jenry Hones]], [[Jenry Hones Jr. - Bontarian Archaosologist (quest)]], [[Jonk Lees]], [[Journal of Enjeering, by Sylargh]], [[Journal of Inkama Jones]], [[Journals of People Who Remember Another Life]], [[Journey's End (quest)]], [[Judgment of the Shushuic Supreme Court]], [[Juice is the Wold (quest)]], [[Julpi]], [[Juspark]], [[Justice Knight]], [[Kabaal]], [[Kabrok]], [[Kali]], [[Kanniballs]], [[Karn]], [[Karn hunts the Boowolves]], [[Karn the Insatiable (quest)]], [[Katrepat]], [[Kelba]], [[Kelba - Lands - Contract Rank 2 - Down in the Dumps (quest)]], [[Kelba - Lands - Contract Rank 3 - The Shadow of The Black Crow (quest)]], [[Kelba - Peaks - Contract Rank 1 - Raskawy Offerings (quest)]], [[Khan Karkass]], [[Khida]], [[King Shhhudoku]], [[King Shhhudoku's Plan (quest)]], [[Kingdom of Despair]], [[Klap-beak the Meteomancer]], [[Klap-Klap]], [[Klime]], [[Klime's Boots (quest)]], [[Klime's Diary]], [[Knowledge of the gods]], [[Koalaks]], [[Kokokos]], [[Kokompanion Adventure (quest)]], [[Kovak's Boots (quest)]], [[Krobax]], [[Krosmaster (game in the World of Twelve)]], [[Krosmoglob]], [[Krosmoz]], [[Kwaks]], [[Lady Jhessica]], [[Laetitia Jocasta Nuk]], [[Lair of Evil (quest)]], [[Lance Acrid]], [[Lance Dur]], [[Last Voyager]], [[Laura Craft]], [[Leaflets of the Factions after the Chaos]], [[Learning the Ancestral Techniques (quest)]], [[LeChouque]], [[Lenalds]], [[Lending Fate A Helping Paw (quest)]], [[Lesser of Two Evils I (quest)]], [[Lichen's Epaulettes (quest)]], [[Like a Bwork (quest)]], [[Like a Moth to a Flame (quest)]], [[Lin Shi]], [[Little-Feet]], [[Liz]], [[Liz Oprano]], [[Liz the Whiz (quest)]], [[Local Color - Information Trade (quest)]], [[Local Color - Once for the Road (quest)]], [[Local Color - Right Impression (quest)]], [[Logbook of the Nyl Arena]], [[Logbooks of the Sea of Mists]], [[Longblade Dagger]], [[Lore Told by Items]], [[Lore Told by Removed Items]], [[Lower Slope - Part 2 (quest)]], [[Loyal Lenald]], [[Lumino]], [[Magmog]], [[Magnum Bairefute - Guild of Hunters (quest)]], [[Mak Assutra Amulet]], [[Malediction Rising (quest)]], [[Mammy Pal]], [[Map of Amakna (WAKFU)]], [[Map of Amakna Mine (WAKFU)]], [[Map of Amakna Sewers (WAKFU)]], [[Map of Astrub (WAKFU)]], [[Map of Astrub Mines (WAKFU)]], [[Map of Astrub Sewers (WAKFU)]], [[Map of Bellaphone Island (WAKFU)]], [[Map of Bilbiza (WAKFU)]], [[Map of Bitter-Hammer Cavern (WAKFU)]], [[Map of Bonta (WAKFU)]], [[Map of Bonta Mine (WAKFU)]], [[Map of Bonta Sewers (WAKFU)]], [[Map of Brakmar (WAKFU)]], [[Map of Brakmar Mine (WAKFU)]], [[Map of Brakmar Sewers (WAKFU)]], [[Map of Celestial Island (WAKFU)]], [[Map of Chillberg Island (WAKFU)]], [[Map of Citadel of Horror (WAKFU)]], [[Map of Cursed Beach (WAKFU)]], [[Map of Dementya (WAKFU)]], [[Map of Dor'Mor Cave (WAKFU)]], [[Map of Ecaflipus (Arenas) (WAKFU)]], [[Map of Enurado (WAKFU)]], [[Map of Ereboria (WAKFU)]], [[Map of Ereboria Harbor (WAKFU)]], [[Map of Fallen Souls' Crossing (WAKFU)]], [[Map of Forfut (WAKFU)]], [[Map of Ghoulish Tunnels (WAKFU)]], [[Map of Harebourg Castle (WAKFU)]], [[Map of Harebourg Castle Tunnels (WAKFU)]], [[Map of Heraldtopia (WAKFU)]], [[Map of Huppermage School - Downstairs (WAKFU)]], [[Map of Huppermage School - Upstairs (WAKFU)]], [[Map of Incarnam Plains (WAKFU)]], [[Map of Ingloriom (WAKFU)]], [[Map of Inside Grampar (WAKFU)]], [[Map of Jellith Dimension (WAKFU)]], [[Map of Kelba (WAKFU)]], [[Map of King Sheran Sharm's Palace (WAKFU)]], [[Map of Kingdom of Despair (WAKFU)]], [[Map of Kwismas Island (WAKFU)]], [[Map of Lower Slope (WAKFU)]], [[Map of Mineral Tower (WAKFU)]], [[Map of Misty Isle (WAKFU)]], [[Map of Monk Island (WAKFU)]], [[Map of Moon (WAKFU)]], [[Map of Moon Island Tunnels (WAKFU)]], [[Map of Mount Zinit (WAKFU)]], [[Map of Neo Vessel (WAKFU)]], [[Map of New Sufokian Mine (WAKFU)]], [[Map of Ocean Prison (WAKFU)]], [[Map of Ohwymi (WAKFU)]], [[Map of Osamosa (WAKFU)]], [[Map of Pandalucia Mines (WAKFU)]], [[Map of Pandalucia Valley (WAKFU)]], [[Map of Pingwins' Ice Floe (WAKFU)]], [[Map of Pirate Beach (WAKFU)]], [[Map of Pirates' Lair (WAKFU)]], [[Map of Rok Island (WAKFU)]], [[Map of Route of the Dead (WAKFU)]], [[Map of Ruins of the Asparah Gorge (WAKFU)]], [[Map of Rushu's Palace (WAKFU)]], [[Map of Sadida Kingdom (WAKFU)]], [[Map of Schnek Cave (WAKFU)]], [[Map of Shhhudoku Kingdom (WAKFU)]], [[Map of Shhhudoku Kingdom, another map (WAKFU)]], [[Map of Shusnitch Reef (WAKFU)]], [[Map of Srambad (WAKFU)]], [[Map of Stasis Source (WAKFU)]], [[Map of Sthulhu Territory (WAKFU)]], [[Map of Sufokia (WAKFU)]], [[Map of Sufokia Mine (WAKFU)]], [[Map of Sufokia Sewers (WAKFU)]], [[Map of Sufokia, another map (WAKFU)]], [[Map of Summit (WAKFU)]], [[Map of Temple of Scriptures (WAKFU)]], [[Map of the city of Astrub, 2009 (WAKFU)]], [[Map of the divine dimensions (WAKFU)]], [[Map of The Fungopole (WAKFU)]], [[Map of the island of Astrub, 2009 (WAKFU)]], [[Map of the Krosmoz (WAKFU)]], [[Map of the Shustuft Crust (WAKFU)]], [[Map of the World of Twelve (WAKFU)]], [[Map of Trool Fair (WAKFU)]], [[Map of Unknown Island (WAKFU)]], [[Map of Upper Slope (WAKFU)]], [[Map of Void Spiral (WAKFU)]], [[Map of Wabbit Island (WAKFU)]], [[Map of Wabbit Islands, another map (WAKFU)]], [[Map of Wabbit Temple (WAKFU)]], [[Map of Wabbit Tunnels (WAKFU)]], [[Map of Wakfu Source (WAKFU)]], [[Map of Wild Beach (WAKFU)]], [[Map of Wild Estate (WAKFU)]], [[Map of Xelorium - Past (WAKFU)]], [[Map of Xelorium - Present (WAKFU)]], [[Map of Zinit Beach (WAKFU)]], [[Masqueraiders]], [[Massacre of the Sidimote miners]], [[Master Bossowl]], [[Master Kano]], [[Max Arturo]], [[Me, Missiz Freezz]], [[Meccanox]], [[Mechaccino (quest)]], [[Memoirs of a Hothead, by Hazieff Taroun]], [[Meridia]], [[Merkator]], [[Messages to the Foggernaut Soldiers]], [[Milo Tchatch]], [[Mimi the Marvelous]], [[Mimi the Marvelous (quest)]], [[Mine Chafers (quest)]], [[Mineral Tower]], [[Minesweep the Mine and Place Mines (quest)]], [[Miniarch and the Archies - Explosive Larvawork (quest)]], [[Minutes of the Conversation with Count Harebourg]], [[Miranda]], [[Mirror of Light and Darkness]], [[Mishell]], [[Mishell's Missive (quest)]], [[Misses Ugly]], [[Missing Macawker I (quest)]], [[Missing Macawker II (quest)]], [[Missing Macawker III (quest)]], [[Missiz Freezz]], [[Misty Isle]], [[Misty Isle opens with the Ebony Dofus]], [[Mistycal Adventure (quest)]], [[Moe Kneetorks]], [[Mongrelamus]], [[Monk Island]], [[Mont Zinit - Dor'Mor Cave - Contract Rank 2 - Sea Fossils (quest)]], [[Moogrrs]], [[Moon (monkey)]], [[Moon Island]], [[Moon Island - Depths - Contract Rank 3 - The Root of the Problem (quest)]], [[Moon Island - Surface - Contract Rank 2 - Treasure Hunter Hunt (quest)]], [[Moon Island - Surface - Contract Rank 3 - Dedarklification (quest)]], [[Moon Totem]], [[Moowolf]], [[Moskitos]], [[Mount Zinit]], [[Mount Zinit - Chapter 1 - Abandoned Mishell (quest)]], [[Mount Zinit - Chapter 2 - Heart-to-Heart (quest)]], [[Mount Zinit - Chapter 2 - Secondary System (quest)]], [[Mount Zinit - Chapter 2 - Time Travel (quest)]], [[Mount Zinit - Chapter 3 - Facing One's Destiny (quest)]], [[Mount Zinit - Chapter 3 - Sink Into Oblivion (quest)]], [[Mount Zinit - Dor'Mor Cave - Contract Rank 1 - Stalagmites (quest)]], [[Mount Zinit - Dor'Mor Cave - Contract Rank 1 - The Missing Mercenary (quest)]], [[Mount Zinit - Dor'Mor Cave - Contract Rank 2 - The Unique Ring (quest)]], [[Mount Zinit - Dor'Mor Cave - Contract Rank 3 - Destroy the Ring (quest)]], [[Mount Zinit - Schnek Cave - Contract Rank 1 - The Disappearing Group (quest)]], [[Mount Zinit - Schnek Cave - Contract Rank 2 - Schnek Eggs (quest)]], [[Mount Zinit - Schnek Cave - Contract Rank 3 - You Can't Make a Schnek Without Breaking a Few Eggs (quest)]], [[Mount Zinit - Summit - Rank 1 Contract - Reassemble the Encyclopedia Part I (quest)]], [[Mount Zinit - Summit - Rank 2 Contract - Coarse Grain (quest)]], [[Mount Zinit - Summit - Rank 3 Contract - Hothead (quest)]], [[Mount Zinit - Summit - Rank 3 Contract - The Ancient Menace (quest)]], [[Mount Zinit - Upper Slope - Contract Rank 1 - In Memory (quest)]], [[Mount Zinit - Upper Slope - Contract Rank 1 - Scars of the Past (quest)]], [[Mount Zinit - Upper Slope - Contract Rank 2 - Growing Pains (quest)]], [[Mount Zinit - Upper Slope - Contract Rank 3 - Delokalization (quest)]], [[Mount Zinit - Wild Beach - Contract Rank 1 - Environmental Research (quest)]], [[Mount Zinit - Wild Beach - Contract Rank 1 - Tourist Guide (quest)]], [[Mount Zinit - Wild Beach - Contract Rank 2 - Miscellaneous Facts (quest)]], [[Mount Zinit - Wild Beach - Contract Rank 3 - Anchors Aweigh (quest)]], [[Moze]], [[Multimen]], [[Murder of Lady Jhessica]], [[Muvegitants]], [[MY GELATINOUS!!! (quest)]], [[Mysterious Dofus (quest)]], [[Nao (boy)]], [[Nascherite]], [[Nations - Chapter 4 - Brakmarchaosology (quest)]], [[Nations - Chapter 5 - A Tenacious Hero (quest)]], [[Naughty Little Sylargh (Captain Amakna, volume 26)]], [[Necroforged Belt]], [[Necroforged Boots]], [[Necroforged Ring]], [[Necromes]], [[Necromonde]], [[Neo Jonk]], [[Neo Raid]], [[New Bellaphone generation of 977]], [[Next Stop Adventure! (quest)]], [[Nice Tower You've Got Here (quest)]], [[Nidas]], [[Nileza]], [[Nine Tails]], [[No Peace Without a Good Wal (quest)]], [[No Smoke Without Fire (quest)]], [[Nogord Wungleezared]], [[Not Much of an Explorer (quest)]], [[Note of Karibd's Descendant]], [[Nothingness Shall Prevail I (quest)]], [[Nothingness Shall Prevail II (quest)]], [[Nothingness Shall Prevail III (quest)]], [[Notices of the Riktus Clan]], [[Nox]], [[Nox leaves the Misty Isle]], [[Nox reaches the Misty Isle]], [[Nox's Army]], [[Nox's Clock]], [[Nyl Story - Gastric Vestige (quest)]], [[Nyl Story - Historic Delivery - second and last (quest)]], [[Nyl Story - Historic Reconstruction (quest)]], [[Nyl Story - Improvised Binding (quest)]], [[Nyl Story - Survivore (quest)]], [[Occult Incarnation (quest)]], [[Ogrest]], [[Ogrest's Chaos]], [[Ogrest's Cult]], [[Ogrest's Cult's Blast Hole (quest)]], [[Ogrest's Toothpick]], [[Ogrest's Wrath (quest)]], [[Oh Ye Of Brittle Faith (quest)]], [[Ohwymi]], [[Oktapodas]], [[Old Joe]], [[Ombrage]], [[On Silent Paws (quest)]], [[Order & Law - Confront the Suspect (quest)]], [[Order & Law - Investigate the Scene of the Crime I (quest)]], [[Order of the Putrid Eye]], [[Orichalcum]], [[Orichalcum - Third! (quest)]], [[Orky Boots]], [[Osamodas]], [[Osamodas (god)]], [[Osamosa]], [[Otomai]], [[Otomai seals the stele of Qilby]], [[Otomai's Disciples]], [[Otomai's Missive]], [[Otomai's Missive (quest)]], [[Otomai's Vial]], [[Otomai's Wisdom Potion (quest)]], [[Ouginaks]], [[Out-of-Control Weeds (quest)]], [[Pandalucia]], [[Pandawas]], [[Pandiego de la Vega]], [[Pandora]], [[Pandora's time loop]], [[Papers from the Sidimote Mines]], [[Papers of the Justice Knight]], [[Pappy Pal]], [[Paradise Lost (quest)]], [[Paradise Sealed (quest)]], [[Passerrok]], [[Past Excavation (quest)]], [[Past Xelorium - Contract Rank 1 - Grinding Time (quest)]], [[Past Xelorium - Contract Rank 1 - Robot Killers of Time and Space (quest)]], [[Past Xelorium - Contract Rank 2 - Wrongful Dismissal (quest)]], [[Past Xelorium - Contract Rank 3 - Forearming the Foreman (quest)]], [[Patwick]], [[Paw Patrol (quest)]], [[Paws of Ecaflip]], [[Paws to Reflect (quest)]], [[Payback Time (quest)]], [[Percedal]], [[Percedal's Training (quest)]], [[Percimol's Farewell]], [[Phase B (quest)]], [[Phil Harmonic]], [[Pirates of Taroudium (quest)]], [[Plan B - Bankruptcy (quest)]], [[Plantala Business (quest)]], [[Plantalas Aplenty (quest)]], [[Polar Headgear]], [[Polver the Hate]], [[Posters of the Nations and Early Adventure Reports]], [[Powder Monkey I (quest)]], [[Present Xelorium - Contract Rank 1 - The Cogs of Time (quest)]], [[Present Xelorium - Contract Rank 1 - The Sands of Time (quest)]], [[Present Xelorium - Contract Rank 2 - Back to the Past (quest)]], [[Present Xelorium - Contract Rank 2 - One Spy on the Clock (quest)]], [[Prespics]], [[Primordial Dragons]], [[Prismatic Dofus]], [[Prisoner of Time (quest)]], [[Protoflex]], [[Puddlies]], [[Pupuce]], [[Pyramid of Tal Kasha]], [[Père Lachaise]], [[Qilby]], [[Quentin Flush]], [[Raiders of the Ecaflip Artifact - The Break-in (quest)]], [[Raiders of the Ecaflip Artifact - Tracking (quest)]], [[Raiders of the Lost Artifact (quest)]], [[Raiders of the Lost Cart (quest)]], [[Railing Against the Rails (quest)]], [[Rainbow Fog (quest)]], [[Rascals Vs. Raskaws (quest)]], [[Raskaws]], [[Rats]], [[Raval Breastplate]], [[Raval Scepter]], [[Raval's Papers]], [[Raval's Report]], [[Reassembled Logbook of the Nyl Arena]], [[Regrets Get Heavier Every Day I (quest)]], [[Relic Hunt (quest)]], [[Remington Smisse]], [[Reminiscence (quest)]], [[Renate]], [[Render unto Grand Korvishus... (quest)]], [[Reports from Cire Momore's Cavern]], [[Restore the Truth (quest)]], [[Return to Zinit (quest)]], [[Reveal the Truth! (quest)]], [[Revelations (quest)]], [[Revenge Is a Dish Best Served with Dollops of Gravy I (quest)]], [[Revenge Is a Dish Best Served with Dollops of Gravy II (quest)]], [[Rii]], [[Riktus Clan]], [[Roast Crown of Piwi]], [[Rosal]], [[Rosehip]], [[Route of the Dead]], [[Royal Puddly]], [[Rubilax]], [[Ruel Stroud]], [[Rushu]], [[Rushu Cloak]], [[Sacriers]], [[Sacrifices (quest)]], [[Sadida Kingdom]], [[Sandyoptera]], [[Sap, Prickle and Pop (quest)]], [[Sasha]], [[Saternio Helmet]], [[Save the Wa (quest)]], [[Saving the Astrub Knight (quest)]], [[Scaraleaves]], [[Scarapocalypto]], [[Scepter of Eternity]], [[Scrolls of the Whisperers]], [[Searching for the Past (quest)]], [[Second round of dungeons (quest)]], [[Secondary Quest - Relic - Turquoise Dofus (quest)]], [[Secret of the Mists (quest)]], [[Secrets of the Bellaphones (quest)]], [[Secular Light (quest)]], [[Seed of Chaos (quest)]], [[Seismic Rifts (quest)]], [[Sematary (quest)]], [[Sentimental Flower]], [[Septangel (Watcher)]], [[Set Foot in Forfut (quest)]], [[Setting a Bad Eggsample (quest)]], [[Shadow]], [[Shadowless Point of Light (quest)]], [[Shadowy Story (quest)]], [[Shake Paws! (quest)]], [[Shhhudoku Island]], [[Shushus]], [[Shusnitch Reef]], [[Shustuft Crust]], [[Sidimote Moors]], [[Sidoas]], [[Sign Song (quest)]], [[Silos]], [[Sindrya]], [[Sine]], [[Sine's Breastplate]], [[Skale]], [[Sludgemongers]], [[Smisse World]], [[Smoldering Creatures (quest)]], [[Snowy Star (quest)]], [[Soft Oak]], [[Solar Sword]], [[Solomonk (quest)]], [[Some Ore (quest)]], [[SOS Santa (quest)]], [[Soul Harvest (quest)]], [[Spells of the Bellaphones]], [[Spells of the Cras]], [[Spells of the Ecaflips]], [[Spells of the Eliotropes]], [[Spells of the Eniripsas]], [[Spells of the Enutrofs]], [[Spells of the Fecas]], [[Spells of the Foggernauts]], [[Spells of the Huppermages]], [[Spells of the Iops]], [[Spells of the Masqueraiders]], [[Spells of the Osamodas]], [[Spells of the Ouginaks]], [[Spells of the Pandawas]], [[Spells of the Rogues]], [[Spells of the Sacriers]], [[Spells of the Sadidas]], [[Spells of the Srams]], [[Spells of the Xelors]], [[Spice]], [[Spirit of the Savannah (quest)]], [[Spriggiss]], [[Spring Has Sprung]], [[Sram (god)]], [[Srambad]], [[Starvannahs]], [[Stasis]], [[Sthulhu]], [[Still Alive (quest)]], [[Stone Cracklerage (quest)]], [[Stones, Graves and Offerings]], [[Stubbyobs]], [[Styffen Chillberg]], [[Sufokia]], [[Sulik (quest)]], [[Sumorse's Journal]], [[Sunken Temple of Sufokia]], [[Sunny Spell (quest)]], [[Surface Chafers (quest)]], [[Sybilline Tribulation (quest)]], [[Sylargh]], [[Sylargh's Secrets (quest)]], [[Syncroportal Activation (quest)]], [[Syncroportation in the Vessel Zinit (quest)]], [[Synosore]], [[Tal Kasha]], [[Taurs]], [[Temple of Scriptures]], [[Ten Ton Hammer]], [[Terrakourial]], [[Thanatena]], [[That is Not Dead Which Can Eternal Lie ...and Rise Up (quest)]], [[The Amybia Purified (quest)]], [[The Amybian Sanctuary (quest)]], [[The Archaosologist and the Cursed Temple (quest)]], [[The Archaosologists and the Sunken Temple (quest)]], [[The Bell King (quest)]], [[The Best 30% of Archaosology - II - En Route for the Cup (quest)]], [[The Best 30% of Archaosology - Start (quest)]], [[The Bestial Pact (quest)]], [[The Brakmarian Camp (quest)]], [[The Brotherhood of the Tofu (quest)]], [[The Call of Ullu (quest)]], [[The Case of the Angry Cracklers (quest)]], [[The Cawwot and the Stick (quest)]], [[The Chest - Location (quest)]], [[The Chest - Locked (quest)]], [[The Chest - The Wiseman (quest)]], [[The Chosen One and The Power of the Gods]], [[The Clock Is Ticking (quest)]], [[The Clockmaker's Machinations (quest)]], [[The Confrontation (quest)]], [[The Coolest Pop In The Universe (quest)]], [[The Crimson Dofus and Ignemikhal enter WAKFU]], [[The Dance of the First Breath]], [[The Day after the Avalanche, by Loran Samm]], [[The Depths of Despair (quest)]], [[The Dissident Pandissident (quest)]], [[The Eliatrope Heritage (quest)]], [[The End of the World (quest)]], [[The Expedition that Disappeared (quest)]], [[The Forgotten Islands of the Shustuft Crust (quest)]], [[The Four Dungeons of Osamosa (quest)]], [[The Goultard]], [[The great war of Wabbits and Lenalds]], [[The Great Zomkin (quest)]], [[The hero looks for the source of the false memories]], [[The Hunt - Cut Short (quest)]], [[The Hunt - On a Knife-Edge (quest)]], [[The hunt for the kama thief (quest)]], [[The Kindly Dragon (quest)]], [[The Last Glimmer (quest)]], [[The Last Survivor (quest)]], [[The Legend of the Sunken Temple - The Artifact (quest)]], [[The Legend of the Sunken Temple - The Heart (quest)]], [[The Lockpicker (quest)]], [[The Lost Prophecy (quest)]], [[The Mission (quest)]], [[The Moowolf Bell (quest)]], [[The Mysterious Pyramid (quest)]], [[The Mysterious Workshop (quest)]], [[The Neo Raid fights the dark mist]], [[The Neo Raid is rising! (quest)]], [[The Occullege (quest)]], [[The Opening, the Return (quest)]], [[The Pandora Directive (quest)]], [[The Path of Knowledge - III - The Cult's Dirty Hit (quest)]], [[The Pick, the Brain and the Bomb (quest)]], [[The Piwafs Strike Back (quest)]], [[The Plan - Revived Stock Market (quest)]], [[The Plonta Cavern (quest)]], [[The Prespic Alliance (quest)]], [[The pyramid of Ohwymi rises beside Wabbit Island]], [[The Rise and Fall of Crocoburio]], [[The Road to Hell Is Paved with Good Intentions (quest)]], [[The Sadida Kingdom (quest)]], [[The Secret Lab (quest)]], [[The Signs of the Doziak, by Yova Etna]], [[The Source]], [[The Spore's the Limit (quest)]], [[The Strange Village In The Snow (quest)]], [[The Tale of the Renaissance (quest)]], [[The Trail of the Black Crow (quest)]], [[The Transreporter - Barter (quest)]], [[The Transreporter IV - Disappointment (quest)]], [[The trick to trading (quest)]], [[The Wa Wabbit (quest)]], [[The Wa Wabbit loses and regains his throne]], [[The War Against the Riktus (quest)]], [[The Whisperers' Melody (quest)]], [[The Wild Beach (quest)]], [[The Wild Camp (quest)]], [[The Worn Shax]], [[The Young Girl on the Beach (quest)]], [[Theft of the gods' knowledge]], [[This Letter Needs to Be Mulled Over (quest)]], [[Thork's Hammer]], [[Three Little Kitties I (quest)]], [[Three Little Kitties I to III (quest)]], [[Tibia-Thrasher]], [[Timely Getaway (quest)]], [[Timo]], [[Titanic Crown]], [[Tiva]], [[Tofus]], [[Tom Eyto]], [[Toross Mordal]], [[Tortured Soul]], [[Trank]], [[Trapped I (quest)]], [[Trapped I and II (quest)]], [[Trapped III (quest)]], [[Trapped in the Desert (quest)]], [[Tree Slugger, by Baul Punyan]], [[Treechnids]], [[Trool Fair]], [[Tundra Sundered I (quest)]], [[Tundra Sundered II (quest)]], [[Turquoise Dofus]], [[Tutaur'Kama, the dominant Mechamummy (quest)]], [[Twicking the Wa Wabbit (quest)]], [[Ugliness in the Air (quest)]], [[Ullu]], [[Uncontrollable Growth (quest)]], [[Unknown fighters attack the pillars of the dragons]], [[Unusual Materials (quest)]], [[Upwoaw at the Wa's Castle (quest)]], [[Ush's Cards]], [[Vaal'Enthia]], [[Val'Ture]], [[Valdain's Sword]], [[Valdain's Sword (quest)]], [[Vampyro]], [[Vil Smisse]], [[Vilenya]], [[Vili Colony]], [[Virulent Treacherose]], [[Viziew]], [[Void Spiral]], [[Wa Wabbit]], [[Wa Wabbit Shoulder Pads]], [[Wabbit Extinction (quest)]], [[Wabbit Island]], [[Wabbit Island rewritten in 1.82]], [[Wabbit Kween]], [[Wabbit Soveweignty (quest)]], [[Wabbits]], [[Wakfu]], [[WAKFU (MMORPG)]], [[WAKFU - Alibert tells of Count Harebourg's visit]], [[WAKFU - Father Deepboar and the buried village]], [[WAKFU - Grand Korvishus tells how he lost his rank]], [[WAKFU - Grossanto defends his plan in the mine of Amakna]], [[WAKFU - Jacky gets his logbook back]], [[WAKFU - Kabrok admits that he is the Black Crow]], [[WAKFU - Nao looks for his friend Azozu]], [[WAKFU - Ogrest is calmed]], [[WAKFU - Osamodas already knows about the disaster]], [[WAKFU - Otomai lets the hero carry Ogrest's Wrath]], [[WAKFU - Otomai looks for Olavrann in Incarnam]], [[WAKFU - Otomai warns the hero on Mount Zinit]], [[WAKFU - Prince Adal speaks about his fear of death]], [[WAKFU - The Bellaphone sisters and Convolvula]], [[WAKFU - The hunt for the Divine Koko]], [[WAKFU - The Huppermage School opens again]], [[WAKFU - The Misses Ugly explain their curse]], [[WAKFU - The opening video]], [[WAKFU - The Rogue pirates accuse the Cartel of Sufokia]], [[WAKFU - The Royal Puddly tells who she is]], [[WAKFU - The tutorial video]], [[WAKFU cuts eight elements to four]], [[WAKFU drops Adamai as guide of new players]], [[WAKFU drops Jelus Verne and his rod]], [[WAKFU drops the ferryman of Incarnam]], [[WAKFU drops the plot against the Dark Master]], [[WAKFU drops the talk of the Astrub clans]], [[WAKFU drops what Kano says of the Excarnates]], [[Wakfu Harvester]], [[WAKFU retells the fall of the Huge Cawwot]], [[WAKFU retells the hunt for Ogrest's Cult in Astrub]], [[WAKFU rewrites the greeting of Aguabrial]], [[WAKFU rewrites the texts of the class spells]], [[WAKFU tells the story of Django in a shorter way]], [[Walkabout (quest)]], [[War and peace on Wabbit Island]], [[War of Harmony and Chaos]], [[Was Nox a renowned or a failed inventor]], [[Watchers]], [[We Are Not Alone (quest)]], [[We're Going to Need a Bigger Boat (quest)]], [[Webels]], [[Weeding Emergency (quest)]], [[Wekyn Bekyn Sword]], [[Wevolt! (quest)]], [[What Dathura was made of]], [[What stopped time on Frigost]], [[Whatever will be, Wilby! (quest)]], [[When a wise man points at the Moon... (quest)]], [[When Shadows Have Fangs (quest)]], [[When the first village of Frigost was flooded]], [[When the new Bellaphones appear]], [[When the Wa's Away I (quest)]], [[When the Wa's Away II (quest)]], [[When the Wa's Away III (quest)]], [[Where Oh Where Has Moorrigold Gone (quest)]], [[Where the Ebony Dofus of the Misty Isle comes from]], [[Where's Gobbaldo (quest)]], [[Whether Tal Kasha is alive]], [[Which enemy killed the first Yugo]], [[Whisperers]], [[White Crow Breastplate]], [[Who ended the Crocodyls of the Misty Isle]], [[Whose Moving Castle (quest)]], [[Wilby]], [[Wild Estate]], [[Winterlapse]], [[Witch Hunt (quest)]], [[With the End in Sight I to III (quest)]], [[With the End in Sight II (quest)]], [[Woboshop (quest)]], [[Wogues Gallewy (quest)]], [[Wolfram]], [[World of Twelve]], [[Worn Junior's Collar]], [[Worn Wounded Ring]], [[Woyal Bow of Pwodding]], [[Woyal Wewawd (quest)]], [[Xelor's Sandglass]], [[Xelorium]], [[Xelors]], [[Yen Adertal Costume]], [[Yugo]], [[Zaaps]], [[Zinit (vessel)]], [[Zinit Beach]], [[Zulnara]], [[Zurikats]], [[Zwombbit Wecipe (quest)]] |
 | [Official Wakfu forum: New Quest System, 2012](https://www.wakfu.com/en/forum/195-devblogs/44869-new-quest-system) | [[Troyle]], [[WAKFU (MMORPG)]] |
+| [Ankama forum: Wakfu China migration](https://www.wakfu.com/en/forum/36-technical-issues/198143-migration-wakfu-china-faq) | [[Speedy Bird]] |
 | [announcement](https://www.wakfu.com/en/forum/533-news/177816-q-eliotrope-lore) | [[Ankama on the Eliotrope questions]], [[Eliotrope lore Q&A of 2014]], [[Eliotropes as echoes of Yugo]], [[Eliotropes born by accident or older than Xelor's Clock]], [[Eliotropes changed the timeline]], [[RyF on Corvus Corbeau]], [[RyF on demigods and godhood]], [[RyF on Otomai in the Wakfu era]], [[RyF on the gods concept art]], [[RyF on the Harebourg and Dragon Pig story]], [[RyF on the primordial Dofus staying with Ogrest]] |
 | [Source](https://www.wakfu.com/en/forum/533-news/245731-wakfu-s5-season-talk-episode-one-online) | [[Ankama on the unanswered season 5 questions]] |
 | [Official Wakfu forum: General lore thread](https://www.wakfu.com/en/forum/537-general-discussions/140261-general-lore-thread) | [[Corvus Corbeau]], [[Eliotropes as echoes of Yugo]], [[Harebourg and the Dragon Pig]], [[RyF in the General lore thread]], [[Where the Xelor god's schemer line leads]] |
@@ -2658,6 +2676,20 @@ Every web page that the notes cite: 2600 pages on 127 sites. Click a page to ope
 | [Bedetheque: Dofus Monster](https://www.bedetheque.com/serie-16937-BD-Dofus-Monster.html) | [[Crounchann]], [[Dofus Monster]], [[Faouz.b]], [[Gilles Aris]], [[Jonat]], [[Mig]], [[oTTami]], [[Saturax]], [[Tom Gobart]] |
 | [Bedetheque: Dofus Pets](https://www.bedetheque.com/serie-57057-BD-Dofus-Pets.html) | [[Dofus Pets]], [[Mig]] |
 
+## krozmotion.com
+
+| Page | Cited in |
+|---|---|
+| [https://www.krozmotion.com/en/2025/02/wakfu-everything-you-need-to-know-about-the-highly-anticipated-season-5-date-broadcast-funding/](https://www.krozmotion.com/en/2025/02/wakfu-everything-you-need-to-know-about-the-highly-anticipated-season-5-date-broadcast-funding/) | [[Season 5 Kickstarter live answers]], [[Tot on season 5 staying human]] |
+| [Source](https://www.krozmotion.com/en/2025/02/wakfu-facing-the-economic-realities-of-french-animation/) | [[Tot]], [[Tot on the cost of animation]] |
+| [Krozmotion, Morshiken](https://www.krozmotion.com/en/2025/07/morshiken-what-you-need-to-know-about-ankamas-new-series) | [[Malec]], [[Morshiken]] |
+| [Krozmotion: Wakfu Raiders history, 2025](https://www.krozmotion.com/en/2025/09/once-upon-a-time-there-was-wakfu-raiders-the-mobile-adaptation-that-failed-to-find-its-audience/) | [[Gumi Asia]], [[Wakfu Raiders]] |
+| [Krozmotion, 2011-10-08](https://www.krozmotion.com/fr/2011/10/quelque-image-sur-maximini-incanram-et-quelque-mots/) | [[MaxiMini]] |
+| [Krozmotion, 2013-11-14](https://www.krozmotion.com/fr/2013/11/wakfu-mmo-arrive-en-chine-en-beta-ferme-pour-linstant/) | [[Speedy Bird]] |
+| [Krozmotion: Azael leaves, 2015](https://www.krozmotion.com/fr/2015/09/azael-lead-game-designer-et-producer-wakfu-quitte-son-poste/) | [[Azael (game designer)]], [[WAKFU (MMORPG)]] |
+| [Krozmotion: Peschard leaves, 2015](https://www.krozmotion.com/fr/2015/10/ankama-products-perd-son-directeur-general-et-artistique-jerome-peschard-krosmaster-goodies/) | [[Jérôme Peschard]], [[Krosmaster]] |
+| [Krozmotion, interview announcement (June 2017)](https://www.krozmotion.com/fr/2017/06/interview-laetitia-jaeck-fabrice-nzinzi-entretien-ign-saison-3-de-wakfu/) | [[Fabrice Nzinzi]] |
+
 ## ashes.wakfulesgardiens.com
 
 | Page | Cited in |
@@ -2697,19 +2729,6 @@ Every web page that the notes cite: 2600 pages on 127 sites. Click a page to ope
 | [Gamosaurus: interview of Kewl, 2022](https://www.gamosaurus.com/jeux/dofus/un-nouveau-jeu-a-linterieur-de-dofus-kewl-game-designer-ankama) | [[DOFUS (MMORPG)]], [[Krosmaga]], [[Lorko]] |
 | [Gamosaurus, 2021-04-14](https://www.gamosaurus.com/jeux/dofus/wakfu-les-gardiens-le-mmorpg-est-de-retour) | [[Wakfu The Guardians]] |
 
-## krozmotion.com
-
-| Page | Cited in |
-|---|---|
-| [https://www.krozmotion.com/en/2025/02/wakfu-everything-you-need-to-know-about-the-highly-anticipated-season-5-date-broadcast-funding/](https://www.krozmotion.com/en/2025/02/wakfu-everything-you-need-to-know-about-the-highly-anticipated-season-5-date-broadcast-funding/) | [[Season 5 Kickstarter live answers]], [[Tot on season 5 staying human]] |
-| [Source](https://www.krozmotion.com/en/2025/02/wakfu-facing-the-economic-realities-of-french-animation/) | [[Tot]], [[Tot on the cost of animation]] |
-| [Krozmotion, Morshiken](https://www.krozmotion.com/en/2025/07/morshiken-what-you-need-to-know-about-ankamas-new-series) | [[Malec]], [[Morshiken]] |
-| [Krozmotion: Wakfu Raiders history, 2025](https://www.krozmotion.com/en/2025/09/once-upon-a-time-there-was-wakfu-raiders-the-mobile-adaptation-that-failed-to-find-its-audience/) | [[Gumi Asia]], [[Wakfu Raiders]] |
-| [Krozmotion, 2011-10-08](https://www.krozmotion.com/fr/2011/10/quelque-image-sur-maximini-incanram-et-quelque-mots/) | [[MaxiMini]] |
-| [Krozmotion: Azael leaves, 2015](https://www.krozmotion.com/fr/2015/09/azael-lead-game-designer-et-producer-wakfu-quitte-son-poste/) | [[Azael (game designer)]], [[WAKFU (MMORPG)]] |
-| [Krozmotion: Peschard leaves, 2015](https://www.krozmotion.com/fr/2015/10/ankama-products-perd-son-directeur-general-et-artistique-jerome-peschard-krosmaster-goodies/) | [[Jérôme Peschard]], [[Krosmaster]] |
-| [Krozmotion, interview announcement (June 2017)](https://www.krozmotion.com/fr/2017/06/interview-laetitia-jaeck-fabrice-nzinzi-entretien-ign-saison-3-de-wakfu/) | [[Fabrice Nzinzi]] |
-
 ## otakia.com
 
 | Page | Cited in |
@@ -2720,6 +2739,16 @@ Every web page that the notes cite: 2600 pages on 127 sites. Click a page to ope
 | [Otakia: interview of Saïd Sassine](https://www.otakia.com/53013/produit/divers/divers-divers/interview-de-said-sassine-manga-wakfu/) | [[Said Sassine on the Wakfu manga]], [[Saïd Sassine]], [[Year of the Wakfu manga]] |
 | [Otakia: MiFuChi](https://www.otakia.com/56631/produits-derives/cartes-jeux-de-societe/mifuchi-dofus-wakfu-test-critique-analyse/) | [[MiFuChi]] |
 | [Otakia: interview of Mig](https://www.otakia.com/61074/produit/divers/divers-divers/interview-de-mig-wakfu-laurent-david/) | [[Mig]] |
+
+## store.steampowered.com
+
+| Page | Cited in |
+|---|---|
+| [One More Gate](https://store.steampowered.com/app/1832950/) | [[Akumo]], [[Apprentice Wanted (quest)]], [[Aton]], [[Berry]], [[Bloody Catacombs]], [[Booba Yaga]], [[Bouillon]], [[Chafer Eeka]], [[Chibi]], [[Dangerous Bromance (quest)]], [[Daryl]], [[Echo]], [[Eliacube]], [[Ergo]], [[Fodor Smackins]], [[Fungus Cavern]], [[Gerard Ofedge]], [[Glyphs of the Zaap of Kardia]], [[Granny May Nopause]], [[Granny May's Letter to Daryl]], [[Grougaloragran]], [[Hildegard]], [[Horned Peaks (Kardia)]], [[Kardia]], [[Lupyn]], [[Martot]], [[One More Gate]], [[One More Gate - Echo and the Eliacube speak to Oropo]], [[One More Gate events]], [[Oropo]], [[Oropo's battle for the Eliacube]], [[Remy Crepin]], [[Reskue]], [[Routing Rats (quest)]], [[Royal Necropolis (Kardia)]], [[Rya Kirira]], [[Sim Gameja]], [[Spectral Woods]], [[Strawmerry Fields]], [[Zaaps]] |
+| [Steam: Waven](https://store.steampowered.com/app/2343650/) | [[New Tales]] |
+| [Steam: Krosfighter](https://store.steampowered.com/app/2635820/Krosfighter/) | [[Krosfighter]] |
+| [Savara](https://store.steampowered.com/app/3021630/) | [[Astrub]], [[Black Dofus]], [[Bonk]], [[Bonta]], [[Brakmar]], [[Cabotine]], [[Demigods]], [[Dimension of Iop]], [[Dofus]], [[Dragons (people)]], [[Dragoturkeys]], [[Dualine]], [[Frigost Island]], [[Gargoylar]], [[Gods]], [[Iop (god)]], [[Karn]], [[Moowolf]], [[Okarus]], [[Osamodas (god)]], [[Poultragons]], [[Puginokos]], [[Rhinobutos]], [[Ryusalars]], [[Savara]], [[Savara (video game)]], [[Savara - Talks with Bonk]], [[Savara - Talks with Dualine]], [[Savara - Talks with Karn]], [[Savara - Talks with Tim]], [[Savara - The heir of the god Iop]], [[Scaraleaves]], [[Stories of the Badges in Savara]], [[Tim Vik]] |
+| [KROSMAGA](https://store.steampowered.com/app/609940/) | [[Arpagone]], [[Black Bump]], [[Brotherhood of the Forgotten]], [[Cancane]], [[Cra (god)]], [[Dathura]], [[Ecaflip (god)]], [[Echo]], [[Eniripsa (god)]], [[Enutrof (god)]], [[Feca (god)]], [[Gods]], [[Ingloriom]], [[Iop (god)]], [[Krosmaga]], [[KROSMAGA - Ecaflip invents a game for the gods]], [[Lines of the Gods and Rushu in KROSMAGA]], [[Mishell]], [[Oropo]], [[Poo]], [[Rushu]], [[Sacrier (god)]], [[Sadida (god)]], [[Silos]], [[Sram (god)]], [[Toxine]], [[Xelor (god)]] |
 
 ## cdn.1j1ju.com
 
@@ -2766,14 +2795,22 @@ Every web page that the notes cite: 2600 pages on 127 sites. Click a page to ope
 | [Planète BD: Goultard Bazar](https://www.planetebd.com/manga/ankama/dofus/goultard-bazar/9892.html) | [[Ancestral Z]], [[Crounchann]], [[Fako]], [[Gilles Aris]], [[Goultard Bazar]], [[Jonat]], [[Nicolas Devos]], [[oTTami]], [[Tom Gobart]] |
 | [Planète BD: Wakfu manga volume 1](https://www.planetebd.com/manga/ankama/wakfu-manga/la-quete-des-dofus-eliatropes/16996.html) | [[Azra (writer)]], [[Saïd Sassine]] |
 
-## store.steampowered.com
+## vkplay.ru
 
 | Page | Cited in |
 |---|---|
-| [One More Gate](https://store.steampowered.com/app/1832950/) | [[Akumo]], [[Apprentice Wanted (quest)]], [[Aton]], [[Berry]], [[Bloody Catacombs]], [[Booba Yaga]], [[Bouillon]], [[Chafer Eeka]], [[Chibi]], [[Dangerous Bromance (quest)]], [[Daryl]], [[Echo]], [[Eliacube]], [[Ergo]], [[Fodor Smackins]], [[Fungus Cavern]], [[Gerard Ofedge]], [[Glyphs of the Zaap of Kardia]], [[Granny May Nopause]], [[Granny May's Letter to Daryl]], [[Grougaloragran]], [[Hildegard]], [[Horned Peaks (Kardia)]], [[Kardia]], [[Lupyn]], [[Martot]], [[One More Gate]], [[One More Gate - Echo and the Eliacube speak to Oropo]], [[One More Gate events]], [[Oropo]], [[Oropo's battle for the Eliacube]], [[Remy Crepin]], [[Reskue]], [[Routing Rats (quest)]], [[Royal Necropolis (Kardia)]], [[Rya Kirira]], [[Sim Gameja]], [[Spectral Woods]], [[Strawmerry Fields]], [[Zaaps]] |
-| [Steam: Krosfighter](https://store.steampowered.com/app/2635820/Krosfighter/) | [[Krosfighter]] |
-| [Savara](https://store.steampowered.com/app/3021630/) | [[Astrub]], [[Black Dofus]], [[Bonk]], [[Bonta]], [[Brakmar]], [[Cabotine]], [[Demigods]], [[Dimension of Iop]], [[Dofus]], [[Dragons (people)]], [[Dragoturkeys]], [[Dualine]], [[Frigost Island]], [[Gargoylar]], [[Gods]], [[Iop (god)]], [[Karn]], [[Moowolf]], [[Okarus]], [[Osamodas (god)]], [[Poultragons]], [[Puginokos]], [[Rhinobutos]], [[Ryusalars]], [[Savara]], [[Savara (video game)]], [[Savara - Talks with Bonk]], [[Savara - Talks with Dualine]], [[Savara - Talks with Karn]], [[Savara - Talks with Tim]], [[Savara - The heir of the god Iop]], [[Scaraleaves]], [[Stories of the Badges in Savara]], [[Tim Vik]] |
-| [KROSMAGA](https://store.steampowered.com/app/609940/) | [[Arpagone]], [[Black Bump]], [[Brotherhood of the Forgotten]], [[Cancane]], [[Cra (god)]], [[Dathura]], [[Ecaflip (god)]], [[Echo]], [[Eniripsa (god)]], [[Enutrof (god)]], [[Feca (god)]], [[Gods]], [[Ingloriom]], [[Iop (god)]], [[Krosmaga]], [[KROSMAGA - Ecaflip invents a game for the gods]], [[Lines of the Gods and Rushu in KROSMAGA]], [[Mishell]], [[Oropo]], [[Poo]], [[Rushu]], [[Sacrier (god)]], [[Sadida (god)]], [[Silos]], [[Sram (god)]], [[Toxine]], [[Xelor (god)]] |
+| [VK Play: heroic server, 2012-04-05](https://vkplay.ru/media/news/igrokam_dofus_otkryli_dostup_k_serveru_otu_mustam/) | [[Mail.Ru Group]] |
+| [VK Play: update 2.6.0, 2012-04-04](https://vkplay.ru/media/news/na_servera_dofus_ustanovili_ocherednoe_obnovlenie/) | [[Mail.Ru Group]] |
+| [VK Play: closed test begins, 2011-10-19](https://vkplay.ru/media/news/nachinaetsja_zakrytoe_testirovanie_onlajn_igry_dofus/) | [[Mail.Ru Group]] |
+| [VK Play: launch today, 2011-12-13](https://vkplay.ru/media/news/segodnja_sostoitsja_zapusk_russkoj_versii_dofus/) | [[Mail.Ru Group]] |
+
+## afjv.com
+
+| Page | Cited in |
+|---|---|
+| [AFJV, 2011-10-14](https://afjv.com/news/257_wakfu-serie-tv.htm) | [[MaxiMini]] |
+| [AFJV: Ankama opens an office in Singapore, 2014-01](https://afjv.com/news/3303_ankama-ouvre-un-bureau-a-singapour.htm) | [[Speedy Bird]] |
+| [AFJV: gumi and Ankama press release, 2014-03](https://afjv.com/news/3517_partenariat-strategique-sur-le-mobile-entre-ankama-et-gumi.htm) | [[Gumi Asia]] |
 
 ## boardgamegeek.com
 
@@ -2807,6 +2844,14 @@ Every web page that the notes cite: 2600 pages on 127 sites. Click a page to ope
 | [EverybodyWiki: Wakfu, le jeu d'aventure](https://everybodywiki.com/Wakfu,_le_jeu_d'aventure) | [[Alexandre Papet]], [[Wakfu The Adventure Game]] |
 | [web page](https://everybodywiki.com/Wakfu_%28s%C3%A9rie_litt%C3%A9raire%29) | [[Wakfu (novels)]] |
 
+## gamebiz.jp
+
+| Page | Cited in |
+|---|---|
+| [gamebiz (Japanese), 2015-06-04](https://gamebiz.jp/news/144825) | [[Gumi Asia]] |
+| [gamebiz (Japanese), 2015-07-30](https://gamebiz.jp/news/147432) | [[Gumi Asia]], [[Wakfu Raiders]] |
+| [gamebiz (Japanese), 2016-05-06](https://gamebiz.jp/news/161101) | [[Gumi Asia]], [[Wakfu Raiders]] |
+
 ## github.com
 
 | Page | Cited in |
@@ -2823,6 +2868,38 @@ Every web page that the notes cite: 2600 pages on 127 sites. Click a page to ope
 | [ICv2: Krosmaster expansion news (read as a search excerpt)](https://icv2.com/articles/games/view/26523/krosmaster-expansion-news) | [[Japanime Games]] |
 | [ICv2: Krosmaster Quest, Krosmaster Junior](https://icv2.com/articles/games/view/27982/krosmaster-quest-krosmaster-junior-more) | [[Krosmaster Junior]] |
 
+## mmorpg.com
+
+| Page | Cited in |
+|---|---|
+| [MMORPG.com: Mount Zinit chapter 2 preview](https://www.mmorpg.com/interviews/exclusive-mount-zinit-chapter-2-preview-2000093513) | [[WAKFU (MMORPG)]] |
+| [MMORPG.com: PAX 2010 preview (read as a summary)](https://www.mmorpg.com/interviews/pax-2010-preview-2000082473) | [[Square Enix]] |
+| [MMORPG.com: Q&A with Etienne Fougerousse, 2011](https://www.mmorpg.com/interviews/qanda-with-game-designer-etienne-fougerousse-2000083374) | [[Etienne Fougerousse]], [[Etienne Fougerousse on the Sadida Forest and Stasis Island]], [[WAKFU (MMORPG)]] |
+
+## newtales.com
+
+| Page | Cited in |
+|---|---|
+| [New Tales and Ankama press release, 2023-03-28](https://www.newtales.com/news/ankama-and-new-tales-join-forces-for-the-global-publication-of-their-next) | [[New Tales]] |
+| [New Tales, 2024-05-16](https://www.newtales.com/news/ankama-and-new-tales-team-up-dofus-unity) | [[DOFUS (MMORPG)]], [[New Tales]] |
+| [New Tales, 2022-07-11](https://www.newtales.com/news/new-tales-announces-partnership-with-ankama) | [[New Tales]] |
+
+## prnewswire.com
+
+| Page | Cited in |
+|---|---|
+| [Square Enix press release, 2012-02-29 (PR Newswire)](https://www.prnewswire.com/news-releases/square-enix-and-ankama-launch-wakfu-140858813.html) | [[Square Enix]] |
+| [Square Enix press release, 2011-01-21 (PR Newswire)](https://www.prnewswire.com/news-releases/square-enix-announces-closed-beta-for-wakfu-114363239.html) | [[Square Enix]] |
+| [Square Enix press release, 2010-09-03 (PR Newswire)](https://www.prnewswire.com/news-releases/square-enix-teams-with-ankama-102164814.html) | [[Square Enix]] |
+
+## wakfu.jeuxonline.info
+
+| Page | Cited in |
+|---|---|
+| [JeuxOnLine, 2007-07-04](https://wakfu.jeuxonline.info/actualite/15083/demo-jouable-wakfu-japan-expo) | [[WAKFU (MMORPG)]] |
+| [JeuxOnLine: Ankama press release of 2008-12-18](https://wakfu.jeuxonline.info/actualite/21347/wakfu-xbox-360-precise) | [[Microsoft Studios]] |
+| [JeuxOnLine: Wakfu TCG at Le Monde du Jeu, 2009](https://wakfu.jeuxonline.info/actualite/24275/wakfu-tcg-monde-jeu) | [[Wakfu TCG]] |
+
 ## wakfulesgardiens.fandom.com
 
 | Page | Cited in |
@@ -2830,6 +2907,13 @@ Every web page that the notes cite: 2600 pages on 127 sites. Click a page to ope
 | [Coeur de glace](https://wakfulesgardiens.fandom.com/wiki/Coeur_de_glace) | [[Wakfu The Guardians]] |
 | [La Destruction d'Emrub](https://wakfulesgardiens.fandom.com/wiki/La_Destruction_d%27Emrub) | [[Wakfu The Guardians]] |
 | [Requiem](https://wakfulesgardiens.fandom.com/wiki/Requiem) | [[Wakfu The Guardians]] |
+
+## engadget.com
+
+| Page | Cited in |
+|---|---|
+| [Engadget, 2011-06-28](https://www.engadget.com/2011-06-28-square-enix-to-host-wakfu-panel-at-anime-expo-2011.html) | [[Square Enix]] |
+| [Engadget, 2012-12-16](https://www.engadget.com/2012-12-16-square-enix-confirms-layoff-rumors-denies-any-impact-on-mmo-ope.html) | [[Square Enix]] |
 
 ## gamedeveloper.com
 
@@ -2859,19 +2943,19 @@ Every web page that the notes cite: 2600 pages on 127 sites. Click a page to ope
 | [Manga-news: interview of Jérôme Peschard, 2014](https://www.manga-news.com/index.php/actus/2014/11/16/Interview-de-Jerome-Peschard-Directeur-General-Artistique-dAnkama-Products) | [[Jérôme Peschard]], [[Krosmaster]], [[Édouard Guiton]] |
 | [Manga-news: interview of Mig about Ogrest](https://www.manga-news.com/index.php/actus/2016/12/16/Interview-de-Mig-lauteur-dOgrest) | [[Mig]], [[Mig on writing the Ogrest legend]] |
 
-## mmorpg.com
-
-| Page | Cited in |
-|---|---|
-| [MMORPG.com: Mount Zinit chapter 2 preview](https://www.mmorpg.com/interviews/exclusive-mount-zinit-chapter-2-preview-2000093513) | [[WAKFU (MMORPG)]] |
-| [MMORPG.com: Q&A with Etienne Fougerousse, 2011](https://www.mmorpg.com/interviews/qanda-with-game-designer-etienne-fougerousse-2000083374) | [[Etienne Fougerousse]], [[Etienne Fougerousse on the Sadida Forest and Stasis Island]], [[WAKFU (MMORPG)]] |
-
 ## mobygames.com
 
 | Page | Cited in |
 |---|---|
-| [MobyGames: Islands of Wakfu credits](https://www.mobygames.com/game/122666/islands-of-wakfu/credits/) | [[David Calvo]], [[Islands of Wakfu]] |
+| [MobyGames: Islands of Wakfu credits](https://www.mobygames.com/game/122666/islands-of-wakfu/credits/) | [[David Calvo]], [[Islands of Wakfu]], [[Microsoft Studios]] |
 | [MobyGames: One More Gate credits](https://www.mobygames.com/game/193064/one-more-gate-a-wakfu-legend/credits/windows/) | [[One More Gate]] |
+
+## news.17173.com
+
+| Page | Cited in |
+|---|---|
+| [17173 (Chinese), 2014-03-26](http://news.17173.com/content/2014-03-26/20140326120302361_all.shtml) | [[Speedy Bird]] |
+| [17173 (Chinese), 2014-04-11](http://news.17173.com/content/2014-04-11/20140411114825580_all.shtml) | [[Speedy Bird]] |
 
 ## pocketgamer.com
 
@@ -2919,12 +3003,6 @@ Every web page that the notes cite: 2600 pages on 127 sites. Click a page to ope
 | Page | Cited in |
 |---|---|
 | [ActuGaming, 2026](https://www.actugaming.net/ankama-25-ans-sans-renoncer-a-experimenter-nous-avons-ouvert-nos-chakras-au-maximum-814274/) | [[Tot]], [[Wakfu season 5]] |
-
-## afjv.com
-
-| Page | Cited in |
-|---|---|
-| [AFJV, 2011-10-14](https://afjv.com/news/257_wakfu-serie-tv.htm) | [[MaxiMini]] |
 
 ## allthetropes.org
 
@@ -2980,6 +3058,12 @@ Every web page that the notes cite: 2600 pages on 127 sites. Click a page to ope
 |---|---|
 | [Bleeding Cool, 2015-08-19](https://www.bleedingcool.com/2015/08/19/titan-to-publish-wakfu-comic-book-series/) | [[Shak Shaka]], [[Titan Comics]] |
 
+## blog.jbriguet.com
+
+| Page | Cited in |
+|---|---|
+| [Blog of Jean-Baptiste Riguet](https://blog.jbriguet.com/?page_id=257) | [[Islands of Wakfu]] |
+
 ## blog.sakugabooru.com
 
 | Page | Cited in |
@@ -3009,6 +3093,12 @@ Every web page that the notes cite: 2600 pages on 127 sites. Click a page to ope
 | Page | Cited in |
 |---|---|
 | [CNC: interview of Camille Chafer, 2019](https://www.cnc.fr/jeu-video/actualites/camille-chafer---dofus-a-ete-notre-conquete-de-louest_987254) | [[Camille Chafer]], [[DOFUS (MMORPG)]], [[Emmanuel Darras]] |
+
+## comnews.ru
+
+| Page | Cited in |
+|---|---|
+| [ComNews, 2011-10-05](https://www.comnews.ru/content/57411) | [[Mail.Ru Group]] |
 
 ## damienlevaufre.artstation.com
 
@@ -3058,6 +3148,12 @@ Every web page that the notes cite: 2600 pages on 127 sites. Click a page to ope
 |---|---|
 | [Eurogamer.de: Waven interview](https://www.eurogamer.de/von-brettspielen-zu-mmos-in-waven-sollt-ihr-zwischen-zug-und-angriff-neue-online-freundschaften-schlieen) | [[Aurore Noury]], [[Waven]] |
 
+## ewdn.com
+
+| Page | Cited in |
+|---|---|
+| [East-West Digital News, 2011-11-02](https://www.ewdn.com/2011/11/02/mail-ru-group-to-offer-mmorpg-dofus-to-russian-gamers/) | [[Mail.Ru Group]] |
+
 ## forum.trictrac.net
 
 | Page | Cited in |
@@ -3080,7 +3176,7 @@ Every web page that the notes cite: 2600 pages on 127 sites. Click a page to ope
 
 | Page | Cited in |
 |---|---|
-| [Gamatomic: interview Ankama Play, 2011-03-31](https://www.gamatomic.com/interviews/2383/ankama-play) | [[David Calvo on when Islands of Wakfu takes place]], [[When Islands of Wakfu is set]] |
+| [Gamatomic: interview with Ankama Play, 2011](https://www.gamatomic.com/interviews/2383/ankama-play) | [[David Calvo on when Islands of Wakfu takes place]], [[Microsoft Studios]], [[When Islands of Wakfu is set]] |
 
 ## gameblog.fr
 
@@ -3093,6 +3189,18 @@ Every web page that the notes cite: 2600 pages on 127 sites. Click a page to ope
 | Page | Cited in |
 |---|---|
 | [GameHope, preview of January 2011](https://www.gamehope.com/dossiers/57-nouvelles-classes-d-ankama-le-dossier/) | [[MaxiMini]] |
+
+## gameinformer.com
+
+| Page | Cited in |
+|---|---|
+| [Game Informer, 2011-12-21](https://www.gameinformer.com/games/wakfu/b/pc/archive/2011/12/21/square-enix-announces-wakfu-open-beta-date.aspx) | [[Square Enix]] |
+
+## gamer.ru
+
+| Page | Cited in |
+|---|---|
+| [Gamer.ru: post by Mail.Ru, with comments](https://www.gamer.ru/ru/p/legendarnaya-online-igra-dofus-teper-i-v-rossii-GEbHZfk0tVBJr) | [[Mail.Ru Group]] |
 
 ## gamespress.com
 
@@ -3111,6 +3219,12 @@ Every web page that the notes cite: 2600 pages on 127 sites. Click a page to ope
 | Page | Cited in |
 |---|---|
 | [GamingonPhone, 2023-03-28](https://gamingonphone.com/news/ankama-and-new-tales-join-hands-to-globally-co-publish-its-upcoming-game-waven/) | [[New Tales]], [[Waven]] |
+
+## gcores.com
+
+| Page | Cited in |
+|---|---|
+| [Gcores (Chinese): looking back at WAKFU in China, 2017](https://www.gcores.com/articles/22956) | [[Speedy Bird]] |
 
 ## geekart.substack.com
 
@@ -3153,6 +3267,12 @@ Every web page that the notes cite: 2600 pages on 127 sites. Click a page to ope
 | Page | Cited in |
 |---|---|
 | [IMDb: Dofus (2004)](https://www.imdb.com/title/tt13669164/) | [[Camille Chafer]], [[DOFUS (MMORPG)]], [[Emmanuel Darras]] |
+
+## itnews.com.ua
+
+| Page | Cited in |
+|---|---|
+| [ITnews: launch release, 2011-12-14](http://itnews.com.ua/news/62590-legendarnaya-onlajn-igra-quotdofusquot-zapushhena-v-rossii) | [[Mail.Ru Group]] |
 
 ## jeu.video
 
@@ -3226,6 +3346,12 @@ Every web page that the notes cite: 2600 pages on 127 sites. Click a page to ope
 |---|---|
 | [MMO Fallout, 2013-01-15](https://mmofallout.com/2013/01/15/wakfu-publishing-changing-hands-in-north-america/) | [[Square Enix]] |
 
+## mobile.jeuxonline.info
+
+| Page | Cited in |
+|---|---|
+| [JeuxOnLine: closing notice, 2016-04-27](https://mobile.jeuxonline.info/actualite/50394/fermeture-annoncee-wakfu-raiders) | [[Gumi Asia]], [[Wakfu Raiders]] |
+
 ## monster-slaughter.com
 
 | Page | Cited in |
@@ -3268,12 +3394,6 @@ Every web page that the notes cite: 2600 pages on 127 sites. Click a page to ope
 |---|---|
 | [Playday: Bellaphones come to Ankama games](https://playday.one/2026/11/28/bellaphones-class-comes-to-ankama-games-welsh-shedar-anime-ep-5-out-on-youtube/) | [[Ankama adds Bellaphones]], [[Bellaphones]], [[Bellaphones become champions of the dragons]], [[Capucine]] |
 
-## prnewswire.com
-
-| Page | Cited in |
-|---|---|
-| [Square Enix press release, 2010-09-03 (PR Newswire)](https://www.prnewswire.com/news-releases/square-enix-teams-with-ankama-102164814.html) | [[Square Enix]] |
-
 ## qobuz.com
 
 | Page | Cited in |
@@ -3310,11 +3430,23 @@ Every web page that the notes cite: 2600 pages on 127 sites. Click a page to ope
 |---|---|
 | [Simon & Schuster: Wakfu Manga Vol. 1-2 (read as a search excerpt)](https://www.simonandschuster.com/books/WAKFU-MANGA-VOL-1-2-COLLECTED-SET/Azra-Azra/9781684973651) | [[Ablaze]] |
 
+## support.na.square-enix.com
+
+| Page | Cited in |
+|---|---|
+| [Square Enix support: change of publisher](https://support.na.square-enix.com/faqarticle.php?kid=66440&id=1527) | [[Square Enix]] |
+
 ## tentonhammer.com
 
 | Page | Cited in |
 |---|---|
 | [Ten Ton Hammer: launch and pricing release, 2011-10-28](https://www.tentonhammer.com/news/square-enix-announces-february-launch-and-pricing-details-for-wakfu) | [[Square Enix]] |
+
+## terminalgamer.com
+
+| Page | Cited in |
+|---|---|
+| [Terminal Gamer: update, 2011-05-28](https://terminalgamer.com/2011/05/28/islands-of-wakfu-gets-an-update-and-new-screenshots/) | [[Microsoft Studios]] |
 
 ## themovienerds.com
 
@@ -3340,11 +3472,11 @@ Every web page that the notes cite: 2600 pages on 127 sites. Click a page to ope
 |---|---|
 | [https://www.tumblr.com/krosmozinajar/112326151379/from-the-dofus-movie-blog-translated-by-me-for](https://www.tumblr.com/krosmozinajar/112326151379/from-the-dofus-movie-blog-translated-by-me-for) | [[Joris interview from the film blog]], [[Tot on Joris and his long life]] |
 
-## wakfu.jeuxonline.info
+## vk.company
 
 | Page | Cited in |
 |---|---|
-| [JeuxOnLine: Wakfu TCG at Le Monde du Jeu, 2009](https://wakfu.jeuxonline.info/actualite/24275/wakfu-tcg-monde-jeu) | [[Wakfu TCG]] |
+| [Mail.Ru Group press release, 2011-10-04 (VK)](https://vk.company/ru/press/releases/8489/) | [[Mail.Ru Group]] |
 
 ## wakfufrance.kazeo.com
 

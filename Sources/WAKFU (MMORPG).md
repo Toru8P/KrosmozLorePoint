@@ -63,6 +63,8 @@ The series [[Wakfu (TV series)]] takes place about 12 years after the game.
 | 1 | WAKFU | Wakfu | 2012-02-29 | Worldwide launch after a long beta | [[Ogrest]] |
 | Asia | WAKFU | Wakfu | 2014-01-10 | Asia-Pacific release | Unknown |
 
+Before the release: Ankama announced a playable demo on twelve computers for the Japan Expo of 6 to 8 July 2007 ([JeuxOnLine, 2007-07-04](https://wakfu.jeuxonline.info/actualite/15083/demo-jouable-wakfu-japan-expo)). That was three years before the agreement with [[Square Enix]].
+
 ## Makers
 
 | Who | What they did | Source |
@@ -79,7 +81,7 @@ The series [[Wakfu (TV series)]] takes place about 12 years after the game.
 | [[Guillaume Pladys]] | Music | [Qobuz: Wakfu MMO soundtrack](https://www.qobuz.com/us-en/album/wakfu-mmo-the-original-soundtrack-guillaume-pladys/dwmhsyfbyd85b) (read as a search excerpt) |
 | [[Xavier Houssin]] | Backgrounds | [Geek-Art newsletter: interview of Xaxaxa](https://geekart.substack.com/p/interview-of-the-week-xaxaxa) |
 | [[Square Enix]] | Publisher, North America, 2010 to 2013-03-01 | [Wikipedia FR: Wakfu (jeu vidéo)](https://fr.wikipedia.org/wiki/Wakfu_(jeu_vid%C3%A9o)) |
-| [[Speedy Bird]] | Distributor, China (2014) | [Ankama's Southeast Asia announcement, reprinted by DLH.net](https://www.dlh.net/en/gaming-news/43597/ankama-launches-wakfu-in-south-east-asia-and-opens-new-singapore-office-to-support-its-international-development.html) |
+| [[Speedy Bird]] | Publisher, China (2013 to end of 2015) | [Ankama's Southeast Asia announcement, reprinted by DLH.net](https://www.dlh.net/en/gaming-news/43597/ankama-launches-wakfu-in-south-east-asia-and-opens-new-singapore-office-to-support-its-international-development.html) |
 
 ## Canon conflicts
 

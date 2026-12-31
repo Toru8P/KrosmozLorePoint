@@ -8,7 +8,7 @@ name_ru: "Вакфу Рейдерс"
 name_ru_from: "ours"
 medium: video game
 canon: side
-release: 2015-07-23
+release: 2015-06-29
 release_end: 2016-06-28
 in_world_from: 
 in_world_to: 
@@ -16,7 +16,7 @@ in_world: "Alternate world Etatim"
 makers:
   - "[[Gumi Asia]]"
   - "with [[Ankama]]"
-languages: ["fr"]
+languages: ["en", "fr", "es", "pt"]
 official_url: ""
 status: reported
 summary: "Mobile tactical game set in an alternate version of the World of Twelve, closed in 2016."
@@ -31,15 +31,15 @@ summary: "Mobile tactical game set in an alternate version of the World of Twelv
 |---|---|
 | Medium | video game |
 | Makers | [[Ankama]] |
-| Released | 2015-07-23 to 2016-06-28 |
+| Released | 2015-06-29 in five countries of Asia and the Pacific, 2015-07-23 in Europe, 2015-09-10 in Japan; closed 2016-06-28 |
 | Parts (seasons, volumes, episodes) | Worlds of 8 dungeons |
 | Set in | Alternate world Etatim |
-| Languages | fr (only those seen in the sources) |
+| Languages | en, fr, es, pt (only those seen in the sources) |
 | Why this canon level | Set in an alternate world by its own premise. |
 
 ## Story in short
 
-A team fights through worlds and dungeons. Made by Gumi with Ankama Games and withdrawn on 2016-06-28 as not profitable.
+A team fights through worlds and dungeons. Made by Gumi with Ankama Games and closed on 2016-06-28. gumi gave "operational constraints" as the reason; French Wikipedia says it was not profitable.
 
 ## What it adds to the lore
 
@@ -49,7 +49,7 @@ It takes place in an alternate world called Etatim, so it is not the main [[Worl
 
 | # | Title (EN) | Title (FR) | Released | What happens | Links |
 |---|---|---|---|---|---|
-| 1 | Wakfu Raiders | Wakfu Raiders | 2015-07-23 | Single work | Unknown |
+| 1 | Wakfu Raiders | Wakfu Raiders | 2015-06-29 | Single work | Unknown |
 
 ## Makers
 
@@ -67,3 +67,6 @@ None found.
 ## Sources
 
 - [French Wikipedia, Wakfu Raiders](https://fr.wikipedia.org/wiki/Wakfu_Raiders)
+- [gamebiz (Japanese), 2015-07-30](https://gamebiz.jp/news/147432)
+- [gamebiz (Japanese), 2016-05-06](https://gamebiz.jp/news/161101)
+- [JeuxOnLine: closing notice, 2016-04-27](https://mobile.jeuxonline.info/actualite/50394/fermeture-annoncee-wakfu-raiders)

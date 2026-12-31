@@ -89,17 +89,17 @@ The real people and companies behind the World of Twelve: public work only. *Own
 | [[CMON]] | board game publisher, distributor | Unknown | US distributor of Krosmaster from 2016 | [[Krosmaster]] | from 2016 |
 | [[France Télévisions]] | broadcaster, producer | France | Co-producer and first broadcaster of Ankama's main animated works | [[Wakfu (TV series)]], [[Dofus - The Treasures of Kerubim]], [[Dofus Book 1 - Julith]] | 2008 to today |
 | [[Gebeka Films]] | distributor | France | French cinema distributor of Ankama's two animated features | [[Dofus Book 1 - Julith]], [[Princess Dragon]] | Unknown |
-| [[Gumi Asia]] | developer, publisher | Singapore (studio); the parent is gumi Inc. | Developed Wakfu Raiders; its parent gumi published it | [[Wakfu Raiders]] | 2015 to 2016 for Wakfu |
+| [[Gumi Asia]] | developer, publisher | Singapore (studio); the parent is gumi Inc. | Developed Wakfu Raiders; its parent gumi published it | [[Wakfu Raiders]] | 2014 to 2016 for Wakfu |
 | [[Japanime Games]] | board game publisher | Unknown | First English-language publisher of Krosmaster | [[Krosmaster]], [[Krosmaster Arena]] | 2013 to 2015 as distributor |
 | [[MadLab Animations]] | animation studio | France | Joint studio that co-produced Princess Dragon | [[Princess Dragon]] | from 2017 |
-| [[Mail.Ru Group]] | publisher | Russia | Russian publisher of DOFUS from 2011 | [[DOFUS (MMORPG)]] | 2011 to 2013 for DOFUS |
-| [[Microsoft Studios]] | publisher | United States | Published Islands of Wakfu on Xbox Live Arcade | [[Islands of Wakfu]] | 2011 (for this work) |
+| [[Mail.Ru Group]] | publisher | Russia | Russian publisher of DOFUS from 2011 | [[DOFUS (MMORPG)]] | 2011-10 to 2013-01 for DOFUS |
+| [[Microsoft Studios]] | publisher | United States | Published Islands of Wakfu on Xbox Live Arcade | [[Islands of Wakfu]] | 2008 to 2011 (for this work) |
 | [[Média-Participations]] | publisher | Unknown | Bought a minority stake in Ankama and co-owns MadLab through Ellipsanime | [[Princess Dragon]] | from 2017 (for Ankama) |
 | [[Netflix]] | distributor | United States | Streamed the Wakfu series and co-distributed season 3 | [[Wakfu (TV series)]] | 2014 to today (for these works) |
-| [[New Tales]] | publisher | Unknown | Global co-publisher of Waven | [[Waven]] | from 2022 |
+| [[New Tales]] | publisher | France | Global co-publisher of Waven, and partner for the launch of DOFUS Unity | [[Waven]] | from 2022 |
 | [[Pictanovo]] | producer | France | Regional film body listed as co-producer of Ankama's animation | [[Wakfu (TV series)]], [[Dofus Book 1 - Julith]], [[Princess Dragon]] | Unknown |
 | [[Planet Nemo Animation]] | animation studio | France | Ankama subsidiary that co-produced Lance Dur | [[Lance Dur (series)]] | from 2004 |
-| [[Speedy Bird]] | publisher | China | Partner for a Chinese version of WAKFU | [[WAKFU (MMORPG)]] | Unknown |
+| [[Speedy Bird]] | publisher | China (Shanghai) | Published and ran the Chinese version of WAKFU | [[WAKFU (MMORPG)]] | 2013 to 2015 for Wakfu |
 | [[Square Enix]] | publisher | United States (the branch that signed, Square Enix, Inc.) | Published WAKFU (MMORPG) in North America only; did not make it | [[WAKFU (MMORPG)]] | 2010 to 2013 for Wakfu |
 | [[Studio Massket]] | animation studio | Japan | Animated Welsh & Shedar in Tokyo | [[Welsh & Shedar]] | Works listed since 2020 |
 | [[Titan Comics]] | comic publisher | Unknown | Published an English Wakfu comic from 2015 | [[Shak Shaka]] | 2015 (for this work) |

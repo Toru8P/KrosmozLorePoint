@@ -201,7 +201,7 @@ What is still open, one row per name, the biggest gaps first. The numbers under 
 | [[Zeurg]] | Characters | facts not complete, open questions | - | 1, 2, 3, 4, 5, 6, 8 | 3, 5, 6, 7, 8 | What people he belongs to.<br>How he became master of the temple. | 23 |
 | [[Bellaphone Island]] | Places | facts not complete, open questions | - | 1, 2, 3, 4, 6, 7, 8, 9, 10 | 2 | Which Bellaphone raised the temple. The book does not name her, and does not name the island.<br>What keeps the old Bellaphones here.<br>How the story goes on. In 1.94 the game says that the next part and the dungeon of the sisters come later. | 36 |
 | [[Cra (god)]] | Characters | facts not complete, open questions | - | 1, 8, 10, 12, 14, 15, 16 | 1, 3, 6, 9, 10 | When and how Cra was born. | 58 |
-| [[Cras]] | Peoples | facts not complete, open questions | - | 1, 2, 4, 5, 6 | 1, 2, 3, 4, 5, 7 | Which official work dates the class (the wiki year -600 is unsourced).<br>Who leads them today (the wiki names a Cra Matriarch). | 38 |
+| [[Cras]] | Peoples | facts not complete, open questions | - | 1, 2, 4, 5, 6 | 1, 2, 3, 4, 5, 7 | Which official work dates the class (the wiki year -600 is unsourced).<br>Who leads them today (the wiki names a Cra Matriarch). | 39 |
 | [[Crimson Dawn]] | Events | facts not complete, open questions | - | 1, 2, 4, 5, 6, 8, 9, 10, 11, 12 | 11, 12 | Whether the film shows any of it: the wiki says it is only mentioned. | 58 |
 | [[Enutrof (god)]] | Characters | facts not complete, open questions | - | 1, 7, 8, 11, 12, 14, 16 | 1, 3, 7, 8, 18 | When and how Enutrof was born. | 95 |
 | [[Gobbowl]] | Phenomena | facts not complete, open questions | 1, 5 | 1, 3, 5, 7, 8, 12 | 1, 4, 7, 12 | The written rules and who invented it. | 15 |
@@ -224,7 +224,7 @@ What is still open, one row per name, the biggest gaps first. The numbers under 
 | [[Shushus]] | Peoples | facts not complete, open questions | - | 3, 4, 8, 9, 10, 12, 14 | 3, 6, 9, 10, 14 | How many Shushus exist. | 108 |
 | [[Silvosse]] | Characters | facts not complete, open questions | - | 4, 5, 7, 8, 10 | 2, 4, 7, 8, 9, 10, 11 | No open question beyond the Unknown cells above. | 50 |
 | [[Skeunk]] | Characters | facts not complete, open questions | - | 1, 4, 5, 7 | 1, 2, 3, 4, 5, 6, 7, 8 | His aims. | 13 |
-| [[Srams]] | Peoples | facts not complete, open questions | - | 1, 3, 4, 6, 8 | 1, 2, 3, 4, 5, 6 | A date for the class.<br>Notable named Srams. | 39 |
+| [[Srams]] | Peoples | facts not complete, open questions | - | 1, 3, 4, 6, 8 | 1, 2, 3, 4, 5, 6 | A date for the class.<br>Notable named Srams. | 40 |
 | [[Tal Kasha]] | Characters | facts not complete, open questions | - | 1, 3, 4, 5, 8, 9, 10 | 1, 2, 3, 4, 5 | Whether Mummy Nova belongs to her story. | 51 |
 | [[The hero looks for the source of the false memories]] | Events | no year in any source, facts not complete, open questions | - | 1, 4, 6, 7, 8, 10, 11, 12, 14, 16 | - | Who or what makes the false memories. [[Sthulhu]] names a Conjurer of the Chaosphony who may know more.<br>What the hero needs to go through the portal. | 6 |
 | [[The pyramid of Ohwymi rises beside Wabbit Island]] | Events | no year in any source, facts not complete, open questions | - | 5, 6, 7, 8, 9, 10 | 2, 4, 5, 6 | Who runs the corporation that wanted the spice.<br>What became of the companions of Sindrya. She calls them lost. Alia says that the one she loved now serves Tal Kasha. | 7 |
@@ -275,9 +275,10 @@ What is still open, one row per name, the biggest gaps first. The numbers under 
 | [[Ecaflip (god)]] | Characters | facts not complete, open questions | - | 1, 6, 8, 12 | 1, 3, 6, 8, 10, 11 | When and how Ecaflip was born. | 104 |
 | [[Eliocalypse]] | Events | facts not complete, open questions | - | 2, 3, 5, 6, 12 | 6, 7, 9, 12, 14 | No open question beyond the Unknown cells above. | 52 |
 | [[Esra'Ruoy'Dnim]] | Characters | facts not complete, open questions | - | 5, 6, 7, 8, 9, 10, 13 | 6, 8, 11 | What happened to him after prison. | 81 |
-| [[Fecas]] | Peoples | facts not complete, open questions | - | 1, 3, 4, 5, 6 | 1, 2, 3, 4, 5 | When the class appeared. | 36 |
+| [[Fecas]] | Peoples | facts not complete, open questions | - | 1, 3, 4, 5, 6 | 1, 2, 3, 4, 5 | When the class appeared. | 37 |
 | [[Firefoux]] | Peoples | facts not complete, open questions | - | 1, 2, 3, 4, 5 | 1, 2, 3, 4, 6 | Where they come from. | 16 |
 | [[Forgelances]] | Peoples | facts not complete, open questions | - | 3, 4, 5, 6, 10 | 1, 3, 7, 10 | The year the pilgrims climbed.<br>Names of the seven pilgrims. | 49 |
+| [[Gumi Asia]] | Companies | facts not complete, open questions | - | 3, 4, 5, 7, 8 | 4, 8 | Who wrote the story and the Etatim premise.<br>How much Ankama Singapore did. gumi is named as the developer, but one Japanese article of 2016 says that Ankama developed the game.<br>Who translated the game.<br>Whether the partnership planned other games. None was found. | 10 |
 | [[Hoodlums]] | Groups | facts not complete, open questions | - | 1, 2, 4, 7, 9, 10, 11 | 11 | Their goal.<br>Whether [[Vilenya]] leads all Hoodlums or only those in the school. The game's list keeps four of them as a group called Huppermage Hoodlums: Jo-Chlo Vandam, Terrana Dune, Aspidon and Kuro the Masokid.<br>No picture for the Hoodlum Assassin and the Hoodlum Protector: the client's files give only an undressed figure for them. | 28 |
 | [[Kanigs]] | Peoples | facts not complete, open questions | - | 1, 2, 3, 6, 7 | 1, 2, 3, 4, 7 | Where they came from. | 13 |
 | [[Karn hunts the Boowolves]] | Events | no year in any source, facts not complete, open questions | - | 1, 4, 5, 6, 7, 8, 12 | 6 | Whether [[Karn]] survived his fall. The hero thinks so.<br>How this fits with [[Bestiale]], where a Iop called Karn takes the Elante. | 5 |
@@ -430,6 +431,7 @@ What is still open, one row per name, the biggest gaps first. The numbers under 
 | [[Koalak Mountain]] | Places | facts not complete, open questions | - | 1, 2, 3, 4 | 1, 2, 3 | Its history after [[Ogrest's Chaos]]. | 11 |
 | [[Koutoulou]] | Characters | facts not complete, open questions | - | 1, 2, 3 | 1, 2, 3, 4 | What the prophecy about the end of the world says. | 19 |
 | [[Lethaline Sigisbul]] | Characters | facts not complete, open questions | - | 3, 4, 5, 6 | 1, 2, 5 | What happened to her in the [[Hormonde]]. | 29 |
+| [[Mail.Ru Group]] | Companies | facts not complete, open questions | - | 1, 2, 9, 11 | - | The full list of renamed classes, places and characters. A commenter on Gamer.ru also names Кул for [[Cras\|Cra]], Рамс for [[Srams\|Sram]] and Кефо for [[Fecas\|Feca]]; this was not checked in the game.<br>Whether Ankama kept the Russian names after 2013.<br>Why Ankama took the game back.<br>Whether Mail.Ru ever published WAKFU or showed the series. No source found says that it did. | 15 |
 | [[Mig]] | Creators | facts not complete, open questions | - | 2, 3, 4, 5, 6 | 3, 6 | Who wrote [[Dofus Pets]]: Mig (Wikipedia) or Waltch (Bedetheque). | 16 |
 | [[Necromes]] | Peoples | facts not complete, open questions | - | 4, 5 | 2, 3, 4, 5, 6 | Where they came from before the gods' sins | 15 |
 | [[Nicolas Devos]] | Creators | facts not complete, open questions | - | 1, 2, 3, 4 | 1, 4 | The alias rests on one Bedetheque excerpt. The Arena 4 interview lists a Fullcanelli among reinforcements, apart from Devos.<br>Dates of the job. | 9 |
@@ -459,7 +461,7 @@ What is still open, one row per name, the biggest gaps first. The numbers under 
 | [[Ahabar Bar'Habi]] | Characters | facts not complete, open questions | - | 1, 2, 3, 5, 6 | - | Who the powerful man is.<br>Whether the expedition settles there. | 11 |
 | [[Ahr Khayuh]] | Characters | facts not complete, open questions | - | 1, 3, 5, 7, 8, 9 | - | What became of them. | 22 |
 | [[Allisterine]] | Characters | facts not complete, open questions | - | 1, 3, 4, 5 | 2, 4 | How she dies. | 19 |
-| [[Ankama]] | Companies | facts not complete, open questions | - | 7, 13 | - | Exact day of the first game release differs between sources not opened here.<br>French Wikipedia gives two founding dates for several branches (Studio 2003 or 2006, Éditions 2005 or October 2006, Animations 14 February or 13 March 2007) and ends Ankama Japan in 2011 on one page and 2014 on another.<br>The Japanese specials are credited to Ankama Japan on some pages and to Doga Kobo and Asahi Production on others.<br>No source was found for a DOFUS publisher in China, Brazil, Latin America or Japan other than Ankama itself.<br>No link with the publishers Soleil or Norma was found. | 301 |
+| [[Ankama]] | Companies | facts not complete, open questions | - | 7, 13 | - | Exact day of the first game release differs between sources not opened here.<br>French Wikipedia gives two founding dates for several branches (Studio 2003 or 2006, Éditions 2005 or October 2006, Animations 14 February or 13 March 2007) and ends Ankama Japan in 2011 on one page and 2014 on another.<br>The Japanese specials are credited to Ankama Japan on some pages and to Doga Kobo and Asahi Production on others.<br>No source was found for a DOFUS publisher in China, Brazil, Latin America or Japan other than Ankama itself.<br>No link with the publishers Soleil or Norma was found. | 313 |
 | [[Barik Waite]] | Characters | facts not complete, open questions | - | 1, 2, 3 | 1, 2, 3 | His story in detail. | 2 |
 | [[Bellaphone Sisters]] | Groups | facts not complete, open questions | - | 3, 4, 5, 6 | - | What keeps them on the island.<br>How they still charm people, although [[Convolvula]] says that their powers are gone.<br>How their story ends. The game says that their dungeon comes later. | 37 |
 | [[Blood Stinger]] | Characters | facts not complete, open questions | - | 3, 4 | 1, 2, 3, 4 | What no text above answers. | 3 |
@@ -517,12 +519,14 @@ What is still open, one row per name, the biggest gaps first. The numbers under 
 | [[Septangel (Watcher)]] | Characters | facts not complete, open questions | - | 1, 2, 4, 6 | 1, 3 | No open question beyond the Unknown cells above. | 14 |
 | [[Sidoas]] | Peoples | facts not complete, open questions | - | 1, 2, 3, 4 | 1, 3 | Their origin and leaders. | 8 |
 | [[Skori Whitebeerd]] | Characters | facts not complete, open questions | - | 3, 5 | 1, 2, 5 | His birth year.<br>Who exactly killed him. | 19 |
+| [[Speedy Bird]] | Companies | facts not complete, open questions | - | 2, 6, 7, 8 | 4 | The exact day of the closing, and the official reason. Players blamed the small new company, or said that Ankama made the decisions without knowing China; these are opinions.<br>Who translated the game, and whether the Chinese version changed any content. | 11 |
+| [[Square Enix]] | Companies | facts not complete, open questions | - | 1, 3, 7, 9, 10 | - | Why the agreement ended. Square Enix had cut jobs in its Los Angeles office in December 2012, but said that its online games were not affected ([Engadget, 2012-12-16](https://www.engadget.com/2012-12-16-square-enix-confirms-layoff-rumors-denies-any-impact-on-mmo-ope.html)). No source connects the two.<br>Who wrote the English text. Square Enix planned to help with the translation, but no source names the translators. | 17 |
 | [[Srambad]] | Places | facts not complete, open questions | - | 1, 4, 7, 9 | 9, 10 | Nothing more was found in the sources opened. | 51 |
 | [[Tenebre]] | Characters | facts not complete, open questions | - | 1, 2, 3, 4 | 3, 4 | Whether the Black Knight of the manga and the Wakfu knight are the same person. | 17 |
 | [[Terra family]] | Groups | facts not complete, open questions | - | 1, 2, 3 | 1, 2, 3 | What no text above answers. | 1 |
 | [[Thanatena]] | Characters | facts not complete | - | 1, 3, 4 | 1, 2, 3, 5 | - | 32 |
 | [[Tom Eyto]] | Characters | facts not complete, open questions | - | 1, 2, 3, 4, 5, 7 | - | Why he can think and most others cannot. | 13 |
-| [[Tot]] | Creators | facts not complete, open questions | - | 2, 9 | - | What the Krosmonote and Twitch streams and the three Millenium video interviews of 2019 contain: videos were not watched.<br>His posts on X beyond the two read here; X shows no full list without signing in.<br>The second blog, tot-prod.blog, did not open (certificate error) and was not read; the same posts may differ there.<br>The DOFUS forum thread 'Resumer Dofus Tot' now leads to the forum index.<br>Whether the DOFUS Cube board game, the Oropo comic and the Monster Slaughter series still exist. | 131 |
+| [[Tot]] | Creators | facts not complete, open questions | - | 2, 9 | - | What the Krosmonote and Twitch streams and the three Millenium video interviews of 2019 contain: videos were not watched.<br>His posts on X beyond the two read here; X shows no full list without signing in.<br>The second blog, tot-prod.blog, did not open (certificate error) and was not read; the same posts may differ there.<br>The DOFUS forum thread 'Resumer Dofus Tot' now leads to the forum index.<br>Whether the DOFUS Cube board game, the Oropo comic and the Monster Slaughter series still exist. | 132 |
 | [[Ush Galesh]] | Characters | facts not complete, open questions | - | 2, 3, 7 | 2, 3, 7 | How he came to die and be reborn in 979. | 48 |
 | [[Viziew]] | Characters | facts not complete, open questions | - | 3 | 1, 2, 3, 7 | Whether the plot succeeded.<br>Whether he has a link to the Gwand Viziew Wabbit, a monster of the Wabbit Dungeon. Only the title is alike. | 35 |
 | [[War of the Steps]] | Events | no year in any source, facts not complete, open questions | 3 | 3, 4 | 1, 4 | No open question beyond the Unknown cells above. | 6 |
@@ -561,7 +565,6 @@ What is still open, one row per name, the biggest gaps first. The numbers under 
 | [[Great Dragon]] | Characters | facts not complete, open questions | - | 1, 5 | 4, 5, 6 | His own origin and whereabouts. | 75 |
 | [[Great Wave]] | Events | facts not complete, open questions | - | 1, 2, 3 | 3 | What caused it. See [[What flooded the world of Waven]].<br>Whether the Eliocalypse, which other texts of the game blame, is the same disaster. | 32 |
 | [[Guillaume Houzé]] | Creators | facts not complete, open questions | - | 1, 2, 3, 4 | 1 | Any game music. | 12 |
-| [[Gumi Asia]] | Companies | facts not complete, open questions | - | 2, 4 | 2, 4 | Who wrote the story and the Etatim premise.<br>How much Ankama Singapore did. | 7 |
 | [[Halden]] | Creators | facts not complete, open questions | - | 1, 2, 3 | 2 | His civil name and other works.<br>No interview was found. | 5 |
 | [[Harcelo Estep]] | Characters | facts not complete, open questions | - | 1, 2 | 1, 2, 3 | His deeds and fate. | 4 |
 | [[Helzbeth]] | Characters | facts not complete, open questions | - | 1, 2, 3, 4 | - | Where she is now.<br>Whether she is the [[Mother of the Destroyers]] of DOFUS. | 10 |
@@ -579,11 +582,13 @@ What is still open, one row per name, the biggest gaps first. The numbers under 
 | [[Lumino]] | Characters | facts not complete, open questions | - | 2, 3 | 1, 2 | Who made him.<br>If he and Shadow have met again. | 13 |
 | [[Mahiya]] | Characters | facts not complete, open questions | - | 2, 3 | 1, 2, 3 | Her birth. | 9 |
 | [[Maskemane]] | Characters | facts not complete, open questions | - | 2, 4 | 1, 4, 5 | Year of the clan massacre. | 43 |
+| [[Microsoft Studios]] | Companies | facts not complete, open questions | - | 2, 4, 7 | - | Terms of the publishing deal and whether Microsoft asked for any change.<br>Why the game came more than a year late. David Calvo only speaks of several false starts.<br>When the game left the store. | 8 |
 | [[Mina]] | Characters | facts not complete | - | 2, 6, 8 | 3, 6, 8 | - | 29 |
 | [[Minuit]] | Characters | facts not complete, open questions | - | 1, 3 | 1, 3, 4 | Her true name. | 8 |
 | [[Mirage]] | Characters | facts not complete, open questions | - | 2, 3, 4 | - | Who his master is.<br>Whether he is the Shushu who carried off the goddess Cra. [[Evangelyne]] suspects it, and he gives no answer.<br>What he means by his words about the gods. | 17 |
 | [[Mongrelamus]] | Characters | facts not complete, open questions | - | 6 | 3, 4, 5, 7 | Whether he truly died, since the wiki says he hid in Goultard. | 21 |
 | [[Moogrrs]] | Peoples | facts not complete, open questions | - | 4, 5, 6 | 5, 6 | Who first bred them. | 13 |
+| [[New Tales]] | Companies | facts not complete, open questions | - | 1, 4, 5 | - | Whether New Tales still works on both games. Steam still names it for Waven, but no newer announcement was found.<br>How the work and the money are shared.<br>Who translated Waven. | 10 |
 | [[Nimaltopia]] | Places | facts not complete, open questions | - | 2, 3 | 1, 2, 3 | Its place on the map. | 5 |
 | [[Noa]] | Objects | facts not complete, open questions | - | 1, 2 | 1, 2, 3 | No open question beyond the Unknown cells above. | 5 |
 | [[Nogord Wungleezared]] | Characters | facts not complete, open questions | - | 1, 5 | 1, 2 | Who the old man is. The game gives him no name in these talks.<br>Whether Nogord still lives today. | 6 |
@@ -730,7 +735,6 @@ What is still open, one row per name, the biggest gaps first. The numbers under 
 | [[Sigrid of Korussant]] | Characters | facts not complete, open questions | - | 1, 3 | 3, 4 | Whether she is the [[Autumn Knight]], whom a wiki also calls Sigrid. | 1 |
 | [[Silouate ravages the fields]] | Events | facts not complete, open questions | - | 1, 2, 3 | 2 | No open question beyond the Unknown cells above. | 2 |
 | [[Snedon]] | Characters | facts not complete, open questions | - | 1, 2 | 1, 2 | The French name. | 5 |
-| [[Square Enix]] | Companies | facts not complete, open questions | - | 1, 4 | - | Why the agreement ended.<br>Whether the English translation was made by Square Enix or by Ankama.<br>French Wikipedia says the company left as of 2013-03-01; English Wikipedia writes 'until 15 January 2013', which is the date of the announcement. | 10 |
 | [[Start of the DOFUS MMORPG]] | Events | facts not complete, open questions | 1, 2 | 1, 2 | - | What happens in detail, where no cell above says it. | 0 |
 | [[Start of the WAKFU MMORPG]] | Events | facts not complete, open questions | 1, 2 | 1, 2 | - | What happens in detail, where no cell above says it. | 0 |
 | [[Story of Les Kamas de la soif]] | Events | facts not complete, open questions | 1, 2 | 1, 2 | - | What happens in detail, where no cell above says it. | 1 |
@@ -789,7 +793,7 @@ What is still open, one row per name, the biggest gaps first. The numbers under 
 | [[Cynthia Leman]] | Creators | facts not complete, open questions | - | 1, 4 | 2 | What share she has in the script of The Great Wave. | 6 |
 | [[Dafnis Ruddy]] | Characters | facts not complete, open questions | - | 1, 2 | 2 | What happened to them after the quest. | 10 |
 | [[Danny Zepig]] | Characters | facts not complete, open questions | - | 1, 2, 3 | - | What happened to them after the quest. | 17 |
-| [[David Calvo]] | Creators | facts not complete, open questions | - | 1, 2 | - | Work before and after Ankama Play, outside this brief.<br>Who wrote the game's script. | 7 |
+| [[David Calvo]] | Creators | facts not complete, open questions | - | 1, 2 | - | Work before and after Ankama Play, outside this brief.<br>Who wrote the game's script. | 8 |
 | [[Destruction of Shukrute]] | Events | no year in any source, facts not complete, open questions | - | 1, 3 | - | The year and the work (which episode or volume). | 1 |
 | [[Dimension of Iop]] | Places | facts not complete, open questions | - | 5 | 1 | If it is the same place as [[Iopabagar]], the divine dimension of Iop. No text of Savara uses that name.<br>When it was made, and how many festivals there were. | 23 |
 | [[Disappearance of Bonta and Brakmar]] | Events | facts not complete, open questions | - | 1, 2, 3 | - | What made the cities disappear and when they came back. | 2 |
@@ -1073,7 +1077,6 @@ What is still open, one row per name, the biggest gaps first. The numbers under 
 | [[Master Kano]] | Characters | facts not complete, open questions | - | 1, 4 | - | His life before Incarnam. | 14 |
 | [[Maude]] | Characters | facts not complete, open questions | - | 3, 4 | - | Her age. | 9 |
 | [[Maxe L'Hermenier]] | Creators | facts not complete, open questions | - | 1, 2 | - | No interview was found. | 5 |
-| [[Microsoft Studios]] | Companies | facts not complete, open questions | - | 1, 2 | - | Terms of the publishing deal and whether Microsoft asked for any change. | 4 |
 | [[Minor gods]] | Peoples | facts not complete, open questions | - | 4 | 2 | A complete list. | 1 |
 | [[Mojojojo]] | Creators | facts not complete, open questions | - | 1, 2 | - | His civil name. | 6 |
 | [[Monk Island]] | Places | facts not complete, open questions | - | 1, 2 | - | Who the Nun was. | 6 |
@@ -1275,7 +1278,6 @@ What is still open, one row per name, the biggest gaps first. The numbers under 
 | [[Loti]] | Characters | facts not complete, open questions | - | 1 | - | What happened to them after the quest. | 6 |
 | [[Louise Bowdoo]] | Characters | facts not complete, open questions | - | 1 | - | What happened to them after the quest. | 2 |
 | [[Lupa]] | Characters | facts not complete, open questions | - | 2 | - | Nothing more was found in the sources opened. | 12 |
-| [[Mail.Ru Group]] | Companies | open questions | - | - | - | The full list of renamed classes, places and characters.<br>Whether Ankama kept the Russian names after 2013. | 6 |
 | [[Malec]] | Creators | facts not complete, open questions | - | - | 3 | Whether Max Maleo and Malec are two people in the Lance Dur credits (one sheet read as an excerpt writes 'Max Maleo-Malec'). | 14 |
 | [[Mammy Pal]] | Characters | facts not complete, open questions | - | 3 | - | Whether she is the wife of [[Pappy Pal]]. An older talk speaks of the time before the two met. | 11 |
 | [[Mandhal]] | Characters | facts not complete, open questions | - | 4 | - | Whether he is the same Taur in both works. | 29 |
@@ -1351,7 +1353,6 @@ What is still open, one row per name, the biggest gaps first. The numbers under 
 | [[Shamipus]] | Characters | facts not complete, open questions | - | 1 | - | Who is behind the mask. | 0 |
 | [[Sir Hector]] | Characters | facts not complete, open questions | - | 1 | - | What happened to them after the quest. | 6 |
 | [[Snowfall of the year 639]] | Events | facts not complete, open questions | - | 1 | - | No open question beyond the Unknown cells above. | 1 |
-| [[Speedy Bird]] | Companies | facts not complete, open questions | - | - | 2 | Whether the Chinese version was released, how long it ran and what it changed. | 5 |
 | [[Starvannahs]] | Peoples | facts not complete, open questions | - | 2 | - | Why they join the attack. | 0 |
 | [[Strawmerry Fields]] | Places | facts not complete, open questions | - | 1 | - | Where it lies. | 8 |
 | [[Tangomango Howl of the Monkey story]] | Events | facts not complete, open questions | - | 1 | - | What happens in detail, where no cell above says it. | 0 |
@@ -1414,7 +1415,6 @@ What is still open, one row per name, the biggest gaps first. The numbers under 
 | [[Masaaki Yuasa]] | Creators | open questions | - | - | - | Any comment of theirs on Wakfu. | 7 |
 | [[Média-Participations]] | Companies | open questions | - | - | - | Its stake today. | 4 |
 | [[New Bellaphone generation of 977]] | Events | facts not complete | - | 3 | - | - | 4 |
-| [[New Tales]] | Companies | open questions | - | - | - | Whether the partnership still holds. | 5 |
 | [[Nora's Plea]] | Events | facts not complete | - | 3 | - | - | 2 |
 | [[Nox's Attack on Emelka]] | Events | open questions | - | - | - | Nothing else found. | 2 |
 | [[Ogrest sets out for the Dofus]] | Events | open questions | - | - | - | What happens in detail, where no cell above says it. | 0 |

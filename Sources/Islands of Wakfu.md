@@ -65,7 +65,7 @@ summary: "Xbox 360 action game about the Eliatrope Nora and her dragon brother E
 | Maxime Plantady | Technical director | [MobyGames: Islands of Wakfu credits](https://www.mobygames.com/game/122666/islands-of-wakfu/credits/) (read as a search excerpt) |
 | Sylvain Trabut | Art director | [MobyGames: Islands of Wakfu credits](https://www.mobygames.com/game/122666/islands-of-wakfu/credits/) (read as a search excerpt) |
 | Gérault Bruyère | Lead animator | [MobyGames: Islands of Wakfu credits](https://www.mobygames.com/game/122666/islands-of-wakfu/credits/) (read as a search excerpt) |
-| Jean Briguet | Listed as designer | [Wikipedia EN: Islands of Wakfu](https://en.wikipedia.org/wiki/Islands_of_Wakfu) |
+| Jean-Baptiste Riguet | Tool developer, and the technical part of the rewards for players of DOFUS and WAKFU. English Wikipedia calls him "Jean Briguet" and a designer | [Blog of Jean-Baptiste Riguet](https://blog.jbriguet.com/?page_id=257) |
 | [[Guillaume Pervieux]] | Music and sound | [Ventilo: interview of Guillaume Pervieux, 2011-06-14](https://www.journalventilo.fr/linterview-guillaume-pervieux/) |
 | [[Microsoft Studios]] | Publisher, Xbox Live Arcade | [Wikipedia: Islands of Wakfu](https://en.wikipedia.org/wiki/Islands_of_Wakfu) |
 
