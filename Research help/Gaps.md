@@ -165,7 +165,7 @@ What is still open, one row per name, the biggest gaps first. The numbers under 
 | [[Fallanster]] | Characters | facts not complete, open questions | - | 2, 3, 4, 7, 8, 9, 10 | 1, 3, 4, 5, 6, 7, 9, 10 | Whether the arena master is the same person as the brother of [[Allister]] or a namesake. | 30 |
 | [[Father Kwismas]] | Characters | facts not complete, open questions | - | 2, 3, 4, 9, 11 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 11 | His link to [[Nicholas Kwismas]]. | 24 |
 | [[Four Horsemen of the Eliocalypse]] | Groups | facts not complete, open questions | - | 2, 6, 7, 8, 9, 10, 11, 12 | 5, 6, 7, 8, 10, 11, 12 | No open question beyond the Unknown cells above. | 33 |
-| [[Joris Jurgen]] | Characters | facts not complete, open questions | - | 1, 3, 9, 10, 13, 15, 16, 19 | 1, 13, 14, 15, 16, 19 | His fate after the Wakfu era.<br>The exact time of the marriage with Lilotte. | 199 |
+| [[Joris Jurgen]] | Characters | facts not complete, open questions | - | 1, 3, 9, 10, 13, 15, 16, 19 | 1, 13, 14, 15, 16, 19 | His fate after the Wakfu era.<br>The exact time of the marriage with Lilotte. | 200 |
 | [[Kerubim Crepin]] | Characters | facts not complete, open questions | - | 1, 3, 17, 18 | 1, 2, 3, 4, 5, 6, 7, 8, 17, 19 | His exact birth year: the wiki only gives ranges.<br>Who his mother is. | 248 |
 | [[Missiz Freezz]] | Characters | facts not complete | - | 7, 9, 10, 11, 12, 15 | 1, 2, 3, 5, 6, 7, 8, 10, 12, 15 | - | 55 |
 | [[Tanukis]] | Peoples | facts not complete, open questions | - | 1, 2, 3, 4, 5, 6, 8 | 1, 2, 3, 4, 5, 6, 7, 8 | What no text above answers. | 4 |
@@ -362,7 +362,7 @@ What is still open, one row per name, the biggest gaps first. The numbers under 
 | [[Drhellers]] | Peoples | facts not complete, open questions | - | 2, 3, 4, 5 | 1, 2, 3, 4 | Where they come from. | 20 |
 | [[Eminerell Lebbocq]] | Characters | facts not complete, open questions | 3 | 1, 2, 3, 4, 7, 8 | - | What happened inside the Bwork vault.<br>Who bought the Orichalcum. | 32 |
 | [[Eniripsa (god)]] | Characters | facts not complete, open questions | - | 1, 6, 9, 10 | 1, 3, 6, 9 | When and how Eniripsa was born. | 32 |
-| [[Evangelyne]] | Characters | facts not complete, open questions | - | 1, 8, 9, 10, 12, 14 | 10 | Her mother's name and how she died.<br>Who made her bow (one wiki says Amalia's father did). | 204 |
+| [[Evangelyne]] | Characters | facts not complete, open questions | - | 1, 8, 9, 10, 12, 14 | 10 | Her mother's name and how she died.<br>Who made her bow (one wiki says Amalia's father did). | 205 |
 | [[Gifts of the gods after the flood]] | Events | no year in any source, facts not complete, open questions | - | 2, 4 | 1, 2, 3, 4, 5 | Nothing more was found in the sources opened. | 2 |
 | [[God-King]] | Characters | facts not complete, open questions | - | 1, 2, 3 | 1, 2, 3, 4, 5 | His true name and nature; no source read here links him to [[Yugo]]. | 17 |
 | [[Grandapan]] | Characters | facts not complete, open questions | - | 1, 2, 4, 5 | 1, 2, 3, 4 | The name behind the title. | 12 |
@@ -383,7 +383,7 @@ What is still open, one row per name, the biggest gaps first. The numbers under 
 | [[Minotoror]] | Characters | facts not complete, open questions | - | 1, 2, 3, 5, 6 | 3, 6 | Who entrusted the Dofus to him.<br>Link between this monster and [[Silouate]]. | 27 |
 | [[Moon (monkey)]] | Characters | facts not complete, open questions | - | 2, 3, 5, 6, 7, 9 | 8, 9 | Which god he is related to. | 16 |
 | [[Oyukipoca]] | Characters | facts not complete, open questions | - | 1, 2, 4, 5 | 1, 3, 4, 5 | Whether her worship came back. | 13 |
-| [[Percedal]] | Characters | facts not complete, open questions | - | 2, 9, 10, 11, 14, 15, 16 | - | Who his parents were before he was reborn.<br>Where Sadlygrove is. | 208 |
+| [[Percedal]] | Characters | facts not complete, open questions | - | 2, 9, 10, 11, 14, 15, 16 | - | Who his parents were before he was reborn.<br>Where Sadlygrove is. | 209 |
 | [[Protectors of the Months]] | Groups | facts not complete, open questions | - | 3, 4, 6 | 1, 2, 3, 4, 5 | No open question beyond the Unknown cells above. | 24 |
 | [[Raskaws]] | Peoples | facts not complete, open questions | - | 1, 2, 5 | 2, 5, 7 | Where they really come from.<br>Who or what they pray to. The texts speak of a god, of the spirit of Orrok and of old totems.<br>[[Edith Piwaf]] has the same model as a Krobelle in another colour. Whether she is a Raskaw is not said. | 30 |
 | [[Rhoarim]] | Peoples | facts not complete, open questions | - | 1, 2, 4, 6 | 3, 4, 5, 7 | The French name in the game. | 4 |
