@@ -31,6 +31,24 @@ summary: "Cube made from the heart of Orgonax that holds huge amounts of Wakfu"
 
 ## In the games
 
+### In KROSMAGA
+
+| Card “Eliacube” |
+|---|
+| ![The Eliacube on the KROSMAGA card “Eliacube”](<Eliacube - KROSMAGA card.webp>) |
+
+*Picture: KROSMAGA, © Ankama. Not under the vault's license. The drawing on the card.*
+
+### In WAKFU
+
+| The “Eliocube” as an item |
+|---|
+| ![The Eliocube in WAKFU](<Eliacube - WAKFU icon.webp>) |
+
+*Picture: WAKFU 1.94, © Ankama. Not under the vault's license. It is the small icon of the item in the game's files.*
+
+WAKFU spells the name of this item “Eliocube”, and its text says that it may be only a replica.
+
 ### In One More Gate
 
 The [[Eliacube]] takes the shape of [[Grougaloragran]] to fight [[Oropo]]. It calls this the creature that it incarnates.

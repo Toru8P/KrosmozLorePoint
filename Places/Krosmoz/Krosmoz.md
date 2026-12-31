@@ -20,6 +20,10 @@ summary: "The egg-universe created by the dance of the Great Goddess and Great D
 
 > The Krosmoz is the universe of all Ankama's works, an egg holding planes, galaxies and worlds.
 
+![The Krosmoz as an egg, with two dragon-like shapes around it](<Krosmoz - egg drawing.webp>)
+
+*Picture: drawing of the Krosmoz as an egg, © Ankama. Not under the vault's license.*
+
 ## Profile
 
 | | |
