@@ -149,7 +149,7 @@ const WORDS = {
   'Every plugin step by step, with moving examples, in your browser': ['Chaque plugin pas à pas, avec des exemples animés, dans votre navigateur', 'Каждый плагин шаг за шагом, с живыми примерами, в браузере'],
   'Tour of the home page': ['Visite de l\'accueil', 'Экскурсия по главной'],
   'The start page in five short steps': ['La page de départ en cinq étapes', 'Главная страница за пять коротких шагов'],
-  'Three small games about the characters. Your best results stay on this device.': ['Trois petits jeux sur les personnages. Vos meilleurs résultats restent sur cet appareil.', 'Три небольшие игры о персонажах. Лучшие результаты хранятся только на этом устройстве.'],
+  'Four small games about the characters. Your best results stay on this device.': ['Quatre petits jeux sur les personnages. Vos meilleurs résultats restent sur cet appareil.', 'Четыре небольшие игры о персонажах. Лучшие результаты хранятся только на этом устройстве.'],
   'Back to the mini-games': ['Retour aux mini-jeux', 'К мини-играм'],
   'Start with what you want': ['Partez de votre envie', 'Начните с того, что вам нужно'],
   'Each card says what a part of the project is for. "Open" brings you there.': ['Chaque carte dit à quoi sert une partie du projet. « Ouvrir » vous y mène.', 'Каждая карточка рассказывает, для чего нужна та или иная часть проекта. «Открыть» приведёт вас туда.'],
@@ -183,8 +183,6 @@ const WORDS = {
   'Compare them in Lore Mysteries': ['Les comparer dans Mystères du lore', 'Сравнить в «Загадках лора»'],
   'Play this life ({0} events)': ['Revivre cette vie ({0} événements)', 'Показать эту жизнь (событий: {0})'],
   'A life on the timeline': ['Une vie sur la chronologie', 'Чья-то жизнь по годам'],
-  'Watch the story of a random character, event by event.': ['Regardez l\'histoire d\'un personnage au hasard, événement par événement.', 'Посмотрите историю случайного персонажа, событие за событием.'],
-  '{0} characters, another one each time': ['{0} personnages, un autre à chaque fois', 'Персонажей: {0}, каждый раз другой'],
   'Not a name, but a question?': ['Pas un nom, mais une question ?', 'Ищете не имя, а ответ?'],
   'Look inside the facts, for example for "immortal" or "prophecy".': ['Cherchez dans les faits eux-mêmes, par exemple « immortal » ou « prophecy » (en anglais).', 'Ищите прямо в фактах, например immortal или prophecy (слова вводятся на английском).'],
   'Search the facts': ['Chercher dans les faits', 'Поиск по фактам'],
@@ -236,12 +234,53 @@ const WORDS = {
   'The one you choose stays. The other does not come back in this round.': ['Celui que vous choisissez reste. L\'autre ne revient pas pendant cette manche.', 'Тот, кого вы выбрали, остаётся. Второй в этом раунде больше не появится.'],
   'Champion of the round: {0}!': ['Champion de la manche : {0} !', 'Чемпион раунда: {0}!'],
   'Share my champion': ['Partager mon champion', 'Поделиться чемпионом'],
-  'My champion in "Choose one" is {0}. Who is yours?': ['Mon champion à « Choisissez-en un » est {0}. Et le vôtre ?', 'Мой чемпион в игре «Выберите одного»: {0}. А ваш?'],
+  'My champion in "Choose one" is {0}, chosen over {1}. Who is yours?': ['Mon champion à « Choisissez-en un » : {0}, plutôt que {1}. Et le vôtre ?', 'Игра «Выберите одного». Мой чемпион: {0}, а не {1}. А ваш?'],
+  '{0} more': ['{0} autres', 'ещё {0}'],
+  'Somebody shared their choices with you.': ['Quelqu\'un partage ses choix avec vous.', 'С вами поделились своим выбором.'],
+  'Their champion: {0}': ['Champion : {0}', 'Чемпион: {0}'],
+  'Their choice: {0}, not {1}': ['Son choix : {0} plutôt que {1}', 'Выбор: {0}, а не {1}'],
+  'Their choices': ['Ses choix', 'Весь выбор по порядку'],
+  'Play my own round': ['Jouer ma propre manche', 'Начать свой раунд'],
+  'Go on with my round': ['Reprendre ma manche', 'Продолжить свой раунд'],
+  'Choose between these two': ['Choisir entre ces deux-là', 'Выбрать из этих двоих'],
+  'The choices in this link do not fit our notes any more. Here is the game itself.': ['Les choix de ce lien ne correspondent plus à nos notes. Voici le jeu.', 'Выбор из этой ссылки больше не подходит к нашим заметкам. Вот сама игра.'],
+  'Share this match': ['Partager ce duel', 'Поделиться этой дуэлью'],
+  'In "Choose one" I took {0} over {1}. Who would you pick?': ['À « Choisissez-en un », j\'ai pris {0} plutôt que {1}. Et vous ?', 'Игра «Выберите одного». Мой выбор: {0}, а не {1}. А ваш?'],
   'Your choices': ['Vos choix', 'Ваш выбор по порядку'],
   'Each choice of this round will stand here.': ['Chaque choix de cette manche apparaîtra ici.', 'Здесь появится каждый ваш выбор в этом раунде.'],
   'Choose one': ['Choisissez-en un', 'Выберите одного'],
   'Longest streak: {0} ({1})': ['Plus longue série : {0} ({1})', 'Самая длинная серия: {0} ({1})'],
   'In this round, {0} won the most in a row: {1}.': ['Pendant cette manche, la plus longue série est à {0} : {1}.', 'Самая длинная серия в этом раунде: {0}, {1}.'],
+  'over': ['plutôt que', 'вместо'],
+  'One fact at a time': ['Un fait à la fois', 'Факт за фактом'],
+  'Facts open one by one. Type the name as early as you can.': ['Les faits s\'ouvrent un par un. Tapez le nom le plus tôt possible.', 'Факты открываются по одному. Введите имя как можно раньше.'],
+  'Best result: {0} of {1}': ['Meilleur résultat : {0} sur {1}', 'Лучший результат: {0} из {1}'],
+  'Character {0} of {1}': ['Personnage {0} sur {1}', 'Персонаж {0} из {1}'],
+  'Points: {0}': ['Points : {0}', 'Очки: {0}'],
+  'A right answer now: +{0}': ['Bonne réponse maintenant : +{0}', 'Верный ответ сейчас: +{0}'],
+  'Type a name, then pick it from the list': ['Tapez un nom, puis choisissez-le dans la liste', 'Введите имя и выберите его в списке'],
+  'No character has this name. Try fewer letters.': ['Aucun personnage ne porte ce nom. Essayez moins de lettres.', 'Персонажа с таким именем нет. Введите меньше букв.'],
+  'You tried this name already.': ['Vous avez déjà essayé ce nom.', 'Это имя вы уже называли.'],
+  'A wrong name opens the next fact and costs {0} points.': ['Un mauvais nom ouvre le fait suivant et coûte {0} points.', 'Каждая ошибка открывает новый факт и отнимает {0} очков.'],
+  'This is the last fact. After a wrong name you see the answer.': ['C\'est le dernier fait. Après un mauvais nom, la réponse s\'affiche.', 'Это последний факт. После ошибки вы увидите ответ.'],
+  'Next fact (−{0})': ['Fait suivant (−{0})', 'Следующий факт (−{0})'],
+  'Show the answer': ['Voir la réponse', 'Показать ответ'],
+  'Wrong names': ['Mauvais noms', 'Неверные имена'],
+  'All the facts': ['Tous les faits ouverts', 'Все подсказки'],
+  'Facts so far': ['Faits ouverts', 'Открытые факты'],
+  'No, it is not {0}. Here is a new fact.': ['Non, ce n\'est pas {0}. Voici un nouveau fait.', 'Нет, это не {0}. Вот новый факт.'],
+  'Points for this character: {0}': ['Points pour ce personnage : {0}', 'Очки за этого персонажа: {0}'],
+  'See the result': ['Voir le résultat', 'Посмотреть результат'],
+  'Your result: {0} of {1}': ['Votre résultat : {0} sur {1}', 'Ваш результат: {0} из {1}'],
+  'Your best result so far!': ['Votre meilleur résultat !', 'Это ваш лучший результат!'],
+  'New game': ['Nouvelle partie', 'Новая игра'],
+  'Share my result': ['Partager mon résultat', 'Поделиться результатом'],
+  'My result in "One fact at a time" is {0} of {1}. Can you beat it?': ['Mon résultat à « Un fait à la fois » : {0} sur {1}. Ferez-vous mieux ?', 'Мой результат в игре «Факт за фактом»: {0} из {1}. Сможете больше?'],
+  'Pick a character and watch their story, event by event.': ['Choisissez un personnage et regardez son histoire, événement par événement.', 'Выберите персонажа и посмотрите его историю, событие за событием.'],
+  'Characters to choose from: {0}': ['Personnages au choix : {0}', 'Персонажей на выбор: {0}'],
+  'Surprise me': ['Surprends-moi', 'Удиви меня'],
+  'Whose life? Type a name': ['La vie de qui ? Tapez un nom', 'Чья жизнь? Введите имя'],
+  'No life to play under this name yet. Try another one.': ['Pas encore de vie à regarder sous ce nom. Essayez-en un autre.', 'Под этим именем пока нет истории. Попробуйте другое.'],
   'New round': ['Nouvelle manche', 'Новый раунд'],
   'Start again': ['Recommencer', 'Начать заново'],
   'Share': ['Partager', 'Поделиться'],
@@ -742,7 +781,7 @@ const LORE = [
   ['lore-connections', 'waypoints', 'Lore Connections', 'Type a name and see who and what belongs to it.', d => tr('Notes: {0}', d.notes.length)],
   ['lore-quests', 'scroll-text', 'Lore Quests', 'The quests of the games in the order of their story.', d => tr('Quests: {0}', d.count.quest || 0)],
   ['lore-sources', 'library', 'Lore Sources', 'Every game, series, comic and book behind the notes.', d => tr('Works: {0}', d.count.source || 0)],
-  ['lore-report', 'message-square-plus', 'Lore Report', 'Tell us what is wrong, what is new, or how it is said in your language.', () => tr('Ways to help: {0}', 13)],
+  ['lore-report', 'message-square-plus', 'Lore Report', 'Tell us what is wrong, what is new, or how it is said in your language.', () => tr('Ways to help: {0}', 14)],
 ];
 /** Buttons of Obsidian itself that a reader of this vault does not need. All of them stay in the command palette. */
 const SPARE = ['switcher', 'canvas', 'daily-notes', 'templates', 'bases', 'graph', 'random-note', 'zk-prefixer', 'audio-recorder', 'publish', 'slides', 'workspaces', 'webviewer', 'sync'];
@@ -1036,7 +1075,7 @@ const WORLDS = {
 
 /** The pages of Lore Home that have a button of their own: name, icon, title. Every other name in `play` is a page inside them. */
 const OWN = [['guide', 'book-open', 'Guide', 'Open the guide'], ['games', 'gamepad-2', 'Mini-games', 'Open the mini-games']];
-const ownOf = play => play === 'guide' ? 'guide' : ['games', 'who', 'choose'].includes(play) ? 'games' : '';
+const ownOf = play => play === 'guide' ? 'guide' : ['games', 'who', 'guess', 'choose'].includes(play) ? 'games' : '';
 /** The guide with the moving examples. It is a page of our own website, in three languages. */
 const ANIMATED = 'https://toru8p.github.io/KrosmozLorePoint/';
 /** What a reader may want to do: where it leads, the wish, what is there, the chapter of the animated guide. */
@@ -1148,7 +1187,7 @@ const reach = (streak, all) => Math.min(all, streak < 3 ? 60 : streak < 8 ? 150 
 const ROUND = 30; // so many characters meet in one round
 
 /** A new round: two characters stand there, the others wait. */
-const newRound = (paths, game = '') => { const all = shuffled(paths).slice(0, ROUND); return { game, pair: all.slice(0, 2), left: all.slice(2), champion: '', streak: 0, past: [], top: { path: '', streak: 0 } }; };
+const newRound = (paths, game = '', first = []) => { const all = [...first, ...shuffled(paths.filter(p => !first.includes(p)))].slice(0, ROUND); return { game, pair: all.slice(0, 2), left: all.slice(2), champion: '', streak: 0, past: [], top: { path: '', streak: 0 } }; };
 
 /** The chosen one stays where it is. The other is out for this round, and the next one takes its place. */
 function choose(round, path) {
@@ -1157,6 +1196,57 @@ function choose(round, path) {
   const past = [{ won: path, lost: round.pair.find(p => p !== path) }, ...round.past]; // the newest first
   return { ...round, champion: path, streak, left, past, pair: next ? round.pair.map(p => p === path ? p : next) : [path], top: streak > round.top.streak ? { path, streak } : round.top };
 }
+
+/** The choices of a round, one entry for each streak, the newest first: who was chosen, and over whom. */
+function runsOf(past) {
+  const runs = [];
+  for (const { won, lost } of past) { const last = runs[runs.length - 1]; if (last && last.won === won) last.lost.push(lost); else runs.push({ won, lost: [lost] }); }
+  return runs;
+}
+
+/* The choices inside a link: four signs for each character in the order they came, then one bit for each match. Nothing is kept anywhere else. */
+const SIGNS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_';
+/** Four signs for a character, made from the name, so that new notes do not change old links. */
+function signOf(path) {
+  let n = 2166136261;
+  for (const ch of baseName(path)) n = Math.imul(n ^ ch.codePointAt(0), 16777619) >>> 0;
+  n = (n ^ n >>> 24) & 0xffffff;
+  return [18, 12, 6, 0].map(at => SIGNS[n >> at & 63]).join('');
+}
+/** `past`: the newest first, as a round keeps it. '' when it is empty or broken. */
+function packChoices(past) {
+  const all = [...past].reverse(), people = [], bits = [];
+  for (const { won, lost } of all) {
+    const stood = bits.length ? all[bits.length - 1].won : won;
+    if (stood !== won && stood !== lost) return '';
+    if (!people.length) people.push(stood);
+    people.push(stood === won ? lost : won);
+    bits.push(stood === won ? 0 : 1);
+  }
+  let tail = '';
+  for (let i = 0; i < bits.length; i += 6) tail += SIGNS[[0, 1, 2, 3, 4, 5].reduce((n, k) => n * 2 + (bits[i + k] || 0), 0)];
+  return people.map(signOf).join('') + tail;
+}
+/** The choices of a link, the newest first, or null when it is no such link or a character has no note any more. */
+function unpackChoices(code, paths) {
+  const text = asText(code);
+  let count = 1;
+  while (count < ROUND && 4 * (count + 1) + Math.ceil(count / 6) < text.length) count++;
+  if (4 * (count + 1) + Math.ceil(count / 6) !== text.length || count >= ROUND || !/^[\w-]+$/.test(text)) return null;
+  const by = new Map(paths.map(p => [signOf(p), p])), people = Array.from({ length: count + 1 }, (_, i) => by.get(text.slice(i * 4, i * 4 + 4)));
+  if (people.some(p => !p) || new Set(people).size !== people.length) return null;
+  const past = [];
+  let stood = people[0];
+  for (let i = 0; i < count; i++) {
+    const fresh = people[i + 1], wins = SIGNS.indexOf(text[4 * (count + 1) + Math.floor(i / 6)]) >> 5 - i % 6 & 1;
+    past.unshift(wins ? { won: fresh, lost: stood } : { won: stood, lost: fresh });
+    if (wins) stood = fresh;
+  }
+  return past;
+}
+
+/** Names as a short list: "A, B, C and 5 more". */
+const fewNames = (names, most = 3) => new Intl.ListFormat(lang === 'en' ? 'en-GB' : lang).format(names.length > most + 1 ? [...names.slice(0, most), tr('{0} more', names.length - most)] : names);
 
 /** A round from an earlier visit, if it is whole, of this game, and all its characters still have a note. */
 function sameRound(saved, game, known) {
@@ -1272,6 +1362,176 @@ function factUrl(name, fact, gap = '') {
 
 /** The address of one fact on the website: note/Characters/Nox/Nox.md/fact/5 */
 const factSpot = fact => `note/${fact.path}/fact/${fact.n}`;
+/* ------------------------------------------------------------------ The game "One fact at a time" */
+
+const GUESS = { people: 5, facts: 7, full: 100, minus: 15 }; // the last fact is worth 10 points
+
+/** What a right name is worth after so many wrong ones. */
+const worthOf = wrong => wrong >= GUESS.facts ? 0 : GUESS.full - GUESS.minus * wrong;
+
+/**
+ * The facts to open, the vaguest first and the summary last, all without the name. Empty when the note has too few.
+ * A fact that names many others tells more. `hides`: true for a fact the reader does not want to see yet.
+ */
+function hintsOf(note, text, hides = () => false) {
+  const short = said => said.length > 220 ? said.slice(0, 220).replace(/[;,.(]?\s*\S*$/, '') + '…' : said;
+  const tells = said => (said.replace(/…/g, '').match(/\p{L}{3,}/gu) || []).length >= 3;
+  const known = new Set(), facts = [];
+  for (const { what } of shuffled(factRows(text))) {
+    const said = short(hideName(plainText(what), note)), key = [...wordsIn(said)].slice(0, 4).join(' ');
+    if (!tells(said) || known.has(key) || hides(plainText(what))) continue; // two sources often say the same thing
+    known.add(key);
+    facts.push([linksOf(what).length + said.length / 200, said]);
+  }
+  const last = short(hideName(plainText(asText(note.fm.summary)), note));
+  if (facts.length < GUESS.facts - 1 || !tells(last) || hides(plainText(asText(note.fm.summary)))) return [];
+  return [...facts.slice(0, GUESS.facts - 1).sort((a, b) => a[0] - b[0]).map(f => f[1]), last];
+}
+
+const newGuess = (game = '') => ({ game, done: [], now: null });
+/** The next character stands there with the first fact open. */
+const askGuess = (round, path, hints) => ({ ...round, now: { path, hints, wrong: [], given: '' } });
+/** A name was given, or '' for "I do not know": right ends the turn, wrong opens the next fact, and after the last fact it is over. */
+function tellGuess(round, path) {
+  const { now } = round;
+  if (now.given) return round;
+  const right = path === now.path, wrong = right ? now.wrong : [...now.wrong, path];
+  if (!right && wrong.length < GUESS.facts) return { ...round, now: { ...now, wrong } };
+  return { ...round, now: { ...now, wrong, given: right ? 'right' : 'none' }, done: [...round.done, { path: now.path, points: worthOf(right ? wrong.length : GUESS.facts) }] };
+}
+/** The reader gives up: the answer is shown, and it brings nothing. */
+function leaveGuess(round) {
+  while (!round.now.given) round = tellGuess(round, '');
+  return round;
+}
+const sumOf = round => round.done.reduce((sum, d) => sum + d.points, 0);
+const isOver = round => round.done.length >= GUESS.people && !round.now;
+
+/** A game from an earlier visit, if it is whole, of this game, and all its characters still have a note. */
+function sameGuess(saved, game, known) {
+  if (!saved || saved.game !== game || !Array.isArray(saved.done) || !saved.done.every(d => d && known.has(d.path) && Number.isFinite(d.points))) return null;
+  const { now } = saved;
+  return !now || (known.has(now.path) && Array.isArray(now.hints) && now.hints.length === GUESS.facts && Array.isArray(now.wrong)) ? saved : null;
+}
+
+/* ---- The figure of "One fact at a time": six line drawings of our own. Its mood sinks a little with each wrong name ---- */
+
+const MOODS = 8; // from a laugh to tears
+/** The mood for a turn: a step down for each wrong name, all smiles again for the right one, tears when nobody guessed it. */
+const moodOf = (wrong, given = '') => given === 'right' ? 0 : given ? MOODS - 1 : Math.min(wrong, MOODS - 2);
+/** The mood at the end of a game: the more points, the happier. */
+const moodAfter = share => Math.round((1 - Math.max(0, Math.min(1, share))) * (MOODS - 1));
+
+const FIGURES = (() => {
+/* Drawing parts for small line icons. Canvas 500 x 490, the ground is at y 442, the middle is x 250.
+   Every part returns a piece of SVG text; later parts lie on top of earlier ones and hide the lines behind them.
+   Classes: m = line with the page colour inside (hides what is behind), l = only a line, p = solid dot, t = tear.
+   i = mood, 0 (laughs) to 7 (cries). T(i) turns it into 0..1, L(a,b,t) goes from a to b. */
+const L=(a,b,t)=>a+(b-a)*t, T=i=>i/7, D=Math.PI/180, both=f=>f(-1)+f(1);
+const r=n=>Math.round(n*10)/10, fix=d=>d.replace(/-?\d+\.\d+(e-?\d+)?/g,n=>r(+n));
+
+/* ---- lines and shapes ---- */
+const p=(d,c='m')=>`<path class="${c}" d="${fix(d)}"/>`, l=d=>p(d,'l');
+const ov=(x,y,a,b,rot=0,c='m')=>`<ellipse class="${c}" cx="${r(x)}" cy="${r(y)}" rx="${r(a)}" ry="${r(b)}"${rot?` transform="rotate(${r(rot)} ${r(x)} ${r(y)})"`:''}/>`;
+const dot=(x,y,a,b=a,rot=0)=>ov(x,y,a,b,rot,'p');
+const rot=(g,a,x,y)=>`<g transform="rotate(${r(a)} ${r(x)} ${r(y)})">${g}</g>`, mv=(g,x,y)=>`<g transform="translate(${r(x)} ${r(y)})">${g}</g>`;
+const zoom=(g,s,x,y,sy=s)=>`<g transform="translate(${x} ${y}) scale(${s} ${sy}) translate(${-x} ${-y})">${g}</g>`;
+/* a soft curve through points */
+const cv=(q,z=true)=>{const n=q.length,g=i=>z?q[(i+n)%n]:q[Math.max(0,Math.min(n-1,i))];let d=`M${q[0][0]} ${q[0][1]}`;for(let i=0;i<(z?n:n-1);i++){const[a,b,c,e]=[g(i-1),g(i),g(i+1),g(i+2)];d+=` C${b[0]+(c[0]-a[0])/6} ${b[1]+(c[1]-a[1])/6} ${c[0]-(e[0]-b[0])/6} ${c[1]-(e[1]-b[1])/6} ${c[0]} ${c[1]}`}return d+(z?' Z':'')};
+/* give the right half as "x,y x,y ..." from the top to the bottom, beginning and ending at x 250; the left half is its mirror */
+const half=s=>{const q=s.trim().split(/\s+/).map(v=>v.split(',').map(Number)),m=[...q].reverse().filter(v=>v[0]!==250).map(([x,y])=>[500-x,y]);return [...q,...m]};
+const soft=s=>p(cv(half(s)));                                             // round head
+const stone=s=>p('M'+half(s).map(v=>v.join(' ')).join(' L')+' Z');        // straight edges: stone, spiky fur
+const wool=(s,k=.56)=>{const q=half(s);let d=`M${q[0].join(' ')}`;for(let i=1;i<=q.length;i++){const a=q[i-1],b=q[i%q.length],m=Math.hypot(b[0]-a[0],b[1]-a[1])*k;d+=` A${m} ${m} 0 0 1 ${b.join(' ')}`}return p(d+' Z')};   // bumps between the points
+/* a block of jelly: place(u,v) gives a point on it, u -1..1 from left to right, v 0..1 from the ground to the top */
+const block=(place,R=.24,g=.05)=>{const P=[[-1,1],[1,1],[1,0],[-1,0]].map(v=>place(...v)),m=place(0,.5),mix=(a,b,f)=>[a[0]+(b[0]-a[0])*f,a[1]+(b[1]-a[1])*f];let d='';for(let j=0;j<4;j++){const a=P[(j+3)%4],b=P[j],c=P[(j+1)%4],s=mix(b,a,R),e=mix(b,c,R),f=mix(c,b,R),k=mix(e,f,.5),o=[k[0]+(k[0]-m[0])*g*2,k[1]+(k[1]-m[1])*g*(j===2?.6:2)];d+=(j?'':`M${s.join(' ')}`)+` Q${b.join(' ')} ${e.join(' ')} Q${o.join(' ')} ${f.join(' ')}`}return p(d+' Z')};
+
+/* ---- bending parts ---- */
+/* ear, horn, leaf, straw. Angles count from straight up, clockwise: a at the root, b at the tip. ws: half widths from root to tip.
+   rings: numbers of the steps (of 10) that get a growth ring, as on a horn. inner: length of a line inside, as in an ear */
+const limb=(x,y,a,b,len,ws,{inner=0,cls='m',c=0,rings=[],hold=0,n=10}={})=>{const q=[];let X=x,Y=y;for(let j=0;j<=n;j++){const s=j/n,g=L(a,b,Math.max(0,s-hold)/(1-hold))*D,k=s*(ws.length-1),f=Math.min(ws.length-2,Math.floor(k));q.push([X,Y,g,L(ws[f],ws[f+1],k-f)]);X+=Math.sin(g)*len/n;Y-=Math.cos(g)*len/n}
+ const A=q.map(([u,v,g,o])=>[u-Math.cos(g)*o,v-Math.sin(g)*o]),B=q.map(([u,v,g,o])=>[u+Math.cos(g)*o,v+Math.sin(g)*o]).reverse(),e=q[n],tip=[e[0]+Math.sin(e[2])*ws.at(-1)*.9,e[1]-Math.cos(e[2])*ws.at(-1)*.9];
+ const z=q[0],back=rings.length?` Q${z[0]-Math.sin(z[2])*z[3]*.8} ${z[1]+Math.cos(z[2])*z[3]*.8} ${A[0][0]} ${A[0][1]} Z`:'';return p(cv([...A,tip,...B],false)+back,cls)+rings.map(k=>{const[u,v,g,o]=q[k];return l(`M${u-Math.cos(g)*o} ${v-Math.sin(g)*o} Q${u+Math.sin(g)*o*.5} ${v-Math.cos(g)*o*.5} ${u+Math.cos(g)*o} ${v+Math.sin(g)*o}`)}).join('')+(inner?l(cv(q.slice(1,Math.round(n*inner)).map(v=>[v[0]+c,v[1]]),false)):'')};
+const tipOf=(x,y,a,b,len)=>{let X=x,Y=y;for(let j=0;j<10;j++){const g=L(a,b,j/10)*D;X+=Math.sin(g)*len/10;Y-=Math.cos(g)*len/10}return[X,Y]};
+/* trumpet or pipe. Angles count from the right, clockwise: 0 right, 90 down */
+const tube=(x,y,a,b,len,w,bell)=>{const n=10,q=[];let X=x,Y=y;for(let j=0;j<=n;j++){const s=j/n,g=L(a,b,s)*D;q.push([X,Y,g,w*(j<n-1?1:j<n?1.1:1.45)]);X+=Math.cos(g)*len/n;Y+=Math.sin(g)*len/n}
+ const A=q.map(([u,v,g,o])=>[u+Math.sin(g)*o,v-Math.cos(g)*o]),B=q.map(([u,v,g,o])=>[u-Math.sin(g)*o,v+Math.cos(g)*o]).reverse(),e=q[n];
+ return p(cv(A,false)+' L'+B[0].join(' ')+cv(B,false).replace(/^M\S+ \S+/,''))+ov(e[0]+Math.cos(e[2])*bell*.2,e[1]+Math.sin(e[2])*bell*.2,bell*.4,bell,e[2]/D)};
+const snail=(k,x,y,R)=>{const q=[];for(let j=0;j<=15;j++){const w=(-60+j/15*560)*D,s=R*(1-j/16.5);q.push([250+k*(x+Math.cos(w)*s),y+Math.sin(w)*s])}return ov(250+k*x,y,R,R*.98)+l(cv(q,false))};
+const feeler=(k,x,y,t,len,q=20)=>{const f=[0,.25,.5,.75,1].map(j=>tipOf(250+k*x,y,k*L(12,46,t),k*L(L(12,46,t),L(40,182,t),j),len*j)),e=f[4];return l(cv(f,false))+ov(e[0],e[1],q,q*1.1)};
+const blade=(x,y,a,b,len,w)=>limb(x,y,a,b,len,[w*.55,w*.95,w,w*.7,2]);
+const crown=(y,s,a)=>rot(zoom(p(`M194 ${y+16} L176 ${y-66} L220 ${y-32} L250 ${y-94} L280 ${y-32} L324 ${y-66} L306 ${y+16} Q250 ${y+32} 194 ${y+16} Z`)+[[-74,-74],[0,-104],[74,-74]].map(([a,b])=>dot(250+a,y+b,12)).join(''),s,250,y),a,250,y);
+const band=(y,w)=>p(`M${250-w} ${y-18} Q250 ${y+6} ${250+w} ${y-18} L${250+w} ${y+18} Q250 ${y+42} ${250-w} ${y+18} Z`);
+const feet=(d=58,w=32,y=444)=>both(k=>p(`M${250+k*d-w} ${y} Q${250+k*d-w} ${y-38} ${250+k*d} ${y-38} Q${250+k*d+w} ${y-38} ${250+k*d+w} ${y} Z`));
+
+/* ---- the face ---- */
+const tear=(x,y,s=1)=>p(`M${x} ${y} C${x+22*s} ${y+36*s} ${x+18*s} ${y+64*s} ${x} ${y+64*s} C${x-18*s} ${y+64*s} ${x-22*s} ${y+36*s} ${x} ${y} Z`,'m t');
+const drops=(i,d,y,s=1)=>(i>5?tear(250+d,y,(i>6?1.05:.8)*s):'')+(i>6?tear(250-d,y,1.05*s):'');
+const at=(a,f)=>a*Math.sqrt(Math.max(0,1-f*f));
+/* one big round eye with a tiny pupil. o: -1 left eye, 1 right eye, 0 only eye. The lid is one straight line */
+const eye=(x,y,a,b,i,o,pr=12)=>{
+ if(i<2){const h=b*(i?.95:1.05);return p(`M${x-a*.86} ${y+b*.3} C${x-a*.7} ${y-h} ${x+a*.7} ${y-h} ${x+a*.86} ${y+b*.3}`+(i?` C${x+a*.5} ${y-b*.28} ${x-a*.5} ${y-b*.28} ${x-a*.86} ${y+b*.3} Z`:''))}
+ const px=x-o*a*.3;if(i===2){const f=.3;return p(`M${x-at(a,f)} ${y+f*b} A${a} ${b} 0 1 1 ${x+at(a,f)} ${y+f*b} Q${x} ${y-b*.02} ${x-at(a,f)} ${y+f*b} Z`)+dot(px,y-b*.3,pr)}
+ const F={4:[-.4,-.4],5:[-.12,-.5],6:[.02,-.52],7:[.14,-.5]}[i];if(!F)return ov(x,y,a,b)+dot(px,y+b*.05,pr);
+ return ov(x,y,a,b)+dot(px,y+b*(.2+Math.max(0,F[0])*.6),pr)+(o?l(`M${x+o*at(a,F[0])} ${y+F[0]*b} L${x-o*at(a,F[1])} ${y+F[1]*b}`):l(`M${x-at(a,F[0])} ${y+F[0]*b} L${x+at(a,F[0])} ${y+F[0]*b}`))};
+const arch=(x,y,w,h,i)=>p(`M${x-w} ${y+h*.4} C${x-w*.8} ${y-h*.85} ${x+w*.8} ${y-h*.85} ${x+w} ${y+h*.4}`+(i?` C${x+w*.55} ${y-h*.12} ${x-w*.55} ${y-h*.12} ${x-w} ${y+h*.4} Z`:''));
+/* two big eyes; the first two moods are two separate smiling arches (apart: false draws them wide and touching) */
+const ballEyes=(y,a,b,i,{apart=true,pr=12}={})=>(apart&&i<2?both(k=>arch(250+k*a*1.02,y,a*L(.66,.76,i),b*L(.62,.7,i),i)):both(k=>eye(250+k*a*.98,y,a,b,i,k,pr)))+drops(i,a*1.6,y+b*.62);
+/* two dots with brows when sad; g: distance of each from the middle */
+const dotEyes=(y,g,i,{a=15,b=19,brow=1}={})=>both(k=>{const x=250+k*g;return i<2?l(`M${x-28} ${y+8} Q${x} ${y-(i?28:46)} ${x+28} ${y+8}`):dot(x,y,a,b)+(brow&&i>4?l(`M${x+k*32} ${y-46+(i-4)*5} L${x-k*18} ${y-46-(i-4)*6}`):'')})+drops(i,g+4,y+30,.9);
+const mouth=(y,w,i,{teeth=0}={})=>{const a=250-w,b=250+w;
+ if(i<2){const h=i?.72:1.02;return p(`M${a} ${y-w*.2} Q250 ${y+w*.18} ${b} ${y-w*.2} Q${b-w*.1} ${y+w*h} 250 ${y+w*h} Q${a+w*.1} ${y+w*h} ${a} ${y-w*.2} Z`)+(teeth?l(`M${a+w*.09} ${y+w*(i?.16:.24)} Q250 ${y+w*(i?.42:.52)} ${b-w*.09} ${y+w*(i?.16:.24)}`):'')}
+ if(i<7){const c=[0,0,.66,.36,0,-.36,-.6][i];return l(`M${a} ${y-w*c*.4} C${a+w*.5} ${y+w*c} ${b-w*.5} ${y+w*c} ${b} ${y-w*c*.4}`)}
+ return p(`M${a} ${y+w*.42} Q${a+w*.2} ${y-w*.45} 250 ${y-w*.45} Q${b-w*.2} ${y-w*.45} ${b} ${y+w*.42} Q${b-w*.4} ${y+w*.08} 250 ${y+w*.12} Q${a+w*.4} ${y+w*.08} ${a} ${y+w*.42} Z`)};
+/* an open crying mouth, for a face where the thin one gets lost */
+const wail=(y,w,h)=>p(`M${250-w} ${y+h*.5} Q${250-w*.95} ${y-h*.5} 250 ${y-h*.5} Q${250+w*.95} ${y-h*.5} ${250+w} ${y+h*.5} Q250 ${y+h*.12} ${250-w} ${y+h*.5} Z`);
+/* a beak: the corners go up or down with the mood, the point in the middle is the hook. w: half its width */
+const beak=(y,w,i,{hook=24,nostrils=1}={})=>{const t=T(i),c=L(-24,20,t),a=250-w,b=250+w,top=y-w*.72,jaw=i<2?w*(i?.95:1.3):i===7?w*.8:0;
+ return (jaw?p(`M${a+5} ${y+c} Q${a+w*.25} ${y+jaw} 250 ${y+jaw} Q${b-w*.25} ${y+jaw} ${b-5} ${y+c} Z`):'')
+ +p(`M${a} ${y+c} Q${250-w*.62} ${top} 250 ${top} Q${250+w*.62} ${top} ${b} ${y+c} Q${250+w*.5} ${y+c*.1+4} 250 ${y+L(hook,hook*.4,t)} Q${250-w*.5} ${y+c*.1+4} ${a} ${y+c} Z`)+(nostrils?both(k=>dot(250+k*w*.24,y-w*.3,4.5,6)):'')};
+const moustache=(y,i,{len=104,a=L(101,106,T(i)),b=L(58,150,T(i)),ws=[7,15,15,9,2],gap=2}={})=>both(k=>limb(250+k*gap,y,k*a,k*b,len,ws,{cls:'p'}));
+/* scales the whole figure from the ground; without sx, sy it sinks from mood to mood */
+const sink=(i,g,{k=1,y=442,s=1,sx,sy}={})=>{const t=T(i),v=sy??L(1.05,L(1,.78,k),t)*s,h=sx??L(.97,L(1,1.1,k),t)*s;return `<g transform="translate(250 ${y}) scale(${h.toFixed(3)} ${v.toFixed(3)}) translate(-250 ${-y})">${g}</g>`};
+/* The figures the owner has seen and liked. New icons must look as if they belong to this row.
+   box: size of the canvas. draw(i): the picture for mood i, 0 to 7. */
+const tofus=(()=>{const L=(a,b,t)=>a+(b-a)*t, r=n=>Math.round(n*10)/10;
+const p=(d,c='l')=>`<path class="${c}" d="${d.replace(/-?\d+\.\d+/g,n=>r(+n))}"/>`, dot=(x,y,q,o=1)=>o?`<circle class="p" cx="${r(x)}" cy="${r(y)}" r="${q}"/>`:'';
+const tear=(x,y,s)=>s?p(`M${x} ${y} C${x+5*s} ${y+8*s} ${x+4*s} ${y+14*s} ${x} ${y+14*s} C${x-4*s} ${y+14*s} ${x-5*s} ${y+8*s} ${x} ${y} Z`,'l t'):'';
+const bend=[8,7,6,4,0,-3,-6,-8], open=[15,10,5,0,0,0,0,5], lid=[-9,-4,3,9,13,13,13,12], sad=[0,0,0,0,0,1.5,3,4.5], tl=[0,0,0,0,0,0,.7,1], tr=[0,0,0,0,0,0,0,1];
+const C=i=>{const s=sad[i],l=[-14,-9,2,9,17,17,17,17][i],u=[14,12,17,17,17,17,17,17][i],g=i<2?9:1.5,G=i<2?33:41;
+ const eye=k=>{const a=50+k*g,o=50+k*G,yi=50-s*1.2,yo=50+s*1.2;const top=L(u*1.33,0,Math.min(1,s/4.5*.95));return p(`M${o} ${yo} C${o} ${yo-top} ${a} ${yi-top} ${a} ${yi} C${a} ${yi+l*1.33} ${o} ${yo+l*1.33} ${o} ${yo} Z`)};
+ const py=50-(17-l)*.35+s*1.3,b=bend[i]*.55,y=75-b*.5;
+ return p('M30 27 C10 34 4 50 6 64 C9 84 27 94 50 94 C73 94 91 84 94 64 C96 50 90 34 70 27')+p('M30 27 C24 20 22 10 27 1 C35 5 40 11 42 18 C43 9 48 1 56 -4 C61 3 62 11 60 18 C64 13 70 10 77 10 C77 17 75 23 70 27')+eye(-1)+eye(1)+dot(41,py,2.7,l>1)+dot(59,py,2.7,l>1)
+ +p(`M42 ${y} Q50 70 58 ${y} Q50 ${y+b*2} 42 ${y} Q50 ${y+b*2+open[i]*1.5} 58 ${y}`)+p('M39 93 V103 M32 106 L39 103 L45 106 M61 93 V103 M55 106 L61 103 L68 106')+tear(16,66,tl[i])+tear(84,66,tr[i])};
+const F=i=>{const t=i/7,h=L(80,46,t),w=L(33,49,t),y0=106-h,b=bend[i],ey=y0+h*.42,by=ey+13-b*.25,k=L(0,1,t);
+ const tuft=(dx,len,lean)=>{const x=50+dx,tx=x+lean*(1+k*1.2),ty=y0-len*(1-k*1.25);return `M${x} ${y0+1} Q${x+lean*.2} ${y0-len*(1-k*.45)} ${tx} ${ty}`};
+ const body=`M50 ${y0} C${50+w*.75} ${y0} ${50+w*L(.95,.8,t)} ${y0+h*.45} ${50+w} ${y0+h*.75} C${50+w*1.05} ${y0+h*.95} ${50+w*.7} 106 50 106 C${50-w*.7} 106 ${50-w*1.05} ${y0+h*.95} ${50-w} ${y0+h*.75} C${50-w*L(.95,.8,t)} ${y0+h*.45} ${50-w*.75} ${y0} 50 ${y0} Z`;
+ const eye=s=>{const x=50+s*13;return i<2?p(`M${x-5} ${ey} Q${x} ${ey-(i?5:8)} ${x+5} ${ey}`):dot(x,ey,3.2)+(i>4?p(`M${x+s*6} ${ey-6+sad[i]*.4} L${x-s*4} ${ey-7-sad[i]*.7}`):'')};
+ return p(body)+p(tuft(-4,14,-9))+p(tuft(0,21,3))+p(tuft(4,14,12))+eye(-1)+eye(1)+p(`M41 ${by} Q50 ${by-7} 59 ${by} Q50 ${by+b*1.5} 41 ${by}`+(open[i]?` Q50 ${by+b*1.5+open[i]*1.6} 59 ${by}`:''))+tear(33,ey+6,tl[i])+tear(67,ey+6,tr[i])};
+return {T3:C,T5:F};})();
+const whisperer=i=>{const t=T(i);return sink(i,both(k=>feeler(k,56,170,t,160))+soft('250,146 344,170 394,256 368,346 306,392 250,398')+ballEyes(248,60,66,i,{apart:false})+tube(250,322,L(22,90,t),L(-46,90,t),152*L(1.16,.86,t),24,52))};
+const jellyKing=i=>{const t=T(i),last=i===7,
+ [w,h]=i<2?[[166,272],[164,284]][i]:last?[150*1.16,262]:[150*L(1,1.16,t),326*L(1,.78,t)],b=i<2?w*1.03:last?150*1.03*1.16:150*1.03*L(1,1.16,t),
+ place=(u,v)=>[250+u*L(b,w,v),440-v*h],y=v=>place(0,v)[1];
+ return block(place,.24,i<2?.035:.03)+mv(crown(y(last?.985:.99),i<2?.95:1,i<2?[5,1][i]:last?-24:L(6,-20,t)),last?-6:0,0)
+ +(last?moustache(y(.375),7,{len:100,a:98,b:138,ws:[6,13,14,9,2],gap:3})+wail(y(.15),36,38):mouth(y(i<2?[.235,.205][i]:L(.19,.125,t)),i<2?[43,42][i]:L(44,32,t),i)+moustache(y(i<2?[.41,.39][i]:L(.385,.31,t)),i))
+ +ballEyes(y(i<2?[.68,.675][i]:last?.69:L(.67,.66,t)),last?60:62,last?58:70*L(1,.9,i<2?T(2):t),i)};
+const gobball=i=>{const t=T(i),body=wool('250,86 334,98 388,170 398,276 352,382 250,412'),face=mouth([344,344,344,344,344,344,350,352][i],[46,46,46,46,46,46,33,27][i],i)+dotEyes(276,i>5?48:46,i);
+ if(i<2)return sink(i,body+face,{sx:[1.05,1.035][i],sy:[.9,.925][i]})+both(k=>snail(k,154,166,[76,77][i]));
+ return sink(i,body+both(k=>snail(k,L(146,158,t),L(128,190,t),L(80,76,t)))+face,i>5?{sx:[1.055,1.06][i-6]*.98,sy:[.845,.832][i-6]*.98}:{s:.98})};
+const fountain=(t,y)=>both(k=>blade(250+k*24,y+4,k*L(34,78,t),k*L(156,180,t),L(172,140,t),23)+blade(250+k*10,y,k*L(2,50,t),k*L(122,168,t),L(186,156,t),25))+blade(252,y,L(-14,-26,t),L(58,-140,t),L(150,160,t),24);
+const puddly=i=>{const t=T(i);return sink(i,fountain(t,186)+soft('250,176 346,200 402,300 366,406 250,438')+ballEyes(L(292,298,t),60,68,i)+mouth(L(368,392,t),L(46,32,t),i)+band(186,L(44,48,t)))};
+return [
+ {code:'Tofu 3',name:'Tofu with big eyes',box:[100,114],draw:tofus.T3},
+ {code:'Tofu 5',name:'Tofu that melts',box:[100,114],draw:tofus.T5},
+ {code:'H1',name:'Whisperer',box:[500,490],draw:whisperer},
+ {code:'J2A',name:'Jelly King',box:[500,490],draw:jellyKing},
+ {code:'G3A',name:'Gobball with snail horns',box:[500,490],draw:gobball},
+ {code:'P1A',name:'Dinky Puddly',box:[500,490],draw:puddly}];
+})();
+/** A figure by chance, but never the same one twice in a row. */
+const pickFigure = (last, random = Math.random) => { const free = FIGURES.filter(f => f.code !== last); return free[Math.floor(random() * free.length)]; };
+
 /* ---- Spoilers: what the reader has not watched yet. 1 season 1, 2 season 2, 3 the specials, 4 season 3, 5 season 4, 6 season 5. ---- */
 
 const NOW = 9; // everything may be shown
@@ -1392,7 +1652,7 @@ function wrapWords(text, width, measure) {
 const SITE = 'https://toru8p.github.io/KrosmozLorePoint/explore/';
 const spotOf = ({ view, key, path }) => view === VIEW || view === NOTE ? (path ? 'note/' + path : '') : key ? `${view.slice(5)}/${key}` : '';
 
-const logic = { LORE, placeOf, nextLife, OWN, ownOf, ownPlace, WISHES, KNOW, TRUST, stageOfText, stageOfEvent, stageOfNote, spoilersIn, spoilerOf, watchedOf, TELLS, factRows, workOf, indexFacts, searchFacts, marked, factUrl, factSpot, figureOf, sureOf, shareText, wrapWords, FORM, isGap, fairQuestion, tellsApart, newRound, choose, sameRound, cluesOf, hideName, othersFor, reach, spotOf, GAMES, WORLDS, gamesNamed, gamesOf, newest, SHELVES, shelve, factsOf, pictureOf, speakersOf, saidAbout, toFind, searchable, buildPlaces, hasDay, readMarks, SHORT, WORDS, tr, speak: code => { lang = code; }, placeOf, readSettings, search, today, LORE, SPARE, SUBJECTS, LISTS, HELP };
+const logic = { LORE, placeOf, nextLife, OWN, ownOf, ownPlace, WISHES, KNOW, TRUST, stageOfText, stageOfEvent, stageOfNote, spoilersIn, spoilerOf, watchedOf, TELLS, factRows, workOf, indexFacts, searchFacts, marked, factUrl, factSpot, figureOf, sureOf, shareText, wrapWords, FORM, isGap, fairQuestion, tellsApart, newRound, choose, runsOf, fewNames, signOf, packChoices, unpackChoices, sameRound, GUESS, worthOf, hintsOf, newGuess, askGuess, tellGuess, leaveGuess, MOODS, moodOf, moodAfter, FIGURES, pickFigure, sumOf, isOver, sameGuess, cluesOf, hideName, othersFor, reach, spotOf, GAMES, WORLDS, gamesNamed, gamesOf, newest, SHELVES, shelve, factsOf, pictureOf, speakersOf, saidAbout, toFind, searchable, buildPlaces, hasDay, readMarks, SHORT, WORDS, tr, speak: code => { lang = code; }, placeOf, readSettings, search, today, LORE, SPARE, SUBJECTS, LISTS, HELP };
 
 /* ------------------------------------------------------------------ The screen */
 
@@ -1693,6 +1953,7 @@ class View extends LoreView {
   }
 
   drawPage(inner) {
+    if (this.play !== 'guess') this.figure = this.mood = undefined; // the next time the game opens, another figure plays
     this.field.placeholder = this.play === 'facts' ? tr('A word in a fact, such as immortal') : tr('Find any note, such as Yugo');
     this.field.setAttribute('aria-label', this.field.placeholder);
     if (this.play === 'facts') return this.drawFacts(inner);
@@ -1708,6 +1969,7 @@ class View extends LoreView {
     }
     const game = chosenGame(this.app);
     if (this.play === 'who') return this.drawWho(inner, game);
+    if (this.play === 'guess') return this.drawGuess(inner, game);
     if (this.play === 'choose') return this.drawChoose(inner, game);
     if (this.play === 'guide') return this.drawGuide(inner);
     if (this.play === 'games') return this.drawMini(inner, game);
@@ -1919,29 +2181,92 @@ class View extends LoreView {
   playable() { return (this.data.count.character || 0) >= 20; }
 
   playCards(inner) {
-    const cards = inner.createDiv({ cls: 'lh-cards' });
-    for (const [play, icon, name, what] of [['who', 'user', 'Who am I?', 'Guess the character with as few clues as you can.'], ['choose', 'users', 'Choose one', 'Two enter, one stays. Who wins?']]) {
+    const cards = inner.createDiv({ cls: 'lh-cards lh-play-cards' }), best = Number(this.app.loadLocalStorage('lore-guess-best')) || 0;
+    for (const [play, icon, name, what, live] of [
+      ['who', 'user', 'Who am I?', 'Guess the character with as few clues as you can.', tr('Best streak: {0}', this.score().best)],
+      ['guess', 'message-circle-question', 'One fact at a time', 'Facts open one by one. Type the name as early as you can.', best ? tr('Best result: {0} of {1}', best, GUESS.people * GUESS.full) : ''],
+      ['choose', 'users', 'Choose one', 'Two enter, one stays. Who wins?', this.longest()],
+    ]) {
       const b = cards.createEl('button', { cls: 'lh-plugin' });
       this.drawIcon(b, icon);
       const text = b.createSpan({ cls: 'lh-plugin-text' });
       text.createEl('strong', { text: tr(name) });
       text.createSpan({ text: tr(what) });
-      text.createSpan({ cls: 'lh-live', text: play === 'who' ? tr('Best streak: {0}', this.score().best) : this.longest() });
+      if (live) text.createSpan({ cls: 'lh-live', text: live });
       b.onclick = () => { this.setPlay(play); this.main.querySelector('h1').focus(); };
     }
-    const lives = this.lives();
-    if (!lives.length) return;
-    const b = cards.createEl('button', { cls: 'lh-plugin' });
-    this.drawIcon(b, 'play');
-    const text = b.createSpan({ cls: 'lh-plugin-text' });
+    this.drawLife(cards);
+  }
+
+  /** The card "A life on the timeline": type a name and pick it, or let chance decide. */
+  drawLife(cards) {
+    const people = this.data.notes.filter(n => n.type === 'character' && this.plugin.lifeOf(n.path));
+    if (!people.length) return;
+    const play = path => this.plugin.jump('lore-timeline', 'play:' + path);
+    const card = cards.createDiv({ cls: 'lh-plugin lh-life', attr: { role: 'group', 'aria-label': tr('A life on the timeline') } });
+    this.drawIcon(card, 'play');
+    const text = card.createDiv({ cls: 'lh-plugin-text' });
     text.createEl('strong', { text: tr('A life on the timeline') });
-    text.createSpan({ text: tr('Watch the story of a random character, event by event.') });
-    if (lives.length > 1) text.createSpan({ cls: 'lh-live', text: tr('{0} characters, another one each time', lives.length) });
-    b.onclick = () => {
+    text.createSpan({ text: tr('Pick a character and watch their story, event by event.') });
+    const row = text.createDiv({ cls: 'lh-life-row' });
+    this.namePicker(row, { label: tr('Whose life? Type a name'), items: people, none: tr('No life to play under this name yet. Try another one.'), beside: n => tr('Events: {0}', this.plugin.lifeOf(n.path)), pick: n => play(n.path) });
+    row.createEl('button', { text: tr('Surprise me') }).onclick = () => {
       const { path, left } = nextLife(this.lives(), this.livesLeft);
       this.livesLeft = left;
-      if (path) this.plugin.jump('lore-timeline', 'play:' + path);
+      if (path) play(path);
     };
+    text.createSpan({ cls: 'lh-live', text: tr('Characters to choose from: {0}', people.length) });
+  }
+
+  /**
+   * A field to type a name in. The fitting names open under it, in every language and with small mistakes, and `pick` gets the chosen note.
+   * `beside`: a few words at the end of a line. `none`: what to say when no name fits.
+   */
+  namePicker(parent, { label, items, none, pick, beside = () => '' }) {
+    const id = `lh-names-${this.pickers = (this.pickers || 0) + 1}`, box = parent.createDiv({ cls: 'lh-picker' });
+    const input = box.createEl('input', { cls: 'lh-picker-field', attr: { type: 'search', placeholder: label, 'aria-label': label, autocomplete: 'off', spellcheck: 'false', role: 'combobox', 'aria-expanded': 'false', 'aria-autocomplete': 'list', 'aria-controls': id } });
+    const list = box.createDiv({ cls: 'lh-picker-list', attr: { id, role: 'listbox', 'aria-label': label } });
+    const say = box.createEl('p', { cls: 'lh-soft lh-picker-say', attr: { role: 'status' } });
+    let hits = [], at = 0;
+    const close = () => { hits = []; list.empty(); input.setAttr('aria-expanded', 'false'); input.removeAttribute('aria-activedescendant'); };
+    const take = note => { input.value = ''; close(); say.empty(); pick(note); };
+    const mark = () => {
+      [...list.children].forEach((row, i) => { row.toggleClass('is-on', i === at); row.setAttr('aria-selected', String(i === at)); });
+      input.setAttr('aria-activedescendant', `${id}-${at}`);
+      if (list.children[at]) list.children[at].scrollIntoView({ block: 'nearest' });
+    };
+    const show = () => {
+      close();
+      const typed = input.value.trim();
+      hits = typed ? findNamed(items, typed, n => n.names, (a, b) => (b.used || 0) - (a.used || 0) || byName(a.name, b.name)).slice(0, 8) : [];
+      say.setText(typed && !hits.length ? none : '');
+      at = 0;
+      if (!hits.length) return;
+      hits.forEach(({ item, as }, i) => {
+        const call = localName(item.fm) || item.name, row = list.createDiv({ cls: 'lh-picker-hit', attr: { id: `${id}-${i}`, role: 'option' } });
+        row.createSpan({ text: call });
+        const more = [as !== call && !plainKey(call).includes(plainKey(as)) ? as : '', beside(item)].filter(Boolean).join(' · ');
+        if (more) row.createSpan({ cls: 'lh-soft', text: more });
+        row.onmousedown = ev => ev.preventDefault(); // the field keeps the keyboard until the click is done
+        row.onclick = () => take(item);
+      });
+      input.setAttr('aria-expanded', 'true');
+      mark();
+      list.scrollIntoView({ block: 'nearest' }); // a list at the end of the page would stand below the edge
+    };
+    input.oninput = show;
+    input.onfocus = () => { if (input.value.trim()) show(); };
+    input.onblur = close;
+    input.onkeydown = ev => {
+      if (ev.isComposing) return;
+      if (ev.key === 'Escape' && hits.length) { ev.preventDefault(); ev.stopPropagation(); close(); return; }
+      if (ev.key === 'Enter') { ev.preventDefault(); if (hits[at]) take(hits[at].item); return; }
+      if (!hits.length || !['ArrowDown', 'ArrowUp'].includes(ev.key)) return;
+      ev.preventDefault();
+      at = (at + (ev.key === 'ArrowDown' ? 1 : hits.length - 1)) % hits.length;
+      mark();
+    };
+    return { input, say };
   }
 
   /** The paths of the characters for the random life: three events or more. A game with few such characters takes those with two as well. */
@@ -1951,12 +2276,13 @@ class View extends LoreView {
   }
 
   /** Opens a game, or goes back to the home page with ''. */
-  setPlay(name, draw = true) {
-    if (this.play === name) {
+  setPlay(name, draw = true, shared = '') {
+    if (this.play === name && (this.shared || '') === shared) {
       if (draw && !name && (this.subject || this.query) && this.data) { this.subject = this.query = this.field.value = ''; this.draw(); this.main.scrollTop = 0; } // Home leads out of a list or a search too
       return;
     }
     this.play = name;
+    this.shared = shared; // the choices out of a link
     this.app.workspace.trigger('lore-play', name);
     if (this.leaf.updateHeader) this.leaf.updateHeader(); // the title of the tab
     if (this.titleEl) this.titleEl.setText(this.getDisplayText());
@@ -2029,21 +2355,35 @@ class View extends LoreView {
     const pool = seen.length >= 12 ? seen : people;
     if (pool.length < 8) return inner.createEl('p', { text: tr('We do not have enough characters from {0} for this game yet.', game) });
     const keep = round => this.app.saveLocalStorage('lore-choose', round);
+    if (this.shared) {
+      const theirs = unpackChoices(this.shared, this.plugin.known().filter(n => n.type === 'character').map(n => n.path));
+      if (theirs) return this.drawTheirs(inner, game, theirs, pool.map(n => n.path), keep);
+      inner.createEl('p', { cls: 'lh-soft', text: tr('The choices in this link do not fit our notes any more. Here is the game itself.') });
+    }
     let round = sameRound(this.app.loadLocalStorage('lore-choose'), game, new Set(people.map(n => n.path)));
     if (!round) keep(round = newRound(pool.map(n => n.path), game));
     const again = () => { keep(null); this.draw(); this.main.querySelector('.lh-choice').focus({ preventScroll: true }); };
     const over = round.pair.length < 2;
+    const shared = (path, say, past) => this.plugin.share(['home', game, 'choose', packChoices(past)].filter(Boolean).join('/'), tr('Choose one'), { path, say }); // the link shows these choices
 
     const main = inner.createDiv({ cls: 'lh-choose' });
-    if (over) main.createEl('h2', { cls: 'lh-choice-ask', text: tr('Champion of the round: {0}!', this.callPath(round.champion)) });
-    const box = main.createDiv({ cls: 'lh-choices' + (over ? ' is-over' : '') });
+    if (over) {
+      const go = this.drawChampion(main, { path: round.champion, title: tr('Champion of the round: {0}!', this.callPath(round.champion)),
+        more: round.top.path !== round.champion ? tr('In this round, {0} won the most in a row: {1}.', this.callPath(round.top.path), round.top.streak) : '' });
+      go.createEl('button', { cls: 'lh-main', text: tr('New round') }).onclick = again;
+      go.createEl('button', { text: tr('Share my champion') }).onclick = () => shared(round.champion, tr('My champion in "Choose one" is {0}, chosen over {1}. Who is yours?', this.callPath(round.champion), fewNames(round.past.filter(p => p.won === round.champion).map(p => this.callPath(p.lost)))), round.past);
+      go.createEl('button', { text: tr('Open the note') }).onclick = () => this.openNote(round.champion);
+      this.drawPast(main.createDiv({ cls: 'lh-past' }), round.past, true);
+      if (lang !== 'en') inner.createEl('p', { cls: 'lh-soft lh-foot', text: tr('The notes themselves are in English.') });
+      return;
+    }
+    const box = main.createDiv({ cls: 'lh-choices' });
     for (const path of round.pair) {
       if (path !== round.pair[0]) box.createDiv({ cls: 'lh-versus', text: 'VS', attr: { 'aria-hidden': 'true' } });
       const side = box.createDiv({ cls: 'lh-choice-side' });
-      const b = side.createEl(over ? 'div' : 'button', { cls: 'lh-choice' });
+      const b = side.createEl('button', { cls: 'lh-choice' });
       this.drawChoice(b, people.find(n => n.path === path));
       side.createEl('button', { cls: 'lh-choice-note', text: tr('Open the note') }).onclick = () => this.openNote(path);
-      if (over) continue;
       b.onclick = async () => {
         if (box.classList.contains('is-decided')) return; // a second click while the other one leaves
         box.addClass('is-decided');
@@ -2055,42 +2395,75 @@ class View extends LoreView {
         if (!best || next.streak > best.streak) this.app.saveLocalStorage('lore-choose-best', { path, streak: next.streak });
         this.draw(true);
         const all = [...this.main.querySelectorAll('.lh-choice')];
-        if (next.pair.length < 2) { this.move(all[0], 'is-fresh'); this.main.querySelector('.lh-actions button').focus({ preventScroll: true }); this.main.scrollTop = 0; return; }
+        if (next.pair.length < 2) { this.move(this.main.querySelector('.lh-champion'), 'is-fresh'); this.main.querySelector('.lh-actions button').focus({ preventScroll: true }); this.main.scrollTop = 0; return; }
         const at = next.pair.indexOf(path);
         this.move(all[1 - at], 'is-fresh'); // only the new one moves
         all[at].focus({ preventScroll: true });
       };
     }
-    this.drawPast(main.createDiv({ cls: 'lh-past' }), round.past || []);
-    if (over) {
-      if (round.top.path !== round.champion) main.createEl('p', { text: tr('In this round, {0} won the most in a row: {1}.', this.callPath(round.top.path), round.top.streak) });
-      const go = main.createDiv({ cls: 'lh-actions' });
-      go.createEl('button', { cls: 'lh-main', text: tr('New round') }).onclick = again;
-      go.createEl('button', { text: tr('Share my champion') }).onclick = () => this.plugin.share(['home', game, 'choose'].filter(Boolean).join('/'), tr('Choose one'), { path: round.champion, say: tr('My champion in "Choose one" is {0}. Who is yours?', this.callPath(round.champion)) });
-    } else {
-      main.createEl('p', { cls: 'lh-soft', text: tr('The one you choose stays. The other does not come back in this round.') });
-      if (round.champion) main.createEl('button', { text: tr('Start again') }).onclick = again;
+    this.drawPast(main.createDiv({ cls: 'lh-past' }), round.past || [], false);
+    main.createEl('p', { cls: 'lh-soft', text: tr('The one you choose stays. The other does not come back in this round.') });
+    if (round.champion) {
+      const go = main.createDiv({ cls: 'lh-actions' }), [last] = round.past;
+      if (last) go.createEl('button', { text: tr('Share this match') }).onclick = () => shared(last.won, tr('In "Choose one" I took {0} over {1}. Who would you pick?', this.callPath(last.won), this.callPath(last.lost)), [last]);
+      go.createEl('button', { text: tr('Start again') }).onclick = again;
     }
     if (lang !== 'en') inner.createEl('p', { cls: 'lh-soft lh-foot', text: tr('The notes themselves are in English.') });
   }
 
-  /** One line with everybody who was chosen in this round, the newest first. A streak is one picture with its number. */
-  drawPast(box, past) {
+  /** One block with all that belongs to the winner: the picture, who it is, and the buttons. `lost`: the other one of a single match, in grey beside it. Gives the row for the buttons. */
+  drawChampion(main, { path, lost = '', before = '', title, more = '' }) {
+    const box = main.createDiv({ cls: 'lh-champion' + (lost ? ' is-match' : '') }), pictures = box.createDiv({ cls: 'lh-champion-pictures' }), credits = new Set();
+    const row = pictures.createDiv({ cls: 'lh-champion-row' }), credit = pictures.createSpan({ cls: 'lh-soft lh-champion-credit' });
+    for (const one of [path, lost].filter(Boolean)) {
+      if (one === lost) row.createSpan({ cls: 'lh-past-over', text: tr('over') });
+      this.photo(row.createSpan({ cls: 'lh-champion-photo' + (one === lost ? ' is-out' : '') }), one).then(said => { if (said) credit.setText([...credits.add(said)].join(' · ')); });
+    }
+    const text = box.createDiv({ cls: 'lh-champion-text' }), note = this.plugin.known().find(n => n.path === path);
+    if (before) text.createEl('p', { cls: 'lh-soft', text: before });
+    text.createEl('h2', { text: title });
+    if (note) text.createEl('p', { text: plainText(note.fm.summary) });
+    if (more) text.createEl('p', { cls: 'lh-soft', text: more });
+    return text.createDiv({ cls: 'lh-actions' });
+  }
+
+  /** What somebody else chose, out of the link they sent. The reader's own round is not touched before they say so. */
+  drawTheirs(inner, game, theirs, pool, keep) {
+    const [last] = theirs, one = theirs.length === 1, main = inner.createDiv({ cls: 'lh-choose' });
+    const mine = sameRound(this.app.loadLocalStorage('lore-choose'), game, new Set(this.data.notes.map(n => n.path))), begun = !!mine && mine.past.length > 0 && mine.pair.length > 1;
+    const play = () => { this.setPlay('choose'); this.main.querySelector('h1').focus(); };
+    const go = this.drawChampion(main, { path: last.won, lost: one ? last.lost : '', before: tr('Somebody shared their choices with you.'),
+      title: one ? tr('Their choice: {0}, not {1}', this.callPath(last.won), this.callPath(last.lost)) : tr('Their champion: {0}', this.callPath(last.won)) });
+    if (one) go.createEl('button', { cls: 'lh-main', text: tr('Choose between these two') }).onclick = () => { keep(newRound(pool, game, shuffled([last.won, last.lost]))); play(); };
+    if (!one || begun) go.createEl('button', { cls: one ? '' : 'lh-main', text: begun ? tr('Go on with my round') : tr('Play my own round') }).onclick = () => { if (!begun) keep(null); play(); };
+    go.createEl('button', { text: tr('Open the note') }).onclick = () => this.openNote(last.won);
+    if (!one) this.drawPast(main.createDiv({ cls: 'lh-past' }), theirs, true, tr('Their choices')); // a single match stands in the block already
+    if (lang !== 'en') inner.createEl('p', { cls: 'lh-soft lh-foot', text: tr('The notes themselves are in English.') });
+  }
+
+  /** Every choice of this round, the newest first: who was chosen, and over whom. A streak is one group with its number. */
+  drawPast(box, past, all, title = tr('Your choices')) {
     if (!past.length) return box.remove();
-    box.createEl('h2', { text: tr('Your choices') });
-    const runs = [];
-    for (const { won } of past) { const last = runs[runs.length - 1]; if (last && last.path === won) last.times++; else runs.push({ path: won, times: 1 }); }
-    const list = box.createEl('ol', { attr: { tabindex: '0', 'aria-label': tr('Your choices') } });
+    box.toggleClass('is-all', all);
+    box.createEl('h2', { text: title });
+    const list = box.createEl('ol', { attr: { tabindex: '0', 'aria-label': title } });
     const credits = new Set(), credit = box.createEl('p', { cls: 'lh-soft lh-past-credit' });
-    runs.forEach(async ({ path, times }) => {
-      const b = list.createEl('li').createEl('button', { cls: 'lh-past-face', attr: { 'data-lore': path } });
+    const face = async (parent, path, cls) => {
+      const b = parent.createEl('button', { cls: 'lh-past-face ' + cls, attr: { 'data-lore': path } });
       const photo = b.createSpan({ cls: 'lh-past-photo' });
       b.createSpan({ cls: 'lh-past-name', text: this.callPath(path) });
-      if (times > 1) b.createSpan({ cls: 'lh-past-times', text: '×' + times });
       b.onclick = () => this.openNote(path);
       const said = await this.photo(photo, path);
       if (said) credit.setText([...credits.add(said)].join(' · '));
-    });
+    };
+    for (const { won, lost } of runsOf(past)) {
+      const run = list.createEl('li', { cls: lost.length > 6 ? 'is-long' : '' });
+      face(run, won, 'is-won');
+      if (lost.length > 1) run.firstElementChild.createSpan({ cls: 'lh-past-times', text: '×' + lost.length });
+      run.createSpan({ cls: 'lh-past-over', text: tr('over') });
+      const out = run.createDiv({ cls: 'lh-past-lost' });
+      for (const path of lost) face(out, path, 'is-lost');
+    }
   }
 
   /** Puts the picture of a character into a box and gives its credit, or draws a figure when there is none. */
@@ -2110,6 +2483,144 @@ class View extends LoreView {
     box.createSpan({ text: plainText(note.fm.summary) });
     const credit = box.createSpan({ cls: 'lh-soft lh-choice-credit' });
     credit.setText(await this.photo(photo, note.path));
+  }
+
+  /* ---- "One fact at a time": the game is kept on this device, so a visit to a note does not end it ---- */
+
+  /** Picks the next character: known ones first, nobody twice in a while, and only with enough facts. */
+  async nextGuess(round) {
+    if (this.guessing === round) return;
+    this.guessing = round;
+    const { vault, metadataCache: mc } = this.app, { guard } = this.plugin;
+    const links = mc.resolvedLinks || {}, known = {};
+    for (const from in links) for (const to in links[from]) known[to] = (known[to] || 0) + 1;
+    const people = this.data.notes.filter(n => n.type === 'character').sort((a, b) => (known[b.path] || 0) - (known[a.path] || 0));
+    const seen = listOf(this.app.loadLocalStorage('lore-guess-seen')).slice(-60), near = shuffled(people.slice(0, 160)), out = new Set(round.done.map(d => d.path));
+    let next = null;
+    this.guessFailed = false;
+    try {
+      for (const note of [...near.filter(n => !seen.includes(n.path)), ...near.filter(n => seen.includes(n.path)), ...people.slice(160)]) {
+        if (out.has(note.path)) continue;
+        const hints = hintsOf(note, await vault.cachedRead(vault.getFileByPath(note.path)), text => !!(guard && guard.hides(text)));
+        if (this.guessing !== round) return; // another game was picked meanwhile
+        if (hints.length) { next = askGuess(round, note.path, hints); break; }
+      }
+    } catch (error) { // online, when a note does not arrive
+      console.error(error);
+      if (this.guessing !== round) return;
+      this.guessFailed = true;
+    }
+    this.guessing = null;
+    if (next) {
+      this.app.saveLocalStorage('lore-guess-seen', [...seen, next.now.path]);
+      this.app.saveLocalStorage('lore-guess', next);
+    }
+    this.guessNone = !next && !this.guessFailed ? round.game || 'all' : '';
+    if (this.play === 'guess' && this.data && !this.query.trim()) { this.draw(); const field = this.main.querySelector('.lh-guess .lh-picker-field'); if (field && !matchMedia('(pointer: coarse)').matches) field.focus({ preventScroll: true }); } // on a phone the keyboard would cover the facts
+  }
+
+  /** The figure beside the title: another one each time the game opens. */
+  drawFigure(box, mood) {
+    if (!this.figure) this.figure = this.lastFigure = pickFigure(this.lastFigure && this.lastFigure.code);
+    const { box: [width, height], draw } = this.figure, moved = this.mood !== undefined && this.mood !== mood && !isCalm(document);
+    const drawn = new DOMParser().parseFromString(`<svg xmlns="http://www.w3.org/2000/svg">${draw(mood)}</svg>`, 'image/svg+xml').documentElement; // our own drawing, no text from outside
+    const svg = box.createSvg('svg', { cls: ['lh-figure', width > 100 ? 'is-fine' : 'is-small', ...moved ? ['is-moved'] : []], attr: { viewBox: `0 0 ${width} ${height}`, preserveAspectRatio: 'xMidYMax meet', 'aria-hidden': 'true' } });
+    for (const part of [...drawn.childNodes]) svg.appendChild(document.importNode(part, true));
+    this.mood = mood;
+  }
+
+  drawGuess(inner, game) {
+    this.drawHead(inner, game);
+    const top = inner.createDiv({ cls: 'lh-top lh-guess-top' });
+    top.createEl('h1', { text: tr('One fact at a time'), attr: { tabindex: '-1' } });
+    const people = this.data.notes.filter(n => n.type === 'character'), all = GUESS.people * GUESS.full;
+    const keep = round => this.app.saveLocalStorage('lore-guess', round);
+    if (this.guessNone === (game || 'all')) return inner.createEl('p', { text: tr('We do not have enough characters from {0} for this game yet.', game) });
+    if (this.guessFailed) {
+      inner.createEl('p', { text: tr('The notes could not be read. Check your connection, then try again.'), attr: { role: 'alert' } });
+      inner.createEl('button', { cls: 'lh-main', text: tr('Try again') }).onclick = () => { this.guessFailed = false; this.draw(); };
+      return;
+    }
+    let round = sameGuess(this.app.loadLocalStorage('lore-guess'), game, new Set(people.map(n => n.path)));
+    if (!round) { if (this.guessing && this.guessing.game === game) round = this.guessing; else keep(round = newGuess(game)); }
+    this.drawFigure(top, isOver(round) ? moodAfter(sumOf(round) / all) : round.now ? moodOf(round.now.wrong.length, round.now.given) : 0);
+    if (isOver(round)) return this.drawResult(inner, round, all);
+    const { now } = round, count = top.createEl('p', { cls: 'lh-streak' });
+    count.createEl('strong', { text: tr('Points: {0}', sumOf(round)) });
+    count.createSpan({ cls: 'lh-soft', text: tr('Character {0} of {1}', round.done.length + (now && now.given ? 0 : 1), GUESS.people) });
+    if (!now) {
+      inner.createEl('p', { cls: 'lh-soft', text: tr('Looking for a character…'), attr: { role: 'status' } });
+      return void this.nextGuess(round);
+    }
+    const box = inner.createDiv({ cls: 'lh-guess' }), step = now.wrong.length, last = step === GUESS.facts - 1;
+    const tell = (note, leave = false) => {
+      const next = leave ? leaveGuess(round) : tellGuess(round, note ? note.path : '');
+      keep(next);
+      if (next.now.given && next.done.length === GUESS.people) { const best = Number(this.app.loadLocalStorage('lore-guess-best')) || 0; this.guessBest = sumOf(next) > best; if (this.guessBest) this.app.saveLocalStorage('lore-guess-best', sumOf(next)); }
+      this.draw(true);
+      const done = this.main.querySelector('.lh-answer');
+      if (done) { this.move(done, 'is-fresh'); done.querySelector('.lh-main').focus({ preventScroll: true }); done.scrollIntoView({ block: 'nearest' }); return; }
+      this.move(this.main.querySelector('.lh-facts-open li'), 'is-fresh');
+      const field = this.main.querySelector('.lh-guess .lh-picker-field');
+      if (note) { field.focus({ preventScroll: true }); this.main.querySelector('.lh-guess .lh-picker-say').setText(tr('No, it is not {0}. Here is a new fact.', this.callPath(note.path))); } else this.main.querySelector('.lh-guess .lh-actions button').focus({ preventScroll: true });
+    };
+    if (now.given) this.drawTurn(box.createDiv({ cls: 'lh-box lh-answer' }), round, keep);
+    else {
+      const head = box.createDiv({ cls: 'lh-guess-head' });
+      head.createEl('h2', { text: tr('Who is it?') });
+      head.createEl('strong', { cls: 'lh-worth', text: tr('A right answer now: +{0}', worthOf(step)) });
+      const { say } = this.namePicker(box, { label: tr('Type a name, then pick it from the list'), items: people, none: tr('No character has this name. Try fewer letters.'),
+        pick: note => { if (now.wrong.includes(note.path)) return say.setText(tr('You tried this name already.')); tell(note); } });
+      const go = box.createDiv({ cls: 'lh-actions' });
+      if (!last) go.createEl('button', { text: tr('Next fact (−{0})', GUESS.minus) }).onclick = () => tell(null);
+      go.createEl('button', { text: tr('Show the answer') }).onclick = () => tell(null, true);
+      go.createSpan({ cls: 'lh-soft', text: last ? tr('This is the last fact. After a wrong name you see the answer.') : tr('A wrong name opens the next fact and costs {0} points.', GUESS.minus) });
+    }
+    const wrong = now.wrong.filter(Boolean);
+    if (wrong.length) {
+      const names = box.createEl('ul', { cls: 'lh-wrong', attr: { 'aria-label': tr('Wrong names') } });
+      for (const path of wrong) { const li = names.createEl('li'); this.drawIcon(li, 'x'); li.createSpan({ text: this.callPath(path) }); }
+    }
+    box.createEl('h2', { text: now.given ? tr('All the facts') : tr('Facts so far') });
+    const open = now.given ? now.hints.length : step + 1, list = box.createEl('ol', { cls: 'lh-facts-open', attr: { reversed: '' } });
+    for (let i = open - 1; i >= 0; i--) { const li = list.createEl('li', { attr: { value: String(i + 1) } }); li.createSpan({ cls: 'lh-fact-no', text: String(i + 1), attr: { 'aria-hidden': 'true' } }); li.createSpan({ text: now.hints[i] }); } // the newest stands next to the field
+    if (lang !== 'en') inner.createEl('p', { cls: 'lh-soft lh-foot', text: tr('The notes themselves are in English.') });
+  }
+
+  /** The end of one turn: who it was, and what it brought. */
+  drawTurn(box, round, keep) {
+    const { path, given } = round.now, note = this.data.notes.find(n => n.path === path), right = given === 'right';
+    this.answerPhoto(box, path);
+    const text = box.createDiv();
+    text.createEl('h2', { text: tr(right ? 'Right! It is {0}.' : 'Not this time. It is {0}.', this.callPath(path)), attr: { role: 'status' } });
+    text.createEl('p', { text: plainText(note.fm.summary) });
+    text.createEl('p', { cls: 'lh-soft', text: tr('Points for this character: {0}', round.done[round.done.length - 1].points) });
+    const go = text.createDiv({ cls: 'lh-actions' }), end = round.done.length >= GUESS.people;
+    go.createEl('button', { cls: 'lh-main', text: end ? tr('See the result') : tr('Next character') }).onclick = () => { keep({ ...round, now: null }); this.draw(); this.main.querySelector('h1').focus({ preventScroll: true }); };
+    go.createEl('button', { text: tr('Open the note') }).onclick = () => this.openNote(path);
+  }
+
+  /** The picture beside an answer, with its credit. Nothing when the note has none. */
+  async answerPhoto(box, path) {
+    const photo = box.createDiv({ cls: 'lh-answer-photo' }), credit = await this.photo(photo, path);
+    if (credit) photo.createSpan({ cls: 'lh-soft', text: credit }); else photo.remove();
+  }
+
+  drawResult(inner, round, all) {
+    const sum = sumOf(round), box = inner.createDiv({ cls: 'lh-guess' });
+    box.createEl('h2', { text: tr('Your result: {0} of {1}', sum, all) });
+    box.createEl('p', { cls: 'lh-soft', text: this.guessBest ? tr('Your best result so far!') : tr('Best result: {0} of {1}', Number(this.app.loadLocalStorage('lore-guess-best')) || 0, all) });
+    const list = box.createEl('ol', { cls: 'lh-result' });
+    for (const { path, points } of round.done) {
+      const li = list.createEl('li');
+      li.createEl('button', { cls: 'lh-name', text: this.callPath(path), attr: { 'data-lore': path } }).onclick = () => this.openNote(path);
+      const bar = li.createSpan({ cls: 'lh-result-bar', attr: { 'aria-hidden': 'true' } });
+      bar.createSpan().style.width = points + '%';
+      li.createEl('strong', { text: String(points) });
+    }
+    const go = box.createDiv({ cls: 'lh-actions' });
+    go.createEl('button', { cls: 'lh-main', text: tr('New game') }).onclick = () => { this.guessBest = false; this.app.saveLocalStorage('lore-guess', null); this.draw(); this.main.querySelector('h1').focus({ preventScroll: true }); };
+    go.createEl('button', { text: tr('Share my result') }).onclick = () => this.plugin.share(['home', round.game, 'guess'].filter(Boolean).join('/'), tr('One fact at a time'), { say: tr('My result in "One fact at a time" is {0} of {1}. Can you beat it?', sum, all) });
   }
 
   drawWho(inner, game) {
@@ -2262,7 +2773,7 @@ class View extends LoreView {
     this.drawGames(head, game);
     const top = inner.createDiv({ cls: 'lh-top' });
     top.createEl('h1', { text: tr('Mini-games'), attr: { tabindex: '-1' } });
-    top.createEl('p', { text: tr('Three small games about the characters. Your best results stay on this device.') });
+    top.createEl('p', { text: tr('Four small games about the characters. Your best results stay on this device.') });
     if (this.playable()) return this.playCards(inner);
     inner.createEl('p', { text: tr('We do not have enough characters from {0} for this game yet.', game) });
     inner.createEl('button', { cls: 'lh-main', text: tr('All games') }).onclick = () => this.plugin.setGame('');
@@ -3391,12 +3902,12 @@ class LinkBox extends Modal {
 
 class LoreHome extends LorePlugin {
   async onload() {
-    await super.onload();
     this.settings = readSettings(this.app);
     this.marks = readMarks(await this.loadData());
     this.trail = []; // the jumps so far: { view, key, label, to }
     this.rows = new Map(); // row -> what it is about
     this.now = {}; // what each plugin shows
+    await super.onload(); // after these: a home page that is open already is drawn at once and needs them
     const { workspace, metadataCache, vault } = this.app;
     this.registerEvent(workspace.on('lore-places', at => this.drawRow(at)));
     this.registerEvent(metadataCache.on('resolved', debounce(() => { this.seen = this.all_ = this.facts_ = this.reading = this.lives_ = null; this.refresh(); this.side.dress(); }, 1500, true)));
@@ -3417,7 +3928,7 @@ class LoreHome extends LorePlugin {
       if (!asking) this.toggleMark(file.path);
       return true;
     } });
-    for (const [id, name] of [['guide', 'Open the guide'], ['games', 'Open the mini-games'], ['who', 'Who am I?'], ['choose', 'Choose one']]) this.addCommand({ id, name: tr(name), callback: () => this.goPlay(id) });
+    for (const [id, name] of [['guide', 'Open the guide'], ['games', 'Open the mini-games'], ['who', 'Who am I?'], ['guess', 'One fact at a time'], ['choose', 'Choose one']]) this.addCommand({ id, name: tr(name), callback: () => this.goPlay(id) });
     this.ownButtons = new Map(OWN.map(([play, icon, , text]) => [this.addRibbonIcon(icon, tr(text), () => this.goPlay(play)), ownPlace(play)]));
     for (const what of ['lore-play', 'lore-tour']) this.registerEvent(workspace.on(what, () => this.nameTour()));
     this.addCommand({ id: 'search', name: tr('Search the lore'), callback: () => this.search() });

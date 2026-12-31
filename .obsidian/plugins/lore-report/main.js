@@ -5,6 +5,7 @@
  * Leads a reader step by step to a good report for the project on GitHub: what is wrong, what is new, a question, or a
  * translation. The reader picks from lists that are read live from the notes. This plugin sends nothing and never goes
  * online: its last button opens the project's own form on GitHub with the text filled in, and the reader sends it there.
+ * Without a GitHub account the reader makes a file of the report and sends it in a chat.
  * It never changes a note. What was typed is kept on this device only, until the report is sent.
  */
 const obsidian = require('obsidian');
@@ -108,6 +109,36 @@ const WORDS = {
   'A fact is wrong': ['Un fait est faux', 'В факте ошибка'],
   'A note says something that a game, an episode or a book tells differently.': ['Une note dit une chose qu\'un jeu, un épisode ou un livre raconte autrement.', 'В заметке сказано одно, а в игре, серии или книге — другое.'],
   'Nox, fact 5 says he was born about 750. Episode X gives another age.': ['Nox, fait 5 : la note dit qu\'il est né vers 750. L\'épisode X donne un autre âge.', 'Нокс, факт 5: в заметке сказано, что он родился около 750 года. В серии X возраст другой.'],
+  'A source is weak': ['Une source est peu fiable', 'Ненадёжный источник'],
+  'A source is unreliable, or does not say what the note claims.': ['Une source n\'est pas fiable, ou ne dit pas ce que la note affirme.', 'Источнику нельзя доверять, или в нём нет того, что сказано в заметке.'],
+  'This page says it happened in season 2, but gives no episode. The episode I watched shows something else.': ['Cette page dit que cela se passe dans la saison 2, sans citer d\'épisode. L\'épisode que j\'ai vu montre autre chose.', 'На этой странице сказано, что это было во втором сезоне, но серия не указана. В самой серии показано другое.'],
+  'Which source?': ['Quelle source ?', 'Какой источник?'],
+  'Its name or a link.': ['Son nom ou un lien.', 'Название или ссылка.'],
+  'Leave empty if it is about this source everywhere.': ['Laissez vide si cela concerne cette source partout.', 'Оставьте пустым, если речь об этом источнике в целом.'],
+  'What is wrong with it?': ['Quel est le problème ?', 'Что с ним не так?'],
+  'It is not believable': ['Elle n\'est pas crédible', 'Он не вызывает доверия'],
+  'It does not say this': ['Elle ne dit pas cela', 'В нём этого нет'],
+  'It gives no source of its own': ['Elle ne cite aucune source', 'Он сам не указывает источников'],
+  'It has many mistakes': ['Elle contient beaucoup d\'erreurs', 'В нём много ошибок'],
+  'It copies another site': ['Elle copie un autre site', 'Он копирует другой сайт'],
+  'It shows a fan theory as a fact': ['Elle présente une théorie de fan comme un fait', 'Теория фанатов выдана за факт'],
+  'It was made by AI without checking': ['Elle a été écrite par une IA sans vérification', 'Текст создан ИИ, и его никто не проверил'],
+  'Something else': ['Autre chose', 'Другое'],
+  'Show us an example': ['Donnez-nous un exemple', 'Приведите пример'],
+  'What does the source say, and what shows that it is wrong? Judge the information, not the people behind it.': ['Que dit la source, et qu\'est-ce qui montre que c\'est faux ? Jugez l\'information, pas les personnes.', 'Что сказано в источнике и почему это неверно? Оценивайте сведения, а не людей.'],
+  'What should we do?': ['Que devons-nous faire ?', 'Что нам сделать?'],
+  'Find a better source': ['Trouver une meilleure source', 'Найти источник получше'],
+  'Remove it from this fact': ['La retirer de ce fait', 'Убрать его из этого факта'],
+  'Stop using it from now on': ['Ne plus l\'utiliser à l\'avenir', 'Больше на него не ссылаться'],
+  'Remove everything that comes from it': ['Retirer tout ce qui vient d\'elle', 'Удалить всё, что взято из него'],
+  'Do you know a better source?': ['Connaissez-vous une meilleure source ?', 'Знаете источник получше?'],
+  'This is a request, not a vote. We check the source first and then decide. A fact can stay if a better source is found.': ['C\'est une demande, pas un vote. Nous vérifions d\'abord la source, puis nous décidons. Un fait peut rester si une meilleure source est trouvée.', 'Это просьба, а не голосование. Сначала мы проверим источник, потом решим. Если найдётся источник получше, факт может остаться.'],
+  'Source': ['Source', 'Источник'],
+  'What is wrong with it': ['Le problème', 'Что с ним не так'],
+  'What we should do': ['Ce qu\'il faut faire', 'Что сделать'],
+  'Example': ['Exemple', 'Пример'],
+  'A better source': ['Une meilleure source', 'Источник получше'],
+  'Weak source: {0}': ['Source peu fiable : {0}', 'Ненадёжный источник: {0}'],
   'A typo or a dead link': ['Une faute ou un lien mort', 'Опечатка или нерабочая ссылка'],
   'A word is misspelled, or a link does not open.': ['Un mot est mal écrit, ou un lien ne s\'ouvre pas.', 'Слово написано с ошибкой, или ссылка не открывается.'],
   'In this note the link to the official page does not open.': ['Dans cette note, le lien vers la page officielle ne s\'ouvre pas.', 'В этой заметке не открывается ссылка на официальную страницу.'],
@@ -221,12 +252,25 @@ const WORDS = {
   'What you typed is kept on this device only.': ['Ce que vous tapez reste sur cet appareil.', 'Набранный текст хранится только на этом устройстве.'],
   'Check and send': ['Vérifier et envoyer', 'Проверить и отправить'],
   'This is what will stand on GitHub. Nothing is sent yet.': ['Voici ce qui figurera sur GitHub. Rien n\'est encore envoyé.', 'Так обращение будет выглядеть на GitHub. Пока ничего не отправлено.'],
+  'View all reports': ['Voir tous les signalements', 'Все обращения'],
+  'View all reports on GitHub': ['Voir tous les signalements sur GitHub', 'Все обращения на GitHub'],
   'Open on GitHub': ['Ouvrir sur GitHub', 'Открыть на GitHub'],
+  'Send in a chat': ['Envoyer dans un chat', 'Отправить в чат'],
+  'No GitHub account? "Send in a chat" makes a file with the whole report. Whoever gets it can create the issue with one link.': ['Pas de compte GitHub ? « Envoyer dans un chat » crée un fichier avec tout le signalement. La personne qui le reçoit peut créer l\'issue grâce à un lien.', 'Нет учётной записи GitHub? Кнопка «Отправить в чат» создаст файл со всем обращением. Тот, кто его получит, сможет создать обращение на GitHub по ссылке из файла.'],
+  'The file is saved. Drag it into a chat with someone who can pass it on.': ['Le fichier est enregistré. Glissez-le dans un chat avec quelqu\'un qui peut le transmettre.', 'Файл сохранён. Перетащите его в чат с тем, кто сможет передать обращение нам.'],
+  'A file cannot be saved here, so the text is copied. Paste it into the chat.': ['Impossible d\'enregistrer un fichier ici, le texte est donc copié. Collez-le dans le chat.', 'Сохранить файл здесь нельзя, поэтому текст скопирован. Вставьте его в чат.'],
+  'As a file for a chat it can stay whole.': ['Dans un fichier pour un chat, il peut rester entier.', 'В файле для чата его можно оставить целиком.'],
+  'A report for KrosmozLorePoint': ['Un signalement pour KrosmozLorePoint', 'Обращение для KrosmozLorePoint'],
+  'Pass it on': ['À transmettre', 'Как передать обращение'],
+  'Do you have a GitHub account? This link opens our form with everything filled in. Read it once more and press the button at the bottom.': ['Vous avez un compte GitHub ? Ce lien ouvre notre formulaire déjà rempli. Relisez une fois et appuyez sur le bouton du bas.', 'У вас есть учётная запись GitHub? Эта ссылка откроет нашу форму, где всё уже заполнено. Перечитайте текст и нажмите кнопку внизу.'],
+  'Create the issue on GitHub': ['Créer l\'issue sur GitHub', 'Создать обращение на GitHub'],
+  'This report is too long for the link. Open the form, then paste the text above into the big box, or drag this file into it.': ['Ce signalement est trop long pour le lien. Ouvrez le formulaire, puis collez le texte ci-dessus dans la grande zone, ou glissez-y ce fichier.', 'Это обращение слишком длинное для ссылки. Откройте форму и вставьте текст выше в большое поле или перетащите туда этот файл.'],
+  'Open the form on GitHub': ['Ouvrir le formulaire sur GitHub', 'Открыть форму на GitHub'],
   'Copy the text': ['Copier le texte', 'Скопировать текст'],
   'The text is copied.': ['Le texte est copié.', 'Текст скопирован.'],
   'See what is already reported': ['Voir ce qui est déjà signalé', 'Посмотреть, о чём уже сообщили'],
   'You need a free GitHub account. On GitHub, read it once more and press the button at the bottom to send.': ['Il faut un compte GitHub gratuit. Sur GitHub, relisez une fois et appuyez sur le bouton du bas pour envoyer.', 'Нужна бесплатная учётная запись GitHub. На GitHub перечитайте текст и нажмите кнопку внизу, чтобы отправить.'],
-  'A picture? Drag or paste it into the big box on GitHub.': ['Une image ? Glissez-la ou collez-la dans la grande zone sur GitHub.', 'Есть картинка? Перетащите или вставьте её в большое поле на GitHub.'],
+  'A picture? Drag or paste it into the big box on GitHub, or send it in the chat beside the file.': ['Une image ? Glissez-la ou collez-la dans la grande zone sur GitHub, ou envoyez-la dans le chat avec le fichier.', 'Есть картинка? Перетащите или вставьте её в большое поле на GitHub либо отправьте в чат вместе с файлом.'],
   'A screenshot from a game is fine, without player names or chat. Scans of books and comics and pieces of episodes are not.': ['Une capture d\'écran d\'un jeu convient, sans noms de joueurs ni chat. Les scans de livres et de BD et les extraits d\'épisodes, non.', 'Снимок экрана из игры подойдёт, если на нём нет имён игроков и чата. Сканы книг и комиксов и фрагменты серий присылать нельзя.'],
   'Your text is too long for the link. The button copies it. Paste it into the big box on GitHub.': ['Votre texte est trop long pour le lien. Le bouton le copie. Collez-le dans la grande zone sur GitHub.', 'Текст слишком длинный для ссылки. Кнопка скопирует его. Вставьте его в большое поле на GitHub.'],
   'Copying did not work. Select this text and copy it yourself.': ['La copie n\'a pas marché. Sélectionnez ce texte et copiez-le vous-même.', 'Скопировать не получилось. Выделите этот текст и скопируйте его сами.'],
@@ -272,13 +316,13 @@ const WORDS = {
   'This is too long for one issue. Please shorten it.': ['C\'est trop long pour une seule issue. Merci de raccourcir.', 'Для одного обращения это слишком много. Пожалуйста, сократите текст.'],
   'Send this section: {0}': ['Envoyer cette section : {0}', 'Отправить раздел: {0}'],
   'Pick what fits': ['Choisissez ce qui convient', 'Выберите подходящее'],
-  'Thirteen ways to help, in four groups. Each card shows an example.': ['Treize façons d\'aider, en quatre groupes. Chaque carte montre un exemple.', 'Тринадцать способов помочь в четырёх группах. На каждой карточке есть пример.'],
+  'Fourteen ways to help, in four groups. Each card shows an example.': ['Quatorze façons d\'aider, en quatre groupes. Chaque carte montre un exemple.', 'Четырнадцать способов помочь в четырёх группах. На каждой карточке есть пример.'],
   'Not sure which one?': ['Vous hésitez ?', 'Не знаете, что выбрать?'],
   'Type a word, such as "typo" or "name". Only the cards that fit stay.': ['Tapez un mot, comme « faute » ou « nom ». Seules les cartes qui conviennent restent.', 'Введите слово, например «опечатка» или «имя». Останутся только подходящие карточки.'],
   'Choose from lists': ['Choisissez dans des listes', 'Выбирайте из списков'],
   'The note, the fact and the work are lists. You only type what you want to say.': ['La note, le fait et l\'œuvre sont des listes. Vous ne tapez que ce que vous voulez dire.', 'Заметку, факт и произведение можно выбрать из списка. Писать нужно только то, что вы хотите рассказать.'],
   'You send it yourself': ['C\'est vous qui envoyez', 'Отправляете вы сами'],
-  'The button opens GitHub with everything filled in. Nothing leaves this page before that.': ['Le bouton ouvre GitHub avec tout déjà rempli. Rien ne quitte cette page avant cela.', 'Кнопка открывает GitHub с уже заполненной формой. До этого с этой страницы ничего не уходит.'],
+  'One button opens GitHub with everything filled in. Without an account, send the report as a file in a chat. Nothing leaves this page before that.': ['Un bouton ouvre GitHub avec tout déjà rempli. Sans compte, envoyez le signalement comme fichier dans un chat. Rien ne quitte cette page avant cela.', 'Одна кнопка открывает GitHub с уже заполненной формой. Если учётной записи нет, отправьте обращение файлом в чат. До этого с этой страницы ничего не уходит.'],
 };
 
 /* ------------------------------------------------------------------ Logic that all lore plugins share */
@@ -729,6 +773,8 @@ const GROUPS = [['wrong', 'Something is wrong'], ['new', 'I know something new']
 const CASES = [
   { id: 'wrong', group: 'wrong', form: '1-mistake', icon: 'ban', name: 'A fact is wrong', what: 'A note says something that a game, an episode or a book tells differently.',
     example: 'Nox, fact 5 says he was born about 750. Episode X gives another age.', fields: ['note', 'fact', 'part', 'says', 'work', 'where'], needed: ['note', 'says'] },
+  { id: 'weak', group: 'wrong', form: '1-mistake', icon: 'library', name: 'A source is weak', what: 'A source is unreliable, or does not say what the note claims.',
+    example: 'This page says it happened in season 2, but gives no episode. The episode I watched shows something else.', fields: ['weak', 'note', 'fact', 'flaw', 'says', 'ask', 'better'], needed: ['weak', 'flaw', 'says', 'ask'] },
   { id: 'typo', group: 'wrong', form: '1-mistake', icon: 'type', name: 'A typo or a dead link', what: 'A word is misspelled, or a link does not open.',
     example: 'In this note the link to the official page does not open.', fields: ['note', 'says'], needed: ['note', 'says'] },
   { id: 'picture', group: 'wrong', form: '1-mistake', icon: 'image', name: 'A picture is wrong', what: 'A picture shows someone else, or its credit is missing.',
@@ -760,6 +806,9 @@ const caseOf = id => CASES.find(c => c.id === id);
 const PARTS = [['what', 'What it says'], ['who', 'The person'], ['why', 'The reason'], ['when', 'The date'], ['source', 'The source']];
 const SOURCE_KINDS = [['official', 'Official: something Ankama published'], ['staff', 'Staff: said by someone who works or worked at Ankama'], ['reported', 'Reported: a wiki or the press'], ['community', 'Community: a fan theory or opinion'], ['unsure', 'I am not sure']];
 const SEEN = [['yes', 'Yes'], ['no', 'No, I read about it somewhere else']];
+/** What can be wrong with a source, and what a reader can ask for. `drop` needs a chosen fact. */
+const FLAWS = [['trust', 'It is not believable'], ['notsaid', 'It does not say this'], ['nosource', 'It gives no source of its own'], ['mistakes', 'It has many mistakes'], ['copy', 'It copies another site'], ['theory', 'It shows a fan theory as a fact'], ['ai', 'It was made by AI without checking'], ['other', 'Something else']];
+const ASKS = [['better', 'Find a better source'], ['drop', 'Remove it from this fact'], ['stop', 'Stop using it from now on'], ['purge', 'Remove everything that comes from it']];
 const LANGUAGES = [['fr', 'French'], ['ru', 'Russian'], ['other', 'Another language']];
 const NAME_FROM = [['game', 'The game text'], ['dub', 'The dub of the series'], ['book', 'A book or comic'], ['own', 'My own suggestion']];
 const DEVICES = [['obsidian-pc', 'Obsidian on a computer'], ['obsidian-phone', 'Obsidian on a phone'], ['web-pc', 'The website on a computer'], ['web-phone', 'The website on a phone']];
@@ -814,6 +863,9 @@ function reportText(c, draft, about = '') {
   const fact = note && c.fields.includes('fact') && draft.fact || null;
   add(tr('Note'), note);
   if (fact) add(tr('Fact {0}', fact.n), plainText(fact.what));
+  add(tr('Source'), has('weak'));
+  add(tr('What is wrong with it'), shown(FLAWS, has('flaw')));
+  add(tr('What we should do'), has('ask') === 'drop' && !fact ? '' : shown(ASKS, has('ask')));
   add(tr('Part'), fact ? shown(PARTS, has('part')) : ''); // a part belongs to a fact
   add(tr('Still missing'), fact ? shown(PARTS, has('gap')) : '');
   add(tr('Picture'), has('picture') && asText(draft.pictureAt) ? `${has('picture')} (${pageLinks(asText(draft.pictureAt)).github})` : has('picture')); // with the link to the file
@@ -826,12 +878,13 @@ function reportText(c, draft, about = '') {
   add(tr('What differs'), has('differs'));
   add(tr('Kind of source'), shown(SOURCE_KINDS, has('sourceKind')));
   add(tr('Saw the original'), shown(SEEN, has('seen')));
-  const main = [lines.join('\n'), has('says'), c.id === 'whole' ? translationText(draft.cut || [], draft.pieces || {}) : ''].filter(Boolean).join('\n\n');
-  const check = [c.fields.includes('work') ? asText(draft.work) : '', has('where')].filter(Boolean).join(', ');
+  const main = [lines.join('\n'), c.id === 'weak' && has('says') ? `**${tr('Example')}:** ${has('says')}` : has('says'), c.id === 'whole' ? translationText(draft.cut || [], draft.pieces || {}) : ''].filter(Boolean).join('\n\n');
+  const check = [c.fields.includes('work') ? asText(draft.work) : '', has('where'), has('better')].filter(Boolean).join(', ');
   const links = note ? pageLinks(draft.note, fact ? fact.n : '') : null;
   const tail = links ? `\n\n${tr('On the website')}: ${links.site}\n${tr('On GitHub')}: ${links.github}` : '';
-  const name = note ? fact ? tr('{0}, fact {1}', note, fact.n) : note : c.id === 'tool' ? has('tool') : firstWords(has('says'), 60);
-  return { title: (FORM[lang] ? `[${lang.toUpperCase()}] ` : TITLE[c.form]) + name, about: name, body: main + tail, check, full: main + (check ? `\n\n**${tr('Where to check')}:** ${check}` : '') + tail };
+  const spot = fact ? tr('{0}, fact {1}', note, fact.n) : note, weak = c.id === 'weak';
+  const name = weak ? tr('Weak source: {0}', firstWords(has('weak'), 60)) + (spot ? ` (${spot})` : '') : spot || (c.id === 'tool' ? has('tool') : firstWords(has('says'), 60));
+  return { title: (FORM[lang] ? `[${lang.toUpperCase()}] ` : weak ? '' : TITLE[c.form]) + name, about: name, body: main + tail, check, full: main + (check ? `\n\n**${tr(weak ? 'A better source' : 'Where to check')}:** ${check}` : '') + tail };
 }
 
 /**
@@ -866,8 +919,26 @@ function reportUrl(c, draft, about = '') {
   return { url: pasted.length <= LIMIT ? pasted : make(tr('Paste your text here.'), true), pasted: true, full: text.full };
 }
 
+/**
+ * The report as a file for a chat, for readers without a GitHub account: { name, text }. It holds the same words as on GitHub,
+ * and ends with the link to the filled-in form, so that whoever gets it can make the issue in one step.
+ */
+function reportFile(c, draft, about = '') {
+  const text = reportText(c, draft, about), form = reportUrl(c, draft, about);
+  const clean = words => asText(words).replace(/[\\/:*?"<>|#^[\]\p{Cc}]/gu, ' ').replace(/\s+/g, ' ').replace(/^[ .]+|[ .]+$/g, '');
+  const words = text.full.replace(/([^\n])\n(?=[^\n])/g, '$1  \n'); // Markdown would join these lines into one
+  const link = form.url.replace(/[!'()*]/g, ch => inAddress(ch)); // a bracket could end the link too early
+  const how = form.pasted
+    ? [tr('This report is too long for the link. Open the form, then paste the text above into the big box, or drag this file into it.'), `[${tr('Open the form on GitHub')}](<${link}>)`]
+    : [tr('Do you have a GitHub account? This link opens our form with everything filled in. Read it once more and press the button at the bottom.'), `[${tr('Create the issue on GitHub')}](<${link}>)`];
+  return { name: `KrosmozLorePoint - ${firstWords(clean(text.about) || clean(tr(c.name)), 70)}.md`,
+    text: [`# ${text.title}`, `*${tr('A report for KrosmozLorePoint')}: ${tr(c.name)}*`, words, '---', `## ${tr('Pass it on')}`, ...how].join('\n\n') + '\n' };
+}
+
+/** Everything that is reported and still open, on GitHub. */
+const allReportsUrl = `${REPO}/issues`;
 /** GitHub's own search for open issues that name this note. */
-const seenUrl = name => `${REPO}/issues?q=${encodeURIComponent(`is:issue is:open "${name}"`)}`;
+const seenUrl = name => `${REPO}/issues?q=${encodeURIComponent(`is:issue is:open "${name.replace(/"/g, '')}"`)}`;
 
 /** What was typed, as one text to keep on this device. Nothing typed gives ''. */
 function packDraft(draft) {
@@ -913,8 +984,8 @@ function unpackDrafts(text, paths) {
 }
 /** Would it be a pity to lose this report? Words were typed, or a whole note is being translated. */
 const worthKeeping = draft => ['says', 'name', 'line', 'differs', 'where', 'other'].some(id => asText(draft[id]).trim()) || (draft.id === 'whole' && !!linesKey(draft));
-const logic = { WORDS, tr, speak: code => { lang = code; }, FORM, LIMIT, MOST, QUOTE, GROUPS, CASES, caseOf, PARTS, SOURCE_KINDS, SEEN, LANGUAGES, NAME_FROM, DEVICES, WHAT, TOOLS,
-  missingOf, countWords, pageLinks, worksOf, reportText, reportUrl, seenUrl, packDraft, unpackDraft, packDrafts, unpackDrafts, worthKeeping, linesKey, packLines, unpackLines, noWeb, piecesOf, keyOf, doneOf, splitFilled, translationText };
+const logic = { WORDS, tr, speak: code => { lang = code; }, FORM, LIMIT, MOST, QUOTE, GROUPS, CASES, caseOf, PARTS, SOURCE_KINDS, SEEN, LANGUAGES, NAME_FROM, DEVICES, WHAT, FLAWS, ASKS, TOOLS,
+  missingOf, countWords, pageLinks, worksOf, reportText, reportUrl, reportFile, seenUrl, allReportsUrl, packDraft, unpackDraft, packDrafts, unpackDrafts, worthKeeping, linesKey, packLines, unpackLines, noWeb, piecesOf, keyOf, doneOf, splitFilled, translationText };
 
 /* ------------------------------------------------------------------ The screen */
 
@@ -1202,6 +1273,9 @@ class View extends LoreView {
   fillBar(bar) {
     this.searchField(bar, tr('Find a way to help'));
     bar.createEl('button', { cls: 'lr-main', text: tr('Start again') }).onclick = () => this.restart();
+    const all = bar.createEl('button', { cls: 'lr-all', text: tr('View all reports'), attr: { 'aria-label': tr('View all reports on GitHub') } });
+    this.drawIcon(all, 'external-link');
+    all.onclick = () => window.open(allReportsUrl, '_blank', 'noopener');
   }
 
   found() { this.step = 1; this.draw(); }
@@ -1301,7 +1375,7 @@ class View extends LoreView {
     const id = inside && /^[\w-]+$/.test(was.id || '') ? was.id : '', box = inside && was.closest('[data-field]'), at = inside && typeof was.selectionStart === 'number' ? [was.selectionStart, was.selectionEnd] : null;
     this.draw(true);
     if (!inside) return;
-    const el = (id && this.main.querySelector('#' + id)) || (box && this.main.querySelector(`[data-field="${box.dataset.field}"] :is(select, input, textarea, button)`)) || this.main.querySelector('h1');
+    const el = (id && this.main.querySelector('#' + id)) || (box && this.main.querySelector(`[data-field="${box.dataset.field}"] :is(select, input, textarea, button)`)) || (box && this.main.querySelector(`button[data-field="${box.dataset.field}"]`)) || this.main.querySelector('h1');
     if (!el) return;
     el.focus({ preventScroll: true });
     if (at && el.setSelectionRange) try { el.setSelectionRange(at[0], at[1]); } catch (error) { /* a field that has no cursor */ }
@@ -1340,6 +1414,7 @@ class View extends LoreView {
     this.draft[id] = value;
     if (id === 'language') this.attach();
     if (id === 'fact') Object.assign(this.draft, { gap: '', part: '' }); // they belonged to the fact before
+    this.freeAsk();
     if (id === 'picture') this.draft.pictureAt = (this.pictureAt || {})[value] || '';
     this.asked = false;
     this.keep();
@@ -1349,10 +1424,14 @@ class View extends LoreView {
     if (el) el.focus({ preventScroll: true });
   }
 
+  /** "Remove it from this fact" cannot be asked without a fact. */
+  freeAsk() { if (this.draft.ask === 'drop' && !this.draft.fact) this.draft.ask = ''; }
+
   pickNote(path) {
     if (this.draft.note !== path) {
       this.saveLines(); // the lines of the note that is left stay on the device
       Object.assign(this.draft, { note: path, fact: null, gap: '', part: '', picture: '', pictureAt: '', skip: [] });
+      this.freeAsk();
       this.attach();
     }
     this.facts = this.pictures = this.cut = null;
@@ -1376,6 +1455,7 @@ class View extends LoreView {
     const back = step < this.step;
     this.step = step;
     this.failedCopy = false;
+    this.told = '';
     this.draw();
     const head = this.main.querySelector('h1');
     if (!head) return; // not drawn yet
@@ -1486,6 +1566,7 @@ class View extends LoreView {
 
   drawFields(inner, c) {
     if (c.id === 'whole') inner.createEl('p', { cls: 'lr-told', text: tr('We are starting to collect translations. Yours waits in its issue until the place for it is built.') });
+    if (c.id === 'weak') inner.createEl('p', { cls: 'lr-told', text: tr('This is a request, not a vote. We check the source first and then decide. A fact can stay if a better source is found.') });
     const form = inner.createDiv({ cls: 'lr-form' });
     // A field that hangs on another one comes when that one is filled, so the page never asks for what it cannot take yet.
     const waits = id => (['fact', 'picture', 'pieces'].includes(id) && !this.draft.note) || (['part', 'gap'].includes(id) && !this.draft.fact) || (id === 'pieces' && !this.draft.language);
@@ -1531,9 +1612,10 @@ class View extends LoreView {
   }
 
   labelOf(id) {
+    if (id === 'says' && this.draft.id === 'weak') return tr('Show us an example');
     return tr({ note: 'Which note?', fact: 'Which fact?', part: 'Which part of the fact?', gap: 'What is missing?', picture: 'Which picture?', work: 'Which work does it come from?', where: 'Where exactly?',
       sourceKind: 'What kind of source is it?', seen: 'Did you see the original yourself?', language: 'Which language?', other: 'Which one?', name: 'The name in that language', nameFrom: 'Where does the name come from?',
-      line: 'The line, as it is said', differs: 'What differs?', tool: 'Where is the problem?', device: 'Where do you use it?', says: 'What do you want to say?', pieces: 'Translation' }[id]);
+      line: 'The line, as it is said', differs: 'What differs?', tool: 'Where is the problem?', device: 'Where do you use it?', says: 'What do you want to say?', weak: 'Which source?', flaw: 'What is wrong with it?', ask: 'What should we do?', better: 'Do you know a better source?', pieces: 'Translation' }[id]);
   }
 
   /** One field, with a name a screen reader can say: a label for its control, or a named group where there is no single control. */
@@ -1570,7 +1652,12 @@ class View extends LoreView {
     const named = list => list.map(([value, text]) => [value, tr(text)]);
     const needsNote = () => { if (!this.draft.note) hint(tr('Choose the note first.')); return !!this.draft.note; };
     const fill = () => {
+    if (id === 'note' && c.id === 'weak' && !this.draft.note) hint(tr('Leave empty if it is about this source everywhere.'));
     if (id === 'note') return this.drawNote(box, c, fid);
+    if (id === 'weak') { typed('input'); return hint(tr('Its name or a link.')); }
+    if (id === 'better') { typed('input'); return hint(tr('Leave empty if you do not know.')); }
+    if (id === 'flaw') return select(named(FLAWS));
+    if (id === 'ask') return select(named(ASKS.filter(([ask]) => ask !== 'drop' || this.draft.fact)));
     if (id === 'work') return this.drawWork(box, fid);
     if (id === 'pieces') return this.drawWhole(box);
     if (id === 'fact') {
@@ -1607,7 +1694,7 @@ class View extends LoreView {
     if (id === 'where') { typed('input'); return hint(tr('Season and episode, chapter, page or quest. A link is fine too.')); }
     if (id === 'name') return typed('input', this.draft.language && this.draft.language !== 'other' ? { lang: this.draft.language } : {});
     typed('textarea', id === 'says' ? { placeholder: tr(c.example) } : {});
-    if (id === 'says') hint(tr('In your own words. Short is fine.'));
+    if (id === 'says') hint(tr(c.id === 'weak' ? 'What does the source say, and what shows that it is wrong? Judge the information, not the people behind it.' : 'In your own words. Short is fine.'));
     };
     fill();
     return box;
@@ -1717,6 +1804,39 @@ class View extends LoreView {
     return { ...this.draft, cut, pieces: splitFilled(cut, this.draft.pieces || {}).live };
   }
 
+  /** The Obsidian app on a phone: it cannot save a file for the reader. */
+  onApp() { return !!(obsidian.Platform && obsidian.Platform.isMobileApp); }
+
+  saveFile(file) {
+    const doc = this.contentEl.ownerDocument, url = URL.createObjectURL(new Blob([file.text], { type: 'text/markdown' }));
+    const a = doc.body.createEl('a', { href: url, attr: { download: file.name } });
+    a.click();
+    a.remove();
+    window.setTimeout(() => URL.revokeObjectURL(url), 60000);
+  }
+
+  /** The report as a file: a phone opens its own share window, a computer saves it. This plugin sends nothing itself. */
+  async sendFile(file) {
+    const nav = window.navigator;
+    let told = null;
+    this.failedCopy = false;
+    if (nav.share && nav.canShare && window.matchMedia('(pointer: coarse)').matches) {
+      const name = /Android/.test(nav.userAgent) ? file.name.replace(/\.md$/, '.txt') : file.name; // Chrome on Android shares .txt, but not .md
+      const files = [new File([file.text], name, { type: 'text/plain' })];
+      try { if (nav.canShare({ files })) { await nav.share({ files }); told = ''; } }
+      catch (error) { if (error.name === 'AbortError') return; } // the reader closed the window
+    }
+    if (told === null) {
+      if (!this.onApp()) { this.saveFile(file); told = tr('The file is saved. Drag it into a chat with someone who can pass it on.'); }
+      else try { await nav.clipboard.writeText(file.text); told = tr('A file cannot be saved here, so the text is copied. Paste it into the chat.'); }
+      catch (error) { this.failedCopy = true; }
+    }
+    if (this.step !== 3 || this.tour) return; // the reader went on meanwhile
+    this.told = told || '';
+    if (!this.failedCopy) this.asked = 'new';
+    this.redraw();
+  }
+
   drawSend(inner, c) {
     const about = c.fields.includes('note') && this.draft.note ? this.callPath(this.draft.note) : '';
     const draft = this.ready(c), text = reportText(c, draft, about), link = reportUrl(c, draft, about);
@@ -1740,11 +1860,11 @@ class View extends LoreView {
         const tick = row.createEl('input', { attr: { type: 'checkbox' } });
         tick.checked = !skip.includes(section);
         row.appendText(tr('Send this section: {0}', section || tr('Name and summary')));
-        tick.onchange = () => { this.draft.skip = tick.checked ? skip.filter(s => s !== section) : [...skip, section]; this.keep(); this.redraw(); };
+        tick.onchange = () => { this.draft.skip = tick.checked ? skip.filter(s => s !== section) : [...skip, section]; this.told = ''; this.keep(); this.redraw(); };
       }
     }
     if (empty) inner.createEl('p', { cls: 'lr-warn', text: tr('No line is chosen to send. Tick a section, or go back and translate a line.'), attr: { role: 'alert' } });
-    if (long) inner.createEl('p', { cls: 'lr-warn', text: tr(c.id === 'whole' ? 'This is too long for one issue. Send fewer sections at a time.' : 'This is too long for one issue. Please shorten it.'), attr: { role: 'alert' } });
+    if (long) inner.createEl('p', { cls: 'lr-warn', text: tr(c.id === 'whole' ? 'This is too long for one issue. Send fewer sections at a time.' : 'This is too long for one issue. Please shorten it.') + (empty ? '' : ' ' + tr('As a file for a chat it can stay whole.')), attr: { role: 'alert' } });
     if (link.pasted && !long) inner.createEl('p', { cls: 'lr-warn', text: tr('Your text is too long for the link. The button copies it. Paste it into the big box on GitHub.') });
     if (window.navigator.onLine === false) inner.createEl('p', { cls: 'lr-warn', text: tr('GitHub needs the internet. You can copy the text now and send it later.') });
     const go = inner.createDiv({ cls: 'lr-actions' });
@@ -1759,14 +1879,16 @@ class View extends LoreView {
       try { await window.navigator.clipboard.writeText(text.full); this.failedCopy = false; if (!quiet) { said.setText('✓ ' + tr('The text is copied.')); this.move(said, 'is-new'); } }
       catch (error) { this.failedCopy = true; if (said.isConnected !== false) own(!quiet); else if (this.step === 3 && !this.tour) this.redraw(); } // the page was drawn again meanwhile
     };
+    if (this.told) said.setText('✓ ' + this.told);
     if (this.failedCopy) own(false);
     if (!long && !empty) {
       const open = go.createEl('a', { cls: 'lr-main lr-open', text: tr('Open on GitHub'), href: link.url, attr: { target: '_blank', rel: 'noopener' } });
       open.onclick = () => { if (link.pasted) copy(true); this.asked = 'new'; window.setTimeout(() => { if (this.step === 3 && !this.tour) this.redraw(); }, 800); };
       open.onauxclick = ev => { if (ev.button === 1) open.onclick(); }; // a middle click opens it in another tab: the text is copied all the same
     }
+    if (!empty) go.createEl('button', { cls: 'lr-chat', text: tr('Send in a chat'), attr: { 'data-field': 'chat' } }).onclick = () => this.sendFile(reportFile(c, draft, about));
     go.createEl('button', { text: tr('Copy the text') }).onclick = () => copy();
-    if (about) this.web(go, tr('See what is already reported'), seenUrl(baseName(this.draft.note).replace(/ \(quest\)$/, ''))).addClass('lr-see'); // by the English name: every report carries the link to its note
+    if (about || c.id === 'weak') this.web(go, tr('See what is already reported'), c.id === 'weak' ? seenUrl(asText(this.draft.weak)) : seenUrl(baseName(this.draft.note).replace(/ \(quest\)$/, ''))).addClass('lr-see'); // by the English name: every report carries the link to its note
     go.createEl('button', { text: tr('Back') }).onclick = () => this.goStep(2);
     if (this.asked) {
       const box = inner.createDiv({ cls: 'lr-box lr-sent' });
@@ -1774,11 +1896,12 @@ class View extends LoreView {
       box.createEl('p', { text: tr('Did you send it?') });
       const row = box.createDiv({ cls: 'lr-actions' });
       row.createEl('button', { cls: 'lr-main', text: tr('Yes, clear it') }).onclick = () => this.sent();
-      row.createEl('button', { text: tr('Not yet, keep it') }).onclick = () => { this.asked = false; this.redraw(); };
+      row.createEl('button', { text: tr('Not yet, keep it') }).onclick = () => { this.told = ''; this.asked = false; this.redraw(); };
     }
     inner.createEl('p', { cls: 'lr-soft', text: tr('You need a free GitHub account. On GitHub, read it once more and press the button at the bottom to send.') });
+    inner.createEl('p', { cls: 'lr-soft', text: tr('No GitHub account? "Send in a chat" makes a file with the whole report. Whoever gets it can create the issue with one link.') });
     const pic = inner.createDiv({ cls: 'lr-box lr-pic' });
-    pic.createEl('p', { text: tr('A picture? Drag or paste it into the big box on GitHub.') });
+    pic.createEl('p', { text: tr('A picture? Drag or paste it into the big box on GitHub, or send it in the chat beside the file.') });
     pic.createEl('p', { cls: 'lr-soft', text: tr('A screenshot from a game is fine, without player names or chat. Scans of books and comics and pieces of episodes are not.') });
   }
 
@@ -1787,10 +1910,10 @@ class View extends LoreView {
     const at = (step, draft) => () => { this.step = step; this.draft = draft; this.asked = false; this.query = this.field.value = ''; this.draw(); };
     return {
       steps: [
-        [at(1, {}), $('.lr-cases'), tr('Pick what fits'), tr('Thirteen ways to help, in four groups. Each card shows an example.')],
+        [at(1, {}), $('.lr-cases'), tr('Pick what fits'), tr('Fourteen ways to help, in four groups. Each card shows an example.')],
         [null, $('.lr-search'), tr('Not sure which one?'), tr('Type a word, such as "typo" or "name". Only the cards that fit stay.')],
         [at(2, { id: 'wrong' }), $('.lr-form'), tr('Choose from lists'), tr('The note, the fact and the work are lists. You only type what you want to say.')],
-        [at(3, { id: 'wrong', says: tr(caseOf('wrong').example) }), $('.lr-actions'), tr('You send it yourself'), tr('The button opens GitHub with everything filled in. Nothing leaves this page before that.')],
+        [at(3, { id: 'wrong', says: tr(caseOf('wrong').example) }), $('.lr-actions'), tr('You send it yourself'), tr('One button opens GitHub with everything filled in. Without an account, send the report as a file in a chat. Nothing leaves this page before that.')],
       ],
       back: () => { [this.step, this.draft, this.asked] = home; },
     };

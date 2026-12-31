@@ -302,7 +302,7 @@ const address = spot => '#' + spot.split('/').map(encodeURIComponent).join('/').
 const spotHere = () => { try { return decodeURIComponent(location.hash.slice(1)); } catch { return ''; } };
 
 /** The page of a game has its own address, and so has the game to play: #home/WAKFU, #home/who, #home/WAKFU/who */
-const homeSpot = () => { const page = leaves.find(leaf => leaf.type === 'lore-home'); return ['home', app.loadLocalStorage('lore-game'), page && page.view && page.view.play].filter(Boolean).join('/'); };
+const homeSpot = () => { const page = leaves.find(leaf => leaf.type === 'lore-home'); return ['home', app.loadLocalStorage('lore-game'), page && page.view && page.view.play, page && page.view && page.view.shared].filter(Boolean).join('/'); };
 for (const what of ['lore-game', 'lore-play']) on(what, () => { if (front && front.type === 'lore-home') { const now = spotHere(); if (now !== homeSpot()) history[routing ? 'replaceState' : 'pushState'](null, '', address(homeSpot())); } });
 on('lore-play', () => name());
 
@@ -337,7 +337,7 @@ async function route(back = false) {
     if (key && type !== 'lore-home') await plugins['lore-home'].jump(type, key);
     else {
       const view = await plugins['lore-home'].stand(type);
-      if (type === 'lore-home' && view && (key || back)) view.setPlay(['guide', 'games', 'who', 'choose', 'facts'].find(play => rest.includes(play)) || '');
+      if (type === 'lore-home' && view && (key || back)) view.setPlay(['guide', 'games', 'who', 'guess', 'choose', 'facts'].find(play => rest.includes(play)) || '', true, rest.includes('choose') ? rest[rest.indexOf('choose') + 1] || '' : ''); // a link to "Choose one" may hold the choices of a friend
     }
   } finally { setTimeout(() => { routing = false; }, 300); }
 }

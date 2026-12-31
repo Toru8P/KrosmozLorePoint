@@ -25,7 +25,7 @@ test('the guide and the mini-games have their own buttons, and the guide leads t
   assert.ok(L.placeOf('lore-home') < L.ownPlace('guide') && L.ownPlace('guide') < L.placeOf(L.LORE[0][0]));
   const pages = L.LORE.filter(p => p[0] !== 'lore-report'); // Lore Report stands apart, after everything else
   assert.ok(L.ownPlace('games') > L.placeOf(pages.at(-1)[0]) && L.ownPlace('games') < L.placeOf('dataview'));
-  assert.deepEqual(['', 'facts', 'guide', 'games', 'who', 'choose'].map(L.ownOf), ['', '', 'guide', 'games', 'games', 'games']);
+  assert.deepEqual(['', 'facts', 'guide', 'games', 'who', 'guess', 'choose'].map(L.ownOf), ['', '', 'guide', 'games', 'games', 'games', 'games']);
   assert.deepEqual(L.WISHES.map(w => w[0]).sort(), [...L.LORE.map(p => p[0]), 'search', 'games'].sort());
   for (const text of [...L.OWN.flatMap(o => o.slice(2)), ...L.WISHES.flatMap(w => w.slice(1, 3)), ...L.KNOW.flatMap(k => k.slice(1)), ...L.TRUST.flat()]) assert.ok(L.WORDS[text], text);
   for (const page of ['index', 'fr', 'ru']) for (const [, , , at] of L.WISHES) if (at) assert.ok(read(`docs/${page}.html`).includes(`id="${at}"`), page + ' ' + at);
@@ -470,4 +470,98 @@ test('Lore Report has a card, a short name and the last button on the left, in t
   assert.match(code, /classList\.toggle\('lore-corner'/);
   assert.match(code, /classList\.toggle\('lore-warn'/);
   assert.match(code, /jump\('lore-report', at\.path, at\)/);
+});
+
+test('Choose one: the list says who was chosen over whom', () => {
+  const past = [{ won: 'b', lost: 'd' }, { won: 'b', lost: 'a' }, { won: 'a', lost: 'c' }]; // the newest first
+  assert.deepEqual(L.runsOf(past), [{ won: 'b', lost: ['d', 'a'] }, { won: 'a', lost: ['c'] }]);
+  assert.deepEqual(L.runsOf([]), []);
+  assert.deepEqual([['A'], ['A', 'B'], ['A', 'B', 'C', 'D'], ['A', 'B', 'C', 'D', 'E']].map(n => L.fewNames(n)), ['A', 'A and B', 'A, B, C and D', 'A, B, C and 2 more']);
+  L.speak('ru');
+  assert.equal(L.fewNames(['A', 'B', 'C', 'D', 'E']), 'A, B, C и ещё 2');
+  L.speak('fr');
+  assert.equal(L.fewNames(['A', 'B', 'C', 'D', 'E']), 'A, B, C et 2 autres');
+  L.speak('en');
+});
+
+test('Choose one: a link holds every choice and gives it back', () => {
+  const real = fs.readdirSync(path.join(VAULT, 'Characters')).map(name => `Characters/${name}/${name}.md`);
+  assert.equal(new Set(real.map(L.signOf)).size, real.length, 'two characters have the same signs');
+  let round = L.newRound(real), turn = 0;
+  while (round.pair.length === 2) {
+    round = L.choose(round, round.pair[++turn % 3 ? 0 : 1]);
+    const code = L.packChoices(round.past);
+    assert.match(code, /^[\w-]+$/);
+    assert.deepEqual(L.unpackChoices(code, real), round.past, 'after ' + turn);
+  }
+  const code = L.packChoices(round.past);
+  assert.ok(code.length < 130, String(code.length));
+  assert.equal(L.packChoices([]), '');
+  for (const bad of ['', 'x', 'WAKFU', code.slice(1), code + 'A', '%%%%%%%%%', undefined]) assert.equal(L.unpackChoices(bad, real), null, String(bad));
+  assert.equal(L.unpackChoices(code, real.filter(p => p !== round.champion)), null); // a note is gone
+  assert.deepEqual(L.newRound(real, '', [real[3], real[1]]).pair, [real[3], real[1]]); // the same two for a friend
+});
+
+test('One fact at a time: a wrong name opens a fact and costs points, a right one ends the turn', () => {
+  const hints = Array.from({ length: L.GUESS.facts }, (_, i) => 'fact ' + i);
+  const start = L.askGuess(L.newGuess('WAKFU'), 'yugo', hints);
+  assert.equal(L.tellGuess(start, 'yugo').done[0].points, 100);
+  let round = L.tellGuess(L.tellGuess(start, 'nox'), ''); // a wrong name, then "next fact"
+  assert.deepEqual([round.now.wrong, round.now.given, round.done.length], [['nox', ''], '', 0]);
+  round = L.tellGuess(round, 'yugo');
+  assert.deepEqual([round.now.given, round.done], ['right', [{ path: 'yugo', points: 70 }]]);
+  assert.equal(L.tellGuess(round, 'yugo'), round, 'a second click brings nothing');
+  let lost = start;
+  for (let i = 0; i < L.GUESS.facts; i++) { assert.equal(lost.now.given, ''); assert.ok(L.worthOf(i) > 0); lost = L.tellGuess(lost, 'x' + i); }
+  assert.deepEqual([lost.now.given, lost.done[0].points], ['none', 0]);
+  const left = L.leaveGuess(L.tellGuess(start, 'nox')); // gives up after one wrong name
+  assert.deepEqual([left.now.given, left.done.length, left.done[0].points], ['none', 1, 0]);
+  const over = { ...round, now: null, done: Array(L.GUESS.people).fill({ path: 'yugo', points: 70 }) };
+  assert.equal(L.sumOf(over), 350);
+  assert.ok(L.isOver(over) && !L.isOver(round));
+  const known = new Set(['yugo']);
+  assert.ok(L.sameGuess(round, 'WAKFU', known));
+  for (const bad of [null, {}, { ...round, now: { path: 'yugo' } }]) assert.equal(L.sameGuess(bad, 'WAKFU', known), null);
+  assert.equal(L.sameGuess(round, '', known), null);
+  assert.equal(L.sameGuess(round, 'WAKFU', new Set()), null);
+});
+
+test('six figures go from a laugh to tears, and another one plays each time', () => {
+  assert.equal(L.MOODS, L.GUESS.facts + 1); // one for each fact, and the tears at the end
+  assert.equal(L.FIGURES.length, 6);
+  for (const { code, draw } of L.FIGURES) {
+    const moods = [...Array(L.MOODS).keys()].map(draw), tears = moods.map(m => (m.match(/class="[lm] t"/g) || []).length);
+    assert.equal(new Set(moods).size, L.MOODS, code + ': each mood has its own drawing');
+    assert.deepEqual(tears, [0, 0, 0, 0, 0, 0, 1, 2], code + ': tears');
+    for (const m of moods) {
+      assert.doesNotMatch(m, /NaN|undefined|Infinity/, code);
+      assert.doesNotMatch(m, /(?:cx|cy|r|rx|ry|x|y)=[^"]/, code + ': values need quotes, or Obsidian cannot read the drawing');
+      assert.equal((m.match(/<g/g) || []).length, (m.match(/<\/g>/g) || []).length, code);
+    }
+  }
+  const codes = L.FIGURES.map(f => f.code), chances = codes.map((c, i) => (i + .5) / codes.length);
+  assert.deepEqual(chances.map(n => L.pickFigure('', () => n).code), codes);
+  for (const last of codes) for (const n of [...chances, 0, .999999]) assert.notEqual(L.pickFigure(last, () => n).code, last);
+  assert.deepEqual([L.moodOf(0), L.moodOf(6), L.moodOf(3, 'right'), L.moodOf(2, 'none')], [0, 6, 0, 7]);
+  assert.deepEqual([1, .5, 0].map(L.moodAfter), [0, 4, 7]);
+});
+
+test('One fact at a time: the real notes give enough characters, and no fact holds the name', () => {
+  let enough = 0;
+  for (const dir of fs.readdirSync(path.join(VAULT, 'Characters'))) {
+    const file = path.join(VAULT, 'Characters', dir, dir + '.md');
+    if (!fs.existsSync(file)) continue;
+    const text = fs.readFileSync(file, 'utf8'), prop = key => ((text.match(new RegExp(`^${key}: *(.*)$`, 'm')) || [])[1] || '').replace(/^["']|["']$/g, '');
+    const note = { path: file, name: dir, fm: { summary: prop('summary'), name_fr: prop('name_fr'), name_ru: prop('name_ru') } };
+    const hints = L.hintsOf(note, text);
+    if (!hints.length) continue;
+    enough++;
+    assert.equal(hints.length, L.GUESS.facts, dir);
+    assert.equal(new Set(hints).size, hints.length, dir);
+    const name = dir.replace(/\s*\(.*\)/, '');
+    for (const hint of hints) { assert.ok(hint.length <= 221, dir); assert.ok(!new RegExp(`(?<![\\p{L}])${name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?![\\p{L}])`, 'iu').test(hint), `${dir}: ${hint}`); }
+  }
+  assert.ok(enough >= 100, String(enough));
+  const note = { path: 'x', name: 'Yugo', fm: { summary: 'King of a lost people' } };
+  assert.deepEqual(L.hintsOf(note, '\n## Facts\n\n| # | What | Who | Why | When | Status | Source |\n|---|---|---|---|---|---|---|\n| 1 | Opens a portal | x | x | x | official | x |\n'), []); // too few
 });

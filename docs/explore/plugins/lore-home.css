@@ -266,7 +266,7 @@ body.lore-light :is(.lore-share-window, .lore-share-show canvas, .lore-share-ico
 .lh-world { position: relative; }
 .lore-home button.lh-send { display: inline-flex; align-items: center; gap: 7px; flex: none; margin-inline-start: auto; min-height: 36px; }
 .lh-send svg { width: 16px; height: 16px; }
-.lh-who-head { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin-bottom: 20px; }
+.lh-who-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 14px; margin-bottom: 20px; } /* the way back on the left, the choice of the game at the right edge */
 .lore-home .lh-who-head > *, .lore-home .lh-who-head > button.lh-to-home { margin-bottom: 0; }
 .lh-options .lh-icon { display: inline-flex; color: inherit; }
 @keyframes lh-fresh { from { opacity: 0; transform: translateY(8px); } }
@@ -301,7 +301,6 @@ body.lore-light :is(.lore-share-window, .lore-share-show canvas, .lore-share-ico
 
 /* The game "Choose one" */
 .lh-choices { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: 14px; margin-bottom: 14px; }
-.lh-choices.is-over { grid-template-columns: minmax(0, 420px); }
 .lh-choice-side { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
 .lore-home .lh-choices .lh-choice { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 5px; min-width: 0; height: auto; padding: 16px 14px 12px; background: var(--lh-panel); color: var(--lh-ink); border: 2px solid var(--lh-edge); border-radius: 14px; box-shadow: 4px 5px 0 var(--lh-edge); white-space: normal; overflow-wrap: anywhere; text-align: center; line-height: 1.35; font-weight: 400; }
 .lore-home .lh-choices button.lh-choice:hover { border-color: var(--lh-accent); }
@@ -318,32 +317,130 @@ body.lore-light :is(.lore-share-window, .lore-share-show canvas, .lore-share-ico
   .lh-choice-photo { height: 140px; }
 }
 
-/* The choices so far: one line under the cards */
+/* The choices so far: one line under the cards. Each group shows who was chosen, and over whom. */
 .lh-choose { margin-top: 24px; }
 .lore-home .lh-choose > h2:first-child { margin-top: 0; }
 .lh-past { margin: 18px 0 16px; }
 .lore-home .lh-past h2 { margin: 0 0 8px; font-size: 1.1em; }
-.lh-past ol { display: flex; gap: 8px; margin: 0; padding: 3px 3px 8px; overflow-x: auto; list-style: none; scrollbar-width: thin; }
-.lh-past li { flex: none; width: 96px; margin: 0; }
-.lore-home button.lh-past-face { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 3px; width: 100%; height: 100%; padding: 6px 4px; background: var(--lh-panel); border: 1px solid var(--lh-line); border-radius: 10px; box-shadow: none; color: var(--lh-ink); font-size: 12.5px; font-weight: 400; line-height: 1.2; text-align: center; white-space: normal; overflow-wrap: anywhere; }
-.lore-home button.lh-past-face:hover { border-color: var(--lh-accent); }
-.lh-past li:first-child button.lh-past-face { border: 2px solid var(--lh-accent); padding: 5px 3px; font-weight: 600; }
-.lh-past-photo { display: flex; align-items: center; justify-content: center; width: 100%; height: 64px; }
+.lh-past ol { display: flex; gap: 10px; margin: 0; padding: 3px 3px 8px; overflow-x: auto; list-style: none; scrollbar-width: thin; }
+.lh-past li { flex: none; display: flex; align-items: stretch; margin: 0; background: var(--lh-panel); border: 1px solid var(--lh-line); border-radius: 12px; }
+.lh-past li:first-child { border: 2px solid var(--lh-accent); }
+.lore-home button.lh-past-face { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 3px; width: 88px; height: auto; padding: 6px 4px; background: none; border: 0; border-radius: 10px; box-shadow: none; color: var(--lh-ink); font-size: 12.5px; font-weight: 400; line-height: 1.2; text-align: center; white-space: normal; overflow-wrap: anywhere; }
+.lore-home button.lh-past-face:hover .lh-past-name { text-decoration: underline; }
+.lore-home button.lh-past-face.is-won { width: 96px; font-weight: 700; }
+.lore-home button.lh-past-face.is-lost { width: 76px; color: var(--lh-soft); }
+.lh-past-photo { display: flex; align-items: center; justify-content: center; width: 100%; height: 60px; }
+.is-lost .lh-past-photo { height: 44px; margin-top: 16px; filter: grayscale(1); opacity: .85; }
+.is-lost:is(:hover, :focus-visible) .lh-past-photo { filter: none; opacity: 1; }
 .lh-past-photo img { max-width: 100%; max-height: 100%; object-fit: contain; }
 .lh-past-photo svg { width: 34px; height: 34px; }
+.lh-past-over { align-self: center; padding: 2px 9px; background: var(--lh-bg); color: var(--lh-soft); border: 1px solid var(--lh-line); border-radius: 999px; font-size: 12px; white-space: nowrap; }
+.lh-past-lost { display: flex; }
 .lh-past-times { position: absolute; top: 4px; inset-inline-end: 4px; padding: 1px 6px; background: var(--lh-accent); color: var(--lh-on); border-radius: 8px; font-size: 12px; font-weight: 700; }
 .lore-home .lh-past-credit { margin: 0; font-size: 12px; }
+/* The round is over: the whole way to the champion, without scrolling sideways */
+/* Two boxes to a line, or one. Every line reaches both edges, and those who lost share the room that is left. */
+.lh-past.is-all ol { flex-wrap: wrap; padding: 0 0 8px; overflow: visible; }
+.lh-past.is-all li { flex: 1 1 calc(50% - 5px); display: grid; grid-template-columns: 112px minmax(0, 1fr); grid-template-rows: 1fr auto auto 1fr; align-items: center; gap: 0 6px; box-sizing: border-box; min-width: 0; padding: 8px 4px; } /* "over" stands under the winner: in French it is wide */
+.lore-home .lh-past.is-all .is-won { grid-area: 2 / 1; width: 100%; }
+.lh-past.is-all .lh-past-over { grid-area: 3 / 1; justify-self: center; }
+.lh-past.is-all .lh-past-lost { grid-area: 1 / 2 / 5 / 3; }
+.lh-past.is-all li.is-long { flex-basis: 100%; }
+.lh-past.is-all .lh-past-lost { display: grid; grid-template-columns: repeat(auto-fit, minmax(76px, 1fr)); justify-items: center; }
+.lore-home .lh-past.is-all button.lh-past-face.is-lost { width: 100%; max-width: 104px; padding-inline: 0; }
+
+/* The winner of a round or of a match: picture, words and buttons in one block */
+.lh-champion { display: grid; grid-template-columns: 300px minmax(0, 1fr); align-items: center; gap: 24px; padding: 18px 22px; background: var(--lh-panel); border: 2px solid var(--lh-edge); border-radius: 14px; box-shadow: 4px 5px 0 var(--lh-edge); }
+.theme-dark .lh-champion { border-color: var(--lh-line); }
+.lh-champion.is-match { grid-template-columns: 380px minmax(0, 1fr); }
+.lh-champion-pictures { text-align: center; }
+.lh-champion-row { display: flex; align-items: center; justify-content: center; gap: 8px; }
+.lh-champion-photo { flex: 1 1 0; display: flex; align-items: center; justify-content: center; min-width: 0; height: 210px; }
+.lh-champion-photo.is-out { flex-grow: .7; height: 150px; filter: grayscale(1); opacity: .85; }
+.lh-champion-photo img { max-width: 100%; max-height: 100%; object-fit: contain; }
+.lh-champion-photo svg { width: 84px; height: 84px; }
+.lh-champion-credit { display: block; margin-top: 6px; font-size: 12px; }
+.lore-home .lh-champion-text h2 { margin: 0 0 6px; }
+.lore-home .lh-champion .lh-actions button { min-height: 40px; }
+@container (max-width: 700px) {
+  .lh-past.is-all li { flex-basis: 100%; }
+  .lh-champion.lh-champion { grid-template-columns: minmax(0, 1fr); gap: 12px; padding: 14px; }
+  .lh-champion-photo { height: 170px; }
+  .lh-champion-photo.is-out { height: 125px; }
+  .lh-champion-text { text-align: center; }
+}
+/* On a phone the buttons of the games share a line where they fit, and fill it */
+@container (max-width: 560px) {
+  .lore-home :is(.lh-choose, .lh-guess) .lh-actions > button { flex: 1 1 auto; min-height: 44px; }
+  .lore-home .lh-who-head > .lh-games { flex: 1 0 100%; }
+  .lore-home .lh-who-head > .lh-games > button { flex: 1 1 auto; justify-content: center; }
+  .lore-home .lh-champion { margin-top: -14px; }
+  .lh-past.is-all .lh-past-lost { grid-template-columns: repeat(2, minmax(0, 1fr)); } /* always two, and an odd last one in the middle */
+  .lh-past.is-all .is-lost:last-child:nth-child(odd) { grid-column: 1 / -1; }
+}
 @container (min-width: 700px) { /* a computer: everything in one look, and the line always at the bottom */
   .lh-choose { margin-top: 14px; }
   .lh-choice-photo { height: clamp(110px, 19vh, 210px); }
   .lore-home .lh-choices .lh-choice { padding: 12px 14px 8px; }
-  .lh-past { position: sticky; bottom: 0; z-index: 1; display: grid; grid-template-columns: 118px minmax(0, 1fr); grid-template-rows: 1fr auto; column-gap: 10px; margin: 0 0 14px; padding: 8px 0 4px; background: var(--lh-bg); border-top: 1px solid var(--lh-line); }
-  .lh-past ol { grid-area: 1 / 2 / 3 / 3; padding-bottom: 4px; }
-  .lore-home .lh-past h2 { align-self: end; margin: 0; }
-  .lore-home .lh-past-credit { align-self: start; padding-bottom: 12px; }
-  .lh-past li { width: 88px; }
-  .lh-past-photo { height: 54px; }
+  .lh-past:not(.is-all) { position: sticky; bottom: 0; z-index: 1; display: grid; grid-template-columns: 118px minmax(0, 1fr); grid-template-rows: 1fr auto; column-gap: 10px; margin: 0 0 14px; padding: 8px 0 4px; background: var(--lh-bg); border-top: 1px solid var(--lh-line); }
+  .lh-past:not(.is-all) ol { grid-area: 1 / 2; padding-bottom: 4px; }
+  .lore-home .lh-past:not(.is-all) h2 { align-self: center; margin: 0; }
+  .lore-home .lh-past:not(.is-all) .lh-past-credit { grid-area: 2 / 1 / 3 / 3; font-size: 11.5px; }
 }
+
+/* A field to type a name in, with its list */
+.lh-picker { position: relative; min-width: 0; }
+.lore-home input.lh-picker-field { box-sizing: border-box; width: 100%; height: 44px; margin: 0; padding: 0 12px; background: var(--lh-bg); color: var(--lh-ink); border: 1px solid var(--lh-soft); border-radius: 8px; box-shadow: none; font: inherit; }
+.lore-home input.lh-picker-field::placeholder { color: var(--lh-soft); opacity: 1; }
+.lh-picker-list { position: absolute; inset: 48px 0 auto; z-index: 5; max-height: 300px; overflow-y: auto; background: var(--lh-panel); border: 1px solid var(--lh-soft); border-radius: 8px; box-shadow: 0 8px 24px rgb(0 0 0 / .28); text-align: start; }
+.lh-picker-list:empty { display: none; }
+.lh-picker-hit { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0 12px; box-sizing: border-box; min-height: 40px; padding: 7px 12px; cursor: pointer; }
+.lh-picker-hit .lh-soft { font-size: .88em; }
+.lh-picker-hit:is(.is-on, :hover) { background: color-mix(in srgb, var(--lh-accent) 18%, var(--lh-panel)); }
+.lore-home .lh-picker-say { margin: 6px 0 0; }
+.lore-home .lh-picker-say:empty { display: none; }
+
+/* The cards of the four games: two and two. The life of a character has its field inside. */
+.lh-cards.lh-play-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.lh-life { display: flex; align-items: flex-start; gap: 12px; padding: 16px; background: var(--lh-panel); border: 2px solid var(--lh-edge); border-radius: 14px; box-shadow: 4px 5px 0 var(--lh-edge); line-height: 1.4; }
+.theme-dark .lh-life { border-color: var(--lh-line); }
+.lh-life .lh-plugin-text { flex: 1; }
+.lh-life-row { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 8px; margin: 6px 0 4px; }
+.lh-life-row .lh-picker { flex: 1 1 210px; }
+.lore-home .lh-life-row > button { min-height: 44px; }
+
+/* The figure with its moods: thin lines in the text colour of the page, tears in its main colour, so both change with the game. The page colour inside hides the lines behind */
+.lh-guess-top { position: relative; min-height: 98px; padding-inline-end: 112px; }
+.lh-figure { --line: var(--lh-ink); --tear: var(--lh-accent); position: absolute; inset: -4px 6px auto auto; width: 96px; height: 98px; overflow: visible; }
+.lh-figure :is(.m, .l) { fill: none; stroke: var(--line); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.lh-figure.is-fine :is(.m, .l) { stroke-width: 11.5; }
+.lh-figure .m { fill: var(--lh-bg); }
+.lh-figure .p { fill: var(--line); stroke: none; }
+.lh-figure .t { stroke: var(--tear); }
+@media (prefers-reduced-motion: no-preference) { .lh-figure.is-moved { transform-origin: 50% 100%; animation: lh-figure .32s ease-out; } }
+@keyframes lh-figure { from { transform: scale(1.05, .9); } 60% { transform: scale(.98, 1.03); } }
+
+/* The game "One fact at a time": the field on top, the newest fact right under it */
+.lh-guess-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 16px; margin-bottom: 6px; }
+.lore-home .lh-guess-head h2 { margin: 0; }
+.lh-worth { color: var(--lh-accent); }
+.lore-home .lh-guess .lh-actions { margin: 10px 0 14px; }
+.lore-home .lh-guess > .lh-actions button { min-height: 40px; }
+.lh-wrong { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 14px; padding: 0; list-style: none; }
+.lh-wrong li { display: inline-flex; align-items: center; gap: 5px; margin: 0; padding: 4px 11px; border: 1px dashed var(--lh-soft); border-radius: 999px; color: var(--lh-soft); }
+.lh-wrong li > :last-child { text-decoration: line-through; }
+.lh-wrong .lh-icon { color: inherit; }
+.lh-wrong svg { width: 14px; height: 14px; }
+.lh-facts-open { display: grid; gap: 8px; margin: 0 0 12px; padding: 0; list-style: none; }
+.lh-facts-open li { display: flex; align-items: flex-start; gap: 12px; margin: 0; padding: 11px 14px; background: var(--lh-panel); border: 1px solid var(--lh-line); border-radius: 10px; line-height: 1.45; overflow-wrap: anywhere; }
+.lh-guess > .lh-guess-head ~ .lh-facts-open li:first-child { border: 2px solid var(--lh-accent); padding: 10px 13px; }
+.lh-fact-no { flex: none; display: grid; place-items: center; width: 26px; height: 26px; margin-top: -1px; background: var(--lh-bg); border: 1px solid var(--lh-line); border-radius: 50%; color: var(--lh-soft); font-size: 13px; font-weight: 700; }
+.lh-result { display: grid; gap: 8px; max-width: 620px; margin: 14px 0; padding: 0; list-style: none; }
+.lh-result li { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) 36px; align-items: center; gap: 12px; margin: 0; }
+.lh-result strong { text-align: end; }
+.lh-result-bar { height: 10px; overflow: hidden; background: var(--lh-line); border-radius: 999px; }
+.lh-result-bar span { display: block; height: 100%; background: var(--lh-accent); }
+@container (max-width: 640px) { .lh-cards.lh-play-cards { grid-template-columns: minmax(0, 1fr); } .lh-answer-photo:not(:empty) { align-self: center; } }
 
 /* The fight: a big VS, the winner jumps, the other one spins away */
 .lh-versus { align-self: center; display: grid; place-items: center; width: 68px; height: 68px; margin-bottom: 44px; background: var(--lh-accent); color: var(--lh-on); border: 3px solid var(--lh-edge); border-radius: 50%; box-shadow: 3px 4px 0 var(--lh-edge); font-size: 27px; font-weight: 800; font-style: italic; line-height: 1; transform: rotate(-9deg); user-select: none; }

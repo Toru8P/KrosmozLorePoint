@@ -85,7 +85,7 @@ More than 2,600 notes and 7,200 facts, as of December 2026. Good places to start
 2. **[Download Obsidian](https://obsidian.md/download)** from its official page and install it. The app is free. Keep it up to date: some tables need a recent version.
 3. In Obsidian, choose **Open folder as vault** and pick the unzipped folder.
 4. Obsidian asks if you trust the plugins of this vault. There are nine: the home page and the eight plugins described below. The rest of the vault works without them too.
-5. The home page opens by itself, now and at every start. It leads to all plugins, every subject and the lists. At the top you can pick WAKFU, DOFUS or Waven, and every plugin then shows only that game. There are also two small games. In **Who am I?** you guess the character from the clues in our notes. In **Choose one** two characters face each other, you pick one, and the winner stays for the next fight.
+5. The home page opens by itself, now and at every start. It leads to all plugins, every subject and the lists. At the top you can pick WAKFU, DOFUS or Waven, and every plugin then shows only that game. There are also small games. In **Who am I?** you guess the character from the clues in our notes. In **One fact at a time** facts open one by one: type the name and pick it from the list, and each wrong name opens a new fact and costs points. **Show the answer** ends the guessing at any time, for 0 points. In **Choose one** two characters face each other, you pick one, and the winner stays for the next fight. The line below shows whom you chose over whom.
 
 ### Explore the Lore Timeline
 
@@ -179,9 +179,11 @@ Pick a work to see when it came out, who made it, if it counts for the main stor
 
 Found a mistake, know something new, or want to translate a name or a note? **Lore Report** (the amber **speech bubble** icon, the last one on the left, down in the corner) leads you there in three steps:
 
-1. **Choose.** Thirteen cards in four groups: something is wrong, I know something new, a question, a translation. Each card shows an example.
-2. **Fill in.** The note, the fact and the work are lists, so you only type what you want to say. A whole note is translated line by line, and a part is welcome: your lines are kept by note and language, so you can stop and come back later. Something new needs the place where we can check it, such as a game, an episode or a page. No source yet? Then it is a question, and there is a card for that.
-3. **Send.** You see the finished text. **Open on GitHub** opens our form with everything filled in, and you press the button there. Nothing is sent before that.
+1. **Choose.** Fourteen cards in four groups: something is wrong, I know something new, a question, a translation. Each card shows an example.
+2. **Fill in.** The note, the fact and the work are lists, so you only type what you want to say. A whole note is translated line by line, and a part is welcome: your lines are kept by note and language, so you can stop and come back later. Something new needs the place where we can check it, such as a game, an episode or a page. No source yet? Then it is a question, and there is a card for that. **A source is weak** is for a source you do not trust: say what is wrong with it, give an example, and ask us to find a better one, remove it from a fact, stop using it, or remove everything that comes from it. We check it first and then decide.
+3. **Send.** You see the finished text. **Open on GitHub** opens our form with everything filled in, and you press the button there. No GitHub account? **Send in a chat** makes a file with the whole report: send it to someone, and whoever has an account can create the issue from the link in it. Nothing is sent before that.
+
+**View all reports** at the top opens the list of open reports on GitHub.
 
 What you typed stays on your device until you send it. Under a name, **Report** in the row *See it in* opens Lore Report with that note already chosen. Translations wait in their issues for now: the place to show them is not built yet. Lore Report never changes a note and never goes online by itself, and [its code](.obsidian/plugins/lore-report/main.js) is open too.
 
@@ -189,7 +191,7 @@ What you typed stays on your device until you send it. Under a name, **Report** 
 
 **New here? Start with the guide.** Click the **book** icon on the left, under Home. It explains what this project is, what each plugin is for and how far you can trust a fact. From there you can open every plugin or start its tour.
 
-**Mini-games.** The **gamepad** icon on the left opens **Who am I?**, **Choose one** and the life of a random character on the timeline.
+**Mini-games.** The **gamepad** icon on the left opens **Who am I?**, **One fact at a time**, **Choose one** and **A life on the timeline**, where you type a name or let chance pick a character. **Share** sends your result with a link to the game. In **Choose one**, the link shows your friend every choice you made.
 
 **Lore Home** opens when Obsidian starts and leads to everything: the eight plugins, every subject, the lists and a note by chance. It also keeps the buttons on the left short and always in the same order: Home in green at the top, Lore Report in amber down in the corner. You can switch off both under **Settings > Lore Home**, and there you also choose if notes open with their card. [Its code](.obsidian/plugins/lore-home/main.js) is open too.
 
@@ -320,11 +322,11 @@ An issue is not only for complaints. It is how we share finds, ask questions and
 
 A **GitHub issue** is a public message about one thing. It has its own page where people can reply. It stays *open* while people work on it and gets *closed* when it's done. You need a free GitHub account, and you don't have to fix anything yourself.
 
-The easiest way is the plugin [Lore Report](#tell-us-with-lore-report): it fills in the right form for you. Or open the **Issues** tab, check that nobody has reported it yet, then press **New issue** and pick a form:
+The easiest way is the plugin [Lore Report](#tell-us-with-lore-report): it fills in the right form for you, and without a GitHub account you can send the report as a file in a chat. Or open the **Issues** tab, check that nobody has reported it yet, then press **New issue** and pick a form:
 
 | Form | Use it for |
 |---|---|
-| **Report a mistake** | A wrong fact, a typo, a dead link or a bad translation |
+| **Report a mistake** | A wrong fact, a weak source, a typo, a dead link or a bad translation |
 | **Share new lore or a source** | Something the vault does not have yet |
 | **Suggest something to research** | An open question, a missing note, or two sources that disagree |
 | **Offer a translation** | A name, a phrase, a line of dialogue, or a whole note in another language |

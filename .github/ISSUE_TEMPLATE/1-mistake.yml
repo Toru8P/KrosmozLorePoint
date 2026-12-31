@@ -1,5 +1,5 @@
 name: Report a mistake
-description: A wrong fact, a typo, a dead link or a bad translation.
+description: A wrong fact, a weak source, a typo, a dead link or a bad translation.
 title: "Mistake: "
 labels: ["mistake"]
 body:

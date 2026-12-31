@@ -23,9 +23,9 @@ const NOX = 'Characters/Nox/Nox.md';
 
 /* ---- The cases and the report ---- */
 
-test('there are 13 cases in four groups, each with a title, a line and an example in French and Russian', () => {
-  assert.equal(L.CASES.length, 13);
-  assert.deepEqual(L.CASES.map(c => c.id), ['wrong', 'typo', 'picture', 'tool', 'hole', 'fact', 'source', 'missing', 'disagree', 'question', 'name', 'line', 'whole']);
+test('there are 14 cases in four groups, each with a title, a line and an example in French and Russian', () => {
+  assert.equal(L.CASES.length, 14);
+  assert.deepEqual(L.CASES.map(c => c.id), ['wrong', 'weak', 'typo', 'picture', 'tool', 'hole', 'fact', 'source', 'missing', 'disagree', 'question', 'name', 'line', 'whole']);
   assert.deepEqual([...new Set(L.CASES.map(c => c.group))], ['wrong', 'new', 'question', 'translation']);
   for (const c of L.CASES) for (const text of [c.name, c.what, c.example]) assert.ok(L.WORDS[text], `${c.id}: ${text}`);
   for (const [, name] of L.GROUPS) assert.ok(L.WORDS[name], name);
@@ -34,7 +34,7 @@ test('there are 13 cases in four groups, each with a title, a line and an exampl
 
 test('each case goes to its form', () => {
   const forms = Object.fromEntries(L.CASES.map(c => [c.id, c.form]));
-  assert.deepEqual(forms, { wrong: '1-mistake', typo: '1-mistake', picture: '1-mistake', tool: '7-tool-problem', hole: '2-new-lore', fact: '2-new-lore', source: '2-new-lore',
+  assert.deepEqual(forms, { wrong: '1-mistake', weak: '1-mistake', typo: '1-mistake', picture: '1-mistake', tool: '7-tool-problem', hole: '2-new-lore', fact: '2-new-lore', source: '2-new-lore',
     missing: '3-research', disagree: '3-research', question: '3-research', name: '6-translation', line: '6-translation', whole: '6-translation' });
   const draft = { note: NOX, says: 'x', name: 'y', language: 'ru', tool: 'Lore Map', device: 'obsidian-phone' };
   for (const c of L.CASES) assert.equal(param(L.reportUrl(c, draft, 'Nox').url, 'template'), c.form + '.yml', c.id);
@@ -248,7 +248,7 @@ test('no website is offered as a work', () => {
 test('every text of the screen has French and Russian', () => {
   for (const [, key] of code.matchAll(/\btr\('((?:[^'\\]|\\.)*)'/g)) assert.ok(L.WORDS[key.replace(/\\'/g, "'")], key);
   for (const key in L.WORDS) assert.ok(L.WORDS[key].length === 2 && L.WORDS[key].every(Boolean), key);
-  for (const list of [L.PARTS, L.SOURCE_KINDS, L.SEEN, L.LANGUAGES, L.NAME_FROM, L.DEVICES, L.WHAT]) for (const [, text] of list) assert.ok(L.WORDS[text], text);
+  for (const list of [L.PARTS, L.SOURCE_KINDS, L.SEEN, L.LANGUAGES, L.NAME_FROM, L.DEVICES, L.WHAT, L.FLAWS, L.ASKS]) for (const [, text] of list) assert.ok(L.WORDS[text], text);
 });
 
 test('the tour has 3 to 5 steps and the screen keeps to the rules of Obsidian', () => {
@@ -392,7 +392,7 @@ test('a redraw gives the keyboard back to the field it was in', () => {
 /* ---- What the forms on GitHub insist on ---- */
 
 const requiredOf = name => form(name).split(/\n  - type: /).slice(1).filter(block => /required: true/.test(block)).map(block => (block.match(/\n    id: (\S+)/) || [])[1]).filter(Boolean);
-const FULL = { note: NOX, fact: { n: '2', what: 'A fact', why: 'Unknown' }, gap: 'why', part: 'when', says: 'Some words', work: 'WAKFU (MMORPG)', where: 'chapter 2', sourceKind: 'official', seen: 'yes',
+const FULL = { note: NOX, weak: 'A wiki', flaw: 'nosource', ask: 'better', fact: { n: '2', what: 'A fact', why: 'Unknown' }, gap: 'why', part: 'when', says: 'Some words', work: 'WAKFU (MMORPG)', where: 'chapter 2', sourceKind: 'official', seen: 'yes',
   language: 'ru', name: 'Нокс', nameFrom: 'dub', line: 'Короткая строка', tool: 'Lore Map', device: 'web-phone', pieces: { 'A|1': 'Раз.' }, cut: [{ key: 'A|1', section: 'A', label: '', text: 'One.' }] };
 
 test('a report that the plugin lets through fills every field its form insists on', () => {
@@ -572,3 +572,122 @@ test('a failed copy stays on the screen, and a middle click copies too', () => {
   assert.match(code, /open\.onauxclick = ev => \{ if \(ev\.button === 1\) open\.onclick\(\); \}/);
 });
 
+/* ---- The report as a file for a chat ---- */
+
+const linkIn = text => (text.match(/\]\(<(https:[^>\s]+)>\)/) || [])[1];
+
+test('the file for a chat holds the report and the link to the filled-in form, in every case and language', () => {
+  const draft = { note: NOX, fact: { n: '5', what: 'He was born.' }, says: 'Episode 26 (the last) says "no".', work: 'Wakfu (TV series)', where: 'season 1', name: 'Нокс', language: 'ru', tool: 'Lore Map', device: 'web-pc' };
+  for (const lang of ['en', 'fr', 'ru']) inLang(lang, () => {
+    for (const c of L.CASES) {
+      const file = L.reportFile(c, draft, 'Nox'), link = linkIn(file.text);
+      assert.ok(file.text.startsWith('# '), c.id);
+      assert.ok(file.text.includes(L.tr(c.name)), c.id);
+      assert.doesNotMatch(link, /[()]/, c.id); // a bracket would end the link too early
+      const own = new URL(L.reportUrl(c, draft, 'Nox').url);
+      assert.deepEqual([...new URL(link).searchParams], [...own.searchParams], `${lang} ${c.id}`);
+      for (const line of L.reportText(c, draft, 'Nox').full.split('\n')) assert.ok(file.text.includes(line), `${lang} ${c.id}: ${line}`);
+    }
+  });
+});
+
+test('the lines of the file do not run together', () => {
+  const text = L.reportFile(L.caseOf('wrong'), { note: NOX, fact: { n: '5', what: 'He was born.' }, says: 'One.\nTwo.' }, 'Nox').text;
+  assert.match(text, /\*\*Note:\*\* Nox {2}\n\*\*Fact 5:/);
+  assert.match(text, /One\. {2}\nTwo\.\n/);
+});
+
+test('a report too long for a link says how to pass it on', () => {
+  const draft = { note: NOX, says: 'word '.repeat(3000) }, file = L.reportFile(L.caseOf('typo'), draft, 'Nox');
+  assert.ok(linkIn(file.text).length <= L.LIMIT * 1.1);
+  assert.match(file.text, /too long for the link/);
+  assert.ok(file.text.includes(draft.says.trim()));
+  assert.doesNotMatch(L.reportFile(L.caseOf('typo'), { note: NOX, says: 'short' }, 'Nox').text, /too long/);
+});
+
+test('the name of the file is one that every device takes', () => {
+  const name = says => L.reportFile(L.caseOf('question'), { says }).name;
+  assert.equal(L.reportFile(L.caseOf('typo'), { note: NOX, says: 'x' }, 'Nox').name, 'KrosmozLorePoint - Nox.md');
+  assert.equal(name('Who: he/she? "A" <b> | #1 [x]'), 'KrosmozLorePoint - Who he she A b 1 x.md');
+  assert.ok(name('long word '.repeat(40)).length <= 100);
+  assert.equal(name('???'), 'KrosmozLorePoint - An open question.md');
+});
+
+/** The last step with a device of our making. `share`: what its share window does, or nothing when it has none. */
+async function sendIn({ share, coarse = true, agent = 'iPhone', app = false, copy = true } = {}) {
+  const view = page(new Map()), did = [];
+  view.choose('question'); view.set('says', 'Who built it?'); view.step = 3;
+  view.redraw = () => did.push('drawn');
+  view.saveFile = file => did.push(`saved ${file.name}`);
+  view.onApp = () => app;
+  global.File = global.File || class { constructor(parts, name, more) { Object.assign(this, { name, ...more }); } };
+  global.window.matchMedia = () => ({ matches: coarse });
+  global.window.navigator = { userAgent: agent, clipboard: { writeText: async () => { if (!copy) throw new Error('no'); did.push('copied'); } },
+    ...share && { canShare: () => true, share: async what => { did.push(`shared ${what.files[0].name}`); await share(); } } };
+  await view.sendFile(L.reportFile(L.caseOf('question'), view.draft));
+  return { view, did };
+}
+const failing = name => () => { throw Object.assign(new Error(name), { name }); };
+
+test('a phone opens its share window, Android with a name it takes, and a computer saves the file', async () => {
+  assert.deepEqual((await sendIn({ share() {} })).did, ['shared KrosmozLorePoint - Who built it.md', 'drawn']);
+  assert.deepEqual((await sendIn({ share() {}, agent: 'Linux; Android 15' })).did, ['shared KrosmozLorePoint - Who built it.txt', 'drawn']);
+  const pc = await sendIn({ share() {}, coarse: false });
+  assert.deepEqual(pc.did, ['saved KrosmozLorePoint - Who built it.md', 'drawn']);
+  assert.equal(pc.view.asked, 'new');
+  assert.match(pc.view.told, /file is saved/);
+});
+
+test('a share window that was closed changes nothing, and one that fails gives the file instead', async () => {
+  const closed = await sendIn({ share: failing('AbortError') });
+  assert.equal(closed.view.asked, false);
+  assert.equal(closed.view.draft.says, 'Who built it?');
+  assert.ok(!closed.did.some(d => d.startsWith('saved')));
+  assert.ok((await sendIn({ share: failing('NotAllowedError') })).did.includes('saved KrosmozLorePoint - Who built it.md'));
+});
+
+test('the Obsidian app on a phone cannot save a file, so the text is copied, and it says when that fails too', async () => {
+  const app = await sendIn({ app: true });
+  assert.deepEqual(app.did, ['copied', 'drawn']);
+  assert.match(app.view.told, /text is copied/);
+  const none = await sendIn({ app: true, copy: false });
+  assert.equal(none.view.failedCopy, true);
+  assert.equal(none.view.asked, false);
+});
+
+/* ---- A weak source ---- */
+
+test('a weak source is reported with what is wrong, an example and what to do', () => {
+  const c = L.caseOf('weak'), draft = { weak: 'Some wiki', note: NOX, fact: { n: '5', what: 'He was born.' }, flaw: 'nosource', ask: 'drop', says: 'The page gives no episode.', better: 'Episode 26' };
+  assert.deepEqual(L.missingOf(c, {}), ['weak', 'flaw', 'says', 'ask']);
+  assert.deepEqual(L.missingOf(c, { ...draft, note: '', fact: null, ask: 'stop', better: '' }), []); // about the source everywhere
+  const text = L.reportText(c, draft, 'Nox'), url = L.reportUrl(c, draft, 'Nox').url;
+  assert.equal(text.title, 'Weak source: Some wiki (Nox, fact 5)');
+  for (const part of ['**Source:** Some wiki', '**What is wrong with it:** It gives no source of its own', '**What we should do:** Remove it from this fact', '**Example:** The page gives no episode.', '**A better source:** Episode 26']) assert.ok(text.full.includes(part), part);
+  assert.equal(param(url, 'source'), 'Episode 26');
+  assert.equal(L.reportText(c, { weak: 'Some wiki', flaw: 'ai', ask: 'stop', says: 'x' }).title, 'Weak source: Some wiki');
+  assert.match(inLang('fr', () => L.reportText(c, draft, 'Nox').title), /^\[FR\] .*Some wiki \(Nox, fait 5\)$/);
+  assert.equal(L.reportFile(c, draft, 'Nox').name, 'KrosmozLorePoint - Weak source Some wiki (Nox, fact 5).md');
+});
+
+test('everything from a source can be asked to go, without naming a note', () => {
+  const c = L.caseOf('weak'), draft = { weak: 'Some wiki', flaw: 'trust', ask: 'purge', says: 'Three pages contradict the series.' };
+  assert.deepEqual(L.missingOf(c, draft), []);
+  const text = L.reportText(c, draft);
+  assert.equal(text.title, 'Weak source: Some wiki');
+  assert.ok(text.full.includes('**What is wrong with it:** It is not believable\n**What we should do:** Remove everything that comes from it'), text.full);
+});
+
+test('"Remove it from this fact" goes away with the fact', () => {
+  const view = page(new Map());
+  const fill = () => { view.pickNote(NOX); view.set('fact', { n: '5', what: 'x' }, true); view.set('ask', 'drop'); };
+  view.choose('weak');
+  fill(); view.set('fact', { n: '6', what: 'y' }, true); assert.equal(view.draft.ask, 'drop'); // another fact is still a fact
+  view.set('fact', null, true); assert.equal(view.draft.ask, '');
+  fill(); view.pickNote(YUGO); assert.equal(view.draft.ask, '');
+  view.set('ask', 'stop'); view.pickNote(NOX); assert.equal(view.draft.ask, 'stop');
+});
+
+test('a quote mark in a name does not break the search for reports', () => {
+  assert.equal(param(L.seenUrl('The "best" wiki'), 'q'), 'is:issue is:open "The best wiki"');
+});
