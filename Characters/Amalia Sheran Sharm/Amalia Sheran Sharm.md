@@ -33,7 +33,7 @@ in_dofus: not checked
 | Family | [[Oakheart Sheran Sharm]] (father), [[Queen Sheran Sharm]] (mother), [[Armand Sheran Sharm]] (brother), [[Yugo]] (husband, season 4) |
 | Groups | [[Brotherhood of the Tofu]] |
 | Home | [[Sadida Kingdom]] |
-| Born | 968, 27 May birthday |
+| Born | 968 |
 | Died | 981, undone by [[Nox's Time Rewind]] |
 | Powers | Plant control, Sadida dolls, help from the [[Tree of Life]] |
 | Appears in | [[Wakfu (TV series)]], [[Wakfu (manga)]] |
@@ -75,7 +75,6 @@ After the queen's death [[Amalia Sheran Sharm|Amalia]] felt boxed in at court. S
 | 7 | Accepts, then refuses, a marriage with [[Count Harebourg]] | [[Amalia Sheran Sharm\|Amalia]] | To save her kingdom from [[Ogrest]]'s flood | Special episodes | reported | [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) |
 | 8 | Becomes queen after her father and brother die, and marries [[Yugo]] | [[Amalia Sheran Sharm\|Amalia]] | Succession | Season 4 | reported | [Wikipedia: Wakfu (TV series)](https://en.wikipedia.org/wiki/Wakfu_(TV_series)) |
 | 9 | Is 13 in season 1 and 22 or 23 by seasons 3 and 4 | [[Amalia Sheran Sharm\|Amalia]] | Unknown | Series years | reported | [Wikipedia: Wakfu (TV series)](https://en.wikipedia.org/wiki/Wakfu_(TV_series)) |
-| 10 | Has a birthday on 27 May. The page names no source, see [[Birthdays]] | [[Amalia Sheran Sharm]] | Unknown | Every year | reported | [WAKFU wiki (wiki.gg): Amalia Sheran Sharm](https://wakfu.wiki.gg/wiki/Amalia_Sheran_Sharm) |
 | 11 | Wolfram says a young Sadida's lingering memories of crozolilies, a flower erased from history, brought them back into existence in his dimension | [[Wolfram]], Amalia | Unknown | MMO present | official | WAKFU 1.94 game text, talk of Wolfram (quest “The Lost Prophecy”) ([WAKFU](https://www.wakfu.com/)) |
 
 ## Documents
@@ -97,7 +96,6 @@ None found.
 
 ## Canon conflicts
 
-- [[Birthdays on two fan pages]]
 - [[Amalia's age in season 2]]
 - [[Armand or Armant]]
 - [[Ages in seasons 3 and 4]]
@@ -116,5 +114,4 @@ None found.
 - [Wakfu wiki: Amalia Sheran Sharm](https://wakfu.fandom.com/wiki/Amalia_Sheran_Sharm): biography
 - [Krosmoz FR wiki: Amalia Sheran Sharm](https://krosmoz.fandom.com/fr/wiki/Amalia_Sheran_Sharm): flight from court
 - [Wakfu wiki: Timeline](https://wakfu.fandom.com/wiki/Timeline): born 968
-- [WAKFU wiki (wiki.gg): Amalia Sheran Sharm](https://wakfu.wiki.gg/wiki/Amalia_Sheran_Sharm)
 - WAKFU 1.94 game text: talks, scenes and quests, in English and French ([WAKFU](https://www.wakfu.com/))

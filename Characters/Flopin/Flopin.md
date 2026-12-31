@@ -33,7 +33,7 @@ in_dofus: not checked
 | Family | [[Percedal]], [[Evangelyne]], [[Elely]], [[Pin]], [[Cleophee]] (aunt) |
 | Groups | [[Brotherhood of the Tofu]] |
 | Home | Unknown |
-| Born | 984 by the wiki, see [[Birth year of the Percedal twins]]; birthday 30 August |
+| Born | 984 by the wiki, see [[Birth year of the Percedal twins]] |
 | Died | Unknown |
 | Powers | Sharp sight, small crossbow |
 | Appears in | [[Wakfu The Quest for the Six Eliatrope Dofus]], [[Wakfu (TV series)]], [[Wakfu (manga)]] |
@@ -58,7 +58,6 @@ Born in the manga, he is calm and close to his mother. [[Adamai]] captures him a
 | 2 | Escapes and fights [[Toxine]] | [[Flopin]], [[Toxine]] | To protect his pregnant mother | 990 | reported | [Krosmoz wiki (FR): Flopin de Percedal](https://krosmoz.fandom.com/fr/wiki/Flopin_de_Percedal); [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) |
 | 3 | Appears first in the three specials | [[Flopin]] | Unknown | 2014-11-15 | reported | [Krosmoz wiki (FR): Flopin de Percedal](https://krosmoz.fandom.com/fr/wiki/Flopin_de_Percedal) |
 | 4 | Born at the end of the manga with his twin | [[Evangelyne]] | Unknown | 983 or 984 | reported | [Krosmoz wiki (FR): Wakfu (manga)](https://krosmoz.fandom.com/fr/wiki/Wakfu_(manga)); [Krosmoz wiki (FR): Flopin de Percedal](https://krosmoz.fandom.com/fr/wiki/Flopin_de_Percedal) |
-| 5 | Has a birthday on 30 August. The page names no source, see [[Birthdays]] | [[Flopin]] | Unknown | Every year | reported | [WAKFU wiki (wiki.gg): Flopin](https://wakfu.wiki.gg/wiki/Flopin) |
 
 ## Names and translations
 
@@ -70,7 +69,7 @@ None found.
 
 ## Canon conflicts
 
-[[Birth year of the Percedal twins]], [[Birthdays on two fan pages]]
+[[Birth year of the Percedal twins]]
 
 ## Community
 
@@ -86,4 +85,3 @@ None found.
 - [Krosmoz wiki (FR): Flopin de Percedal](https://krosmoz.fandom.com/fr/wiki/Flopin_de_Percedal): used for the facts above
 - [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes): used for the facts above
 - [Krosmoz wiki (FR): Wakfu (manga)](https://krosmoz.fandom.com/fr/wiki/Wakfu_(manga)): used for the facts above
-- [WAKFU wiki (wiki.gg): Flopin](https://wakfu.wiki.gg/wiki/Flopin)

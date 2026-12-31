@@ -33,7 +33,7 @@ in_dofus: not checked
 | Family | Twin [[Shinonome]] |
 | Groups | [[Council of Six]] |
 | Home | Eliatrope home world, [[White Dimension]] |
-| Born | Primitive Age, birthday 8 April |
+| Born | Primitive Age |
 | Died | Returned to his Dofus, 991 (season 4) |
 | Powers | Total memory, portals, Eliacube |
 | Appears in | [[Wakfu (TV series)]] seasons 2 to 4 |
@@ -78,7 +78,6 @@ His own reports in WAKFU show the years between: a stele he could not open, a se
 | 17 | He hoped to become king, to lead his people back to travel, and felt betrayed when another was named | [[Qilby]] | He told the patriarch what he thought he wanted to hear | When the new king was named | official | [WAKFU book 426, reports of Qilby, page 1230](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]]); [WAKFU book 427, reports of Qilby, page 1231](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]]) |
 | 18 | The council had banned [[Stasis]]; he went on with it in secret and [[Shinonome]] asked him to stop | [[Qilby]], [[Shinonome]] | He wanted to open the way to new worlds | Before the [[Reactivation of the Eliacube]] | official | [WAKFU book 428, last document of Qilby, page 1234-1235](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]]) |
 | 19 | He broke a promise to [[Shinonome]] not to touch the [[Eliacube]] again, to wake the Zinit and return to the stars | [[Qilby]], [[Shinonome]] | The stele gave him nothing | Before the [[Reactivation of the Eliacube]] | official | [WAKFU book 428, last document of Qilby, page 1235](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]]) |
-| 20 | Has a birthday on 8 April. The page names no source, see [[Birthdays]] | [[Qilby]] | Unknown | Every year | reported | [WAKFU wiki (wiki.gg): Qilby](https://wakfu.wiki.gg/wiki/Qilby) |
 | 21 | In a message he leaves, he says that the secrets must be told, that the king only wants a false paradise, and that he will open the doors of Wakanu | [[Qilby]], [[Yugo]] | He wants to go back and avenge the fathers and sons of his people | Time of [[Islands of Wakfu]] | official | [[Islands of Wakfu]] (2011) game text, first message of Qilby |
 | 22 | He calls the [[Eliatropes]] children of the stars who came here after their fall, and says that their civilisation rests on a lie | [[Qilby]], [[Eliatropes]] | Nobody tells the people that this planet is not their birthplace | Time of [[Islands of Wakfu]] | official | [[Islands of Wakfu]] (2011) game text, messages of Qilby |
 | 23 | He asks whoever finds his message to forgive him, and says that he may have condemned their lives and dreams | [[Qilby]] | Unknown | Time of [[Islands of Wakfu]] | official | [[Islands of Wakfu]] (2011) game text, message of Qilby in the tomb of Mount Zinit |
@@ -145,5 +144,4 @@ None found.
 - [WAKFU book 426, reports of Qilby, page 1230](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]]); [WAKFU book 427, reports of Qilby, page 1231](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]])
 - [WAKFU book 428, last document of Qilby, page 1234-1235](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]])
 - [WAKFU book 428, last document of Qilby, page 1235](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]])
-- [WAKFU wiki (wiki.gg): Qilby](https://wakfu.wiki.gg/wiki/Qilby)
 - WAKFU 1.94 game text: talks, scenes, quests and books of this story, in English and French ([WAKFU](https://www.wakfu.com/))

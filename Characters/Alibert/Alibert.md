@@ -33,7 +33,7 @@ in_dofus: not checked
 | Family | [[Yugo]], [[Adamai]], [[Chibi]], [[Grougaloragran]] (adoptive sons) |
 | Groups | Former partner of [[Ruel Stroud]] |
 | Home | [[Emelka]] |
-| Born | About 770, 18 March birthday |
+| Born | About 770 |
 | Died | Unknown |
 | Powers | Fights with a shovel |
 | Appears in | [[Wakfu (TV series)]] |
@@ -77,7 +77,6 @@ in_dofus: not checked
 | 4 | Is mayor of [[Emelka]] and runs an inn | [[Alibert]] | Elected by villagers | 981 | reported | [Wakfu wiki: Alibert](https://wakfu.fandom.com/wiki/Alibert) |
 | 5 | Is aged by [[Nox]] and then restored | [[Nox]] | Nox wanted Yugo's wakfu, later apologised | 981 | reported | [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) |
 | 6 | Tells [[Yugo]] that his real family is at [[Oma Island]] | [[Alibert]] | The boy's power woke up | 981 | reported | [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) |
-| 7 | Has a birthday on 18 March. The page names no source, see [[Birthdays]] | [[Alibert]] | Unknown | Every year | reported | [WAKFU wiki (wiki.gg): Alibert](https://wakfu.wiki.gg/wiki/Alibert) |
 | 8 | [[Alibert]] is the Clan Member for the whole region of [[Emelka]], besides running his inn and raising little [[Yugo]] | [[Alibert]], [[Yugo]] | Unknown | MMO present | official | WAKFU 1.55 game text, text of a mercenary contract in Emelka. 1.80 no longer has this text ([WAKFU](https://www.wakfu.com/)) |
 
 ## Dialogues
@@ -121,4 +120,3 @@ None found.
 - [Krosmoz FR wiki: Alibert](https://krosmoz.fandom.com/fr/wiki/Alibert): biography
 - [Wakfu wiki: Alibert](https://wakfu.fandom.com/wiki/Alibert): biography
 - [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes): episodes
-- [WAKFU wiki (wiki.gg): Alibert](https://wakfu.wiki.gg/wiki/Alibert)

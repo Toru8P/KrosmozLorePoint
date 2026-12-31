@@ -41,7 +41,7 @@ summary: "Yugo and Adamai are reborn; Yugo goes to Alibert, Adamai to Oma Island
 
 ## Why it is at this place in the timeline
 
-Year 969 comes from the wiki.gg timeline and the birth dates on the wikis, which differ by day.
+Year 969 comes from an Ankama page about their rebirth, the [[Ankama timeline board]] and the wiki.gg timeline.
 
 ## Facts
 
@@ -63,7 +63,7 @@ None found.
 
 ## Canon conflicts
 
-- [[Yugo's birth date]]
+None found.
 
 ## Community
 

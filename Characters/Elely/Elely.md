@@ -33,7 +33,7 @@ in_dofus: not checked
 | Family | [[Percedal]], [[Evangelyne]], [[Flopin]], [[Pin]] |
 | Groups | [[Brotherhood of the Tofu]] |
 | Home | Unknown |
-| Born | 984 by the wiki, see [[Birth year of the Percedal twins]]; birthday 30 August |
+| Born | 984 by the wiki, see [[Birth year of the Percedal twins]] |
 | Died | Unknown |
 | Powers | Golden aura of the [[Iop (god)\|Iop god]], great strength |
 | Appears in | [[Wakfu The Quest for the Six Eliatrope Dofus]], [[Wakfu (TV series)]], [[Wakfu (manga)]] |
@@ -60,7 +60,6 @@ She is born at the end of the [[Wakfu (manga)]]. In [[Wakfu The Quest for the Si
 | 4 | Glows with god power like her father during the specials | [[Elely]] | She has divine blood | 988 | reported | [Krosmoz wiki (FR): Elely de Percedal](https://krosmoz.fandom.com/fr/wiki/Elely_de_Percedal) |
 | 5 | Beats the demigod [[Poo]] who had come to take her | [[Elely]], [[Poo]] | The Brotherhood wanted her | 990 | reported | [Krosmoz wiki (FR): Wakfu Saison 3](https://krosmoz.fandom.com/fr/wiki/Wakfu_Saison_3); [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) |
 | 6 | The Brotherhood wants her as the next Iop goddess | [[Oropo]] | He sensed she could be the Iop goddess | 990 | reported | [Krosmoz wiki (FR): Oropo](https://krosmoz.fandom.com/fr/wiki/Oropo); [Krosmoz wiki (FR): Elely de Percedal](https://krosmoz.fandom.com/fr/wiki/Elely_de_Percedal) |
-| 7 | Has a birthday on 30 August. The page names no source, see [[Birthdays]] | [[Elely]] | Unknown | Every year | reported | [WAKFU wiki (wiki.gg): Elely](https://wakfu.wiki.gg/wiki/Elely) |
 
 ## Names and translations
 
@@ -72,7 +71,7 @@ None found.
 
 ## Canon conflicts
 
-[[Birth year of the Percedal twins]], [[Ages in seasons 3 and 4]], [[Birthdays on two fan pages]]
+[[Birth year of the Percedal twins]], [[Ages in seasons 3 and 4]]
 
 ## Community
 
@@ -89,4 +88,3 @@ None found.
 - [Krosmoz wiki (FR): Wakfu Saison 3](https://krosmoz.fandom.com/fr/wiki/Wakfu_Saison_3): used for the facts above
 - [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes): used for the facts above
 - [Krosmoz wiki (FR): Oropo](https://krosmoz.fandom.com/fr/wiki/Oropo): used for the facts above
-- [WAKFU wiki (wiki.gg): Elely](https://wakfu.wiki.gg/wiki/Elely)

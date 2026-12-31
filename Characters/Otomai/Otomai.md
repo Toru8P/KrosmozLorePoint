@@ -33,7 +33,7 @@ in_dofus: met
 | Family | [[Ogrest]] (adopted son); [[Merina]] (wife in the manga) |
 | Groups | [[Otomai's Disciples]] take his name |
 | Home | Otomai Island; [[Incarnam]]; [[Mount Zinit]]; [[Sadida Kingdom]] |
-| Born | Birthday 7 December, year unknown |
+| Born | Unknown |
 | Died | Alive |
 | Powers | Alchemy, science-magic; guardian of the Ochre Dofus |
 | Appears in | [[WAKFU (MMORPG)]], [[Ogrest (manga)]], [[Wakfu (TV series)]], [[Waven]], [[Dofus Pets (game)\|Dofus Pets]] |
@@ -102,7 +102,6 @@ In WAKFU 1.94: [[Otomai seals the stele of Qilby]].
 | 9 | Calls Ogrest his son and tells the adventurer to ask Aguabrial for a Dofus | [[Otomai]], [[Ogrest]], [[Aguabrial]] | To match the power of the [[Last Voyager]] | 977 | official | WAKFU 1.80 game text, talk of Otomai |
 | 10 | Otomai injected various toxins into a Sadida named Amy to develop a vaccine against all poisons, nearly killing her twice, then left her for dead; she was healed in the Dark Jungle | [[Otomai]], Amy | To develop a vaccine against all kinds of poison | Unknown | official | [DOFUS book: Wanted: Poison Amy](https://api.dofusdb.fr/documents/368) (DOFUS book, via DofusDB) |
 | 11 | Otomai says he still shares the guardianship of the Ochre Dofus with others | [[Otomai]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Reasons of Wrath](https://dofuswiki.fandom.com/wiki/Reasons_of_Wrath) (game text copied on the Dofus Wiki) |
-| 12 | Has a birthday on 7 December. The page names no source, see [[Birthdays]] | [[Otomai]] | Unknown | Every year | reported | [WAKFU wiki (wiki.gg): Otomaï](https://wakfu.wiki.gg/wiki/Otoma%C3%AF) |
 | 13 | Follows the soul Olavrann through [[Incarnam]] and shuts in the crystal that spreads [[Stasis]] there | [[Otomai]], Olavrann | To save Incarnam | MMO present | official | WAKFU 1.80 game text, [[WAKFU - Otomai looks for Olavrann in Incarnam\|Otomai's talk]] ([WAKFU](https://www.wakfu.com/)) |
 | 14 | Says that the gods have withdrawn and the Primordial Dofus bring no more harmony, but calls it a time of change and stays hopeful | [[Otomai]] | He answers a hero who has lost heart | MMO present, after the first trip to the Divine Dimensions | official | WAKFU 1.80 game text, his talk before the visit to [[Aguabrial]] ([WAKFU](https://www.wakfu.com/)) |
 | 15 | One of his experiments gave life to a being that helps adventurers from inside their Haven Bags | [[Otomai]] | He cannot watch over all of them | After [[Ogrest's Chaos]] | official | WAKFU 1.80 game text, talk of the helper in the Haven Bag ([WAKFU](https://www.wakfu.com/)) |
@@ -188,7 +187,6 @@ None found.
 - WAKFU 1.80 game text, talk of Otomai ([WAKFU](https://www.wakfu.com/))
 - [DOFUS book: Wanted: Poison Amy](https://api.dofusdb.fr/documents/368) (DOFUS book, via DofusDB)
 - [DOFUS quest dialogue: Reasons of Wrath](https://dofuswiki.fandom.com/wiki/Reasons_of_Wrath) (game text copied on the Dofus Wiki)
-- [WAKFU wiki (wiki.gg): Otomaï](https://wakfu.wiki.gg/wiki/Otoma%C3%AF)
 - WAKFU 1.94 game text: talks, scenes and quests, in English and French ([WAKFU](https://www.wakfu.com/))
 - [DOFUS quest dialogue: Crocodyl Dandy's Hunting Sessions](https://dofuswiki.fandom.com/wiki/Crocodyl_Dandy%27s_Hunting_Sessions) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: Offering for Kevlatahmu](https://dofuswiki.fandom.com/wiki/Offering_for_Kevlatahmu) (game text copied on the Dofus Wiki)

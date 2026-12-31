@@ -4,7 +4,7 @@ type: generated
 ---
 # Source Links
 
-Every web page that the notes cite: 2614 pages on 127 sites. Click a page to open it, or a note to see what was taken from it. Look here first to see whether a site was used before. *Kind*: `Ankama` = a site of the publisher, `staff blog` = Tot's own blog, `fan site` = has a note in `Community/`, `not used` = a site we chose not to use, `other` = not sorted by us. For the works themselves see [[World of Twelve Sources]].
+Every web page that the notes cite: 2600 pages on 127 sites. Click a page to open it, or a note to see what was taken from it. Look here first to see whether a site was used before. *Kind*: `Ankama` = a site of the publisher, `staff blog` = Tot's own blog, `fan site` = has a note in `Community/`, `not used` = a site we chose not to use, `other` = not sorted by us. For the works themselves see [[World of Twelve Sources]].
 
 *Written by `_tools/build_vault.py`. Change the notes, not this page.*
 
@@ -16,8 +16,8 @@ Every web page that the notes cite: 2614 pages on 127 sites. Click a page to ope
 | [krosmoz.com](https://www.krosmoz.com/) | Ankama | - | [[#krosmoz.com\|433]] | 109 | - |
 | [dofuswiki.fandom.com](https://dofuswiki.fandom.com/) | fan site | [[Dofus wiki (English)]], [[Dofus wiki (French)]] | [[#dofuswiki.fandom.com\|378]] | 272 | The biggest Dofus wiki, good for quests and in-game books.; A small French Dofus wiki. |
 | [krosmoz.fandom.com](https://krosmoz.fandom.com/) | fan site | [[Krosmoz wiki (English)]], [[Krosmoz wiki (French)]] | [[#krosmoz.fandom.com\|250]] | 634 | A small but well sourced English wiki with a referenced timeline.; The richest fan wiki for story and years; some pages were removed in 2026. |
-| [wakfu.wiki.gg](https://wakfu.wiki.gg/) | fan site | [[Wakfu wiki (wiki.gg)]] | [[#wakfu.wiki.gg\|86]] | 162 | The largest and most active English Wakfu wiki. |
-| [wakfu.fandom.com](https://wakfu.fandom.com/) | fan site | [[Wakfu wiki (Fandom English)]], [[Wakfu wiki (Fandom French)]], [[Wakfu wiki (Fandom German)]], [[Wakfu wiki (Fandom Spanish)]] | [[#wakfu.fandom.com\|78]] | 265 | The older Wakfu wiki, kept on Fandom after wiki.gg appeared.; A small French Wakfu wiki.; A small German Wakfu wiki.; A Spanish Wakfu wiki. |
+| [wakfu.fandom.com](https://wakfu.fandom.com/) | fan site | [[Wakfu wiki (Fandom English)]], [[Wakfu wiki (Fandom French)]], [[Wakfu wiki (Fandom German)]], [[Wakfu wiki (Fandom Spanish)]] | [[#wakfu.fandom.com\|77]] | 263 | The older Wakfu wiki, kept on Fandom after wiki.gg appeared.; A small French Wakfu wiki.; A small German Wakfu wiki.; A Spanish Wakfu wiki. |
+| [wakfu.wiki.gg](https://wakfu.wiki.gg/) | fan site | [[Wakfu wiki (wiki.gg)]] | [[#wakfu.wiki.gg\|73]] | 147 | The largest and most active English Wakfu wiki. |
 | [fr.wikipedia.org](https://fr.wikipedia.org/) | other | - | [[#fr.wikipedia.org\|59]] | 194 | - |
 | [dofus.com](https://www.dofus.com/) | Ankama | [[Dofus RP lore forum]] | [[#dofus.com\|47]] | 212 | The official French forum section where role-players collect background and theories. |
 | [wakfu.com](https://www.wakfu.com/) | Ankama | [[General lore thread]] | [[#wakfu.com\|43]] | 1161 | A pinned English forum thread of 135 pages, 2013 onward, where an Ankama writer answered questions. |
@@ -32,7 +32,7 @@ Every web page that the notes cite: 2614 pages on 127 sites. Click a page to ope
 | [ankama.com](https://www.ankama.com/) | Ankama | - | [[#ankama.com\|9]] | 8 | - |
 | [bedetheque.com](https://www.bedetheque.com/) | other | - | [[#bedetheque.com\|9]] | 23 | - |
 | [ashes.wakfulesgardiens.com](https://ashes.wakfulesgardiens.com/en/home) | fan site | [[ASHES]] | [[#ashes.wakfulesgardiens.com\|8]] | 3 | A fan project that rebuilt the closed game Wakfu The Guardians, with a wiki about its story. |
-| [en.wikipedia.org](https://en.wikipedia.org/) | other | - | [[#en.wikipedia.org\|8]] | 111 | - |
+| [en.wikipedia.org](https://en.wikipedia.org/) | other | - | [[#en.wikipedia.org\|8]] | 110 | - |
 | [gamosaurus.com](https://www.gamosaurus.com/) | other | - | [[#gamosaurus.com\|8]] | 27 | - |
 | [krozmotion.com](https://www.krozmotion.com/en/) | fan site | [[Krozmotion]] | [[#krozmotion.com\|8]] | 14 | A fan news site on Ankama in French, English and Spanish. |
 | [otakia.com](https://www.otakia.com/) | other | - | [[#otakia.com\|6]] | 17 | - |
@@ -2085,97 +2085,6 @@ Every web page that the notes cite: 2614 pages on 127 sites. Click a page to ope
 | [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline) | [[Adoption of Homar Cherif]], [[Adventure of Nomekop]], [[Age of the Dofus]], [[Alibert tells the Ogrest legend]], [[Allister's Guild]], [[Anathar journal of 17 Javian 960]], [[Arrival of the first adventurers]], [[Arrival of the gods in the Krosmoz]], [[Arrival of the Mechasms]], [[Battle of Mount Zinit]], [[Beginning of the Waven era]], [[Birth of Amalia]], [[Birth of Bolgrot]], [[Birth of Cleophee]], [[Birth of Evangelyne]], [[Birth of Goultard]], [[Birth of Joris Jurgen]], [[Birth of Kriss la Krass]], [[Birth of Noximilien]], [[Birth of Percedal]], [[Birth of the Six Eliatrope Dofus]], [[Births of Ruel and Alibert]], [[Black Ink and Elaine start pirating]], [[Black Knight]], [[Capture of Uk'Not'Allag]], [[Coronation of Allister]], [[Coronation of the Queen of Thieves]], [[Crail joins the Guardians]], [[Crail receives the Crimson Dofus]], [[Crail takes a Dofus from Dark Vlad]], [[Creation of Ogrest]], [[Creation of the kama]], [[Creation of the Krosmoz]], [[Creation of the Primordial Dofus]], [[Creation of the Tormentor]], [[Creation of the World of Ten]], [[Crimson Dawn]], [[Crocosec]], [[Dathura leaves Aguabrial]], [[Death of Allister]], [[Death of Dardondakal]], [[Death of Solar]], [[Deaths of Bolgrot and Rykke Errel]], [[Disappearance of Bonta and Brakmar]], [[Disappearance of Lethaline Sigisbul]], [[Discovery of Pandala Island]], [[Djaul captures Jiva]], [[Dreggon invasion of Amakna]], [[Eliatrope children at the flight from the home planet]], [[Eliatrope Exodus]], [[End of the Long Descendre]], [[Enutrof (god)]], [[Era of Wakfu]], [[Events of Lance Dur]], [[Events of Remington and Maskemane]], [[Events of Wakfu season 3]], [[Exile of the Porkass]], [[Fallanster]], [[Fallanster carries the shackles to Astrub]], [[Feuille]], [[Firefoux]], [[Firefoux's adventure]], [[First invasion of the Shushus]], [[Foggernauts discover Stasis]], [[Founding of Bonta]], [[Founding of Boundwons]], [[Founding of Brakmar]], [[Founding of the Brotherhood of the Tofu]], [[Founding of the Guardians Brotherhood]], [[Founding of the Vili Colony]], [[Freezing of Frigost]], [[Frigost Agricultural Competition]], [[Gods and demons pact]], [[Great disturbance of the Black Fire]], [[Great Wave]], [[Hands of Eniripsa quest]], [[Harebourg stops time on Frigost]], [[He Who Must Not Be Named]], [[Helsephine]], [[Homar Cherif]], [[Homar Cherif turns evil]], [[Hormonde]], [[Issering kills Count Saverne]], [[Issering the Handyman]], [[Javian]], [[Jiva]], [[Jiva succeeds Solar]], [[Jiva's ransom for the Eliatrope Dofus]], [[Justice Knight story in WAKFU Heroes]], [[Kabrok becomes the Black Crow]], [[Karibd]], [[Karibd and Silar find an Eliatrope book]], [[Karibd and Silar open a portal to Shukrute]], [[Katar]], [[Kerubim saves King Abrazif]], [[Kerubim tells Joris his adventures]], [[Kriss Krass starts in Gobbowl]], [[Lethaline Sigisbul]], [[Maimane seals the wicked emotions]], [[N arrives on Sakai Island]], [[Nao]], [[Nomekop]], [[Nox's Discovery of the Eliacube]], [[Ogrest reunites the six Dofus]], [[Ogrest sets out for the Dofus]], [[One More Gate events]], [[Oropo's battle for the Eliacube]], [[Pandhravan's adventure in Pandala]], [[Penal code of the year 911]], [[Percimol's adventure]], [[Porkass]], [[Possession of Lukryh Leuk]], [[Poupo becomes Governor of Nao]], [[Poupo Mogrovejo]], [[Primitive Age]], [[Qilby's Release]], [[Raval founds the Rogue clan]], [[Reactivation of the Eliacube]], [[Rebirth of Grougaloragran and Chibi]], [[Rebirth of Yugo and Adamai]], [[Rediscovery of Frigost]], [[Resurrection of Katar]], [[Return of Julith]], [[Revival of Dathura]], [[Rosal cures Silouate]], [[Rushu's fratricide]], [[Rykke Errel befriends Bolgrot]], [[Sacrier's ascension]], [[Sakai Island]], [[Second Crimson Dawn]], [[Shadofang reaches Forfut Village]], [[Shakapark adventure on Oma Island]], [[Shushu Invasion of Amakna]], [[Silar]], [[Silas and the Tears of Blood]], [[Silouate]], [[Silouate ravages the fields]], [[Silvosse]], [[Silvosse turns lumberjacks into Treechnids]], [[Soft Oak saves Feuille]], [[Start of the DOFUS MMORPG]], [[Start of the Era of Wakfu]], [[Start of the WAKFU MMORPG]], [[Story of Brumen Tinctorias]], [[Story of Les Kamas de la soif]], [[Tangomango Howl of the Monkey story]], [[Tenebre]], [[Tenebre becomes the Black Knight]], [[Theft of Orgonax's Heart]], [[Theft of the Primordial Dofus]], [[Tormentor]], [[Uk'Not'Allag escapes Amakna prison]], [[Ulgrude declares his love to Jiva]], [[Ulgrude succeeds Menalt]], [[Vald or Dark Vlad as Arty's friend]], [[Wabbit invasion of Lenald Island]], [[Wakfu Raiders parallel story]], [[Warm Seas]], [[Was the World of Twelve empty when the gods came]], [[When the Oropo battle for the Eliacube happens]], [[Who loved Helsephine]], [[Xelor's Clock]], [[Year 0]], [[Year Allister became king]], [[Year Ogrest began gathering the Dofus]], [[Yugo's Coronation]], [[Zatoishwan]], [[Zatoishwan's adventure]] |
 | [Krosmoz wiki, Wakfu: Les Gardiens](https://krosmoz.fandom.com/wiki/Wakfu:_Les_Gardiens) | [[N]], [[Wakfu The Guardians]] |
 
-## wakfu.wiki.gg
-
-| Page | Cited in |
-|---|---|
-| [WAKFU wiki (wiki.gg): Alibert](https://wakfu.wiki.gg/wiki/Alibert) | [[Alibert]], [[Birthdays]] |
-| [WAKFU wiki (wiki.gg): Amalia Sheran Sharm](https://wakfu.wiki.gg/wiki/Amalia_Sheran_Sharm) | [[Amalia Sheran Sharm]], [[Birthdays]] |
-| [WAKFU wiki (wiki.gg): Armand Sheran Sharm](https://wakfu.wiki.gg/wiki/Armand_Sheran_Sharm) | [[Sheran Sharm family]] |
-| [WAKFU wiki (wiki.gg): Atcham Crepin](https://wakfu.wiki.gg/wiki/Atcham_Crepin) | [[Atcham Crepin]], [[Atcham's trade]], [[Birthdays]], [[Indie]] |
-| [Wakfu Wiki: Bakara Jurgen](https://wakfu.wiki.gg/wiki/Bakara_Jurgen) | [[Bakara Jurgen]], [[Gobbowl match massacre of Bonta]] |
-| [WAKFU wiki (wiki.gg): Cabotine](https://wakfu.wiki.gg/wiki/Cabotine) | [[Cabotine]], [[Cabotine wife or lover of Iop]] |
-| [WAKFU wiki (wiki.gg): Cleophee](https://wakfu.wiki.gg/wiki/Cleophee) | [[Birthdays]], [[Cleophee]] |
-| [WAKFU wiki (wiki.gg): Coqueline](https://wakfu.wiki.gg/wiki/Coqueline) | [[Birthdays]], [[Mishell]] |
-| [Wakfu wiki.gg: Cornu Mollu](https://wakfu.wiki.gg/wiki/Cornu_Mollu) | [[Cornu Mollu]], [[Katar]], [[Kouto Smisse]], [[Morld Anozer]], [[Razad]] |
-| [WAKFU wiki.gg: Council of Six](https://wakfu.wiki.gg/wiki/Council_of_Six) | [[Chibi]], [[Council of Six]], [[Dofus of Chibi and Grougaloragran]], [[Dofus of Glip and Balthazar]], [[Dofus of Mina and Phaeris]], [[Dofus of Nora and Efrim]], [[Dofus of Qilby and Shinonome]], [[Dofus of Yugo and Adamai]], [[Eliatrope Dofus]], [[Glip]], [[Phaeris]], [[Qilby]], [[Qilby's First Imprisonment]], [[Shinonome]], [[White Dimension]], [[Yugo]] |
-| [wiki.gg: Dimensional Rifts](https://wakfu.wiki.gg/wiki/Dimensional_Rifts) | [[Rifts]] |
-| [WAKFU wiki.gg: Dofus](https://wakfu.wiki.gg/wiki/Dofus) | [[Abyssal Dofus]], [[Cawwot Dofus]], [[Cloudy Dofus]], [[Dofus]], [[Dokoko]], [[Dolmanax]], [[Dotrich Dofus]], [[Eliatrope Dofus]], [[Eliatrope Dofus and Primordial Dofus]], [[Vulbis Dofus]] |
-| [Wakfu Wiki: Kerub's Bazaar](https://wakfu.wiki.gg/wiki/Dofus:_Kerub%27s_Bazaar) | [[Dofus - The Treasures of Kerubim]], [[Kerub's Shop]], [[Kerubim Crepin]], [[Simone leaves Astrub]] |
-| [WAKFU wiki.gg: Efrim](https://wakfu.wiki.gg/wiki/Efrim) | [[Efrim]] |
-| [WAKFU wiki (wiki.gg): Elaine](https://wakfu.wiki.gg/wiki/Elaine) | [[Elaine]] |
-| [WAKFU wiki (wiki.gg): Elely](https://wakfu.wiki.gg/wiki/Elely) | [[Birthdays]], [[Elely]] |
-| [WAKFU wiki.gg: Eliacube](https://wakfu.wiki.gg/wiki/Eliacube) | [[Eliacube]], [[Eliatrope Dofus]], [[How long the Eliacube was away]], [[Qilby]], [[Who made the Eliacube]] |
-| [WAKFU wiki.gg: Emrub](https://wakfu.wiki.gg/wiki/Emrub) | [[Eliatropes]], [[Emrub]] |
-| [WAKFU wiki (wiki.gg): Evangelyne](https://wakfu.wiki.gg/wiki/Evangelyne) | [[Birthdays]], [[Birthdays on two fan pages]], [[Evangelyne]] |
-| [WAKFU wiki (wiki.gg): Flopin](https://wakfu.wiki.gg/wiki/Flopin) | [[Birthdays]], [[Flopin]] |
-| [wiki.gg: Foggernaut](https://wakfu.wiki.gg/wiki/Foggernaut) | [[Foggernauts]] |
-| [WAKFU wiki (wiki.gg): Gemlin](https://wakfu.wiki.gg/wiki/Gemlin) | [[Gemlin]] |
-| [WAKFU wiki.gg: Glip](https://wakfu.wiki.gg/wiki/Glip) | [[Glip]] |
-| [WAKFU wiki (wiki.gg): Gobball War Chief](https://wakfu.wiki.gg/wiki/Gobball_War_Chief) | [[Gobball War Chief]] |
-| [Wakfu wiki.gg: Gods](https://wakfu.wiki.gg/wiki/Gods) | [[Did Rushu kill all his siblings]], [[Divine faith]], [[Mongrelamus]], [[Was Mongrelamus a demon or a god]], [[Where demons come from]] |
-| [WAKFU wiki (wiki.gg): Great Dragon](https://wakfu.wiki.gg/wiki/Great_Dragon) | [[Who made the Primordial Dragons]] |
-| [Wakfu wiki.gg: Great Goddess](https://wakfu.wiki.gg/wiki/Great_Goddess) | [[Banishment of the Great Goddess]] |
-| [WAKFU wiki.gg: Grougaloragran](https://wakfu.wiki.gg/wiki/Grougaloragran) | [[Death of Grougaloragran]], [[Dofus of Chibi and Grougaloragran]] |
-| [wiki.gg: Huppermage](https://wakfu.wiki.gg/wiki/Huppermage) | [[Huppermages]], [[Rok Island]] |
-| [WAKFU wiki (wiki.gg): Iop (god)](https://wakfu.wiki.gg/wiki/Iop_%28god%29) | [[When Iop gave up godhood]] |
-| [Wakfu Wiki: Julith](https://wakfu.wiki.gg/wiki/Julith) | [[Julith Jurgen]], [[Who loosed the Ebony Dofus on Bonta]] |
-| [Wakfu Wiki: Kerub Crepin](https://wakfu.wiki.gg/wiki/Kerub_Crepin) | [[Birthdays]], [[Ecaflip's Trials]], [[Kerubim Crepin]], [[Kerubim leaves Ecaflip's temple]], [[Kerubim's Confirmation quest]] |
-| [wiki.gg: Khan Karkass](https://wakfu.wiki.gg/wiki/Khan_Karkass) | [[Khan Karkass's travels with Joris]] |
-| [Wakfu wiki.gg: Krosmoz](https://wakfu.wiki.gg/wiki/Krosmoz) | [[Krosmoz]] |
-| [Wakfu Wiki: Master Joris](https://wakfu.wiki.gg/wiki/Master_Joris) | [[Birth of Joris Jurgen]], [[Joris Jurgen]] |
-| [WAKFU wiki.gg: Mechasm](https://wakfu.wiki.gg/wiki/Mechasm) | [[Mechasms]] |
-| [WAKFU wiki (wiki.gg): Mimics](https://wakfu.wiki.gg/wiki/Mimics) | [[Mimics]] |
-| [WAKFU wiki.gg: Mina](https://wakfu.wiki.gg/wiki/Mina) | [[Dofus of Mina and Phaeris]], [[Mina]] |
-| [WAKFU wiki (wiki.gg): Moogrr](https://wakfu.wiki.gg/wiki/Moogrr) | [[Moogrrs]] |
-| [wiki.gg: Mount Zinit](https://wakfu.wiki.gg/wiki/Mount_Zinit) | [[Mount Zinit]] |
-| [WAKFU wiki.gg: Nora](https://wakfu.wiki.gg/wiki/Nora) | [[Dofus of Nora and Efrim]], [[Nora]] |
-| [WAKFU wiki (wiki.gg): Ogrest](https://wakfu.wiki.gg/wiki/Ogrest) | [[Birthdays]], [[Ogrest]] |
-| [WAKFU wiki (wiki.gg): Otomaï](https://wakfu.wiki.gg/wiki/Otoma%C3%AF) | [[Birthdays]], [[Otomai]] |
-| [WAKFU wiki (wiki.gg): Percedal](https://wakfu.wiki.gg/wiki/Percedal) | [[Birthdays]], [[Percedal]] |
-| [WAKFU wiki.gg: Phaeris](https://wakfu.wiki.gg/wiki/Phaeris) | [[Phaeris]] |
-| [WAKFU wiki (wiki.gg): Qilby](https://wakfu.wiki.gg/wiki/Qilby) | [[Birthdays]], [[Qilby]], [[Yugo]] |
-| [WAKFU wiki (wiki.gg): Rats](https://wakfu.wiki.gg/wiki/Rats) | [[Rats]] |
-| [WAKFU wiki (wiki.gg): Ruel Stroud](https://wakfu.wiki.gg/wiki/Ruel_Stroud) | [[Birthdays]], [[Ruel Stroud]] |
-| [WAKFU wiki.gg: Timeline](https://wakfu.wiki.gg/wiki/Timeline) | [[Adamai]], [[Birth of Bolgrot]], [[Birth of the Six Eliatrope Dofus]], [[Bolgrot]], [[Chibi]], [[Council of Six]], [[Creation of the Primordial Dofus]], [[Death of Phaeris]], [[Deaths of Bolgrot and Rykke Errel]], [[Dofus of Chibi and Grougaloragran]], [[Dofus of Qilby and Shinonome]], [[Dofus of Yugo and Adamai]], [[Eliacube]], [[Eliatrope Dofus]], [[Flight of the Eliatrope Children to Emrub]], [[Founding of the Vili Colony]], [[Glip]], [[Grougaloragran]], [[Ice Dofus]], [[Ogrest's age of a thousand]], [[Pandora's time loop]], [[Phaeris]], [[Qilby]], [[Reactivation of the Eliacube]], [[Rebirth of Yugo and Adamai]], [[Vald or Dark Vlad as Arty's friend]], [[What stopped time on Frigost]], [[When the demons first broke the pact]], [[When the Eliatrope children were sent to safety]], [[Who made the Primordial Dragons]], [[Who made the time loop of 977]], [[Year of Wakfu season 3]], [[Year Ogrest began gathering the Dofus]], [[Yugo]], [[Yugo's Coronation]], [[Zinit (vessel)]] |
-| [wiki.gg: Update 1.05](https://wakfu.wiki.gg/wiki/Update_1.05) | [[Ogrest's Chaos twice a week]] |
-| [wiki.gg: Update 1.15](https://wakfu.wiki.gg/wiki/Update_1.15) | [[Foggernaut class added]], [[Foggernauts]], [[Return of the Foggernauts]] |
-| [wiki.gg: Update 1.20](https://wakfu.wiki.gg/wiki/Update_1.20) | [[Ogrest's Chaos removed from the game]] |
-| [wiki.gg: Update 1.21](https://wakfu.wiki.gg/wiki/Update_1.21) | [[Masqueraiders join WAKFU]] |
-| [wiki.gg: Update 1.26](https://wakfu.wiki.gg/wiki/Update_1.26) | [[Map redrawn to match history]] |
-| [wiki.gg: Update 1.27](https://wakfu.wiki.gg/wiki/Update_1.27) | [[Wabbit Island returns to WAKFU]] |
-| [wiki.gg: Update 1.28](https://wakfu.wiki.gg/wiki/Update_1.28) | [[Incarnam and Astrub get the Incarnate start]] |
-| [WAKFU wiki: Update 1.30](https://wakfu.wiki.gg/wiki/Update_1.30) | [[Bilbiza]] |
-| [wiki.gg: Update 1.36](https://wakfu.wiki.gg/wiki/Update_1.36) | [[Otomai's Disciples]] |
-| [wiki.gg: Update 1.39](https://wakfu.wiki.gg/wiki/Update_1.39) | [[Coming of the Eliotropes]], [[Eliotrope class added]] |
-| [wiki.gg: Update 1.44](https://wakfu.wiki.gg/wiki/Update_1.44) | [[Moon Island]], [[Moon Island surfaces again in WAKFU]] |
-| [wiki.gg: Update 1.45](https://wakfu.wiki.gg/wiki/Update_1.45) | [[Huppermage class added]], [[Huppermages]], [[Huppermagic School]], [[Rok Island]] |
-| [wiki.gg: Update 1.47](https://wakfu.wiki.gg/wiki/Update_1.47) | [[Otomai takes over a new Incarnam]] |
-| [wiki.gg: Update 1.48](https://wakfu.wiki.gg/wiki/Update_1.48) | [[Astrub becomes a real island again]] |
-| [wiki.gg: Update 1.50](https://wakfu.wiki.gg/wiki/Update_1.50) | [[Opening of the Sunken Temple]], [[Sunken Temple of Sufokia]] |
-| [wiki.gg: Update 1.55](https://wakfu.wiki.gg/wiki/Update_1.55) | [[Ogrest fight and the Progrest bar]], [[Progrest Bar]] |
-| [wiki.gg: Update 1.56](https://wakfu.wiki.gg/wiki/Update_1.56) | [[WAKFU adds Ouginaks]] |
-| [wiki.gg: Update 1.62](https://wakfu.wiki.gg/wiki/Update_1.62) | [[Nations updated in 1.62]], [[Riktus Clan]], [[Riktus nation removed]] |
-| [wiki.gg: Update 1.66](https://wakfu.wiki.gg/wiki/Update_1.66) | [[Sadida Kingdom]], [[Sadida Kingdom rebuilt to match the series]] |
-| [wiki.gg: Update 1.68](https://wakfu.wiki.gg/wiki/Update_1.68) | [[The Eliocalypse reaches Osamosa]] |
-| [wiki.gg: Update 1.70](https://wakfu.wiki.gg/wiki/Update_1.70) | [[Shhhudoku Island]] |
-| [wiki.gg: Update 1.74](https://wakfu.wiki.gg/wiki/Update_1.74) | [[Shustuft Crust]], [[Shustuft Crust islands open in WAKFU]] |
-| [wiki.gg: Update 1.78](https://wakfu.wiki.gg/wiki/Update_1.78) | [[Ereboria, the cursed island, appears]] |
-| [wiki.gg: Update 1.81](https://wakfu.wiki.gg/wiki/Update_1.81) | [[WAKFU tutorial moves to the island of Rii]] |
-| [wiki.gg: Update 1.82](https://wakfu.wiki.gg/wiki/Update_1.82) | [[Wabbit Island rewritten in 1.82]] |
-| [wiki.gg: Update 1.83](https://wakfu.wiki.gg/wiki/Update_1.83) | [[The Ivory Dofus comes with Tal Kasha]] |
-| [wiki.gg: Update 1.86](https://wakfu.wiki.gg/wiki/Update_1.86) | [[Misty Isle opens with the Ebony Dofus]] |
-| [wiki.gg: Update 1.89](https://wakfu.wiki.gg/wiki/Update_1.89) | [[Release date of the Nox boss]] |
-| [wiki.gg: Update 1.90](https://wakfu.wiki.gg/wiki/Update_1.90) | [[Astrub revamped with Goultard]] |
-| [wiki.gg: Update 1.93](https://wakfu.wiki.gg/wiki/Update_1.93) | [[The Crimson Dofus and Ignemikhal enter WAKFU]] |
-| [WAKFU wiki (wiki.gg): Ush Galesh](https://wakfu.wiki.gg/wiki/Ush_Galesh) | [[Birthdays]], [[Ush Galesh]] |
-| [WAKFU wiki (wiki.gg)](https://wakfu.wiki.gg/wiki/Wakfu_Wiki) | [[Birthdays]] |
-| [WAKFU wiki.gg: White Dimension](https://wakfu.wiki.gg/wiki/White_Dimension) | [[White Dimension]] |
-| [Wakfu wiki.gg: World of Twelve](https://wakfu.wiki.gg/wiki/World_of_Twelve) | [[World of Twelve]] |
-| [WAKFU wiki (wiki.gg): Yugo](https://wakfu.wiki.gg/wiki/Yugo) | [[Birthdays]], [[Yugo]], [[Yugo's birth date]] |
-| [WAKFU wiki.gg: Zaap](https://wakfu.wiki.gg/wiki/Zaap) | [[Zaaps]] |
-| [WAKFU wiki (wiki.gg): Zinit Beach](https://wakfu.wiki.gg/wiki/Zinit_Beach) | [[Zinit Beach]] |
-
 ## wakfu.fandom.com
 
 | Page | Cited in |
@@ -2248,7 +2157,6 @@ Every web page that the notes cite: 2614 pages on 127 sites. Click a page to ope
 | [WAKFU wiki: Shustuft Crust](https://wakfu.fandom.com/wiki/Shustuft_Crust) | [[Shustuft Crust]] |
 | [Wakfu wiki: Sir Percedal of Sadlygrove](https://wakfu.fandom.com/wiki/Sir_Percedal_of_Sadlygrove) | [[Ages in seasons 3 and 4]], [[Armand Sheran Sharm]], [[Evangelyne]], [[Nox]], [[Nox's Time Rewind]], [[Percedal]], [[Percedal as first name or surname]], [[Percedal's Duel with Armand]], [[Rubilaxia]], [[Time Rewind of Nox]], [[Translation notes]], [[Vampyro]] |
 | [WAKFU wiki: Sufokia](https://wakfu.fandom.com/wiki/Sufokia) | [[Sufokia]] |
-| [WAKFU wiki (Fandom): The wakfu characters age](https://wakfu.fandom.com/wiki/The_wakfu_characters_age) | [[Birthdays]], [[Birthdays on two fan pages]] |
 | [Wakfu wiki: Timeline](https://wakfu.fandom.com/wiki/Timeline) | [[Amakna]], [[Amalia Sheran Sharm]], [[Battle of Mount Zinit]], [[Birthdays]], [[Bonta]], [[Brakmar]], [[Cleophee]], [[Creation of Ogrest]], [[Death of Nox's Family]], [[Defeat of Qilby (982)]], [[Eliatrope children at the flight from the home planet]], [[Evangelyne]], [[Foggernauts]], [[Founding of the Immaterial University of Bonta]], [[Goultard]], [[Goultard becomes the Iop God]], [[Grany Smisse]], [[How long ago was Ogrest's Chaos in the MMO]], [[Kabrok]], [[Kriss Krass]], [[Nox]], [[Nox's Discovery of the Eliacube]], [[Ogrest reunites the six Dofus]], [[Ogrest's year of creation]], [[Qilby's Release]], [[Rebuilding of the nations]], [[Rediscovery of the Eliatrope Children]], [[Remington Smisse]], [[Return of the Foggernauts]], [[Return of the Huppermages]], [[Rushu's invasion of the Crimson Claws]], [[The great flood]], [[Tiva]], [[Wabbit Island]], [[When the Foggernauts found Stasis]], [[Year of Wakfu season 3]], [[Year the Chaos began]], [[Yugo is entrusted to Alibert]] |
 | [Wakfu wiki, fan notes of a lore live with Troyle and RyF](https://wakfu.fandom.com/wiki/User_blog:SleepyZeez/Wakfu_Live:Background_and_Lore_w/_Troyle_and_RyF) | [[RyF on the gods in Wakfu]], [[RyF's 2013 Wakfu Live on the background]], [[Troyle]] |
 | [Wakfu wiki: Vampyro (TV Series)](https://wakfu.fandom.com/wiki/Vampyro_%28TV_Series%29) | [[Katrepat]], [[Vampyro]] |
@@ -2256,8 +2164,86 @@ Every web page that the notes cite: 2614 pages on 127 sites. Click a page to ope
 | [WAKFU wiki: Wakfu (TV)](https://wakfu.fandom.com/wiki/Wakfu_%28TV%29) | [[Percedal Defeats Rubilax]] |
 | [WAKFU Fandom: White Dimension](https://wakfu.fandom.com/wiki/White_Dimension) | [[Qilby]] |
 | [English WAKFU wiki: Xelors](https://wakfu.fandom.com/wiki/Xelor) | [[Xelors]] |
-| [Wakfu wiki (EN): Yugo](https://wakfu.fandom.com/wiki/Yugo) | [[Arrival in the ruined Ingloriom]], [[Gods' fate]], [[Oropo]], [[Qilby]], [[Yugo]], [[Yugo's birth date]] |
+| [Wakfu wiki (EN): Yugo](https://wakfu.fandom.com/wiki/Yugo) | [[Arrival in the ruined Ingloriom]], [[Gods' fate]], [[Oropo]], [[Qilby]], [[Yugo]] |
 | [Ankama timeline board, photo 2](https://wakfu.fandom.com/zh/wiki/Timeline) | [[Adoption of Homar Cherif]], [[Adventure of Nomekop]], [[Alibert tells the Ogrest legend]], [[Ankama timeline board]], [[Arrival of the first adventurers]], [[Arrival of the Mechasms]], [[Birth of Amalia]], [[Birth of Bolgrot]], [[Birth of Cleophee]], [[Birth of Evangelyne]], [[Birth of Goultard]], [[Birth of Joris Jurgen]], [[Birth of Kriss la Krass]], [[Birth of Noximilien]], [[Birth of Percedal]], [[Birthdays]], [[Births of Ruel and Alibert]], [[Capture of Uk'Not'Allag]], [[Coronation of Allister]], [[Crail joins the Guardians]], [[Crail takes a Dofus from Dark Vlad]], [[Creation of the Primordial Dofus]], [[Creation of the Tormentor]], [[Creation of the World of Ten]], [[Crimson Dawn]], [[Dathura leaves Aguabrial]], [[Death of Allister]], [[Death of Dardondakal]], [[Death of Grougaloragran]], [[Death of Karibd]], [[Death of Nox]], [[Death of Nox's Family]], [[Death of Percedal]], [[Death of Solar]], [[Deaths of Bolgrot and Rykke Errel]], [[Devastation of the Eliatrope planet]], [[Disappearance of Bonta and Brakmar]], [[Disappearance of Lethaline Sigisbul]], [[Djaul captures Jiva]], [[Dreggon invasion of Amakna]], [[Eliatrope Exodus]], [[End of the Long Descendre]], [[Events of Remington and Maskemane]], [[Exile of the Porkass]], [[Fallanster carries the shackles to Astrub]], [[Firefoux's adventure]], [[First invasion of the Shushus]], [[Flight of the Eliatrope Children to Emrub]], [[Foggernauts discover Stasis]], [[Founding of Bonta]], [[Founding of Brakmar]], [[Founding of the Guardians Brotherhood]], [[Founding of the Vili Colony]], [[Freezing of Frigost]], [[Gods and demons pact]], [[Goultard becomes Dark Vlad]], [[Hands of Eniripsa quest]], [[Harebourg stops time on Frigost]], [[Homar Cherif turns evil]], [[Issering kills Count Saverne]], [[Jiva succeeds Solar]], [[Justice Knight story in WAKFU Heroes]], [[Kabrok becomes the Black Crow]], [[Karibd and Silar find an Eliatrope book]], [[Karibd and Silar open a portal to Shukrute]], [[Kerubim tells Joris his adventures]], [[Kriss Krass starts in Gobbowl]], [[Maimane seals the wicked emotions]], [[Nora's Plea]], [[Nox's Discovery of the Eliacube]], [[Ogrest reunites the six Dofus]], [[Ogrest sets out for the Dofus]], [[Ogrest's Chaos]], [[Pandhravan's adventure in Pandala]], [[Percimol's adventure]], [[Possession of Lukryh Leuk]], [[Pym Eoliath's adventure]], [[Qilby's First Imprisonment]], [[Qilby's Release]], [[Qilby's Second Imprisonment]], [[Raval founds the Rogue clan]], [[Reactivation of the Eliacube]], [[Rebirth of Grougaloragran and Chibi]], [[Rebirth of Yugo and Adamai]], [[Rediscovery of Frigost]], [[Return of Percedal]], [[Return of the Foggernauts]], [[Rosal cures Silouate]], [[Rushu's fratricide]], [[Rushu's invasion of the Crimson Claws]], [[Sack of Gisgoul]], [[Sacrier's ascension]], [[Second Crimson Dawn]], [[Second Mechasm War]], [[Shadofang reaches Forfut Village]], [[Shakapark adventure on Oma Island]], [[Shushu Invasion of Amakna]], [[Silas and the Tears of Blood]], [[Silouate ravages the fields]], [[Silvosse turns lumberjacks into Treechnids]], [[Soft Oak saves Feuille]], [[Start of the DOFUS MMORPG]], [[Start of the Era of Wakfu]], [[Start of the WAKFU MMORPG]], [[Story of Brumen Tinctorias]], [[Story of Les Kamas de la soif]], [[Tenebre becomes the Black Knight]], [[Theft of Orgonax's Heart]], [[Theft of the Primordial Dofus]], [[Uk'Not'Allag escapes Amakna prison]], [[Ulgrude declares his love to Jiva]], [[Ulgrude succeeds Menalt]], [[Wabbit invasion of Lenald Island]], [[When the Foggernauts came back]], [[Which Eliatrope Dofus is Grougaloragran's]], [[Year 0]], [[Yugo is entrusted to Alibert]], [[Yugo's Coronation]], [[Zatoishwan's adventure]] |
+
+## wakfu.wiki.gg
+
+| Page | Cited in |
+|---|---|
+| [WAKFU wiki (wiki.gg): Armand Sheran Sharm](https://wakfu.wiki.gg/wiki/Armand_Sheran_Sharm) | [[Sheran Sharm family]] |
+| [Wakfu Wiki: Atcham Crepin](https://wakfu.wiki.gg/wiki/Atcham_Crepin) | [[Atcham Crepin]], [[Atcham's trade]], [[Indie]] |
+| [Wakfu Wiki: Bakara Jurgen](https://wakfu.wiki.gg/wiki/Bakara_Jurgen) | [[Bakara Jurgen]], [[Gobbowl match massacre of Bonta]] |
+| [WAKFU wiki (wiki.gg): Cabotine](https://wakfu.wiki.gg/wiki/Cabotine) | [[Cabotine]], [[Cabotine wife or lover of Iop]] |
+| [Wakfu wiki.gg: Cornu Mollu](https://wakfu.wiki.gg/wiki/Cornu_Mollu) | [[Cornu Mollu]], [[Katar]], [[Kouto Smisse]], [[Morld Anozer]], [[Razad]] |
+| [WAKFU wiki.gg: Council of Six](https://wakfu.wiki.gg/wiki/Council_of_Six) | [[Chibi]], [[Council of Six]], [[Dofus of Chibi and Grougaloragran]], [[Dofus of Glip and Balthazar]], [[Dofus of Mina and Phaeris]], [[Dofus of Nora and Efrim]], [[Dofus of Qilby and Shinonome]], [[Dofus of Yugo and Adamai]], [[Eliatrope Dofus]], [[Glip]], [[Phaeris]], [[Qilby]], [[Qilby's First Imprisonment]], [[Shinonome]], [[White Dimension]], [[Yugo]] |
+| [wiki.gg: Dimensional Rifts](https://wakfu.wiki.gg/wiki/Dimensional_Rifts) | [[Rifts]] |
+| [WAKFU wiki.gg: Dofus](https://wakfu.wiki.gg/wiki/Dofus) | [[Abyssal Dofus]], [[Cawwot Dofus]], [[Cloudy Dofus]], [[Dofus]], [[Dokoko]], [[Dolmanax]], [[Dotrich Dofus]], [[Eliatrope Dofus]], [[Eliatrope Dofus and Primordial Dofus]], [[Vulbis Dofus]] |
+| [Wakfu Wiki: Kerub's Bazaar](https://wakfu.wiki.gg/wiki/Dofus:_Kerub%27s_Bazaar) | [[Dofus - The Treasures of Kerubim]], [[Kerub's Shop]], [[Kerubim Crepin]], [[Simone leaves Astrub]] |
+| [WAKFU wiki.gg: Efrim](https://wakfu.wiki.gg/wiki/Efrim) | [[Efrim]] |
+| [WAKFU wiki (wiki.gg): Elaine](https://wakfu.wiki.gg/wiki/Elaine) | [[Elaine]] |
+| [WAKFU wiki.gg: Eliacube](https://wakfu.wiki.gg/wiki/Eliacube) | [[Eliacube]], [[Eliatrope Dofus]], [[How long the Eliacube was away]], [[Qilby]], [[Who made the Eliacube]] |
+| [WAKFU wiki.gg: Emrub](https://wakfu.wiki.gg/wiki/Emrub) | [[Eliatropes]], [[Emrub]] |
+| [wiki.gg: Foggernaut](https://wakfu.wiki.gg/wiki/Foggernaut) | [[Foggernauts]] |
+| [WAKFU wiki (wiki.gg): Gemlin](https://wakfu.wiki.gg/wiki/Gemlin) | [[Gemlin]] |
+| [WAKFU wiki.gg: Glip](https://wakfu.wiki.gg/wiki/Glip) | [[Glip]] |
+| [WAKFU wiki (wiki.gg): Gobball War Chief](https://wakfu.wiki.gg/wiki/Gobball_War_Chief) | [[Gobball War Chief]] |
+| [Wakfu wiki.gg: Gods](https://wakfu.wiki.gg/wiki/Gods) | [[Did Rushu kill all his siblings]], [[Divine faith]], [[Mongrelamus]], [[Was Mongrelamus a demon or a god]], [[Where demons come from]] |
+| [WAKFU wiki (wiki.gg): Great Dragon](https://wakfu.wiki.gg/wiki/Great_Dragon) | [[Who made the Primordial Dragons]] |
+| [Wakfu wiki.gg: Great Goddess](https://wakfu.wiki.gg/wiki/Great_Goddess) | [[Banishment of the Great Goddess]] |
+| [WAKFU wiki.gg: Grougaloragran](https://wakfu.wiki.gg/wiki/Grougaloragran) | [[Death of Grougaloragran]], [[Dofus of Chibi and Grougaloragran]] |
+| [wiki.gg: Huppermage](https://wakfu.wiki.gg/wiki/Huppermage) | [[Huppermages]], [[Rok Island]] |
+| [WAKFU wiki (wiki.gg): Iop (god)](https://wakfu.wiki.gg/wiki/Iop_%28god%29) | [[When Iop gave up godhood]] |
+| [Wakfu Wiki: Julith](https://wakfu.wiki.gg/wiki/Julith) | [[Julith Jurgen]], [[Who loosed the Ebony Dofus on Bonta]] |
+| [Wakfu Wiki: Kerub Crepin](https://wakfu.wiki.gg/wiki/Kerub_Crepin) | [[Ecaflip's Trials]], [[Kerubim Crepin]], [[Kerubim leaves Ecaflip's temple]], [[Kerubim's Confirmation quest]] |
+| [wiki.gg: Khan Karkass](https://wakfu.wiki.gg/wiki/Khan_Karkass) | [[Khan Karkass's travels with Joris]] |
+| [Wakfu wiki.gg: Krosmoz](https://wakfu.wiki.gg/wiki/Krosmoz) | [[Krosmoz]] |
+| [Wakfu Wiki: Master Joris](https://wakfu.wiki.gg/wiki/Master_Joris) | [[Birth of Joris Jurgen]], [[Joris Jurgen]] |
+| [WAKFU wiki.gg: Mechasm](https://wakfu.wiki.gg/wiki/Mechasm) | [[Mechasms]] |
+| [WAKFU wiki (wiki.gg): Mimics](https://wakfu.wiki.gg/wiki/Mimics) | [[Mimics]] |
+| [WAKFU wiki.gg: Mina](https://wakfu.wiki.gg/wiki/Mina) | [[Dofus of Mina and Phaeris]], [[Mina]] |
+| [WAKFU wiki (wiki.gg): Moogrr](https://wakfu.wiki.gg/wiki/Moogrr) | [[Moogrrs]] |
+| [wiki.gg: Mount Zinit](https://wakfu.wiki.gg/wiki/Mount_Zinit) | [[Mount Zinit]] |
+| [WAKFU wiki.gg: Nora](https://wakfu.wiki.gg/wiki/Nora) | [[Dofus of Nora and Efrim]], [[Nora]] |
+| [WAKFU wiki.gg: Phaeris](https://wakfu.wiki.gg/wiki/Phaeris) | [[Phaeris]] |
+| [WAKFU wiki.gg: Qilby](https://wakfu.wiki.gg/wiki/Qilby) | [[Qilby]], [[Yugo]] |
+| [WAKFU wiki (wiki.gg): Rats](https://wakfu.wiki.gg/wiki/Rats) | [[Rats]] |
+| [WAKFU wiki.gg: Timeline](https://wakfu.wiki.gg/wiki/Timeline) | [[Adamai]], [[Birth of Bolgrot]], [[Birth of the Six Eliatrope Dofus]], [[Bolgrot]], [[Chibi]], [[Council of Six]], [[Creation of the Primordial Dofus]], [[Death of Phaeris]], [[Deaths of Bolgrot and Rykke Errel]], [[Dofus of Chibi and Grougaloragran]], [[Dofus of Qilby and Shinonome]], [[Dofus of Yugo and Adamai]], [[Eliacube]], [[Eliatrope Dofus]], [[Flight of the Eliatrope Children to Emrub]], [[Founding of the Vili Colony]], [[Glip]], [[Grougaloragran]], [[Ice Dofus]], [[Ogrest's age of a thousand]], [[Pandora's time loop]], [[Phaeris]], [[Qilby]], [[Reactivation of the Eliacube]], [[Rebirth of Yugo and Adamai]], [[Vald or Dark Vlad as Arty's friend]], [[What stopped time on Frigost]], [[When the demons first broke the pact]], [[When the Eliatrope children were sent to safety]], [[Who made the Primordial Dragons]], [[Who made the time loop of 977]], [[Year of Wakfu season 3]], [[Year Ogrest began gathering the Dofus]], [[Yugo]], [[Yugo's Coronation]], [[Zinit (vessel)]] |
+| [wiki.gg: Update 1.05](https://wakfu.wiki.gg/wiki/Update_1.05) | [[Ogrest's Chaos twice a week]] |
+| [wiki.gg: Update 1.15](https://wakfu.wiki.gg/wiki/Update_1.15) | [[Foggernaut class added]], [[Foggernauts]], [[Return of the Foggernauts]] |
+| [wiki.gg: Update 1.20](https://wakfu.wiki.gg/wiki/Update_1.20) | [[Ogrest's Chaos removed from the game]] |
+| [wiki.gg: Update 1.21](https://wakfu.wiki.gg/wiki/Update_1.21) | [[Masqueraiders join WAKFU]] |
+| [wiki.gg: Update 1.26](https://wakfu.wiki.gg/wiki/Update_1.26) | [[Map redrawn to match history]] |
+| [wiki.gg: Update 1.27](https://wakfu.wiki.gg/wiki/Update_1.27) | [[Wabbit Island returns to WAKFU]] |
+| [wiki.gg: Update 1.28](https://wakfu.wiki.gg/wiki/Update_1.28) | [[Incarnam and Astrub get the Incarnate start]] |
+| [WAKFU wiki: Update 1.30](https://wakfu.wiki.gg/wiki/Update_1.30) | [[Bilbiza]] |
+| [wiki.gg: Update 1.36](https://wakfu.wiki.gg/wiki/Update_1.36) | [[Otomai's Disciples]] |
+| [wiki.gg: Update 1.39](https://wakfu.wiki.gg/wiki/Update_1.39) | [[Coming of the Eliotropes]], [[Eliotrope class added]] |
+| [wiki.gg: Update 1.44](https://wakfu.wiki.gg/wiki/Update_1.44) | [[Moon Island]], [[Moon Island surfaces again in WAKFU]] |
+| [wiki.gg: Update 1.45](https://wakfu.wiki.gg/wiki/Update_1.45) | [[Huppermage class added]], [[Huppermages]], [[Huppermagic School]], [[Rok Island]] |
+| [wiki.gg: Update 1.47](https://wakfu.wiki.gg/wiki/Update_1.47) | [[Otomai takes over a new Incarnam]] |
+| [wiki.gg: Update 1.48](https://wakfu.wiki.gg/wiki/Update_1.48) | [[Astrub becomes a real island again]] |
+| [wiki.gg: Update 1.50](https://wakfu.wiki.gg/wiki/Update_1.50) | [[Opening of the Sunken Temple]], [[Sunken Temple of Sufokia]] |
+| [wiki.gg: Update 1.55](https://wakfu.wiki.gg/wiki/Update_1.55) | [[Ogrest fight and the Progrest bar]], [[Progrest Bar]] |
+| [wiki.gg: Update 1.56](https://wakfu.wiki.gg/wiki/Update_1.56) | [[WAKFU adds Ouginaks]] |
+| [wiki.gg: Update 1.62](https://wakfu.wiki.gg/wiki/Update_1.62) | [[Nations updated in 1.62]], [[Riktus Clan]], [[Riktus nation removed]] |
+| [wiki.gg: Update 1.66](https://wakfu.wiki.gg/wiki/Update_1.66) | [[Sadida Kingdom]], [[Sadida Kingdom rebuilt to match the series]] |
+| [wiki.gg: Update 1.68](https://wakfu.wiki.gg/wiki/Update_1.68) | [[The Eliocalypse reaches Osamosa]] |
+| [wiki.gg: Update 1.70](https://wakfu.wiki.gg/wiki/Update_1.70) | [[Shhhudoku Island]] |
+| [wiki.gg: Update 1.74](https://wakfu.wiki.gg/wiki/Update_1.74) | [[Shustuft Crust]], [[Shustuft Crust islands open in WAKFU]] |
+| [wiki.gg: Update 1.78](https://wakfu.wiki.gg/wiki/Update_1.78) | [[Ereboria, the cursed island, appears]] |
+| [wiki.gg: Update 1.81](https://wakfu.wiki.gg/wiki/Update_1.81) | [[WAKFU tutorial moves to the island of Rii]] |
+| [wiki.gg: Update 1.82](https://wakfu.wiki.gg/wiki/Update_1.82) | [[Wabbit Island rewritten in 1.82]] |
+| [wiki.gg: Update 1.83](https://wakfu.wiki.gg/wiki/Update_1.83) | [[The Ivory Dofus comes with Tal Kasha]] |
+| [wiki.gg: Update 1.86](https://wakfu.wiki.gg/wiki/Update_1.86) | [[Misty Isle opens with the Ebony Dofus]] |
+| [wiki.gg: Update 1.89](https://wakfu.wiki.gg/wiki/Update_1.89) | [[Release date of the Nox boss]] |
+| [wiki.gg: Update 1.90](https://wakfu.wiki.gg/wiki/Update_1.90) | [[Astrub revamped with Goultard]] |
+| [wiki.gg: Update 1.93](https://wakfu.wiki.gg/wiki/Update_1.93) | [[The Crimson Dofus and Ignemikhal enter WAKFU]] |
+| [WAKFU wiki.gg: White Dimension](https://wakfu.wiki.gg/wiki/White_Dimension) | [[White Dimension]] |
+| [Wakfu wiki.gg: World of Twelve](https://wakfu.wiki.gg/wiki/World_of_Twelve) | [[World of Twelve]] |
+| [WAKFU wiki.gg: Yugo](https://wakfu.wiki.gg/wiki/Yugo) | [[Yugo]] |
+| [WAKFU wiki.gg: Zaap](https://wakfu.wiki.gg/wiki/Zaap) | [[Zaaps]] |
+| [WAKFU wiki (wiki.gg): Zinit Beach](https://wakfu.wiki.gg/wiki/Zinit_Beach) | [[Zinit Beach]] |
 
 ## fr.wikipedia.org
 
@@ -2695,7 +2681,7 @@ Every web page that the notes cite: 2614 pages on 127 sites. Click a page to ope
 | [Wikipedia: Islands of Wakfu](https://en.wikipedia.org/wiki/Islands_of_Wakfu) | [[Islands of Wakfu]], [[Map of the round world (Islands of Wakfu)]], [[Microsoft Studios]] |
 | [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) | [[Abduction of Evangelyne and Flopin]], [[Air date of the third special]], [[Albert or Ardwin the voice thief]], [[Alibert]], [[Amalia Sheran Sharm]], [[Armand or Armant]], [[Armand Sheran Sharm]], [[Arpagone]], [[Arrival in the ruined Ingloriom]], [[Az]], [[Battle of Mount Zinit (981)]], [[Birth of Pin]], [[Black Bump]], [[Botan Ficus]], [[Brotherhood of the Forgotten]], [[Brotherhood of the Tofu]], [[Cabotine]], [[Cleophee]], [[Cleophee or Cleome]], [[Creation of the Eliotropes]], [[Crimson Claw Archipelago]], [[Death of Percedal]], [[Defeat of Ogrest on Mount Zinit (OVA)]], [[Defeat of Qilby (982)]], [[Defeat of Toross Mordal]], [[Echo]], [[Elely]], [[Emelka]], [[Evangelyne]], [[Fall of the Brotherhood of the Forgotten]], [[Flopin]], [[Founding of the Brotherhood of the Tofu]], [[Frigost wedding alliance]], [[Gods' fate]], [[Gonnard the Great or Rich McDeek]], [[Goultard]], [[Goultard becomes the Iop God]], [[Grufon]], [[Igole]], [[Kabrok]], [[Kamasu-Tar Junior]], [[Katrepat]], [[Kriss Krass]], [[Mandhal]], [[Miranda]], [[Mishell]], [[Moon (monkey)]], [[Necrome invasion of the World of Twelve]], [[Nox]], [[Nox's Army]], [[Nox's Assault on the Sadida Kingdom]], [[Nox's Attack on Emelka]], [[Nox's Attack on Oma Island]], [[Nox's Clock]], [[Nox's Discovery of the Eliacube]], [[Nox's fate after the time rewind]], [[Nox's Time Rewind]], [[Noximilien the Watchmaker (special)]], [[Ogrest the Legend]], [[Oma Island]], [[Ombrage]], [[Oropo]], [[Oropo Battle for the Eliacube]], [[Oropo's battle for the Eliacube]], [[Oropo's Hyperzaap assault]], [[Percedal]], [[Percedal Defeats Rubilax]], [[Percedal's Duel with Armand]], [[Phil Harmonic]], [[Pin]], [[Poo]], [[Qilby's Release]], [[Rediscovery of the Eliatrope Children]], [[Remington Smisse]], [[Return of Percedal]], [[Rubilax]], [[Rubilaxia]], [[Ruel Stroud]], [[Taurs]], [[Time Rewind of Nox]], [[Toross Mordal]], [[Toxine]], [[Vampyro]], [[Wakfu (TV series)]], [[Wakfu The Quest for the Six Eliatrope Dofus]], [[Was Nox a renowned or a failed inventor]], [[When Nox lost his family]], [[Who destroyed XII Razortime]], [[Xav]], [[XII Razortime]] |
 | [English Wikipedia, works of Masaaki Yuasa](https://en.wikipedia.org/wiki/List_of_works_by_Masaaki_Yuasa) | [[Masaaki Yuasa]], [[Noximilien the Watchmaker (special)]] |
-| [Wikipedia: Wakfu (TV series)](https://en.wikipedia.org/wiki/Wakfu_%28TV_series%29) | [[Ages in seasons 3 and 4]], [[Amalia Sheran Sharm]], [[Birthdays]], [[Death of Nox]], [[Evangelyne]], [[Gonnard the Great or Rich McDeek]], [[Grufon]], [[Guillaume Houzé]], [[Kamasu-Tar Junior]], [[Kim Etinoff]], [[Masaaki Yuasa]], [[Nox]], [[Nox's fate after the time rewind]], [[Percedal]], [[Rubilax]], [[Ruel Stroud]], [[Wakfu (TV series)]], [[Wakfu The Quest for the Six Eliatrope Dofus]], [[Wedding of Yugo and Amalia]], [[What Yugo rules after season 4]], [[Which arm Percedal lost]], [[Xavier Houssin]] |
+| [Wikipedia: Wakfu (TV series)](https://en.wikipedia.org/wiki/Wakfu_%28TV_series%29) | [[Ages in seasons 3 and 4]], [[Amalia Sheran Sharm]], [[Death of Nox]], [[Evangelyne]], [[Gonnard the Great or Rich McDeek]], [[Grufon]], [[Guillaume Houzé]], [[Kamasu-Tar Junior]], [[Kim Etinoff]], [[Masaaki Yuasa]], [[Nox]], [[Nox's fate after the time rewind]], [[Percedal]], [[Rubilax]], [[Ruel Stroud]], [[Wakfu (TV series)]], [[Wakfu The Quest for the Six Eliatrope Dofus]], [[Wedding of Yugo and Amalia]], [[What Yugo rules after season 4]], [[Which arm Percedal lost]], [[Xavier Houssin]] |
 | [Wikipedia: Welsh & Shedar](https://en.wikipedia.org/wiki/Welsh_%26_Shedar) | [[Welsh & Shedar]] |
 
 ## gamosaurus.com
@@ -3406,7 +3392,7 @@ Mostly texts from the game files, which have no web page of their own. `through 
 | [[Ankama timeline board]] | through its note | [[Boufbowl (comic)]], [[Dofus Arena (manga)]], [[Dofus Quest]], [[Hyrkul le tendancieux]], [[Islands of Wakfu]], [[Maskemane (comic)]], [[Ogrest the Legend]], [[Pandala (comic)]], [[Remington (comic)]], [[Shak Shaka]], [[Wakfu Tears of Blood]] |
 | [[Ankama timeline board]], photo 1 | through its note | [[Arrival of the first adventurers]], [[Arrival of the Mechasms]], [[Birth of Goultard]], [[Creation of the Primordial Dofus]], [[Creation of the World of Ten]], [[Devastation of the Eliatrope planet]], [[Eliatrope Exodus]], [[Flight of the Eliatrope Children to Emrub]], [[Founding of the Vili Colony]], [[Gods and demons pact]], [[Nora's Plea]], [[Qilby's First Imprisonment]], [[Reactivation of the Eliacube]], [[Rushu's fratricide]], [[Second Mechasm War]], [[Theft of Orgonax's Heart]], [[Yugo's Coronation]] |
 | [[Ankama timeline board]], photo 2 | through its note | [[Birth of Bolgrot]], [[Crimson Dawn]], [[Dathura leaves Aguabrial]], [[Death of Dardondakal]], [[Death of Solar]], [[Deaths of Bolgrot and Rykke Errel]], [[Disappearance of Bonta and Brakmar]], [[Djaul captures Jiva]], [[End of the Long Descendre]], [[Exile of the Porkass]], [[First invasion of the Shushus]], [[Founding of Bonta]], [[Founding of Brakmar]], [[Founding of the Guardians Brotherhood]], [[Goultard becomes Dark Vlad]], [[Jiva succeeds Solar]], [[Karibd and Silar find an Eliatrope book]], [[Karibd and Silar open a portal to Shukrute]], [[Maimane seals the wicked emotions]], [[Possession of Lukryh Leuk]], [[Raval founds the Rogue clan]], [[Rosal cures Silouate]], [[Sacrier's ascension]], [[Shadofang reaches Forfut Village]], [[Silouate ravages the fields]], [[Silvosse turns lumberjacks into Treechnids]], [[Soft Oak saves Feuille]], [[Ulgrude declares his love to Jiva]], [[Ulgrude succeeds Menalt]], [[Year 0]] |
-| [[Ankama timeline board]], photo 3 | through its note | [[Adoption of Homar Cherif]], [[Birth of Joris Jurgen]], [[Crail joins the Guardians]], [[Crail takes a Dofus from Dark Vlad]], [[Creation of the Tormentor]], [[Death of Karibd]], [[Dreggon invasion of Amakna]], [[Homar Cherif turns evil]], [[Issering kills Count Saverne]], [[Kerubim tells Joris his adventures]], [[Pandhravan's adventure in Pandala]], [[Sack of Gisgoul]], [[Tenebre becomes the Black Knight]] |
+| [[Ankama timeline board]], photo 3 | through its note | [[Adoption of Homar Cherif]], [[Birth of Joris Jurgen]], [[Birthdays]], [[Crail joins the Guardians]], [[Crail takes a Dofus from Dark Vlad]], [[Creation of the Tormentor]], [[Death of Karibd]], [[Dreggon invasion of Amakna]], [[Homar Cherif turns evil]], [[Issering kills Count Saverne]], [[Kerubim tells Joris his adventures]], [[Pandhravan's adventure in Pandala]], [[Sack of Gisgoul]], [[Tenebre becomes the Black Knight]] |
 | [[Ankama timeline board]], photo 4 | through its note | [[Adventure of Nomekop]], [[Capture of Uk'Not'Allag]], [[Coronation of Allister]], [[Fallanster carries the shackles to Astrub]], [[Freezing of Frigost]], [[Harebourg stops time on Frigost]], [[Shushu Invasion of Amakna]] |
 | [[Ankama timeline board]], photo 5 | through its note | [[Birth of Noximilien]], [[Births of Ruel and Alibert]], [[Death of Allister]], [[Death of Nox's Family]], [[Disappearance of Lethaline Sigisbul]], [[Firefoux's adventure]], [[Foggernauts discover Stasis]], [[Hands of Eniripsa quest]], [[Nox's Discovery of the Eliacube]], [[Ogrest reunites the six Dofus]], [[Ogrest sets out for the Dofus]], [[Ogrest's Chaos]], [[Percimol's adventure]], [[Pym Eoliath's adventure]], [[Rediscovery of Frigost]], [[Second Crimson Dawn]], [[Start of the DOFUS MMORPG]], [[Start of the Era of Wakfu]], [[Story of Brumen Tinctorias]], [[Theft of the Primordial Dofus]], [[Uk'Not'Allag escapes Amakna prison]], [[Wabbit invasion of Lenald Island]], [[Zatoishwan's adventure]] |
 | [[Ankama timeline board]], photo 6 | through its note | [[Alibert tells the Ogrest legend]], [[Birth of Amalia]], [[Birth of Cleophee]], [[Birth of Evangelyne]], [[Birth of Kriss la Krass]], [[Birth of Percedal]], [[Death of Grougaloragran]], [[Death of Nox]], [[Death of Percedal]], [[Events of Remington and Maskemane]], [[Justice Knight story in WAKFU Heroes]], [[Kabrok becomes the Black Crow]], [[Kriss Krass starts in Gobbowl]], [[Qilby's Release]], [[Qilby's Second Imprisonment]], [[Rebirth of Grougaloragran and Chibi]], [[Rebirth of Yugo and Adamai]], [[Return of Percedal]], [[Return of the Foggernauts]], [[Rushu's invasion of the Crimson Claws]], [[Shakapark adventure on Oma Island]], [[Silas and the Tears of Blood]], [[Start of the WAKFU MMORPG]], [[Story of Les Kamas de la soif]], [[Yugo is entrusted to Alibert]] |

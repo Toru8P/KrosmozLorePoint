@@ -33,7 +33,7 @@ in_dofus: named
 | Family | [[Osamodas (god)\|Osamodas]] (father) |
 | Groups | [[Brotherhood of the Forgotten]] |
 | Home | [[Nimaltopia]] before, later [[Mount Zinit]] |
-| Born | About 5000 years old, birthday 16 November |
+| Born | About 5000 years old |
 | Died | Unknown |
 | Powers | Turns people into tofus |
 | Appears in | [[DOFUS (MMORPG)]], [[WAKFU (MMORPG)]], [[Wakfu (TV series)]], [[Krosmaga]] |
@@ -88,7 +88,6 @@ In WAKFU 1.94: [[Karn hunts the Boowolves]].
 | 10 | Lived on [[Nimaltopia]] according to a DOFUS message in a bottle | [[Mishell]] | Unknown | DOFUS era | reported | [Krosmoz wiki (FR): Coqueline](https://krosmoz.fandom.com/fr/wiki/Coqueline) |
 | 11 | Is about 5000 years old, quoted from an Ankama forum post | [[Mishell]] | Unknown | Season 3 | reported | [Krosmoz wiki (FR): Coqueline](https://krosmoz.fandom.com/fr/wiki/Coqueline) |
 | 12 | The French text calls her Coqueline in all 59 places where the English text says Mishell | [[Mishell]] | One character with two official names | Unknown | official | WAKFU 1.80 game text in English and French ([WAKFU](https://www.wakfu.com/)) |
-| 13 | Has a birthday on 16 November. The page names no source, see [[Birthdays]] | [[Mishell]] | Unknown | Every year | reported | [WAKFU wiki (wiki.gg): Coqueline](https://wakfu.wiki.gg/wiki/Coqueline) |
 | 14 | Mishell asks the hero to investigate a slaughter in the Sadida Kingdom: she senses her friends begging Osamodas for help, and says she usually stays out of Twelvians' affairs | [[Mishell]], [[Osamodas]] | Unknown | MMO present | official | WAKFU 1.94 game text, talk of Mishell ([WAKFU](https://www.wakfu.com/)) |
 | 15 | After Karn is stopped, Mishell says her dragon friends will now stay elsewhere in a secure place, as Karn had coveted them for a while | [[Mishell]], [[Karn]] | Karn coveted the dragons | MMO present | official | WAKFU 1.94 game text, talk of Mishell ([WAKFU](https://www.wakfu.com/)) |
 | 16 | Mishell offers to show the hero one of her biggest secrets and takes them on a giant white bird to a shining island where the Elante is | [[Mishell]], Elante | To honour the hero for protecting creatures | MMO present | official | WAKFU 1.94 game text, talk and scene with Mishell ([WAKFU](https://www.wakfu.com/)) |
@@ -136,7 +135,6 @@ None found.
 - [Krosmoz wiki (FR): Coqueline](https://krosmoz.fandom.com/fr/wiki/Coqueline): used for the facts above
 - [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes): used for the facts above
 - WAKFU 1.80 game text: what Mimi says about her name and her Ocarina ([WAKFU](https://www.wakfu.com/))
-- [WAKFU wiki (wiki.gg): Coqueline](https://wakfu.wiki.gg/wiki/Coqueline)
 - KROSMAGA game text in English and French, the lines of the gods and Rushu ([KROSMAGA](https://store.steampowered.com/app/609940/))
 - WAKFU 1.94 game text: talks, scenes and quests, in English and French ([WAKFU](https://www.wakfu.com/))
 - [DOFUS quest dialogue: Shyriiwook](https://dofuswiki.fandom.com/wiki/Shyriiwook) (game text copied on the Dofus Wiki)

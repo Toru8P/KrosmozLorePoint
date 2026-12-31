@@ -33,7 +33,7 @@ in_dofus: named
 | Family | [[Ecaflip (god)]] (father); [[Kerubim Crepin]], [[Ush Galesh]] (brothers) |
 | Groups | Unknown |
 | Home | [[Brakmar]]; later [[Bonta]] |
-| Born | Before 350; reborn in 400 (wiki); birthday 26 June |
+| Born | Before 350; reborn in 400 (wiki) |
 | Died | 400, then reborn |
 | Powers | Unequalled agility and hearing from his divine origin |
 | Appears in | [[Dofus (manga)]] vols. 21, 23 and 26, [[Dofus - The Treasures of Kerubim]] episode 51, [[Dofus Book 1 - Julith]], [[Wakfu (TV series)]] |
@@ -63,7 +63,6 @@ A thief of the [[Brakmar]] slums in Ankama's own wanted notice, he tried to kill
 | 7 | Hired by Julith to track Joris in Ecaflipus | [[Atcham Crepin]], [[Julith Jurgen]] | As a Brakmarian hitman | 400 | reported | [Wakfu Wiki: Atcham Crepin](https://wakfu.wiki.gg/wiki/Atcham_Crepin) |
 | 8 | Dies shielding Joris from flames thrown by Bakara | [[Atcham Crepin]], [[Bakara Jurgen]], [[Joris Jurgen]] | He had come to see the boy as family | 400 | reported | [Wakfu Wiki: Atcham Crepin](https://wakfu.wiki.gg/wiki/Atcham_Crepin) |
 | 9 | Fights Ush Galesh with a sword in the Wakfu OVA Ush | [[Atcham Crepin]], [[Ush Galesh]] | To help [[Yugo]] recover Dofus | Unknown | reported | [Wakfu Wiki: Atcham Crepin](https://wakfu.wiki.gg/wiki/Atcham_Crepin) |
-| 10 | Has a birthday on 26 June. The page names no source, see [[Birthdays]] | [[Atcham Crepin]] | Unknown | Every year | reported | [WAKFU wiki (wiki.gg): Atcham Crepin](https://wakfu.wiki.gg/wiki/Atcham_Crepin) |
 
 ## Names and translations
 
@@ -91,4 +90,3 @@ None found.
 - [Wanted: Atcham](https://api.dofusdb.fr/documents/465) (DOFUS book, via DofusDB): official wanted notice
 - [Krosmoz FR: Atcham Crépin](https://krosmoz.fandom.com/fr/wiki/Atcham_Cr%C3%A9pin): biography
 - [Wakfu Wiki: Atcham Crepin](https://wakfu.wiki.gg/wiki/Atcham_Crepin): film and OVA
-- [WAKFU wiki (wiki.gg): Atcham Crepin](https://wakfu.wiki.gg/wiki/Atcham_Crepin)

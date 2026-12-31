@@ -33,7 +33,7 @@ in_dofus: not checked
 | Family | [[Evangelyne]] (sister) |
 | Groups | Black Arrow Community; briefly [[Brotherhood of the Tofu]] |
 | Home | Once the Cra city |
-| Born | About 965, birthday 22 July |
+| Born | About 965 |
 | Died | Unknown |
 | Powers | Unknown |
 | Appears in | [[Wakfu (TV series)]] S2E18 onwards, specials |
@@ -68,7 +68,6 @@ Jealous of [[Evangelyne]]'s fame, [[Cleophee]] deserts in 982 and founds her own
 | 4 | Disarms [[Remington Smisse]] in the hostage scene | [[Cleophee]] | To save [[Evangelyne]] | 982 | reported | [Krosmoz FR wiki: Cléophée](https://krosmoz.fandom.com/fr/wiki/Cléophée) |
 | 5 | Is born about 965 | [[Cleophee]] | Unknown | About 965 | reported | [Wakfu wiki: Timeline](https://wakfu.fandom.com/wiki/Timeline) |
 | 6 | Leaves to travel with Black Ink and Elaine | [[Cleophee]] | She has overcome her complex | 982 | reported | [Krosmoz FR wiki: Cléophée](https://krosmoz.fandom.com/fr/wiki/Cléophée) |
-| 7 | Has a birthday on 22 July. The page names no source, see [[Birthdays]] | [[Cleophee]] | Unknown | Every year | reported | [WAKFU wiki (wiki.gg): Cleophee](https://wakfu.wiki.gg/wiki/Cleophee) |
 | 8 | Copies all that her older sister [[Evangelyne]] does. The text says that she is jealous of her success | [[Cleophee]], [[Evangelyne]] | Jealousy | Unknown | official | [krosmaster.com (Ankama, archived): Cleophee](https://web.archive.org/web/20151025130413/http://www.krosmaster.com/fr/figurines/95-cleo) |
 
 ## Documents
@@ -104,5 +103,4 @@ None found.
 - [Krosmoz FR wiki: Cléophée](https://krosmoz.fandom.com/fr/wiki/Cléophée)
 - [Wakfu wiki: Cleophee](https://wakfu.fandom.com/wiki/Cleophee)
 - [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes)
-- [WAKFU wiki (wiki.gg): Cleophee](https://wakfu.wiki.gg/wiki/Cleophee)
 - [krosmaster.com (Ankama, archived): Cleophee](https://web.archive.org/web/20151025130413/http://www.krosmaster.com/fr/figurines/95-cleo)

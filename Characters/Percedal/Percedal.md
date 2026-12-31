@@ -33,7 +33,7 @@ in_dofus: not checked
 | Family | [[Evangelyne]] (wife); [[Elely]], [[Flopin]], [[Pin]] (children); [[Goultard]] (master and, as the Iop god's reincarnation, son) |
 | Groups | [[Brotherhood of the Tofu]] |
 | Home | Unknown |
-| Born | 965, a 12 October birthday |
+| Born | 965 |
 | Died | 981 (seemingly; [[Rubilax]] saved his soul) |
 | Powers | Strength, swordsmanship, fusion with [[Rubilax]] |
 | Appears in | [[Wakfu (TV series)]], [[Wakfu (manga)]], [[Waven]] |
@@ -87,7 +87,6 @@ In WAKFU 1.94: [[Goultard trains Percedal in Astrub]].
 | 9 | Is revealed to be the mortal reincarnation of the Iop god | [[Percedal]], [[Goultard]] | Unknown | 982, hinted at the end of season 2 | reported | [Wakfu wiki: Master Goultard](https://wakfu.fandom.com/wiki/Master_Goultard) |
 | 10 | Is 16 in season 1, 17 in season 2, 18 in the manga, 23 in the specials | [[Percedal]] | Unknown | Series years | reported | [Wikipedia: Wakfu (TV series)](https://en.wikipedia.org/wiki/Wakfu_(TV_series)) |
 | 11 | Has twins [[Elely]] and [[Flopin]] with [[Evangelyne]] and later marries her | [[Percedal]], [[Evangelyne]] | Unknown | Special episodes | reported | [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) |
-| 12 | Has a birthday on 12 October. The page names no source, see [[Birthdays]] | [[Percedal]] | Unknown | Every year | reported | [WAKFU wiki (wiki.gg): Percedal](https://wakfu.wiki.gg/wiki/Percedal); [Wikipedia: Wakfu (TV series)](https://en.wikipedia.org/wiki/Wakfu_(TV_series)) |
 | 13 | He guards the rift of [[Astrub]] with his son [[Pin]] and goes down into the Shushu tunnels to find the goddess Cra | [[Percedal]], [[Pin]] | [[Evangelyne]] asked them | Waven era, about 1010 | official | Waven game text, the scene [[Waven - Cra is carried off]] ([Waven](https://www.waven-game.com)) |
 | 14 | He is the reincarnation of the god Iop | [[Percedal]], [[Iop (god)\|Iop]] | Unknown | Known since 990 | official | Waven game text, the text about the god Iop in the Temple of Scriptures ([Waven](https://www.waven-game.com)) |
 | 15 | [[Lance Dur]] remembers him as the Iop of the [[Brotherhood of the Tofu]] | [[Percedal]], [[Lance Dur]] | Unknown | Waven era, about 1010 | official | Waven game text, talk of Percedal and Lance Dur in Albuera ([Waven](https://www.waven-game.com)) |
@@ -141,6 +140,5 @@ None found.
 - [Krosmoz FR wiki: Rubilax](https://krosmoz.fandom.com/fr/wiki/Rubilax): the sword and the soul swap
 - [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes): episode order
 - [[WAKFU (MMORPG)]]: WAKFU 1.63 game text, description card of Percedal
-- [WAKFU wiki (wiki.gg): Percedal](https://wakfu.wiki.gg/wiki/Percedal)
 - [Wikipedia: Wakfu (TV series)](https://en.wikipedia.org/wiki/Wakfu_(TV_series))
 - WAKFU 1.94 game text: talks, scenes and quests, in English and French ([WAKFU](https://www.wakfu.com/))

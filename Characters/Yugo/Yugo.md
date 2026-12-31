@@ -76,8 +76,7 @@ He was reborn from his Dofus in the [[Era of Wakfu]]. [[Grougaloragran]] gave th
 | 2 | A meeting of the [[Council of Six]], chaired by [[Chibi]], declared him king of the [[Eliatropes]] | [[Chibi]] | He was best placed to guide the people | Unknown | official | WAKFU 1.63 game text, document “Minutes of the Exceptional” |
 | 3 | He defeated [[Qilby]] and banished him, and died in the fight | [[Yugo]], [[Qilby]] | Qilby betrayed the people | Unknown | official | WAKFU 1.63 game text, document “Last Page” |
 | 4 | He is reborn from his Dofus and entrusted to [[Alibert]] | [[Grougaloragran]] | Grougaloragran sought a guardian for the baby | 969 | reported | [WAKFU wiki.gg: Timeline](https://wakfu.wiki.gg/wiki/Timeline) |
-| 5 | His birth date is given as 21 January 969 | Unknown | Unknown | 969 | reported | [WAKFU wiki.gg: Yugo](https://wakfu.wiki.gg/wiki/Yugo) |
-| 6 | His birth date is also given as 1 Martalo 969 | Unknown | Unknown | 969 | reported | [WAKFU Fandom: Yugo](https://wakfu.fandom.com/wiki/Yugo) |
+| 6 | His birth date is given as 1 Martalo 969 | Unknown | Unknown | 969 | reported | [WAKFU Fandom: Yugo](https://wakfu.fandom.com/wiki/Yugo) |
 | 7 | He is described as aged about twelve | [[Yugo]] | Unknown | Unknown | official | WAKFU 1.63 game text, description of Yugo |
 | 8 | He, with [[Adamai]], used the [[Eliacube]] and hatched the Dofus of [[Chibi]] and [[Grougaloragran]], freeing [[Qilby]] | [[Adamai]] | They wanted to find the other Eliatropes | 982 | reported | [WAKFU wiki.gg: Qilby](https://wakfu.wiki.gg/wiki/Qilby) |
 | 9 | He locked [[Qilby]] in the [[White Dimension]] again | [[Qilby]] | To stop him draining the [[World of Twelve]] | 982 | reported | [WAKFU wiki.gg: Qilby](https://wakfu.wiki.gg/wiki/Qilby) |
@@ -119,8 +118,6 @@ None found.
 
 ## Canon conflicts
 
-- [[Birthdays on two fan pages]]
-- [[Yugo's birth date]]
 - [[Year of Wakfu season 3|Year of the third Wakfu season]]
 - [[Which enemy killed the first Yugo]]
 

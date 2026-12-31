@@ -33,7 +33,7 @@ in_dofus: named
 | Family | [[Ecaflip (god)\|Ecaflip]] (father), [[Kerubim Crepin]] and [[Atcham Crepin]] (half-brothers) |
 | Groups | [[Brotherhood of the Forgotten]], Bonta notables |
 | Home | [[Bonta]] |
-| Born | Before 646, reborn in 979; birthday 20 November |
+| Born | Before 646, reborn in 979 |
 | Died | Unknown |
 | Powers | Chacha form, twin swords, card curses |
 | Appears in | [[Remington (comic)]], [[WAKFU (MMORPG)]], [[Wakfu The Quest for the Six Eliatrope Dofus]], [[Wakfu (TV series)]] |
@@ -76,7 +76,6 @@ A powerful Bontarian who curses card decks. In [[WAKFU (MMORPG)]] he rules mount
 | 3 | Beat the dragon Gresgaoulian and heads Bontarian crime families | [[Ush Galesh]] | Unknown | Unknown | official | WAKFU 1.63 game text, quest “Raiders of the Ecaflip Artifact - The Break-in” |
 | 4 | Plays [[Yugo]], [[Joris Jurgen]] and his sons for two Eliatrope Dofus and loses | [[Ush Galesh]] | A wager for the eggs | 988 | reported | [Krosmoz wiki (FR): Livre II : Ush](https://krosmoz.fandom.com/fr/wiki/Livre_II_:_Ush); [Krosmoz wiki (FR): Ush Galesh](https://krosmoz.fandom.com/fr/wiki/Ush_Galesh) |
 | 5 | Keeps the Ecaflip floor in the tower and honours the heroes' win | [[Ush Galesh]] | He follows [[Oropo]] | 990 | reported | [Krosmoz wiki (FR): Ush Galesh](https://krosmoz.fandom.com/fr/wiki/Ush_Galesh) |
-| 6 | Has a birthday on 20 November. The page names no source, see [[Birthdays]] | [[Ush Galesh]] | Unknown | Every year | reported | [WAKFU wiki (wiki.gg): Ush Galesh](https://wakfu.wiki.gg/wiki/Ush_Galesh) |
 | 7 | Ush says Ashante is like a little sister, and admits helping Toxine by passing messages, arranging ambushes and paying bribes, but says he was not behind the plot | [[Ush Galesh]], Ashante, [[Toxine]] | Unknown | Unknown | reported | [DOFUS quest dialogue: The Trap Closes](https://dofuswiki.fandom.com/wiki/The_Trap_Closes) (game text copied on the Dofus Wiki) |
 
 ## Documents
@@ -117,5 +116,4 @@ None found.
 -  WAKFU game text, quest “Raiders of the Ecaflip Artifact - The Break-in”: used for the facts above
 - [Krosmoz wiki (FR): Livre II : Ush](https://krosmoz.fandom.com/fr/wiki/Livre_II_:_Ush): used for the facts above
 - [Krosmoz wiki (FR): Ush Galesh](https://krosmoz.fandom.com/fr/wiki/Ush_Galesh): used for the facts above
-- [WAKFU wiki (wiki.gg): Ush Galesh](https://wakfu.wiki.gg/wiki/Ush_Galesh)
 - [DOFUS quest dialogue: The Trap Closes](https://dofuswiki.fandom.com/wiki/The_Trap_Closes) (game text copied on the Dofus Wiki)

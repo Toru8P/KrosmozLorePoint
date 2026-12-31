@@ -33,7 +33,7 @@ in_dofus: named
 | Family | [[Ecaflip (god)]] (father); [[Atcham Crepin]], [[Ush Galesh]] (brothers); [[Joris Jurgen]] (adopted son, later adoptive father) |
 | Groups | Unknown |
 | Home | [[Astrub]], then [[Bonta]]; [[Kerub's Shop]] |
-| Born | Before 290; reborn between 290 and 318, and in 400 (wiki); birthday 19 September |
+| Born | Before 290; reborn between 290 and 318, and in 400 (wiki) |
 | Died | Twice by the wiki, the second time in 400; he was reborn |
 | Powers | Divine luck, nine lives |
 | Appears in | [[Dofus - The Treasures of Kerubim]], [[Dofus Book 1 - Julith]], [[Dofus (manga)]] vol. 25, [[Wakfu (TV series)]] |
@@ -70,7 +70,6 @@ As an old [[Ecaflips|Ecaflip]] he ran a curio shop inside [[Luis]] with [[Joris 
 | 12 | Is reborn as a kitten and raised by Joris | [[Kerubim Crepin]], [[Joris Jurgen]] | Ecaflip demigods have nine lives | 400 | reported | [Krosmoz FR: Kerubim Crépin](https://krosmoz.fandom.com/fr/wiki/Kerubim_Cr%C3%A9pin) |
 | 13 | Was in 988 sent with Joris and Atcham to recover the Eliatrope Dofus | [[Kerubim Crepin]], [[Atcham Crepin]], [[Joris Jurgen]] | Ogrest's Chaos threatened the Sadida kingdom | 988 | reported | [Krosmoz FR: Atcham Crépin](https://krosmoz.fandom.com/fr/wiki/Atcham_Cr%C3%A9pin) |
 | 14 | Joris and Kerub warned Queen Zabelle against the black dragon | [[Kerubim Crepin]], [[Joris Jurgen]], [[Zabelle]] | The Ebony Dofus was corrupting her | A few years into her reign | official | [Zabelle's Tale, chapter 4](https://api.dofusdb.fr/documents/777) (DOFUS book, via DofusDB) |
-| 15 | Has a birthday on 19 September. The page names no source, see [[Birthdays]] | [[Kerubim Crepin]] | Unknown | Every year | reported | [WAKFU wiki (wiki.gg): Kerub Crepin](https://wakfu.wiki.gg/wiki/Kerub_Crepin) |
 | 16 | Was a painter, a ballet dancer and a treasure hunter in his youth | [[Kerubim Crepin]] | He looked for thrills | In his youth | official | [krosmaster.com (Ankama, archived): Kerubim Crepin, young](https://web.archive.org/web/20150617032135/http://www.krosmaster.com/fr/figurines/58-kerub-crepin) |
 | 17 | Mishell says that Kerub Crepin is wary of the Brotherhood and does not get along with Ush or Ashante | [[Kerubim Crepin]], [[Ush Galesh\|Ush]], Ashante | Unknown | Unknown | reported | [DOFUS quest dialogue: Magypus Rescue](https://dofuswiki.fandom.com/wiki/Magypus_Rescue) (game text copied on the Dofus Wiki) |
 | 18 | Kerub says he served in the celestial militia in his youth, was one of the most popular heroes in Incarnam, and that one of his greatest armed attacks gave the militia its name | [[Kerubim Crepin]] | Unknown | In his youth | reported | [DOFUS quest dialogue: Domestic Matter](https://dofuswiki.fandom.com/wiki/Domestic_Matter) (game text copied on the Dofus Wiki) |
@@ -103,7 +102,6 @@ None found.
 - [Krosmoz FR: Dofus : Aux trésors de Kerubim](https://krosmoz.fandom.com/fr/wiki/Dofus_:_Aux_tr%C3%A9sors_de_Kerubim): series and episodes
 - [Wakfu Wiki: Kerub Crepin](https://wakfu.wiki.gg/wiki/Kerub_Crepin): youth
 - [Zabelle's Tale, chapter 4](https://api.dofusdb.fr/documents/777) (DOFUS book, via DofusDB): Zabelle and the warnings
-- [WAKFU wiki (wiki.gg): Kerub Crepin](https://wakfu.wiki.gg/wiki/Kerub_Crepin)
 - [krosmaster.com (Ankama, archived): Kerubim Crepin, young](https://web.archive.org/web/20150617032135/http://www.krosmaster.com/fr/figurines/58-kerub-crepin)
 - [DOFUS quest dialogue: Magypus Rescue](https://dofuswiki.fandom.com/wiki/Magypus_Rescue) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: Domestic Matter](https://dofuswiki.fandom.com/wiki/Domestic_Matter) (game text copied on the Dofus Wiki)

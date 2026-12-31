@@ -33,7 +33,7 @@ in_dofus: not checked
 | Family | [[Moumoune Stroud]] (grandmother), [[Arpagone]] (estranged wife or fiancee) |
 | Groups | [[Brotherhood of the Tofu]]; the Real Gobbly Gobbowl team |
 | Home | A clay mesa house with a coded door |
-| Born | About 770, birthday 8 July |
+| Born | About 770 |
 | Died | Unknown |
 | Powers | Shovel fighting, a Haven Bag with a huge room, earth magic |
 | Appears in | [[Wakfu (TV series)]], [[Wakfu (manga)]], [[Waven]] |
@@ -80,7 +80,6 @@ in_dofus: not checked
 | 7 | Is 211 in season 1 | [[Ruel Stroud\|Ruel]] | Unknown | 981 | reported | [Wakfu wiki: Ruel Stroud](https://wakfu.fandom.com/wiki/Ruel_Stroud) |
 | 8 | Adopts [[Kamasu-Tar Junior]] after escaping a Sadida prison | [[Ruel Stroud\|Ruel]] | Junior saved him | 981 | reported | [Wikipedia: Wakfu (TV series)](https://en.wikipedia.org/wiki/Wakfu_(TV_series)) |
 | 9 | Destroys [[XII Razortime]] with [[Joris Jurgen\|Joris]] | [[Ruel Stroud\|Ruel]], [[Joris Jurgen\|Joris]] | To stop the army | 981 | reported | [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) |
-| 10 | Has a birthday on 8 July. The page names no source, see [[Birthdays]] | [[Ruel Stroud]] | Unknown | Every year | reported | [WAKFU wiki (wiki.gg): Ruel Stroud](https://wakfu.wiki.gg/wiki/Ruel_Stroud) |
 | 11 | Had his Haven Bag torn from his arms by a bomb blast near Zinit. Rascal, King of the Drhellers, is said to live in a stolen Haven Bag hidden there | [[Ruel Stroud]], Rascal | A bomb went off in the Drheller tunnels | MMO present | official | WAKFU 1.80 game text, talk about Ruel's Haven Bag on [[Mount Zinit]] ([WAKFU](https://www.wakfu.com/)) |
 | 16 | An explosion caused by Yoh Low, of the [[Mount Zinit]] Mercenary Post, sent [[Ruel Stroud]] flying off to nobody knows where | [[Ruel Stroud]], Yoh Low | Unknown | MMO present | official | WAKFU 1.80 game text, quest “Mount Zinit - Lower Slope - Contract Rank 3 - Father Drheller” ([WAKFU](https://www.wakfu.com/)) |
 | 12 | Mercenaries say that [[Drhellers]] have settled in the Stroud manor in [[Bonta]], and that [[Ruel Stroud\|Ruel]]’s Haven Bag leads straight to Kara | [[Ruel Stroud]], [[Drhellers]] | The Drhellers found out about the Haven Bag | MMO present | official | WAKFU 1.80 game text, quest “Mount Zinit - Lower Slope - Contract Rank 3 - Father Drheller” ([WAKFU](https://www.wakfu.com/)) |
@@ -121,7 +120,6 @@ None found.
 
 ## Canon conflicts
 
-- [[Birthdays on two fan pages]]
 - [[Who destroyed XII Razortime]]
 
 ## Community
@@ -138,5 +136,4 @@ None found.
 - [Krosmoz FR wiki: Ruel Stroud](https://krosmoz.fandom.com/fr/wiki/Ruel_Stroud): birth and youth
 - [Wakfu wiki: Ruel Stroud](https://wakfu.fandom.com/wiki/Ruel_Stroud): biography
 - [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes): episodes
-- [WAKFU wiki (wiki.gg): Ruel Stroud](https://wakfu.wiki.gg/wiki/Ruel_Stroud)
 - WAKFU 1.94 game text: talks, scenes, items and quests, in English and French ([WAKFU](https://www.wakfu.com/))

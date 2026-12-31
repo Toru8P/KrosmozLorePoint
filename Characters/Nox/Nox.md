@@ -33,7 +33,7 @@ in_dofus: not checked
 | Family | [[Galanthe]] (wife); [[Quartz]], [[Aiguille]], [[Pulsar]] (children) |
 | Groups | [[Nox's Army]] |
 | Home | [[Nox's Clock]] |
-| Born | About 750, birthday 12 October |
+| Born | About 750 |
 | Died | 981, at the graves of his family: [[Death of Nox]] |
 | Powers | Time magic drawn from the [[Eliacube]] |
 | Appears in | [[Wakfu (TV series)]], [[Noximilien the Watchmaker (special)]] |
@@ -70,7 +70,6 @@ For about two centuries he gathered wakfu with [[Noxines]] and machines, drained
 | 10 | Leaves defeated; [[Yugo]] says he meant well | [[Nox]], [[Yugo]] | His clock had lost its power | 981 | reported | [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) |
 | 11 | Turns to dust at the graves of his family; the closing scene shows his empty clothes and mask | [[Nox]] | The [[Eliacube]] no longer keeps him alive | 981, after the time rewind | reported | [TV Tropes: Mount Zinit recap](https://tvtropes.org/pmwiki/pmwiki.php/Recap/WakfuS1E26MountZinit), [Wikipedia: Wakfu (TV series)](https://en.wikipedia.org/wiki/Wakfu_(TV_series)) |
 | 12 | He came to the [[Misty Isle]] in his clock, pushed the [[Bworkana Clan]] into the swamps and drained part of the island. The journal says only: the clockmaker | [[Nox]], [[Bworkana Clan]] | Unknown | 975 | official | [WAKFU book 431, journal of the Bworkana clan, page 1249](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]]) |
-| 13 | Has a birthday on 12 October. The page names no source, see [[Birthdays]] | [[Nox]] | Unknown | Every year | reported | [Wikipedia: Wakfu (TV series)](https://en.wikipedia.org/wiki/Wakfu_(TV_series)) |
 | 14 | Zulnara says the machines came about two years ago; in a bloody battle the clan slowly lost its village at the island's centre and many of its own | [[Zulnara]], [[Nox]], [[Bworkana Clan]] | Unknown | About two years before MMO present | official | WAKFU 1.94 game text, talk of Zulnara ([WAKFU](https://www.wakfu.com/)) |
 | 15 | On the Misty Isle, Nox comes upon the Grambos' revolt and orders them to work; cowed, they call him lord and say the stones they eat are delicious | [[Nox]], [[Grambos]] | Unknown | MMO present | official | WAKFU 1.94 game text, scene of the hero's arrival on the Misty Isle ([WAKFU](https://www.wakfu.com/)) |
 | 16 | The Archaosologist is certain, though he cannot confirm it, that Nox sees all that happens on the Misty Isle, through Grambos or machines | [[Nox]], [[Milo Tchatch]] | To let others do his work for him, the speaker thinks | MMO present | official | WAKFU 1.94 game text, talk of an Archaosologist ([WAKFU](https://www.wakfu.com/)) |

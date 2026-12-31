@@ -246,7 +246,7 @@ test('the real vault', () => {
   assert.equal(feasts + moving, 38);
   assert.equal(moving, 4);
   assert.ok(stories >= 125, `stories ${stories}`);
-  assert.ok(people.size >= 23, `people ${people.size}`);
+  assert.ok(people.size >= 7, `people ${people.size}`);
   assert.ok(own >= 13 && facts >= 8, `events ${own}, facts ${facts}`);
 });
 

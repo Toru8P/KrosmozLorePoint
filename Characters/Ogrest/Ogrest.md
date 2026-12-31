@@ -33,7 +33,7 @@ in_dofus: not checked
 | Family | [[Otomai]] (creator and adoptive father) |
 | Groups | [[Ogrest's Cult]] worships him |
 | Home | Otomai Island, later [[Bonta]], [[Frigost Island]], [[Mount Zinit]], [[Astrub]] |
-| Born | 626 or 635 (sources disagree), birthday 20 February |
+| Born | 626 or 635 (sources disagree) |
 | Died | Alive |
 | Powers | Tears that raise floods; a bottomless stomach; with the six Dofus, more than the gods |
 | Appears in | [[WAKFU (MMORPG)]], [[Wakfu (TV series)]], [[Ogrest (manga)]], [[Waven]] |
@@ -76,7 +76,6 @@ Born from an [[Ogrines|ogrine]] on Otomai Island, he fell in love with the doll 
 | 10 | Final fight: the Dofus are expelled and he returns to child form | [[Otomai]], [[Yugo]], [[Percedal]] | A new flood threatened the [[Sadida Kingdom]] | 988 or 989 | reported | [Krosmoz wiki FR: Chaos d'Ogrest](https://krosmoz.fandom.com/fr/wiki/Chaos_d%27Ogrest) |
 | 11 | A quiz by [[Otomai]] places a turn in his fame in 790 and then speaks of the little ogre born in his laboratory | [[Otomai]], [[Ogrest]] | Unknown | 790 | official | [WAKFU devblog: Quest of Otomai's Disciples](https://www.wakfu.com/en/mmorpg/news/devblog/tickets/552193-devblog-quest-otomai-disciples) |
 | 12 | The gods held [[Ogrest]] on [[Mount Zinit]] with an unseen cage that only his magic tears could cross (an in-world book extract) | [[Ogrest]] | To stop him roaming and destroying | Unknown | official | [WAKFU devblog: Quest of Nations: Chapter 5](https://www.wakfu.com/en/mmorpg/news/devblog/tickets/598848-quest-nations-chapter-5) |
-| 13 | Has a birthday on 20 February. The page names no source, see [[Birthdays]] | [[Ogrest]] | Unknown | Every year | reported | [WAKFU wiki (wiki.gg): Ogrest](https://wakfu.wiki.gg/wiki/Ogrest) |
 | 14 | A rumour says that he spent some time near [[Brakmar]] as a child | [[Ogrest]] | Unknown | Long before [[Ogrest's Chaos]] | reported | WAKFU 1.80 game text, a rumour sold by Tonguetwist in Brakmar ([WAKFU](https://www.wakfu.com/)) |
 | 15 | As a child he was read to sleep from a book that [[Otomai]] had written for him. He still kept it on [[Mount Zinit]] | [[Ogrest]], [[Otomai]] | To calm him | His childhood | official | WAKFU 1.80 game text, talk of Otomai ([WAKFU](https://www.wakfu.com/)) |
 | 16 | As the hero understands it, [[Ogrest's Wrath (quest)\|Ogrest's Wrath]] is an energy that flows during [[Ogrest's Chaos]] attacks and is most active when exposed to Stasis | [[Ogrest]], [[Otomai]] | Unknown | MMO present | official | WAKFU 1.80 game text, quest “Mount Zinit - Relic - First round of dungeons” ([WAKFU](https://www.wakfu.com/)) |
@@ -133,5 +132,4 @@ None found.
 - [Krosmoz wiki FR: Chaos d'Ogrest](https://krosmoz.fandom.com/fr/wiki/Chaos_d%27Ogrest)
 - [WAKFU wiki: Ogrest](https://wakfu.fandom.com/wiki/Ogrest)
 - Ankama's WAKFU 1.63 game text (official statements in the facts)
-- [WAKFU wiki (wiki.gg): Ogrest](https://wakfu.wiki.gg/wiki/Ogrest)
 - WAKFU 1.94 game text: talks, scenes and quests, in English and French ([WAKFU](https://www.wakfu.com/))

@@ -33,7 +33,7 @@ in_dofus: not checked
 | Family | [[Cleophee]] (younger sister); [[Percedal]] (husband); [[Elely]], [[Flopin]], [[Pin]] (children) |
 | Groups | [[Brotherhood of the Tofu]] |
 | Home | [[Sadida Kingdom]] (as bodyguard) |
-| Born | 964, 13 September birthday |
+| Born | 964 |
 | Died | Unknown |
 | Powers | Archery with a bow that shoots [[Wakfu (TV series)\|wakfu]] arrows, enhanced sight |
 | Appears in | [[Wakfu (TV series)]], [[Wakfu (manga)]], [[Waven]] |
@@ -86,7 +86,6 @@ In season 2 she grieves at his statue, hears him calling and goes alone to [[Rub
 | 10 | Her sister is [[Cleophee]] | [[Evangelyne]], [[Cleophee]] | Unknown | Unknown | official | [krosmoz.com: Evangelyne](http://web.archive.org/web/20130124020954/http://www.krosmoz.com/fr/5-wakfu/12-confrerie-tofu/92-devoreur-wakfu/59-evangelyne) |
 | 11 | As [[Amalia Sheran Sharm\|Amalia]]'s personal bodyguard she becomes the princess's best friend | [[Evangelyne]], [[Amalia Sheran Sharm\|Amalia]] | Time spent together | Era of Wakfu | official | [krosmoz.com: Evangelyne](http://web.archive.org/web/20130124020954/http://www.krosmoz.com/fr/5-wakfu/12-confrerie-tofu/92-devoreur-wakfu/59-evangelyne) |
 | 12 | Her bow is her most precious possession | [[Evangelyne]] | Unknown | Era of Wakfu | official | [krosmoz.com: Evangelyne](http://web.archive.org/web/20130124020954/http://www.krosmoz.com/fr/5-wakfu/12-confrerie-tofu/92-devoreur-wakfu/59-evangelyne) |
-| 13 | Has a birthday on 13 September. The page names no source, see [[Birthdays]] | [[Evangelyne]] | Unknown | Every year | reported | [WAKFU wiki (wiki.gg): Evangelyne](https://wakfu.wiki.gg/wiki/Evangelyne) |
 | 14 | She belongs to the Order Clan, which has watched over [[Astrub]] since it was rebuilt | [[Evangelyne]], [[Clans of Waven]] | Unknown | After the [[Great Wave]], about 1000 | official | Waven game text, talks of Evangelyne in Astrub ([Waven](https://www.waven-game.com)) |
 | 15 | She looks for the gods in order to protect them, and gathers all that is known about them in the tower of [[Otomai]] | [[Evangelyne]], [[Gods]] | [[Cra (god)\|Cra]] was carried off, and asked her to help the others | Waven era, about 1010 | official | Waven game text, the scene [[Waven - Cra is carried off]] and the quest text after it ([Waven](https://www.waven-game.com)) |
 
@@ -121,7 +120,6 @@ None found.
 
 ## Canon conflicts
 
-- [[Birthdays on two fan pages]]
 - [[Ages in seasons 3 and 4]]
 - [[Cleophee or Cleome]]
 
@@ -141,4 +139,3 @@ None found.
 - [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes): episodes
 - [Wakfu wiki: Timeline](https://wakfu.fandom.com/wiki/Timeline): birth year 964
 - [krosmoz.com: Evangelyne](http://web.archive.org/web/20130124020954/http://www.krosmoz.com/fr/5-wakfu/12-confrerie-tofu/92-devoreur-wakfu/59-evangelyne)
-- [WAKFU wiki (wiki.gg): Evangelyne](https://wakfu.wiki.gg/wiki/Evangelyne)
