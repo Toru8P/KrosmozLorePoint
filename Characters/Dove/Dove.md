@@ -26,7 +26,7 @@ in_dofus: not checked
 | In DOFUS | Not checked |
 | Kind | Creature |
 | People or class | Unknown |
-| Family | Unknown |
+| Family | Daughter of [[Ava]] |
 | Groups | Unknown |
 | Home | Unknown |
 | Born | Unknown |
@@ -63,7 +63,8 @@ Her mother [[Ava]] was taken from her, and she has wandered alone for a long tim
 |---|---|---|---|---|---|---|
 | 1 | Her mother [[Ava]] was taken from her, and she has wandered alone for a long time | [[Dove]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Chafer Island (game files, no web page) |
 | 2 | She frees [[Ava]] with the help of the hero | [[Dove]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Chafer Island (game files, no web page) |
-| 3 | A piece of music carries her name. The game has it once with a voice and once without, and plays it in the crypts where the hero looks for her and [[Ava]]. Who sings it is not written | [[Dove]] | Unknown | Waven era, about 1010 | official | Waven game files, the music of the crypts of Chafer Island (game files, no web page) |
+| 3 | A piece of music carries her name. The game has it once with a voice and once without, and plays it in the crypts where the hero looks for her and [[Ava]]. The real singer: Unknown | [[Dove]] | Unknown | Waven era, about 1010 | official | Waven game files, the music of the crypts of Chafer Island (game files, no web page) |
+| 4 | In the song she waits for her mother in a castle left from the drowned world, alone with two falcons, and hopes for a letter. She calls herself Dove, daughter of [[Ava]]: [[Waven - Dove waits for her mother]] | [[Dove]], [[Ava]] | Her mother is gone | Before the hero comes | reported | [LRCLIB: Colombe](https://lrclib.net/api/get/15433074) |
 
 ## Names and translations
 
@@ -88,4 +89,5 @@ None found.
 ## Sources
 
 - Waven game text in English and French, talks on Chafer Island (game files, no web page)
+- [LRCLIB: Colombe](https://lrclib.net/api/get/15433074): the words of her song
 - Waven game files, the music of the crypts of Chafer Island (game files, no web page)

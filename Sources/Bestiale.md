@@ -59,6 +59,9 @@ A side story of the Wakfu line. [[Karn]] is also in the game [[Savara (video gam
 |---|---|---|
 | Unagi | Animation studio with Ankama | [Wikipedia FR: Bestiale](https://fr.wikipedia.org/wiki/Bestiale) |
 | [[Animation Digital Network]] | Broadcaster | [Wikipedia FR: Bestiale](https://fr.wikipedia.org/wiki/Bestiale) |
+| [[Pierre-Jean Beaudoin]] | Music. The soundtrack came out on 24 February 2025, with 20 pieces | [Bestiale, album page on Spotify](https://open.spotify.com/album/40bvKhKkxPUlTBnpz49xzM) |
+| [[Guillaume Houzé]] | Music of five pieces about [[Karn]] and the fights, with [[Pierre-Jean Beaudoin]] | [Bestiale, album page on Spotify](https://open.spotify.com/album/40bvKhKkxPUlTBnpz49xzM) |
+| Geagea | Performs in two pieces, Karn's Past and the title theme | [Bestiale, album page on Spotify](https://open.spotify.com/album/40bvKhKkxPUlTBnpz49xzM) |
 | [[Kosal Sok]], [[Julien Bachelet]] | Direction | [French Wikipedia, Bestiale](https://fr.wikipedia.org/wiki/Bestiale) |
 
 Voices:
@@ -87,4 +90,6 @@ Exact date, episode titles, in-world year.
 
 - [French Wikipedia, Bestiale](https://fr.wikipedia.org/wiki/Bestiale)
 - [French Wikipedia, list of Krosmoz works](https://fr.wikipedia.org/wiki/Liste_des_%C5%93uvres_de_l%27univers_du_Krosmoz)
+- [Bestiale, album page on Spotify](https://open.spotify.com/album/40bvKhKkxPUlTBnpz49xzM): the soundtrack, its pieces and musicians
+- [Bestiale, album page on Deezer](https://www.deezer.com/album/706241301): date
 - [Ankama Animations: Bestial](https://www.ankama.com/en/animations/project-bestiale): official synopsis (7 episodes of 12 minutes, 110 minutes)

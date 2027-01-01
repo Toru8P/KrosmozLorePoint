@@ -74,6 +74,7 @@ Dates of episodes 4, 6 and 7 come from search-result excerpts of TV databases.
 | Max Maleo, [[Malec]] | Direction | [French Wikipedia, Lance Dur](https://fr.wikipedia.org/wiki/Lance_Dur) |
 | Anne-Charlotte Chafer, [[Tot]] | Script | [French Wikipedia, Lance Dur](https://fr.wikipedia.org/wiki/Lance_Dur) |
 | [[Pierre-Jean Beaudoin]] | Music | [French Wikipedia, Lance Dur](https://fr.wikipedia.org/wiki/Lance_Dur) |
+| [[Pierre-Jean Beaudoin]] | The soundtrack came out on 13 April 2023, one day after the last episode, with 16 pieces | [Lance Dur, album page on Spotify](https://open.spotify.com/album/28HU8FFSdg9ZmU7IJWux6q) |
 | Patricia Robert | Executive producer | [French Wikipedia, Lance Dur](https://fr.wikipedia.org/wiki/Lance_Dur) |
 
 Voices:
@@ -98,4 +99,5 @@ None found.
 
 - [French Wikipedia, Lance Dur](https://fr.wikipedia.org/wiki/Lance_Dur)
 - [Krosmoz wiki (FR), Lance Dur](https://krosmoz.fandom.com/fr/wiki/Lance_Dur)
+- [Lance Dur, album page on Spotify](https://open.spotify.com/album/28HU8FFSdg9ZmU7IJWux6q): the soundtrack
 - [Ankama Animations: Lance Dur](https://www.ankama.com/en/animations/project-lance-dur): official synopsis. Count Lance Dur, old and ill, sets out when a demon witch kidnaps the granddaughter Ozie; the son Agard goes too

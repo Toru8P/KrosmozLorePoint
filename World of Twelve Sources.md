@@ -4,7 +4,7 @@ type: generated
 ---
 # World of Twelve Sources
 
-Every work set in the World of Twelve, with a link to its specification. Canon level: main 27, side 53, unclear 23, parody 8. The canon level is our reading unless the note names an official statement.
+Every work set in the World of Twelve, with a link to its specification. Canon level: main 27, side 55, unclear 23, parody 8. The canon level is our reading unless the note names an official statement.
 
 *Written by `_tools/build_vault.py`. Change the notes, not this page.*
 
@@ -13,6 +13,7 @@ Every work set in the World of Twelve, with a link to its specification. Canon l
 | 2004 | [[DOFUS (MMORPG)]] | DOFUS | mmorpg | main | Age of the Dofus; years 0 to about 650 | Ankama turn-based MMORPG; its books and quests are the main source of Dofus-era history | https://www.dofus.com |
 | 2005-07 | [[Dofus Artbooks]] | Dofus Artbook | artbook | side | Unknown | Art books of the DOFUS game, six volumes per one list, from July 2005. | Unknown |
 | 2005-10-01 | [[Dofus (manga)]] | Dofus | manga | main | Age of the Dofus; the first arcs about 350 | 30-volume manga of Arty, the reborn fire dragon, and Goultard | Unknown |
+| 2007 | [[DOFUS soundtracks]] | Bande originale Dofus | music | side | Age of the Dofus | Official music albums of DOFUS published by Ankama. | Unknown |
 | 2007 | [[Dofus Monster]] | Dofus Monster | comic | side | Age of the Dofus | Twelve-volume series, one famous monster of Dofus per volume | Unknown |
 | 2007-04 | [[Pandala (comic)]] | Pandala | comic | side | About 417 (Ankama timeline board); Age of the Dofus | Three painted albums about a young Pandawa whose village is destroyed | Unknown |
 | 2007-07-07 | [[Goultard the Barbarian]] | Goultard le Barbare | special | main | Goultard's childhood and youth, before the manga | Ankama's first animation: a short film on Goultard's past | Unknown |
@@ -96,8 +97,10 @@ Every work set in the World of Twelve, with a link to its specification. Canon l
 | 2023-07 | [[WAKFU Stories]] | WAKFU Stories | board game | unclear | Unknown | Card game in which heroes in a tavern retell their adventures and mix up their memories. | Unknown |
 | 2023-08-16 | [[Waven]] | Waven | mmorpg | main | 1010 (texts of the game); the Great Wave struck ten years earlier | Third game of the trilogy, on a drowned World of Twelve after a Krosmic-scale war. | https://www.waven-game.com |
 | 2023-09-12 | [[One More Gate]] | One More Gate : A Wakfu Legend | video game | side | Before season 3 (no year read) | Deck-building roguelite in which the player is Oropo, early access from 2022. | https://store.steampowered.com/app/1832950/ |
+| 2023-10-20 | [[WAKFU soundtracks]] | Bande originale de la série Wakfu | music | side | Era of Wakfu | Music of the Wakfu series and game. | Unknown |
 | 2023-11-17 | [[Oropo Battle for the Eliacube]] | Oropo, Bataille pour l'Éliacube | special | main | Unknown | Special about the fight of Oropo and his allies for the Eliacube on Oma Island. | Unknown |
 | 2023-12-22 | [[Waven Concerts]] | Waven Concerts | music | side | The concerts in the nations of Waven, about 1010 | Album with the music of the five concerts that can be heard in Waven | https://www.youtube.com/playlist?list=PLc8h3LOqOSHW2rYrSrYcimmlH2t5yQa1W |
+| 2023-12-22 | [[Waven soundtracks]] | Waven (Original Game Soundtrack) | music | side | Era of Waven | Two albums with 91 pieces of music from Waven | https://open.spotify.com/album/427Ahu0MSAQt7YbHD1QmdV |
 | 2024-03-13 | [[Krosfighter]] | Krosfighter | video game | unclear | Unknown | Party shooter in which the god Xelor lets fighters of many worlds meet in a tournament. | https://store.steampowered.com/app/2635820/Krosfighter/ |
 | 2024-04-19 | [[Wakfu The Great Wave]] | Wakfu : La Grande Vague | manga | main | After season 4 (no year read) | Webtoon by Tot and Cynthia Leman that follows Yugo after season 4 and bridges toward Waven. | Unknown |
 | 2024-06-21 | [[Goddess (song)]] | Waven: Goddess | music | side | The birth of the Krosmoz | A song in two parts from Waven about a dragon and a goddess, heard on Taur Island | https://x.com/WAVEN_FR/status/1804534430045782142 |
@@ -106,9 +109,9 @@ Every work set in the World of Twelve, with a link to its specification. Canon l
 | 2025 | [[Bestiale]] | Bestiale | web series | side | Unknown | Ankama web series about an Osamodas girl who must save her bonded creature from a greedy Iop. | https://www.ankama.com/en/animations/project-bestiale |
 | 2025 | [[Tales from Externam]] | Les Contes d'Externam | comic | side | Unknown | Webtoon with scary tales from the World of Twelve, each by another artist. | https://x.com/allskreen/status/1984199084995903963 |
 | 2025-05-06 | [[Savara (video game)]] | Savara | video game | side | Unknown, after the fight of the god Iop against Ogrest | Action game about a young Iop at the festival of the god Iop, who looks for an heir. | https://store.steampowered.com/app/3021630/ |
+| 2025-12-18 | [[La Source (song)]] | La Source | music | side | Unknown | A French rap song made for Ankama's year of the Source in 2026 | https://www.youtube.com/watch?v=eqk4F8GwPBs |
 | 2026 | [[Krosmoz 25th Anniversary Artbook]] | Unknown | artbook | side | All eras | Artbook for Ankama's 25 years, covering DOFUS, WAKFU, WAVEN, Radiant and more | https://www.ankama-shop.com/en/books/4718-ankama-25th-anniversary-artbook-dofus-wakfu-waven-radiant-krosmoz.html |
 | 2026-10-02 | [[Welsh & Shedar]] | Welsh & Shedar | series | main | About 30 years after Julith (400), so about 430; the year is computed | Franco-Japanese series of the Age of the Dofus, about thirty years after the Julith film. | https://www.ankama.com/fr/animations/welsh-shedar |
-| Unknown | [[DOFUS soundtracks]] | Bande originale Dofus | music | side | Age of the Dofus | Official music albums of DOFUS published by Ankama. | Unknown |
 | Unknown | [[Dofus Pocket]] | Dofus Pocket | video game | unclear | Unknown | An early mobile Dofus title, listed as ended in 2012. | Unknown |
 | Unknown | [[Dofus The Official Guide]] | Dofus, le guide officiel | artbook | unclear | Unknown | Help book for the DOFUS game by Ylan de Raspide. | Unknown |
 | Unknown | [[Krosmoz app]] | Krosmoz (application) | website | main | All eras | Ankama application that serves webtoons and reissued Dofus Mag articles. | https://play.google.com/store/apps/details?id=com.ankama.krosmoz |
@@ -116,7 +119,6 @@ Every work set in the World of Twelve, with a link to its specification. Canon l
 | Unknown | [[Morshiken]] | Morshiken | series | parody | Age of the Dofus or unknown; the page only says the World of Twelve | Parody series about a Sram trying to run a smelly dungeon | https://www.ankama.com/en/animations/project-morshiken |
 | Unknown | [[Shak Shaka]] | Wakfu Shak Shaka | comic | side | 981 (Ankama timeline board); Era of Wakfu | Wakfu comic: the Brotherhood of the Tofu at the Shakapark on Oma Island | Unknown |
 | Unknown | [[Slage]] | Slage | video game | side | The Hormonde, outside of time | Cancelled hack-and-slash about a prisoner of demons, developed 2009 to 2012. | Unknown |
-| Unknown | [[WAKFU soundtracks]] | Bande originale de la série Wakfu | music | side | Era of Wakfu | Music of the Wakfu series and game. | Unknown |
 | Unknown | [[Wakfu (film)]] | Unknown | film | unclear | Unknown | A cinema sequel to the Wakfu series announced in 2010 and not released. | Unknown |
 | Unknown | [[Wakfu season 5]] | Saison 5 de Wakfu | series | main | After season 4 (no year given) | Fifth and final season of Wakfu, in development: 26 episodes | https://www.ankama.com/en/animations/project-wakfu-s5 |
 | Unknown | [[Waven (TV series)]] | Waven | series | main | After the great cataclysm (no year given) | Animated Waven series in development: 26 episodes | https://www.ankama.com/en/animations/project-waven |

@@ -48,7 +48,7 @@ How sure we are: certain. Waven's own account wrote on 22 June 2024 that the son
 | Part | What it is about |
 |---|---|
 | Goddess, Pt. 1 | Two beings appear out of nowhere, a dragon and a goddess. They dance, six perfect eggs appear, and the [[Krosmoz]] is born. The goddess was bored, and now she worries about her children. She flies far away, in a blue headdress, to find them a safe planet. At the end, wandering creatures search without rest for a home, and the nest of the goddess gives shelter |
-| Goddess, Pt. 2 | Unknown. We found no written words |
+| Goddess, Pt. 2 | Unknown |
 
 We read the words of the first part on [LRCLIB: Goddess, Pt. 1](https://lrclib.net/api/get/15155021), where users write lyrics down. We did not check them by ear. The descriptions are in our own words, because the lyrics belong to the musicians.
 

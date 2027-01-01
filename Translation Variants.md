@@ -1442,6 +1442,7 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[Krosmoz app]] | Krosmoz (application) | Кросмоз (приложение) | ours | - | - |
 | [[Krosmoz Artbook 15 Years]] | Artbook Krosmoz - 15 ans | Артбук Кросмоза – 15 лет | ours | - | - |
 | [[Krosmoz website]] | Krosmoz | Кросмоз (сайт) | ours | - | - |
+| [[La Source (song)]] | La Source | ? | - | - | - |
 | [[Lance Dur (series)]] | La Dernière Aventure du Comte Lance Dur | Ланс Дур | dub | - | - |
 | [[Making Of Wakfu]] | Making Of Wakfu - Saison 1 | Как создавался Вакфу | ours | - | - |
 | [[Maskemane (comic)]] | Maskemane | Маскеман (комикс) | ours | - | - |
@@ -1494,4 +1495,5 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[Waven]] | Waven | Вейвен | dub | - | - |
 | [[Waven (TV series)]] | Waven | Вейвен (сериал) | ours | - | - |
 | [[Waven Concerts]] | Waven Concerts | ? | - | - | - |
+| [[Waven soundtracks]] | Waven (Original Game Soundtrack) | ? | - | - | - |
 | [[Welsh & Shedar]] | Welsh & Shedar | Уэлш и Шедар | ours | - | - |

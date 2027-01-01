@@ -9,8 +9,10 @@ companies: "[[Ankama]]"
 works:
   - "[[Wakfu (TV series)]]"
   - "[[Dofus Book 1 - Julith]]"
+  - "[[Bestiale]]"
+  - "[[WAKFU soundtracks]]"
   - "[[Wakfu The Quest for the Six Eliatrope Dofus]]"
-active: "2008 to 2024"
+active: "2008 to 2025"
 summary: "Composer of the Wakfu series music and the Julith soundtrack"
 ---
 # Guillaume Houzé
@@ -24,6 +26,7 @@ summary: "Composer of the Wakfu series music and the Julith soundtrack"
 | [[Wakfu (TV series)]] | Composer (Laurent Juillet is also credited); season 4 soundtrack album | to 2024 | [Apple Music: Wakfu season 4 soundtrack](https://music.apple.com/gb/album/wakfu-the-series-season-4-the-original-soundtrack/1739924369) (read as a search excerpt) |
 | [[Dofus Book 1 - Julith]] | Soundtrack | 2016 | [Wikipedia FR: Ankama Music](https://fr.wikipedia.org/wiki/Ankama_Music) |
 | [[Wakfu The Quest for the Six Eliatrope Dofus]] | Music of the three specials | 2014-2015 | [French Wikipedia, Wakfu specials](https://fr.wikipedia.org/wiki/%C3%89pisodes_sp%C3%A9ciaux_de_Wakfu) |
+| [[Bestiale]] | Music of five pieces, with [[Pierre-Jean Beaudoin]] | 2025 | [Bestiale, album page on Spotify](https://open.spotify.com/album/40bvKhKkxPUlTBnpz49xzM) |
 
 ## What they created or shaped
 
@@ -52,6 +55,7 @@ None found.
 
 ## Sources
 
+- [Bestiale, album page on Spotify](https://open.spotify.com/album/40bvKhKkxPUlTBnpz49xzM)
 - [Apple Music: Wakfu season 4 soundtrack](https://music.apple.com/gb/album/wakfu-the-series-season-4-the-original-soundtrack/1739924369) (read as a search excerpt)
 - [Wikipedia FR: Ankama Music](https://fr.wikipedia.org/wiki/Ankama_Music)
 - [Wikipedia EN: Wakfu (TV series)](https://en.wikipedia.org/wiki/Wakfu_(TV_series)) (read as a search excerpt)

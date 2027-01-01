@@ -35,9 +35,9 @@ The real people and companies behind the World of Twelve: public work only. *Own
 | [[Faouz.b]] | writer | Writer of Wakfu Heroes: Justice, co-author of Dofus Monster 10 | [[Wakfu Heroes]], [[Dofus Monster]] | [[Ankama]] | 2013 or earlier | - |
 | [[Gilles Aris]] | comic artist, writer | Author of Dofus Monster 2 and an artist of Goultard Bazar | [[Dofus Monster]], [[Goultard Bazar]] | [[Ankama]] | Unknown to 2010 | - |
 | [[Gregory Charlet]] | comic artist, writer | Author of Wakfu Tears of Blood | [[Wakfu Tears of Blood]] | [[Ankama]] | 2009 to 2011 | - |
-| [[Guillaume Houzé]] | composer | Composer for the Wakfu series and the Julith film | [[Wakfu (TV series)]], [[Dofus Book 1 - Julith]], [[Wakfu The Quest for the Six Eliatrope Dofus]] | [[Ankama]] | 2008 to 2024 | - |
+| [[Guillaume Houzé]] | composer | Composer for the Wakfu series and the Julith film | [[Wakfu (TV series)]], [[Dofus Book 1 - Julith]], [[Bestiale]], [[WAKFU soundtracks]], [[Wakfu The Quest for the Six Eliatrope Dofus]] | [[Ankama]] | 2008 to 2025 | - |
 | [[Guillaume Pervieux]] | composer | Composer and sound designer at Ankama Play | [[Islands of Wakfu]] | [[Ankama]] | about 2011 to 2012 | - |
-| [[Guillaume Pladys]] | composer | Main composer of the DOFUS and WAKFU game music | [[DOFUS soundtracks]], [[DOFUS (MMORPG)]], [[WAKFU (MMORPG)]], [[Waven]] | [[Ankama]] | 2007 to today | - |
+| [[Guillaume Pladys]] | composer | Main composer of the DOFUS and WAKFU game music | [[DOFUS soundtracks]], [[WAKFU soundtracks]], [[DOFUS (MMORPG)]], [[WAKFU (MMORPG)]], [[Waven]] | [[Ankama]] | 2007 to today | - |
 | [[Halden]] | writer, game designer | Author of the six Dofus gamebooks | [[Dofus Gamebooks]] | [[Ankama]] | 2013 to 2019 | - |
 | [[Jean-Jacques Denis]] | director, writer | Director of the Treasures of Kerubim; co-director of Julith and Princess Dragon | [[Dofus - The Treasures of Kerubim]], [[Dofus Book 1 - Julith]], [[Princess Dragon]] | [[Ankama]] | 2013 to 2021 or later | - |
 | [[Jonat]] | comic artist | Artist of Dofus Monster 6 and Goultard Bazar | [[Dofus Monster]], [[Goultard Bazar]] | [[Ankama]] | 2010 | - |
@@ -50,7 +50,7 @@ The real people and companies behind the World of Twelve: public work only. *Own
 | [[Lichen]] | game designer | Lead game designer of DOFUS around 2010 | [[DOFUS (MMORPG)]] | [[Ankama]] | about 2010 | 1 |
 | [[Logan (producer)]] | producer | Producer of DOFUS around 2019 | [[DOFUS (MMORPG)]] | [[Ankama]] | about 2019 | - |
 | [[Lorko]] | art director | Art director of DOFUS on Unity | [[Dofus 3]], [[DOFUS (MMORPG)]] | [[Ankama]] | 2022 to 2024 (dates of the sources) | - |
-| [[Malec]] | director, animator | Director of Wakfu season 4, co-director of Lance Dur and Morshiken | [[Lance Dur (series)]], [[Wakfu (TV series)]], [[Morshiken]] | [[Ankama]] | 2023 to 2025 or later | - |
+| [[Malec]] | director, animator | Director of Wakfu season 4, co-director of Lance Dur and Morshiken | [[Lance Dur (series)]], [[Wakfu (TV series)]], [[Morshiken]], [[La Source (song)]] | [[Ankama]] | 2023 to 2025 or later | - |
 | [[Masaaki Yuasa]] | animator, illustrator | Character designer of Noximilien the Watchmaker | [[Noximilien the Watchmaker (special)]] | [[Ankama]] | 2010 | - |
 | [[Matthieu Berthier]] | game designer | Designer of Krosmaster Arena 2.0 and Blast | [[Krosmaster Arena]], [[Krosmaster Arena 2.0]], [[Krosmaster Blast]] | [[Ankama]] | 2016 to about 2020 | - |
 | [[Maxe L'Hermenier]] | writer | Writer of the Boufbowl comic and of Percimol | [[Boufbowl (comic)]], [[Wakfu Heroes]] | [[Ankama]] | 2010 to 2011 | - |
@@ -63,7 +63,7 @@ The real people and companies behind the World of Twelve: public work only. *Own
 | [[Olivier Thulliez]] | director, writer, animator | Director of Wakfu seasons 1 and 2 | [[Wakfu (TV series)]] | [[Ankama]] | Unknown | - |
 | [[Olivier Vannelle]] | writer | Scriptwriter of the Wakfu series, the Ogrest special and the Julith film | [[Wakfu (TV series)]], [[Ogrest the Legend]], [[Dofus Book 1 - Julith]] | [[Ankama]] | 2008 to at least 2016 | - |
 | [[oTTami]] | comic artist | Finishing artist of Dofus Arena | [[Dofus Arena (manga)]], [[Dofus Monster]], [[Goultard Bazar]] | [[Ankama]] | 2008 to 2012 | - |
-| [[Pierre-Jean Beaudoin]] | composer | Audio director of Ankama; composer of Waven, Princess Dragon, Lance Dur and Welsh & Shedar | [[Slage]], [[Wakfu (TV series)]], [[Dofus Book 1 - Julith]], [[Princess Dragon]], [[Waven]], [[Dofus - The Treasures of Kerubim]], [[Lance Dur (series)]], [[Welsh & Shedar]], [[Goddess (song)]], [[Osamodas (song)]] | [[Ankama]] | 2009 to today | 1 |
+| [[Pierre-Jean Beaudoin]] | composer | Audio director of Ankama; composer of Waven, Princess Dragon, Lance Dur and Welsh & Shedar | [[Slage]], [[Wakfu (TV series)]], [[Dofus Book 1 - Julith]], [[Princess Dragon]], [[Waven]], [[Dofus - The Treasures of Kerubim]], [[Lance Dur (series)]], [[Welsh & Shedar]], [[Goddess (song)]], [[Osamodas (song)]], [[Waven soundtracks]], [[Bestiale]], [[La Source (song)]] | [[Ankama]] | 2009 to today | 1 |
 | [[Rudyard Heaton]] | illustrator | Background and graphic design on Kerubim, Julith and the Waven series | [[Dofus - The Treasures of Kerubim]], [[Dofus Book 1 - Julith]], [[Waven (TV series)]] | [[Ankama]] | 2013 to 2026 or later | - |
 | [[RyF]] | writer, game designer | WAKFU game designer and background writer | [[Slage]], [[WAKFU (MMORPG)]] | [[Ankama]] | 2010 to 2016 | 7 |
 | [[Saturax]] | comic artist | Credited on Shak Shaka and Dofus Monster 8 | [[Shak Shaka]], [[Dofus Monster]] | [[Ankama]] | 2012 to 2013 | - |

@@ -90,6 +90,7 @@ Young [[Goultard]] sends [[Mandhal]] flying; in 981 [[Yugo]] turns the Taur's ow
 | 3 | Is beaten when [[Yugo]] reflects his beam | [[Yugo]] | To protect the village | 981 | reported | [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) |
 | 4 | Taurs of a cult worship him. The people of [[Amakna]] fear that he could come back | [[Mandhal]], [[Taurs]] | Unknown | Waven era, about 1010 | official | Waven game text, talk of Ma Ercenary, names of places (game files, no web page) |
 | 5 | [[Taurs]] try to learn his lightning strike on an island | [[Mandhal]], [[Taurs]] | They want to do what he can do | Waven era, about 1010 | official | Waven game text, the quest Lightaurning Rod (game files, no web page) |
+| 6 | A song of Waven says that he is old, beaten and forgotten, that his wife blames him, and that he is the rightful heir of a fallen giant named Tor: [[Waven - The song of old Mandhal]] | [[Mandhal]] | “The Hammer” hit him | Unknown | reported | [LRCLIB: Mandhal, Pt. 2](https://lrclib.net/api/get/15363021) |
 
 ## Names and translations
 
@@ -110,8 +111,10 @@ None found.
 ## Not known
 
 - Whether he is the same Taur in both works.
+- Who Tor and “the Hammer” in the song are.
 
 ## Sources
 
+- [LRCLIB: Mandhal, Pt. 2](https://lrclib.net/api/get/15363021): the words of the song
 - [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes)
 - KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

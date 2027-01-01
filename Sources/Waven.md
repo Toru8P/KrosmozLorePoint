@@ -197,7 +197,7 @@ Each of these pages has a part called "In Waven", with pictures where the game h
 | [[Aurore Noury]] | Narrative design | [Eurogamer.de: Waven interview](https://www.eurogamer.de/von-brettspielen-zu-mmos-in-waven-sollt-ihr-zwischen-zug-und-angriff-neue-online-freundschaften-schlieen) (read as a search excerpt) |
 | [[Fabrice Nzinzi]] | Production design; art director role (2022) | [ArtStation: Fabrice Nzinzi (Ntamak), resume](https://ntamak.artstation.com/resume) (read as a search excerpt) |
 | [[Xavier Houssin]] | Character design or art direction | [Liberdistri: interview with Xaxaxa, 2025](https://www.liberdistri.com/en/interview-with-artist-xaxaxa.htm) |
-| [[Pierre-Jean Beaudoin]] | Composer | [VGMdb: Waven Vol.1](https://vgmdb.net/album/143790) (read as a search excerpt) |
+| [[Pierre-Jean Beaudoin]] | Composer, see [[Waven soundtracks]] | [VGMdb: Waven Vol.1](https://vgmdb.net/album/143790) (read as a search excerpt) |
 | [[Guillaume Pladys]] | Music work | [Gamosaurus: interview of Pitch, 2022-11-29](https://www.gamosaurus.com/interview/interview-de-pitch-directeur-du-pole-audio-dankama) |
 | Arnaud Dewaele | Art direction, according to a concept artist's page | [Sephyka: Waven](https://sephyka.com/game/ankama-waven/) |
 | Sephyka | Senior concept artist, backgrounds, one year | [Sephyka: Waven](https://sephyka.com/game/ankama-waven/) |
