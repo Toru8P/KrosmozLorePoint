@@ -4183,6 +4183,24 @@ Mostly texts from the game files, which have no web page of their own. `through 
 | The picture | **missing** | [[Djaul]], [[Hecate]], [[Silouate]] |
 | The program of the third game, in French | **missing** | [[MaxiMini - Vinz challenges the riders]] |
 | WAKFU 0.107 beta of 2009, game text in French | game files, no web page | [[Ice Knight Sword]] |
+| WAKFU 1.37 (China, October 2014) game text, a talk about Grampar (game files, no web page) | game files, no web page | [[Grampar]] |
+| WAKFU 1.37 (China, October 2014) game text, a talk about Grampar in French, the lines do not name the speaker (game files, no web page) | game files, no web page | [[Grampar]] |
+| WAKFU 1.37 (China, October 2014) game text, a talk about the portal and Sberg Island (game files, no web page) | game files, no web page | [[Pandora]] |
+| WAKFU 1.37 (China, October 2014) game text, a talk about the tower (game files, no web page) | game files, no web page | [[Count Harebourg]] |
+| WAKFU 1.37 (China, October 2014) game text, a talk in Astrub (game files, no web page) | game files, no web page | [[Jenry Hones]], [[Pappy Pal]] |
+| WAKFU 1.37 (China, October 2014) game text, a talk in Astrub, our translation from the Chinese (game files, no web page) | game files, no web page | [[Jenry Hones]] |
+| WAKFU 1.37 (China, October 2014) game text, a talk in Astrub, our translation from the Chinese. The lines do not name him, but they stand in his talk (game files, no web page) | game files, no web page | [[Pappy Pal]] |
+| WAKFU 1.37 (China, October 2014) game text, a talk in French, the lines do not name the speaker (game files, no web page) | game files, no web page | [[Count Harebourg]] |
+| WAKFU 1.37 (China, October 2014) game text, a talk in French. The lines do not name her, but they stand in her talk about the portal (game files, no web page) | game files, no web page | [[Pandora]] |
+| WAKFU 1.37 (China, October 2014) game text, description of elm wood (game files, no web page) | game files, no web page | [[Bonta]] |
+| WAKFU 1.37 (China, October 2014) game text, description of elm wood, our translation from the Chinese (game files, no web page) | game files, no web page | [[Bonta]] |
+| WAKFU 1.37 (China, October 2014) game text, description of the Hersing Sword (game files, no web page) | game files, no web page | [[Sacriers]] |
+| WAKFU 1.37 (China, October 2014) game text, description of the Hersing Sword in English (game files, no web page) | game files, no web page | [[Sacriers]] |
+| WAKFU 1.37 (China, October 2014) game text, name and talks of Sasha (game files, no web page) | game files, no web page | [[Sasha]] |
+| WAKFU 1.37 (China, October 2014) game text, old talks about Jelus Verne (game files, no web page) | game files, no web page | [[Foggernauts]], [[WAKFU drops Jelus Verne and his rod]] |
+| WAKFU 1.37 (China, October 2014) game text, talk of Sasha, our translation from the Chinese (game files, no web page) | game files, no web page | [[Sasha]] |
+| WAKFU 1.37 (China, October 2014) game text, talk, our translation from the Chinese. The line does not name him (game files, no web page) | game files, no web page | [[Foggernauts]] |
+| WAKFU 1.37 (China, October 2014) game text, two talks in French (game files, no web page) | game files, no web page | [[Foggernauts]] |
 | WAKFU 1.55 and 1.94 game text (game files, no web page) | game files, no web page | [[Ligoriss]] |
 | WAKFU 1.55 game text in French, talk of the Black Crow. 1.94 no longer has this text (game files, no web page) | game files, no web page | [[Ligoriss]] |
 | WAKFU 1.55 game text, a talk about Astrub | game files, no web page | [[Astrub]], [[Vili Colony]] |

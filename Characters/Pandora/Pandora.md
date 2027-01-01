@@ -92,6 +92,7 @@ Her mother is the Watcher [[Septangel (Watcher)|Septangel]]. In the future of th
 | 19 | [[Pandora]] opens portals tuned to beacons hidden in rubbish dumps across the [[World of Twelve]], so that junk falls on her target | [[Pandora]] | Unknown | MMO present | official | WAKFU 1.80 game text, card of the power Dimensional Dump ([WAKFU](https://www.wakfu.com/)) |
 | 20 | Once her memory came back, [[Pandora]] again mastered the dimensional flows perfectly | [[Pandora]] | Her memory returned | MMO present | official | WAKFU 1.80 game text, card of the power “Mobeius Flow” ([WAKFU](https://www.wakfu.com/)) |
 | 21 | Wolfram names Pandora and Septangel among the many faithful servants of Xelor | [[Pandora]], Septangel, Xelor | Unknown | MMO present | official | WAKFU 1.94 game text, talk of Wolfram ([WAKFU](https://www.wakfu.com/)) |
+| 22 | Says that she made the Biblio-teleport herself, the object that takes you to the [[Temple of Scriptures]], and is very proud of it. The hero can answer that it comes from the ancient civilisation, like the Zaaps | [[Pandora]] | She explains how she will teleport the hero to Sberg Island | MMO present | official | WAKFU 1.37 (China, October 2014) game text, a talk in French. The lines do not name her, but they stand in her talk about the portal (game files, no web page) |
 
 ## Names and translations
 
@@ -126,3 +127,4 @@ None found.
 - [DOFUS quest dialogue: The Root of All Evil](https://dofuswiki.fandom.com/wiki/The_Root_of_All_Evil) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: Translucent Dreams](https://dofuswiki.fandom.com/wiki/Translucent_Dreams) (game text copied on the Dofus Wiki)
 - WAKFU 1.94 game text: talks, scenes and quests, in English and French ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.37 (China, October 2014) game text, a talk about the portal and Sberg Island (game files, no web page)

@@ -71,7 +71,7 @@ The figurines often have quite different names in French, because the names are 
 
 ## Changes by version
 
-The quests of [[Sasha]] have full texts only in a WAKFU beta of October 2016. The 1.80 client still has their goals.
+The talks of [[Sasha]] are in WAKFU 1.37 (China, October 2014), and the full texts of his quests in a WAKFU beta of October 2016. The 1.80 client still has their goals.
 
 ## Canon conflicts
 

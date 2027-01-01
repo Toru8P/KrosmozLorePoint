@@ -71,6 +71,8 @@ In [[Waven]] no Foggernaut was found. Only the text about the god [[Osamodas (go
 | 24 | The Oktovate says few technomages speak of Stasis besides [[Captain Meno]] and Merkator, and most new Foggernauts do not know the word, relying on steam and Oktapodas's magic | [[Foggernauts]], [[Merkator]], [[Captain Meno]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Insectarianism](https://dofuswiki.fandom.com/wiki/Insectarianism) (game text copied on the Dofus Wiki) |
 | 25 | Mel Well says the machine in [[Leanor]]'s Sanctuary looks like the Eliopile of Rheon, the first Foggernaut: the first steam machine, without which Sufokians would never have become Foggernauts | Mel Well, Rheon, [[Leanor]] | Unknown | Unknown | reported | [DOFUS quest dialogue: A Door to the Past](https://dofuswiki.fandom.com/wiki/A_Door_to_the_Past) (game text copied on the Dofus Wiki) |
 | 26 | Their submarine was built after the Vessel of the Ancients, which they found in the sanctuary of the Great [[Oktapodas]] | [[Foggernauts]], Erika Barley | Unknown | Unknown | official | DOFUS 2.7.6 (August 2012) game text, talk of Erika Barley (game files, no web page) |
+| 27 | Jelus Verne poses as an old fisherman in a house south of the Kane Dunes. He says that he took his rod apart in three pieces, and offers to decipher an old text for them | Jelus Verne, the hero | He wants the rod back | MMO present | official | WAKFU 1.37 (China, October 2014) game text, two talks in French (game files, no web page) |
+| 28 | With the rod back, Jelus Verne says he will show what a Foggernaut with the rod of [[Stasis]] looks like | Jelus Verne | He has his weapon again | MMO present | official | WAKFU 1.37 (China, October 2014) game text, talk, our translation from the Chinese. The line does not name him (game files, no web page) |
 | 29 | Were called to Astrub to look for a huge creature in the pond, after a young Ecaflip had almost drowned | Alberta Borida, Ness Lok, [[Foggernauts]] | An old legend had come back | Present of the game | official | DOFUS 2.7.6 (August 2012) game text, talk of Alberta Borida (game files, no web page) |
 | 30 | Giles Vern shows the Vessel of the Ancients in the sanctuary and tells visitors to stand before it in silence | Giles Vern | Unknown | Present of the game | official | DOFUS 2.7.6 (August 2012) game text, talk of Giles Vern (game files, no web page) |
 
@@ -114,5 +116,6 @@ None found.
 - [DOFUS quest dialogue: Insectarianism](https://dofuswiki.fandom.com/wiki/Insectarianism) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: A Door to the Past](https://dofuswiki.fandom.com/wiki/A_Door_to_the_Past) (game text copied on the Dofus Wiki)
 - DOFUS 2.7.6 (August 2012) game text, talk of Erika Barley (game files, no web page)
+- WAKFU 1.37 (China, October 2014) game text, old talks about Jelus Verne (game files, no web page)
 - DOFUS 2.7.6 (August 2012) game text, talk of Alberta Borida (game files, no web page)
 - DOFUS 2.7.6 (August 2012) game text, talk of Giles Vern (game files, no web page)

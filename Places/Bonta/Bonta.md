@@ -88,6 +88,7 @@ In fights, Bonta and the [[Cania Plains]] share one tune (our reading of the lis
 | 25 | A speaker without a name says one of the greatest feats of Shiva, Meridia of Flubber, was the collapse of Bonta's Great City Wall | Shiva, [[Bonta]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Offering for Shiva](https://dofuswiki.fandom.com/wiki/Offering_for_Shiva) (game text copied on the Dofus Wiki) |
 | 26 | The weapons master of Bonta says archives tell of an event centuries ago with black fire that killed many, and that without his Huppermages the King of Bonta did not survive | [[Bonta]], [[Huppermages]] | Unknown | A few centuries ago | reported | [DOFUS quest dialogue: Sewer Time](https://dofuswiki.fandom.com/wiki/Sewer_Time) (game text copied on the Dofus Wiki) |
 | 27 | A Bontarian speaker says the trophy of Hyrkul's briefs began the Bontarian tradition of stealing a defeated enemy's underwear | [[Bonta]], [[Hyrkul]] | Began with the trophy | Since the [[Crimson Dawn]] | reported | [DOFUS quest dialogue: Fixed-Term Burglary](https://dofuswiki.fandom.com/wiki/Fixed-Term_Burglary) (game text copied on the Dofus Wiki) |
+| 28 | Elm wood is said to have been used to build the golden exhibition hall of [[Bonta]] | [[Bonta]] | Unknown | Unknown | official | WAKFU 1.37 (China, October 2014) game text, description of elm wood, our translation from the Chinese (game files, no web page) |
 
 ## Documents
 
@@ -138,6 +139,7 @@ None found.
 - [DOFUS quest dialogue: Offering for Shiva](https://dofuswiki.fandom.com/wiki/Offering_for_Shiva) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: Sewer Time](https://dofuswiki.fandom.com/wiki/Sewer_Time) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: Fixed-Term Burglary](https://dofuswiki.fandom.com/wiki/Fixed-Term_Burglary) (game text copied on the Dofus Wiki)
+- WAKFU 1.37 (China, October 2014) game text, description of elm wood (game files, no web page)
 - DOFUS 1.24 (July 2008) game text, a talk, said by Ares Truer in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))
 - DOFUS 1.24 (July 2008) game text, a talk, said by Shere Hacanon in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))
 - DOFUS 1.24 (July 2008) game text, talk of an unnamed speaker who is facing an election, said by Danathor in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))

@@ -25,7 +25,7 @@ The quest, the rod and the name are gone.
 
 ## Who, what, why, when
 
-Ankama. Who decided it, why and the exact update are Unknown. The text is in the beta of October 2016 and is missing from WAKFU 1.55, 1.63 and 1.80. Beta text may never have been played.
+Ankama. Who decided it, why and the exact update are Unknown. The text is in WAKFU 1.37 (China, October 2014), with his talks, and in the beta of October 2016. It is missing from WAKFU 1.55, 1.63 and 1.80. Beta text may never have been played.
 
 ## Dossiers it touches
 
@@ -34,3 +34,4 @@ Ankama. Who decided it, why and the exact update are Unknown. The text is in the
 ## Sources
 
 - WAKFU beta 2016-10 game text, an old quest about Foggernauts ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.37 (China, October 2014) game text, old talks about Jelus Verne (game files, no web page)

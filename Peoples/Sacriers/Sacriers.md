@@ -98,6 +98,7 @@ Which music DOFUS played here in August 2012. The files give the tunes no titles
 | 7 | Disciples of Sacrier stand out by the Marks that they wear proudly | [[Sacriers]] | Unknown | MMO present | official | WAKFU beta 0.107 (January 2009) game text, descriptions of the Sacrier mark spells ([WAKFU](https://www.wakfu.com/)) |
 | 8 | A Sacrier can use the tattoo as a whip, even a flaming one, to strike foes; the lashing also hurts the Sacrier | [[Sacriers]] | Unknown | MMO present | official | WAKFU beta 0.107 (January 2009) game text, descriptions of the spells Flagellation and Gouging ([WAKFU](https://www.wakfu.com/)) |
 | 9 | Sacriers risk their lives for their companions. They draw strength from pain and are most dangerous when hurt or cornered | [[Sacriers]] | They are like their goddess | 1010 | official | Waven game text, the text about the goddess Sacrier in the Temple of Scriptures (game files, no web page) |
+| 10 | Van Hersing was a great [[Sacriers\|Sacrier]] who hunted bounties. The Hersing Sword is a copy of his sword | Van Hersing | Unknown | Unknown | official | WAKFU 1.37 (China, October 2014) game text, description of the Hersing Sword in English (game files, no web page) |
 
 ## Names and translations
 
@@ -127,5 +128,6 @@ None found.
 - [French Krosmoz wiki: Sacriers](https://krosmoz.fandom.com/fr/wiki/Sacrieurs): used for names and context
 - Waven game text, the text about the goddess Sacrier in the Temple of Scriptures (game files, no web page)
 - KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))
+- WAKFU 1.37 (China, October 2014) game text, description of the Hersing Sword (game files, no web page)
 - DOFUS 1.24 (July 2008) game text, talk of an unnamed Sacrier teacher, said by Chaki Triss in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))
 - DOFUS 2.7.6 (August 2012), list of areas and their music (game files, no web page)

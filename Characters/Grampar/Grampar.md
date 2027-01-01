@@ -52,6 +52,7 @@ He was made in the future by [[Osamodas (god)|Osamodas]], on an idea of the adve
 | 4 | Smugglers and fugitives are thought to have lived inside him until the Scramshells came | Unknown | A good place to hide | Before 977 | official | WAKFU 1.80 game text, a talk about Grampar |
 | 5 | The Aesof Mace, a hammer made from Grampar's Tooth and the Lisper's Thucker, is put together inside [[Grampar]] to use against [[King Shhhudoku]] | [[Grampar]], [[King Shhhudoku]] | Unknown | MMO present | official | WAKFU 1.80 game text, the quest “Beyond Golden Anvil” ([WAKFU](https://www.wakfu.com/)) |
 | 6 | A task says [[Grampar]] suffers from heartburn, and that if the acid spreads Grampar could vanish and drag the Shhhudoku Kingdom to the bottom of the sea | [[Grampar]] | Gastric acid | MMO present | official | WAKFU 1.80 game text, task text inside Grampar ([WAKFU](https://www.wakfu.com/)) |
+| 7 | A speaker who lisps knows a tooth as [[Grampar]]'s, asks what was done to him and says he was so sweet | [[Grampar]], a speaker without a name | The hero shows the tooth | MMO present | official | WAKFU 1.37 (China, October 2014) game text, a talk about Grampar in French, the lines do not name the speaker (game files, no web page) |
 
 ## Documents
 
@@ -85,3 +86,4 @@ None found.
 
 - WAKFU 1.80 game text, talk of Pandora ([WAKFU](https://www.wakfu.com/))
 - WAKFU 1.80 game text, a talk about Grampar ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.37 (China, October 2014) game text, a talk about Grampar (game files, no web page)

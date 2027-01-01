@@ -57,6 +57,7 @@ The father works at the Temple of Scriptures in Astrub; the son follows the Oric
 | 9 | Jenry argues against destroying Crocobur, for its historical value and its use against the clockmaker, then gives in while still calling it a mistake | [[Jenry Hones]] | Unknown | MMO present | official | WAKFU 1.94 game text, talk on the Misty Isle with Jenry ([WAKFU](https://www.wakfu.com/)) |
 | 10 | Jenry says the founder of a Primitive Age Crocodyl empire reputedly had an immensely powerful weapon, and that the founder or empire was brutally destroyed after centuries | [[Jenry Hones]] | Unknown | Primitive Age | official | WAKFU 1.94 game text, talk of Jenry Hones Junior ([WAKFU](https://www.wakfu.com/)) |
 | 11 | Jenry Hones Sr. says his son meant to go to Cania and Kara and was following several leads, one about a university and another, he thinks, about Crocodyls | [[Jenry Hones]] | Unknown | MMO present | official | WAKFU 1.94 game text, talk of Jenry Hones Senior ([WAKFU](https://www.wakfu.com/)) |
+| 12 | Works at the [[Temple of Scriptures]] in the north of [[Astrub]] and knows much about relics from before [[Ogrest's Chaos]] | [[Jenry Hones]] | Unknown | MMO present | official | WAKFU 1.37 (China, October 2014) game text, a talk in Astrub, our translation from the Chinese (game files, no web page) |
 
 ## Names and translations
 
@@ -82,3 +83,4 @@ None found.
 
 - [WAKFU wiki: Nations - Chapter 3](https://wakfu.fandom.com/wiki/Nations_-_Chapter_3)
 - WAKFU 1.94 game text: talks, scenes, quests and books of this story, in English and French ([WAKFU](https://www.wakfu.com/))
+- WAKFU 1.37 (China, October 2014) game text, a talk in Astrub (game files, no web page)
