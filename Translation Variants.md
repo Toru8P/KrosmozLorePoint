@@ -1182,6 +1182,7 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[Eliocalypse - L'enfant lumiere]] | Eliocalypse : l'enfant lumière | Элиокалипсис: Дитя света | ours | - | - |
 | [[Forgenews]] | Forgenews | ? | - | - | yes |
 | [[GAMAKNA]] | GAMAKNA | GAMAKNA | ours | - | - |
+| [[Goddess (song)]] | Waven: Goddess | ? | - | - | - |
 | [[Goultard Bazar]] | Dofus Hors-Série : Goultard Bazar | Базар Голтарда | ours | - | - |
 | [[Goultard the Barbarian]] | Goultard le Barbare | Голтард Варвар | ours | - | - |
 | [[Hyrkul le tendancieux]] | Hyrkul le tendancieux | Гиркуль Предвзятый | ours | - | - |
@@ -1214,6 +1215,7 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[Ogrest the Legend]] | Ogrest, la légende | Огрест, легенда | ours | - | - |
 | [[One More Gate]] | One More Gate : A Wakfu Legend | One More Gate: Легенда Вакфу | ours | - | - |
 | [[Oropo Battle for the Eliacube]] | Oropo, Bataille pour l'Éliacube | Оропо: Битва за Элиакуб | ours | - | - |
+| [[Osamodas (song)]] | Osamodas | ? | - | - | - |
 | [[Pandala (comic)]] | Pandala | Пандала (комикс) | ours | - | - |
 | [[Planete Wakfu]] | Planète Wakfu | Планета Вакфу | ours | - | - |
 | [[Princess Dragon]] | Princesse Dragon | Принцесса Дракон | ours | - | - |

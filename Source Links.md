@@ -4,7 +4,7 @@ type: generated
 ---
 # Source Links
 
-Every web page that the notes cite: 2899 pages on 163 sites. Click a page to open it, or a note to see what was taken from it. Look here first to see whether a site was used before. *Kind*: `Ankama` = a site of the publisher, `staff blog` = Tot's own blog, `fan site` = has a note in `Community/`, `not used` = a site we chose not to use, `other` = not sorted by us. For the works themselves see [[World of Twelve Sources]].
+Every web page that the notes cite: 2917 pages on 166 sites. Click a page to open it, or a note to see what was taken from it. Look here first to see whether a site was used before. *Kind*: `Ankama` = a site of the publisher, `staff blog` = Tot's own blog, `fan site` = has a note in `Community/`, `not used` = a site we chose not to use, `other` = not sorted by us. For the works themselves see [[World of Twelve Sources]].
 
 *Written by `_tools/build_vault.py`. Change the notes, not this page.*
 
@@ -13,7 +13,7 @@ Every web page that the notes cite: 2899 pages on 163 sites. Click a page to ope
 | Site | Kind | Our note | Pages cited | Notes that cite it | What we know |
 |---|---|---|---|---|---|
 | [api.dofusdb.fr](https://dofusdb.fr/) | fan site | [[DofusDB]] | [[#api.dofusdb.fr\|858]] | 523 | A fan database of Dofus game data, used by this vault to read Ankama's in-game books and quests. |
-| [krosmoz.com](https://www.krosmoz.com/) | Ankama | - | [[#krosmoz.com\|435]] | 110 | - |
+| [krosmoz.com](https://www.krosmoz.com/) | Ankama | - | [[#krosmoz.com\|435]] | 112 | - |
 | [dofuswiki.fandom.com](https://dofuswiki.fandom.com/) | fan site | [[Dofus wiki (English)]], [[Dofus wiki (French)]] | [[#dofuswiki.fandom.com\|380]] | 275 | The biggest Dofus wiki, good for quests and in-game books.; A small French Dofus wiki. |
 | [krosmoz.fandom.com](https://krosmoz.fandom.com/) | fan site | [[Krosmoz wiki (English)]], [[Krosmoz wiki (French)]] | [[#krosmoz.fandom.com\|251]] | 636 | A small but well sourced English wiki with a referenced timeline.; The richest fan wiki for story and years; some pages were removed in 2026. |
 | [wakfu.com](https://www.wakfu.com/) | Ankama | [[General lore thread]] | [[#wakfu.com\|105]] | 1202 | A pinned English forum thread of 135 pages, 2013 onward, where an Ankama writer answered questions. |
@@ -21,15 +21,15 @@ Every web page that the notes cite: 2899 pages on 163 sites. Click a page to ope
 | [wakfu.fandom.com](https://wakfu.fandom.com/) | fan site | [[Wakfu wiki (Fandom English)]], [[Wakfu wiki (Fandom French)]], [[Wakfu wiki (Fandom German)]], [[Wakfu wiki (Fandom Spanish)]] | [[#wakfu.fandom.com\|77]] | 266 | The older Wakfu wiki, kept on Fandom after wiki.gg appeared.; A small French Wakfu wiki.; A small German Wakfu wiki.; A Spanish Wakfu wiki. |
 | [wakfu.wiki.gg](https://wakfu.wiki.gg/) | fan site | [[Wakfu wiki (wiki.gg)]] | [[#wakfu.wiki.gg\|73]] | 147 | The largest and most active English Wakfu wiki. |
 | [fr.wikipedia.org](https://fr.wikipedia.org/) | other | - | [[#fr.wikipedia.org\|60]] | 196 | - |
-| [youtube.com](https://www.youtube.com/) | other | - | [[#youtube.com\|56]] | 25 | - |
+| [youtube.com](https://www.youtube.com/) | other | - | [[#youtube.com\|60]] | 31 | - |
 | [dofus.com](https://www.dofus.com/) | Ankama | [[Dofus RP lore forum]] | [[#dofus.com\|55]] | 218 | The official French forum section where role-players collect background and theories. |
 | [wtcg-return.fr](https://www.wtcg-return.fr/) | other | - | [[#wtcg-return.fr\|37]] | 15 | - |
 | [dofus.jeuxonline.info](https://dofus.jeuxonline.info/) | other | - | [[#dofus.jeuxonline.info\|31]] | 50 | - |
 | [krosmaster.com](http://www.krosmaster.com/) | other | - | [[#krosmaster.com\|28]] | 18 | - |
-| [music.apple.com](https://music.apple.com/) | other | - | [[#music.apple.com\|18]] | 8 | - |
+| [deezer.com](https://www.deezer.com/) | other | - | [[#deezer.com\|22]] | 10 | - |
+| [music.apple.com](https://music.apple.com/) | other | - | [[#music.apple.com\|21]] | 12 | - |
 | [totaime.wordpress.com](https://totaime.wordpress.com/) | staff blog | - | [[#totaime.wordpress.com\|18]] | 23 | - |
 | [ankama-shop.com](https://www.ankama-shop.com/) | Ankama | - | [[#ankama-shop.com\|17]] | 28 | - |
-| [deezer.com](https://www.deezer.com/) | other | - | [[#deezer.com\|17]] | 6 | - |
 | [krozmotion.com](https://www.krozmotion.com/en/) | fan site | [[Krozmotion]] | [[#krozmotion.com\|10]] | 16 | A fan news site on Ankama in French, English and Spanish. |
 | [ankama.com](https://www.ankama.com/) | Ankama | - | [[#ankama.com\|9]] | 8 | - |
 | [bedetheque.com](https://www.bedetheque.com/) | other | - | [[#bedetheque.com\|9]] | 23 | - |
@@ -60,12 +60,14 @@ Every web page that the notes cite: 2899 pages on 163 sites. Click a page to ope
 | [prnewswire.com](https://www.prnewswire.com/) | other | - | [[#prnewswire.com\|3]] | 1 | - |
 | [wakfu.jeuxonline.info](https://wakfu.jeuxonline.info/) | fan site | [[JeuxOnLine Dofus and Wakfu portals]] | [[#wakfu.jeuxonline.info\|3]] | 3 | French press-style portals with old news and articles on both games. |
 | [wakfulesgardiens.fandom.com](https://wakfulesgardiens.fandom.com/) | other | - | [[#wakfulesgardiens.fandom.com\|3]] | 1 | - |
+| [x.com](https://x.com/) | other | - | [[#x.com\|3]] | 7 | - |
 | [archive.org](https://archive.org/) | other | - | [[#archive.org\|2]] | 51 | - |
 | [engadget.com](https://www.engadget.com/) | other | - | [[#engadget.com\|2]] | 1 | - |
 | [gamedeveloper.com](https://www.gamedeveloper.com/) | other | - | [[#gamedeveloper.com\|2]] | 2 | - |
 | [gamer.ru](https://www.gamer.ru/) | other | - | [[#gamer.ru\|2]] | 2 | - |
 | [jeuvideo.afjv.com](https://jeuvideo.afjv.com/) | other | - | [[#jeuvideo.afjv.com\|2]] | 1 | - |
 | [jeuxonline.info](https://www.jeuxonline.info/) | other | - | [[#jeuxonline.info\|2]] | 3 | - |
+| [lrclib.net](https://lrclib.net/) | other | - | [[#lrclib.net\|2]] | 2 | - |
 | [ludovox.fr](https://ludovox.fr/) | other | - | [[#ludovox.fr\|2]] | 2 | - |
 | [manga-news.com](https://www.manga-news.com/) | other | - | [[#manga-news.com\|2]] | 5 | - |
 | [mobygames.com](https://www.mobygames.com/) | other | - | [[#mobygames.com\|2]] | 4 | - |
@@ -74,10 +76,10 @@ Every web page that the notes cite: 2899 pages on 163 sites. Click a page to ope
 | [pocketgamer.com](https://www.pocketgamer.com/) | other | - | [[#pocketgamer.com\|2]] | 4 | - |
 | [scifi-universe.com](https://www.scifi-universe.com/) | other | - | [[#scifi-universe.com\|2]] | 1 | - |
 | [sephyka.com](https://sephyka.com/) | other | - | [[#sephyka.com\|2]] | 2 | - |
+| [shazam.com](https://www.shazam.com/) | other | - | [[#shazam.com\|2]] | 5 | - |
 | [static.ankama.com](https://static.ankama.com/) | Ankama | - | [[#static.ankama.com\|2]] | 6 | - |
 | [tvtropes.org](https://tvtropes.org/) | other | - | [[#tvtropes.org\|2]] | 6 | - |
 | [vgmdb.net](https://vgmdb.net/) | other | - | [[#vgmdb.net\|2]] | 3 | - |
-| [x.com](https://x.com/) | other | - | [[#x.com\|2]] | 2 | - |
 | [148apps.com](https://www.148apps.com/) | other | - | [[#148apps.com\|1]] | 2 | - |
 | [actugaming.net](https://www.actugaming.net/) | other | - | [[#actugaming.net\|1]] | 2 | - |
 | [allocine.fr](https://www.allocine.fr/) | other | - | [[#allocine.fr\|1]] | 2 | - |
@@ -146,6 +148,7 @@ Every web page that the notes cite: 2899 pages on 163 sites. Click a page to ope
 | [mmofallout.com](https://mmofallout.com/) | other | - | [[#mmofallout.com\|1]] | 1 | - |
 | [mobile.jeuxonline.info](https://mobile.jeuxonline.info/) | other | - | [[#mobile.jeuxonline.info\|1]] | 2 | - |
 | [monster-slaughter.com](https://www.monster-slaughter.com/) | other | - | [[#monster-slaughter.com\|1]] | 1 | - |
+| [music.yandex.ru](https://music.yandex.ru/) | other | - | [[#music.yandex.ru\|1]] | 2 | - |
 | [myfigurecollection.net](https://myfigurecollection.net/) | other | - | [[#myfigurecollection.net\|1]] | 2 | - |
 | [nabolo.over-blog.com](https://nabolo.over-blog.com/) | other | - | [[#nabolo.over-blog.com\|1]] | 1 | - |
 | [nintendo.com](https://www.nintendo.com/) | other | - | [[#nintendo.com\|1]] | 1 | - |
@@ -1056,13 +1059,13 @@ Every web page that the notes cite: 2899 pages on 163 sites. Click a page to ope
 | [krosmoz.com: Bonta](http://web.archive.org/web/20140724042747/http://www.krosmoz.com/fr/4-dofus/6-confrontation-bien-mal/92-devoreur-wakfu/25-bonta) (archived copy) | [[Bonta]] |
 | [krosmoz.com: Le Royaume Sadida](http://web.archive.org/web/20140724043122/http://www.krosmoz.com/fr/3-primitive/1-genese/94-arbre-vie/75-royaume-sadida) (archived copy) | [[Tree of Life]] |
 | [krosmoz.com: L'archipel des Griffes Pourpres](http://web.archive.org/web/20151210151459/http://www.krosmoz.com/fr/3-primitive/1-genese/97-retours-fracassants/76-archipel-griffes-pourpres) (archived copy) | [[Crimson Claw Archipelago]] |
-| [krosmoz.com: Le Krosmoz, là où tout commence](http://web.archive.org/web/2016/http://www.krosmoz.com/fr/3-primitive/1-genese/8-krosmoz-ou-commence) (archived copy) | [[Creation of the Krosmoz]], [[Externam]], [[Great Dragon]], [[Great Goddess]], [[Is Stasis a second energy]], [[Krosmoz]], [[Primitive Age]], [[Stasis]], [[Wakfu]], [[Who made the Krosmoz egg]] |
+| [krosmoz.com: Le Krosmoz, là où tout commence](http://web.archive.org/web/2016/http://www.krosmoz.com/fr/3-primitive/1-genese/8-krosmoz-ou-commence) (archived copy) | [[Creation of the Krosmoz]], [[Externam]], [[Great Dragon]], [[Great Goddess]], [[Is Stasis a second energy]], [[Krosmoz]], [[Primitive Age]], [[Stasis]], [[Wakfu]], [[Waven - Goddess plays on Taur Island]], [[Who made the Krosmoz egg]] |
 | [krosmoz.com: Dieux, démons et dimensions](http://web.archive.org/web/2016/http://www.krosmoz.com/fr/3-primitive/1-genese/9-dieux-demons-dimensions) (archived copy) | [[Arrival of the gods in the Krosmoz]], [[Births of the gods]], [[Cra (god)]], [[Demons]], [[Ecaflip (god)]], [[Eniripsa (god)]], [[Enutrof (god)]], [[Feca (god)]], [[Gods]], [[Ingloriom]], [[Iop (god)]], [[Krosmoz]], [[Osamodas (god)]], [[Ouginak and Ecaflip]], [[Pandawa (god)]], [[Sacrier (god)]], [[Sadida (god)]], [[Sram (god)]], [[Where demons come from]], [[Where the gods come from]], [[Xelor (god)]] |
 | [krosmoz.com: Rushu](http://web.archive.org/web/2016/http://www.krosmoz.com/fr/3-primitive/1-genese/9-dieux-demons-dimensions/23-rushu) (archived copy) | [[Demons]], [[Did Rushu kill all his siblings]], [[First invasion of the Shushus]], [[Rushu's fratricide]], [[Rushu's invasion of the Crimson Claws]] |
-| [krosmoz.com: Les Premiers Nés](http://web.archive.org/web/2016/http://www.krosmoz.com/fr/3-primitive/2-odyssee-eliatropes/11-premiers-nes) (archived copy) | [[Great Dragon]], [[Great Goddess]] |
+| [krosmoz.com: Les Premiers Nés](http://web.archive.org/web/2016/http://www.krosmoz.com/fr/3-primitive/2-odyssee-eliatropes/11-premiers-nes) (archived copy) | [[Great Dragon]], [[Great Goddess]], [[Waven - Goddess plays on Taur Island]] |
 | [krosmoz.com: L'exode des Eliatropes](http://web.archive.org/web/2016/http://www.krosmoz.com/fr/3-primitive/2-odyssee-eliatropes/12-exode-eliatropes) (archived copy) | [[World of Twelve]] |
 | [krosmoz.com: La vengeance d'Orgonax](http://web.archive.org/web/2016/http://www.krosmoz.com/fr/3-primitive/2-odyssee-eliatropes/13-vengeance-orgonax) (archived copy) | [[Devastation of the Eliatrope planet]], [[Great Goddess]], [[World of Twelve]] |
-| [krosmoz.com: Le retour à la vie](http://web.archive.org/web/2016/http://www.krosmoz.com/fr/3-primitive/3-monde-dix-dieux-terre-aventuriers/14-retour-vie) (archived copy) | [[Cra (god)]], [[Creation of the World of Ten]], [[Demons]], [[Did Rushu kill all his siblings]], [[Ecaflip (god)]], [[Eniripsa (god)]], [[Enutrof (god)]], [[Feca (god)]], [[Gods]], [[How the World of Ten came to life]], [[Iop (god)]], [[Mongrelamus]], [[Osamodas (god)]], [[Pandawa (god)]], [[Rushu's fratricide]], [[Sacrier (god)]], [[Sadida (god)]], [[Sram (god)]], [[Was Mongrelamus a demon or a god]], [[World of Twelve]], [[Xelor (god)]] |
+| [krosmoz.com: Le retour à la vie](http://web.archive.org/web/2016/http://www.krosmoz.com/fr/3-primitive/3-monde-dix-dieux-terre-aventuriers/14-retour-vie) (archived copy) | [[Ankama - The song of Osamodas and his dragons]], [[Cra (god)]], [[Creation of the World of Ten]], [[Demons]], [[Did Rushu kill all his siblings]], [[Ecaflip (god)]], [[Eniripsa (god)]], [[Enutrof (god)]], [[Feca (god)]], [[Gods]], [[How the World of Ten came to life]], [[Iop (god)]], [[Mongrelamus]], [[Osamodas (god)]], [[Pandawa (god)]], [[Rushu's fratricide]], [[Sacrier (god)]], [[Sadida (god)]], [[Sram (god)]], [[Was Mongrelamus a demon or a god]], [[World of Twelve]], [[Xelor (god)]] |
 | [krosmoz.com: Les premiers aventuriers](http://web.archive.org/web/2016/http://www.krosmoz.com/fr/3-primitive/3-monde-dix-dieux-terre-aventuriers/15-premiers-aventuriers) (archived copy) | [[Arrival of the first adventurers]], [[Creation of the World of Ten]], [[Divine faith]], [[Gods and demons pact]], [[Pact of non-aggression]], [[Shushus]], [[Why the pact of non-aggression was made]] |
 | [krosmoz.com: Les Dofus Primordiaux](http://web.archive.org/web/2016/http://www.krosmoz.com/fr/4-dofus/4-harmonie/17-dofus-primordiaux) (archived copy) | [[Age of the Dofus]], [[Creation of the Primordial Dofus]], [[Primitive Age]], [[Sadida (god)]] |
 | [krosmoz.com: L'Horloge de Xélor](http://web.archive.org/web/2016/http://www.krosmoz.com/fr/4-dofus/4-harmonie/19-horloge-xelor) (archived copy) | [[Calendar of the Twelve]], [[Xelor (god)]], [[Year 0]] |
@@ -2620,16 +2623,20 @@ Every web page that the notes cite: 2899 pages on 163 sites. Click a page to ope
 | [YouTube](https://www.youtube.com/watch?v=ESZ_2jvpdyA) | [[Waven - Green Katy sings in Amakna]] |
 | [YouTube](https://www.youtube.com/watch?v=EZVjEhtqRn0) | [[Waven - The Whisperer orchestra plays in Bonta]] |
 | [YouTube](https://www.youtube.com/watch?v=FPQD9rovj6k) | [[Waven - The head of Cra sings in Astrub]] |
+| [Ankama: Osamodas, Le Pacte Bestial, trailer for 2025](https://www.youtube.com/watch?v=HypF8wqxq7s) | [[Ankama - The song of Osamodas and his dragons]], [[Osamodas (god)]], [[Osamodas (song)]], [[Pierre-Jean Beaudoin]] |
 | [YouTube](https://www.youtube.com/watch?v=jIW74imFkA4) | [[Waven - A skeleton band plays in Brakmar]] |
 | [YouTube](https://www.youtube.com/watch?v=K0OYwskipOY) | [[Waven - The Whisperer orchestra plays in Bonta]] |
 | [YouTube](https://www.youtube.com/watch?v=k7j-woWYX10) | [[Waven - A horned band plays in the rift of Albuera]] |
 | [YouTube](https://www.youtube.com/watch?v=lSEUGSSjUSo) | [[Waven - The head of Cra sings in Astrub]] |
 | [Waven Astrub Song, video by the player Wivert](https://www.youtube.com/watch?v=mcxCG45ahfk) | [[Waven - The head of Cra sings in Astrub]] |
+| [YouTube](https://www.youtube.com/watch?v=pBMotHWMox8) | [[Goddess (song)]], [[Waven - Goddess plays on Taur Island]] |
 | [Wakfu S03E11: Oropo](https://www.youtube.com/watch?v=QHTHlXhlCtY&t=555s) | [[Creation of the Eliotropes]], [[Eliotropes]], [[Eliotropes born by accident or older than Xelor's Clock]], [[Oropo]], [[Yugo]] |
+| [YouTube](https://www.youtube.com/watch?v=rvOvNtlnMZA) | [[Goddess (song)]], [[Waven - Goddess plays on Taur Island]] |
 | [YouTube](https://www.youtube.com/watch?v=vWSGUfV3vT4) | [[Waven - A horned band plays in the rift of Albuera]] |
 | [YouTube](https://www.youtube.com/watch?v=wjwJFbGPuI8) | [[Waven - Green Katy sings in Amakna]] |
 | [YouTube: Ankama Live DOFUS Retro FAQ](https://www.youtube.com/watch?v=wk3yW376saM) | [[Dofus Retro]] |
 | [YouTube](https://www.youtube.com/watch?v=WNt_NVfkYmQ) | [[Waven - The head of Cra sings in Astrub]] |
+| [YouTube](https://www.youtube.com/watch?v=XOVvnctcMtw) | [[Ankama - The song of Osamodas and his dragons]], [[Osamodas (song)]] |
 | [YouTube](https://www.youtube.com/watch?v=zNWgPwCv1Sg) | [[Waven - The head of Cra sings in Astrub]] |
 
 ## dofus.com
@@ -2803,6 +2810,33 @@ Every web page that the notes cite: 2899 pages on 163 sites. Click a page to ope
 | [Globule la Crapule](https://web.archive.org/web/20181113081918/http://www.krosmaster.com/fr/figurines/27-clot-crapulous) (archived copy) | [[Lore Told by the Krosmaster Figures]] |
 | [Dani O'Shun](https://web.archive.org/web/20181113082426/http://www.krosmaster.com/fr/figurines/18-dani-o-shun) (archived copy) | [[Lore Told by the Krosmaster Figures]] |
 
+## deezer.com
+
+| Page | Cited in |
+|---|---|
+| [Waven Concerts, album page on Deezer](https://www.deezer.com/album/514471662) | [[Waven - A horned band plays in the rift of Albuera]], [[Waven - A skeleton band plays in Brakmar]], [[Waven - Green Katy sings in Amakna]], [[Waven - The head of Cra sings in Astrub]], [[Waven - The Whisperer orchestra plays in Bonta]], [[Waven Concerts]] |
+| [Waven: Goddess, album page on Deezer](https://www.deezer.com/album/593818902) | [[Goddess (song)]], [[Waven - Goddess plays on Taur Island]] |
+| [Osamodas, album page on Deezer](https://www.deezer.com/album/682880901) | [[Ankama - The song of Osamodas and his dragons]], [[Osamodas (song)]] |
+| [Deezer](https://www.deezer.com/track/2549663082) | [[Waven - The head of Cra sings in Astrub]] |
+| [Deezer](https://www.deezer.com/track/2549663092) | [[Waven - The head of Cra sings in Astrub]] |
+| [Deezer](https://www.deezer.com/track/2549663102) | [[Waven - The head of Cra sings in Astrub]] |
+| [Deezer](https://www.deezer.com/track/2549663112) | [[Waven - The head of Cra sings in Astrub]] |
+| [Deezer](https://www.deezer.com/track/2549663122) | [[Waven - A skeleton band plays in Brakmar]] |
+| [Deezer](https://www.deezer.com/track/2549663132) | [[Waven - A skeleton band plays in Brakmar]] |
+| [Deezer](https://www.deezer.com/track/2549663142) | [[Waven - A skeleton band plays in Brakmar]] |
+| [Deezer](https://www.deezer.com/track/2549663152) | [[Waven - A horned band plays in the rift of Albuera]] |
+| [Deezer](https://www.deezer.com/track/2549663162) | [[Waven - A horned band plays in the rift of Albuera]] |
+| [Deezer](https://www.deezer.com/track/2549663172) | [[Waven - A horned band plays in the rift of Albuera]] |
+| [Deezer](https://www.deezer.com/track/2549663182) | [[Waven - The Whisperer orchestra plays in Bonta]] |
+| [Deezer](https://www.deezer.com/track/2549663192) | [[Waven - The Whisperer orchestra plays in Bonta]] |
+| [Deezer](https://www.deezer.com/track/2549663202) | [[Waven - The Whisperer orchestra plays in Bonta]] |
+| [Deezer](https://www.deezer.com/track/2549663212) | [[Waven - Green Katy sings in Amakna]] |
+| [Deezer](https://www.deezer.com/track/2549663222) | [[Waven - Green Katy sings in Amakna]] |
+| [Deezer](https://www.deezer.com/track/2549663232) | [[Waven - Green Katy sings in Amakna]] |
+| [Deezer](https://www.deezer.com/track/2823610792) | [[Goddess (song)]], [[Waven - Goddess plays on Taur Island]] |
+| [Deezer](https://www.deezer.com/track/2823610802) | [[Goddess (song)]], [[Waven - Goddess plays on Taur Island]] |
+| [Deezer](https://www.deezer.com/track/3139185341) | [[Ankama - The song of Osamodas and his dragons]], [[Osamodas (song)]] |
+
 ## music.apple.com
 
 | Page | Cited in |
@@ -2825,6 +2859,9 @@ Every web page that the notes cite: 2899 pages on 163 sites. Click a page to ope
 | [Apple Music](https://music.apple.com/fr/song/1717318082) | [[Waven - Green Katy sings in Amakna]] |
 | [Apple Music](https://music.apple.com/fr/song/1717318091) | [[Waven - Green Katy sings in Amakna]] |
 | [Apple Music: Wakfu season 4 soundtrack](https://music.apple.com/gb/album/wakfu-the-series-season-4-the-original-soundtrack/1739924369) | [[Guillaume Houzé]], [[WAKFU soundtracks]] |
+| [Apple Music](https://music.apple.com/us/song/1748999986) | [[Goddess (song)]], [[Waven - Goddess plays on Taur Island]] |
+| [Apple Music](https://music.apple.com/us/song/1749000442) | [[Goddess (song)]], [[Waven - Goddess plays on Taur Island]] |
+| [Apple Music](https://music.apple.com/us/song/1784861592) | [[Ankama - The song of Osamodas and his dragons]], [[Osamodas (song)]] |
 
 ## totaime.wordpress.com
 
@@ -2870,28 +2907,6 @@ Every web page that the notes cite: 2899 pages on 163 sites. Click a page to ope
 | [Ankama Shop: WAKFU Stories and Lance Dur](https://www.ankama-shop.com/fr/wakfu/3792-wakfu-stories-extension-lance-dur.html) | [[WAKFU Stories]] |
 | [Ankama Wakfu artbook 6 extract](https://www.ankama-shop.com/upload/visio/9782359102130_Artbook_Wakfu_6.pdf) | [[Masaaki Yuasa]], [[Noximilien the Watchmaker (special)]], [[Xavier Houssin]] |
 | [Ankama preview PDF: Tangomango vol. 1](https://www.ankama-shop.com/upload/visio/9782359104080_Tangomango.pdf) | [[End of piracy in the Warm Seas]], [[Nao]], [[Poupo Mogrovejo]], [[Tangomango]] |
-
-## deezer.com
-
-| Page | Cited in |
-|---|---|
-| [Waven Concerts, album page on Deezer](https://www.deezer.com/album/514471662) | [[Waven - A horned band plays in the rift of Albuera]], [[Waven - A skeleton band plays in Brakmar]], [[Waven - Green Katy sings in Amakna]], [[Waven - The head of Cra sings in Astrub]], [[Waven - The Whisperer orchestra plays in Bonta]], [[Waven Concerts]] |
-| [Deezer](https://www.deezer.com/track/2549663082) | [[Waven - The head of Cra sings in Astrub]] |
-| [Deezer](https://www.deezer.com/track/2549663092) | [[Waven - The head of Cra sings in Astrub]] |
-| [Deezer](https://www.deezer.com/track/2549663102) | [[Waven - The head of Cra sings in Astrub]] |
-| [Deezer](https://www.deezer.com/track/2549663112) | [[Waven - The head of Cra sings in Astrub]] |
-| [Deezer](https://www.deezer.com/track/2549663122) | [[Waven - A skeleton band plays in Brakmar]] |
-| [Deezer](https://www.deezer.com/track/2549663132) | [[Waven - A skeleton band plays in Brakmar]] |
-| [Deezer](https://www.deezer.com/track/2549663142) | [[Waven - A skeleton band plays in Brakmar]] |
-| [Deezer](https://www.deezer.com/track/2549663152) | [[Waven - A horned band plays in the rift of Albuera]] |
-| [Deezer](https://www.deezer.com/track/2549663162) | [[Waven - A horned band plays in the rift of Albuera]] |
-| [Deezer](https://www.deezer.com/track/2549663172) | [[Waven - A horned band plays in the rift of Albuera]] |
-| [Deezer](https://www.deezer.com/track/2549663182) | [[Waven - The Whisperer orchestra plays in Bonta]] |
-| [Deezer](https://www.deezer.com/track/2549663192) | [[Waven - The Whisperer orchestra plays in Bonta]] |
-| [Deezer](https://www.deezer.com/track/2549663202) | [[Waven - The Whisperer orchestra plays in Bonta]] |
-| [Deezer](https://www.deezer.com/track/2549663212) | [[Waven - Green Katy sings in Amakna]] |
-| [Deezer](https://www.deezer.com/track/2549663222) | [[Waven - Green Katy sings in Amakna]] |
-| [Deezer](https://www.deezer.com/track/2549663232) | [[Waven - Green Katy sings in Amakna]] |
 
 ## krozmotion.com
 
@@ -3189,6 +3204,14 @@ Every web page that the notes cite: 2899 pages on 163 sites. Click a page to ope
 | [La Destruction d'Emrub](https://wakfulesgardiens.fandom.com/wiki/La_Destruction_d%27Emrub) | [[Wakfu The Guardians]] |
 | [Requiem](https://wakfulesgardiens.fandom.com/wiki/Requiem) | [[Wakfu The Guardians]] |
 
+## x.com
+
+| Page | Cited in |
+|---|---|
+| [Source](https://x.com/Totankama/status/1835788878370029591) | [[Tot on generative AI]] |
+| [Source](https://x.com/Totankama/status/1915053975566471279) | [[Tot on apologising to DOFUS players]] |
+| [Waven on X, 22 June 2024](https://x.com/WAVEN_FR/status/1804534430045782142) | [[Goddess (song)]], [[Great Goddess]], [[Pierre-Jean Beaudoin]], [[Taur Island]], [[Waven - Goddess plays on Taur Island]] |
+
 ## archive.org
 
 | Page | Cited in |
@@ -3230,6 +3253,13 @@ Every web page that the notes cite: 2899 pages on 163 sites. Click a page to ope
 |---|---|
 | [JeuxOnLine, Boufbowl](https://www.jeuxonline.info/jeu/Boufbowl) | [[Boufbowl (video game)]] |
 | [JeuxOnLine: Dofus Pogo](https://www.jeuxonline.info/jeu/Dofus_Pogo) | [[Dofus Pogo]], [[Ebony Dofus]] |
+
+## lrclib.net
+
+| Page | Cited in |
+|---|---|
+| [LRCLIB: Goddess, Pt. 1](https://lrclib.net/api/get/15155021) | [[Waven - Goddess plays on Taur Island]] |
+| [LRCLIB: Osamodas](https://lrclib.net/api/get/36112575) | [[Ankama - The song of Osamodas and his dragons]] |
 
 ## ludovox.fr
 
@@ -3287,6 +3317,13 @@ Every web page that the notes cite: 2899 pages on 163 sites. Click a page to ope
 | [Sephyka, portfolio of an artist of MaxiMini](https://sephyka.com/animation/ankama-maximini/) | [[MaxiMini]] |
 | [Sephyka: Waven](https://sephyka.com/game/ankama-waven/) | [[Waven]] |
 
+## shazam.com
+
+| Page | Cited in |
+|---|---|
+| [Shazam](https://www.shazam.com/album/1784861590/osamodas-feat-geagea-single) | [[Ankama - The song of Osamodas and his dragons]], [[Osamodas (song)]] |
+| [Shazam: Goddess, Pt. 1](https://www.shazam.com/en-us/song/1748999986/goddess-pt-1) | [[Goddess (song)]], [[Pierre-Jean Beaudoin]], [[Waven - Goddess plays on Taur Island]] |
+
 ## static.ankama.com
 
 | Page | Cited in |
@@ -3307,13 +3344,6 @@ Every web page that the notes cite: 2899 pages on 163 sites. Click a page to ope
 |---|---|
 | [VGMdb: Waven Vol.1](https://vgmdb.net/album/143790) | [[Pierre-Jean Beaudoin]], [[Waven]] |
 | [VGMdb: DOFUS Sinfonia](https://vgmdb.net/album/151893) | [[Guillaume Pladys]] |
-
-## x.com
-
-| Page | Cited in |
-|---|---|
-| [Source](https://x.com/Totankama/status/1835788878370029591) | [[Tot on generative AI]] |
-| [Source](https://x.com/Totankama/status/1915053975566471279) | [[Tot on apologising to DOFUS players]] |
 
 ## 148apps.com
 
@@ -3722,6 +3752,12 @@ Every web page that the notes cite: 2899 pages on 163 sites. Click a page to ope
 | Page | Cited in |
 |---|---|
 | [Monster Slaughter: team](https://www.monster-slaughter.com/fr/equipe) | [[Édouard Guiton]] |
+
+## music.yandex.ru
+
+| Page | Cited in |
+|---|---|
+| [Yandex Music](https://music.yandex.ru/album/34451932) | [[Ankama - The song of Osamodas and his dragons]], [[Osamodas (song)]] |
 
 ## myfigurecollection.net
 
@@ -4794,7 +4830,7 @@ Mostly texts from the game files, which have no web page of their own. `through 
 | Wakfu Raiders 3.1.1 game text in English and French (Android, March 2016) | **missing** | [[Wakfu Raiders - The shards of the gods]] |
 | Wakfu Raiders 3.1.1 game text, Android, March 2016, read in English and French | **missing** | [[Wakfu Raiders]] |
 | Waven files of October 2026, map files of the game (game files, no web page) | game files, no web page | [[Map of Albuera (Waven)]], [[Map of Amakna (Waven)]], [[Map of Astrub (Waven)]], [[Map of Bonta (Waven)]], [[Map of Brakmar (Waven)]], [[Map of Bwork Island (Waven)]], [[Map of Chafer Island (Waven)]], [[Map of Crackler Island (Waven)]], [[Map of Gobball Island (Waven)]], [[Map of Necroworld (Waven)]], [[Map of Pig Island (Waven)]], [[Map of Taur Island (Waven)]], [[Map of the World of Twelve (Waven)]], [[Map of Tofu Island (Waven)]], [[Map of Vampyre Boat (Waven)]], [[Map of Whisperer Island (Waven)]] |
-| Waven game files | game files, no web page | [[Baron Romero]], [[Creuzard the Crevar]], [[Dafnis Ruddy]], [[Dark Vlad]], [[Dr. Frances Tinea]], [[Grany Smisse]], [[Katar]], [[Raphl Lalen]], [[Waven - A horned band plays in the rift of Albuera]], [[Waven - A skeleton band plays in Brakmar]], [[Waven - Green Katy sings in Amakna]], [[Waven - The head of Cra sings in Astrub]], [[Waven - The Whisperer orchestra plays in Bonta]], [[Waven Concerts]] |
+| Waven game files | game files, no web page | [[Baron Romero]], [[Creuzard the Crevar]], [[Dafnis Ruddy]], [[Dark Vlad]], [[Dr. Frances Tinea]], [[Grany Smisse]], [[Katar]], [[Raphl Lalen]], [[Waven - A horned band plays in the rift of Albuera]], [[Waven - A skeleton band plays in Brakmar]], [[Waven - Goddess plays on Taur Island]], [[Waven - Green Katy sings in Amakna]], [[Waven - The head of Cra sings in Astrub]], [[Waven - The Whisperer orchestra plays in Bonta]], [[Waven Concerts]] |
 | Waven game files and texts in English and French | game files, no web page | [[Green Katy]] |
 | Waven game files, the concert of Albuera (game files, no web page) | game files, no web page | [[Albuera]] |
 | Waven game files, the concert of Amakna (game files, no web page) | game files, no web page | [[Amakna]], [[Green Katy]] |

@@ -4,7 +4,7 @@ type: generated
 ---
 # World of Twelve Sources
 
-Every work set in the World of Twelve, with a link to its specification. Canon level: main 27, side 49, unclear 23, parody 8. The canon level is our reading unless the note names an official statement.
+Every work set in the World of Twelve, with a link to its specification. Canon level: main 27, side 51, unclear 23, parody 8. The canon level is our reading unless the note names an official statement.
 
 *Written by `_tools/build_vault.py`. Change the notes, not this page.*
 
@@ -99,7 +99,9 @@ Every work set in the World of Twelve, with a link to its specification. Canon l
 | 2023-12-22 | [[Waven Concerts]] | Waven Concerts | music | side | The concerts in the nations of Waven, about 1010 | Album with the music of the five concerts that can be heard in Waven | https://www.youtube.com/playlist?list=PLc8h3LOqOSHW2rYrSrYcimmlH2t5yQa1W |
 | 2024-03-13 | [[Krosfighter]] | Krosfighter | video game | unclear | Unknown | Party shooter in which the god Xelor lets fighters of many worlds meet in a tournament. | https://store.steampowered.com/app/2635820/Krosfighter/ |
 | 2024-04-19 | [[Wakfu The Great Wave]] | Wakfu : La Grande Vague | manga | main | After season 4 (no year read) | Webtoon by Tot and Cynthia Leman that follows Yugo after season 4 and bridges toward Waven. | Unknown |
+| 2024-06-21 | [[Goddess (song)]] | Waven: Goddess | music | side | The birth of the Krosmoz | A song in two parts from Waven about a dragon and a goddess, heard on Taur Island | https://x.com/WAVEN_FR/status/1804534430045782142 |
 | 2024-12 | [[Dofus 3]] | Dofus 3 | mmorpg | main | Age of the Dofus (no single year read for this work) | DOFUS moved to the Unity engine as version 3.0. | Unknown |
+| 2024-12-18 | [[Osamodas (song)]] | Osamodas | music | side | The return of life to the World of Twelve | A song about the god Osamodas and his dragons, made for Ankama's year of Osamodas in 2025 | https://www.youtube.com/watch?v=HypF8wqxq7s |
 | 2025 | [[Bestiale]] | Bestiale | web series | side | Unknown | Ankama web series about an Osamodas girl who must save her bonded creature from a greedy Iop. | https://www.ankama.com/en/animations/project-bestiale |
 | 2025-05-06 | [[Savara (video game)]] | Savara | video game | side | Unknown, after the fight of the god Iop against Ogrest | Action game about a young Iop at the festival of the god Iop, who looks for an heir. | https://store.steampowered.com/app/3021630/ |
 | 2026 | [[Krosmoz 25th Anniversary Artbook]] | Unknown | artbook | side | All eras | Artbook for Ankama's 25 years, covering DOFUS, WAKFU, WAVEN, Radiant and more | https://www.ankama-shop.com/en/books/4718-ankama-25th-anniversary-artbook-dofus-wakfu-waven-radiant-krosmoz.html |

@@ -96,6 +96,9 @@ Osamodas is one of the gods who first took shape at [[Incarnam]] ([[Arrival of t
 | 22 | Made the [[Okarus]]. [[Iop (god)\|Iop]] had some of them stolen from his kingdom while he was away | [[Osamodas (god)\|Osamodas]], [[Iop (god)\|Iop]] | Iop wanted new creatures for his festival | Unknown | official | Savara game text in English and French, the stories of the badges ([Savara](https://store.steampowered.com/app/3021630/)) |
 | 23 | Is called the Great Conjurer, the Master of Beasts and the Heavenly Tamer | [[Osamodas (god)\|Osamodas]] | Titles in a short book about the god | Unknown | official | DOFUS 2.7.6 (August 2012) game text, book “OSAMODAS” (game files, no web page) |
 | 24 | The three dragon statues of the temple are said to have been white, black and many-coloured. A festive race in the fields ended in a fight with Tofus and Gobballs, and the statues turned red with blood | Followers of [[Osamodas (god)\|Osamodas]] | A quarrel at the feast | Unknown | official | DOFUS 2.7.6 (August 2012) game text, book of the class Osamodas (game files, no web page) |
+| 25 | Was once a warlike god who set out to conquer worlds. With time he became silent and lonely, and likes creatures better than people | [[Osamodas (god)\|Osamodas]] | Unknown | Unknown | official | [Ankama: Osamodas, Le Pacte Bestial, trailer for 2025](https://www.youtube.com/watch?v=HypF8wqxq7s) |
+| 26 | Knows and speaks the language of every creature of the [[Krosmoz]], so he can summon any of them. He can take the shape of a dragon, a mufafah or a giant Kralove | [[Osamodas (god)\|Osamodas]] | His shape depends on his mood | Unknown | official | [Ankama: Osamodas, Le Pacte Bestial, trailer for 2025](https://www.youtube.com/watch?v=HypF8wqxq7s) |
+| 27 | A song by Ankama tells how he and his dragons bring a silent planet back to life: [[Ankama - The song of Osamodas and his dragons]] | [[Osamodas (god)\|Osamodas]] | Made for the year of Osamodas, 2025 | 2024-12-18 (real date) | official | [Ankama: Osamodas, Le Pacte Bestial, trailer for 2025](https://www.youtube.com/watch?v=HypF8wqxq7s) |
 
 ## Dialogues
 
@@ -151,3 +154,4 @@ None found.
 - Savara game text in English and French, the stories of the badges ([Savara](https://store.steampowered.com/app/3021630/))
 - DOFUS 2.7.6 (August 2012) game text, book “OSAMODAS” (game files, no web page)
 - DOFUS 2.7.6 (August 2012) game text, book of the class Osamodas (game files, no web page)
+- [Ankama: Osamodas, Le Pacte Bestial, trailer for 2025](https://www.youtube.com/watch?v=HypF8wqxq7s): description by Ankama

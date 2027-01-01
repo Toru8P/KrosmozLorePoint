@@ -15,6 +15,8 @@ works:
   - "[[Dofus - The Treasures of Kerubim]]"
   - "[[Lance Dur (series)]]"
   - "[[Welsh & Shedar]]"
+  - "[[Goddess (song)]]"
+  - "[[Osamodas (song)]]"
 active: "2009 to today"
 summary: "Audio director of Ankama and composer of the Waven soundtrack"
 ---
@@ -34,6 +36,8 @@ summary: "Audio director of Ankama and composer of the Waven soundtrack"
 | [[Dofus - The Treasures of Kerubim]] | Sound work | 2013 | [Gamosaurus, interview with Pitch](https://www.gamosaurus.com/interview/interview-de-pitch-directeur-du-pole-audio-dankama) |
 | [[Lance Dur (series)]] | Original music | 2023 | [French Wikipedia, Lance Dur](https://fr.wikipedia.org/wiki/Lance_Dur) |
 | [[Welsh & Shedar]] | Music with Jose Pavli | 2026 | [French Wikipedia, Welsh & Shedar](https://fr.wikipedia.org/wiki/Welsh_%26_Shedar) |
+| [[Goddess (song)]] | Music | 2024 | [Shazam: Goddess, Pt. 1](https://www.shazam.com/en-us/song/1748999986/goddess-pt-1) (read as a search excerpt) |
+| [[Osamodas (song)]] | Music with Geagea, instruments | 2024 | [Ankama: Osamodas, Le Pacte Bestial, trailer for 2025](https://www.youtube.com/watch?v=HypF8wqxq7s) |
 
 ## What they created or shaped
 
@@ -55,6 +59,8 @@ The music of [[Lance Dur (series)]] and, with Jose Pavli, of [[Welsh & Shedar]].
 | 4 | Composed [[Princess Dragon]] at [[Tot]]'s request | [[Pierre-Jean Beaudoin]] | Film score | 2021 | reported | [Gamosaurus, interview with Pitch](https://www.gamosaurus.com/interview/interview-de-pitch-directeur-du-pole-audio-dankama) |
 | 5 | Composed [[Lance Dur (series)\|Lance Dur]] | [[Pierre-Jean Beaudoin]] | Series music | 2023 | reported | [French Wikipedia, Lance Dur](https://fr.wikipedia.org/wiki/Lance_Dur) |
 | 6 | Co-composed [[Welsh & Shedar]] with Jose Pavli | [[Pierre-Jean Beaudoin]] | Series music | 2026 | reported | [French Wikipedia, Welsh & Shedar](https://fr.wikipedia.org/wiki/Welsh_%26_Shedar) |
+| 7 | Made the song [[Goddess (song)\|Goddess]] for [[Waven]], heard in [[Waven - Goddess plays on Taur Island]] | [[Pierre-Jean Beaudoin]] | Music of [[Taur Island]] | 2024-06-21 | official | [Waven on X, 22 June 2024](https://x.com/WAVEN_FR/status/1804534430045782142) |
+| 8 | Made the song [[Osamodas (song)\|Osamodas]] with Geagea | [[Pierre-Jean Beaudoin]], Geagea | Ankama's year of Osamodas | 2024-12-18 | official | [Ankama: Osamodas, Le Pacte Bestial, trailer for 2025](https://www.youtube.com/watch?v=HypF8wqxq7s) |
 
 ## Said about them
 
@@ -71,3 +77,6 @@ None found.
 - [VGMdb: Waven Vol.1](https://vgmdb.net/album/143790) (read as a search excerpt)
 - [French Wikipedia, Lance Dur](https://fr.wikipedia.org/wiki/Lance_Dur): screen credits
 - [French Wikipedia, Welsh & Shedar](https://fr.wikipedia.org/wiki/Welsh_%26_Shedar): screen credits
+- [Waven on X, 22 June 2024](https://x.com/WAVEN_FR/status/1804534430045782142)
+- [Ankama: Osamodas, Le Pacte Bestial, trailer for 2025](https://www.youtube.com/watch?v=HypF8wqxq7s): credits of the song
+- [Shazam: Goddess, Pt. 1](https://www.shazam.com/en-us/song/1748999986/goddess-pt-1) (read as a search excerpt)

@@ -61,6 +61,7 @@ She and the [[Great Dragon]] danced out of boredom and the [[Krosmoz]] was born 
 | 12 | [[Balthazar]] says that she will leave this plane of existence if nobody believes in her any more. She herself says that she exists through those who believe | [[Great Goddess]], [[Balthazar]] | Unknown | Time of [[Islands of Wakfu]] | official | [[Islands of Wakfu]] (2011) game text, words of Balthazar before a level, talk of the Goddess |
 | 13 | Initiates bring her three gifts: a feather for her face, bark for her tears and a scale to comb her hair | [[Great Goddess]], Initiates | Each opens a Veil | Time of [[Islands of Wakfu]] | official | [[Islands of Wakfu]] (2011) game text, talks of Mina and the Goddess |
 | 14 | She invites [[Nora]] and [[Efrim]] to the top of [[Mount Zinit]] and says that their world is ending and another will be born from its ashes | [[Great Goddess]], [[Nora]], [[Efrim]] | Unknown | End of [[Islands of Wakfu]] | official | [[Islands of Wakfu]] (2011) game text, talk of the Goddess |
+| 15 | A song of [[Waven]] tells of a goddess and a dragon who make the [[Krosmoz]] and six eggs. It does not say her name: [[Waven - Goddess plays on Taur Island]] | [[Great Goddess]], [[Great Dragon]] | Unknown | 2024-06-21 (real date) | official | [Waven on X, 22 June 2024](https://x.com/WAVEN_FR/status/1804534430045782142) |
 
 ## Documents
 
@@ -101,3 +102,4 @@ None found.
 - [Krosmoz wiki FR: Nécromonde](https://krosmoz.fandom.com/fr/wiki/N%C3%A9cromonde)
 - [Krosmoz wiki FR: La Seconde Danse](https://krosmoz.fandom.com/fr/wiki/La_Seconde_Danse)
 - [On Wakfu](https://api.dofusdb.fr/documents/192) (DOFUS book, via DofusDB)
+- [Waven on X, 22 June 2024](https://x.com/WAVEN_FR/status/1804534430045782142)

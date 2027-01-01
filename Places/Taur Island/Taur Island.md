@@ -51,6 +51,7 @@ Places on it: Taur Labyrinth.
 |---|---|---|---|---|---|---|
 | 1 | [[Mandhal]] and the [[Minotoror]] live there with the [[Taurs]] | [[Taur Island]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Taur Island (game files, no web page) |
 | 2 | The Taurs train to hurt people, because they fear that people will hurt them first | [[Taur Island]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Taur Island (game files, no web page) |
+| 3 | The fight music there is a song about the goddess and the dragon who made the [[Krosmoz]]: [[Waven - Goddess plays on Taur Island]] | [[Taur Island]] | Unknown | Waven era, about 1010 | official | [Waven on X, 22 June 2024](https://x.com/WAVEN_FR/status/1804534430045782142) |
 
 ## Names and translations
 
@@ -75,3 +76,4 @@ None found.
 ## Sources
 
 - Waven game text in English and French, talks and names of places (game files, no web page)
+- [Waven on X, 22 June 2024](https://x.com/WAVEN_FR/status/1804534430045782142)
