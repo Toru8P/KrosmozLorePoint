@@ -31,6 +31,7 @@ summary: "Map of Incarnam, called Incarnam Plains on this map"
 | Game and version | WAKFU 1.94 |
 | Shows | [[Incarnam]] |
 | Found on | The world map of the game has no point for it |
+| Older map | [[Map of Incarnam, 2014 (WAKFU)]] |
 
 ## Names and translations
 

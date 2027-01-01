@@ -256,12 +256,17 @@ def check_documents(notes, problems):
 
 def check_maps(notes, problems):
     """Every point of a map has a name, a known place, a known map and four numbers in percent of the picture."""
+    known = {name.lower(): note["props"] for name, note in notes.items()}
     for note in notes.values():
         if note["props"].get("type") != "map":
             continue
         rel, props = note["rel"], note["props"]
         if not os.path.isfile(os.path.join(VAULT, os.path.dirname(rel), str(props.get("picture")))):
             problems.append((rel, f"picture {props.get('picture')} does not exist"))
+        for name in names_in(props.get("version_of")):
+            newer = known.get(name, {})
+            if newer.get("type") != "map" or newer.get("version_of") or newer.get("work") != props.get("work"):
+                problems.append((rel, f"version_of must name the newest map of the same game: {name}"))
         for point in props.get("points") or []:
             cells = [c.strip() for c in str(point).split("|")]
             if len(cells) not in (7, 8) or not cells[0]:

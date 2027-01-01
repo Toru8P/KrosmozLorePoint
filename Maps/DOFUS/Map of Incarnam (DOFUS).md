@@ -9,6 +9,7 @@ name_ru_from: "mail.ru"
 kind: "area map"
 work: "[[DOFUS (MMORPG)]]"
 version: "1.24 of July 2008"
+version_of: "[[Map of Incarnam in 2012 (DOFUS)]]"
 picture: "Map of Incarnam - DOFUS.webp"
 place: "[[Incarnam]]"
 inside:
@@ -50,6 +51,7 @@ summary: "Map of Incarnam in the time of the Dofus, as the game drew it in 2008"
 | Game and version | DOFUS 1.24 of July 2008 |
 | Shows | [[Incarnam]] |
 | Found on | It stands on its own |
+| Newer map | [[Map of Incarnam in 2012 (DOFUS)]] |
 
 ## Names and translations
 

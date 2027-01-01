@@ -206,6 +206,7 @@ A great object of the story, such as a Dofus with its own history, has a dossier
 `Maps/` has one note per map of a game, with its picture. The name says the game: `Map of Bonta (WAKFU)`, `Map of Bonta (Waven)`. Each game draws the world in its own way, so maps of two games are never joined into one.
 
 - `kind` is `world map`, which leads to other maps, or `area map`. `place` links the note of the place it shows. `inside` links the larger map on which it is found.
+- `version_of` stands only on an older map. It links the newest map of the same land in the same game, and the plugin Lore Map then shows both in one list of versions. The name of the older map ends with its year: `Map of Bonta, 2014 (WAKFU)`.
 - `points` lists what stands on the map, one line each: `name | note of the place | its own map | x | y | width | height`. The numbers are percent of the picture. `x` and `y` are the middle. The French name may stand at the end, after one more `|`, when the place has no map of its own.
 - Take a position from the files of the game. If the game does not give one, leave the point out. Never guess it.
 - A place without a note keeps its name, and the second part stays empty.

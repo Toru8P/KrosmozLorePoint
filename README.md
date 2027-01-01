@@ -164,7 +164,9 @@ This plugin shows the maps of WAKFU, DOFUS and Waven, and one of Islands of Wakf
 
 - **Beside the map** you read what happened there, who has to do with the place, and its quests. Events from before Ogrest's Chaos stand apart, because the world looked different then.
 - **Go in and out:** **Open its map** takes you into the place, and the line above the map leads back.
-- **All maps** shows all 132 pictures, also the mines, sewers and caves that are not on a large map.
+- **All maps** shows every map, also the mines, sewers and caves that are not on a large map.
+- **Version of this map** appears when a game changed a land. Pick a year to see it as it was, such as Astrub, Kelba and the four nations in 2014.
+- **Inside a land** you see its districts, such as Kara beside Bonta, where the game's files say where they stand.
 - **A pale name** is a place without a note yet.
 
 The pictures belong to Ankama. Waven's world map is drawn from the 3D models of the game. The maps of DOFUS are from July 2008, so they do not show Frigost or other later lands. Two maps show Astrub as it was in the WAKFU beta of 2009. [Its code](.obsidian/plugins/lore-map/main.js) is open too.

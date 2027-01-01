@@ -32,8 +32,8 @@ test('a point is read, and a broken one is left out', () => {
 });
 
 test('every map and every point of the vault can be read', () => {
-  assert.equal(maps.length, 132);
-  assert.equal(maps.reduce((n, m) => n + m.points.length, 0), 228);
+  assert.equal(maps.length, 138);
+  assert.equal(maps.reduce((n, m) => n + m.points.length, 0), 354);
   for (const m of maps) {
     assert.ok(m.picture && m.game && m.title, m.name);
     for (const p of m.points) assert.ok(!p.map || maps.some(o => o.name === p.map), p.name);
@@ -85,6 +85,20 @@ test('where a place is shown: as a point first, else its own map', () => {
   assert.equal(at('Nowhere'), null);
 });
 
+test('older maps of a land stand in one list, the newest first', () => {
+  const list = name => L.versionsOf(maps, maps.find(m => m.name === name)).map(L.callVersion);
+  const astrub = ['Today (WAKFU 1.94)', '2014 (WAKFU 1.37)', '2009 (WAKFU 0.107)'];
+  for (const name of ['Map of Astrub (WAKFU)', 'Map of Astrub, 2014 (WAKFU)', 'Map of the island of Astrub, 2009 (WAKFU)']) assert.deepEqual(list(name), astrub);
+  for (const name of ['Amakna', 'Bonta', 'Brakmar', 'Sufokia', 'Kelba', 'Incarnam Plains', 'Wabbit Island', 'Shhhudoku Kingdom']) assert.deepEqual(list(`Map of ${name} (WAKFU)`), astrub.slice(0, 2), name);
+  assert.deepEqual(list('Map of the World of Twelve (DOFUS)'), ['2012 (DOFUS 2.7.6)', '2008 (DOFUS 1.24)']);
+  assert.equal(list('Map of Forfut (WAKFU)').length, 1);
+  for (const m of maps.filter(o => o.versionOf)) {
+    const top = maps.find(o => o.name === m.versionOf);
+    assert.ok(top && !top.versionOf && top.game === m.game && top.place === m.place, m.name);
+  }
+  assert.equal(L.whereShown(maps, 'Kelba', 'WAKFU').map.versionOf, '');
+});
+
 test('the start is the world, and the games are never mixed', () => {
   assert.equal(L.startOf(maps), world);
   assert.equal(L.startOf(maps.filter(m => m.game === 'Waven')).name, 'Map of the World of Twelve (Waven)');
@@ -97,7 +111,7 @@ test('the start is the world, and the games are never mixed', () => {
 test('all maps stand in one group', () => {
   const groups = L.groupsOf(maps);
   assert.deepEqual(groups.map(g => g.id), ['large', 'lands', 'under', 'DOFUS', 'Waven']);
-  assert.equal(groups.reduce((n, g) => n + g.maps.length, 0), 132);
+  assert.equal(groups.reduce((n, g) => n + g.maps.length, 0), 138);
   assert.equal(groups[0].maps.length, 10);
   assert.equal(groups[3].maps.length, 16);
   assert.equal(groups[4].maps.length, 15);

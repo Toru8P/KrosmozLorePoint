@@ -95,6 +95,8 @@ const WORDS = {
   'Show all games': ['Afficher tous les jeux', 'Показать все игры'],
   'No maps from {0} yet': ['Pas encore de cartes de {0}', 'Карт из {0} пока нет'],
   'So far we have maps from WAKFU, DOFUS and Waven.': ['Pour l\'instant, nous avons des cartes de WAKFU, de DOFUS et de Waven.', 'Пока у нас есть карты WAKFU, DOFUS и Waven.'],
+  'Version of this map': ['Version de cette carte', 'Версия карты'],
+  'Today': ['Aujourd\'hui', 'Сейчас'],
   'The way to this map': ['Le chemin vers cette carte', 'Путь к этой карте'],
   'Map: {0}': ['Carte : {0}', 'Карта: {0}'],
   'Closer': ['Zoomer', 'Приблизить'],
@@ -378,7 +380,7 @@ function readMap({ path, name, fm }) {
   const to = value => linksIn(value)[0] || '';
   return {
     path, name, title: asText(fm.name_en) || name, names: allNames(name, fm), local: { fr: asText(fm.name_fr), ru: asText(fm.name_ru) },
-    game: gamesNamed(fm.work)[0] || '', from: `${to(fm.work).replace(' (MMORPG)', '')} ${asText(fm.version)}`.trim(), kind: asText(fm.kind), picture: asText(fm.picture), place: to(fm.place), inside: to(fm.inside),
+    game: gamesNamed(fm.work)[0] || '', from: `${to(fm.work).replace(' (MMORPG)', '')} ${asText(fm.version)}`.trim(), kind: asText(fm.kind), picture: asText(fm.picture), place: to(fm.place), inside: to(fm.inside), versionOf: to(fm.version_of), version: asText(fm.version),
     summary: asText(fm.summary), points: listOf(fm.points).map(readPoint).filter(Boolean),
   };
 }
@@ -407,12 +409,28 @@ function wayUp(maps, name) {
   return way;
 }
 
+/** The newest drawing of the same land in the same game. An older one names it in `version_of`. */
+const newestOf = (maps, map) => (map.versionOf && maps.find(m => m.name === map.versionOf)) || map;
+const isNewest = (maps, map) => newestOf(maps, map) === map;
+
+/** "1.37 of October 2014" -> 2014, or 0 for the version the game has now. */
+const drawnIn = map => Number((map.version.match(/\b(?:19|20)\d\d\b/) || [0])[0]);
+
+/** All drawings of one land, the newest first. */
+function versionsOf(maps, map) {
+  const top = newestOf(maps, map);
+  return [top, ...maps.filter(m => m !== top && m.versionOf === top.name).sort((a, b) => drawnIn(b) - drawnIn(a))];
+}
+
+/** What the list of versions says: "2014 (WAKFU 1.37)". */
+const callVersion = map => `${drawnIn(map) || tr('Today')} (${[map.game, (map.version.match(/\d+(?:\.\d+)+/) || [''])[0]].filter(Boolean).join(' ')})`;
+
 /** World maps first, then the ones with more places. */
 const byReach = (a, b) => (b.kind === 'world map') - (a.kind === 'world map') || b.points.length - a.points.length;
 
 /** Where a place can be seen: as a point on a larger map, else on a map of its own. */
 function whereShown(maps, place, game = '') {
-  const list = [...maps].sort((a, b) => (b.game === game) - (a.game === game) || byReach(a, b));
+  const list = [...maps].sort((a, b) => (b.game === game) - (a.game === game) || isNewest(maps, b) - isNewest(maps, a) || byReach(a, b));
   const own = list.filter(m => m.place === place);
   for (const map of list) {
     if (game && map.game !== game && own.some(m => m.game === game)) break;
@@ -478,7 +496,7 @@ function zoomed(box, pic, at, by, x, y) {
   return { z, cx: (px + (box.w / 2 - x) / k) / pic.w, cy: (py + (box.h / 2 - y) / k) / pic.h };
 }
 
-const logic = { WORDS, tr, speak: code => { lang = code; }, readPoint, readMap, pointAt, markAt, nearPoint, wayUp, whereShown, startOf, groupOf, groupsOf, loreOf, splitEvents, freeSpots, frame, zoomed };
+const logic = { WORDS, tr, speak: code => { lang = code; }, readPoint, readMap, pointAt, markAt, nearPoint, wayUp, newestOf, versionsOf, callVersion, whereShown, startOf, groupOf, groupsOf, loreOf, splitEvents, freeSpots, frame, zoomed };
 
 /* ------------------------------------------------------------------ The screen */
 
@@ -930,8 +948,9 @@ class View extends ListView {
 
   surprise() {
     if (!this.data) return;
-    const all = this.data.maps.flatMap(m => m.points.filter(p => p.place && !(m.name === this.mapName && p.name === this.at)).map(p => [m.name, p.name]));
-    const small = this.data.maps.filter(m => m.place && !m.points.length && m.name !== this.mapName).map(m => [m.name, null]);
+    const maps = this.newest();
+    const all = maps.flatMap(m => m.points.filter(p => p.place && !(m.name === this.mapName && p.name === this.at)).map(p => [m.name, p.name]));
+    const small = maps.filter(m => m.place && !m.points.length && m.name !== this.mapName).map(m => [m.name, null]);
     const from = all.length ? all : small;
     if (from.length) this.openMap(...from[Math.floor(Math.random() * from.length)]);
   }
@@ -964,18 +983,21 @@ class View extends ListView {
     }
   }
 
-  /** A map goes by its own names and by those of its place. */
-  namesOfMap(m) { const place = this.noteOf(m.place); return [...m.names.filter(n => n !== m.name), ...(place ? allNames(place.name, place.fm) : [])]; }
+  /** One map for each land. The older drawings are in the list of versions on its page. */
+  newest() { return this.data.maps.filter(m => isNewest(this.data.maps, m)); }
+
+  /** A map goes by its own names, by those of its older versions and by those of its place. */
+  namesOfMap(m) { const place = this.noteOf(m.place); return [...versionsOf(this.data.maps, m).flatMap(v => v.names.filter(n => n !== v.name)), ...(place ? allNames(place.name, place.fm) : [])]; }
 
   findMaps() {
-    return findNamed(this.data.maps, this.query, m => this.namesOfMap(m), (a, b) => byReach(a, b) || byName(a.title, b.title)).map(h => h.item);
+    return findNamed(this.newest(), this.query, m => this.namesOfMap(m), (a, b) => byReach(a, b) || byName(a.title, b.title)).map(h => h.item);
   }
 
   /** Maps, and the places that have no map of their own: { p, on }. */
   findAll() {
-    const spots = this.data.maps.flatMap(on => on.points.filter(p => !this.data.by.has(p.map)).map(p => ({ p, on })));
+    const maps = this.newest(), spots = maps.flatMap(on => on.points.filter(p => !this.data.by.has(p.map)).map(p => ({ p, on })));
     const namesOf = ({ p }) => { const place = p.place && this.noteOf(p.place); return [p.name, p.fr, ...(place ? allNames(place.name, place.fm) : [])].filter(Boolean); };
-    return findNamed([...this.data.maps, ...spots], this.query, x => x.p ? namesOf(x) : this.namesOfMap(x),
+    return findNamed([...maps, ...spots], this.query, x => x.p ? namesOf(x) : this.namesOfMap(x),
       (a, b) => !!a.p - !!b.p || (a.p ? byName(a.p.name, b.p.name) : byReach(a, b) || byName(a.title, b.title))).map(h => h.item);
   }
 
@@ -1033,7 +1055,7 @@ class View extends ListView {
     const box = this.galleryEl;
     box.empty();
     const fitting = plainKey(this.query) ? new Set(this.findMaps()) : null;
-    const groups = groupsOf(this.data.maps.filter(m => !fitting || fitting.has(m)));
+    const groups = groupsOf(this.newest().filter(m => !fitting || fitting.has(m)));
     if (!groups.length) box.createEl('p', { cls: 'lp-soft', text: tr('Nothing found.') });
     for (const g of groups) {
       box.createEl('h2', { text: tr(g.title) }).createSpan({ cls: 'lp-count', text: String(g.maps.length) });
@@ -1053,13 +1075,30 @@ class View extends ListView {
 
   drawWay(map) {
     const nav = this.listEl.createEl('nav', { cls: 'lp-out', attr: { 'aria-label': tr('The way to this map') } });
-    const way = wayUp(this.data.maps, map.name);
+    const top = newestOf(this.data.maps, map), way = wayUp(this.data.maps, map.inside ? map.name : top.name).map(m => m === top ? map : m); // an older map hangs where the newest one does
     way.forEach((m, i) => {
       if (i) nav.createSpan({ cls: 'lp-soft', text: '›', attr: { 'aria-hidden': 'true' } });
       if (m === map) return nav.createEl('strong', { text: this.callMap(m), attr: { 'aria-current': 'page' } });
-      const from = m.points.find(p => p.map === way[i + 1].name); // the place the reader comes out of
+      const from = m.points.find(p => p.map === way[i + 1].name || p.map === newestOf(this.data.maps, way[i + 1]).name); // the place the reader comes out of
       nav.createEl('button', { text: this.callMap(m) }).onclick = () => this.openMap(m.name, from && from.name);
     });
+    this.drawVersions(map);
+  }
+
+  /** The list of versions, when the game drew this land more than once. */
+  drawVersions(map) {
+    const all = versionsOf(this.data.maps, map);
+    if (all.length < 2) return;
+    const line = this.listEl.createEl('label', { cls: 'lp-filters lp-versions' });
+    line.createSpan({ text: tr('Version of this map') });
+    const pick = line.createEl('select');
+    for (const m of all) pick.createEl('option', { text: callVersion(m), attr: { value: m.name } });
+    pick.value = map.name;
+    pick.onchange = () => {
+      this.openMap(pick.value, null, false);
+      const again = this.listEl.querySelector('.lp-versions select');
+      if (again) again.focus({ preventScroll: true });
+    };
   }
 
   /* ---- The map ---- */
@@ -1253,7 +1292,7 @@ class View extends ListView {
         if (b) b.focus({ preventScroll: true });
       };
       this.placeCard(card, this.noteOf(p.place), p.name, this.data.by.get(p.map), `${map.path}/${p.name}`, map);
-    } else if (map.points.length) this.worldCard(card, map);
+    } else if (map.points.length && map.kind === 'world map') this.worldCard(card, map);
     else this.placeCard(card, this.noteOf(map.place), map.title, map, map.path, map);
     card.scrollTop = 0;
   }
@@ -1265,12 +1304,17 @@ class View extends ListView {
     if (place && asText(place.fm.summary)) this.rich(card.createEl('p'), asText(place.fm.summary));
     card.createEl('p', { text: tr(this.byFinger() ? 'Tap a place on the map or pick one here.' : 'Click a place on the map or pick one here.') });
     this.seeIn(card, place ? place.path : map.path, map.path, this.callMap(map));
+    this.spotPart(card, map);
+    if (place) this.lastButtons(card, null, place.path);
+  }
+
+  /** The places on a map as a list. */
+  spotPart(card, map) {
     const box = this.part(card, 'map-pin', tr('Places on this map')).createDiv({ cls: 'lp-names' });
     for (const p of [...map.points].sort((a, b) => byName(this.callPoint(a), this.callPoint(b)))) {
       const b = box.createEl('button', { cls: 'lp-go' + (p.place ? '' : ' is-bare'), text: this.callPoint(p) });
       b.onclick = () => this.pick(p.name);
     }
-    if (place) this.lastButtons(card, null, place.path);
   }
 
   /** A place: its note, what the notes tell about it, and its maps. `own` is the map of the place, `shown` the one that is open. */
@@ -1283,16 +1327,18 @@ class View extends ListView {
       if (own === shown && own.summary) card.createEl('p', { text: own.summary });
       card.createEl('p', { cls: 'lp-soft', text: tr(own === shown ? 'No note about this place yet' : 'No note yet') });
       this.seeIn(card, own ? own.path : '', key, title);
+      if (own === shown && own.points.length) this.spotPart(card, own);
       return this.lastButtons(card, own === shown ? null : own, own === shown ? own.path : '');
     }
     if (asText(place.fm.summary)) this.rich(card.createEl('p'), asText(place.fm.summary));
     this.seeIn(card, place.path, key, title);
+    if (own === shown && own.points.length) this.spotPart(card, own); // a land with its districts
     const links = Object.fromEntries(this.data.notes.map(n => [n.path, n.links]));
     links[place.path] = (this.app.metadataCache.resolvedLinks || {})[place.path];
     const lore = loreOf(place.path, this.data.notes, links, to => (this.noteOf(to) || {}).path || '');
     this.eventPart(card, lore.events);
     for (const [icon, head, list] of [['user', 'Who has to do with it', lore.who], ['scroll-text', 'Quests', lore.quests]]) if (list.length) this.namePart(this.part(card, icon, tr(head)), list);
-    const more = this.data.maps.filter(m => m.place === place.name && m !== own && m !== shown);
+    const more = this.data.maps.filter(m => m.place === place.name && m !== own && m !== shown && isNewest(this.data.maps, m) && newestOf(this.data.maps, shown) !== m);
     if (more.length) {
       const box = this.part(card, 'map', tr('More maps of this place')).createDiv({ cls: 'lp-names' });
       for (const m of more) box.createEl('button', { cls: 'lp-go', text: m.game === shown.game ? this.callMap(m) : `${this.callMap(m)} (${m.game})` }).onclick = () => this.openMap(m.name);

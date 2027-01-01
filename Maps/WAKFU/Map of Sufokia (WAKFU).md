@@ -12,7 +12,10 @@ version: "1.94"
 picture: "Map of Sufokia - WAKFU.webp"
 place: "[[Sufokia]]"
 inside: "[[Map of the World of Twelve (WAKFU)]]"
-points: []
+points:
+  - "Puddly Mountains |  |  | 40.6 | 32.8 | 32.0 | 38.3 | Montagne des Flaqueux"
+  - "Terrana Dune |  |  | 60.9 | 58.6 | 28.9 | 31.4 | Dune Kane"
+  - "Capital of Sufokia | Sufokia |  | 46.1 | 50.4 | 23.4 | 26.2 | Capitale de Sufokia"
 status: official
 url: "https://www.wakfu.com/"
 summary: "Map of Sufokia"
@@ -24,6 +27,14 @@ summary: "Map of Sufokia"
 ![Map of Sufokia (WAKFU)](<Map of Sufokia - WAKFU.webp>)
 *Picture: WAKFU 1.94, © Ankama. Not under the vault's license. Taken from the game's files and turned the way the game shows it.*
 
+## On this map
+
+| Name on the map | Place | Its own map |
+|---|---|---|
+| Puddly Mountains | No note yet | None |
+| Terrana Dune | No note yet | None |
+| Capital of Sufokia | [[Sufokia]] | None |
+
 ## About the map
 
 | | |
@@ -31,6 +42,7 @@ summary: "Map of Sufokia"
 | Game and version | WAKFU 1.94 |
 | Shows | [[Sufokia]] |
 | Found on | [[Map of the World of Twelve (WAKFU)]] |
+| Older map | [[Map of Sufokia, 2014 (WAKFU)]] |
 
 ## Names and translations
 

@@ -12,7 +12,9 @@ version: "1.94"
 picture: "Map of Amakna Mine - WAKFU.webp"
 place: "[[Amakna]]"
 inside:
-points: []
+points:
+  - "Amakna Mine - Galleries |  |  | 42.4 | 56.1 | 31.4 | 48.8 | Mine d'Amakna - Galeries"
+  - "Amakna Mine - Depths |  |  | 57.4 | 43.0 | 29.1 | 26.4 | Mine d'Amakna - Tréfonds"
 status: official
 url: "https://www.wakfu.com/"
 summary: "Amakna Mine, a map that belongs to Amakna"
@@ -23,6 +25,13 @@ summary: "Amakna Mine, a map that belongs to Amakna"
 
 ![Map of Amakna Mine (WAKFU)](<Map of Amakna Mine - WAKFU.webp>)
 *Picture: WAKFU 1.94, © Ankama. Not under the vault's license. Taken from the game's files and turned the way the game shows it.*
+
+## On this map
+
+| Name on the map | Place | Its own map |
+|---|---|---|
+| Amakna Mine - Galleries | No note yet | None |
+| Amakna Mine - Depths | No note yet | None |
 
 ## About the map
 

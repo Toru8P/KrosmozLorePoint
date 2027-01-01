@@ -9,6 +9,7 @@ name_ru_from:
 kind: area map           # world map | area map
 work: "[[Source work]]"
 version: ""
+version_of: ""           # only on an older map: the newest map of the same land in the same game
 picture: "Map of Name - GAME.webp"
 place: "[[The place it shows]]"
 inside: ""               # the larger map on which it is found

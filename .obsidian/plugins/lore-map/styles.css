@@ -72,6 +72,7 @@
 .lp-side { position: sticky; top: 14px; gap: 8px; }
 .lp-out { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; min-height: 32px; }
 .lore-map .lp-out button { padding: 3px 10px; border-color: var(--lp-line); }
+.lore-map .lp-versions { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin: 0; padding: 0; font-weight: 600; }
 .lore-map .lp-credit { margin: 0; font-size: .85em; }
 
 /* The map. The frames and names lie on a picture, so they keep their own colours in light and dark. */

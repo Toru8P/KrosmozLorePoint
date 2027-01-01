@@ -9,6 +9,7 @@ name_ru_from:
 kind: "world map"
 work: "[[DOFUS (MMORPG)]]"
 version: "1.24 of July 2008"
+version_of: "[[Map of the World of Twelve in 2012 (DOFUS)]]"
 picture: "Map of the World of Twelve - DOFUS.webp"
 place: "[[World of Twelve]]"
 inside:
@@ -74,6 +75,7 @@ summary: "The World of Twelve in the time of the Dofus, as the game drew it in 2
 | Game and version | DOFUS 1.24 of July 2008 |
 | Shows | [[World of Twelve]] |
 | Found on | It stands on its own |
+| Newer map | [[Map of the World of Twelve in 2012 (DOFUS)]] |
 
 ## Names and translations
 

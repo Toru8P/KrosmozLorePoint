@@ -12,7 +12,9 @@ version: "1.94"
 picture: "Map of Shhhudoku Kingdom - WAKFU.webp"
 place: "[[Shhhudoku Island]]"
 inside: "[[Map of the World of Twelve (WAKFU)]]"
-points: []
+points:
+  - "Murmoor |  |  | 56.2 | 56.6 | 24.4 | 34.2 | Chuchoplaine"
+  - "Tundra |  |  | 31.8 | 52.5 | 18.6 | 19.3 | Toundra"
 status: official
 url: "https://www.wakfu.com/"
 summary: "Map of Shhhudoku Island, called Shhhudoku Kingdom on this map"
@@ -24,6 +26,13 @@ summary: "Map of Shhhudoku Island, called Shhhudoku Kingdom on this map"
 ![Map of Shhhudoku Kingdom (WAKFU)](<Map of Shhhudoku Kingdom - WAKFU.webp>)
 *Picture: WAKFU 1.94, © Ankama. Not under the vault's license. Taken from the game's files and turned the way the game shows it.*
 
+## On this map
+
+| Name on the map | Place | Its own map |
+|---|---|---|
+| Murmoor | No note yet | None |
+| Tundra | No note yet | None |
+
 ## About the map
 
 | | |
@@ -31,6 +40,7 @@ summary: "Map of Shhhudoku Island, called Shhhudoku Kingdom on this map"
 | Game and version | WAKFU 1.94 |
 | Shows | [[Shhhudoku Island]] |
 | Found on | [[Map of the World of Twelve (WAKFU)]] |
+| Older map | [[Map of Shhhudoku Kingdom, 2014 (WAKFU)]] |
 
 ## Names and translations
 

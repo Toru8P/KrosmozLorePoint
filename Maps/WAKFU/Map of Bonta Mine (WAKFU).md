@@ -12,7 +12,9 @@ version: "1.94"
 picture: "Map of Bonta Mine - WAKFU.webp"
 place: "[[Bonta]]"
 inside:
-points: []
+points:
+  - "Bonta Mine - Galleries |  |  | 38.1 | 58.4 | 23.6 | 44.7 | Mine de Bonta - Galeries"
+  - "Bonta Mine - Depths |  |  | 57.8 | 44.1 | 25.4 | 34.0 | Mine de Bonta - Tréfonds"
 status: official
 url: "https://www.wakfu.com/"
 summary: "Bonta Mine, a map that belongs to Bonta"
@@ -23,6 +25,13 @@ summary: "Bonta Mine, a map that belongs to Bonta"
 
 ![Map of Bonta Mine (WAKFU)](<Map of Bonta Mine - WAKFU.webp>)
 *Picture: WAKFU 1.94, © Ankama. Not under the vault's license. Taken from the game's files and turned the way the game shows it.*
+
+## On this map
+
+| Name on the map | Place | Its own map |
+|---|---|---|
+| Bonta Mine - Galleries | No note yet | None |
+| Bonta Mine - Depths | No note yet | None |
 
 ## About the map
 

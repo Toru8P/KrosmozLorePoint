@@ -9,6 +9,7 @@ name_ru_from:
 kind: "area map"
 work: "[[WAKFU (MMORPG)]]"
 version: "beta 0.107 of January 2009"
+version_of: "[[Map of Astrub (WAKFU)]]"
 picture: "Map of the island of Astrub, 2009 - WAKFU.webp"
 place: "[[Astrub]]"
 inside:
@@ -38,6 +39,7 @@ summary: "The island of Astrub in the beta of WAKFU"
 | Game and version | WAKFU beta 0.107 of January 2009 |
 | Shows | [[Astrub]] |
 | Found on | It stands on its own |
+| Newer map | [[Map of Astrub (WAKFU)]] |
 
 ## Names and translations
 
