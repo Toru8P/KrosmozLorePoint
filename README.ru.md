@@ -267,7 +267,7 @@ https://github.com/Toru8P/KrosmozLorePoint/blob/HEAD/AGENTS.md
 
 Эти страницы собирает скрипт из других заметок, и ручные правки в них пропадут:
 
-`Timeline`, `Canon Conflicts`, `Creators and Companies`, `World of Twelve Sources`, `Source Links`, `Credits`, `Translation Variants`, `Lore Changes by Version` и `Gaps`.
+`Timeline`, `Canon Conflicts`, `Creators and Companies`, `World of Twelve Sources`, `Source Links`, `Credits`, `Contributors`, `Translation Variants`, `Lore Changes by Version` и `Gaps`.
 
 Правьте заметку, из которой взяты сведения. Как проверить заметки и пересобрать эти страницы в терминале, написано в [английском README](README.md#pages-you-should-not-edit).
 
@@ -308,4 +308,4 @@ https://github.com/Toru8P/KrosmozLorePoint/blob/HEAD/AGENTS.md
 
 Участвуя, вы соглашаетесь делиться своим текстом так же. Тексты из вики остаются под [их лицензиями](Credits.md). Имена, персонажи, рисунки, изображения из игр и цитаты из произведений по-прежнему принадлежат Ankama или другим владельцам. Слова сотрудников Ankama из интервью, стримов и с форумов, которые мы цитируем, принадлежат тем, кто их сказал или опубликовал. У шрифта OpenDyslexic (автор — Abbie Gonzalez) [своя свободная лицензия](.obsidian/plugins/lore-home/fonts/OFL.txt), у шрифта Andika (SIL International) [тоже](.obsidian/plugins/lore-home/fonts/OFL-Andika.txt).
 
-<!-- translated from README.md 5c86eab7ef20 -->
+<!-- translated from README.md ecf9200e3acb -->

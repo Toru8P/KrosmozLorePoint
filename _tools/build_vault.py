@@ -483,10 +483,22 @@ WIKIPEDIA = [("Wikipedia (French)", "fr.wikipedia.org"), ("Wikipedia (English)",
 CC = "https://creativecommons.org/licenses/"
 
 
-# Readers who helped, in the order they came: name, their page, what they sent, their issues on GitHub.
+# Readers who helped, in the order they came: name, their page (may be empty), what they sent, their issues on GitHub (may be empty).
 CONTRIBUTORS = [
-    ("kayner1004", "https://github.com/kayner1004", "Another date for the creation of the Primordial Dofus, three sources about the lore, and the songs Goddess and Osamodas, with the place where Goddess plays in Waven", [1, 2]),
+    ("kayner1004", "https://github.com/kayner1004", "Another date for the creation of the Primordial Dofus, three sources about the lore, and two songs, [[Goddess (song)]] and [[Osamodas (song)]], with the place where Goddess plays in Waven", [1, 2]),
 ]
+
+
+def contributors_page():
+    """Contributors: the readers who sent something, each with what it was."""
+    page("Contributors", "Readers who sent us a find, a correction or a translation. Thank you!",
+         table(["Who", "What they sent", "Where"],
+               [[f"[{cell(n)}]({u})" if u else cell(n), cell(w),
+                 ", ".join(f"[Issue {i}](https://github.com/Toru8P/KrosmozLorePoint/issues/{i})" for i in found) or "Told us directly"]
+                for n, u, w, found in CONTRIBUTORS])
+         + "\n\n## How to join\n\n[Open an issue](https://github.com/Toru8P/KrosmozLorePoint/issues/new/choose) or use the plugin Lore Report. "
+           "If you are on this list and want your name changed or removed, please tell us.\n\n"
+           "The wikis, sites and works behind this vault are in [[Credits]].")
 
 
 def credits_page(sites, notes, fan_sites):
@@ -533,11 +545,8 @@ def credits_page(sites, notes, fan_sites):
          "AI helped write this vault, and the vault uses their wiki a lot, so we want to be open about it. **For the full story, please read "
          "[their wiki](https://krosmoz.fandom.com/fr/wiki/Wiki_Krosmoz).** Do not use this vault to replace it or to copy their pages.\n\n"
          "If you wrote for any of these wikis and want something credited differently, changed or removed, please open an issue.\n\n"
-         "## Contributors\n\nReaders who sent us a find, a correction or a translation. To join them, open an issue or use Lore Report.\n\n"
-         + table(["Who", "What they sent", "Where"],
-                 [[f"[{cell(n)}]({u})", cell(w), ", ".join(f"[Issue {i}](https://github.com/Toru8P/KrosmozLorePoint/issues/{i})" for i in found)]
-                  for n, u, w, found in CONTRIBUTORS])
-         + "\n\n## Ankama and its team\n\nWAKFU, DOFUS and the World of Twelve are Ankama's creation. Names, characters, artwork and quoted texts belong to Ankama or their other owners. "
+         "## Contributors\n\nReaders who sent us a find, a correction or a translation have a page of their own: [[Contributors]].\n\n"
+         "## Ankama and its team\n\nWAKFU, DOFUS and the World of Twelve are Ankama's creation. Names, characters, artwork and quoted texts belong to Ankama or their other owners. "
          "The people behind the works are in [Creators and Companies](Creators%20and%20Companies.md).\n\n"
          "**Pictures from the games**, in the notes and on the maps, are screenshots or renders of Ankama's art. They belong to Ankama and are not under this vault's license. "
          "If Ankama asks us to remove one, we will.\n\nPages used: " + said["ankama"]
@@ -617,6 +626,7 @@ def links_page(notes):
          "`missing` = we have no link yet.\n\n"
          + table(["Source", "Link", "Cited in"], rest))
     credits_page(sites, notes, fan_sites)
+    contributors_page()
     return len(pages), len(rest)
 
 

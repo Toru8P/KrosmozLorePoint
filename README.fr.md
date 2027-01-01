@@ -267,7 +267,7 @@ La version complète, en anglais, est dans [Rules](Rules.md).
 
 Un script crée ces pages à partir des autres notes. Les changements faits à la main y sont perdus :
 
-`Timeline`, `Canon Conflicts`, `Creators and Companies`, `World of Twelve Sources`, `Source Links`, `Credits`, `Translation Variants`, `Lore Changes by Version` et `Gaps`.
+`Timeline`, `Canon Conflicts`, `Creators and Companies`, `World of Twelve Sources`, `Source Links`, `Credits`, `Contributors`, `Translation Variants`, `Lore Changes by Version` et `Gaps`.
 
 Modifiez plutôt la note d'où vient l'information. Pour vérifier vos notes et recréer ces pages dans un terminal, suivez le [README anglais](README.md#pages-you-should-not-edit).
 
@@ -308,4 +308,4 @@ Vous pouvez copier cette ligne : *Tiré de [KrosmozLorePoint](https://github.com
 
 En contribuant, vous acceptez de partager votre texte de la même façon. Les textes des wikis restent sous [leurs licences](Credits.md). Les noms, personnages, illustrations, images des jeux et citations des œuvres appartiennent toujours à Ankama ou à leurs autres propriétaires. Les propos des membres d'Ankama que nous citons, tirés d'interviews, de directs et de forums, appartiennent à ceux qui les ont tenus ou publiés. La police OpenDyslexic d'Abbie Gonzalez a [sa propre licence libre](.obsidian/plugins/lore-home/fonts/OFL.txt), et la police Andika de SIL International [aussi](.obsidian/plugins/lore-home/fonts/OFL-Andika.txt).
 
-<!-- translated from README.md 5c86eab7ef20 -->
+<!-- translated from README.md ecf9200e3acb -->

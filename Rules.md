@@ -127,7 +127,7 @@ original language, who, when, the link and `saved_on` (the day we read it). When
 
 ## 11. Generated pages
 
-[[Timeline]], [[Canon Conflicts]], [[Creators and Companies]], [[World of Twelve Sources]], [[Source Links]], [[Credits]], [[Translation Variants]], [[Lore Changes by Version]] and
+[[Timeline]], [[Canon Conflicts]], [[Creators and Companies]], [[World of Twelve Sources]], [[Source Links]], [[Credits]], [[Contributors]], [[Translation Variants]], [[Lore Changes by Version]] and
 [[Gaps]] are written by a script from the properties of the notes. Change the note, not the page, then run
 `python _tools/build_vault.py` in this folder.
 

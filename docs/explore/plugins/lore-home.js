@@ -524,6 +524,7 @@ const WORDS = {
   'Where sources disagree': ['Où les sources se contredisent', 'Где источники расходятся'],
   'Names in each language': ['Les noms dans chaque langue', 'Имена и названия на разных языках'],
   'What Ankama changed, version by version': ['Ce qu\'Ankama a changé, version par version', 'Что Ankama меняла от версии к версии'],
+  'Readers who sent finds, corrections and translations': ['Les lecteurs qui ont envoyé des trouvailles, des corrections et des traductions', 'Читатели, которые прислали находки, исправления и переводы'],
   'The people and sites this vault builds on': ['Les personnes et sites sur lesquels s\'appuie cette base', 'Люди и сайты, без которых не было бы этой базы'],
   'Help out': ['Participer', 'Помочь проекту'],
   'How the vault works, and how a fact is written': ['Le fonctionnement de la base et la façon d\'écrire un fait', 'Как устроена база и как записывать факты'],
@@ -803,7 +804,7 @@ const SUBJECTS = [
   ['creator', 'Creators', 'feather'], ['company', 'Companies', 'building-2'], ['statement', 'What the creators said', 'message-circle'], ['community', 'Fan theories and sites', 'help-circle'],
 ];
 const KIND = [...SUBJECTS, ['source', 'Works', 'clapperboard']];
-const LISTS = [['Timeline', 'Every event in order of time'], ['Canon Conflicts', 'Where sources disagree'], ['Translation Variants', 'Names in each language'], ['Lore Changes by Version', 'What Ankama changed, version by version'], ['Credits', 'The people and sites this vault builds on']];
+const LISTS = [['Timeline', 'Every event in order of time'], ['Canon Conflicts', 'Where sources disagree'], ['Translation Variants', 'Names in each language'], ['Lore Changes by Version', 'What Ankama changed, version by version'], ['Credits', 'The people and sites this vault builds on'], ['Contributors', 'Readers who sent finds, corrections and translations']];
 /** The newest entry of Updates.md: { when, lines: [[start in bold, the rest]] }, or null. */
 function newest(text) {
   const part = text.split(/^## +/m)[1];
@@ -1065,7 +1066,7 @@ const SHELVES = [
   ['Not settled', [['Conflicts', 'split', 'question', 'Different versions'], ['Version changes', 'history', 'version', 'Changes between versions'], ['Community', 'help-circle', 'question', 'Fan theories and sites']]],
   ['Where it comes from', [['Sources', 'clapperboard', 'work', 'Works'], ['Creators', 'feather', 'maker', 'Creators'], ['Companies', 'building-2', 'maker', 'Companies'], ['Statements', 'message-circle', 'maker', 'What the creators said']]],
   ['Lists', [['Timeline.md', 'signpost'], ['Canon Conflicts.md', 'split'], ['Lore Changes by Version.md', 'history'], ['Translation Variants.md', 'languages'], ['World of Twelve Sources.md', 'clapperboard'], ['Creators and Companies.md', 'feather'], ['Source Links.md', 'link']]],
-  ['About this vault', [['Updates.md', 'gift'], ['README.md', 'info'], ['README.fr.md', 'info'], ['README.ru.md', 'info'], ['Rules.md', 'scale'], ['Credits.md', 'heart'], ['Translations', 'languages', 'other', 'Notes in other languages'], ['Research help', 'search', 'other', 'Help out'], ['Templates', 'copy', 'other', 'Templates'], ['AGENTS.md', 'bot']]],
+  ['About this vault', [['Updates.md', 'gift'], ['README.md', 'info'], ['README.fr.md', 'info'], ['README.ru.md', 'info'], ['Rules.md', 'scale'], ['Credits.md', 'heart'], ['Contributors.md', 'users'], ['Translations', 'languages', 'other', 'Notes in other languages'], ['Research help', 'search', 'other', 'Help out'], ['Templates', 'copy', 'other', 'Templates'], ['AGENTS.md', 'bot']]],
 ];
 const MACHINES = ['_tools', 'docs']; // the scripts and the website, nothing to read here
 

@@ -374,7 +374,7 @@ The full version is in [Rules](Rules.md).
 
 A script writes these pages from the other notes, so changes made to them by hand are lost:
 
-`Timeline`, `Canon Conflicts`, `Creators and Companies`, `World of Twelve Sources`, `Source Links`, `Credits`, `Translation Variants`, `Lore Changes by Version` and `Gaps`.
+`Timeline`, `Canon Conflicts`, `Creators and Companies`, `World of Twelve Sources`, `Source Links`, `Credits`, `Contributors`, `Translation Variants`, `Lore Changes by Version` and `Gaps`.
 
 Edit the note the information comes from instead.
 
