@@ -71,8 +71,13 @@ const isDark = () => {
 function paint(dark = isDark()) {
   document.body.classList.toggle('theme-dark', dark);
   document.body.classList.toggle('theme-light', !dark);
-  // The icon in the browser tab has a night drawing too.
-  for (const link of document.querySelectorAll('link[rel="icon"]')) link.setAttribute('href', link.getAttribute('href').replace(/(icon|night)-(?=\d)/, dark ? 'night-' : 'icon-'));
+  paintIcon();
+}
+/** The icon in the browser tab wears the colours of the page: one drawing for each game, by day and by night. */
+function paintIcon() {
+  const game = String(memory.get('lore-game') || '').toLowerCase();
+  const look = (/^(wakfu|dofus|waven)$/.test(game) ? game + '-' : '') + (document.body.classList.contains('theme-dark') ? 'night' : 'icon');
+  for (const link of document.querySelectorAll('link[rel="icon"]')) link.setAttribute('href', link.getAttribute('href').replace(/[a-z-]+(?=-\d+\.png$)/, look));
 }
 matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => paint());
 
@@ -392,6 +397,7 @@ const spotHere = () => { try { return decodeURIComponent(location.hash.slice(1))
 
 /** The page of a game has its own address, and so has the game to play: #home/WAKFU, #home/who, #home/WAKFU/who */
 const homeSpot = () => { const page = leaves.find(leaf => leaf.type === 'lore-home'); return ['home', app.loadLocalStorage('lore-game'), page && page.view && page.view.play, page && page.view && page.view.shared].filter(Boolean).join('/'); };
+on('lore-game', paintIcon);
 for (const what of ['lore-game', 'lore-play']) on(what, () => { if (front && front.type === 'lore-home') { const now = spotHere(); if (now !== homeSpot()) history[routing ? 'replaceState' : 'pushState'](null, '', address(homeSpot())); } });
 on('lore-play', () => name());
 

@@ -40,3 +40,12 @@ test('everything the browser is told to keep is there, so the page opens without
   const app = JSON.parse(read('docs/explore/app.webmanifest'));
   for (const icon of app.icons) assert.equal(fs.readFileSync(path.join(VAULT, 'docs/explore', icon.src)).readUInt32BE(16), Number(icon.sizes.split('x')[0]), icon.src);
 });
+
+test('the browser tab has an icon for every look, also without internet', () => {
+  const shell = read('docs/explore/sw.js');
+  for (const game of ['', 'wakfu-', 'dofus-', 'waven-']) for (const look of ['icon', 'night']) for (const size of [16, 32, 192]) {
+    const name = `icons/${game}${look}-${size}.png`;
+    assert.equal(fs.readFileSync(path.join(VAULT, 'docs/explore', name)).readUInt32BE(16), size, name);
+    assert.ok(shell.includes(`"${name}"`), name + ' is missing in the list for reading without internet');
+  }
+});

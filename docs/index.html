@@ -777,8 +777,8 @@ const night = matchMedia("(prefers-color-scheme: dark)");
 const showPick = () => {
   const now = document.documentElement.dataset.theme || (night.matches ? "dark" : "light");
   for (const button of picks) button.setAttribute("aria-pressed", button.dataset.pick === now);
-  // The icon in the browser tab has a night drawing too.
-  for (const link of document.querySelectorAll('link[rel="icon"]')) link.setAttribute("href", link.getAttribute("href").replace(/(icon|night)-(?=\d)/, now === "light" ? "icon-" : "night-"));
+  // The icon in the browser tab follows the colors of the page.
+  for (const link of document.querySelectorAll('link[rel="icon"]')) link.setAttribute("href", link.getAttribute("href").replace(/[a-z]+(?=-\d+\.png$)/, now === "light" ? "icon" : now === "stasis" ? "stasis" : "night"));
 };
 for (const button of picks) button.addEventListener("click", () => {
   document.documentElement.dataset.theme = button.dataset.pick;
