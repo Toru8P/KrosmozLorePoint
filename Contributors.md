@@ -10,7 +10,7 @@ Readers who sent us a find, a correction or a translation. Thank you!
 
 | Who | What they sent | Where |
 |---|---|---|
-| [kayner1004](https://github.com/kayner1004) | Another date for the creation of the Primordial Dofus, three sources about the lore, and two songs, [[Goddess (song)]] and [[Osamodas (song)]], with the place where Goddess plays in Waven | [Issue 1](https://github.com/Toru8P/KrosmozLorePoint/issues/1), [Issue 2](https://github.com/Toru8P/KrosmozLorePoint/issues/2) |
+| [kayner1004](https://github.com/kayner1004) | Another date for the creation of the Primordial Dofus, three sources about the lore, and two songs, [[Goddess (song)]] and [[Osamodas (song)]], with the place where Goddess plays in Waven. Also the order of the page "Where to start" on the home page: what to watch and read first, and which works go with each other | [Issue 1](https://github.com/Toru8P/KrosmozLorePoint/issues/1), [Issue 2](https://github.com/Toru8P/KrosmozLorePoint/issues/2) |
 
 ## How to join
 

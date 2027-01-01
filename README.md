@@ -191,6 +191,8 @@ What you typed stays on your device until you send it. Under a name, **Report** 
 
 **New here? Start with the guide.** Click the **book** icon on the left, under Home. It explains what this project is, what each plugin is for and how far you can trust a fact. From there you can open every plugin or start its tour.
 
+**Where to start.** The **compass** icon on the left shows what to watch and read first, in five views: a trail, a night sky, a metro map, one work at a time, or a list made from two questions. A title opens its note, and **Share** sends a link to the view that is open.
+
 **Mini-games.** The **gamepad** icon on the left opens **Who am I?**, **One fact at a time**, **Choose one** and **A life on the timeline**, where you type a name or let chance pick a character. **Share** sends your result with a link to the game. In **Choose one**, the link shows your friend every choice you made.
 
 **Lore Home** opens when Obsidian starts and leads to everything: the eight plugins, every subject, the lists and a note by chance. It also keeps the buttons on the left short and always in the same order: Home in green at the top, Lore Report in amber down in the corner. You can switch off both under **Settings > Lore Home**, and there you also choose if notes open with their card. [Its code](.obsidian/plugins/lore-home/main.js) is open too.

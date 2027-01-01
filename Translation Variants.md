@@ -1148,6 +1148,7 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[Boufbowl (board game)]] | Boufbowl | Буффбол (настольная игра) | ours | - | - |
 | [[Boufbowl (comic)]] | Boufbowl | Буффбол (комикс) | ours | - | - |
 | [[Boufbowl (video game)]] | Boufbowl | Буффбол (видеоигра) | ours | - | - |
+| [[Cire Momore (webtoon)]] | Cire Momore (webtoon) | ? | - | - | - |
 | [[Dofus (manga)]] | Dofus | Дофус (манга) | ours | - | - |
 | [[DOFUS (MMORPG)]] | DOFUS | Дофус (игра) | ours | - | - |
 | [[Dofus - The Treasures of Kerubim]] | Dofus : Aux trésors de Kerubim | Дофус: Сокровища Керуба | dub | - | - |
@@ -1224,6 +1225,7 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[Shak Shaka]] | Wakfu Shak Shaka | Шак Шака | ours | - | - |
 | [[Short stories on the WAKFU website]] | ? | ? | - | - | - |
 | [[Slage]] | Slage | Slage | ours | - | - |
+| [[Tales from Externam]] | Les Contes d'Externam | ? | - | - | - |
 | [[The Art of Waven]] | The Art of Waven | Искусство Вейвен | ours | - | - |
 | [[The Chronicles of Ecaron]] | Les Chroniques d'Ecaron | Хроники Экарона | ours | - | - |
 | [[The Chronicles of Wakfu]] | Les Chroniques de Wakfu | Хроники Вакфу | ours | - | - |

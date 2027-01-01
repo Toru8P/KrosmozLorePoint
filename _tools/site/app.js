@@ -398,7 +398,7 @@ const spotHere = () => { try { return decodeURIComponent(location.hash.slice(1))
 /** The page of a game has its own address, and so has the game to play: #home/WAKFU, #home/who, #home/WAKFU/who */
 const homeSpot = () => { const page = leaves.find(leaf => leaf.type === 'lore-home'); return ['home', app.loadLocalStorage('lore-game'), page && page.view && page.view.play, page && page.view && page.view.shared].filter(Boolean).join('/'); };
 on('lore-game', paintIcon);
-for (const what of ['lore-game', 'lore-play']) on(what, () => { if (front && front.type === 'lore-home') { const now = spotHere(); if (now !== homeSpot()) history[routing ? 'replaceState' : 'pushState'](null, '', address(homeSpot())); } });
+for (const what of ['lore-game', 'lore-play']) on(what, (play, quiet) => { if (front && front.type === 'lore-home') { const now = spotHere(); if (now !== homeSpot()) history[routing || quiet === true ? 'replaceState' : 'pushState'](null, '', address(homeSpot())); } });
 on('lore-play', () => name());
 
 /** Writes where the reader is into the address. A step to another place can be taken back with the browser's own button. */
@@ -432,7 +432,7 @@ async function route(back = false) {
     if (key && type !== 'lore-home') await plugins['lore-home'].jump(type, key);
     else {
       const view = await plugins['lore-home'].stand(type);
-      if (type === 'lore-home' && view && (key || back)) view.setPlay(['guide', 'games', 'who', 'guess', 'choose', 'facts'].find(play => rest.includes(play)) || '', true, rest.includes('choose') ? rest[rest.indexOf('choose') + 1] || '' : ''); // a link to "Choose one" may hold the choices of a friend
+      if (type === 'lore-home' && view && (key || back)) view.setPlay(['guide', 'start', 'games', 'who', 'guess', 'choose', 'facts'].find(play => rest.includes(play)) || '', true, rest[['choose', 'start'].map(play => rest.indexOf(play) + 1).find(Boolean)] || ''); // a link to "Choose one" may hold the choices of a friend, one to "Where to start" the view
     }
   } finally { setTimeout(() => { routing = false; }, 300); }
 }
@@ -780,10 +780,10 @@ function drawRail() {
   const icons = { 'lore-home': 'house', 'lore-timeline': 'signpost', 'lore-map': 'map', 'lore-mysteries': 'telescope', 'lore-calendar': 'calendar-days', 'lore-connections': 'waypoints', 'lore-quests': 'scroll-text', 'lore-sources': 'library', 'lore-report': 'message-square-plus' };
   rail.empty();
   rail.setAttr('aria-label', say('Lore plugins'));
-  const [guide, games] = OWN.map(([play, icon, text]) => [play, icon, tr(text), 'home/' + play]);
+  const [guide, begin, games] = OWN.map(([play, icon, text]) => [play, icon, tr(text), 'home/' + play]);
   const plain = Object.keys(icons).map(type => [type, icons[type], tr(SHORT[type]), type.slice(5)]);
   const pages = plain.slice(1).filter(p => p[0] !== 'lore-report'), report = plain.filter(p => p[0] === 'lore-report'); // Lore Report stands last, a little apart
-  for (const [type, icon, text, spot] of [plain[0], guide, ...pages, games, ...report]) {
+  for (const [type, icon, text, spot] of [plain[0], guide, begin, ...pages, games, ...report]) {
     const a = rail.createEl('a', { href: address(spot), attr: { 'data-type': type } });
     if (type === 'lore-report') a.addClass('site-apart');
     if (type === 'lore-home') a.addClass('site-first');

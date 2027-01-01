@@ -485,7 +485,7 @@ CC = "https://creativecommons.org/licenses/"
 
 # Readers who helped, in the order they came: name, their page (may be empty), what they sent, their issues on GitHub (may be empty).
 CONTRIBUTORS = [
-    ("kayner1004", "https://github.com/kayner1004", "Another date for the creation of the Primordial Dofus, three sources about the lore, and two songs, [[Goddess (song)]] and [[Osamodas (song)]], with the place where Goddess plays in Waven", [1, 2]),
+    ("kayner1004", "https://github.com/kayner1004", "Another date for the creation of the Primordial Dofus, three sources about the lore, and two songs, [[Goddess (song)]] and [[Osamodas (song)]], with the place where Goddess plays in Waven. Also the order of the page \"Where to start\" on the home page: what to watch and read first, and which works go with each other", [1, 2]),
 ]
 
 

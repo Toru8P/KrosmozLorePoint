@@ -101,7 +101,7 @@ dialog.lore-share-window .lore-share h2 { margin-right: 116px; }
   .site-rail { scrollbar-width: none; }
   .site-rail a { flex: 1 0 auto; min-width: 46px; min-height: 48px; padding: 4px 5px; font-size: 10px; letter-spacing: -.01em; } /* eight pages: where they do not fit, the row moves sideways */
   .site-lang-top { display: block; }
-  .site-rail a:is([data-type='lore-home'], [data-type='guide'], [data-type='games']) { order: -1; } /* seen without moving the row */
+  .site-rail a:is([data-type='lore-home'], [data-type='guide'], [data-type='start'], [data-type='games']) { order: -1; } /* seen without moving the row */
   .site-rail a.site-apart { margin-top: 0; margin-inline-start: 10px; }
   .site-rail a:has(+ .site-apart) { margin-bottom: 0; }
   .site-name, .site-space { display: none; }

@@ -4,7 +4,7 @@ type: generated
 ---
 # World of Twelve Sources
 
-Every work set in the World of Twelve, with a link to its specification. Canon level: main 27, side 51, unclear 23, parody 8. The canon level is our reading unless the note names an official statement.
+Every work set in the World of Twelve, with a link to its specification. Canon level: main 27, side 53, unclear 23, parody 8. The canon level is our reading unless the note names an official statement.
 
 *Written by `_tools/build_vault.py`. Change the notes, not this page.*
 
@@ -92,6 +92,7 @@ Every work set in the World of Twelve, with a link to its specification. Canon l
 | 2022-09-22 | [[Forgenews]] | Forgenews | short story | side | No year is given | Serial in six news posts of 2022 and 2023: a Forgelance looks for his brother, whom Cire Momore took. | https://www.wakfu.com/en/mmorpg/news/announcements/1512468-forgenews-1-stranger |
 | 2023 | [[The Art of Waven]] | The Art of Waven | artbook | side | Era of Waven | Art book of Waven. | Unknown |
 | 2023-03-01 | [[Lance Dur (series)]] | La Dernière Aventure du Comte Lance Dur | web series | main | 1023 (Krosmoz wiki: his 70th birthday) | Seven short episodes where an old hero goes on a last adventure to rescue his granddaughter. | https://www.ankama.com/en/animations/project-lance-dur |
+| 2023-05-17 | [[Cire Momore (webtoon)]] | Cire Momore (webtoon) | comic | side | Unknown | Webtoon about the past of Cire Momore, the demon that Lance Dur fights. | https://www.allskreen.com/webtoon/episode/1887 |
 | 2023-07 | [[WAKFU Stories]] | WAKFU Stories | board game | unclear | Unknown | Card game in which heroes in a tavern retell their adventures and mix up their memories. | Unknown |
 | 2023-08-16 | [[Waven]] | Waven | mmorpg | main | 1010 (texts of the game); the Great Wave struck ten years earlier | Third game of the trilogy, on a drowned World of Twelve after a Krosmic-scale war. | https://www.waven-game.com |
 | 2023-09-12 | [[One More Gate]] | One More Gate : A Wakfu Legend | video game | side | Before season 3 (no year read) | Deck-building roguelite in which the player is Oropo, early access from 2022. | https://store.steampowered.com/app/1832950/ |
@@ -103,6 +104,7 @@ Every work set in the World of Twelve, with a link to its specification. Canon l
 | 2024-12 | [[Dofus 3]] | Dofus 3 | mmorpg | main | Age of the Dofus (no single year read for this work) | DOFUS moved to the Unity engine as version 3.0. | Unknown |
 | 2024-12-18 | [[Osamodas (song)]] | Osamodas | music | side | The return of life to the World of Twelve | A song about the god Osamodas and his dragons, made for Ankama's year of Osamodas in 2025 | https://www.youtube.com/watch?v=HypF8wqxq7s |
 | 2025 | [[Bestiale]] | Bestiale | web series | side | Unknown | Ankama web series about an Osamodas girl who must save her bonded creature from a greedy Iop. | https://www.ankama.com/en/animations/project-bestiale |
+| 2025 | [[Tales from Externam]] | Les Contes d'Externam | comic | side | Unknown | Webtoon with scary tales from the World of Twelve, each by another artist. | https://x.com/allskreen/status/1984199084995903963 |
 | 2025-05-06 | [[Savara (video game)]] | Savara | video game | side | Unknown, after the fight of the god Iop against Ogrest | Action game about a young Iop at the festival of the god Iop, who looks for an heir. | https://store.steampowered.com/app/3021630/ |
 | 2026 | [[Krosmoz 25th Anniversary Artbook]] | Unknown | artbook | side | All eras | Artbook for Ankama's 25 years, covering DOFUS, WAKFU, WAVEN, Radiant and more | https://www.ankama-shop.com/en/books/4718-ankama-25th-anniversary-artbook-dofus-wakfu-waven-radiant-krosmoz.html |
 | 2026-10-02 | [[Welsh & Shedar]] | Welsh & Shedar | series | main | About 30 years after Julith (400), so about 430; the year is computed | Franco-Japanese series of the Age of the Dofus, about thirty years after the Julith film. | https://www.ankama.com/fr/animations/welsh-shedar |

@@ -4,7 +4,7 @@ type: generated
 ---
 # Source Links
 
-Every web page that the notes cite: 2917 pages on 166 sites. Click a page to open it, or a note to see what was taken from it. Look here first to see whether a site was used before. *Kind*: `Ankama` = a site of the publisher, `staff blog` = Tot's own blog, `fan site` = has a note in `Community/`, `not used` = a site we chose not to use, `other` = not sorted by us. For the works themselves see [[World of Twelve Sources]].
+Every web page that the notes cite: 2922 pages on 168 sites. Click a page to open it, or a note to see what was taken from it. Look here first to see whether a site was used before. *Kind*: `Ankama` = a site of the publisher, `staff blog` = Tot's own blog, `fan site` = has a note in `Community/`, `not used` = a site we chose not to use, `other` = not sorted by us. For the works themselves see [[World of Twelve Sources]].
 
 *Written by `_tools/build_vault.py`. Change the notes, not this page.*
 
@@ -39,6 +39,7 @@ Every web page that the notes cite: 2917 pages on 166 sites. Click a page to ope
 | [gamosaurus.com](https://www.gamosaurus.com/) | other | - | [[#gamosaurus.com\|8]] | 27 | - |
 | [otakia.com](https://www.otakia.com/) | other | - | [[#otakia.com\|8]] | 21 | - |
 | [store.steampowered.com](https://store.steampowered.com/) | other | - | [[#store.steampowered.com\|7]] | 224 | - |
+| [x.com](https://x.com/) | other | - | [[#x.com\|6]] | 9 | - |
 | [boardgamegeek.com](https://boardgamegeek.com/) | other | - | [[#boardgamegeek.com\|4]] | 8 | - |
 | [cdn.1j1ju.com](https://cdn.1j1ju.com/) | other | - | [[#cdn.1j1ju.com\|4]] | 7 | - |
 | [dofus-rp.fandom.com](https://dofus-rp.fandom.com/fr/wiki/Wiki_Role_Play_Dofus) | fan site | [[Dofus RP wiki (French)]] | [[#dofus-rp.fandom.com\|4]] | 4 | A French wiki on the lore of DOFUS, made for role play. |
@@ -60,7 +61,6 @@ Every web page that the notes cite: 2917 pages on 166 sites. Click a page to ope
 | [prnewswire.com](https://www.prnewswire.com/) | other | - | [[#prnewswire.com\|3]] | 1 | - |
 | [wakfu.jeuxonline.info](https://wakfu.jeuxonline.info/) | fan site | [[JeuxOnLine Dofus and Wakfu portals]] | [[#wakfu.jeuxonline.info\|3]] | 3 | French press-style portals with old news and articles on both games. |
 | [wakfulesgardiens.fandom.com](https://wakfulesgardiens.fandom.com/) | other | - | [[#wakfulesgardiens.fandom.com\|3]] | 1 | - |
-| [x.com](https://x.com/) | other | - | [[#x.com\|3]] | 7 | - |
 | [archive.org](https://archive.org/) | other | - | [[#archive.org\|2]] | 51 | - |
 | [engadget.com](https://www.engadget.com/) | other | - | [[#engadget.com\|2]] | 1 | - |
 | [gamedeveloper.com](https://www.gamedeveloper.com/) | other | - | [[#gamedeveloper.com\|2]] | 2 | - |
@@ -83,6 +83,7 @@ Every web page that the notes cite: 2917 pages on 166 sites. Click a page to ope
 | [148apps.com](https://www.148apps.com/) | other | - | [[#148apps.com\|1]] | 2 | - |
 | [actugaming.net](https://www.actugaming.net/) | other | - | [[#actugaming.net\|1]] | 2 | - |
 | [allocine.fr](https://www.allocine.fr/) | other | - | [[#allocine.fr\|1]] | 2 | - |
+| [allskreen.com](https://www.allskreen.com/) | other | - | [[#allskreen.com\|1]] | 1 | - |
 | [allthetropes.org](https://allthetropes.org/) | other | - | [[#allthetropes.org\|1]] | 1 | - |
 | [animenewsnetwork.com](https://www.animenewsnetwork.com/) | other | - | [[#animenewsnetwork.com\|1]] | 1 | - |
 | [ankama-group.com](http://www.ankama-group.com/) | other | - | [[#ankama-group.com\|1]] | 1 | - |
@@ -114,6 +115,7 @@ Every web page that the notes cite: 2917 pages on 166 sites. Click a page to ope
 | [ewdn.com](https://www.ewdn.com/) | other | - | [[#ewdn.com\|1]] | 1 | - |
 | [fictionalcrossover.fandom.com](https://fictionalcrossover.fandom.com/) | other | - | [[#fictionalcrossover.fandom.com\|1]] | 1 | - |
 | [forum.trictrac.net](https://forum.trictrac.net/) | other | - | [[#forum.trictrac.net\|1]] | 1 | - |
+| [fr.linkedin.com](https://fr.linkedin.com/) | other | - | [[#fr.linkedin.com\|1]] | 1 | - |
 | [francetvpro.fr](https://www.francetvpro.fr/) | other | - | [[#francetvpro.fr\|1]] | 1 | - |
 | [gael-baurens.fr](https://gael-baurens.fr/) | other | - | [[#gael-baurens.fr\|1]] | 1 | - |
 | [gamatomic.com](https://www.gamatomic.com/) | other | - | [[#gamatomic.com\|1]] | 3 | - |
@@ -3029,6 +3031,17 @@ Every web page that the notes cite: 2917 pages on 166 sites. Click a page to ope
 | [Waven on Steam, Version 0.22.0](https://store.steampowered.com/news/app/2343650/view/1785321795762801) | [[Waven]], [[Waven - Harebourg returns to Frigost]], [[Waven - Joris shows the sleeping Bontarians]] |
 | [Waven on Steam, AnkamaLive: WAVEN in 2025](https://store.steampowered.com/news/app/2343650/view/1797185861607291) | [[Waven]], [[Waven - Harebourg returns to Frigost]], [[Waven - Joris shows the sleeping Bontarians]] |
 
+## x.com
+
+| Page | Cited in |
+|---|---|
+| [Allskreen on X, announcement of the webtoon for 17 May 2023](https://x.com/allskreen/status/1651594608860622850) | [[Cire Momore (webtoon)]] |
+| [Allskreen on X, all episodes of the first round are out, October 2025](https://x.com/allskreen/status/1984199084995903963) | [[Tales from Externam]] |
+| [Allskreen on X, new episodes](https://x.com/allskreen/status/2105311711821799779) | [[Tales from Externam]] |
+| [Source](https://x.com/Totankama/status/1835788878370029591) | [[Tot on generative AI]] |
+| [Source](https://x.com/Totankama/status/1915053975566471279) | [[Tot on apologising to DOFUS players]] |
+| [Waven on X, 22 June 2024](https://x.com/WAVEN_FR/status/1804534430045782142) | [[Goddess (song)]], [[Great Goddess]], [[Pierre-Jean Beaudoin]], [[Taur Island]], [[Waven - Goddess plays on Taur Island]] |
+
 ## boardgamegeek.com
 
 | Page | Cited in |
@@ -3204,14 +3217,6 @@ Every web page that the notes cite: 2917 pages on 166 sites. Click a page to ope
 | [La Destruction d'Emrub](https://wakfulesgardiens.fandom.com/wiki/La_Destruction_d%27Emrub) | [[Wakfu The Guardians]] |
 | [Requiem](https://wakfulesgardiens.fandom.com/wiki/Requiem) | [[Wakfu The Guardians]] |
 
-## x.com
-
-| Page | Cited in |
-|---|---|
-| [Source](https://x.com/Totankama/status/1835788878370029591) | [[Tot on generative AI]] |
-| [Source](https://x.com/Totankama/status/1915053975566471279) | [[Tot on apologising to DOFUS players]] |
-| [Waven on X, 22 June 2024](https://x.com/WAVEN_FR/status/1804534430045782142) | [[Goddess (song)]], [[Great Goddess]], [[Pierre-Jean Beaudoin]], [[Taur Island]], [[Waven - Goddess plays on Taur Island]] |
-
 ## archive.org
 
 | Page | Cited in |
@@ -3362,6 +3367,12 @@ Every web page that the notes cite: 2917 pages on 166 sites. Click a page to ope
 | Page | Cited in |
 |---|---|
 | [AlloCiné, Princesse Dragon](https://www.allocine.fr/film/fichefilm-254362/secrets-tournage/) | [[Princess Dragon]], [[Tot on Princess Dragon and the Krosmoz]] |
+
+## allskreen.com
+
+| Page | Cited in |
+|---|---|
+| [Allskreen, page of the webtoon](https://www.allskreen.com/webtoon/episode/1887) | [[Cire Momore (webtoon)]] |
 
 ## allthetropes.org
 
@@ -3548,6 +3559,12 @@ Every web page that the notes cite: 2917 pages on 166 sites. Click a page to ope
 | Page | Cited in |
 |---|---|
 | [Tric Trac forum: review of Boufbowl](https://forum.trictrac.net/t/article-critique-de-boufbowl) | [[Boufbowl (board game)]] |
+
+## fr.linkedin.com
+
+| Page | Cited in |
+|---|---|
+| [Allskreen on LinkedIn, article about Lance Dur, with the number of episodes](https://fr.linkedin.com/pulse/lance-dur-s%C3%A9rie-jeunesse-masterclass-vieillesse-allskreen) | [[Cire Momore (webtoon)]] |
 
 ## francetvpro.fr
 

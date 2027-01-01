@@ -161,6 +161,120 @@ const WORDS = {
   'A card starts the game. The line at its end shows your best result.': ['Une carte lance le jeu. Sa dernière ligne montre votre meilleur résultat.', 'Нажмите на карточку, и игра начнётся. Внизу на ней виден ваш лучший результат.'],
   'Characters from one game?': ['Les personnages d\'un seul jeu ?', 'Персонажи только из одной игры?'],
   'Pick WAKFU, DOFUS or Waven here, and only its characters take part.': ['Choisissez WAKFU, DOFUS ou Waven ici, et seuls ses personnages participent.', 'Выберите здесь WAKFU, DOFUS или Waven, и в играх останутся только её персонажи.'],
+  'Where to start': ['Par où commencer', 'С чего начать'],
+  'Open "Where to start"': ['Ouvrir « Par où commencer »', 'Открыть «С чего начать»'],
+  'Know what to watch first': ['Savoir quoi regarder en premier', 'Узнать, что смотреть сначала'],
+  'The series, films, comics and webtoons in an order that is easy to follow. Five ways to look at it.': ['Les séries, films, BD et webtoons dans un ordre facile à suivre. Cinq façons de le voir.', 'Сериалы, фильмы, комиксы и вебтуны в удобном порядке. Его можно посмотреть в пяти видах.'],
+  'What should I watch or read first?': ['Que regarder ou lire en premier ?', 'Что смотреть или читать сначала?'],
+  'Begin with Wakfu or with Dofus. Press a title to open its note.': ['Commencez par Wakfu ou par Dofus. Cliquez sur un titre pour ouvrir sa note.', 'Начните с «Вакфу» или с «Дофуса». Нажмите на название, чтобы открыть заметку.'],
+  'Show as': ['Afficher en', 'Вид'],
+  'Trail': ['Sentier', 'Тропа'],
+  'Night sky': ['Ciel étoilé', 'Ночное небо'],
+  'Metro': ['Métro', 'Схема метро'],
+  'One at a time': ['Une par une', 'По одному'],
+  'Questions': ['Questions', 'Два вопроса'],
+  'Start here': ['Commencez ici', 'Начните здесь'],
+  'Or start here': ['Ou commencez ici', 'Или начните здесь'],
+  'Goes with': ['Va avec', 'Связано с'],
+  'before or after': ['avant ou après', 'до или после'],
+  'Wakfu, season 1': ['Wakfu, saison 1', 'Вакфу, 1 сезон'],
+  'Wakfu, season 2': ['Wakfu, saison 2', 'Вакфу, 2 сезон'],
+  'Wakfu, season 3': ['Wakfu, saison 3', 'Вакфу, 3 сезон'],
+  'Wakfu, season 4': ['Wakfu, saison 4', 'Вакфу, 4 сезон'],
+  'Wakfu, season 5': ['Wakfu, saison 5', 'Вакфу, 5 сезон'],
+  'Shak Shaka': ['Wakfu Shak Shaka', 'Шак Шака'],
+  'Mini-Wakfu': ['Mini Wakfu', 'Мини-Вакфу'],
+  'Goultard the Barbarian': ['Goultard le Barbare', 'Голтард Варвар'],
+  'Noximilien the Watchmaker': ['Noximilien l\'horloger', 'Ноксимильен Часовщик'],
+  'Ogrest, the Legend': ['Ogrest, la légende', 'Огрест, легенда'],
+  'Wakfu Heroes': ['Wakfu Heroes', 'Герои Вакфу'],
+  'Remington': ['Remington', 'Ремингтон'],
+  'Maskemane': ['Maskemane', 'Маскеман'],
+  'Wakfu (manga)': ['Wakfu (manga)', 'Вакфу (манга)'],
+  'The Quest for the Six Eliatrope Dofus': ['La quête des six Dofus Eliatropes', 'В поисках шести дофусов'],
+  'Six Eliatrope Dofus': ['Six Dofus Eliatropes', 'Шесть дофусов'],
+  'Oropo: Battle for the Eliacube': ['Oropo, Bataille pour l\'Éliacube', 'Оропо: Битва за Элиакуб'],
+  'Wakfu: The Great Wave': ['Wakfu : La Grande Vague', 'Вакфу: Великая Волна'],
+  'The Great Wave': ['La Grande Vague', 'Великая Волна'],
+  'The Treasures of Kerubim': ['Aux trésors de Kerubim', 'Сокровища Керуба'],
+  'Dofus, Book 1: Julith': ['Dofus, livre I : Julith', 'Дофус – Книга 1: Джулит'],
+  'Welsh & Shedar': ['Welsh & Shedar', 'Уэлш и Шедар'],
+  'The Last Adventure of Count Lance Dur': ['La Dernière Aventure du Comte Lance Dur', 'Ланс Дур'],
+  'Lance Dur': ['Lance Dur', 'Ланс Дур'],
+  'Cire Momore': ['Cire Momore', 'Cire Momore'],
+  'Tales from Externam': ['Les Contes d\'Externam', 'Les Contes d\'Externam'],
+  'Dofus Monster 1: The Soft Oak': ['Dofus Monster 1 : Chêne Mou', 'Монстры Дофус 1: Мягкий Дуб'],
+  'The Soft Oak': ['Chêne Mou', 'Мягкий Дуб'],
+  'Series · 2008 · 26 episodes': ['Série · 2008 · 26 épisodes', 'Сериал · 2008 · 26 серий'],
+  'Comic': ['BD', 'Комикс'],
+  'Very short episodes · a joke, not serious lore': ['Épisodes très courts · une parodie, pas du vrai lore', 'Очень короткие серии · это шутка, а не настоящий лор'],
+  'Short film · 2007': ['Court métrage · 2007', 'Короткий фильм · 2007'],
+  'Special episode · 2010': ['Épisode spécial · 2010', 'Спецвыпуск · 2010'],
+  'Special · 2011 · 45 minutes': ['Épisode spécial · 2011 · 45 minutes', 'Спецвыпуск · 2011 · 45 минут'],
+  'Comics · from 2010': ['BD · depuis 2010', 'Комиксы · с 2010'],
+  'Series · 2011 · 26 episodes': ['Série · 2011 · 26 épisodes', 'Сериал · 2011 · 26 серий'],
+  'Comics · 2011': ['BD · 2011', 'Комиксы · 2011'],
+  'Manga · from 2012 · 5 volumes': ['Manga · depuis 2012 · 5 tomes', 'Манга · с 2012 · 5 томов'],
+  'Three specials · 2014': ['Trois épisodes spéciaux · 2014', 'Три спецвыпуска · 2014'],
+  'Series · 2017 · 13 episodes': ['Série · 2017 · 13 épisodes', 'Сериал · 2017 · 13 серий'],
+  'Special · 2023': ['Épisode spécial · 2023', 'Спецвыпуск · 2023'],
+  'Series · 2024 · 13 episodes': ['Série · 2024 · 13 épisodes', 'Сериал · 2024 · 13 серий'],
+  'Series · not out yet': ['Série · pas encore sortie', 'Сериал · ещё не вышел'],
+  'Webtoon and manga · from 2024': ['Webtoon et manga · depuis 2024', 'Вебтун и манга · с 2024'],
+  'Series · 2013 · 52 episodes': ['Série · 2013 · 52 épisodes', 'Сериал · 2013 · 52 серии'],
+  'Film · 2016 · 108 minutes': ['Film · 2016 · 108 minutes', 'Фильм · 2016 · 108 минут'],
+  'Series · 2026 · 12 episodes': ['Série · 2026 · 12 épisodes', 'Сериал · 2026 · 12 серий'],
+  'Series · 2023 · 7 episodes': ['Série · 2023 · 7 épisodes', 'Сериал · 2023 · 7 серий'],
+  'Webtoon · 2023': ['Webtoon · 2023', 'Вебтун · 2023'],
+  'Webtoon · since 2025': ['Webtoon · depuis 2025', 'Вебтун · с 2025'],
+  'Comic · 2007': ['BD · 2007', 'Комикс · 2007'],
+  'The Soft Oak is also in season 1.': ['Chêne Mou apparaît aussi dans la saison 1.', 'Мягкий Дуб есть и в 1 сезоне.'],
+  'One of the tales needs The Soft Oak.': ['Un des contes demande d\'avoir lu Chêne Mou.', 'Чтобы понять один из рассказов, нужен «Мягкий Дуб».'],
+  'One of the tales needs season 2.': ['Un des contes demande d\'avoir vu la saison 2.', 'Чтобы понять один из рассказов, нужен 2 сезон.'],
+  'Linked, in any order.': ['Liés, dans n\'importe quel ordre.', 'Связаны, порядок не важен.'],
+  'Probably linked.': ['Probablement liés.', 'Вероятно, связаны.'],
+  'Kerubim first: the cat comes back in these specials.': ['Kerubim d\'abord : le chat revient dans ces épisodes spéciaux.', 'Сначала «Сокровища Керуба»: этот кот появляется и в спецвыпусках.'],
+  'Linked with each other.': ['Liés entre eux.', 'Связаны друг с другом.'],
+  'The Great Wave is easier to follow after it.': ['La Grande Vague est plus facile à suivre après.', 'После этого сериала «Великая Волна» понятнее.'],
+  'Wakfu': ['Wakfu', 'Вакфу'],
+  'Dofus': ['Dofus', 'Дофус'],
+  'Dofus Monster': ['Dofus Monster', 'Монстры Дофус'],
+  'You can follow the main story without Dofus.': ['On peut suivre l\'histoire principale sans Dofus.', 'Главную историю можно понять и без «Дофуса».'],
+  'Stands on its own. Watch it before, after or in between Wakfu.': ['Se suffit à lui-même. À voir avant, après ou pendant Wakfu.', 'Отдельная история. Её можно смотреть до «Вакфу», после или вперемешку.'],
+  'Stands on its own. Cire Momore can come before or after the series, but before the tales.': ['Se suffit à lui-même. Cire Momore peut venir avant ou après la série, mais avant les contes.', 'Отдельная история. Cire Momore можно читать до сериала или после, но раньше рассказов.'],
+  'A comic on its own, linked with two other stories.': ['Une BD à part, liée à deux autres histoires.', 'Отдельный комикс, связанный с двумя другими историями.'],
+  'Seen Dofus yet?': ['Vous avez déjà vu Dofus ?', 'Уже видели «Дофус»?'],
+  'Seen all of Dofus?': ['Vous avez vu tout Dofus ?', 'Посмотрели весь «Дофус»?'],
+  'Watch {0} before number 12. Kerubim, the cat, comes back there.': ['Regardez {0} avant le numéro 12. Kerubim, le chat, y revient.', 'Перед номером 12 посмотрите {0}. Там снова появится кот Керуб.'],
+  'Number 17 is easier to follow after {0}. It is also linked with {1}, and probably with {2}.': ['Le numéro 17 est plus facile à suivre après {0}. Il est aussi lié à {1}, et sans doute à {2}.', 'Номер 17 понятнее, если сначала посмотреть {0}. Ещё он связан с {1} и, вероятно, с {2}.'],
+  'First {0}': ['D\'abord {0}', 'Сначала {0}'],
+  'Change here for Dofus': ['Changez ici pour Dofus', 'Пересадка на «Дофус»'],
+  'Change here for the rest of Dofus': ['Changez ici pour la suite de Dofus', 'Пересадка на остальной «Дофус»'],
+  'Next: {0}': ['Ensuite : {0}', 'Дальше: {0}'],
+  'a hint about Dofus': ['un conseil sur Dofus', 'подсказка про «Дофус»'],
+  'This is the end of this story.': ['C\'est la fin de cette histoire.', 'На этом история заканчивается.'],
+  'Return to: {0}': ['Revenir à : {0}', 'Вернуться: {0}'],
+  'Open the note': ['Ouvrir la note', 'Открыть заметку'],
+  'Where do you want to begin?': ['Par quoi voulez-vous commencer ?', 'С чего хотите начать?'],
+  'Yugo and his friends': ['Yugo et ses amis', 'Юго и его друзья'],
+  'Kerubim and his shop of treasures': ['Kerubim et sa boutique aux trésors', 'Керуб и его лавка сокровищ'],
+  'What do you like?': ['Qu\'aimez-vous ?', 'Что вам нравится?'],
+  'Watching and reading': ['Regarder et lire', 'Смотреть и читать'],
+  'Series, films, comics and manga': ['Séries, films, BD et mangas', 'Сериалы, фильмы, комиксы и манга'],
+  'Only watching': ['Seulement regarder', 'Только смотреть'],
+  'No comics, no manga': ['Ni BD, ni manga', 'Без комиксов и манги'],
+  'Your list: {0} works': ['Votre liste : {0} œuvres', 'Ваш список, всего: {0}'],
+  'Here, because Kerubim, the cat, comes back in the next one': ['Ici, car Kerubim, le chat, revient dans la suivante', 'Стоит здесь, потому что кот Керуб появится в следующем пункте'],
+  'Here, because it makes the next one easier to follow': ['Ici, car la suivante est plus facile à comprendre après', 'Стоит здесь, потому что после этого следующий пункт понятнее'],
+  'On the side, whenever you like': ['À côté, quand vous voulez', 'Отдельно, в любое время'],
+  'What to watch and read first in the stories of Wakfu and Dofus.': ['Que regarder et lire en premier dans les histoires de Wakfu et Dofus.', 'Что смотреть и читать сначала в историях «Вакфу» и «Дофуса».'],
+  'My list: {0} works. It begins with {1}.': ['Ma liste : {0} œuvres. Elle commence par {1}.', 'Мой список, всего: {0}. Первый пункт: {1}.'],
+  'Five ways to see the order': ['Cinq façons de voir l\'ordre', 'Пять видов одного порядка'],
+  'Trail and Night sky show the way, Metro is a plain list, and Questions makes a list for you.': ['Sentier et Ciel étoilé montrent le chemin, Métro est une simple liste, et Questions fait une liste pour vous.', '«Тропа» и «Ночное небо» показывают путь, «Схема метро» — простой список, а «Два вопроса» составят список для вас.'],
+  'Follow the numbers': ['Suivez les numéros', 'Идите по номерам'],
+  'A title opens its note. The small buttons beside it show what else goes with it.': ['Un titre ouvre sa note. Les petits boutons à côté montrent ce qui va avec.', 'Название открывает заметку. Кнопки рядом показывают, что ещё с этим связано.'],
+  'Show it to a friend': ['Montrez-le à quelqu\'un', 'Покажите друзьям'],
+  '"Share" gives you a link to this view, a picture of the map, or the whole list as text.': ['« Partager » donne un lien vers cette vue, une image de la carte ou toute la liste en texte.', 'Кнопка «Поделиться» даёт ссылку на этот вид, картинку с картой или весь список текстом.'],
   'Are you still watching the Wakfu series?': ['Vous regardez encore la série Wakfu ?', 'Ещё смотрите сериал «Вакфу»?'],
   'Tell us how far you are, and what comes later is hidden behind small doors. You can open each one yourself.': ['Dites où vous en êtes : la suite se cache derrière de petites portes, que vous pouvez ouvrir une à une.', 'Скажите, докуда вы досмотрели, и всё, что будет дальше, спрячется за маленькими дверцами. Каждую можно открыть.'],
   'How far have you watched?': ['Jusqu\'où avez-vous regardé ?', 'Докуда вы досмотрели?'],
@@ -824,15 +938,15 @@ const today = date => `${date.getDate()} ${(lang === 'fr' ? MONTHS_FR : MONTHS)[
 /** Where a button belongs: a number for its place, or null when it is hidden. The part in front of ":" never depends on the language. */
 function placeOf(id) {
   const plugin = String(id).split(':')[0];
-  if (plugin === VIEW) return 1; // the guide is 2, and the mini-games stand after the plugins: ownPlace
+  if (plugin === VIEW) return 1; // the guide is 2, "Where to start" 3, and the mini-games stand after the plugins: ownPlace
   if (plugin === 'lore-report') return APART; // after everything, also after buttons the reader added and the command palette
   const at = LORE.findIndex(([name]) => name === plugin);
-  if (at >= 0) return at + 3;
+  if (at >= 0) return at + 4;
   if (plugin === LAST) return 99;
   return SPARE.includes(plugin) ? null : 50; // plugins that the reader added
 }
 
-const ownPlace = play => play === 'guide' ? 2 : LORE.length + 3;
+const ownPlace = play => play === 'guide' ? 2 : play === 'start' ? 3 : LORE.length + 4;
 
 function readSettings(app) {
   const saved = (app.loadLocalStorage && app.loadLocalStorage('lore-home-settings')) || {};
@@ -1090,13 +1204,14 @@ const WORLDS = {
 };
 
 /** The pages of Lore Home that have a button of their own: name, icon, title. Every other name in `play` is a page inside them. */
-const OWN = [['guide', 'book-open', 'Guide', 'Open the guide'], ['games', 'gamepad-2', 'Mini-games', 'Open the mini-games']];
-const ownOf = play => play === 'guide' ? 'guide' : ['games', 'who', 'guess', 'choose'].includes(play) ? 'games' : '';
+const OWN = [['guide', 'book-open', 'Guide', 'Open the guide'], ['start', 'compass', 'Where to start', 'Open "Where to start"'], ['games', 'gamepad-2', 'Mini-games', 'Open the mini-games']];
+const ownOf = play => play === 'guide' || play === 'start' ? play : ['games', 'who', 'guess', 'choose'].includes(play) ? 'games' : '';
 /** The guide with the moving examples. It is a page of our own website, in three languages. */
 const ANIMATED = 'https://toru8p.github.io/KrosmozLorePoint/';
 /** What a reader may want to do: where it leads, the wish, what is there, the chapter of the animated guide. */
 const WISHES = [
   ['search', 'Look someone or something up', 'One search for all notes. It knows English, French and Russian names, forgives small mistakes and also looks inside the facts.'],
+  ['start', 'Know what to watch first', 'The series, films, comics and webtoons in an order that is easy to follow. Five ways to look at it.'],
   ['lore-timeline', 'Follow the story', 'All events in order, from the beginning of the world. You can also follow the life of one character.', 'guide-timeline'],
   ['lore-map', 'See where things happened', 'The maps of the games. Click a place to read what happened there and who has to do with it.', 'guide-map'],
   ['lore-mysteries', 'Puzzle over open questions', 'What nobody knows yet, and where sources tell different stories. You see both sides and decide for yourself.', 'guide-mysteries'],
@@ -1117,6 +1232,252 @@ const KNOW = [
   ['share-2', 'Show it to friends', '"Share" copies a link, a picture or a text. You choose what goes in: the character, the summary or one fact.'],
 ];
 const TRUST = [['Official', 'We read it in something Ankama published.'], ['Said by the staff', 'Someone from Ankama said it, for example in an interview.'], ['Told by a wiki or the press', 'We have not checked the original yet.'], ['Not official', 'Theories and opinions of fans. They are kept apart from the facts.']];
+/** Where to start: the order and the links come from readers (January 2027). Story, id, title, what it is, w watch or r read, big in the drawing, short title, note. */
+const WORKS = [
+  ['wakfu', 's1', 'Wakfu, season 1', 'Series · 2008 · 26 episodes', 'w', 1, '', 'Wakfu (TV series)'],
+  ['wakfu', 'shak', 'Shak Shaka', 'Comic', 'r', 0, '', 'Shak Shaka'],
+  ['wakfu', 'mini', 'Mini-Wakfu', 'Very short episodes · a joke, not serious lore', 'w', 0, '', 'Mini-Wakfu'],
+  ['wakfu', 'goultard', 'Goultard the Barbarian', 'Short film · 2007', 'w', 0, '', 'Goultard the Barbarian'],
+  ['wakfu', 'nox', 'Noximilien the Watchmaker', 'Special episode · 2010', 'w', 0, '', 'Noximilien the Watchmaker (special)'],
+  ['wakfu', 'ogrest', 'Ogrest, the Legend', 'Special · 2011 · 45 minutes', 'w', 0, '', 'Ogrest the Legend'],
+  ['wakfu', 'heroes', 'Wakfu Heroes', 'Comics · from 2010', 'r', 0, '', 'Wakfu Heroes'],
+  ['wakfu', 's2', 'Wakfu, season 2', 'Series · 2011 · 26 episodes', 'w', 1, '', 'Wakfu (TV series)'],
+  ['wakfu', 'remington', 'Remington', 'Comics · from 2010', 'r', 0, '', 'Remington (comic)'],
+  ['wakfu', 'maskemane', 'Maskemane', 'Comics · 2011', 'r', 0, '', 'Maskemane (comic)'],
+  ['wakfu', 'manga', 'Wakfu (manga)', 'Manga · from 2012 · 5 volumes', 'r', 0, '', 'Wakfu (manga)'],
+  ['wakfu', 'ova', 'The Quest for the Six Eliatrope Dofus', 'Three specials · 2014', 'w', 1, 'Six Eliatrope Dofus', 'Wakfu The Quest for the Six Eliatrope Dofus'],
+  ['wakfu', 's3', 'Wakfu, season 3', 'Series · 2017 · 13 episodes', 'w', 1, '', 'Wakfu (TV series)'],
+  ['wakfu', 'oropo', 'Oropo: Battle for the Eliacube', 'Special · 2023', 'w', 0, '', 'Oropo Battle for the Eliacube'],
+  ['wakfu', 's4', 'Wakfu, season 4', 'Series · 2024 · 13 episodes', 'w', 1, '', 'Wakfu (TV series)'],
+  ['wakfu', 's5', 'Wakfu, season 5', 'Series · not out yet', 'w', 1, '', 'Wakfu season 5'],
+  ['wakfu', 'wave', 'Wakfu: The Great Wave', 'Webtoon and manga · from 2024', 'r', 1, 'The Great Wave', 'Wakfu The Great Wave'],
+  ['dofus', 'kerubim', 'The Treasures of Kerubim', 'Series · 2013 · 52 episodes', 'w', 1, '', 'Dofus - The Treasures of Kerubim'],
+  ['dofus', 'julith', 'Dofus, Book 1: Julith', 'Film · 2016 · 108 minutes', 'w', 1, '', 'Dofus Book 1 - Julith'],
+  ['dofus', 'welsh', 'Welsh & Shedar', 'Series · 2026 · 12 episodes', 'w', 1, '', 'Welsh & Shedar'],
+  ['lance', 'lance', 'The Last Adventure of Count Lance Dur', 'Series · 2023 · 7 episodes', 'w', 1, 'Lance Dur', 'Lance Dur (series)'],
+  ['lance', 'cire', 'Cire Momore', 'Webtoon · 2023', 'r', 1, '', 'Cire Momore (webtoon)'],
+  ['lance', 'externam', 'Tales from Externam', 'Webtoon · since 2025', 'r', 1, '', 'Tales from Externam'],
+  ['monster', 'oak', 'Dofus Monster 1: The Soft Oak', 'Comic · 2007', 'r', 1, 'The Soft Oak', 'Dofus Monster'],
+].map(([c, id, title, facts, kind, big, short, note], i, all) => ({ c, id, title, facts, kind, big: !!big, short: short || title, note, n: c === 'wakfu' || c === 'dofus' ? all.slice(0, i).filter(w => w[0] === c).length + 1 : 0 }));
+/** One work can have as many links as it needs. The last mark: the stop before the Wakfu work says it already. */
+const WORK_LINKS = [['oak', 's1', 'The Soft Oak is also in season 1.'], ['oak', 'externam', 'One of the tales needs The Soft Oak.'], ['s2', 'externam', 'One of the tales needs season 2.'], ['lance', 's4', 'Linked, in any order.'], ['lance', 's5', 'Linked, in any order.'],
+  ['lance', 'wave', 'Probably linked.', 1], ['kerubim', 'ova', 'Kerubim first: the cat comes back in these specials.', 1], ['kerubim', 'wave', 'Linked with each other.', 1], ['welsh', 'wave', 'The Great Wave is easier to follow after it.', 1]];
+const STORIES = { wakfu: ['Wakfu', 'You can follow the main story without Dofus.', 'W'], dofus: ['Dofus', 'Stands on its own. Watch it before, after or in between Wakfu.', 'D'],
+  lance: ['Lance Dur', 'Stands on its own. Cire Momore can come before or after the series, but before the tales.', 'L'], monster: ['Dofus Monster', 'A comic on its own, linked with two other stories.', 'M'] };
+/** A stop in front of a work: the question, the hint, the works named in it, the title on the metro. */
+const STOPS = { ova: ['Seen Dofus yet?', 'Watch {0} before number 12. Kerubim, the cat, comes back there.', ['kerubim'], 'Change here for Dofus'],
+  wave: ['Seen all of Dofus?', 'Number 17 is easier to follow after {0}. It is also linked with {1}, and probably with {2}.', ['welsh', 'kerubim', 'lance'], 'Change here for the rest of Dofus'] };
+const START_VIEWS = [['trail', 'Trail'], ['sky', 'Night sky'], ['metro', 'Metro'], ['one', 'One at a time'], ['ask', 'Questions']];
+const workAt = id => WORKS.find(w => w.id === id);
+const storyOf = c => WORKS.filter(w => w.c === c);
+/** A story with its stops: { stop } stands in front of its work. */
+const wayOf = c => storyOf(c).flatMap(w => c === 'wakfu' && STOPS[w.id] ? [{ stop: w.id }, w] : [w]);
+const spotIn = one => one.stop ? 'stop-' + one.stop : one.id;
+/** What a work goes with: [[work, reason]]. `all`: also what a stop says already. */
+const goesWith = (id, all) => WORK_LINKS.filter(([a, b, , told]) => (a === id || b === id) && (all || !(told && b === id))).map(([a, b, why]) => [workAt(a === id ? b : a), why]);
+/** "one:ova" -> ['one', 'ova']. Anything unknown opens the trail. */
+function startSpot(text) {
+  const [view, at = ''] = asText(text).split(':');
+  if (!START_VIEWS.some(v => v[0] === view)) return ['trail', ''];
+  return [view, view === 'ask' ? (/^[wd]\.(all|see)$/.test(at) ? at : 'w.all') : view === 'one' ? (Object.keys(STORIES).flatMap(wayOf).some(w => spotIn(w) === at) ? at : 's1') : ''];
+}
+/** The own list out of two answers, "d.see": [{ work, why }]. */
+function myList(answers) {
+  const [first, kind] = answers.split('.'), list = [], put = (id, why = '') => list.push({ work: workAt(id), why });
+  if (first === 'd') for (const w of storyOf('dofus')) put(w.id);
+  for (const w of storyOf('wakfu').filter(x => kind === 'all' || x.kind === 'w')) {
+    if (first === 'w' && w.id === 'ova') put('kerubim', 'Here, because Kerubim, the cat, comes back in the next one');
+    if (first === 'w' && w.id === 'wave') { put('julith'); put('welsh', 'Here, because it makes the next one easier to follow'); }
+    put(w.id);
+  }
+  if (first === 'w' && kind !== 'all') { put('julith'); put('welsh'); }
+  return list;
+}
+const workLine = (w, i) => `${i ? i + '. ' : '- '}${tr(w.title)} (${tr(w.facts)})`;
+const stopLine = id => `${tr(STOPS[id][0])} ${tr(STOPS[id][1], ...STOPS[id][2].map(w => tr(workAt(w).title)))}`;
+/** The list as words, to paste into a chat. */
+function startText(view, at) {
+  if (view === 'ask') return myList(at).map(({ work, why }, i) => workLine(work, i + 1) + (why ? `\n   ${tr(why)}` : '')).join('\n');
+  if (view === 'one') return '';
+  return Object.keys(STORIES).map(c => `${tr(STORIES[c][0]).toUpperCase()}\n${tr(STORIES[c][1])}\n` + wayOf(c).map(w => {
+    if (w.stop) return `   > ${stopLine(w.stop)}`;
+    const near = goesWith(w.id).map(l => tr(l[0].title));
+    return workLine(w, w.n) + (near.length ? `\n   ${tr('Goes with')}: ${near.join(', ')}` : '');
+  }).join('\n')).join('\n\n');
+}
+/** The picture behind the night sky as plain shapes: [tag, attributes, group]. The same width always gives the same sky. */
+function nightSky(w, h) {
+  const out = [], put = (tag, attr, group = 0) => out.push([tag, attr, group]);
+  let seed = 7;
+  const r = () => (seed = seed * 16807 % 2147483647) / 2147483647;
+  const block = (x, y, a, b, fill, opacity, group) => put('rect', { x: x.toFixed(1), y: y.toFixed(1), width: a, height: b, fill, opacity }, group);
+  for (let i = 0; i < w * h / 6500; i++) {
+    const z = r(), q = z > .96 ? 3.5 : z > .75 ? 2.2 : 1.4, fill = r() > .9 ? '#f0b45c' : r() > .5 ? '#e9f7f3' : '#7fe3d2', x = r() * w, y = r() * Math.max(h - 130, 1), light = (.16 + r() * (q > 3 ? .5 : .34)).toFixed(2);
+    block(x, y, q, q, fill, light, q > 2 && r() > .5 ? 1 + i % 3 : 0);
+  }
+  const side = w < 600 ? 32 : 44, mx = w - side - (w < 600 ? 18 : 34), my = 18;
+  put('rect', { x: mx, y: my, width: side, height: side, rx: 8, fill: '#f3d9a6', opacity: .72 });
+  block(mx + side * .2, my + side * .24, side * .2, side * .2, '#c99a55', .35);
+  block(mx + side * .56, my + side * .52, side * .26, side * .26, '#c99a55', .3);
+  for (const [low, high, fill, lit] of [[70, 150, '#103f3c'], [40, 104, '#0c302f', 1], [14, 50, '#082121']]) {
+    for (let x = -10; x < w;) {
+      const a = 24 + Math.round(r() * 46), b = low + Math.round(r() * (high - low));
+      block(x, h - b, a + 1, b, fill, 1);
+      if (lit) for (let k = 0; k < 2; k++) if (r() > .72) block(x + 6 + r() * (a - 16), h - b + 9 + r() * Math.max(b - 26, 1), 4, 5, '#f0b45c', .55);
+      x += a;
+    }
+  }
+  return out;
+}
+/** The map as a picture to share, drawn like the view that is open, but plain: squares, short titles and arrows. `hue`: name of a colour -> colour. The scene is measured first and drawn second. */
+function drawStartMap(canvas, view, at, hue) {
+  const W = 1200, PAD = 48, FOOT = 92, g = canvas.getContext('2d'), plain = '"Segoe UI", system-ui, Roboto, sans-serif', proud = lang === 'ru' ? plain : `"Trebuchet MS", ${plain}`;
+  const tint = c => hue('s-' + c[0]), step = one => ({ work: one.stop ? null : one, stop: one.stop, n: one.stop ? '!' : one.n || '•', c: one.stop ? 'dofus' : one.c });
+  let dry = true;
+  const tall = draw => { const was = dry; dry = true; const high = draw(); dry = was; return high; };
+  const words = (text, x, y, room, size, { bold = 400, colour = hue('ink'), side = 'left', face = plain } = {}) => {
+    g.font = `${bold} ${size}px ${face}`;
+    const lines = wrapWords(text, room, t => g.measureText(t).width);
+    if (!dry) { g.fillStyle = colour; g.textAlign = side; lines.forEach((line, i) => g.fillText(line, x, y + size + i * size * 1.28)); g.textAlign = 'left'; }
+    return lines.length * size * 1.28;
+  };
+  const block = (x, y, w, h, r, fill, stroke = '') => {
+    if (dry) return;
+    g.beginPath();
+    if (g.roundRect) g.roundRect(x, y, w, h, r); else g.rect(x, y, w, h);
+    if (fill) { g.fillStyle = fill; g.fill(); }
+    if (stroke) { g.strokeStyle = stroke; g.lineWidth = 2; g.stroke(); }
+  };
+  const number = (x, y, side, { n, c }) => { // around its middle
+    block(x - side / 2, y - side / 2, side, side, 9, tint(c));
+    if (dry) return;
+    g.font = `700 ${Math.round(side * .42)}px ${plain}`;
+    g.fillStyle = hue('s-on');
+    g.textAlign = 'center';
+    g.fillText(String(n), x, y + side * .15);
+    g.textAlign = 'left';
+  };
+  const arrow = (points, colour, free) => { // a line with soft corners and a clean head; `free`: the order does not matter
+    if (dry) return;
+    const [[ax, ay], [bx, by]] = points.slice(-2), turn = Math.atan2(by - ay, bx - ax), head = a => [bx - 11 * Math.cos(turn + a), by - 11 * Math.sin(turn + a)];
+    g.strokeStyle = colour;
+    g.lineWidth = 3;
+    g.lineCap = g.lineJoin = 'round';
+    g.setLineDash(free ? [1, 9] : []);
+    g.beginPath();
+    g.moveTo(...points[0]);
+    points.slice(1).forEach((p, i) => { if (points[i + 2]) g.arcTo(...p, ...points[i + 2], 9); else g.lineTo(...p); });
+    g.stroke();
+    g.setLineDash([]);
+    if (free) return;
+    g.beginPath();
+    g.moveTo(...head(.6));
+    g.lineTo(bx, by);
+    g.lineTo(...head(-.6));
+    g.stroke();
+  };
+  /** The words of a step: only its short title. Gives back the height. */
+  const tell = (one, x, y, room, side = 'left', size = 22) => {
+    const from = y;
+    if (one.stop) return words(tr('First {0}', tr(workAt(STOPS[one.stop][2][0]).title)), x, y, room, size - 2, { bold: 600, colour: tint('dofus'), side });
+    const w = one.work, start = view !== 'ask' && { s1: 'Start here', kerubim: 'Or start here' }[w.id];
+    if (start) y += words(tr(start), x, y, room, 17, { bold: 700, colour: tint(w.c), side }) + 2;
+    return y - from + words(tr(w.short), x, y, room, size, { bold: w.big ? 700 : 400, side });
+  };
+  /** Steps in rows that turn back at the end, like the night sky. */
+  const snake = (all, x, y, room, many) => {
+    const cell = room / many, rows = [], mid = i => { const r = Math.floor(i / many); return x + cell * ((r % 2 ? many - 1 - i % many : i % many) + .5); };
+    const top = one => (one.work && one.work.big ? 58 : 46) / 2;
+    for (let i = 0; i < all.length; i += many) { rows.push(y + 30); y += 72 + Math.max(...all.slice(i, i + many).map(one => tall(() => tell(one, 0, 0, cell - 34, 'center', 20)))) + 20; }
+    const here = i => rows[Math.floor(i / many)];
+    all.forEach((one, i) => {
+      if (i) {
+        const a = all[i - 1], g1 = Math.sign(mid(i) - mid(i - 1)), colour = tint(one.c === a.c ? one.c : 'wakfu'), free = a.work && a.work.id === 'lance' && one.work && one.work.id === 'cire';
+        if (here(i) === here(i - 1)) arrow([[mid(i - 1) + g1 * (top(a) + 10), here(i)], [mid(i) - g1 * (top(one) + 12), here(i)]], colour, free);
+        else { const out = Math.floor((i - 1) / many) % 2 ? -1 : 1, edge = mid(i) + out * (cell / 2 - 4); arrow([[mid(i - 1) + out * (top(a) + 10), here(i - 1)], [edge, here(i - 1)], [edge, here(i)], [mid(i) + out * (top(one) + 12), here(i)]], colour); }
+      }
+      number(mid(i), here(i), top(one) * 2, one);
+      tell(one, mid(i), here(i) + 36, cell - 34, 'center', 20);
+    });
+    return y;
+  };
+  /** A story as a list from top to bottom. `frame`: in a box of its own colour. */
+  const list = (c, x, y, room, frame = true) => {
+    const draw = () => {
+      let at_ = y + 20;
+      at_ += words(tr(STORIES[c][0]), x + 22, at_, room - 44, 26, { bold: 700, colour: tint(c), face: proud }) + 14;
+      const all = wayOf(c).map(step);
+      all.forEach((one, i) => {
+        const high = Math.max(tall(() => tell(one, 0, 0, room - 96, 'left', 20)), 38), next = all[i + 1];
+        number(x + 41, at_ + 19, one.work && one.work.big ? 38 : 32, one);
+        tell(one, x + 74, at_ + Math.max(0, 19 - tall(() => tell(one, 0, 0, room - 96, 'left', 20)) / 2), room - 96, 'left', 20);
+        if (next) arrow([[x + 41, at_ + 44], [x + 41, at_ + high + 38]], tint(c), one.work && one.work.id === 'lance');
+        at_ += high + 46;
+      });
+      return at_ - 24 - y;
+    };
+    const high = tall(draw);
+    if (frame) block(x, y, room, high, 14, hue('panel'), tint(c));
+    draw();
+    return y + high;
+  };
+  const inner = W - PAD * 2;
+  const scene = {
+    trail: y => {
+      const all = wayOf('wakfu').map(step), room = 690, mid = i => PAD + room / 2 + 105 * [-1, 0, 1, 1, 0, -1][i % 6];
+      let now = y + 10, last = 0;
+      all.forEach((one, i) => {
+        const right = i % 6 === 2 || i % 6 === 3, space = (right ? mid(i) - PAD : PAD + room - mid(i)) - 46, high = tall(() => tell(one, 0, 0, space));
+        const from = now;
+        now += i ? 88 : Math.max(high, 46) / 2;
+        if (i) { const turn = now - 46; arrow(mid(i) === mid(i - 1) ? [[mid(i), from + 30], [mid(i), now - 32]] : [[mid(i - 1), from + 30], [mid(i - 1), turn], [mid(i), turn], [mid(i), now - 32]], tint('wakfu')); }
+        number(mid(i), now, 46, one);
+        tell(one, mid(i) + (right ? -38 : 38), now - high / 2, space, right ? 'right' : 'left');
+        last = high;
+      });
+      let low = y;
+      for (const c of ['dofus', 'lance', 'monster']) low = list(c, PAD + room + 30, low, inner - room - 30) + 22;
+      return Math.max(now + last / 2, low);
+    },
+    sky: y => {
+      const title = (c, x, top, room) => top + words(tr(STORIES[c][0]), x, top, room, 28, { bold: 700, colour: tint(c), face: proud }) + 14;
+      y = snake(wayOf('wakfu').map(step), PAD, title('wakfu', PAD, y, inner - 120), inner, 6) + 12;
+      const half = (inner - 40) / 2;
+      const a = snake(storyOf('dofus').map(step), PAD, title('dofus', PAD, y, half), half, 3), b = snake(storyOf('lance').map(step), PAD + half + 40, title('lance', PAD + half + 40, y, half), half, 3);
+      y = Math.max(a, b) + 12;
+      return snake(storyOf('monster').map(step), PAD, title('monster', PAD, y, inner), 240, 1);
+    },
+    metro: y => {
+      const half = (inner - 28) / 2;
+      let low = y;
+      for (const c of ['dofus', 'lance', 'monster']) low = list(c, PAD + half + 28, low, half) + 22;
+      return Math.max(list('wakfu', PAD, y, half), low);
+    },
+    one: y => {
+      const way = Object.keys(STORIES).map(wayOf).find(all => all.some(w => spotIn(w) === at)), i = way.findIndex(w => spotIn(w) === at), one = way[i], near = one.stop ? [] : goesWith(one.id, true);
+      y += words(tr(STORIES[(one.stop ? way[0] : one).c][0]), PAD, y, inner, 28, { bold: 700, colour: tint(way[0].c || 'wakfu'), face: proud }) + 18;
+      const part = way.slice(Math.max(0, i - 1), i + 2), cell = inner / part.length, mine = part.indexOf(one), top = y;
+      block(PAD + cell * mine + 8, top - 6, cell - 16, tall(() => snake(part.map(step), PAD, top + 8, inner, part.length)) - top + 2, 14, hue('panel'), tint(one.stop ? 'dofus' : one.c));
+      y = snake(part.map(step), PAD, top + 8, inner, part.length) + 16;
+      if (one.stop) return y + words(stopLine(one.stop), PAD, y, inner, 24);
+      if (near.length) y += words(tr('Goes with'), PAD, y, inner, 24, { bold: 700, face: proud }) + 12;
+      for (const [w] of near) {
+        block(PAD, y + 4, 26, 26, 7, tint(w.c));
+        y += words(tr(w.short), PAD + 42, y + 2, inner - 42, 22, { colour: tint(w.c) }) + 16;
+      }
+      return y;
+    },
+    ask: y => { const mine = myList(at); y += words(tr('Your list: {0} works', mine.length), PAD, y, inner, 28, { bold: 700, face: proud }) + 16; return snake(mine.map(({ work }, i) => ({ ...step(work), n: i + 1 })), PAD, y, inner, 6); },
+  }[view];
+  const whole = () => scene(PAD + words(tr('Where to start'), PAD, PAD - 8, inner - 120, 46, { bold: 700, face: proud }) + 14);
+  const H = Math.max(630, Math.ceil(whole()) + 26 + FOOT);
+  Object.assign(canvas, { width: W, height: H });
+  g.fillStyle = hue('bg');
+  g.fillRect(0, 0, W, H);
+  dry = false;
+  whole();
+  cardFoot(g, W, H, PAD, hue);
+}
 /* ------------------------------------------------------------------ The game "Who am I?" */
 
 /** The lines of a profile that make a clue, from the vaguest to the one that nearly tells the name: [in the note, on the screen]. */
@@ -1645,8 +2006,8 @@ function figureOf(text) {
 const sureOf = fact => [tr(fact.status === 'official' ? 'Official' : fact.status === 'staff' ? 'Said by the staff' : 'Told by a wiki or the press'), workOf(fact.source)].filter(Boolean).join(', ');
 
 /** The words to paste anywhere. `card`: { title, tag, say, summary, fact }. */
-function shareText({ title, tag, say, summary, fact }, link) {
-  return [say || title + (tag ? ` (${tag})` : ''), summary, fact && `${plainText(fact.what)} (${sureOf(fact)})`, `KrosmozLorePoint: ${link}`].filter(Boolean).join('\n');
+function shareText({ title, tag, say, more, summary, fact }, link) {
+  return [say || title + (tag ? ` (${tag})` : ''), more && `\n${more}\n`, summary, fact && `${plainText(fact.what)} (${sureOf(fact)})`, `KrosmozLorePoint: ${link}`].filter(Boolean).join('\n');
 }
 
 /** A text in lines that fit. `measure` gives the width of a text. A word that is too long alone is cut. */
@@ -1670,7 +2031,7 @@ function wrapWords(text, width, measure) {
 const SITE = 'https://toru8p.github.io/KrosmozLorePoint/explore/';
 const spotOf = ({ view, key, path }) => view === VIEW || view === NOTE ? (path ? 'note/' + path : '') : key ? `${view.slice(5)}/${key}` : '';
 
-const logic = { LORE, placeOf, nextLife, OWN, ownOf, ownPlace, WISHES, KNOW, TRUST, stageOfText, stageOfEvent, stageOfNote, spoilersIn, spoilerOf, watchedOf, TELLS, factRows, workOf, indexFacts, searchFacts, marked, factUrl, factSpot, figureOf, sureOf, shareText, wrapWords, FORM, isGap, fairQuestion, tellsApart, newRound, choose, runsOf, fewNames, signOf, packChoices, unpackChoices, sameRound, GUESS, worthOf, hintsOf, newGuess, askGuess, tellGuess, leaveGuess, MOODS, moodOf, moodAfter, FIGURES, pickFigure, sumOf, isOver, nextTurn, sameGuess, cluesOf, hideName, othersFor, reach, spotOf, GAMES, WORLDS, gamesNamed, gamesOf, newest, SHELVES, shelve, factsOf, pictureOf, speakersOf, saidAbout, toFind, searchable, buildPlaces, hasDay, readMarks, SHORT, WORDS, tr, speak: code => { lang = code; }, placeOf, readSettings, search, today, LORE, SPARE, SUBJECTS, LISTS, HELP };
+const logic = { WORKS, WORK_LINKS, STORIES, STOPS, START_VIEWS, wayOf, spotIn, goesWith, startSpot, myList, startText, nightSky, drawStartMap, LORE, placeOf, nextLife, OWN, ownOf, ownPlace, WISHES, KNOW, TRUST, stageOfText, stageOfEvent, stageOfNote, spoilersIn, spoilerOf, watchedOf, TELLS, factRows, workOf, indexFacts, searchFacts, marked, factUrl, factSpot, figureOf, sureOf, shareText, wrapWords, FORM, isGap, fairQuestion, tellsApart, newRound, choose, runsOf, fewNames, signOf, packChoices, unpackChoices, sameRound, GUESS, worthOf, hintsOf, newGuess, askGuess, tellGuess, leaveGuess, MOODS, moodOf, moodAfter, FIGURES, pickFigure, sumOf, isOver, nextTurn, sameGuess, cluesOf, hideName, othersFor, reach, spotOf, GAMES, WORLDS, gamesNamed, gamesOf, newest, SHELVES, shelve, factsOf, pictureOf, speakersOf, saidAbout, toFind, searchable, buildPlaces, hasDay, readMarks, SHORT, WORDS, tr, speak: code => { lang = code; }, placeOf, readSettings, search, today, LORE, SPARE, SUBJECTS, LISTS, HELP };
 
 /* ------------------------------------------------------------------ The screen */
 
@@ -1990,6 +2351,7 @@ class View extends LoreView {
     if (this.play === 'guess') return this.drawGuess(inner, game);
     if (this.play === 'choose') return this.drawChoose(inner, game);
     if (this.play === 'guide') return this.drawGuide(inner);
+    if (this.play === 'start') return this.drawStart(inner);
     if (this.play === 'games') return this.drawMini(inner, game);
     this.drawGames(inner, game);
     if (game) return this.drawWorld(inner, game);
@@ -1997,7 +2359,7 @@ class View extends LoreView {
     top.createEl('h1', { text: tr('Lore of the World of Twelve') });
     top.createEl('p', { cls: 'lh-soft', text: tr('Everything we know about the story of WAKFU, DOFUS and the other works of Ankama, with a source for each fact.') });
     const ways = top.createDiv({ cls: 'lh-to-own' });
-    for (const [play, icon, text] of [['guide', 'book-open', tr('New here? The guide shows what everything is for.')], ['games', 'gamepad-2', tr('Mini-games')]]) {
+    for (const [play, icon, text] of [['guide', 'book-open', tr('New here? The guide shows what everything is for.')], ['start', 'compass', tr('What should I watch or read first?')], ['games', 'gamepad-2', tr('Mini-games')]]) {
       const b = ways.createEl('button');
       this.drawIcon(b, icon);
       b.createSpan({ text });
@@ -2736,17 +3098,17 @@ class View extends LoreView {
     inner.createEl('h2', { text: tr('What would you like to do?') });
     const wishes = inner.createDiv({ cls: 'lh-wishes' });
     for (const [id, wish, what, at] of WISHES) {
-      const lore = LORE.find(p => p[0] === id), name = lore ? lore[2] : id === 'games' ? 'Mini-games' : 'Search the lore';
+      const lore = LORE.find(p => p[0] === id), own = OWN.find(o => o[0] === id), name = lore ? lore[2] : own ? own[2] : 'Search the lore';
       const card = wishes.createDiv({ cls: 'lh-box lh-wish' });
       const head = card.createDiv({ cls: 'lh-wish-head' });
-      this.drawIcon(head, lore ? lore[1] : id === 'games' ? 'gamepad-2' : 'search');
+      this.drawIcon(head, lore ? lore[1] : own ? own[1] : 'search');
       const words = head.createDiv();
       words.createEl('h3', { text: tr(wish) });
       words.createSpan({ cls: 'lh-live', text: tr(name) });
       card.createEl('p', { text: tr(what) });
       const go = card.createDiv({ cls: 'lh-wish-do' });
       const button = (text, run, cls = '') => { go.createEl('button', { cls, text: tr(text), attr: { 'aria-label': `${tr(text)}: ${tr(name)}` } }).onclick = run; };
-      button('Open', () => lore ? this.start(id, tr(name)) : id === 'games' ? plugin.goPlay('games') : plugin.search(), 'lh-main');
+      button('Open', () => lore ? this.start(id, tr(name)) : own ? plugin.goPlay(id) : plugin.search(), 'lh-main');
       if (!lore) continue;
       button('Show me around', () => plugin.tourOf(id));
       if (at) this.web(go, tr('Animated guide'), this.chapter(at)).setAttr('aria-label', `${tr('Animated guide')}: ${tr(name)}`);
@@ -2817,6 +3179,10 @@ class View extends LoreView {
         [null, $('.lh-wish'), tr('Start with what you want'), tr('Each card says what a part of the project is for. "Open" brings you there.')],
         [null, $('.lh-wish:nth-child(2) .lh-wish-do'), tr('See how it works'), tr('"Show me around" opens the plugin and explains it. The animated guide shows more examples in your browser.')],
         [null, $('.lh-know-list'), tr('Help on every page'), tr('These things work everywhere, not only in one plugin.')],
+      ] : own === 'start' ? [
+        [null, $('.lh-start-tools label'), tr('Five ways to see the order'), tr('Trail and Night sky show the way, Metro is a plain list, and Questions makes a list for you.')],
+        [null, $('.lh-start [data-work], .lh-start-hero'), tr('Follow the numbers'), tr('A title opens its note. The small buttons beside it show what else goes with it.')],
+        [null, $('.lh-start-tools button'), tr('Show it to a friend'), tr('"Share" gives you a link to this view, a picture of the map, or the whole list as text.')],
       ] : [
         this.playable() && [null, $('.lh-cards'), tr('Pick a game to play'), tr('A card starts the game. The line at its end shows your best result.')],
         [null, $('.lh-games'), tr('Characters from one game?'), tr('Pick WAKFU, DOFUS or Waven here, and only its characters take part.')],
@@ -2824,6 +3190,330 @@ class View extends LoreView {
       back: () => { this.play = play; },
     };
   }
+
+  /* ---- where to start: what to watch and read first, in five views ---- */
+
+  drawStart(inner) {
+    const [view, at] = startSpot(this.shared || this.app.loadLocalStorage('lore-start'));
+    if (this.startEye) this.startEye.disconnect();
+    this.startAt = [view, at];
+    const head = inner.createDiv({ cls: 'lh-who-head' });
+    this.homeButton(head);
+    const tools = head.createDiv({ cls: 'lh-start-tools' });
+    const label = tools.createEl('label');
+    label.createSpan({ text: tr('Show as') });
+    const pick = label.createEl('select', { attr: { 'aria-label': tr('Show as') } });
+    for (const [id, name] of START_VIEWS) pick.createEl('option', { text: tr(name), value: id });
+    pick.value = view;
+    pick.onchange = () => { this.startBack = null; this.app.saveLocalStorage('lore-start', pick.value); this.startGo(startSpot(pick.value), '.lh-start-tools select'); };
+    const share = tools.createEl('button');
+    this.drawIcon(share, 'share-2');
+    share.createSpan({ text: tr('Share') });
+    share.onclick = () => this.shareStart();
+    const top = inner.createDiv({ cls: 'lh-top' });
+    top.createEl('h1', { text: tr('Where to start'), attr: { tabindex: '-1' } });
+    top.createEl('p', { text: tr('Begin with Wakfu or with Dofus. Press a title to open its note.') });
+    const stage = this.startEl = inner.createDiv({ cls: `lh-start is-${view}` });
+    const place = { trail: this.startTrail, sky: this.startSky, metro: this.startMetro, one: this.startOne, ask: this.startAsk }[view].call(this, stage, at);
+    stage.querySelectorAll('.is-coming').forEach((el, i) => el.style.setProperty('--i', String(Math.min(i, 20))));
+    if (place) { // the drawing follows the width of the page
+      let last = stage.clientWidth;
+      place();
+      this.startEye = new stage.ownerDocument.defaultView.ResizeObserver(() => { if (stage.isConnected && stage.clientWidth && stage.clientWidth !== last) { last = stage.clientWidth; place(); } });
+      this.startEye.observe(stage);
+    }
+    const light = id => { const near = id ? goesWith(id, true).map(l => l[0].id) : []; stage.querySelectorAll('[data-work]').forEach(el => el.toggleClass('is-lit', near.includes(el.dataset.work))); };
+    stage.onmouseover = ev => { const el = ev.target.closest('[data-work]'); light(el && el.dataset.work); }; // what belongs to a work lights up
+    stage.onmouseleave = () => light('');
+  }
+
+  /** Another view, work or answer. The address follows, and `focus` keeps the keyboard where it was. */
+  startGo([view, at], focus = '') {
+    this.shared = at ? `${view}:${at}` : view;
+    this.app.workspace.trigger('lore-play', 'start', true);
+    const top = this.main.scrollTop, same = this.startAt[0] === view;
+    this.draw(same);
+    if (same) this.main.scrollTop = top;
+    const el = focus && this.main.querySelector(focus);
+    if (el) (el.disabled ? el.parentElement.querySelector('button:not(:disabled)') : el).focus({ preventScroll: true });
+  }
+
+  shareStart() {
+    const [view, at] = this.startAt, stage = this.startEl, spot = `home/start/${at ? `${view}:${at}` : view}`;
+    let say = tr('What to watch and read first in the stories of Wakfu and Dofus.');
+    if (view === 'one') {
+      const way = Object.keys(STORIES).map(wayOf).find(all => all.some(w => spotIn(w) === at)), i = way.findIndex(w => spotIn(w) === at), one = way[i], next = way.slice(i + 1).find(w => !w.stop);
+      say = one.stop ? stopLine(one.stop) : [`${tr(one.title)} (${tr(one.facts)}).`, ...goesWith(one.id, true).map(([w, why]) => `${tr('Goes with')}: ${tr(w.title)}. ${tr(why)}`), next ? tr('Next: {0}', tr(next.title)) + '.' : ''].filter(Boolean).join(' ');
+    } else if (view === 'ask') { const list = myList(at); say = tr('My list: {0} works. It begins with {1}.', list.length, tr(list[0].work.title)); }
+    this.plugin.share(spot, tr('Where to start'), { say, more: startText(view, at), paint: canvas => {
+      const style = stage.ownerDocument.defaultView.getComputedStyle(stage);
+      drawStartMap(canvas, view, at, name => style.getPropertyValue((name.startsWith('s-') ? '--' : '--lh-') + name).trim());
+    } });
+  }
+
+  /* -- small parts of the five views -- */
+
+  /** Words with works in them: "{0}" becomes the title, which leads to its place on this page. */
+  startSay(parent, text, ids) {
+    tr(text, ...ids.map(() => '\u0001')).split('\u0001').forEach((part, i) => { if (i) this.startLink(parent, ids[i - 1]); parent.appendText(part); });
+    return parent;
+  }
+  startLink(parent, id, cls = 'lh-start-go', short = false) {
+    const w = workAt(id), b = parent.createEl('button', { cls: cls === 'lh-start-go' ? cls : `${cls} of-${w.c}`, text: tr(short ? w.short : w.title) });
+    b.onclick = () => this.startJump(id);
+    return b;
+  }
+  /** Goes to a work on this page. In "One at a time" it opens there, with a way back. */
+  startJump(id) {
+    const [view, at] = this.startAt;
+    if (view === 'one') { this.startBack = at; return this.startGo(['one', id], '.lh-start-back'); }
+    const el = this.startEl.querySelector(`[data-work="${id}"]`);
+    if (!el) return;
+    el.scrollIntoView({ block: 'center', behavior: isCalm(el.ownerDocument) ? 'auto' : 'smooth' });
+    (el.querySelector('.lh-name') || el).focus({ preventScroll: true });
+    el.classList.remove('is-hit');
+    void el.offsetWidth;
+    el.classList.add('is-hit');
+    window.setTimeout(() => el.classList.remove('is-hit'), 2000);
+  }
+  startNumber(parent, n, c = '') { return parent.createEl('b', { cls: ['lh-start-n', c && `of-${c}`].filter(Boolean).join(' '), text: String(n || '•') }); }
+  /** The title opens the note. */
+  startTitle(parent, w) { this.name(parent.createEl('h3'), tr(w.title), w.note); }
+  startPills(parent, w, wanted = () => true) {
+    const near = goesWith(w.id).filter(l => wanted(l[0]));
+    if (!near.length) return;
+    const row = parent.createDiv({ cls: 'lh-start-pills' });
+    row.createSpan({ text: tr('Goes with') });
+    for (const [one] of near) this.startLink(row, one.id, 'lh-start-pill', true);
+  }
+  startMark(parent, w) { const text = { s1: 'Start here', kerubim: 'Or start here' }[w.id]; if (text) parent.createSpan({ cls: 'lh-start-here', text: tr(text) }); }
+  startWork(parent, w, wanted) {
+    this.startMark(parent, w);
+    this.startTitle(parent, w);
+    parent.createSpan({ cls: 'lh-start-facts', text: tr(w.facts) });
+    this.startPills(parent, w, wanted);
+  }
+  startArrow(list) { this.drawIcon(list.createEl('li', { cls: 'lh-start-arrow', attr: { 'aria-hidden': 'true' } }), 'arrow-right'); }
+  startBoxes(parent, stories, wanted = () => true) {
+    const row = parent.createDiv({ cls: 'lh-start-boxes' });
+    for (const c of stories) {
+      const all = storyOf(c).filter(wanted);
+      if (!all.length) continue;
+      const box = row.createDiv({ cls: `lh-start-box is-coming of-${c}` });
+      box.createEl('h2', { text: tr(STORIES[c][0]) });
+      box.createEl('p', { text: tr(STORIES[c][1]) });
+      const list = box.createEl('ol');
+      all.forEach((w, i) => {
+        this.startWork(list.createEl('li', { attr: { 'data-work': w.id } }), w, wanted);
+        if (i === all.length - 1) return;
+        if (w.id === 'lance') list.createEl('li', { cls: 'lh-start-or', text: tr('before or after') }); else this.startArrow(list);
+      });
+    }
+  }
+
+  /* -- the trail: one path down the page -- */
+  startTrail(stage) {
+    const way = stage.createEl('ol', { cls: 'lh-start-way of-wakfu' });
+    this.startBoxes(stage, ['dofus', 'lance', 'monster']);
+    const svg = way.createSvg('svg', { attr: { 'aria-hidden': 'true' } }), path = svg.createSvg('path'), all = wayOf('wakfu');
+    const items = all.map(w => {
+      const li = way.createEl('li', { cls: 'is-coming' });
+      if (w.stop) {
+        this.startNumber(li, '!', 'dofus');
+        const box = li.createDiv({ cls: 'lh-start-stop' });
+        box.createEl('b', { text: tr(STOPS[w.stop][0]) });
+        this.startSay(box.createDiv(), 'First {0}', STOPS[w.stop][2].slice(0, 1));
+      } else { this.startNumber(li, w.n); this.startWork(li.createDiv({ attr: { 'data-work': w.id } }), w); }
+      return li;
+    });
+    return () => {
+      const w = way.clientWidth, slim = w < 560, wide = w * (slim ? .15 : .2), spots = all.map((_, i) => w / 2 + wide * [-1, 0, 1, 1, 0, -1][i % 6]);
+      items.forEach((li, i) => { // the side with more room takes the words
+        const right = spots[i] > w / 2;
+        li.toggleClass('is-right', right);
+        Object.assign(li.style, { left: right ? '' : `${spots[i] - 21}px`, right: right ? `${w - spots[i] - 21}px` : '', maxWidth: `${Math.min((right ? spots[i] : w - spots[i]) + 21, 420)}px` });
+      });
+      let y = 0, d = '', tips = '';
+      const tall = items.map(li => li.offsetHeight);
+      items.forEach((li, i) => { // each step is as high as its words need
+        const from = y;
+        y += i ? Math.max(slim ? 96 : 84, tall[i - 1] / 2 + tall[i] / 2 + 34) : tall[0] / 2 + 6;
+        li.style.top = `${y}px`;
+        if (!i) { d = `M${spots[0]} ${y}`; return; }
+        const a = spots[i - 1], b = spots[i], way = Math.sign(b - a), m = y - tall[i] / 2 - 12 > from + 40 ? y - Math.max(tall[i] / 2 + 12, 46) : y - 46, r = 7;
+        d += way ? `V${m - r}Q${a} ${m} ${a + way * r} ${m}H${b - way * r}Q${b} ${m} ${b} ${m + r}V${y - 36}M${b} ${y}` : `V${y - 36}M${b} ${y}`;
+        tips += `M${b - 7} ${y - 35}h14l-7 9z`;
+      });
+      const high = y + tall[tall.length - 1] / 2 + 10;
+      way.style.height = `${high}px`;
+      svg.setAttribute('width', w);
+      svg.setAttribute('height', high);
+      path.setAttribute('d', d);
+      const tip = svg.querySelector('.is-tip') || svg.createSvg('path', { cls: 'is-tip' });
+      tip.setAttribute('d', tips);
+    };
+  }
+
+  /* -- the night sky: each story is a constellation -- */
+  startSky(stage) {
+    const night = stage.createSvg('svg', { cls: 'lh-start-night', attr: { 'aria-hidden': 'true' } }), page = stage.createDiv({ cls: 'lh-start-page' }), maps = [];
+    const story = (parent, c) => {
+      const box = parent.createEl('section', { cls: `of-${c}` });
+      box.createEl('h2', { text: tr(STORIES[c][0]) });
+      box.createEl('p', { cls: 'lh-start-facts', text: tr(STORIES[c][1]) });
+      const list = box.createEl('ol', { cls: 'lh-start-stars' }), svg = list.createSvg('svg', { attr: { 'aria-hidden': 'true' } }), all = wayOf(c);
+      const items = all.map(w => {
+        const li = list.createEl('li', { cls: 'is-coming' + (w.big ? ' is-big' : '') });
+        if (w.stop) { this.startNumber(li, '!', 'dofus'); this.startSay(li.createDiv({ cls: 'lh-start-facts' }), 'First {0}', STOPS[w.stop][2].slice(0, 1)); } else { this.startNumber(li, w.n); this.startWork(li.createDiv({ attr: { 'data-work': w.id } }), w); }
+        return li;
+      });
+      maps.push({ c, list, svg, all, items });
+    };
+    story(page, 'wakfu');
+    const row = page.createDiv({ cls: 'lh-start-skies' });
+    for (const c of ['dofus', 'lance', 'monster']) story(row, c);
+    return () => {
+      for (const { c, list, svg, all, items } of maps) {
+        const w = list.clientWidth, many = c === 'wakfu' ? clamp(Math.floor(w / 150), 2, 7) : all.length, wide = Math.min(w / many, c === 'wakfu' ? 999 : 190), rows = Math.ceil(all.length / many);
+        const room = Math.min(wide - (rows > 1 ? 32 : 8), 160);
+        items.forEach(li => { li.style.width = `${room}px`; });
+        const tops = [];
+        let y = 34;
+        for (let r = 0; r < rows; r++) { tops.push(y); y += Math.max(...items.slice(r * many, (r + 1) * many).map(li => li.offsetHeight)) + 26; }
+        const spots = all.map((_, i) => { const r = Math.floor(i / many), q = r % 2 ? many - 1 - i % many : i % many; return [wide * (q + .5), tops[r]]; });
+        items.forEach((li, i) => { li.style.left = `${spots[i][0]}px`; li.style.top = `${spots[i][1] - (all[i].big ? 23 : 17)}px`; });
+        list.style.height = `${y - 20}px`;
+        svg.setAttribute('width', w);
+        svg.setAttribute('height', y - 20);
+        svg.replaceChildren();
+        spots.slice(1).forEach((b, i) => {
+          const a = spots[i], free = all[i].id === 'lance';
+          if (Math.abs(b[0] - a[0]) < 1) { // down to the next row, around the words
+            const g = a[0] > w / 2 ? 1 : -1, o = a[0] + g * (wide / 2 - 3), r = 7;
+            svg.createSvg('path', { attr: { d: `M${a[0] + g * 29} ${a[1]}H${o - g * r}Q${o} ${a[1]} ${o} ${a[1] + r}V${b[1] - r}Q${o} ${b[1]} ${o - g * r} ${b[1]}H${b[0] + g * 31}m${g * 8} -6l${-g * 8} 6l${g * 8} 6` } });
+            return;
+          }
+          const g = Math.sign(b[0] - a[0]), x = b[0] - g * 31;
+          svg.createSvg('path', { attr: { d: `M${a[0] + g * 29} ${a[1]}H${x}`, ...(free && { 'stroke-dasharray': '1 7' }) } });
+          if (!free) svg.createSvg('path', { attr: { d: `M${x - g * 8} ${a[1] - 6}L${x} ${a[1]}L${x - g * 8} ${a[1] + 6}` } });
+        });
+      }
+      const w = stage.clientWidth, h = stage.offsetHeight;
+      night.replaceChildren();
+      night.setAttribute('width', w);
+      night.setAttribute('height', h);
+      const groups = [0, 1, 2, 3].map(i => night.createSvg('g', i ? { cls: ['is-star', `is-star-${i}`] } : {}));
+      for (const [tag, attr, group] of nightSky(w, h)) groups[group].createSvg(tag, { attr });
+    };
+  }
+
+  /* -- the metro: a line for each story, like a timetable -- */
+  startMetro(stage) {
+    const cols = stage.createDiv({ cls: 'lh-start-cols' });
+    for (const stories of [['wakfu'], ['dofus', 'lance', 'monster']]) {
+      const col = cols.createDiv();
+      for (const c of stories) {
+        const line = col.createEl('section', { cls: `lh-start-line of-${c}` });
+        const head = line.createDiv({ cls: 'lh-start-line-head' });
+        head.createSpan({ cls: 'lh-start-badge', text: STORIES[c][2], attr: { 'aria-hidden': 'true' } });
+        const words = head.createDiv();
+        words.createEl('h2', { text: tr(STORIES[c][0]) });
+        words.createEl('p', { text: tr(STORIES[c][1]) });
+        const list = line.createEl('ol');
+        for (const w of wayOf(c)) {
+          if (w.stop) {
+            const box = list.createEl('li', { cls: 'is-coming is-change', attr: { 'data-n': '⇄' } }).createDiv();
+            box.createEl('b', { text: tr(STOPS[w.stop][3]) });
+            this.startSay(box.createDiv(), STOPS[w.stop][1], STOPS[w.stop][2]);
+            continue;
+          }
+          const li = list.createEl('li', { cls: 'is-coming' + (w.big ? ' is-big' : '') + (w.id === 'lance' ? ' is-free' : ''), attr: { 'data-n': w.n || '•' } }), box = li.createDiv({ attr: { 'data-work': w.id } }), row = box.createDiv({ cls: 'lh-start-row' });
+          this.startTitle(row, w);
+          this.startMark(row, w);
+          row.createSpan({ cls: 'lh-start-facts', text: tr(w.facts) });
+          this.startPills(box, w);
+        }
+      }
+    }
+  }
+
+  /* -- one at a time: a big card, back and next -- */
+  startOne(stage, at) {
+    const story = Object.keys(STORIES).find(c => wayOf(c).some(w => spotIn(w) === at)), all = wayOf(story), i = all.findIndex(w => spotIn(w) === at), one = all[i], next = all[i + 1];
+    const page = stage.createDiv({ cls: `lh-start-one of-${story}` }), pick = page.createDiv({ cls: 'lh-start-pick' });
+    for (const c in STORIES) {
+      const b = pick.createEl('button', { cls: `of-${c}`, text: tr(STORIES[c][0]), attr: { 'aria-pressed': String(c === story), 'data-story': c } });
+      b.onclick = () => { this.startBack = null; this.startGo(['one', (this.startKept || {})[c] || spotIn(wayOf(c)[0])], `[data-story="${c}"]`); };
+    }
+    this.startKept = { ...this.startKept, [story]: at }; // each story stays where it was left
+    const card = page.createDiv({ cls: 'lh-start-hero' + (one.stop ? ' is-stop' : ''), attr: { 'aria-live': 'polite' } });
+    card.style.setProperty('--way', String(this.startWay || 1));
+    if (one.stop) {
+      card.createEl('h2', { text: tr(STOPS[one.stop][0]) });
+      this.startSay(card.createEl('p'), STOPS[one.stop][1], STOPS[one.stop][2]);
+    } else {
+      if (one.n) this.startNumber(card, one.n);
+      card.createEl('h2', { text: tr(one.title) });
+      card.createSpan({ cls: 'lh-start-facts', text: tr(one.facts) });
+      const near = goesWith(one.id, true);
+      if (near.length) {
+        const why = card.createDiv({ cls: 'lh-start-why' });
+        why.createEl('b', { text: tr('Goes with') });
+        for (const [w, text] of near) { const row = why.createDiv(); this.startLink(row, w.id, 'lh-start-pill', true); row.createSpan({ text: tr(text) }); }
+      }
+      const file = this.app.metadataCache.getFirstLinkpathDest(one.note, '');
+      if (file) card.createEl('button', { cls: 'lh-start-note', text: tr('Open the note'), attr: { 'data-lore': file.path } }).onclick = () => this.openNote(file.path);
+    }
+    if (all.length > 1) {
+      const dots = page.createDiv({ cls: 'lh-start-dots', attr: { role: 'img', 'aria-label': tr('{0} of {1}', i + 1, all.length) } });
+      all.forEach((_, n) => dots.createEl('i', { cls: n < i ? 'is-done' : n === i ? 'is-now' : '' }));
+      const nav = page.createDiv({ cls: 'lh-start-nav' });
+      for (const [text, by] of [['Back', -1], ['Next', 1]]) {
+        const b = nav.createEl('button', { text: tr(text), attr: { 'data-by': by } });
+        b.disabled = !all[i + by];
+        b.onclick = () => { this.startWay = by; this.startBack = null; this.startGo(['one', spotIn(all[i + by])], `[data-by="${by}"]`); };
+      }
+    }
+    page.createEl('p', { cls: 'lh-start-next', text: next ? tr('Next: {0}', next.stop ? tr('a hint about Dofus') : tr(next.title)) : all.length > 1 ? tr('This is the end of this story.') : tr(STORIES[story][1]) });
+    if (this.startBack && this.startBack !== at) {
+      const from = this.startBack, was = workAt(from);
+      page.createEl('button', { cls: 'lh-start-back', text: tr('Return to: {0}', was ? tr(was.title) : tr('a hint about Dofus')) }).onclick = () => { this.startBack = null; this.startWay = -1; this.startGo(['one', from], '[data-by="1"], .lh-start-pick [aria-pressed="true"]'); };
+    }
+  }
+
+  /* -- two questions, and an own list -- */
+  startAsk(stage, at) {
+    const [first, kind] = at.split('.'), page = stage.createDiv({ cls: 'lh-start-ask' });
+    const ask = (title, now, make, ways) => {
+      const set = page.createEl('fieldset');
+      set.createEl('legend', { text: tr(title) });
+      const row = set.createDiv({ cls: 'lh-start-answers' });
+      for (const [id, name, text] of ways) {
+        const b = row.createEl('button', { attr: { 'aria-pressed': String(id === now), 'data-answer': id } });
+        b.createEl('b', { text: tr(name) });
+        b.createSpan({ text: tr(text) });
+        b.onclick = () => this.startGo(['ask', make(id)], `[data-answer="${id}"]`);
+      }
+    };
+    ask('Where do you want to begin?', first, id => `${id}.${kind}`, [['w', 'Wakfu', 'Yugo and his friends'], ['d', 'Dofus', 'Kerubim and his shop of treasures']]);
+    ask('What do you like?', kind, id => `${first}.${id}`, [['all', 'Watching and reading', 'Series, films, comics and manga'], ['see', 'Only watching', 'No comics, no manga']]);
+    const wanted = w => kind === 'all' || w.kind === 'w', mine = myList(at), box = page.createDiv({ cls: 'lh-start-mine' });
+    box.createEl('h2', { text: tr('Your list: {0} works', mine.length) });
+    const list = box.createEl('ol');
+    mine.forEach(({ work, why }, i) => {
+      if (i) this.startArrow(list);
+      const li = list.createEl('li', { cls: `is-coming of-${work.c}`, attr: { 'data-work': work.id } });
+      this.startNumber(li, i + 1);
+      const words = li.createDiv();
+      this.startTitle(words, work);
+      words.createSpan({ cls: 'lh-start-facts', text: tr(work.facts) });
+      if (why) words.createSpan({ cls: 'lh-start-because', text: tr(why) });
+      this.startPills(words, work, wanted);
+    });
+    stage.createEl('h2', { cls: 'lh-start-side', text: tr('On the side, whenever you like') });
+    this.startBoxes(stage, ['lance', 'monster'], wanted);
+  }
+
   drawSubjects(inner) {
     inner.createEl('h2', { text: tr('Look something up') });
     const tiles = inner.createDiv({ cls: 'lh-tiles' });
@@ -3390,7 +4080,7 @@ class LoreTree {
 const PAGES = '.lore-home, .lore-timeline, .lore-map, .lore-mysteries, .lore-calendar, .lore-connections, .lore-side, .lore-peek, .lore-find, .markdown-reading-view';
 /** Here somebody types, or it is about the works and the vault itself. The editing view of Obsidian must never be touched,
     and it takes its box of properties along from the reading view. */
-const LEAVE = '.lore-door, .cm-editor, .metadata-container, [contenteditable="true"], .lh-reading, .lh-news, .lt-tour, .lh-tour, input, textarea, select, script, style';
+const LEAVE = '.lore-door, .cm-editor, .metadata-container, [contenteditable="true"], .lh-reading, .lh-news, .lh-start, .lt-tour, .lh-tour, input, textarea, select, script, style';
 const INLINE = new Set(['A', 'STRONG', 'EM', 'B', 'I', 'MARK', 'SMALL', 'SPAN', 'CODE', 'SUP']);
 const hasWords = el => [...el.childNodes].some(n => n.nodeType === 3 && n.data.trim());
 
@@ -3596,6 +4286,24 @@ class Flight {
 
 /* ---- The window behind every Share button. Nothing is sent by this plugin: it copies, saves, or opens the phone's own window ---- */
 
+/** The line at the bottom of every shared picture. */
+function cardFoot(g, W, H, PAD, hue, credit = '') {
+  const inner = H - 92, plain = '"Segoe UI", system-ui, Roboto, sans-serif', proud = lang === 'ru' ? plain : `"Trebuchet MS", ${plain}`;
+  g.fillStyle = hue('line');
+  g.fillRect(PAD, inner, W - PAD * 2, 2);
+  g.font = `700 28px ${proud}`;
+  g.fillStyle = hue('accent');
+  g.fillText('KrosmozLorePoint', PAD, inner + 54);
+  const after = PAD + g.measureText('KrosmozLorePoint').width + 24;
+  const small = [tr('Fan project'), tr('Text: CC BY-SA 4.0'), credit && tr('Picture: {0}', credit)].filter(Boolean).join('  ·  ');
+  let size = 22;
+  do g.font = `400 ${size}px ${plain}`; while (g.measureText(small).width > W - PAD - after && --size > 12);
+  g.fillStyle = hue('soft');
+  g.textAlign = 'right';
+  g.fillText(small, W - PAD, inner + 53);
+  g.textAlign = 'left';
+}
+
 /** Draws the card. `card`: { title, tag, say, summary, fact, photo, credit }; `hue`: name of a colour -> colour. */
 function drawCard(canvas, card, hue) {
   const W = 1200, PAD = 60, FOOT = 92, g = canvas.getContext('2d');
@@ -3638,26 +4346,14 @@ function drawCard(canvas, card, hue) {
     g.drawImage(photo, PAD + (wide - w) / 2, (inner - h) / 2, w, h);
   }
   for (const p of parts) { g.font = p.font; g.fillStyle = hue(p.colour); g.fillText(p.line, p.x, top + p.y); }
-  g.fillStyle = hue('line');
-  g.fillRect(PAD, inner, W - PAD * 2, 2);
-  g.font = `700 28px ${proud}`;
-  g.fillStyle = hue('accent');
-  g.fillText('KrosmozLorePoint', PAD, inner + 54);
-  const after = PAD + g.measureText('KrosmozLorePoint').width + 24;
-  const small = [tr('Fan project'), tr('Text: CC BY-SA 4.0'), card.credit && tr('Picture: {0}', card.credit)].filter(Boolean).join('  ·  ');
-  let size = 22;
-  do g.font = `400 ${size}px ${plain}`; while (g.measureText(small).width > W - PAD - after && --size > 12);
-  g.fillStyle = hue('soft');
-  g.textAlign = 'right';
-  g.fillText(small, W - PAD, inner + 53);
-  g.textAlign = 'left';
+  cardFoot(g, W, H, PAD, hue, card.credit);
 }
 
 class ShareBox extends Modal {
-  /** `path`: the note it is about; `say`: a sentence of a game, shown in place of summary and facts; `n`: the number of the fact to begin with. */
-  constructor(plugin, spot, title, { path = '', say = '', n = '' } = {}) {
+  /** `path`: the note it is about; `say`: a sentence of a game, shown in place of summary and facts; `more`: a long list that only "Copy text" takes; `paint`: draws a picture of its own, such as the map of "Where to start"; `n`: the number of the fact to begin with. */
+  constructor(plugin, spot, title, { path = '', say = '', more = '', paint = null, n = '' } = {}) {
     super(plugin.app);
-    Object.assign(this, { plugin, spot, title, path, say, n: String(n), facts: [], summary: '', tag: '', figure: null, photo: null, opened: new Set() });
+    Object.assign(this, { plugin, spot, title, path, say, more, paint, n: String(n), facts: [], summary: '', tag: '', figure: null, photo: null, opened: new Set() });
     this.with = { photo: true, summary: !n };
   }
 
@@ -3726,7 +4422,7 @@ class ShareBox extends Modal {
       door.onclick = () => { for (let i = 0, all; i < 9 && (all = secrets()).length; i++) for (const one of all) this.opened.add(one.id); this.drawAll(); this.focus('picture'); };
     } else {
       const canvas = show.createEl('canvas', { attr: { role: 'img', 'aria-label': shareText(card, this.link()) } }), style = doc.defaultView.getComputedStyle(el);
-      drawCard(canvas, card, name => style.getPropertyValue('--f-' + name).trim());
+      if (this.paint) this.paint(canvas); else drawCard(canvas, card, name => style.getPropertyValue('--f-' + name).trim());
       this.made = new Promise((done, no) => canvas.toBlob(blob => blob ? done(blob) : no(new Error('No picture')), 'image/png'));
       this.made.catch(() => {});
     }
@@ -3759,7 +4455,7 @@ class ShareBox extends Modal {
     const go = el.createDiv({ cls: 'lore-share-do' });
     button(go, 'link', 'link', 'Copy link', () => this.plugin.copy(this.link(), text => this.did('link', text), tr('The link is copied. It opens this page in a browser.')), phone ? '' : 'is-main');
     rest.push(button(go, 'picture', 'image', 'Copy picture', () => this.copyPicture(view)));
-    rest.push(button(go, 'text', 'copy', 'Copy text', () => this.plugin.copy(shareText(card, this.link()), text => this.did('text', text), tr('The text is copied, with the link.'))));
+    rest.push(button(go, 'text', 'copy', 'Copy text', () => this.plugin.copy(shareText({ ...card, more: this.more }, this.link()), text => this.did('text', text), tr('The text is copied, with the link.'))));
     rest.push(button(go, 'save', 'download', 'Save picture', () => this.save(doc)));
     for (const b of rest) b.disabled = !!shut;
     this.sayEl = el.createEl('p', { cls: 'lore-share-say', attr: { role: 'status' } });
@@ -3977,7 +4673,7 @@ class LoreHome extends LorePlugin {
       if (!asking) this.toggleMark(file.path);
       return true;
     } });
-    for (const [id, name] of [['guide', 'Open the guide'], ['games', 'Open the mini-games'], ['who', 'Who am I?'], ['guess', 'One fact at a time'], ['choose', 'Choose one']]) this.addCommand({ id, name: tr(name), callback: () => this.goPlay(id) });
+    for (const [id, name] of [['guide', 'Open the guide'], ['start', 'Open "Where to start"'], ['games', 'Open the mini-games'], ['who', 'Who am I?'], ['guess', 'One fact at a time'], ['choose', 'Choose one']]) this.addCommand({ id, name: tr(name), callback: () => this.goPlay(id) });
     this.ownButtons = new Map(OWN.map(([play, icon, , text]) => [this.addRibbonIcon(icon, tr(text), () => this.goPlay(play)), ownPlace(play)]));
     for (const what of ['lore-play', 'lore-tour']) this.registerEvent(workspace.on(what, () => this.nameTour()));
     this.addCommand({ id: 'search', name: tr('Search the lore'), callback: () => this.search() });
@@ -4071,7 +4767,7 @@ class LoreHome extends LorePlugin {
       button('search', tr('Search the lore'), () => this.search(), 'lh-fresh-search');
       for (const [id, icon] of ready) {
         button(icon, tr(SHORT[id]), () => this.openHere(id, leaf));
-        if (id === VIEW) button('book-open', tr('Guide'), () => this.openHere(VIEW, leaf, 'guide'));
+        if (id === VIEW) for (const [play, icon, name] of OWN.slice(0, 2)) button(icon, tr(name), () => this.openHere(VIEW, leaf, play));
       }
       button('gamepad-2', tr('Mini-games'), () => this.openHere(VIEW, leaf, 'games'));
     }

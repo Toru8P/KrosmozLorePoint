@@ -22,13 +22,46 @@ test('the buttons keep their order in every language', () => {
 });
 
 test('the guide and the mini-games have their own buttons, and the guide leads to every plugin', () => {
-  assert.ok(L.placeOf('lore-home') < L.ownPlace('guide') && L.ownPlace('guide') < L.placeOf(L.LORE[0][0]));
+  assert.ok(L.placeOf('lore-home') < L.ownPlace('guide') && L.ownPlace('guide') < L.ownPlace('start') && L.ownPlace('start') < L.placeOf(L.LORE[0][0]));
   const pages = L.LORE.filter(p => p[0] !== 'lore-report'); // Lore Report stands apart, after everything else
   assert.ok(L.ownPlace('games') > L.placeOf(pages.at(-1)[0]) && L.ownPlace('games') < L.placeOf('dataview'));
-  assert.deepEqual(['', 'facts', 'guide', 'games', 'who', 'guess', 'choose'].map(L.ownOf), ['', '', 'guide', 'games', 'games', 'games', 'games']);
-  assert.deepEqual(L.WISHES.map(w => w[0]).sort(), [...L.LORE.map(p => p[0]), 'search', 'games'].sort());
+  assert.deepEqual(['', 'facts', 'guide', 'start', 'games', 'who', 'guess', 'choose'].map(L.ownOf), ['', '', 'guide', 'start', 'games', 'games', 'games', 'games']);
+  for (const [play] of L.OWN) assert.ok(Number.isInteger(L.ownPlace(play)), play); // the style "order" takes whole numbers only
+  assert.deepEqual(L.WISHES.map(w => w[0]).sort(), [...L.LORE.map(p => p[0]), 'search', 'start', 'games'].sort());
   for (const text of [...L.OWN.flatMap(o => o.slice(2)), ...L.WISHES.flatMap(w => w.slice(1, 3)), ...L.KNOW.flatMap(k => k.slice(1)), ...L.TRUST.flat()]) assert.ok(L.WORDS[text], text);
   for (const page of ['index', 'fr', 'ru']) for (const [, , , at] of L.WISHES) if (at) assert.ok(read(`docs/${page}.html`).includes(`id="${at}"`), page + ' ' + at);
+});
+
+test('where to start: every work has its note, its words and a place', () => {
+  const notes = new Set(fs.readdirSync(path.join(VAULT, 'Sources'), { recursive: true }).map(f => path.basename(String(f), '.md')));
+  for (const w of L.WORKS) { assert.ok(notes.has(w.note), w.note); for (const text of [w.title, w.short, w.facts]) assert.ok(L.WORDS[text], text); }
+  for (const text of [...L.WORK_LINKS.map(l => l[2]), ...Object.values(L.STORIES).flatMap(s => s.slice(0, 2)), ...Object.values(L.STOPS).flatMap(s => [s[0], s[1], s[3]]), ...L.START_VIEWS.map(v => v[1])]) assert.ok(L.WORDS[text], text);
+  for (const [a, b] of L.WORK_LINKS) assert.ok(L.WORKS.some(w => w.id === a) && L.WORKS.some(w => w.id === b), `${a} ${b}`);
+  assert.equal(L.WORKS.find(w => w.id === 'ova').n, 12); // the hints name these two numbers
+  assert.equal(L.WORKS.find(w => w.id === 'wave').n, 17);
+  assert.deepEqual(['', 'zzz', 'sky', 'one:ova', 'one:stop-ova', 'one:zzz', 'ask:d.see', 'ask:x'].map(L.startSpot), [['trail', ''], ['trail', ''], ['sky', ''], ['one', 'ova'], ['one', 'stop-ova'], ['one', 's1'], ['ask', 'd.see'], ['ask', 'w.all']]);
+});
+
+test('where to start: the own list puts Dofus where it helps, and nothing comes twice', () => {
+  for (const answers of ['w.all', 'w.see', 'd.all', 'd.see']) {
+    const ids = L.myList(answers).map(l => l.work.id);
+    assert.equal(new Set(ids).size, ids.length, answers);
+    assert.ok(ids.indexOf('kerubim') >= 0 && ids.indexOf('kerubim') < ids.indexOf('ova'), answers);
+    if (answers.endsWith('all')) assert.ok(ids.indexOf('welsh') < ids.indexOf('wave'), answers); else assert.ok(L.myList(answers).every(l => l.work.kind === 'w'), answers);
+  }
+  assert.equal(L.startText('trail', '').split('\n').filter(l => /^(\d+\.|-) /.test(l)).length, L.WORKS.length);
+  assert.ok(L.startText('sky', '').includes('Watch The Treasures of Kerubim before number 12.'));
+});
+
+test('where to start: the shared picture is the map, with every work of the view on it', () => {
+  for (const [view, at, wanted] of [['trail', '', 24], ['sky', '', 24], ['metro', '', 24], ['one', 'ova', 1], ['one', 'stop-wave', 1], ['ask', 'd.see', 14]]) {
+    const said = [], canvas = { getContext: () => new Proxy({ measureText: text => ({ width: text.length * 11 }), fillText: (text, x, y) => { assert.ok(x >= 0 && x <= 1200 && y > 0 && y < canvas.height, `${view}: ${text}`); said.push(text); } }, { get: (all, key) => all[key] || (() => {}), set: () => true }) };
+    L.drawStartMap(canvas, view, at, name => name);
+    assert.ok(canvas.height >= 630 && canvas.height < 2600, `${view} ${canvas.height}`);
+    const numbers = said.filter(text => /^(\d+|•)$/.test(text)).length;
+    assert.ok(numbers >= wanted, `${view} ${numbers}`);
+    assert.ok(said.includes('KrosmozLorePoint'));
+  }
 });
 
 test('both settings start switched on and remember a no', () => {
