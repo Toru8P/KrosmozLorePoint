@@ -18,6 +18,8 @@ summary: "Rescue a Bontarian spy and plant false papers"
 
 > A quest of [[DOFUS (MMORPG)|DOFUS]], in version 2.7.6 of August 2012.
 
+*Read in: [Русский](<../Translations/ru/The Hunt for Red Octolliard (quest) (ru).md>)*
+
 ## The quest
 
 | The reason | What you are asked to do | What you get |

@@ -18,6 +18,8 @@ summary: "Discover what the Fogornleg Horn can really do"
 
 > A quest of [[DOFUS (MMORPG)|DOFUS]], in version 2.7.6 of August 2012.
 
+*Read in: [Русский](<../Translations/ru/A Dark Power (quest) (ru).md>)*
+
 ## The quest
 
 | The reason | What you are asked to do | What you get |

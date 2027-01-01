@@ -3,7 +3,7 @@ tags: [transcription]
 type: transcription
 kind: document
 work: "[[Wakfu TCG]]"
-part: "Short texts at the bottom of the cards, sets 1 to 7"
+part: "Short texts at the bottom of the cards, sets 1 to 7 and the Dofus Collection"
 place: ["[[World of Twelve]]"]
 when: "Many times"
 date: 2009
@@ -19,11 +19,11 @@ summary: "Small facts about people and places from the short texts on the cards 
 ---
 # Lore Told by the Wakfu TCG Cards
 
-> Many cards of the [[Wakfu TCG]] have a short text at the bottom. Most are jokes. 34 of them say something about the world.
+> Many cards of the [[Wakfu TCG]] have a short text at the bottom. Most are jokes. 39 of them say something about the world.
 
 ## What it is
 
-The game has about 1,585 cards. We read 397 of them, chosen by name: people, Protectors, Dofus, places and events. The texts are French. The cards are by Ankama, and a fan site keeps them all.
+The seven sets have about 1,500 cards. We read 397 of them, chosen by name: people, Protectors, Dofus, places and events. We also read all 100 cards of the Dofus Collection, and 95 of those are only jokes or tips. The texts are French. The cards are by Ankama, and two fan sites keep them.
 
 The cards mix the eras. A card seldom says when something happened, so we write Unknown for the time. A joke or a play on words is no proof against a text of the games.
 
@@ -65,6 +65,11 @@ The cards mix the eras. A card seldom says when something happened, so we write 
 | [Bakkaluffy](https://www.wtcg-return.fr/cartes/chaos-dogrest/bakkaluffy) | Ogrest's Chaos | He was the [[Xelors\|Xelor]] champion in the Tournament of the Twelve | fact |
 | [Village des Zoths](https://www.wtcg-return.fr/cartes/otomai/village-des-zoths) | Otomai | The [[Zoths]] seem to have been lost on their island for a very long time | rumour |
 | [Papris, Roi des Flaqueux](https://www.wtcg-return.fr/cartes/amakna/papris-roi-des-flaqueux) | Amakna | He was a close friend of somebody called Pavu, until they lost sight of each other | joke |
+| [Anneau de Bouze le Clerc](https://www.lotusnoir.info/wakfu/cartes/anneau-de-bouze-le-clerc/DOF/DOF79/) | Dofus Collection | In WAKFU, the best known descendant of Bouze le Clerc is Bouze XII, the pope of [[Bonta]] | fact |
+| [Bony Parcoeur](https://www.lotusnoir.info/wakfu/cartes/bony-parcoeur/DOF/DOF62/) | Dofus Collection | Robbed the bank of [[Astrub]] with Klaïd Barreau and ended up in prison | fact |
+| [Shika Ingalss](https://www.lotusnoir.info/wakfu/cartes/shika-ingalss/DOF/DOF61/) | Dofus Collection | Farle Ingalsse is her husband: see [[Farle and Shika Ingalsse]] | fact |
+| [Nomekop le Crapoteur](https://www.lotusnoir.info/wakfu/cartes/nomekop-le-crapoteur/DOF/DOF57/) | Dofus Collection | [[Nomekop]] spent his childhood in the fields of a place called Dzibi | joke |
+| [Crocabulia](https://www.lotusnoir.info/wakfu/cartes/crocabulia/DOF/DOF38/) | Dofus Collection | The horn of [[Crocabulia]] is said to have strange powers, and nobody has found out which | rumour |
 
 ## Not known
 
@@ -73,3 +78,4 @@ The cards mix the eras. A card seldom says when something happened, so we write 
 ## Sources
 
 - [Wakfu TCG Return: list of sets](https://www.wtcg-return.fr/extensions/liste), a fan site with every card
+- [Lotus Noir: Dofus Collection](https://www.lotusnoir.info/wakfu/editions/Dofus-Collection/), a site for card players: all 100 cards of this set, read on 1 January 2027

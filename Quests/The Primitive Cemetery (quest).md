@@ -4,8 +4,8 @@ type: quest
 aliases: []
 name_en: "The Primitive Cemetery"
 name_fr: "Le cimetière primitif"
-name_ru: "[!] The Primitive Cemetery"
-name_ru_from: "mail.ru"
+name_ru: "Древнее кладбище"
+name_ru_from: "ours"
 work: "[[DOFUS (MMORPG)]]"
 part: "Koalak Mountain"
 when: "No year given"
@@ -17,6 +17,8 @@ summary: "Make a brew to free the Koalaks and taste it"
 # The Primitive Cemetery
 
 > A quest of [[DOFUS (MMORPG)|DOFUS]], in version 2.7.6 of August 2012.
+
+*Read in: [Русский](<../Translations/ru/The Primitive Cemetery (quest) (ru).md>)*
 
 ## The quest
 
@@ -42,7 +44,7 @@ The hero comes back to life at the Phoenix of the Primitive Cemetery. Warko late
 
 In French the quest is called Le cimetière primitif. French: 'les Sadidettes' in Skeunk's service.
 
-In Mail.ru's Russian, which is full of jokes, it is called [!] The Primitive Cemetery. See [[DOFUS in Russian (Mail.Ru)]].
+The Russian game by Mail.ru has no translation of this quest. See [[DOFUS in Russian (Mail.Ru)]].
 
 ## Sources
 

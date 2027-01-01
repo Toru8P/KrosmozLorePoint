@@ -18,6 +18,8 @@ summary: "Round up mother Pingwins for Ken Tucky and learn why"
 
 > A quest of [[DOFUS (MMORPG)|DOFUS]], in version 2.7.6 of August 2012.
 
+*Read in: [Русский](<../Translations/ru/The March of the Emperor (quest) (ru).md>)*
+
 ## The quest
 
 | The reason | What you are asked to do | What you get |

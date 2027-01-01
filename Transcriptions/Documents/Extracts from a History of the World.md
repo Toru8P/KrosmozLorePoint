@@ -43,6 +43,7 @@ None found.
 
 ## Why it matters
 
+- It gives the year of the [[Creation of the Primordial Dofus]] as about -200. The timeline of Ankama says -211. It tells the older story of the eggs: see [[The Primordial Dofus now come before their dragons]].
 - The years are compared in [[Year Ogrest began gathering the Dofus]] and [[Year the Chaos began]].
 - The world is called the World of Ten here for the earliest times.
 

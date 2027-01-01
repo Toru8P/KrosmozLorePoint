@@ -299,18 +299,27 @@ class Leaf {
 let chosen = ''; // the language picked on a note; until then it is the language of the page
 let tongues = null; // [[code, its own name, Set of the notes that have it]]
 
-/** Which languages a note has, and its text in the one to show: { code, have, by, text }. */
-async function inTongue(path) {
-  if (!tongues) tongues = (await load('translated')).map(([code, name, paths]) => [code, name, new Set(paths)]);
-  const have = tongues.filter(([, , paths]) => paths.has(path)), code = [chosen, language()].find(c => c === 'en' || have.some(([one]) => one === c)) || 'en';
-  if (code === 'en') return { code, have };
+/** All notes in one language: Map of the path and [who translated it, the text]. Empty when there are none. */
+async function inLanguage(code) {
+  if (!tongues) tongues = (await load('translated')).map(([one, name, paths]) => [one, name, new Set(paths)]);
+  if (!tongues.some(([one]) => one === code)) return new Map();
   const part = 'translated-' + code;
   if (!parts.has(part)) {
     const got = load(part).then(rows => new Map(rows.map(([to, ...rest]) => [to, rest])));
     got.catch(() => parts.delete(part));
     parts.set(part, got);
   }
-  const [by, text] = (await parts.get(part)).get(path) || [];
+  return parts.get(part);
+}
+/** The same for a plugin: [[path, text]]. */
+const told = async code => [...await inLanguage(code)].map(([path, [, text]]) => [path, text]);
+
+/** Which languages a note has, and its text in the one to show: { code, have, by, text }. */
+async function inTongue(path) {
+  await inLanguage('');
+  const have = tongues.filter(([, , paths]) => paths.has(path)), code = [chosen, language()].find(c => c === 'en' || have.some(([one]) => one === c)) || 'en';
+  if (code === 'en') return { code, have };
+  const [by, text] = (await inLanguage(code)).get(path) || [];
   return { code: text ? code : 'en', have, by, text };
 }
 
@@ -450,7 +459,7 @@ addEventListener('storage', ev => { // the reader picked another game in a secon
 /* ------------------------------------------------------------------ Obsidian, as far as the plugins know it */
 
 const app = window.app = {
-  website: { base: location.origin + location.pathname, keepBox, facts: () => load('facts') },
+  website: { base: location.origin + location.pathname, keepBox, facts: () => load('facts'), told },
   metadataCache: {
     resolvedLinks, on: () => null,
     getFileCache: file => ({ frontmatter: props.get(file.path) || {}, embeds: shown.get(file.path) || [] }),

@@ -18,6 +18,8 @@ summary: "Free a dead sailor's soul to learn where the loot is"
 
 > A quest of [[DOFUS (MMORPG)|DOFUS]], in version 2.7.6 of August 2012.
 
+*Read in: [Русский](<../Translations/ru/He Wants to Be Buried at Sea (quest) (ru).md>)*
+
 ## The quest
 
 | The reason | What you are asked to do | What you get |

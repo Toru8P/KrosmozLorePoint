@@ -53,6 +53,7 @@ With the [[Great Goddess]] he danced and created the [[Krosmoz]]. Their second d
 | 4 | A legend in a DOFUS book says he created the universe as an egg to prove his love | [[Great Dragon]], [[Great Goddess]] | Love | Unknown | official | [On Wakfu](https://api.dofusdb.fr/documents/192) (DOFUS book, via DofusDB) |
 | 5 | The wiki counts his children as the twelve Eliatropes and dragons of the Council, among them [[Yugo]] and [[Adamai]] | [[Great Dragon]] | Unknown | Unknown | reported | [Krosmoz wiki FR: Grand Dragon](https://krosmoz.fandom.com/fr/wiki/Grand_Dragon) |
 | 6 | One of the Mysteries says that the great Cosmic Dragon, in love with the Goddess, left her a Dofus with a blue heart and a shell. All mortals live on the shell | [[Great Dragon]], [[Great Goddess]] | Love | Unknown | official | [[Islands of Wakfu]] (2011) game text, the Mysteries |
+| 7 | He laid six more eggs, the [[Primordial Dofus]], one for each element, one for darkness and one for light | [[Great Dragon]] | Unknown | A few millennia after he met the [[Great Goddess]] | official | [Ankama: All About the Primordial Dofus, 0:29](https://www.youtube.com/watch?v=gFc6ZuvnvTk&t=29s) |
 
 ## Documents
 
@@ -68,7 +69,7 @@ French: Grand Dragon. Do not confuse with the [[Primordial Dofus]] dragons.
 
 ## Changes by version
 
-None found.
+[[The Primordial Dofus now come before their dragons]]
 
 ## Canon conflicts
 
@@ -89,3 +90,4 @@ None found.
 - [krosmoz.com: Les Premiers Nés](http://web.archive.org/web/2016/http://www.krosmoz.com/fr/3-primitive/2-odyssee-eliatropes/11-premiers-nes)
 - [On Wakfu](https://api.dofusdb.fr/documents/192) (DOFUS book, via DofusDB)
 - [Krosmoz wiki FR: Grand Dragon](https://krosmoz.fandom.com/fr/wiki/Grand_Dragon)
+- [Ankama: All About the Primordial Dofus](https://www.youtube.com/watch?v=gFc6ZuvnvTk), official video of 30 October 2026

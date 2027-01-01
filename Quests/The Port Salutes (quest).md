@@ -18,6 +18,8 @@ summary: "Join a battle for the road to the port"
 
 > A quest of [[DOFUS (MMORPG)|DOFUS]], in version 2.7.6 of August 2012.
 
+*Read in: [Русский](<../Translations/ru/The Port Salutes (quest) (ru).md>)*
+
 ## The quest
 
 | The reason | What you are asked to do | What you get |

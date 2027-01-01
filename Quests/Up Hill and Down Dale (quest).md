@@ -18,6 +18,8 @@ summary: "Check that Incarnam's sentries are awake"
 
 > A quest of [[DOFUS (MMORPG)|DOFUS]], in version 2.7.6 of August 2012.
 
+*Read in: [Русский](<../Translations/ru/Up Hill and Down Dale (quest) (ru).md>)*
+
 ## The quest
 
 | The reason | What you are asked to do | What you get |

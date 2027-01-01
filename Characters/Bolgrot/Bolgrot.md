@@ -57,6 +57,7 @@ His birth threw the Primordial Dofus out of rhythm. Grown strong he terrorised [
 | 7 | Ereziah says Aguabrial does not consider Bolgrot his son | [[Aguabrial]], [[Bolgrot]], [[Ereziah Melkewel]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Doomin and Dragons](https://dofuswiki.fandom.com/wiki/Doomin_and_Dragons) (game text copied on the Dofus Wiki) |
 | 8 | Meriana says Bolgrot is long dead, but his immortal soul keeps seeking rebirth and was locked away in another dimension | [[Bolgrot]], [[Meriana]] | So that he could never harm anyone again | Unknown | reported | [DOFUS quest dialogue: Doomin and Dragons](https://dofuswiki.fandom.com/wiki/Doomin_and_Dragons) (game text copied on the Dofus Wiki) |
 | 9 | A dragon who dies without making a [[Dofus]] cannot be born again and stays stuck between the worlds. That was the fate of Bolgrot | [[Bolgrot]] | He left no Dofus | After [[Rykke Errel]] defeated him | official | WAKFU 1.80 game text, talk of Otomai ([WAKFU](https://www.wakfu.com/)) |
+| 10 | His egg is not the [[Turquoise Dofus]] and has no name | [[Bolgrot]] | Unknown | Unknown | staff | [Krosmoz Corner 2, 7:49](https://www.youtube.com/watch?v=al4tlqfVRxk&t=469s), see [[Amélie on primordial, minor and fake Dofus]] |
 
 ## Documents
 
@@ -94,3 +95,4 @@ None found.
 - [WAKFU wiki.gg: Timeline](https://wakfu.wiki.gg/wiki/Timeline)
 - [DOFUS quest dialogue: Fire Extinction](https://dofuswiki.fandom.com/wiki/Fire_Extinction) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: Doomin and Dragons](https://dofuswiki.fandom.com/wiki/Doomin_and_Dragons) (game text copied on the Dofus Wiki)
+- [Isthos on YouTube: Krosmoz Corner, Episode 2](https://www.youtube.com/watch?v=al4tlqfVRxk), a stream of Ankama with an English voice

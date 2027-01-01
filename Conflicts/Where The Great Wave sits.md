@@ -8,7 +8,7 @@ version_a: "It follows season 4"
 source_a: "[Krosmoz wiki (FR): Wakfu la grande vague](https://krosmoz.fandom.com/fr/wiki/Wakfu_la_grande_vague); [Ankama Shop: La Grande Vague vol. 2](https://www.ankama-shop.com/en/wakfu/4341-wakfu-manga-la-grande-vague-volume-2-tot-cynthia.html)"
 version_b: "It follows season 5, which fills the gap between season 4 and the manga"
 source_b: "[Wikipedia (FR): Wakfu (série télévisée d'animation)](https://fr.wikipedia.org/wiki/Wakfu_(s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e_d%27animation)); [Wikipedia (FR): Saison 4 de Wakfu](https://fr.wikipedia.org/wiki/Saison_4_de_Wakfu)"
-official_answer: "None found"
+official_answer: "After season 5, by a few months: [[Amélie on the order of the last stories of Wakfu]]"
 suggestion: "Wait for season 5 to be released and compare."
 ruling: explained
 ruling_note: "Both fit: the webtoon came out first, and Tot set season 5 between season 4 and the webtoon. (closed as explained, 2026-12-28)"

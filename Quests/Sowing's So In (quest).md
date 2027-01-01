@@ -18,6 +18,8 @@ summary: "Bring seeds to help Frigost grow cereals that survive the cold"
 
 > A quest of [[DOFUS (MMORPG)|DOFUS]], in version 2.7.6 of August 2012.
 
+*Read in: [Русский](<../Translations/ru/Sowing's So In (quest) (ru).md>)*
+
 ## The quest
 
 | The reason | What you are asked to do | What you get |

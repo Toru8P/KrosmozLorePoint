@@ -4,8 +4,8 @@ type: quest
 aliases: []
 name_en: "Thunderheart"
 name_fr: "Des Kœurs du tonnerre !"
-name_ru: "[!] Thunderheart"
-name_ru_from: "mail.ru"
+name_ru: "Громовые сердца!"
+name_ru_from: "ours"
 work: "[[DOFUS (MMORPG)]]"
 part: "Archipelago of Vulkania"
 when: "No year given"
@@ -17,6 +17,8 @@ summary: "Follow the trade in Sauroshell hearts to its buyer"
 # Thunderheart
 
 > A quest of [[DOFUS (MMORPG)|DOFUS]], in version 2.7.6 of August 2012.
+
+*Read in: [Русский](<../Translations/ru/Thunderheart (quest) (ru).md>)*
 
 ## The quest
 
@@ -43,7 +45,7 @@ The buyer is the Goblin Nitro, who wears a Rogue mask and wants to blow up a big
 
 In French the quest is called Des Kœurs du tonnerre !
 
-In Mail.ru's Russian, which is full of jokes, it is called [!] Thunderheart. See [[DOFUS in Russian (Mail.Ru)]].
+The Russian game by Mail.ru has no translation of this quest. See [[DOFUS in Russian (Mail.Ru)]].
 
 ## Sources
 

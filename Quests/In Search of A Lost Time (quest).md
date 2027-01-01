@@ -4,8 +4,8 @@ type: quest
 aliases: []
 name_en: "In Search of A Lost Time"
 name_fr: "À la recherche des instants perdus"
-name_ru: "[!] In Search of A Lost Time"
-name_ru_from: "mail.ru"
+name_ru: "В поисках утраченного времени"
+name_ru_from: "ours"
 work: "[[DOFUS (MMORPG)]]"
 part: "Krosmoz"
 when: "No year given"
@@ -17,6 +17,8 @@ summary: "Help Jeff Stobbs recover his memory"
 # In Search of A Lost Time
 
 > A quest of [[DOFUS (MMORPG)|DOFUS]], in version 2.7.6 of August 2012.
+
+*Read in: [Русский](<../Translations/ru/In Search of A Lost Time (quest) (ru).md>)*
 
 ## The quest
 
@@ -42,7 +44,7 @@ Jeff Stobbs remembers his inventions, the stone with an evil spirit and [[Herdeg
 
 In French the quest is called À la recherche des instants perdus.
 
-In Mail.ru's Russian, which is full of jokes, it is called [!] In Search of A Lost Time. See [[DOFUS in Russian (Mail.Ru)]].
+The Russian game by Mail.ru has no translation of this quest. See [[DOFUS in Russian (Mail.Ru)]].
 
 ## Sources
 

@@ -39,6 +39,9 @@ It holds the start of the [[Calendar of the Twelve]] (year 0), the war of [[Bont
 | 1 | The eggs' pulses spread harmony over the World of Ten | [[Primordial Dofus]] | Six dragons were seduced | Start of the age | official | [Krosmoz.com (Ankama, archived): Les Dofus Primordiaux](https://web.archive.org/web/2016/http://www.krosmoz.com/fr/4-dofus/4-harmonie/17-dofus-primordiaux) |
 | 2 | [[Ogrest]] gathers the six eggs and the Chaos begins | [[Ogrest]] | For [[Dathura]] | 789 | official | [Krosmoz.com (Ankama, archived): La réussite d’Ogrest](https://web.archive.org/web/2016/http://www.krosmoz.com/fr/4-dofus/10-geste-ogrest/87-reussite-ogrest) |
 | 3 | The wiki runs it from -211 to 789 | [[Ogrest]] | Unknown | -211 to 789 | reported | [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline) |
+| 4 | In the story told since 2026, it begins when the gods make the World of Ten with the six [[Primordial Dofus]]. The date of its start was changed | [[Gods]] | Unknown | No new year is given | staff | [Krosmoz Corner 1, 1:00:17](https://www.youtube.com/watch?v=KkV0389oeWo&t=3617s), see [[Amélie on the new origin of the Primordial Dofus]] |
+| 5 | A document in WAKFU puts the change from the [[Primitive Age]] to this age around the year -200 | Scholars | The creation of the six Dofus | About -200 | official | WAKFU 1.80 game text, [[Extracts from a History of the World]] ([WAKFU](https://www.wakfu.com/)) |
+| 6 | It starts with [[The Source]], not with [[Xelor's Clock]] | [[Gods]] | A viewer asked | No new year is given | staff | [Krosmoz Corner 2, 30:41](https://www.youtube.com/watch?v=al4tlqfVRxk&t=1841s), see [[Amélie on primordial, minor and fake Dofus]] |
 
 ## Names and translations
 
@@ -46,7 +49,7 @@ None found.
 
 ## Changes by version
 
-None found.
+[[The Primordial Dofus now come before their dragons]]
 
 ## Canon conflicts
 
@@ -58,7 +61,7 @@ None found.
 
 ## Not known
 
-- No open question beyond the Unknown cells above.
+- The new year in which it begins.
 
 ## Sources
 
@@ -66,3 +69,6 @@ None found.
 - [Krosmoz.com (Ankama, archived): La réussite d’Ogrest](https://web.archive.org/web/2016/http://www.krosmoz.com/fr/4-dofus/10-geste-ogrest/87-reussite-ogrest)
 - [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline)
 - [Krosmoz wiki FR: Âge des Dofus](https://krosmoz.fandom.com/fr/wiki/%C3%82ge_des_Dofus)
+- [Isthos on YouTube: Krosmoz Corner, Episode 1](https://www.youtube.com/watch?v=KkV0389oeWo), a stream of Ankama with an English voice
+- WAKFU 1.80 game text, [[Extracts from a History of the World]] ([WAKFU](https://www.wakfu.com/))
+- [Isthos on YouTube: Krosmoz Corner, Episode 2](https://www.youtube.com/watch?v=al4tlqfVRxk), a stream of Ankama with an English voice

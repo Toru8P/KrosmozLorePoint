@@ -60,6 +60,8 @@ Several families exist: the six [[Eliatrope Dofus]], the six Primordial Dofus of
 | 19 | After the Dofus vanished during Ogrest's Chaos, many alchemists tried to make counterfeit ones | Alchemists, [[Ogrest]] | The disappearance of the Dofus | Ogrest's Chaos | official | WAKFU 1.94 game text, talk, portrait without a name ([WAKFU](https://www.wakfu.com/)) |
 | 20 | The Meridia Alhera claims that Dofus are worthless to mortals because dragon eggs can only be held by the gods | [[Meridia]], Alhera | She wants to be given the Dofus | Unknown | reported | [DOFUS quest dialogue: Offering for Alhera](https://dofuswiki.fandom.com/wiki/Offering_for_Alhera) (game text copied on the Dofus Wiki) |
 | 21 | Scheik, Meridia of Lost Property, says she believes the Dofus were not lost but purposefully scattered and hidden around the world | Scheik, [[Dofus]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Offering for Scheik](https://dofuswiki.fandom.com/wiki/Offering_for_Scheik) (game text copied on the Dofus Wiki) |
+| 22 | There are two kinds of true Dofus: the six [[Primordial Dofus]], and the minor Dofus, which are all other eggs laid by a dragon. Fake Dofus do not come from a dragon | [[Dragons (people)]] | Unknown | Always | staff | [Krosmoz Corner 2, 4:11](https://www.youtube.com/watch?v=al4tlqfVRxk&t=251s), see [[Amélie on primordial, minor and fake Dofus]] |
+| 23 | A Dofus is as strong as the one who laid it | [[Dragons (people)]] | Unknown | Always | staff | [Krosmoz Corner 2, 29:46](https://www.youtube.com/watch?v=al4tlqfVRxk&t=1786s), see [[Amélie on primordial, minor and fake Dofus]] |
 
 ## Names and translations
 
@@ -91,6 +93,7 @@ None found.
 - WAKFU 1.94 game text: talks, scenes and quests, in English and French ([WAKFU](https://www.wakfu.com/))
 - [DOFUS quest dialogue: Offering for Alhera](https://dofuswiki.fandom.com/wiki/Offering_for_Alhera) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: Offering for Scheik](https://dofuswiki.fandom.com/wiki/Offering_for_Scheik) (game text copied on the Dofus Wiki)
+- [Isthos on YouTube: Krosmoz Corner, Episode 2](https://www.youtube.com/watch?v=al4tlqfVRxk), a stream of Ankama with an English voice
 - DOFUS 1.24 (July 2008) game text, a talk about the Grandapan, said by Grandapan in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))
 - DOFUS 1.24 (July 2008) game text, talks about a Dofawa, said by Magus Ax in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))
 - DOFUS 1.24 (July 2008) game text, a talk about the Divine Clock, said by Henual in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))

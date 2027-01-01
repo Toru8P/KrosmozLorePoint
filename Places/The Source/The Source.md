@@ -23,7 +23,7 @@ summary: "Island lake where the gods laid the six Primordial Dofus"
 
 | | |
 |---|---|
-| Part of | Unknown |
+| Part of | [[World of Twelve]] |
 | Ruler | Unknown |
 | Inhabitants | [[Bellaphones]], [[Tiama]], guardians |
 | Founded | Dawn of the world |
@@ -45,6 +45,7 @@ A sacred lake with a temple of the Bellaphones in its depths, reached by a porta
 | 4 | A legend places the lake at Koalak Mountain or in the Cania plains | Unknown | Unknown | Unknown | official | [DOFUS book: Zabelle's Tale 9](https://api.dofusdb.fr/documents/782) (DOFUS book, via DofusDB) |
 | 5 | Update 3.8 opens it with six zones, entered by a portal in Amakna | [[The Source]] | Game update | 2026-12-08 | reported | [Guidactik: update 3.8](https://guidactik.com/dofus/resume-de-la-mise-a-jour-3-8-de-dofus/) |
 | 6 | The Bellaphones are born here. Tiny beings with human heads circle around the shells of the Dofus, and some of them change | [[Bellaphones]] | A dragon chooses them, or the magic of the shells fills them | Unknown | official | WAKFU 1.94 game text, [[Book of the Bellaphones]] ([WAKFU](https://www.wakfu.com/)) |
+| 7 | It was born when the gods laid the six [[Primordial Dofus]] on the dead planet: a sacred, fertile place from which their magic spread | [[Gods]], [[Primordial Dofus]] | To bring life back to the planet | Before the World of Ten | official | [Ankama: All About the Primordial Dofus, 1:32](https://www.youtube.com/watch?v=gFc6ZuvnvTk&t=92s) |
 
 ## Names and translations
 
@@ -56,6 +57,8 @@ None found.
 
 [[Bellaphones become champions of the dragons]]
 
+[[The Primordial Dofus now come before their dragons]]
+
 ## Canon conflicts
 
 [[How Bellaphones are born]]
@@ -66,7 +69,7 @@ None found.
 
 ## Not known
 
-- The relation with the gods who placed the eggs; the press says the gods placed them there.
+- When exactly the gods laid the eggs there. No source gives a year.
 
 ## Sources
 
@@ -74,3 +77,4 @@ None found.
 - [DOFUS quest step: Open Source](https://api.dofusdb.fr/quest-steps/3234) (DOFUS quest, via DofusDB)
 - [Guidactik: update 3.8](https://guidactik.com/dofus/resume-de-la-mise-a-jour-3-8-de-dofus/)
 - WAKFU 1.94 game text, [[Book of the Bellaphones]] ([WAKFU](https://www.wakfu.com/))
+- [Ankama: All About the Primordial Dofus](https://www.youtube.com/watch?v=gFc6ZuvnvTk), official video of 30 October 2026

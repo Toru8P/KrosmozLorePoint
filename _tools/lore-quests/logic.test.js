@@ -57,6 +57,17 @@ test('every quest note can be read: nothing is lost', () => {
   assert.equal(L.buildStories(quests).reduce((n, s) => n + s.count, 0), quests.length);
 });
 
+test('a quest in another language: the same rows under other headings', () => {
+  const text = '# A\n\n## The quest\n\n| The reason | What you are asked to do | What you get |\n|---|---|---|\n| Why | Do | Gold |\n\n## Who and where\n\n| | |\n|---|---|\n| Part of | Main |\n| Places | [[Bonta]] |\n';
+  const told = '# Б\n\n## Квест\n<!-- The quest 1a2b3c4d -->\n\n| Причина | Что | Награда |\n|---|---|---|\n| Почему | Сделать | Золото |\n\n## Кто и где\n\n| | |\n|---|---|\n| Часть | Основные |\n| Места | [[Bonta\\|Бонта]] |\n';
+  const q = L.readQuest({ path: 'Quests/A (quest).md', name: 'A (quest)', fm: { part: 'Main' }, text, told });
+  assert.deepEqual([q.reason, q.mine.reason, q.mine.ask, q.mine.get, q.mine.story], ['Why', 'Почему', 'Сделать', 'Золото', 'Основные']);
+  assert.match(q.mine.places, /Бонта/);
+  assert.equal(q.story, 'Main', 'the groups keep their English name as a key');
+  assert.deepEqual(L.readTold('# Б\n\n## Квест {en}\n\n| a | b | c |\n|---|---|---|\n| d | e | f |\n', text), {}, 'a part left in English');
+  assert.deepEqual(L.readQuest({ path: 'x', name: 'A (quest)', fm: {}, text }).mine, {});
+});
+
 test('it never writes a note and never goes online', () => {
   const code = fs.readFileSync(path.join(PLUGIN, 'main.js'), 'utf8');
   for (const word of ['fetch(', 'requestUrl', 'XMLHttpRequest', 'vault.modify', 'vault.create', 'vault.delete', 'processFrontMatter', 'innerHTML', 'require(\'fs\')']) assert.ok(!code.includes(word), word);

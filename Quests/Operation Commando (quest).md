@@ -18,6 +18,8 @@ summary: "Rescue the Sram Exoram to get a file on Xephires"
 
 > A quest of [[DOFUS (MMORPG)|DOFUS]], in version 2.7.6 of August 2012.
 
+*Read in: [Русский](<../Translations/ru/Operation Commando (quest) (ru).md>)*
+
 ## The quest
 
 | The reason | What you are asked to do | What you get |

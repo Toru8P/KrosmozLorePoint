@@ -18,6 +18,8 @@ summary: "Learn the secret of the Lenalds on Wabbit Island"
 
 > A quest of [[DOFUS (MMORPG)|DOFUS]], in version 2.7.6 of August 2012.
 
+*Read in: [Русский](<../Translations/ru/Lenald Legend (quest) (ru).md>)*
+
 ## The quest
 
 | The reason | What you are asked to do | What you get |

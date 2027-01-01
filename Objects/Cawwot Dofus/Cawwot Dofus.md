@@ -47,6 +47,7 @@ A wooden replica says it copies the egg of the Wabbit Islands. The wiki.gg wiki 
 | 8 | Patwick says the Cawwot Dofus were made by magic by a former Wa Wabbit, and that the later Was have not been able to make any | [[Patwick]], [[Wa Wabbit]] | Unknown | Unknown | official | WAKFU 1.94 game text, a talk the hero's line addresses to Patwick ([WAKFU](https://www.wakfu.com/)) |
 | 9 | Patwick makes a fake Cawwot Dofus from ingredients the hero brings, to fool the Wa Wabbit into handing over the Ivory Dofus | [[Patwick]], [[Wa Wabbit]] | To break the deadlock before war | MMO present | official | WAKFU 1.94 game text, talks of Patwick, quests “The Cawwot and the Stick” and “Twicking the Wa Wabbit” ([WAKFU](https://www.wakfu.com/)) |
 | 10 | A speaker in Wabbit speech, without a name, leaves the hero a bow as promised and says they will now get their Cawwot Dofus back | A speaker without a name | Unknown | MMO present | official | WAKFU 1.94 game text, a talk, speaker without a name ([WAKFU](https://www.wakfu.com/)) |
+| 11 | It is a fake Dofus: a thing enchanted by a mage, not an egg of a dragon | [[Cawwot Dofus]] | Unknown | Unknown | staff | [Krosmoz Corner 2, 5:26](https://www.youtube.com/watch?v=al4tlqfVRxk&t=326s), see [[Amélie on primordial, minor and fake Dofus]] |
 
 ## Names and translations
 
@@ -74,5 +75,6 @@ None found.
 - [DOFUS book 676](https://api.dofusdb.fr/documents/676) (DOFUS book, via DofusDB)
 - [WAKFU wiki.gg: Dofus](https://wakfu.wiki.gg/wiki/Dofus)
 - WAKFU 1.94 game text: talks, scenes, quests and books of this story, in English and French ([WAKFU](https://www.wakfu.com/))
+- [Isthos on YouTube: Krosmoz Corner, Episode 2](https://www.youtube.com/watch?v=al4tlqfVRxk), a stream of Ankama with an English voice
 - DOFUS 1.24 (July 2008) game text, talks of a Lenald, said by Wanald the wise Lenald in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))
 - DOFUS 1.24 (July 2008) game text, a talk about real and fake Dofus, said by Wanald the wise Lenald in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))

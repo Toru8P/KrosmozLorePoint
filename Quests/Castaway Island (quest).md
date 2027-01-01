@@ -18,6 +18,8 @@ summary: "Repair Captain Haddock's ship on Castaway Island"
 
 > A quest of [[DOFUS (MMORPG)|DOFUS]], in version 2.7.6 of August 2012.
 
+*Read in: [Русский](<../Translations/ru/Castaway Island (quest) (ru).md>)*
+
 ## The quest
 
 | The reason | What you are asked to do | What you get |

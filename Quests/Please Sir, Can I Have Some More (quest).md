@@ -18,6 +18,8 @@ summary: "Clear their name after being taken off the case"
 
 > A quest of [[DOFUS (MMORPG)|DOFUS]], in version 2.7.6 of August 2012.
 
+*Read in: [Русский](<../Translations/ru/Please Sir, Can I Have Some More (quest) (ru).md>)*
+
 ## The quest
 
 | The reason | What you are asked to do | What you get |

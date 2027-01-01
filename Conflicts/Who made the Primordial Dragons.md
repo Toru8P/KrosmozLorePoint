@@ -9,10 +9,10 @@ version_a: "The dragons of Osamodas sang three black, three white and four eleme
 source_a: "[DOFUS book 103](https://api.dofusdb.fr/documents/103) (DOFUS book, via DofusDB)"
 version_b: "The Great Dragon created the Primordial and the Eliatrope dragons soon after the universe was born"
 source_b: "[WAKFU wiki.gg: Great Dragon](https://wakfu.wiki.gg/wiki/Great_Dragon)"
-official_answer: "None found"
+official_answer: "They hatched from six eggs of the Great Dragon: [Ankama: All About the Primordial Dofus](https://www.youtube.com/watch?v=gFc6ZuvnvTk), 30 October 2026"
 suggestion: "Check the original work"
-ruling: open
-ruling_note: ""
+ruling: explained
+ruling_note: "Version A is the older story. Since 2026 Ankama tells that they hatched from eggs of the Great Dragon."
 summary: "Osamodas's dragons or the Great Dragon as origin of the Primordial Dragons"
 ---
 # Who made the Primordial Dragons
@@ -36,6 +36,10 @@ Source: [WAKFU wiki.gg: Great Dragon](https://wakfu.wiki.gg/wiki/Great_Dragon)
 ## Possible explanations
 
 The Great Dragon could be the ancestor of the dragons of Osamodas; not said by the sources read.
+
+## What Ankama says now
+
+They hatched from the six [[Primordial Dofus]], which the [[Great Dragon]] laid ([Ankama: All About the Primordial Dofus, 0:29](https://www.youtube.com/watch?v=gFc6ZuvnvTk&t=29s)). See [[The Primordial Dofus now come before their dragons]].
 
 ## What the owner could check
 

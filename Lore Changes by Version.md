@@ -8,6 +8,12 @@ Lore that Ankama added, changed or removed in a game version, by real date.
 
 *Written by `_tools/build_vault.py`. Change the notes, not this page.*
 
+## All games and series
+
+| Version | Real date | Change | Kind | Before | After | About | Status | Source |
+|---|---|---|---|---|---|---|---|---|
+| Told by Ankama in 2026 | 2026-08-20 | [[The Primordial Dofus now come before their dragons]] | retcon | Six of ten [[Primordial Dragons]] fell in love with the dolls of [[Sadida (god)]] and laid the six [[Primordial Dofus]]. | The [[Great Dragon]] laid the six [[Primordial Dofus]]. The gods used them to bring the dead planet back to life, and the six [[Primordial Dragons]] hatched from them. The eggs laid for the dolls are six other Dofus. | [[Primordial Dofus]], [[Primordial Dragons]], [[The Source]], [[Sadida (god)]], [[Great Dragon]], [[Bellaphones]] | official | [Ankama: All About the Primordial Dofus](https://www.youtube.com/watch?v=gFc6ZuvnvTk); the dolls: [[Amélie on the new origin of the Primordial Dofus]] |
+
 ## DOFUS
 
 | Version | Real date | Change | Kind | Before | After | About | Status | Source |

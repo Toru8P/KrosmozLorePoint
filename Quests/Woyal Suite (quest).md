@@ -18,6 +18,8 @@ summary: "Gather an escort for the Pwince of Wa"
 
 > A quest of [[DOFUS (MMORPG)|DOFUS]], in version 2.7.6 of August 2012.
 
+*Read in: [Русский](<../Translations/ru/Woyal Suite (quest) (ru).md>)*
+
 ## The quest
 
 | The reason | What you are asked to do | What you get |

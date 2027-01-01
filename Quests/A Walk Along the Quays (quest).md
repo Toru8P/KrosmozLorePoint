@@ -4,8 +4,8 @@ type: quest
 aliases: []
 name_en: "A Walk Along the Quays"
 name_fr: "Promenade sur les quais"
-name_ru: "[!] A Walk Along the Quays"
-name_ru_from: "mail.ru"
+name_ru: "Прогулка по набережным"
+name_ru_from: "ours"
 work: "[[DOFUS (MMORPG)]]"
 part: "Sufokia"
 when: "No year given"
@@ -17,6 +17,8 @@ summary: "Take a tour of the new Sufokia"
 # A Walk Along the Quays
 
 > A quest of [[DOFUS (MMORPG)|DOFUS]], in version 2.7.6 of August 2012.
+
+*Read in: [Русский](<../Translations/ru/A Walk Along the Quays (quest) (ru).md>)*
 
 ## The quest
 
@@ -42,7 +44,7 @@ Not told in the texts that we read.
 
 In French the quest is called Promenade sur les quais.
 
-In Mail.ru's Russian, which is full of jokes, it is called [!] A Walk Along the Quays. See [[DOFUS in Russian (Mail.Ru)]].
+The Russian game by Mail.ru has no translation of this quest. See [[DOFUS in Russian (Mail.Ru)]].
 
 ## Sources
 

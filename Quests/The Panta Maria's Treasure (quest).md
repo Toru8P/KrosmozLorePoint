@@ -18,6 +18,8 @@ summary: "Hunt the cargo of the Bontarian ship The Panta Maria"
 
 > A quest of [[DOFUS (MMORPG)|DOFUS]], in version 2.7.6 of August 2012.
 
+*Read in: [Русский](<../Translations/ru/The Panta Maria's Treasure (quest) (ru).md>)*
+
 ## The quest
 
 | The reason | What you are asked to do | What you get |

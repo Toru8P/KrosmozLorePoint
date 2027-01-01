@@ -119,6 +119,7 @@ const WORDS = {
   'Why it starts, what you do and what you get for it. Click a name to open its note.': ['Pourquoi elle commence, ce que vous faites et ce que vous recevez. Cliquez sur un nom pour ouvrir sa note.', 'Почему он начинается, что нужно сделать и что вы получите. Нажмите на имя, чтобы открыть заметку.'],
   'Before and after': ['Avant et après', 'До и после'],
   'Here you can follow the story from quest to quest.': ['Ici, vous pouvez suivre l\'histoire de quête en quête.', 'Здесь можно идти по истории от квеста к квесту.'],
+  'We wrote this translation. It may still change.': ['Nous avons écrit cette traduction. Elle peut encore changer.', 'Это наш перевод, он ещё может измениться.'],
 };
 
 /* ------------------------------------------------------------------ Logic that all lore plugins share */
@@ -371,18 +372,29 @@ function badgesIn(text) {
 }
 const badgeOf = text => (text.match(/!\[[^\]]*\]\(<([^>]* badge(?: \d+)?\.webp)>\)/) || [])[1] || '';
 
-function readQuest({ path, name, fm, text }, namesOf = () => '') {
+/** The words of a quest in another language. Its tables have the same rows as the English ones, only the headings differ. A part left in English does not count. */
+function readTold(told, text) {
+  const tables = [...asText(told).matchAll(/^## (.+?)\s*$/gm)].filter(m => !/\{\w+\}$/.test(m[1])).map(m => rowsUnder(told, m[1]));
+  const keys = rowsUnder(text, 'Who and where').map(row => row[0]), out = {};
+  const three = tables.find(rows => rows[0] && rows[0].length === 3), two = tables.find(rows => rows.length === keys.length && rows[0] && rows[0].length === 2);
+  if (three) [out.reason, out.ask, out.get] = three[0];
+  if (two) for (const [name, key] of [['story', 'Part of'], ['who', 'Who has to do with it'], ['places', 'Places'], ['game', 'Game and version'], ['told', 'Told in']]) if (keys.includes(key)) out[name] = two[keys.indexOf(key)][1];
+  return out;
+}
+
+function readQuest({ path, name, fm, text, told }, namesOf = () => '') {
   const facts = {};
   for (const [key, ...value] of rowsUnder(text, 'Who and where')) facts[key] = value.join('|');
   const known = v => !v || /^(unknown|none)\.?$/i.test(v.trim()) ? '' : v;
   const [reason = '', ask = '', get = ''] = (rowsUnder(text, 'The quest')[0] || []).map(known);
   const steps = v => known(v).split(';').map(s => ({ to: linksIn(s)[0], gap: /in between/.test(s) })).filter(s => s.to);
+  const mine = told ? readTold(told, text) : {};
   return {
-    path, name, title: name.replace(/ \(quest\)$/, ''), fm, badge: badgeOf(text), ...storyOf(fm.part), reason, ask, get,
+    mine, path, name, title: name.replace(/ \(quest\)$/, ''), fm, badge: badgeOf(text), ...storyOf(fm.part), reason, ask, get,
     who: known(facts['Who has to do with it']), places: known(facts['Places']), told: known(facts['Told in']), game: known(facts['Game and version']),
     after: steps(facts['Comes after']), during: steps(facts['Takes place during']), next: steps(facts['Leads to']),
     // Also by the people and places in it, under each of their names, so "Tristepin" finds the quests of Percedal.
-    find: [namesIn(name, fm), plainText([facts['Who has to do with it'], facts['Places'], fm.part].map(asText).join(' ')), linksIn([facts['Who has to do with it'], facts['Places']].map(asText).join(' ')).map(namesOf)].flat().join('\n'),
+    find: [namesIn(name, fm), plainText([facts['Who has to do with it'], facts['Places'], fm.part, mine.who, mine.places].map(asText).join(' ')), linksIn([facts['Who has to do with it'], facts['Places']].map(asText).join(' ')).map(namesOf)].flat().join('\n'),
   };
 }
 
@@ -434,7 +446,7 @@ function buildStories(quests) {
   }));
 }
 
-const logic = { WORDS, tr, speak: code => { lang = code; }, tokens, rowsUnder, storyOf, badgesIn, readQuest, inOrder, placed, noAmounts, buildStories };
+const logic = { WORDS, tr, speak: code => { lang = code; }, tokens, rowsUnder, storyOf, badgesIn, readQuest, inOrder, placed, noAmounts, buildStories, readTold };
 
 /* ------------------------------------------------------------------ The screen */
 
@@ -791,14 +803,36 @@ class View extends ListView {
     const from = this.app.metadataCache.getFirstLinkpathDest('Waven', ''); // the note whose quest menu has badges
     this.badges = from ? badgesIn(await this.app.vault.cachedRead(from)).map(b => ({ ...b, from: from.path })) : [];
     const notes = this.notes(p => p.startsWith('Quests/')).filter(n => asText(n.fm.type) === 'quest');
-    return Promise.all(notes.map(async ({ file, path, name, fm }) => ({ path, name, fm, text: await this.app.vault.cachedRead(file) })));
+    const told = await this.told();
+    return Promise.all(notes.map(async ({ file, path, name, fm }) => ({ path, name, fm, text: await this.app.vault.cachedRead(file), ...(told.has(path) ? { told: told.get(path) } : {}) })));
+  }
+
+  /** The quests that are written in the chosen language: Map of the path and the text. Without them the English stands there. */
+  async told() {
+    const { website, vault, metadataCache: mc } = this.app;
+    if (lang === 'en') return new Map();
+    try {
+      if (website) return new Map(website.told ? await website.told(lang) : []);
+      const files = vault.getMarkdownFiles().filter(f => f.path.startsWith(`Translations/${lang}/`) && / \(quest\) \(\w+\)\.md$/.test(f.path));
+      const all = await Promise.all(files.map(async f => {
+        const to = mc.getFirstLinkpathDest(linksIn(asText(((mc.getFileCache(f) || {}).frontmatter || {}).of))[0] || '', f.path);
+        return to && [to.path, await vault.cachedRead(f)];
+      }));
+      return new Map(all.filter(Boolean));
+    } catch (error) { console.error(error); return new Map(); }
+  }
+
+  /** Another language also has other texts. */
+  speak() {
+    super.speak();
+    this.load_();
   }
 
   prepare(found) {
     const { metadataCache: mc } = this.app;
     const namesOf = name => { const f = mc.getFirstLinkpathDest(name, ''); return f ? namesIn(baseName(f.path), (mc.getFileCache(f) || {}).frontmatter || {}) : ''; };
     const quests = found.map(q => readQuest(q, namesOf));
-    const data = { quests, by: new Map(quests.map(q => [q.name, q])), stories: buildStories(quests) };
+    const data = { quests, by: new Map(quests.map(q => [q.name, q])), stories: buildStories(quests), call: new Map(quests.filter(q => q.mine.story).map(q => [q.story, storyOf(q.mine.story).story])) };
     const first = data.stories.flatMap(s => s.chapters).flatMap(c => [...c.quests, ...c.loose])[0]; // a story may have no quest with a known order
     if (!data.by.has(this.at)) this.at = first ? first.name : null;
     return data;
@@ -878,7 +912,7 @@ class View extends ListView {
       const box = list.createEl('details', { cls: 'lq-story' });
       box.open = asked || !!this.about || this.opened.has(story.name);
       const head = box.createEl('summary');
-      head.createSpan({ text: story.name || tr('Other quests') });
+      head.createSpan({ text: this.data.call.get(story.name) || story.name || tr('Other quests') });
       head.createSpan({ cls: 'lq-count', text: String(chapters.reduce((n, c) => n + c.quests.length + c.loose.length, 0)) });
       box.addEventListener('toggle', () => { if (!asked && !this.about) this.opened[box.open ? 'add' : 'delete'](story.name); });
       for (const { title, quests, loose } of chapters) {
@@ -912,15 +946,15 @@ class View extends ListView {
     const title = localName(q.fm) || q.title;
     const badge = q.badge && this.drawBadge(card, q.badge, q.path);
     this.title(card, title);
-    card.createEl('p', { cls: 'lq-soft', text: [title !== q.title && q.title, q.story && [q.story, q.chapter].filter(Boolean).join(', '), q.game].filter(Boolean).join(' · ') });
+    card.createEl('p', { cls: 'lq-soft', text: [title !== q.title && q.title, q.mine.story || q.story && [q.story, q.chapter].filter(Boolean).join(', '), q.mine.game || q.game].filter(Boolean).join(' · ') });
     this.seeIn(card, q.path, q.path, title);
     const three = card.createDiv({ cls: 'lq-three' });
-    for (const [icon, name, text] of [['help-circle', 'The reason', q.reason], ['flag', 'What you are asked to do', q.ask], ['gift', 'What you get', noAmounts(q.get)]]) {
+    for (const [icon, name, text] of [['help-circle', 'The reason', q.mine.reason || q.reason], ['flag', 'What you are asked to do', q.mine.ask || q.ask], ['gift', 'What you get', noAmounts(q.mine.get || q.get)]]) {
       const box = this.part(three, icon, tr(name));
       if (text) this.rich(box.createEl('p'), text);
       else box.createEl('p', { cls: 'lq-soft', text: tr('We do not know yet.') });
     }
-    for (const [icon, name, text] of [['user', 'Who has to do with it', q.who], ['map-pin', 'Places', q.places], ['book-open', 'Read the scene', q.told]]) {
+    for (const [icon, name, text] of [['user', 'Who has to do with it', q.mine.who || q.who], ['map-pin', 'Places', q.mine.places || q.places], ['book-open', 'Read the scene', q.mine.told || q.told]]) {
       if (text) this.rich(this.part(card, icon, tr(name)).createEl('p'), text);
     }
     const way = this.part(card, 'milestone', tr('In the story'));
@@ -947,7 +981,7 @@ class View extends ListView {
     } else way.createEl('p', { cls: 'lq-soft', text: tr('No link to another quest is known.') });
     card.createDiv({ cls: 'lq-actions' }).createEl('button', { cls: 'lq-main', text: tr('Open the note') }).onclick = () => this.openNote(q.path);
     if (badge) card.createEl('p', { cls: 'lq-soft lq-foot', text: tr('Picture: {0}, © Ankama', 'Waven') });
-    if (lang !== 'en') card.createEl('p', { cls: 'lq-soft lq-foot', text: tr('Most notes are in English.') });
+    if (lang !== 'en') card.createEl('p', { cls: 'lq-soft lq-foot', text: tr(q.mine.reason ? 'We wrote this translation. It may still change.' : 'Most notes are in English.') });
   }
 
   draw(keep) {

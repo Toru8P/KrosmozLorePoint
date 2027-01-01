@@ -13,17 +13,17 @@ name_ru_from: "ours"
 kind: creature family
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
-summary: "The ten dragons born of the power of the three creator dragons; six of them laid the primordial Dofus"
+summary: "The six dragons who hatched from the Primordial Dofus; in the older story, ten dragons, six of whom laid them"
 ---
 # Primordial Dragons
 
-> The [[Primordial Dragons]] are the dragons from whom the six [[Primordial Dofus]] come.
+> The [[Primordial Dragons]] watch over the six [[Primordial Dofus]]. [[Ankama]] tells since 2026 that they hatched from these eggs. In the older story they laid them.
 
 ## Profile
 
 | | |
 |---|---|
-| Origin | Born of the power of three creator dragons, per the in-game encyclopedia |
+| Origin | Hatched from the six [[Primordial Dofus]] (since 2026). Before that: born of the power of three creator dragons, per the in-game encyclopedia |
 | God or creator | [[Osamodas (god)]] or the [[Great Dragon]], sources differ |
 | Homeland | [[World of Twelve]] |
 | Powers | Great power; their love can give birth to a [[Dofus]] |
@@ -46,6 +46,9 @@ A book by [[Otomai]] tells of three divine dragons who shaped the world and gave
 | 7 | They lost their minds after [[Ogrest]] had gathered the Dofus. They are said not to forgive the [[Bellaphones]], their heralds, for the failure against him | [[Primordial Dragons]], [[Ogrest]], [[Bellaphones]] | Ogrest had gathered the Dofus | After Ogrest gathered the Dofus | official | WAKFU 1.94 game text, in-game help about the class and [[Book of the Bellaphones]] ([WAKFU](https://www.wakfu.com/)) |
 | 8 | Otomai doubts that the events before the clash with the Last Voyager caused it, and says all the other Primordial Dragons are in the same state | [[Otomai]] | Unknown | MMO present | official | WAKFU 1.94 game text, talk of Otomai ([WAKFU](https://www.wakfu.com/)) |
 | 9 | Khida says Otomai told of a link between that place and the Primordial Dragons; Zulnara says Bwork warrior women guard it so unknown attackers cannot touch its magic pillar | [[Khida]], [[Otomai]], [[Zulnara]] | So that the attackers cannot reach it | MMO present | official | WAKFU 1.94 game text, talks of Khida and War Chief Zulnara ([WAKFU](https://www.wakfu.com/)) |
+| 10 | They hatched from the six [[Primordial Dofus]] at [[The Source]] | [[Primordial Dragons]] | Unknown | After the gods laid the eggs on the planet | official | [Ankama: All About the Primordial Dofus, 1:46](https://www.youtube.com/watch?v=gFc6ZuvnvTk&t=106s) |
+| 11 | Each of them chooses a guardian for its Dofus, unless fate decides otherwise | [[Primordial Dragons]] | To protect the Dofus | Unknown | official | [Ankama: All About the Primordial Dofus, 2:23](https://www.youtube.com/watch?v=gFc6ZuvnvTk&t=143s) |
+| 12 | There are six of them, not ten. Each laid one more egg for a doll of [[Sadida (god)\|Sadida]], and those eggs are not primordial | [[Primordial Dragons]], [[Sadida (god)]] | The dolls charmed them | After the World of Ten was made | staff | [Krosmoz Corner 1, 1:11:38](https://www.youtube.com/watch?v=KkV0389oeWo&t=4298s), see [[Amélie on the new origin of the Primordial Dofus]] |
 
 ## Documents
 
@@ -64,6 +67,8 @@ None found.
 
 [[Bellaphones become champions of the dragons]]
 
+[[The Primordial Dofus now come before their dragons]]
+
 ## Canon conflicts
 
 - [[Who made the Primordial Dragons]]
@@ -76,7 +81,7 @@ None found.
 
 ## Not known
 
-- The names of all ten.
+- The names of the four others in the older story, which counts ten.
 
 ## Sources
 
@@ -84,3 +89,5 @@ None found.
 - [DOFUS book: The Bellaphone Lineage](https://api.dofusdb.fr/documents/787) (DOFUS book, via DofusDB)
 - [Krosmoz wiki FR: Dragons Primordiaux](https://krosmoz.fandom.com/fr/wiki/Dragons_Primordiaux)
 - WAKFU 1.94 game text, talks of the six spirits, in-game help and [[Book of the Bellaphones]] ([WAKFU](https://www.wakfu.com/))
+- [Ankama: All About the Primordial Dofus](https://www.youtube.com/watch?v=gFc6ZuvnvTk), official video of 30 October 2026
+- [Isthos on YouTube: Krosmoz Corner, Episode 1](https://www.youtube.com/watch?v=KkV0389oeWo), a stream of Ankama with an English voice

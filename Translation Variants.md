@@ -12,51 +12,290 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 
 | Note | Language | Written by | Checked by | Parts in this language | English changed since |
 |---|---|---|---|---|---|
+| [[A Bear in the Gobballs' House (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[A Dark Power (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[A Difficult Choice (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[A Friend Who Doesn't Have Your Best Interests at Heart (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[A Frosty Mayor (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[A Game of Hide and Seek (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[A Gift Worthy of a Turtle (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[A Manishian Conflict (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[A Muddy Joke (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[A Pwincely Wedding (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[A Remedy for All Ills (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[A Soft-Shelled Turtle (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[A Statuesque Addiction (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[A Tempting Tumour (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[A Torturous Enquiry - Confrontation (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[A Torturous Enquiry - Identification (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[A Torturous Enquiry - Investigation (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[A Torturous Enquiry - Resolution (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[A Volcano Subsides (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[A Walk Along the Quays (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Acidrik Gutsplitter's Book (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Acute Paranoia (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
 | [[Akornaddict the Squirrel]] | Русский | written by us, may change | Nobody yet | Summary, Story, Names and translations | - |
+| [[All Roads Lead to Rum (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[All's Well That Ends, Well, with a Beer (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
 | [[Allisteria]] | Русский | written by us, may change | Nobody yet | Summary, Story, Names and translations | - |
+| [[Ambiguous Ambition (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[An Eca Never Flips (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[An Eternal Harvest (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[An Interesting Rumour (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Antiroyalist (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Apprenticeship - Dark Apprentice (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Apprenticeship - Dark Spy (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Apprenticeship - Enlightened Apprentice (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Apprenticeship - Follower of Pain (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Apprenticeship - Follower of Writing (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Apprenticeship - Knife Fighter (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Apprenticeship - Knight of Despair (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Apprenticeship - Knight of Hope (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Apprenticeship - Renegade Hunter (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Apprenticeship - Silent Spy (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Apprenticeship - Soul Hunter (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Apprenticeship - Squire (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Are Orders Orders (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Assault on the Patrol (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Assault on Wa Castle (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
 | [[Asselo]] | Русский | written by us, may change | Nobody yet | Summary, Story, Names and translations | - |
 | [[Assembly of the Protectors of the Months]] | Русский | written by us, may change | Nobody yet | Summary, Names and translations | - |
+| [[Astrubian Rumours (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[At Danathor's Service (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
 | [[Az le Tech]] | Русский | written by us, may change | Nobody yet | Summary, Story, Names and translations | - |
+| [[Bank Robbing, Rogue Style (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Be Fecaful! My Herd! (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
 | [[Bearendizer]] | Русский | written by us, may change | Nobody yet | Summary, Story, Names and translations | - |
+| [[Bemused Suze Has Lost Her Bow Meow (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Beware of the Beast! (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Black Cat, White Cat (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Blood Above, Blood Below (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
 | [[Bob the Enutrof]] | Русский | written by us, may change | Nobody yet | Summary, Story, Names and translations | - |
 | [[Bolgrot]] | Русский | written by us, may change | Nobody yet | Summary, Profile, Story, Facts | - |
 | [[Bonta]] | Русский | written by us, may change | Nobody yet | Summary, Profile, Description and history, Facts, Not known | - |
+| [[Bop a Roach (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
 | [[Brakmar]] | Русский | written by us, may change | Nobody yet | Summary, Profile, Description and history, Facts, Not known | - |
+| [[Brakmar's Gone Too Far (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Breaking the Ice (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Burglary (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Bushwhacking, or Not! (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[But Why Is He So Mean (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[By a Whisker (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[By Hook or by Crook (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[By the Skin of Your Teeth (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Calm Down! (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
 | [[Captain Haddock'n'roll]] | Русский | written by us, may change | Nobody yet | Summary, Story, Names and translations | - |
+| [[Capture (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Castaway Island (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Catch the Spy! (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Cereal Killer (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Coming Across a Beak (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Confrontation! (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
 | [[Count Harebourg]] | Русский | written by us, may change | Nobody yet | Summary, Profile, Story, Facts, Not known | - |
+| [[Counter-Spy (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Creature from the Blue Lagoon (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Crypt Tonight (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Cum Grano Salis (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
 | [[Daggero]] | Русский | written by us, may change | Nobody yet | Summary, Story, Names and translations | - |
+| [[Defensive Preparation (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Delayed Attack (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Destiny (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Devotion to Eugor (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Devotion to Oktapodas (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
 | [[Discovery of Vulkania]] | Русский | written by us, may change | Nobody yet | Summary, Names and translations | - |
 | [[Dofus]] | Русский | written by us, may change | Nobody yet | Summary, Profile, History, Facts | - |
+| [[Don't Judge a Book by Its Cover (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Don't Let the Son Go Down - Bonta (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Don't Let the Son Go Down - Brakmar (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
 | [[Dremoan]] | Русский | written by us, may change | Nobody yet | Summary, Story, Names and translations | - |
 | [[Dyhas]] | Русский | written by us, may change | Nobody yet | Summary, Story, Names and translations | - |
+| [[Ellie Who Ellie Mental (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Emi's Ears (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Emissary of the King (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Entomological Souvenirs (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Epic Beard, Man (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Equip the Garrison (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Fate (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[First Time in Brakmar (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Fishing in Frozen Waters (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Fishing with Mel (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
 | [[Flasho]] | Русский | written by us, may change | Nobody yet | Summary, Story, Names and translations | - |
+| [[Flower Power (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Forged in a Bet, True to the Ecaflip Way (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
 | [[Fuji Snowfoux]] | Русский | written by us, may change | Nobody yet | Summary, Story, Names and translations | - |
+| [[Full Contact (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Futuramakna (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Gin 'n' Ticks (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Go with the Flow (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Goblins of the Workshop (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Gobrator Vibrates for Pinkgob (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
 | [[Goultard]] | Русский | written by us, may change | Nobody yet | Summary, Profile, Story, Facts, Not known | - |
+| [[Grease Is the Word (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Gromeo and Julie (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Handygirl (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[He Wants to Be Buried at Sea (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
 | [[Herdegrize]] | Русский | written by us, may change | Nobody yet | Summary, Story, Names and translations | - |
+| [[Holbaid's Fury (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Hot P.A.N.T.S (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[House Hunting (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Humanitarian Convoy (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[In Search of A Lost Time (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[In Search of Al Ive (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[In Search of the Missing Enus (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[In Sphincter Cell's Shoes (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Information for a Real Traitor (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Instant Delivery (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Investigation on Moon (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Is Danathor Wrong (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[It's for Cutting, Dear (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
 | [[Jeff Stobbs]] | Русский | written by us, may change | Nobody yet | Summary, Story, Names and translations | - |
 | [[Jiva]] | Русский | written by us, may change | Nobody yet | Summary, Profile, Story, Facts, Not known | - |
+| [[Just Call Me Poison (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Kain Dharyn's Crystal (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Kamas Make the World Go Round (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
 | [[Kolosso]] | Русский | written by us, may change | Nobody yet | Summary, Story, Names and translations | - |
 | [[Kroula]] | Русский | written by us, may change | Nobody yet | Summary, Story, Names and translations | - |
+| [[Lack of Mussels (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Lavomatic (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Lenald Legend (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Let's Go for a Walk in the Woods (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Life After Death (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Like Brakmarians Do (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Litol Goblait the Goblinmagus (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Little Father Kwismas (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Lord of the Rings (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Lost Memories (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Low-Cost Heating (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Lyeno, Treechnid Against His Will (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Lykhen's Lament (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Magnanimity (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
 | [[Marzwel the Goblin]] | Русский | written by us, may change | Nobody yet | Summary, Story, Names and translations | - |
+| [[Masqueraider Babali and the 40 Rogues (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
 | [[Mastoslob]] | Русский | written by us, may change | Nobody yet | Summary, Story, Names and translations | - |
+| [[Maya the Bee-Autiful (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Metamoooorphosis! (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Mighty Militiaman (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
 | [[Mister Penguin]] | Русский | written by us, may change | Nobody yet | Summary, Story, Names and translations | - |
+| [[Modern Warrior - Special Tactics (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Moment of Truth (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Moon Island Investigations (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Murder Mostly Foul (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
 | [[Musha the Oni]] | Русский | written by us, may change | Nobody yet | Summary, Story, Names and translations | - |
+| [[Mysteries in Pandala (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
 | [[Nomarow Transplent]] | Русский | written by us, may change | Nobody yet | Summary, Story, Names and translations | - |
+| [[Nowa's Ark (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
 | [[Ogrest]] | Русский | written by us, may change | Nobody yet | Summary, Profile, Story, Facts, Not known | - |
+| [[On the Trail of the Dofus (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Operation Commando (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Pandala - An Island Like No Other (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Pandala - Its Fresh Air (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Pandala - Its Goddess (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Pandavignon (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Pandawushuka Follower (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Party Pooper (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Pinta Gone Wants to Fill Himself with Bwork Beer (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
 | [[Pirate Bhey]] | Русский | written by us, may change | Nobody yet | Summary, Story, Names and translations | - |
+| [[Please Sir, Can I Have Some More (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Pot, Double Agent (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Priority to the Documents (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Proud to Be a Pandawa (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Pwince Chawming (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Red-Handed (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Return of the Jetty (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Rogue Guide (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
 | [[Rok Gnorok]] | Русский | written by us, may change | Nobody yet | Summary, Story, Names and translations | - |
 | [[Rushu]] | Русский | written by us, may change | Nobody yet | Summary, Profile, Story, Facts, Not known | - |
+| [[Saint in Body and Spirit (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Salad Days Revisited (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
 | [[Santho family]] | Русский | written by us, may change | Nobody yet | Summary, Names and translations | - |
+| [[Santho's Lies (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Second-Rate Task (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[See Dark Vlad and Live (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Seven Bandits (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Slaughter in the Plains (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Softly, Softly (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Sowing's So In (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
 | [[Stellia Blutzell]] | Русский | written by us, may change | Nobody yet | Summary, Story, Names and translations | - |
+| [[Strange Encounter of the First Kind (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Strange Springs (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Supply Depot (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
 | [[Sylpester]] | Русский | written by us, may change | Nobody yet | Summary, Story, Names and translations | - |
+| [[Tarada Bay's Secret (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Temporary Death (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
 | [[Terra Bitya]] | Русский | written by us, may change | Nobody yet | Summary, Story, Names and translations | - |
+| [[Terra Cogita's Manuscript (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[The Angel Gobriel (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[The Anonymous Letter (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[The Birth of a Kingdom (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[The Crystal Trance (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[The Death of Rimaraf (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[The Divine Child (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[The Drink of Champions (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[The Frigominable Snowman (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[The Future's Made of Trool Dung (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[The Grafioze Curse (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[The Hunt for Red Octolliard (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[The Ice Foundry (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[The Icefields (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[The Illness (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[The Key to Success (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[The Kwismas Shops (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[The Kwismas Stars (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[The L.O. Peril (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[The Lost Woman (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[The March of the Emperor (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
 | [[The Masked Avenger]] | Русский | written by us, may change | Nobody yet | Summary, Story, Names and translations | - |
+| [[The Militiaman's New Clothes (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[The Panta Maria's Treasure (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[The Pirate of Men's Pants (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[The Plant Dissension (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[The Port Salutes (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[The Priest and Menalt's Head (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[The Primitive Cemetery (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[The Relics of Ryzsun (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[The Relics of Setsun (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[The Seeds of Discord (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[The Smith (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[The Smith with Two Left Hands (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[The Spy That Keeps On Giving (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[The Subterfuge of the Horn (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[The Survivors of Frigost (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[The Thwee Kings' Rough Deal (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[The Tsog Ghost (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[The Vaccine Monologues (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
 | [[The YeCh'Ti]] | Русский | written by us, may change | Nobody yet | Summary, Story, Names and translations | - |
+| [[There's Always Someone More Roguish Than You (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[There's One Mole Too Many in My Astrub (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[They Call Me Snail (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Thunderheart (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[To Betray, or not to Betray - That Is the Question (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Topside Down (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Trool Fair Suspected (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
 | [[Tyler Dendur]] | Русский | written by us, may change | Nobody yet | Summary, Story, Names and translations | - |
+| [[Tyler Rose, Tyler Rose, Oh! (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Up Hill and Down Dale (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Uprising Damp (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Use of Strength (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Usuwpation of Identity (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
 | [[Vinnie the Bearbarian]] | Русский | written by us, may change | Nobody yet | Summary, Story, Names and translations | - |
+| [[Volcanic Activities (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Walky Talky Hawky (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Welcome to Frigost (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Welcome to the Krazybwork Saloon (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Well I'll be! (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[What Shall We Do with the Drunken Sailor (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[When Threats Don't Work (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Where Did the 7th Company Go (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Whipping Boy (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Who Benefits from the Mastogob (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Who Framed the Wabbit (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[Woyal Suite (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
+| [[X for Xephires (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
 | [[Xephires]] | Русский | written by us, may change | Nobody yet | Summary, Story, Names and translations | - |
 | [[Yugo]] | Русский | written by us, may change | Nobody yet | Summary, Profile, Story, Facts, Not known | - |
+| [[Zaap Away! (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
 | [[Zam Bono]] | Русский | written by us, may change | Nobody yet | Summary, Story, Names and translations | - |
+| [[Zam to the Slaughter (quest)]] | Русский | written by us, may change | Nobody yet | Summary, The quest, How it ends, Who and where, Names and translations | - |
 
 ## Characters
 

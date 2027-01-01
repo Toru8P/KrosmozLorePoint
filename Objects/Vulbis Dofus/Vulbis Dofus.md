@@ -45,6 +45,7 @@ It is linked to the [[Dofus (MMORPG)\|game]] as one of the real, lesser eggs. [[
 | 6 | Tylezia crushed a second, ruby Vulbis brought back through a temporal anomaly, saying it weakened her link to the Vulbis and should never have existed | [[Tylezia]], [[Vulbis Dofus]] | An egg out of its time and world | Unknown | reported | [DOFUS quest dialogue: Mother of the Dreggons](https://dofuswiki.fandom.com/wiki/Mother_of_the_Dreggons) (game text copied on the Dofus Wiki) |
 | 7 | The [[Vulbis Dofus]] was laid by a dragon who decided to stay unnamed | A dragon without a name | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, description of the item “Vulbis Dofus” ([DOFUS](https://www.dofus.com/)) |
 | 8 | [[Tylezia]], showing the [[Vulbis Dofus]], tells [[Oyukipoca]] that Tylezia created it for Oyukipoca, well before the first Dreggons were born | [[Tylezia]], [[Oyukipoca]] | For Oyukipoca | Well before the first Dreggons | reported | [DOFUS quest dialogue: Night-that-Roars](https://dofuswiki.fandom.com/wiki/Night-that-Roars) (game text copied on the Dofus Wiki) |
+| 9 | It is a minor Dofus: an egg of a dragon, but not a primordial one | [[Vulbis Dofus]] | Unknown | Unknown | staff | [Krosmoz Corner 2, 4:11](https://www.youtube.com/watch?v=al4tlqfVRxk&t=251s), see [[Amélie on primordial, minor and fake Dofus]] |
 
 ## Names and translations
 
@@ -73,3 +74,4 @@ None found.
 - [WAKFU wiki.gg: Dofus](https://wakfu.wiki.gg/wiki/Dofus)
 - [DOFUS quest dialogue: Mother of the Dreggons](https://dofuswiki.fandom.com/wiki/Mother_of_the_Dreggons) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: Night-that-Roars](https://dofuswiki.fandom.com/wiki/Night-that-Roars) (game text copied on the Dofus Wiki)
+- [Isthos on YouTube: Krosmoz Corner, Episode 2](https://www.youtube.com/watch?v=al4tlqfVRxk), a stream of Ankama with an English voice

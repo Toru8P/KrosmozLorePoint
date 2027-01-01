@@ -18,6 +18,8 @@ summary: "Reveal the missing engravings in a new book"
 
 > A quest of [[DOFUS (MMORPG)|DOFUS]], in version 2.7.6 of August 2012.
 
+*Read in: [Русский](<../Translations/ru/Don't Judge a Book by Its Cover (quest) (ru).md>)*
+
 ## The quest
 
 | The reason | What you are asked to do | What you get |

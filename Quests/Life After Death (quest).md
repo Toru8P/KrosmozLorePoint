@@ -18,6 +18,8 @@ summary: "Cross over to death to see that it is only a passage"
 
 > A quest of [[DOFUS (MMORPG)|DOFUS]], in version 2.7.6 of August 2012.
 
+*Read in: [Русский](<../Translations/ru/Life After Death (quest) (ru).md>)*
+
 ## The quest
 
 | The reason | What you are asked to do | What you get |

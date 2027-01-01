@@ -18,6 +18,8 @@ summary: "Avenge a trapped soul murdered before the big freeze"
 
 > A quest of [[DOFUS (MMORPG)|DOFUS]], in version 2.7.6 of August 2012.
 
+*Read in: [Русский](<../Translations/ru/By the Skin of Your Teeth (quest) (ru).md>)*
+
 ## The quest
 
 | The reason | What you are asked to do | What you get |

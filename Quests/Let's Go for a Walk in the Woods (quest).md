@@ -18,6 +18,8 @@ summary: "Rescue woodcutters trapped by a curse in the forest"
 
 > A quest of [[DOFUS (MMORPG)|DOFUS]], in version 2.7.6 of August 2012.
 
+*Read in: [Русский](<../Translations/ru/Let's Go for a Walk in the Woods (quest) (ru).md>)*
+
 ## The quest
 
 | The reason | What you are asked to do | What you get |

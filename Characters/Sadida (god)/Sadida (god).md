@@ -77,6 +77,7 @@ Sadida is one of the gods who first took shape at [[Incarnam]] ([[Arrival of the
 | 14 | Pol Dullbow says Sadida turned the Bwork Magus who cast the Grafioze curse into a doll and gave it to the first mama Bwork he met, as the Sadidas' revenge was not enough for him | [[Sadida (god)\|Sadida]], [[Bworks]] | The Sadidas' revenge was not enough for Sadida | A few centuries ago | reported | [DOFUS quest dialogue: Ambiguous Ambition](https://dofuswiki.fandom.com/wiki/Ambiguous_Ambition) (game text copied on the Dofus Wiki) |
 | 15 | Sadida himself blessed all the leaves of the Sadida Helmet | [[Sadida (god)\|Sadida]] | Unknown | Unknown | official | Dofus Pets 1.10.2 (October 2018) game text, description of the item “Sadida Helmet”. A light pet game ([Dofus Pets](https://www.apk4fun.com/apk/151580/)) |
 | 16 | Is seen now and then on spring nights with a full moon, dancing on the ridges with a trail of buds and flowers behind him | [[Sadida (god)\|Sadida]] | Unknown | Unknown | official | [Ankama: Focus Dieu Sadida, 16 September 2016](https://web.archive.org/web/20161017221314/https://www.krosmaga.com/fr/actualites/news/586677-focus-dieu-sadida) (krosmaga.com, archived) |
+| 17 | In the story told since 2026, the eggs laid for his ten dolls are six other Dofus, not the primordial ones | [[Sadida (god)\|Sadida]], [[Primordial Dragons]] | The older story was changed | After the World of Ten was made | staff | [Krosmoz Corner 1, 1:10:25](https://www.youtube.com/watch?v=KkV0389oeWo&t=4225s), see [[Amélie on the new origin of the Primordial Dofus]] |
 | 18 | A guardian doll, the Inflatable, says that he made her as a unique creation and gave her this place to watch several decades later | The Inflatable, [[Sadida (god)\|Sadida]] | To keep strangers away | Several decades after she was made | official | DOFUS 2.7.6 (August 2012) game text, talk of The Inflatable (game files, no web page) |
 | 19 | Is called the Doll Master, the Dancer with Soles of Wind and the Father of the People of the Trees | [[Sadida (god)\|Sadida]] | Titles in a short book about the god | Unknown | official | DOFUS 2.7.6 (August 2012) game text, book “SADIDA” (game files, no web page) |
 
@@ -96,7 +97,7 @@ None found.
 
 ## Changes by version
 
-None found.
+[[The Primordial Dofus now come before their dragons]]
 
 ## Canon conflicts
 
@@ -125,6 +126,7 @@ None found.
 - [DOFUS quest dialogue: Ambiguous Ambition](https://dofuswiki.fandom.com/wiki/Ambiguous_Ambition) (game text copied on the Dofus Wiki)
 - Dofus Pets 1.10.2 game text, in French and English ([Dofus Pets](https://www.apk4fun.com/apk/151580/))
 - [Ankama: Focus Dieu Sadida, 16 September 2016](https://web.archive.org/web/20161017221314/https://www.krosmaga.com/fr/actualites/news/586677-focus-dieu-sadida) (krosmaga.com, archived)
+- [Isthos on YouTube: Krosmoz Corner, Episode 1](https://www.youtube.com/watch?v=KkV0389oeWo), a stream of Ankama with an English voice
 - DOFUS 1.24 (July 2008) game text, talk of the guardian of an elm in Incarnam, said by Semper Dogmatix in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))
 - DOFUS 2.7.6 (August 2012) game text, talk of The Inflatable (game files, no web page)
 - DOFUS 2.7.6 (August 2012) game text, book “SADIDA” (game files, no web page)

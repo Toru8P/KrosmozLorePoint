@@ -18,6 +18,8 @@ summary: "Seize the statuettes of good and evil for Brakmar"
 
 > A quest of [[DOFUS (MMORPG)|DOFUS]], in version 2.7.6 of August 2012.
 
+*Read in: [Русский](<../Translations/ru/Apprenticeship - Knight of Despair (quest) (ru).md>)*
+
 ## The quest
 
 | The reason | What you are asked to do | What you get |

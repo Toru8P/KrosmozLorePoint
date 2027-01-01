@@ -18,6 +18,8 @@ summary: "Forge a sword from kamas won in a bet"
 
 > A quest of [[DOFUS (MMORPG)|DOFUS]], in version 2.7.6 of August 2012.
 
+*Read in: [Русский](<../Translations/ru/Forged in a Bet, True to the Ecaflip Way (quest) (ru).md>)*
+
 ## The quest
 
 | The reason | What you are asked to do | What you get |

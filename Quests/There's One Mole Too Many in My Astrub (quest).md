@@ -18,6 +18,8 @@ summary: "Gather help for the Enutrof digging under Astrub"
 
 > A quest of [[DOFUS (MMORPG)|DOFUS]], in version 2.7.6 of August 2012.
 
+*Read in: [Русский](<../Translations/ru/There's One Mole Too Many in My Astrub (quest) (ru).md>)*
+
 ## The quest
 
 | The reason | What you are asked to do | What you get |

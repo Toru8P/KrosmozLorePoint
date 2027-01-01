@@ -54,6 +54,8 @@ The official page gives the story without a year, but says thousands of years af
 | 6 | New souls came from Incarnam as the first adventurers | Souls | Unknown | After the founding | official | [krosmoz.com: Les premiers aventuriers](http://web.archive.org/web/2016/http://www.krosmoz.com/fr/3-primitive/3-monde-dix-dieux-terre-aventuriers/15-premiers-aventuriers) |
 | 7 | [[Osamodas (god)\|Osamodas]] finds the barren planet and his dragons bring life back | [[Osamodas (god)\|Osamodas]] | Unknown | -8000 | reported | [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline), citing Ankama's studio timeline (Primordial) and the archived krosmoz.com page |
 | 8 | [[Osamodas (god)]] finds a lifeless star, his three dragons bring life back and the gods shape the World of Ten | [[Osamodas (god)]] | Unknown | -8000 | official | [Ankama timeline board, photo 1](https://wakfu.fandom.com/zh/wiki/Timeline) |
+| 9 | The gods laid the six [[Primordial Dofus]] on the dead planet, and life came back | [[Gods]] | A planet needs six eggs of the [[Great Dragon]] to come to life | Unknown | official | [Ankama: All About the Primordial Dofus, 1:17](https://www.youtube.com/watch?v=gFc6ZuvnvTk&t=77s) |
+| 10 | [[Osamodas (god)\|Osamodas]] found the dead planet of the [[Eliatropes]] and called the other gods | [[Osamodas (god)\|Osamodas]], [[Gods]] | The planet was still good to use | Thousands of years after the explosion | staff | [Krosmoz Corner 1, 56:00](https://www.youtube.com/watch?v=KkV0389oeWo&t=3360s), see [[Amélie on the new origin of the Primordial Dofus]] |
 
 ## Names and translations
 
@@ -61,7 +63,7 @@ None found.
 
 ## Changes by version
 
-None found.
+[[The Primordial Dofus now come before their dragons]]
 
 ## Canon conflicts
 
@@ -84,3 +86,5 @@ None found.
 - [Krosmoz wiki FR: -8000](https://krosmoz.fandom.com/fr/wiki/-8000)
 - [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline), citing Ankama's studio timeline (Primordial) and the archived krosmoz.com page
 - [[Ankama timeline board]], photo 1: the year
+- [Ankama: All About the Primordial Dofus](https://www.youtube.com/watch?v=gFc6ZuvnvTk), official video of 30 October 2026
+- [Isthos on YouTube: Krosmoz Corner, Episode 1](https://www.youtube.com/watch?v=KkV0389oeWo), a stream of Ankama with an English voice

@@ -4,8 +4,8 @@ type: quest
 aliases: []
 name_en: "Creature from the Blue Lagoon"
 name_fr: "L'étrange créature de l'étang bleu"
-name_ru: "[!] Creature from the Blue Lagoon"
-name_ru_from: "mail.ru"
+name_ru: "Тварь из голубого пруда"
+name_ru_from: "ours"
 work: "[[DOFUS (MMORPG)]]"
 part: "Main quests"
 when: "No year given"
@@ -17,6 +17,8 @@ summary: "Help the Foggernauts find the creature in Astrub Pond"
 # Creature from the Blue Lagoon
 
 > A quest of [[DOFUS (MMORPG)|DOFUS]], in version 2.7.6 of August 2012.
+
+*Read in: [Русский](<../Translations/ru/Creature from the Blue Lagoon (quest) (ru).md>)*
 
 ## The quest
 
@@ -42,7 +44,7 @@ The creature, Big Blue, is a huge fish. Ness Lok gets tangled in his own net, yo
 
 In French the quest is called L'étrange créature de l'étang bleu.
 
-In Mail.ru's Russian, which is full of jokes, it is called [!] Creature from the Blue Lagoon. See [[DOFUS in Russian (Mail.Ru)]].
+The Russian game by Mail.ru has no translation of this quest. See [[DOFUS in Russian (Mail.Ru)]].
 
 ## Sources
 

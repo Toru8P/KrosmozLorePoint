@@ -18,6 +18,8 @@ summary: "Follow a rumour of a powerful magic horn"
 
 > A quest of [[DOFUS (MMORPG)|DOFUS]], in version 2.7.6 of August 2012.
 
+*Read in: [Русский](<../Translations/ru/A Tempting Tumour (quest) (ru).md>)*
+
 ## The quest
 
 | The reason | What you are asked to do | What you get |

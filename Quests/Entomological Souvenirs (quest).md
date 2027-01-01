@@ -18,6 +18,8 @@ summary: "Gather the torn pages of a lost entomologist's diary"
 
 > A quest of [[DOFUS (MMORPG)|DOFUS]], in version 2.7.6 of August 2012.
 
+*Read in: [Русский](<../Translations/ru/Entomological Souvenirs (quest) (ru).md>)*
+
 ## The quest
 
 | The reason | What you are asked to do | What you get |

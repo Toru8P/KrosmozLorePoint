@@ -4,8 +4,8 @@ type: quest
 aliases: []
 name_en: "Devotion to Oktapodas"
 name_fr: "Dévotion à Oktapodas"
-name_ru: "[!] Devotion to Oktapodas"
-name_ru_from: "mail.ru"
+name_ru: "Преданность Октаподасу"
+name_ru_from: "ours"
 work: "[[DOFUS (MMORPG)]]"
 part: "Main quests"
 when: "No year given"
@@ -17,6 +17,8 @@ summary: "Visit the temple of the Great Oktapodas in Sufokia"
 # Devotion to Oktapodas
 
 > A quest of [[DOFUS (MMORPG)|DOFUS]], in version 2.7.6 of August 2012.
+
+*Read in: [Русский](<../Translations/ru/Devotion to Oktapodas (quest) (ru).md>)*
 
 ## The quest
 
@@ -42,7 +44,7 @@ Back from the temple, Alberta Borida says that finding the sanctuary of the Grea
 
 In French the quest is called Dévotion à Oktapodas.
 
-In Mail.ru's Russian, which is full of jokes, it is called [!] Devotion to Oktapodas. See [[DOFUS in Russian (Mail.Ru)]].
+The Russian game by Mail.ru has no translation of this quest. See [[DOFUS in Russian (Mail.Ru)]].
 
 ## Sources
 

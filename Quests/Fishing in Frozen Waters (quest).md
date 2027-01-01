@@ -18,6 +18,8 @@ summary: "Help the fishermen of the frozen lake and recover a wedding ring"
 
 > A quest of [[DOFUS (MMORPG)|DOFUS]], in version 2.7.6 of August 2012.
 
+*Read in: [Русский](<../Translations/ru/Fishing in Frozen Waters (quest) (ru).md>)*
+
 ## The quest
 
 | The reason | What you are asked to do | What you get |

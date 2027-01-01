@@ -61,6 +61,7 @@ These lines are retold from a fan database of the cards. Cards show places and c
 | 5 | Pandala, La Dernière Rasade | Pandala, La Dernière Rasade | 2011-03-05 | Ghosts, pirates and drinks | [[Pandala]] |
 | 6 | Otomai, Poulpe Fiction | Otomaï, Poulpe Fiction | 2011-06-17 | Alchemy | [[Otomai]] |
 | 7 | Ogrest's Chaos | Chaos d'Ogrest | 2011-11-12 | The end of the old world | [[Ogrest]] |
+| - | Dofus Collection | Dofus Collection | Unknown | 100 cards with monsters, people and Dofus of [[DOFUS (MMORPG)\|DOFUS]] | [[Dofus]] |
 
 ## Makers
 
@@ -78,11 +79,13 @@ None found.
 
 ## Not known
 
-- 397 of about 1,585 cards were read, chosen by name. Most of the others are spells, equipment and common monsters. The fan database gives other days for some sets, a few days to two weeks away.
+- When the Dofus Collection came out.
+- Of the seven sets, 397 of about 1,500 cards were read, chosen by name. All 100 cards of the Dofus Collection were read. Most of the others are spells, equipment and common monsters. The fan database gives other days for some sets, a few days to two weeks away.
 - A third block about the awakening of the dragons was planned for 2012 and never came out.
 
 ## Sources
 
 - [Wakfu TCG Return: list of sets](https://www.wtcg-return.fr/extensions/liste): sets, and every card with its text
+- [Lotus Noir: Wakfu TCG sets](https://www.lotusnoir.info/wakfu/editions/): the Dofus Collection and its 100 cards
 - [Wakfu TCG Return: cards of Incarnam](https://www.wtcg-return.fr/cartes/incarnam/liste)
 - [French Wikipedia, Wakfu TCG](https://fr.wikipedia.org/wiki/Wakfu_TCG)

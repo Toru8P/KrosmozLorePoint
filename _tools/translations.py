@@ -27,11 +27,11 @@ HEADINGS = {
     "ru": {"Profile": "Кратко", "In the games": "В играх", "Music": "Музыка", "As a Krosmaster figure": "Фигурка Krosmaster", "Story": "История", "History": "История",
            "Description and history": "Описание и история", "Facts": "Факты", "Documents": "Документы", "Dialogues": "Диалоги",
            "Names and translations": "Имена и переводы", "Changes by version": "Изменения по версиям", "Canon conflicts": "Противоречия",
-           "Community": "Сообщество", "Not known": "Что неизвестно", "Sources": "Источники"},
+           "The quest": "Квест", "How it ends": "Чем всё кончается", "Who and where": "Кто и где", "Community": "Сообщество", "Not known": "Что неизвестно", "Sources": "Источники"},
     "fr": {"Profile": "En bref", "In the games": "Dans les jeux", "Music": "Musique", "As a Krosmaster figure": "En figurine Krosmaster", "Story": "Histoire", "History": "Histoire",
            "Description and history": "Description et histoire", "Facts": "Faits", "Documents": "Documents", "Dialogues": "Dialogues",
            "Names and translations": "Noms et traductions", "Changes by version": "Changements selon les versions", "Canon conflicts": "Contradictions",
-           "Community": "Communauté", "Not known": "Ce qu'on ignore", "Sources": "Sources"},
+           "The quest": "La quête", "How it ends": "La fin", "Who and where": "Qui et où", "Community": "Communauté", "Not known": "Ce qu'on ignore", "Sources": "Sources"},
 }
 LINK = re.compile(r"\[\[([^\]|#\\]+)(?:#[^\]|\\]*)?(?:\\?\|[^\]]*)?\]\]")
 CELL = re.compile(r"(?<!\\)\|")

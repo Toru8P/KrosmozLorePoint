@@ -18,6 +18,8 @@ summary: "Help Larry Tutthe look after the extractors in the hot caves"
 
 > A quest of [[DOFUS (MMORPG)|DOFUS]], in version 2.7.6 of August 2012.
 
+*Read in: [Русский](<../Translations/ru/A Muddy Joke (quest) (ru).md>)*
+
 ## The quest
 
 | The reason | What you are asked to do | What you get |
