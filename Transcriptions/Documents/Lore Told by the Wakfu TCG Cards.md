@@ -19,11 +19,11 @@ summary: "Small facts about people and places from the short texts on the cards 
 ---
 # Lore Told by the Wakfu TCG Cards
 
-> Many cards of the [[Wakfu TCG]] have a short text at the bottom. Most are jokes. 39 of them say something about the world.
+> Many cards of the [[Wakfu TCG]] have a short text at the bottom. Most are jokes. 83 of them say something about the world.
 
 ## What it is
 
-The seven sets have about 1,500 cards. We read 397 of them, chosen by name: people, Protectors, Dofus, places and events. We also read all 100 cards of the Dofus Collection, and 95 of those are only jokes or tips. The texts are French. The cards are by Ankama, and two fan sites keep them.
+The seven sets have 1,450 cards, and the Dofus Collection has 100 more. We read them all. The texts are French. The cards are by Ankama, and two fan sites keep them. One of these sites, Lotus Noir, has mixed up the texts of some cards. So we also read the texts on the pictures of the cards. Where the two differ, the card counts.
 
 The cards mix the eras. A card seldom says when something happened, so we write Unknown for the time. A joke or a play on words is no proof against a text of the games.
 
@@ -70,12 +70,57 @@ The cards mix the eras. A card seldom says when something happened, so we write 
 | [Shika Ingalss](https://www.lotusnoir.info/wakfu/cartes/shika-ingalss/DOF/DOF61/) | Dofus Collection | Farle Ingalsse is her husband: see [[Farle and Shika Ingalsse]] | fact |
 | [Nomekop le Crapoteur](https://www.lotusnoir.info/wakfu/cartes/nomekop-le-crapoteur/DOF/DOF57/) | Dofus Collection | [[Nomekop]] spent his childhood in the fields of a place called Dzibi | joke |
 | [Crocabulia](https://www.lotusnoir.info/wakfu/cartes/crocabulia/DOF/DOF38/) | Dofus Collection | The horn of [[Crocabulia]] is said to have strange powers, and nobody has found out which | rumour |
+| [Têtes à Clic et à Clac](https://www.lotusnoir.info/wakfu/cartes/tetes-a-clic-et-a-clac/AMA/AMA157/) | Amakna | These shackles once held the demon [[Esra'Ruoy'Dnim]]. Today only [[Fallanster]] knows where they are hidden | fact |
+| [La Guilde d'Allister](https://www.lotusnoir.info/wakfu/cartes/la-guilde-dallister/AMA/AMA98/) | Amakna | [[Allister]] first led a herd of [[Gobballs]], then brought his people together in a guild | fact |
+| [Château d'Amakna](https://www.lotusnoir.info/wakfu/cartes/chateau-damakna/AMA/AMA128/) | Amakna | [[Allister]] sings that his castle guides him over the waves during the flood | joke |
+| [Sterylin](https://www.lotusnoir.info/wakfu/cartes/sterylin/AMA/AMA62/) | Amakna | This Pandawa minstrel is a descendant of [[Allister]] | fact |
+| [Calben](https://www.lotusnoir.info/wakfu/cartes/calben/AMA/AMA48/) | Amakna | This Enutrof founded the Real Boitard together with Poscho, [[Ruel Stroud\|Ruel]], Tolot and Afka | fact |
+| [Crail](https://www.lotusnoir.info/wakfu/cartes/crail/AMA/AMA55/) | Amakna | [[Crail]] is the grandfather of [[Ignemikhal\|Arty]], and laughed when his Dofus slipped from him | joke |
+| [Arty](https://www.lotusnoir.info/wakfu/cartes/arty/INC/INC106/) | Incarnam | [[Ignemikhal\|Arty]] hides a dragon that could stand up to [[Goultard]] | fact |
+| [Lethaline Sigsibul](https://www.lotusnoir.info/wakfu/cartes/lethaline-sigsibul/AMA/AMA56/) | Amakna | [[Lethaline Sigisbul]] spies for [[Minuit]] | fact |
+| [Enchère Démoniaque](https://www.lotusnoir.info/wakfu/cartes/enchere-demoniaque/PAN/PAN103/) | Pandala | The demon Midi is united with [[Minuit]], and all demons say that he got the best of it | fact |
+| [Démone XXIV](https://www.lotusnoir.info/wakfu/cartes/demone-xxiv/INC/INC107/) | Incarnam | [[Minuit]] sometimes spends a few hours with the demon XIV | joke |
+| [Fauvéa](https://www.lotusnoir.info/wakfu/cartes/fauvea/AMA/AMA47/) | Amakna | This Osamodas smith crushed the members of the [[Order of the Putrid Eye]] | joke |
+| [Empathie de Rosal](https://www.lotusnoir.info/wakfu/cartes/empathie-de-rosal/AMA/AMA91/) | Amakna | [[Rosal]] boasts of his gift of empathy, and [[Pouchecot]] makes fun of him for it | fact |
+| [Humour de Pouchecot](https://www.lotusnoir.info/wakfu/cartes/humour-de-pouchecot/INC/INC166/) | Incarnam | [[Pouchecot]] is called the Great Fruity One, because his pranks can cheer up anybody | fact |
+| [Piège Répulsif](https://www.lotusnoir.info/wakfu/cartes/piege-repulsif/AMA/AMA120/) | Amakna | [[Sram (god)\|Sram]] himself created this trap | joke |
+| [Temple Eniripsa](https://www.lotusnoir.info/wakfu/cartes/temple-eniripsa/AMA/AMA138/) | Amakna | Elya Wood is the guardian of the temple of the [[Eniripsas]] | fact |
+| [Guerya Wood](https://www.lotusnoir.info/wakfu/cartes/guerya-wood/INC/INC99/) | Incarnam | This Eniripsa is a descendant of Elya Wood and prefers the sword to the wand | fact |
+| [Chevalier Nogard](https://www.lotusnoir.info/wakfu/cartes/chevalier-nogard/AMA/AMA26/) | Amakna | In DOFUS he guards the bridge to the jewellery shop of Azra Lazarus | fact |
+| [Klozette Wateur](https://www.lotusnoir.info/wakfu/cartes/klozette-wateur/AMA/AMA66/) | Amakna | In DOFUS, [[Hel Munster]] teaches smithmagic | fact |
+| [Forge de Deudoiné](https://www.lotusnoir.info/wakfu/cartes/forge-de-deudoine/INC/INC255/) | Incarnam | In DOFUS, Deudoiné of [[Astrub]] teaches the trade of the smith | fact |
+| [Brutas, Fondateur d'Astrub](https://www.lotusnoir.info/wakfu/cartes/brutas-fondateur-dastrub/AST/AST53/) | Astrub | The name of the card calls [[Brutas]] the founder of [[Astrub]] | fact |
+| [Rouille de Stasis](https://www.lotusnoir.info/wakfu/cartes/rouille-de-stasis/AST/AST89/) | Astrub | [[Stasis]] is what comes when [[Wakfu]] is no longer free and no movement seems possible | fact |
+| [Mik Skofil](https://www.lotusnoir.info/wakfu/cartes/mik-skofil/AST/AST61/) | Astrub | This Sacrier bandit escaped from the prison of [[Astrub]] with its plans tattooed on his body | joke |
+| [Grö N'land](https://www.lotusnoir.info/wakfu/cartes/gro-nland/BEB/BEB125/) | Bonta & Brakmar | [[Djaul]] covered [[Frigost Island\|Frigost]] with ice | fact |
+| [Clustus, Roi de Bonta](https://www.lotusnoir.info/wakfu/cartes/clustus-roi-de-bonta/BEB/BEB172/) | Bonta & Brakmar | [[Clustus Sheran Sharm\|Clustus]], an Osamodas, is king of [[Bonta]] and charges into battle himself | fact |
+| [Droiture d'Amayiro](https://www.lotusnoir.info/wakfu/cartes/droiture-damayiro/BEB/BEB173/) | Bonta & Brakmar | [[Amayiro]] is a member of the Grand Council | fact |
+| [Grufon](https://www.lotusnoir.info/wakfu/cartes/grufon/BEB/BEB94/) | Bonta & Brakmar | [[Grufon]] is only a minor [[Shushus\|Shushu]] | fact |
+| [Apparition d'Ogrest](https://www.lotusnoir.info/wakfu/cartes/apparition-dogrest/BEB/BEB201/) | Bonta & Brakmar | [[Ogrest]] was alone after [[Dathura]] disappeared | fact |
+| [Mer Kantil](https://www.lotusnoir.info/wakfu/cartes/mer-kantil/BEB/BEB247/) | Bonta & Brakmar | Big merchant ships have taken over the Kantil Sea and left the small ones the Asse Sea | fact |
+| [Baguette des Limbes](https://www.lotusnoir.info/wakfu/cartes/baguette-des-limbes/BEB/BEB293/) | Bonta & Brakmar | This wand comes from Limbo and can make whole fields bloom | fact |
+| [Chef Meccanox](https://www.lotusnoir.info/wakfu/cartes/chef-meccanox/OTO/OTO34/) | Otomai | [[Meccanox]], a Grambo, agreed to work for [[Nox]] | fact |
+| [Igôle](https://www.lotusnoir.info/wakfu/cartes/igole/PAN/PAN67/) | Pandala | [[Nox]] throws his own nonoxes to [[Igole]] to pass the time | joke |
+| [Radigan](https://www.lotusnoir.info/wakfu/cartes/radigan/OTO/OTO48/) | Otomai | A Kolerat of the same name as this Xelor champion tried in vain to conquer the world of the Sousouris | fact |
+| [L'Eternelle Moisson](https://www.lotusnoir.info/wakfu/cartes/leternelle-moisson/OTO/OTO120/) | Otomai | In DOFUS, [[Otomai]] himself gives the quest that leads to the [[Ochre Dofus]] | fact |
+| [Otomaï](https://www.lotusnoir.info/wakfu/cartes/otomai/INC/INC111/) | Incarnam | [[Otomai]] has an assistant called Polka Merer | joke |
+| [Expérience d'Otomaï](https://www.lotusnoir.info/wakfu/cartes/experience-dotomai/INC/INC159/) | Incarnam | The stomach of [[Ogrest]] leads to another dimension | joke |
+| [Anneau Stradamus](https://www.lotusnoir.info/wakfu/cartes/anneau-stradamus/INC/INC309/) | Incarnam | A seer called Stradamus foretold that a titan ogre would gather six eggs, and that chaos would then come over the world. This fits [[Ogrest]] | saying |
+| [Ogrine](https://www.lotusnoir.info/wakfu/cartes/ogrine/OGR/OGR152/) | Ogrest's Chaos | Some say that [[Ogrines]] are concentrated [[Wakfu]], others that they are the snot of [[Ogrest]] | rumour |
+| [Ultimatum d'Ogrest](https://www.lotusnoir.info/wakfu/cartes/ultimatum-dogrest/OGR/OGR160/) | Ogrest's Chaos | [[Ogrest]] demands his doll back and threatens the world with chaos | saying |
+| [Abcès de Wakfu](https://www.lotusnoir.info/wakfu/cartes/abces-de-wakfu/INC/INC183/) | Incarnam | A verse speaks of the egg of Ankamaï, a cosmic [[Dofus]] that hangs like a ripe fruit on the tree of the constellations | saying |
+| [Zatoïshwan](https://www.lotusnoir.info/wakfu/cartes/zatoishwan/INC/INC135/) | Incarnam | [[Zatoishwan]], a famous blind bandit, gave his name to a spell of the [[Pandawas]] | fact |
+| [Bénédiction Animale](https://www.lotusnoir.info/wakfu/cartes/benediction-animale/PAN/PAN110/) | Pandala | The god [[Osamodas (god)\|Osamodas]] loves all monsters, and so gives them gifts and his protection | fact |
+| [Le Chouque](https://www.lotusnoir.info/wakfu/cartes/le-chouque/PAN/PAN88/) | Pandala | [[LeChouque]] settled on [[Moon Island]] | fact |
+| [Touffe](https://www.lotusnoir.info/wakfu/cartes/touffe/PAN/PAN48/) | Pandala | This Sadida boy is the brother of [[Feuille]] | fact |
+| [Comte Harebourg](https://www.lotusnoir.info/wakfu/cartes/comte-harebourg/INC/INC141/) | Incarnam | [[Count Harebourg]] is an expert on time but spends too much money | fact |
 
 ## Not known
 
-- Whether one of the other cards, most of them spells, equipment and common monsters, tells more.
+- When most of these things happened. The cards seldom say it.
+- Who Stradamus and Ankamaï are. The cards name them only once.
 
 ## Sources
 
 - [Wakfu TCG Return: list of sets](https://www.wtcg-return.fr/extensions/liste), a fan site with every card
-- [Lotus Noir: Dofus Collection](https://www.lotusnoir.info/wakfu/editions/Dofus-Collection/), a site for card players: all 100 cards of this set, read on 1 January 2027
+- [Lotus Noir: sets of the Wakfu TCG](https://www.lotusnoir.info/wakfu/editions/), a site for card players: all cards of the seven sets and of the Dofus Collection, read on 1 January 2027

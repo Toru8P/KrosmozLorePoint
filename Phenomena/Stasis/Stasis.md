@@ -52,6 +52,7 @@ Officially the Stasis of the [[Great Dragon]] completes Wakfu. The book 'On Wakf
 | 13 | A character creation text calls [[Stasis]] the space-time continuum, ice from the depths of the universe and solidified void, coming out of nowhere | [[Stasis]] | Unknown | Unknown | official | WAKFU beta 0.107 (January 2009) game text, character creation text about the element Stasis ([WAKFU](https://www.wakfu.com/)) |
 | 14 | [[Chibi]] forbade the use of Stasis in the Sanctuary. [[Glip]] calls it the opposite of [[Wakfu]] | [[Chibi]], [[Glip]] | Unknown | Unknown | official | [[Islands of Wakfu]] (2011) game text, talks of Glip |
 | 15 | [[Mina]] lets [[Nora]] and [[Efrim]] use a little Stasis for their powers although it is forbidden | [[Mina]] | They need every help | Time of [[Islands of Wakfu]] | official | [[Islands of Wakfu]] (2011) game text, talks of Mina |
+| 16 | Comes when [[Wakfu]] is no longer free and no movement seems possible | [[Stasis]], [[Wakfu]] | Unknown | Unknown | official | [Wakfu TCG, card “Rouille de Stasis” of the set Astrub](https://www.lotusnoir.info/wakfu/cartes/rouille-de-stasis/AST/AST89/) |
 
 ## Names and translations
 
@@ -81,3 +82,4 @@ None found.
 - WAKFU 1.63 game text, a talk about Stasis
 - WAKFU 1.63 game text, description of the item “Stasified Dark Purple” and a talk about Stasis
 - [krosmoz.com: Le Grand Dragon](http://web.archive.org/web/20160813015129/http://www.krosmoz.com/fr/3-primitive/1-genese/8-krosmoz-ou-commence/98-grand-dragon): read in the saved copy
+- [Wakfu TCG, card “Rouille de Stasis” of the set Astrub](https://www.lotusnoir.info/wakfu/cartes/rouille-de-stasis/AST/AST89/)

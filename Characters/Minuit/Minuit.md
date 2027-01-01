@@ -50,6 +50,7 @@ Shut in the [[Hormonde]], [[Minuit]] can act on the world only when called at mi
 | 2 | Is locked in the Hormonde and acts only when summoned at midnight | [[Minuit]] | Prison of the demons | Midnight | reported | [Wikipedia FR: Dofus (manfra)](https://fr.wikipedia.org/wiki/Dofus_(manfra)) |
 | 3 | [[Lethaline Sigisbul]] serves her as spy | [[Lethaline Sigisbul]] | Unknown | Unknown | reported | [Wikipedia FR: Dofus (manfra)](https://fr.wikipedia.org/wiki/Dofus_(manfra)) |
 | 4 | Starts taking adventurers into the Hormonde for arena fights | [[Demons of the Hours]] | Boredom | Unknown | reported | [Krosmoz wiki FR: Xélor](https://krosmoz.fandom.com/fr/wiki/X%C3%A9lor) |
+| 5 | Is united with the demon Midi. All demons say that he got the best of it | [[Minuit]], Midi | Unknown | Unknown | official | [Wakfu TCG, card “Enchère Démoniaque” of the set Pandala](https://www.lotusnoir.info/wakfu/cartes/enchere-demoniaque/PAN/PAN103/) |
 
 ## Names and translations
 
@@ -75,3 +76,4 @@ None found.
 
 - [Wikipedia FR: Dofus (manfra)](https://fr.wikipedia.org/wiki/Dofus_(manfra))
 - [Krosmoz wiki FR: Xélor](https://krosmoz.fandom.com/fr/wiki/X%C3%A9lor)
+- [Wakfu TCG, card “Enchère Démoniaque” of the set Pandala](https://www.lotusnoir.info/wakfu/cartes/enchere-demoniaque/PAN/PAN103/)

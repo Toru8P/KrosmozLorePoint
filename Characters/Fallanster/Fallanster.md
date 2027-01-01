@@ -71,6 +71,7 @@ When the fetters of [[Esra'Ruoy'Dnim|Uk'Not'Allag]] had to be moved away, [[Fall
 | 9 | [[Fallanster]] says Fallanster's brother King [[Allister]] gave him part of the Trip Trap Shackles and once alone knew of it; it has changed owners since but is back with him | [[Fallanster]], [[Allister]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Let's calm down](https://dofuswiki.fandom.com/wiki/Let%27s_calm_down) (game text copied on the Dofus Wiki) |
 | 10 | Fallanster says the hiding place of the shackle part is protected by Feca glyphs, and that the goddess Feca intervened so that an army could not reach it | [[Fallanster]], [[Feca (god)\|Feca]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Let's calm down](https://dofuswiki.fandom.com/wiki/Let%27s_calm_down) (game text copied on the Dofus Wiki) |
 | 11 | Puts up with the Rogues in Astrub, but his mercenaries lock them up for the smallest slip, says the Rogue Bapapa | [[Fallanster]], [[Rogues]] | He wants no bloodbath | Present of the game | official | DOFUS 2.7.6 (August 2012) game text, talk of Bapapa (game files, no web page) |
+| 12 | Is the only one who knows today where the shackles that held [[Esra'Ruoy'Dnim]] are hidden | [[Fallanster]], [[Esra'Ruoy'Dnim]] | Unknown | Unknown | official | [Wakfu TCG, card “Têtes à Clic et à Clac” of the set Amakna](https://www.lotusnoir.info/wakfu/cartes/tetes-a-clic-et-a-clac/AMA/AMA157/) |
 
 ## Names and translations
 
@@ -105,3 +106,4 @@ None found.
 - [DOFUS quest dialogue: Let's calm down](https://dofuswiki.fandom.com/wiki/Let%27s_calm_down) (game text copied on the Dofus Wiki)
 - DOFUS 1.24 (July 2008) game text, talk of Fallanster, said by Fallanster in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))
 - DOFUS 2.7.6 (August 2012) game text, talk of Bapapa (game files, no web page)
+- [Wakfu TCG, card “Têtes à Clic et à Clac” of the set Amakna](https://www.lotusnoir.info/wakfu/cartes/tetes-a-clic-et-a-clac/AMA/AMA157/)

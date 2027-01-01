@@ -4,7 +4,7 @@ type: generated
 ---
 # Source Links
 
-Every web page that the notes cite: 3105 pages on 170 sites. Click a page to open it, or a note to see what was taken from it. Look here first to see whether a site was used before. *Kind*: `Ankama` = a site of the publisher, `staff blog` = Tot's own blog, `fan site` = has a note in `Community/`, `not used` = a site we chose not to use, `other` = not sorted by us. For the works themselves see [[World of Twelve Sources]].
+Every web page that the notes cite: 3148 pages on 170 sites. Click a page to open it, or a note to see what was taken from it. Look here first to see whether a site was used before. *Kind*: `Ankama` = a site of the publisher, `staff blog` = Tot's own blog, `fan site` = has a note in `Community/`, `not used` = a site we chose not to use, `other` = not sorted by us. For the works themselves see [[World of Twelve Sources]].
 
 *Written by `_tools/build_vault.py`. Change the notes, not this page.*
 
@@ -23,6 +23,7 @@ Every web page that the notes cite: 3105 pages on 170 sites. Click a page to ope
 | [wakfu.wiki.gg](https://wakfu.wiki.gg/) | fan site | [[Wakfu wiki (wiki.gg)]] | [[#wakfu.wiki.gg\|73]] | 147 | The largest and most active English Wakfu wiki. |
 | [fr.wikipedia.org](https://fr.wikipedia.org/) | other | - | [[#fr.wikipedia.org\|60]] | 196 | - |
 | [dofus.com](https://www.dofus.com/) | Ankama | [[Dofus RP lore forum]] | [[#dofus.com\|55]] | 218 | The official French forum section where role-players collect background and theories. |
+| [lotusnoir.info](https://www.lotusnoir.info/) | other | - | [[#lotusnoir.info\|50]] | 7 | - |
 | [deezer.com](https://www.deezer.com/) | other | - | [[#deezer.com\|44]] | 19 | - |
 | [wtcg-return.fr](https://www.wtcg-return.fr/) | other | - | [[#wtcg-return.fr\|37]] | 15 | - |
 | [dofus.jeuxonline.info](https://dofus.jeuxonline.info/) | other | - | [[#dofus.jeuxonline.info\|31]] | 50 | - |
@@ -39,7 +40,6 @@ Every web page that the notes cite: 3105 pages on 170 sites. Click a page to ope
 | [en.wikipedia.org](https://en.wikipedia.org/) | other | - | [[#en.wikipedia.org\|8]] | 110 | - |
 | [gamosaurus.com](https://www.gamosaurus.com/) | other | - | [[#gamosaurus.com\|8]] | 27 | - |
 | [otakia.com](https://www.otakia.com/) | other | - | [[#otakia.com\|8]] | 21 | - |
-| [lotusnoir.info](https://www.lotusnoir.info/) | other | - | [[#lotusnoir.info\|7]] | 2 | - |
 | [lrclib.net](https://lrclib.net/) | other | - | [[#lrclib.net\|7]] | 8 | - |
 | [store.steampowered.com](https://store.steampowered.com/) | other | - | [[#store.steampowered.com\|7]] | 224 | - |
 | [x.com](https://x.com/) | other | - | [[#x.com\|6]] | 9 | - |
@@ -2838,6 +2838,61 @@ Every web page that the notes cite: 3105 pages on 170 sites. Click a page to ope
 | [DOFUS patch notes: 2.51](https://www.dofus.com/fr/mmorpg/actualites/maj/986122-eliocalypse-resonance) | [[DOFUS starts the temporal anomalies]] |
 | [DOFUS news, 5 September 2024](https://www.dofus.com/fr/mmorpg/actualites/news/1737206-dofus-mag-20-ans) | [[Dofus Mag]] |
 
+## lotusnoir.info
+
+| Page | Cited in |
+|---|---|
+| [Abcès de Wakfu](https://www.lotusnoir.info/wakfu/cartes/abces-de-wakfu/INC/INC183/) | [[Lore Told by the Wakfu TCG Cards]] |
+| [Anneau de Bouze le Clerc](https://www.lotusnoir.info/wakfu/cartes/anneau-de-bouze-le-clerc/DOF/DOF79/) | [[Lore Told by the Wakfu TCG Cards]] |
+| [Anneau Stradamus](https://www.lotusnoir.info/wakfu/cartes/anneau-stradamus/INC/INC309/) | [[Lore Told by the Wakfu TCG Cards]] |
+| [Apparition d'Ogrest](https://www.lotusnoir.info/wakfu/cartes/apparition-dogrest/BEB/BEB201/) | [[Lore Told by the Wakfu TCG Cards]] |
+| [Arty](https://www.lotusnoir.info/wakfu/cartes/arty/INC/INC106/) | [[Lore Told by the Wakfu TCG Cards]] |
+| [Baguette des Limbes](https://www.lotusnoir.info/wakfu/cartes/baguette-des-limbes/BEB/BEB293/) | [[Lore Told by the Wakfu TCG Cards]] |
+| [Bénédiction Animale](https://www.lotusnoir.info/wakfu/cartes/benediction-animale/PAN/PAN110/) | [[Lore Told by the Wakfu TCG Cards]] |
+| [Bony Parcoeur](https://www.lotusnoir.info/wakfu/cartes/bony-parcoeur/DOF/DOF62/) | [[Lore Told by the Wakfu TCG Cards]] |
+| [Brutas, Fondateur d'Astrub](https://www.lotusnoir.info/wakfu/cartes/brutas-fondateur-dastrub/AST/AST53/) | [[Lore Told by the Wakfu TCG Cards]] |
+| [Calben](https://www.lotusnoir.info/wakfu/cartes/calben/AMA/AMA48/) | [[Lore Told by the Wakfu TCG Cards]] |
+| [Château d'Amakna](https://www.lotusnoir.info/wakfu/cartes/chateau-damakna/AMA/AMA128/) | [[Lore Told by the Wakfu TCG Cards]] |
+| [Chef Meccanox](https://www.lotusnoir.info/wakfu/cartes/chef-meccanox/OTO/OTO34/) | [[Lore Told by the Wakfu TCG Cards]] |
+| [Chevalier Nogard](https://www.lotusnoir.info/wakfu/cartes/chevalier-nogard/AMA/AMA26/) | [[Lore Told by the Wakfu TCG Cards]] |
+| [Clustus, Roi de Bonta](https://www.lotusnoir.info/wakfu/cartes/clustus-roi-de-bonta/BEB/BEB172/) | [[Lore Told by the Wakfu TCG Cards]] |
+| [Comte Harebourg](https://www.lotusnoir.info/wakfu/cartes/comte-harebourg/INC/INC141/) | [[Lore Told by the Wakfu TCG Cards]] |
+| [Crail](https://www.lotusnoir.info/wakfu/cartes/crail/AMA/AMA55/) | [[Lore Told by the Wakfu TCG Cards]] |
+| [Crocabulia](https://www.lotusnoir.info/wakfu/cartes/crocabulia/DOF/DOF38/) | [[Lore Told by the Wakfu TCG Cards]] |
+| [Démone XXIV](https://www.lotusnoir.info/wakfu/cartes/demone-xxiv/INC/INC107/) | [[Lore Told by the Wakfu TCG Cards]] |
+| [Droiture d'Amayiro](https://www.lotusnoir.info/wakfu/cartes/droiture-damayiro/BEB/BEB173/) | [[Lore Told by the Wakfu TCG Cards]] |
+| [Empathie de Rosal](https://www.lotusnoir.info/wakfu/cartes/empathie-de-rosal/AMA/AMA91/) | [[Lore Told by the Wakfu TCG Cards]] |
+| [Wakfu TCG, card “Enchère Démoniaque” of the set Pandala](https://www.lotusnoir.info/wakfu/cartes/enchere-demoniaque/PAN/PAN103/) | [[Lore Told by the Wakfu TCG Cards]], [[Minuit]] |
+| [Expérience d'Otomaï](https://www.lotusnoir.info/wakfu/cartes/experience-dotomai/INC/INC159/) | [[Lore Told by the Wakfu TCG Cards]] |
+| [Fauvéa](https://www.lotusnoir.info/wakfu/cartes/fauvea/AMA/AMA47/) | [[Lore Told by the Wakfu TCG Cards]] |
+| [Forge de Deudoiné](https://www.lotusnoir.info/wakfu/cartes/forge-de-deudoine/INC/INC255/) | [[Lore Told by the Wakfu TCG Cards]] |
+| [Grö N'land](https://www.lotusnoir.info/wakfu/cartes/gro-nland/BEB/BEB125/) | [[Lore Told by the Wakfu TCG Cards]] |
+| [Grufon](https://www.lotusnoir.info/wakfu/cartes/grufon/BEB/BEB94/) | [[Lore Told by the Wakfu TCG Cards]] |
+| [Guerya Wood](https://www.lotusnoir.info/wakfu/cartes/guerya-wood/INC/INC99/) | [[Lore Told by the Wakfu TCG Cards]] |
+| [Humour de Pouchecot](https://www.lotusnoir.info/wakfu/cartes/humour-de-pouchecot/INC/INC166/) | [[Lore Told by the Wakfu TCG Cards]] |
+| [Igôle](https://www.lotusnoir.info/wakfu/cartes/igole/PAN/PAN67/) | [[Lore Told by the Wakfu TCG Cards]] |
+| [Klozette Wateur](https://www.lotusnoir.info/wakfu/cartes/klozette-wateur/AMA/AMA66/) | [[Lore Told by the Wakfu TCG Cards]] |
+| [La Guilde d'Allister](https://www.lotusnoir.info/wakfu/cartes/la-guilde-dallister/AMA/AMA98/) | [[Lore Told by the Wakfu TCG Cards]] |
+| [Le Chouque](https://www.lotusnoir.info/wakfu/cartes/le-chouque/PAN/PAN88/) | [[Lore Told by the Wakfu TCG Cards]] |
+| [L'Eternelle Moisson](https://www.lotusnoir.info/wakfu/cartes/leternelle-moisson/OTO/OTO120/) | [[Lore Told by the Wakfu TCG Cards]] |
+| [Lethaline Sigsibul](https://www.lotusnoir.info/wakfu/cartes/lethaline-sigsibul/AMA/AMA56/) | [[Lore Told by the Wakfu TCG Cards]] |
+| [Mer Kantil](https://www.lotusnoir.info/wakfu/cartes/mer-kantil/BEB/BEB247/) | [[Lore Told by the Wakfu TCG Cards]] |
+| [Mik Skofil](https://www.lotusnoir.info/wakfu/cartes/mik-skofil/AST/AST61/) | [[Lore Told by the Wakfu TCG Cards]] |
+| [Nomekop le Crapoteur](https://www.lotusnoir.info/wakfu/cartes/nomekop-le-crapoteur/DOF/DOF57/) | [[Lore Told by the Wakfu TCG Cards]] |
+| [Ogrine](https://www.lotusnoir.info/wakfu/cartes/ogrine/OGR/OGR152/) | [[Lore Told by the Wakfu TCG Cards]] |
+| [Otomaï](https://www.lotusnoir.info/wakfu/cartes/otomai/INC/INC111/) | [[Lore Told by the Wakfu TCG Cards]] |
+| [Piège Répulsif](https://www.lotusnoir.info/wakfu/cartes/piege-repulsif/AMA/AMA120/) | [[Lore Told by the Wakfu TCG Cards]] |
+| [Radigan](https://www.lotusnoir.info/wakfu/cartes/radigan/OTO/OTO48/) | [[Lore Told by the Wakfu TCG Cards]] |
+| [Wakfu TCG, card “Rouille de Stasis” of the set Astrub](https://www.lotusnoir.info/wakfu/cartes/rouille-de-stasis/AST/AST89/) | [[Lore Told by the Wakfu TCG Cards]], [[Stasis]] |
+| [Shika Ingalss](https://www.lotusnoir.info/wakfu/cartes/shika-ingalss/DOF/DOF61/) | [[Lore Told by the Wakfu TCG Cards]] |
+| [Sterylin](https://www.lotusnoir.info/wakfu/cartes/sterylin/AMA/AMA62/) | [[Lore Told by the Wakfu TCG Cards]] |
+| [Temple Eniripsa](https://www.lotusnoir.info/wakfu/cartes/temple-eniripsa/AMA/AMA138/) | [[Lore Told by the Wakfu TCG Cards]] |
+| [Wakfu TCG, card “Têtes à Clic et à Clac” of the set Amakna](https://www.lotusnoir.info/wakfu/cartes/tetes-a-clic-et-a-clac/AMA/AMA157/) | [[Fallanster]], [[Lore Told by the Wakfu TCG Cards]] |
+| [Wakfu TCG, card “Touffe” of the set Pandala](https://www.lotusnoir.info/wakfu/cartes/touffe/PAN/PAN48/) | [[Feuille]], [[Lore Told by the Wakfu TCG Cards]] |
+| [Ultimatum d'Ogrest](https://www.lotusnoir.info/wakfu/cartes/ultimatum-dogrest/OGR/OGR160/) | [[Lore Told by the Wakfu TCG Cards]] |
+| [Wakfu TCG, card “Zatoïshwan” of the set Incarnam](https://www.lotusnoir.info/wakfu/cartes/zatoishwan/INC/INC135/) | [[Lore Told by the Wakfu TCG Cards]], [[Zatoishwan]] |
+| [Lotus Noir: Wakfu TCG sets](https://www.lotusnoir.info/wakfu/editions/) | [[Lore Told by the Wakfu TCG Cards]], [[Wakfu TCG]] |
+
 ## deezer.com
 
 | Page | Cited in |
@@ -3196,18 +3251,6 @@ Every web page that the notes cite: 3105 pages on 170 sites. Click a page to ope
 | [Otakia: MiFuChi](https://www.otakia.com/56631/produits-derives/cartes-jeux-de-societe/mifuchi-dofus-wakfu-test-critique-analyse/) | [[MiFuChi]] |
 | [Otakia: interview of Mig](https://www.otakia.com/61074/produit/divers/divers-divers/interview-de-mig-wakfu-laurent-david/) | [[Mig]] |
 | [Otakia: Wakfu Raiders review, 2015-08-01](https://www.otakia.com/66464/produits-derives/jeux-videos/iphone-ipad-jeux-video-2/wakfu-raiders-iphone-android-test-critique-analyse/) | [[Wakfu Raiders]] |
-
-## lotusnoir.info
-
-| Page | Cited in |
-|---|---|
-| [Anneau de Bouze le Clerc](https://www.lotusnoir.info/wakfu/cartes/anneau-de-bouze-le-clerc/DOF/DOF79/) | [[Lore Told by the Wakfu TCG Cards]] |
-| [Bony Parcoeur](https://www.lotusnoir.info/wakfu/cartes/bony-parcoeur/DOF/DOF62/) | [[Lore Told by the Wakfu TCG Cards]] |
-| [Crocabulia](https://www.lotusnoir.info/wakfu/cartes/crocabulia/DOF/DOF38/) | [[Lore Told by the Wakfu TCG Cards]] |
-| [Nomekop le Crapoteur](https://www.lotusnoir.info/wakfu/cartes/nomekop-le-crapoteur/DOF/DOF57/) | [[Lore Told by the Wakfu TCG Cards]] |
-| [Shika Ingalss](https://www.lotusnoir.info/wakfu/cartes/shika-ingalss/DOF/DOF61/) | [[Lore Told by the Wakfu TCG Cards]] |
-| [Lotus Noir: Wakfu TCG sets](https://www.lotusnoir.info/wakfu/editions/) | [[Wakfu TCG]] |
-| [Lotus Noir: Dofus Collection](https://www.lotusnoir.info/wakfu/editions/Dofus-Collection/) | [[Lore Told by the Wakfu TCG Cards]] |
 
 ## lrclib.net
 

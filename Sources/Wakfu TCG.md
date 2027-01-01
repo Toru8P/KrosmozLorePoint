@@ -45,7 +45,7 @@ A collectible card game where each player raises a hero with equipment, spells a
 - A card names [[Brutas]] as founder of [[Astrub]].
 - A card ties the appearance of [[Ogrest]] to the disappearance of [[Dathura]], and another says that he flew into a rage over his lost doll.
 - [[Silar]] and [[Karibd]] are called brothers, who let the [[Shushus]] in during the year 24. The demon X has an older name, and [[Brumaire]] once cast a spell on [[Silouate]].
-- [[Lore Told by the Wakfu TCG Cards]] lists every card we found that says something about the world.
+- [[Lore Told by the Wakfu TCG Cards]] lists the 83 cards that say something about the world. All 1,550 cards were read.
 - The cards mix the eras, so a set tells nothing about when somebody lived.
 
 These lines are retold from a fan database of the cards. Cards show places and characters; the third set is named for Amakna and can win with a card about the quest for six [[Dofus|primordial Dofus]].
@@ -80,12 +80,12 @@ None found.
 ## Not known
 
 - When the Dofus Collection came out.
-- Of the seven sets, 397 of about 1,500 cards were read, chosen by name. All 100 cards of the Dofus Collection were read. Most of the others are spells, equipment and common monsters. The fan database gives other days for some sets, a few days to two weeks away.
+- The fan database gives other days for some sets, a few days to two weeks away.
 - A third block about the awakening of the dragons was planned for 2012 and never came out.
 
 ## Sources
 
 - [Wakfu TCG Return: list of sets](https://www.wtcg-return.fr/extensions/liste): sets, and every card with its text
-- [Lotus Noir: Wakfu TCG sets](https://www.lotusnoir.info/wakfu/editions/): the Dofus Collection and its 100 cards
+- [Lotus Noir: Wakfu TCG sets](https://www.lotusnoir.info/wakfu/editions/): all 1,450 cards of the seven sets and the 100 cards of the Dofus Collection, with pictures
 - [Wakfu TCG Return: cards of Incarnam](https://www.wtcg-return.fr/cartes/incarnam/liste)
 - [French Wikipedia, Wakfu TCG](https://fr.wikipedia.org/wiki/Wakfu_TCG)

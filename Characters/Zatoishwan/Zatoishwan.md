@@ -63,6 +63,7 @@ Struck by lightning while brooding over his luck at games, he received Pandawush
 | 3 | He turned on the weak and became the enemy of [[Astrub]] | [[Zatoishwan]] | Money looked better than glory | Unknown | official | [DOFUS book: Wanted: Zatoishwan](https://api.dofusdb.fr/documents/98) (DOFUS book, via DofusDB) |
 | 4 | A quest reports him near Feudala, sentenced to prison | [[Zatoishwan]] | Unknown | Unknown | official | [DOFUS quest: Wanted: Zatoishwan](https://api.dofusdb.fr/quest-steps/204) (via DofusDB) |
 | 5 | The events of the comic about him are placed here | [[Zatoishwan]] | Unknown | 637 | reported | [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline) |
+| 6 | Is a famous blind bandit, and a spell of the [[Pandawas]] is named after him | [[Zatoishwan]] | Unknown | Unknown | official | [Wakfu TCG, card “Zatoïshwan” of the set Incarnam](https://www.lotusnoir.info/wakfu/cartes/zatoishwan/INC/INC135/) |
 
 ## Names and translations
 
@@ -90,3 +91,4 @@ None found.
 - [DOFUS book: Wanted: Zatoishwan](https://api.dofusdb.fr/documents/98) (DOFUS book, via DofusDB)
 - [DOFUS quest: Wanted: Zatoishwan](https://api.dofusdb.fr/quest-steps/204) (via DofusDB)
 - [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline)
+- [Wakfu TCG, card “Zatoïshwan” of the set Incarnam](https://www.lotusnoir.info/wakfu/cartes/zatoishwan/INC/INC135/)
