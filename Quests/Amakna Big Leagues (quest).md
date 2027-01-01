@@ -11,7 +11,7 @@ part: "Nation of Amakna"
 when: "About 1010"
 era: "after"
 status: official
-url: "https://www.waven-game.com"
+url: ""
 summary: "Eat an enormous amount of cheese tortes with Jojo, faster than the others"
 ---
 # Amakna Big Leagues
@@ -44,4 +44,4 @@ In French the quest is called La Grande Ligue d'Amakna.
 
 ## Sources
 
-- Waven game text in English, the text of the quest in the journal and the talks in it ([Waven](https://www.waven-game.com))
+- Waven game text in English, the text of the quest in the journal and the talks in it (game files, no web page)

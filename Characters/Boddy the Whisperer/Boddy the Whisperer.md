@@ -60,7 +60,7 @@ He cleans the houses of the sailors of Bonta, floods a bathroom and sets a kitch
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | He cleans the houses of the sailors of Bonta, floods a bathroom and sets a kitchen on fire | [[Boddy the Whisperer]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Household Help and its talks ([Waven](https://www.waven-game.com)) |
+| 1 | He cleans the houses of the sailors of Bonta, floods a bathroom and sets a kitchen on fire | [[Boddy the Whisperer]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Household Help and its talks (game files, no web page) |
 
 ## Names and translations
 
@@ -84,4 +84,4 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, the quest Household Help and its talks ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, the quest Household Help and its talks (game files, no web page)

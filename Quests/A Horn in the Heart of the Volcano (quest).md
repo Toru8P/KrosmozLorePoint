@@ -11,7 +11,7 @@ part: "Islands of the drowned world"
 when: "About 1010"
 era: "after"
 status: official
-url: "https://www.waven-game.com"
+url: ""
 summary: "Go down into the volcano of the Bworks"
 ---
 # A Horn in the Heart of the Volcano
@@ -44,4 +44,4 @@ In French the quest is called Un Cor au Cœur du Volcan.
 
 ## Sources
 
-- Waven game text in English, the talks in this quest ([Waven](https://www.waven-game.com))
+- Waven game text in English, the talks in this quest (game files, no web page)

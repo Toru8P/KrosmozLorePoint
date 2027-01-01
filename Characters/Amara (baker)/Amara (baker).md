@@ -60,7 +60,7 @@ She must bake a thousand loaves for the king and needs the egg of the Legendary 
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | She must bake a thousand loaves for the king and needs the egg of the Legendary Tofu. The text does not name the king | [[Amara (baker)]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Tofu Island ([Waven](https://www.waven-game.com)) |
+| 1 | She must bake a thousand loaves for the king and needs the egg of the Legendary Tofu. The text does not name the king | [[Amara (baker)]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Tofu Island (game files, no web page) |
 
 ## Names and translations
 
@@ -84,4 +84,4 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, talks on Tofu Island ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, talks on Tofu Island (game files, no web page)

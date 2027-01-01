@@ -11,7 +11,7 @@ part: "Nation of Astrub"
 when: "About 1010"
 era: "after"
 status: official
-url: "https://www.waven-game.com"
+url: ""
 summary: "Go with Loti to meet Ariachnee"
 ---
 # Web Island
@@ -44,4 +44,4 @@ In French the quest is called L'Île-Toile.
 
 ## Sources
 
-- Waven game text in English, the text of the quest in the journal and the talks in it ([Waven](https://www.waven-game.com))
+- Waven game text in English, the text of the quest in the journal and the talks in it (game files, no web page)

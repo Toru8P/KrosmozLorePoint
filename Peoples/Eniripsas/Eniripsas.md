@@ -90,7 +90,7 @@ In [[Krosmaga]] the player is a god and summons them with cards.
 | 7 | The blood of an Eniripsa has healing powers; a potion now copies them, so Eniripsas no longer need to be bled dry | [[Eniripsas]] | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, description of the item “Fairy Water” ([DOFUS](https://www.dofus.com/)) |
 | 8 | A powder made in small amounts from Eniripsa wings seems to have healing virtues for pets | [[Eniripsas]] | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, description of the item “Eniripsa Powder” ([DOFUS](https://www.dofus.com/)) |
 | 9 | The [[Eniripsas]] have always been fond of fairies, and can summon one to fight for them | [[Eniripsas]] | A fairy is the ideal friend against a foe | MMO present | official | WAKFU beta 0.107 (January 2009) game text, description of the spell Word of Friendship ([WAKFU](https://www.wakfu.com/)) |
-| 10 | Eniripsas master healing and potions, and attack just as well. This makes them feared enemies too | [[Eniripsas]] | Unknown | 1010 | official | Waven game text, the text about the goddess Eniripsa in the Temple of Scriptures ([Waven](https://www.waven-game.com)) |
+| 10 | Eniripsas master healing and potions, and attack just as well. This makes them feared enemies too | [[Eniripsas]] | Unknown | 1010 | official | Waven game text, the text about the goddess Eniripsa in the Temple of Scriptures (game files, no web page) |
 | 11 | The Eniripsas of old used to wear a certain headband | [[Eniripsas]] | It was their custom | In the past | official | Dofus Pets 1.10.2 (October 2018) game text, description of the item “Eniripsa's Headband”. A light pet game ([Dofus Pets](https://www.apk4fun.com/apk/151580/)) |
 
 ## Names and translations
@@ -119,6 +119,6 @@ None found.
 - WAKFU 1.63 game text, class description of the Eniripsas: used in the facts table
 - [Eniripsa's Hands](https://api.dofusdb.fr/documents/215) (DOFUS book, via DofusDB): used in the facts table
 - [English WAKFU wiki: Eniripsas](https://wakfu.fandom.com/wiki/Eniripsa): used in the facts table
-- Waven game text, the text about the goddess Eniripsa in the Temple of Scriptures ([Waven](https://www.waven-game.com))
+- Waven game text, the text about the goddess Eniripsa in the Temple of Scriptures (game files, no web page)
 - Dofus Pets 1.10.2 game text, in French and English ([Dofus Pets](https://www.apk4fun.com/apk/151580/))
 - KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

@@ -60,7 +60,7 @@ A cloth with a terrible smell is found in the hold of the boat of Louise Bowdoo.
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | A cloth with a terrible smell is found in the hold of the boat of Louise Bowdoo. Nobody knows whose it is | [[Louise Bowdoo]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Exterminating Rats and its talks ([Waven](https://www.waven-game.com)) |
+| 1 | A cloth with a terrible smell is found in the hold of the boat of Louise Bowdoo. Nobody knows whose it is | [[Louise Bowdoo]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Exterminating Rats and its talks (game files, no web page) |
 
 ## Names and translations
 
@@ -84,4 +84,4 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, the quest Exterminating Rats and its talks ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, the quest Exterminating Rats and its talks (game files, no web page)

@@ -60,7 +60,7 @@ Alfredo looks after the cannons of Bonta, which shoot with Creakrocks.
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Alfredo looks after the cannons of Bonta, which shoot with Creakrocks | [[Alfredo Bebel]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Controlled Explosion and its talks ([Waven](https://www.waven-game.com)) |
+| 1 | Alfredo looks after the cannons of Bonta, which shoot with Creakrocks | [[Alfredo Bebel]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Controlled Explosion and its talks (game files, no web page) |
 
 ## Names and translations
 
@@ -84,4 +84,4 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, the quest Controlled Explosion and its talks ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, the quest Controlled Explosion and its talks (game files, no web page)

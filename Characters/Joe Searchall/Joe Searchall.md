@@ -60,7 +60,7 @@ Joe dives to the ruins of the old Bonta and brings back what was lost.
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Joe dives to the ruins of the old Bonta and brings back what was lost | [[Joe Searchall]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Less than a League Under the Sea and its talks ([Waven](https://www.waven-game.com)) |
+| 1 | Joe dives to the ruins of the old Bonta and brings back what was lost | [[Joe Searchall]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Less than a League Under the Sea and its talks (game files, no web page) |
 
 ## Names and translations
 
@@ -84,4 +84,4 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, the quest Less than a League Under the Sea and its talks ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, the quest Less than a League Under the Sea and its talks (game files, no web page)

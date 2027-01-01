@@ -11,7 +11,7 @@ part: "Nation of Bonta"
 when: "About 1010"
 era: "after"
 status: official
-url: "https://www.waven-game.com"
+url: ""
 summary: "Fight against him and his doubles"
 ---
 # Prank & Catch
@@ -44,4 +44,4 @@ In French the quest is called Farce & Attrape.
 
 ## Sources
 
-- Waven game text in English, the text of the quest in the journal and the talks in it ([Waven](https://www.waven-game.com))
+- Waven game text in English, the text of the quest in the journal and the talks in it (game files, no web page)

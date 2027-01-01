@@ -48,8 +48,8 @@ Places on it: Vampyre Tween Deck.
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Their king, the [[Flayed King]], and his court keep people there for their blood | [[World-Boat of the Vampyres]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on World-Boat of the Vampyres ([Waven](https://www.waven-game.com)) |
-| 2 | The Vampyres go hunting at night in small boats | [[World-Boat of the Vampyres]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on World-Boat of the Vampyres ([Waven](https://www.waven-game.com)) |
+| 1 | Their king, the [[Flayed King]], and his court keep people there for their blood | [[World-Boat of the Vampyres]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on World-Boat of the Vampyres (game files, no web page) |
+| 2 | The Vampyres go hunting at night in small boats | [[World-Boat of the Vampyres]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on World-Boat of the Vampyres (game files, no web page) |
 
 ## Names and translations
 
@@ -73,4 +73,4 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, talks and names of places ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, talks and names of places (game files, no web page)

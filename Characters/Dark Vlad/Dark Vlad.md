@@ -99,7 +99,7 @@ The WAKFU text identifies him as the evil alter ego of [[Goultard]]. A letter si
 | 11 | A wanted notice says Vlad’s Iop girl friend, whose name must not be spoken, held a blade to the throat of Musha, who had botched treating her tooth | [[Dark Vlad]], Musha the Oni | Musha picked the wrong metaria and failed the anaesthetic | Unknown | official | DOFUS 1.24 (July 2008) game text, wanted notice “Wanted: Musha the Oni”, no author named ([DOFUS](https://www.dofus.com/)) |
 | 12 | The adventurer Harry Hane is said to have used silk thread to get out of the labyrinth of Dark Vlad | Harry Hane, [[Dark Vlad]] | To get out of the labyrinth | Unknown | official | DOFUS 1.24 (July 2008) game text, description of the item “Silkworm Cocoon” ([DOFUS](https://www.dofus.com/)) |
 | 13 | A speaker without a name says [[Dark Vlad]] went into the mists of madness a very long time ago, and that nobody comes out unharmed from meeting him | [[Dark Vlad]] | Unknown | A very long time ago | official | DOFUS 1.24 (July 2008) game text, a talk about Dark Vlad, speaker without a name ([DOFUS](https://www.dofus.com/)) |
-| 14 | [[Waven]] counts this character among the [[Iops]] | [[Dark Vlad]] | Unknown | Unknown | official | Waven game files: the class family of Dark Vlad ([Waven](https://www.waven-game.com)) |
+| 14 | [[Waven]] counts this character among the [[Iops]] | [[Dark Vlad]] | Unknown | Unknown | official | Waven game files: the class family of Dark Vlad (game files, no web page) |
 | 15 | Hell Mina says Vlad told her to guard a barrow, burn intruders and destroy a block of amber in the flames to free the evil. She says a treasure there was hidden by a dragon that laid a huge Dofus | Hell Mina, [[Dark Vlad]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Catch Her If You Can](https://dofuswiki.fandom.com/wiki/Catch_Her_If_You_Can) (game text copied on the Dofus Wiki) |
 
 ## Documents
@@ -141,6 +141,6 @@ None found.
 - [DOFUS quest dialogue: The Birth of a Mission](https://dofuswiki.fandom.com/wiki/The_Birth_of_a_Mission) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: A Trip Back in Time](https://dofuswiki.fandom.com/wiki/A_Trip_Back_in_Time) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: See Dark Vlad and Die... or Not](https://dofuswiki.fandom.com/wiki/See_Dark_Vlad_and_Die..._or_Not) (game text copied on the Dofus Wiki)
-- Waven game files: the class family of Dark Vlad ([Waven](https://www.waven-game.com))
+- Waven game files: the class family of Dark Vlad (game files, no web page)
 - [DOFUS quest dialogue: Catch Her If You Can](https://dofuswiki.fandom.com/wiki/Catch_Her_If_You_Can) (game text copied on the Dofus Wiki)
 - KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

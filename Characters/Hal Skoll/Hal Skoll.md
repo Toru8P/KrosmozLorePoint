@@ -60,8 +60,8 @@ He sells apple cider in the harbour of [[Amakna]], and ships carry it to other i
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | He sells apple cider in the harbour of [[Amakna]], and ships carry it to other islands | [[Hal Skoll]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Hard Cider and its talks ([Waven](https://www.waven-game.com)) |
-| 2 | The harvests of Amakna are so rich that goods can be sold abroad | [[Hal Skoll]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Hard Cider and its talks ([Waven](https://www.waven-game.com)) |
+| 1 | He sells apple cider in the harbour of [[Amakna]], and ships carry it to other islands | [[Hal Skoll]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Hard Cider and its talks (game files, no web page) |
+| 2 | The harvests of Amakna are so rich that goods can be sold abroad | [[Hal Skoll]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Hard Cider and its talks (game files, no web page) |
 
 ## Names and translations
 
@@ -85,4 +85,4 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, the quest Hard Cider and its talks ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, the quest Hard Cider and its talks (game files, no web page)

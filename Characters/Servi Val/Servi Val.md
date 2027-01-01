@@ -61,8 +61,8 @@ Servi watches the Bworks on their volcano and expects that they will destroy the
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Servi watches the Bworks on their volcano and expects that they will destroy themselves | [[Servi Val]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Bwork Island ([Waven](https://www.waven-game.com)) |
-| 2 | Servi also studies the Cracklers of sand | [[Servi Val]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Bwork Island ([Waven](https://www.waven-game.com)) |
+| 1 | Servi watches the Bworks on their volcano and expects that they will destroy themselves | [[Servi Val]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Bwork Island (game files, no web page) |
+| 2 | Servi also studies the Cracklers of sand | [[Servi Val]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Bwork Island (game files, no web page) |
 
 ## Names and translations
 
@@ -86,4 +86,4 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, talks on Bwork Island ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, talks on Bwork Island (game files, no web page)

@@ -92,7 +92,7 @@ In [[Krosmaga]] the player is a god and summons them with cards.
 | 5 | The god is called the Gamemaster and the King of Fortune | [[Ecaflip (god)\|Ecaflip]] | Unknown | Unknown | official | [ECAFLIP](https://api.dofusdb.fr/documents/231) (DOFUS book, via DofusDB) |
 | 6 | A flea collar is handed to young [[Ecaflips]] when they are old enough to take their first beatings; it does not always bring luck | [[Ecaflips]] | Unknown | Unknown | official | WAKFU 1.80 game text, description of the item “Flea Collar” ([WAKFU](https://www.wakfu.com/)) |
 | 7 | Throwing a Chacha is a traditional sport among the [[Ecaflips]], and some even throw one at their foes in a fight | [[Ecaflips]] | Tradition | MMO present | official | WAKFU beta 0.107 (January 2009) game text, description of the spell of the Chacha throw ([WAKFU](https://www.wakfu.com/)) |
-| 8 | Ecaflips take more risks than others | [[Ecaflips]] | They trust in their luck | 1010 | official | Waven game text, the text about the god Ecaflip in the Temple of Scriptures ([Waven](https://www.waven-game.com)) |
+| 8 | Ecaflips take more risks than others | [[Ecaflips]] | They trust in their luck | 1010 | official | Waven game text, the text about the god Ecaflip in the Temple of Scriptures (game files, no web page) |
 
 ## Names and translations
 
@@ -119,5 +119,5 @@ None found.
 - WAKFU 1.63 game text, class description of the Ecaflips: used in the facts table
 - [Ecaflip's Coin](https://api.dofusdb.fr/documents/214) (DOFUS book, via DofusDB): used in the facts table
 - [ECAFLIP](https://api.dofusdb.fr/documents/231) (DOFUS book, via DofusDB): used in the facts table
-- Waven game text, the text about the god Ecaflip in the Temple of Scriptures ([Waven](https://www.waven-game.com))
+- Waven game text, the text about the god Ecaflip in the Temple of Scriptures (game files, no web page)
 - KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

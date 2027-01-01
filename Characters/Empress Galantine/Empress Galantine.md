@@ -72,7 +72,7 @@ She is the wife of [[Emperor Goetta]] and agrees with all that he says.
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | She is the wife of [[Emperor Goetta]] and agrees with all that he says | [[Empress Galantine]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Pig Island ([Waven](https://www.waven-game.com)) |
+| 1 | She is the wife of [[Emperor Goetta]] and agrees with all that he says | [[Empress Galantine]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Pig Island (game files, no web page) |
 
 ## Names and translations
 
@@ -96,5 +96,5 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, talks on Pig Island ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, talks on Pig Island (game files, no web page)
 - KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

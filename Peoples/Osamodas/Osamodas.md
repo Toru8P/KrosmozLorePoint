@@ -71,7 +71,7 @@ The game also counts [[Kabrok]] and [[Mishell]] among the Osamodas.
 | 8 | A rumour says the Osamodas cut their clothes from the skin of their enemies | [[Osamodas]] | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, class description of the Osamodas ([DOFUS](https://www.dofus.com/)) |
 | 9 | A speaker without a name says a man known as the Bear Man controls bears with a power drawn from an old Osamodas manuscript for summoning the bear | [[Osamodas]], Bear Man | Unknown | MMO present | official | DOFUS 1.24 (July 2008) game text, a talk about a beast attacking Gobball herds, and the talk on receiving the manuscript back, speakers unnamed ([DOFUS](https://www.dofus.com/)) |
 | 10 | An Osamodas can swap bodies for a short time with a creature summoned earlier, while the Osamodas body lies still on the battlefield | [[Osamodas]] | Unknown | MMO present | official | WAKFU beta 0.107 (January 2009) game text, description of the spell of body exchange ([WAKFU](https://www.wakfu.com/)) |
-| 11 | Osamodas speak with animals in their own languages, and care for them with respect | [[Osamodas]] | They follow the example of their god | 1010 | official | Waven game text, the text about the god Osamodas in the Temple of Scriptures ([Waven](https://www.waven-game.com)) |
+| 11 | Osamodas speak with animals in their own languages, and care for them with respect | [[Osamodas]] | They follow the example of their god | 1010 | official | Waven game text, the text about the god Osamodas in the Temple of Scriptures (game files, no web page) |
 
 ## Names and translations
 
@@ -99,4 +99,4 @@ None found.
 - [Osamodas' Whip](https://api.dofusdb.fr/documents/219) (DOFUS book, via DofusDB): used in the facts table
 - [English WAKFU wiki: Osamodas](https://wakfu.fandom.com/wiki/Osamodas_(Race)): used in the facts table
 - [French Krosmoz wiki: Osamodas](https://krosmoz.fandom.com/fr/wiki/Osamodas): used for names and context
-- Waven game text, the text about the god Osamodas in the Temple of Scriptures ([Waven](https://www.waven-game.com))
+- Waven game text, the text about the god Osamodas in the Temple of Scriptures (game files, no web page)

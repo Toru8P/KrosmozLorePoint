@@ -60,7 +60,7 @@ Jojo looks for a partner for the Potato Torte contest, because only the cheese m
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Jojo looks for a partner for the Potato Torte contest, because only the cheese matters to Jojo | [[Jojo Bigtooth]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Amakna Big Leagues and its talks ([Waven](https://www.waven-game.com)) |
+| 1 | Jojo looks for a partner for the Potato Torte contest, because only the cheese matters to Jojo | [[Jojo Bigtooth]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Amakna Big Leagues and its talks (game files, no web page) |
 
 ## Names and translations
 
@@ -84,4 +84,4 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, the quest Amakna Big Leagues and its talks ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, the quest Amakna Big Leagues and its talks (game files, no web page)

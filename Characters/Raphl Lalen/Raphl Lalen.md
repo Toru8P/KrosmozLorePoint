@@ -61,9 +61,9 @@ Raphl looks for the best wool for a collection and leaves the old wool to the he
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Raphl looks for the best wool for a collection and leaves the old wool to the hero | [[Raphl Lalen]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Gobball Island ([Waven](https://www.waven-game.com)) |
-| 2 | [[Waven]] counts this character among the [[Rogues]] | [[Raphl Lalen]] | Unknown | Unknown | official | Waven game files: the class family of Raphl Lalen ([Waven](https://www.waven-game.com)) |
-| 3 | The fashion designer Ty Lorre looks for the fur of a Taur, to beat Raphl | [[Raphl Lalen]], Ty Lorre | Both want the best fleece | Waven era, about 1010 | official | Waven game text, the quest Taur Fleece ([Waven](https://www.waven-game.com)) |
+| 1 | Raphl looks for the best wool for a collection and leaves the old wool to the hero | [[Raphl Lalen]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Gobball Island (game files, no web page) |
+| 2 | [[Waven]] counts this character among the [[Rogues]] | [[Raphl Lalen]] | Unknown | Unknown | official | Waven game files: the class family of Raphl Lalen (game files, no web page) |
+| 3 | The fashion designer Ty Lorre looks for the fur of a Taur, to beat Raphl | [[Raphl Lalen]], Ty Lorre | Both want the best fleece | Waven era, about 1010 | official | Waven game text, the quest Taur Fleece (game files, no web page) |
 
 ## Names and translations
 
@@ -87,5 +87,5 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, talks on Gobball Island ([Waven](https://www.waven-game.com))
-- Waven game files: the class family of Raphl Lalen ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, talks on Gobball Island (game files, no web page)
+- Waven game files: the class family of Raphl Lalen (game files, no web page)

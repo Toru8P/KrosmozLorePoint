@@ -60,8 +60,8 @@ Polo cuts wood on an island where the fertilizer makes trees grow very fast. Pol
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Polo cuts wood on an island where the fertilizer makes trees grow very fast | [[Polo Nyan]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Vital Species and its talks ([Waven](https://www.waven-game.com)) |
-| 2 | Polo leaves the forest to the wild [[Gobballs]] after the fight | [[Polo Nyan]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Vital Species and its talks ([Waven](https://www.waven-game.com)) |
+| 1 | Polo cuts wood on an island where the fertilizer makes trees grow very fast | [[Polo Nyan]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Vital Species and its talks (game files, no web page) |
+| 2 | Polo leaves the forest to the wild [[Gobballs]] after the fight | [[Polo Nyan]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Vital Species and its talks (game files, no web page) |
 
 ## Names and translations
 
@@ -85,4 +85,4 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, the quest Vital Species and its talks ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, the quest Vital Species and its talks (game files, no web page)

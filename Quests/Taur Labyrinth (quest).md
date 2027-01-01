@@ -11,7 +11,7 @@ part: "Dungeon"
 when: "About 1010"
 era: "after"
 status: official
-url: "https://www.waven-game.com"
+url: ""
 summary: "Go into the maze with Fran Kassel, Ma Ercenary or Uncle Serge"
 ---
 # Taur Labyrinth
@@ -44,4 +44,4 @@ In French the quest is called Labyrinthe Taure.
 
 ## Sources
 
-- Waven game text in English, the talks in this quest ([Waven](https://www.waven-game.com))
+- Waven game text in English, the talks in this quest (game files, no web page)

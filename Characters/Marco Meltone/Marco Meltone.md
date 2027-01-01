@@ -60,7 +60,7 @@ He gathers hides, fleece and other goods, which now count more than kamas.
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | He gathers hides, fleece and other goods, which now count more than kamas | [[Marco Meltone]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest The Collector and its talks ([Waven](https://www.waven-game.com)) |
+| 1 | He gathers hides, fleece and other goods, which now count more than kamas | [[Marco Meltone]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest The Collector and its talks (game files, no web page) |
 
 ## Names and translations
 
@@ -84,4 +84,4 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, the quest The Collector and its talks ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, the quest The Collector and its talks (game files, no web page)

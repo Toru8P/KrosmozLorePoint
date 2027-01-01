@@ -11,7 +11,7 @@ part: "Nation of Amakna"
 when: "About 1010"
 era: "after"
 status: official
-url: "https://www.waven-game.com"
+url: ""
 summary: "Lead Gobball the Magnificent through the fights"
 ---
 # Gobbeauty Contest
@@ -44,4 +44,4 @@ In French the quest is called Concours de Boufté.
 
 ## Sources
 
-- Waven game text in English, the text of the quest in the journal and the talks in it ([Waven](https://www.waven-game.com))
+- Waven game text in English, the text of the quest in the journal and the talks in it (game files, no web page)

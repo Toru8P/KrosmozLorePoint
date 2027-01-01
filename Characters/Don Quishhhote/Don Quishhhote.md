@@ -60,8 +60,8 @@ He calls himself Don Quishhhote of La Shusha and takes the hero as his squire. T
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | He calls himself Don Quishhhote of La Shusha and takes the hero as his squire | [[Don Quishhhote]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Whisperer Island ([Waven](https://www.waven-game.com)) |
-| 2 | The soldiers know him. A week before he did the same | [[Don Quishhhote]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Whisperer Island ([Waven](https://www.waven-game.com)) |
+| 1 | He calls himself Don Quishhhote of La Shusha and takes the hero as his squire | [[Don Quishhhote]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Whisperer Island (game files, no web page) |
+| 2 | The soldiers know him. A week before he did the same | [[Don Quishhhote]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Whisperer Island (game files, no web page) |
 
 ## Names and translations
 
@@ -85,4 +85,4 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, talks on Whisperer Island ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, talks on Whisperer Island (game files, no web page)

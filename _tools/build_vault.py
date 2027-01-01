@@ -125,7 +125,7 @@ def check(notes, problems):
         for site, host in banned.items():
             if name != site and (host in note["text"].lower() or f"[[{site}" in note["text"]):
                 problems.append((rel, f"cites {site}, a site we do not use (Rules, section 8)"))
-        if "http" not in note["text"]:
+        if "http" not in note["text"] and "(game files, no web page)" not in note["text"]:
             problems.append((rel, "no source link"))
         if "\\\\|" in note["text"]:
             problems.append((rel, "a link has two backslashes before |, needs one"))
@@ -587,7 +587,7 @@ def links_page(notes):
             lines.append([f"[{cell(title)}]({target})" + (" (archived copy)" if ARCHIVE.match(e["url"]) else ""), names(e["notes"])])
         if lines:
             parts.append(f"## {host}\n\n" + table(["Page", "Cited in"], lines))
-    rest = [[cell(text), "through its note" if "[[" in text else "game files, no web page" if re.search(r"WAKFU \d|\bkeys? ", text) else "**missing**", names(found)]
+    rest = [[cell(text), "through its note" if "[[" in text else "game files, no web page" if re.search(r"WAKFU \d|\bkeys? |game files, no web page|Waven game files", text) else "**missing**", names(found)]
             for text, found in sorted(plain.items(), key=lambda t: t[0].lower())]
     page("Source Links", f"Every web page that the notes cite: {len(pages)} pages on {sum(map(bool, sites.values()))} sites. Click a "
          "page to open it, or a note to see what was taken from it. Look here first to see whether a site was used before. *Kind*: `Ankama` = "

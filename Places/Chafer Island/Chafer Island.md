@@ -52,8 +52,8 @@ Places on it: Forgotten Crypt, Icy Crypt, Underground Vault.
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | A necromancer, the [[Chomper]], wakes the dead who drowned when the waters rose. [[Oblero]] keeps those outside in their graves | [[Chafer Island]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Chafer Island ([Waven](https://www.waven-game.com)) |
-| 2 | A cult once poured gold over its dead, so that they would wake with their souls | [[Chafer Island]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Chafer Island ([Waven](https://www.waven-game.com)) |
+| 1 | A necromancer, the [[Chomper]], wakes the dead who drowned when the waters rose. [[Oblero]] keeps those outside in their graves | [[Chafer Island]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Chafer Island (game files, no web page) |
+| 2 | A cult once poured gold over its dead, so that they would wake with their souls | [[Chafer Island]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Chafer Island (game files, no web page) |
 
 ## Names and translations
 
@@ -77,4 +77,4 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, talks and names of places ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, talks and names of places (game files, no web page)

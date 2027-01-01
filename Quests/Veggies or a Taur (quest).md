@@ -11,7 +11,7 @@ part: "Nation of Amakna"
 when: "About 1010"
 era: "after"
 status: official
-url: "https://www.waven-game.com"
+url: ""
 summary: "Help Tautaur, a Taur who works for the farmer, to push them back"
 ---
 # Veggies or a Taur
@@ -44,4 +44,4 @@ In French the quest is called Des légumes ou un Taure.
 
 ## Sources
 
-- Waven game text in English, the text of the quest in the journal and the talks in it ([Waven](https://www.waven-game.com))
+- Waven game text in English, the text of the quest in the journal and the talks in it (game files, no web page)

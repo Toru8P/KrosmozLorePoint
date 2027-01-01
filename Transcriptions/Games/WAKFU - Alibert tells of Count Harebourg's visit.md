@@ -23,7 +23,9 @@ summary: "Harebourg asked for Yugo and offered the Amaknians a new home in Frigo
 
 ## What happened before
 
-Something is wrong with time in [[Pandalucia]], and [[Count Harebourg]] has disappeared after failing to conquer it. The hero follows his trail to Amakna. Farle Ingalsse sends them to the mayor of [[Emelka]].
+[[Count Harebourg]] is the ruler of [[Frigost Island|Frigost]] and a master of time. He tried to conquer [[Pandalucia]], a valley of the Pandawas. He failed and disappeared, but something is still wrong with time there: the valley seems stuck in another year. Nobody knows what he really wanted.
+
+The hero, who is the player, follows his trail. [[Ruel Stroud]] in [[Astrub]] is asked first, then people in [[Amakna]]. Farle Ingalsse sends the hero to [[Alibert]], the mayor and innkeeper of [[Emelka]]. Alibert is also the adoptive father of [[Yugo]], and it turns out that Harebourg came to ask for Yugo.
 
 ## The quest
 

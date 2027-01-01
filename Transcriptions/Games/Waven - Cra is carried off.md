@@ -12,7 +12,7 @@ speakers_from: shown
 performers: []
 language: "en, fr"
 status: official
-url: "https://www.waven-game.com"
+url: ""
 saved_on:
 source_state:
 summary: "Evangelyne and Percedal find the goddess Cra, and a Shushu carries her off"
@@ -23,7 +23,11 @@ summary: "Evangelyne and Percedal find the goddess Cra, and a Shushu carries her
 
 ## What happened before
 
-A giant head came out of a rift in [[Astrub]] at night. Shushus come through the same rift. [[Percedal]] and [[Pin]] guard it, and [[Percedal]] has seen the head in the tunnels below.
+About ten years after the [[Great Wave]], the flood that drowned most of the world, a giant head comes out of a rift in [[Astrub]] at night. A rift is a hole from which [[Shushus]], a kind of demon, come up. [[Evangelyne]] knows the head: it is the goddess Cra, whom she serves. It is only an echo, and it seems to call for help.
+
+[[Percedal]] and his son [[Pin]] guard the rift. Pin has made a bird call that draws Shushus. Percedal goes down into the tunnels below the city, and there he and Evangelyne find the goddess herself. They cannot get near her. Then Evangelyne sees that Cra is no prisoner: she is shushued, which means that a Shushu controls her.
+
+At the same time [[Goultard]] hunts the strong Shushus on the islands, and those that he kills come back ([[Waven - Goultard hunts the Major Shushus]]). So the friends meet to make a plan. The talks below begin with the head in Astrub and end with the fight for the goddess.
 
 ## What is said
 
@@ -56,4 +60,4 @@ Not compared line by line. The names are in the notes of the characters.
 
 ## Sources
 
-- [Waven](https://www.waven-game.com): game text in English, the talks of Percedal and Evangelyne in Astrub and in the tunnels, and the quest texts
+- Waven game text in English, the talks of Percedal and Evangelyne in Astrub and in the tunnels, and the quest texts (game files, no web page)

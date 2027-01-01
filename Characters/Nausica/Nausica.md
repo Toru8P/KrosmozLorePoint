@@ -60,7 +60,7 @@ She gathers herbs for potions and ointments on Mossy Island.
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | She gathers herbs for potions and ointments on Mossy Island | [[Nausica]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Mossy Island and its talks ([Waven](https://www.waven-game.com)) |
+| 1 | She gathers herbs for potions and ointments on Mossy Island | [[Nausica]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Mossy Island and its talks (game files, no web page) |
 
 ## Names and translations
 
@@ -84,4 +84,4 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, the quest Mossy Island and its talks ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, the quest Mossy Island and its talks (game files, no web page)

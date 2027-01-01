@@ -43,8 +43,8 @@ Places on it: Unknown.
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | [[Lance Dur]] forbids to go there. A guard tells of a cursed treasure and suffering souls | [[Ephedrya]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Ephedrya ([Waven](https://www.waven-game.com)) |
-| 2 | In the depths of the island one meets Belladonna | [[Ephedrya]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Ephedrya ([Waven](https://www.waven-game.com)) |
+| 1 | [[Lance Dur]] forbids to go there. A guard tells of a cursed treasure and suffering souls | [[Ephedrya]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Ephedrya (game files, no web page) |
+| 2 | In the depths of the island one meets Belladonna | [[Ephedrya]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Ephedrya (game files, no web page) |
 
 ## Names and translations
 
@@ -68,4 +68,4 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, talks and names of places ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, talks and names of places (game files, no web page)

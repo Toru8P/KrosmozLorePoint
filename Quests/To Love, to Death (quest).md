@@ -11,7 +11,7 @@ part: "Islands of the drowned world"
 when: "About 1010"
 era: "after"
 status: official
-url: "https://www.waven-game.com"
+url: ""
 summary: "Part a Chafer from her dead beloved, who is being woken"
 ---
 # To Love, to Death
@@ -44,4 +44,4 @@ In French the quest is called À l'amour à la mort.
 
 ## Sources
 
-- Waven game text in English, the talks in this quest ([Waven](https://www.waven-game.com))
+- Waven game text in English, the talks in this quest (game files, no web page)

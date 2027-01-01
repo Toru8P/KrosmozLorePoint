@@ -23,7 +23,11 @@ summary: "Pirates say the merchants of Sufokia used them, then blamed them for e
 
 ## What happened before
 
-Three treasures were stolen from the national bank: an ogrine stone called Ogrest's Tear, the magic ring of a lost people, and an [[Ecaflips|Ecaflip]] spell book. The Cartel, the merchants who control [[Sufokia]], blames the Rogue pirates.
+[[Sufokia]] is a nation of the sea. Rich merchants control it together. They are called the Cartel.
+
+Three treasures were stolen from the national bank: an ogrine stone called Ogrest's Tear, the magic ring of a lost people, and an [[Ecaflips|Ecaflip]] spell book. The Cartel blames the Rogue pirates who hide in a mine. It hires the hero to bring the treasures back and to punish their leader.
+
+To get into the band, the hero has to look like a pirate. [[Synosore]], a smith who left the pirates, can help with his old clothes. Then the hero must prove himself with a duel of insults.
 
 ## The quest
 

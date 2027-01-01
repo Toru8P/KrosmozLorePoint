@@ -14,7 +14,7 @@ place: "[[Chafer Island]]"
 inside: "[[Map of the World of Twelve (Waven)]]"
 points: []
 status: official
-url: "https://www.waven-game.com/"
+url: ""
 summary: "Map of Chafer Island"
 ---
 # Map of Chafer Island (Waven)
@@ -38,4 +38,4 @@ None found.
 
 ## Sources
 
-- Waven files of October 2026, map files of the game ([Waven](https://www.waven-game.com/))
+- Waven files of October 2026, map files of the game (game files, no web page)

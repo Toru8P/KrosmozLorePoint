@@ -54,7 +54,7 @@ Oblero fights the [[Chafers]] outside the crypt, while a brother fights those in
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Oblero fights the [[Chafers]] outside the crypt, while a brother fights those inside | [[Oblero]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Chafer Island ([Waven](https://www.waven-game.com)) |
+| 1 | Oblero fights the [[Chafers]] outside the crypt, while a brother fights those inside | [[Oblero]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Chafer Island (game files, no web page) |
 
 ## Names and translations
 
@@ -78,4 +78,4 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, talks on Chafer Island ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, talks on Chafer Island (game files, no web page)

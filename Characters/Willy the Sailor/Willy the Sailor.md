@@ -60,7 +60,7 @@ The other sailors pass the job of opening the noisy crates on until it reaches W
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | The other sailors pass the job of opening the noisy crates on until it reaches Willy | [[Willy the Sailor]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Surprise Catch and its talks ([Waven](https://www.waven-game.com)) |
+| 1 | The other sailors pass the job of opening the noisy crates on until it reaches Willy | [[Willy the Sailor]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Surprise Catch and its talks (game files, no web page) |
 
 ## Names and translations
 
@@ -84,4 +84,4 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, the quest Surprise Catch and its talks ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, the quest Surprise Catch and its talks (game files, no web page)

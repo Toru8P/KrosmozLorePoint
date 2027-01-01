@@ -67,7 +67,7 @@ Feca is one of the gods who first took shape at [[Incarnam]] ([[Arrival of the g
 | 10 | The wiki names [[Otomai]] and [[Black Bump]] as her demigod sons | [[Feca (god)\|Feca]], [[Otomai]] | Unknown | Unknown | reported | [Krosmoz wiki FR: Féca](https://krosmoz.fandom.com/fr/wiki/F%C3%A9ca) |
 | 11 | A tale says Feca, resting on Otomai Island, struck a crab that pinched her toe into the sky, creating the Craboral constellation | [[Feca (god)\|Feca]], [[Otomai Island]] | Anger at being pinched | Unknown | official | [DOFUS book: Craboral](https://api.dofusdb.fr/documents/325) (DOFUS book, via DofusDB) |
 | 12 | In the long winter after Solar’s death, only the goddesses seemed to heed their disciples: Fecas and Cras used white fire against the cold | [[Feca (god)]], [[Cra (god)]] | The cold of an endless Descendre | After the death of Solar | official | DOFUS 1.24 (July 2008) game text, book “Fragments Retrouvés, Tome VII: Tears of a Goddess” by Acidrik Fenlapanse ([DOFUS](https://www.dofus.com/)) |
-| 13 | She is absent. The writers take it as a sign that the gods do not stay silent by choice | [[Feca (god)]] | She is known for her devotion to her followers | 1010 | official | Waven game text, the text about the goddess Feca in the Temple of Scriptures ([Waven](https://www.waven-game.com)) |
+| 13 | She is absent. The writers take it as a sign that the gods do not stay silent by choice | [[Feca (god)]] | She is known for her devotion to her followers | 1010 | official | Waven game text, the text about the goddess Feca in the Temple of Scriptures (game files, no web page) |
 
 ## Documents
 

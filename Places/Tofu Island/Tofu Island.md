@@ -50,8 +50,8 @@ Places on it: Tofuhouse.
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | [[Don Santo]] works there on the fertilizer. An assistant tests the new products | [[Tofu Island]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Tofu Island ([Waven](https://www.waven-game.com)) |
-| 2 | The [[Tofus]] became wild and angry because of the fertilizer | [[Tofu Island]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Tofu Island ([Waven](https://www.waven-game.com)) |
+| 1 | [[Don Santo]] works there on the fertilizer. An assistant tests the new products | [[Tofu Island]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Tofu Island (game files, no web page) |
+| 2 | The [[Tofus]] became wild and angry because of the fertilizer | [[Tofu Island]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Tofu Island (game files, no web page) |
 
 ## Names and translations
 
@@ -75,4 +75,4 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, talks and names of places ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, talks and names of places (game files, no web page)

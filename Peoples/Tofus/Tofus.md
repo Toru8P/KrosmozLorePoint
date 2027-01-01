@@ -116,7 +116,7 @@ In [[Krosmaga]] the player is a god and summons them with cards.
 | 3 | A French wiki calls them a species of birds of the World of Twelve | [[Tofus]] | Unknown | Unknown | reported | [French Krosmoz wiki: Tofus](https://krosmoz.fandom.com/fr/wiki/Tofus) |
 | 4 | The Celestial Tofu once carried letters for [[Osamodas (god)]], wearing a ring | Celestial Tofu, [[Osamodas (god)]] | Unknown | Before the Celestial Tofu rose | official | WAKFU 1.80 game text, description of the item “Celestial Tofu Ring” ([WAKFU](https://www.wakfu.com/)) |
 | 5 | A pet Tofu can grow into six forms: Measured, Charming, Paunchy, Icky, Bontarian or Brakmarian | [[Tofus]] | The way its master raises it | MMO present | official | WAKFU 1.80 game text, descriptions of the pets called Tofu ([WAKFU](https://www.wakfu.com/)) |
-| 6 | A strange egg on the island of the Tofunix is so hot that it burns all around it to ashes | [[Tofus]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Great Balls of Tofu ([Waven](https://www.waven-game.com)) |
+| 6 | A strange egg on the island of the Tofunix is so hot that it burns all around it to ashes | [[Tofus]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Great Balls of Tofu (game files, no web page) |
 
 ## Names and translations
 

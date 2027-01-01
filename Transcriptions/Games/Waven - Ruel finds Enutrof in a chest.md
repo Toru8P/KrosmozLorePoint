@@ -12,7 +12,7 @@ speakers_from: shown
 performers: []
 language: "en, fr"
 status: official
-url: "https://www.waven-game.com"
+url: ""
 saved_on:
 source_state:
 summary: "Ruel finds his god poor and tiny in a chest"
@@ -23,7 +23,9 @@ summary: "Ruel finds his god poor and tiny in a chest"
 
 ## What happened before
 
-[[Kamasu-Tar Junior]] has been missing for days. [[Ruel Stroud]] finds him on the beach of [[Astrub]] with a chest that Rogues want too. In the chest is a whole Haven World full of traps.
+A Shushu, a kind of demon, has carried off the goddess Cra ([[Waven - Cra is carried off]]). Since then [[Evangelyne]] looks for the other gods, to protect them. She gathers all that is known about them in the tower of [[Otomai]]. Months pass without a trace.
+
+Then [[Ruel Stroud]] runs in: his drheller [[Kamasu-Tar Junior]] has been missing for days. Ruel finds him in a wreck on the beach of [[Astrub]], with a chest that a gang of Rogues wants too. In the chest is a whole Haven World, a small world of its own, full of traps and riddles. Ruel hopes for treasure and works his way down to the last room, with the help of Junior.
 
 ## What is said
 
@@ -52,4 +54,4 @@ Not compared line by line. The names are in the notes of the characters.
 
 ## Sources
 
-- [Waven](https://www.waven-game.com): game text in English, the talks of Ruel and Evangelyne, and the quest texts
+- Waven game text in English, the talks of Ruel and Evangelyne, and the quest texts (game files, no web page)

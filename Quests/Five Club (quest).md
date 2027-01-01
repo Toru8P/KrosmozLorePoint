@@ -11,7 +11,7 @@ part: "Nation of Bonta"
 when: "About 1010"
 era: "after"
 status: official
-url: "https://www.waven-game.com"
+url: ""
 summary: "Lead a young Whisperer through the fights"
 ---
 # Five Club
@@ -44,4 +44,4 @@ The French name is the same.
 
 ## Sources
 
-- Waven game text in English, the text of the quest in the journal and the talks in it ([Waven](https://www.waven-game.com))
+- Waven game text in English, the text of the quest in the journal and the talks in it (game files, no web page)

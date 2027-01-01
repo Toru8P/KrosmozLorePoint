@@ -23,7 +23,9 @@ summary: "An old castaway gets the logbook of his ship back, decades after the w
 
 ## What happened before
 
-The hero finds a half digested page in the stomach of a [[Crocodyls|Crocodyl]]. [[Botan Ficus]] knows a hermit who came to the island when the ship was wrecked.
+Long ago the ship Nyl Arena was wrecked at [[Moon Island]]. It was a ship for games of chance, and it carried wild [[Crocodyls]]. Today these reptiles live on the island.
+
+The hero finds a half digested page in the stomach of a Crocodyl. It comes from the logbook, the diary of the ship. [[Botan Ficus]], the exiled chief of the [[Kanniballs]] who live there, remembers a stranger who came with the wreck. This man now lives as a hermit among giant plants, deep in the Kannivore Dungeon. He is [[Jacky Lilye Tstrong|Jacky]], the last of the crew.
 
 ## The quest
 

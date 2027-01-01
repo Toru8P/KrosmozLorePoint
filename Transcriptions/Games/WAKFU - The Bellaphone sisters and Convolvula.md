@@ -23,7 +23,9 @@ summary: "Three sisters enslave the hero, and an old Bellaphone breaks the spell
 
 ## What happened before
 
-The hero hears of an island off Haven Port from which nobody has ever returned, and takes a ship there out of curiosity.
+The [[Bellaphones]] are beings of the water who have power through music. In this version of the game players can be Bellaphones too, so some lines are only for them.
+
+People in Haven Port tell of an island from which nobody has ever returned. The hero is curious and takes a ship there. Three friendly sisters wait on the shore: [[Hellebore]], [[Rosehip]] and [[Ipomoea]]. The hero does not know that they live on the [[Wakfu]], the life energy, of their guests.
 
 ## The quest
 

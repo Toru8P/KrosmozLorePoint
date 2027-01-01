@@ -60,8 +60,8 @@ She runs the bakery Amakna Baked Delights. She fears that she will be sent away 
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | She runs the bakery Amakna Baked Delights | [[Mamie Muffin]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Just a Pinch of Sugar and its talks ([Waven](https://www.waven-game.com)) |
-| 2 | She fears that she will be sent away if she can no longer work, like others who never came back. She does not say where to | [[Mamie Muffin]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Just a Pinch of Sugar and its talks ([Waven](https://www.waven-game.com)) |
+| 1 | She runs the bakery Amakna Baked Delights | [[Mamie Muffin]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Just a Pinch of Sugar and its talks (game files, no web page) |
+| 2 | She fears that she will be sent away if she can no longer work, like others who never came back. She does not say where to | [[Mamie Muffin]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Just a Pinch of Sugar and its talks (game files, no web page) |
 
 ## Names and translations
 
@@ -85,4 +85,4 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, the quest Just a Pinch of Sugar and its talks ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, the quest Just a Pinch of Sugar and its talks (game files, no web page)

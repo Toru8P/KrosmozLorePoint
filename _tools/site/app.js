@@ -593,8 +593,9 @@ function inline(el, text, from) {
 
 function picture(el, to, alt, from) {
   if (!SHOW_PICTURES || /^https?:/.test(to)) return el.createSpan({ cls: 'site-no-picture', text: alt });
-  const img = el.createEl('img', { attr: { src: app.vault.getResourcePath(find(to, from)), alt, loading: 'lazy' } });
-  img.onerror = () => img.replaceWith(createSpan({ cls: 'site-no-picture', text: alt }));
+  const [, words, wide] = alt.match(/^(.*?)(?:\\?\|(\d+))?$/s); // "words|54" is a picture 54 pixels wide, as in Obsidian
+  const img = el.createEl('img', { attr: { src: app.vault.getResourcePath(find(to, from)), alt: words, loading: 'lazy', ...(wide && { width: wide }) } });
+  img.onerror = () => img.replaceWith(createSpan({ cls: 'site-no-picture', text: words }));
 }
 
 function link(el, to, words, from) {

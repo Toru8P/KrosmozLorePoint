@@ -79,9 +79,9 @@ None found.
 
 ## Sources
 
-- Waven game files: the concert, its place and the names of its musicians ([Waven](https://www.waven-game.com))
+- Waven game files: the concert, its place and the names of its musicians (game files, no web page)
 - [Waven Concerts, album page on Deezer](https://www.deezer.com/album/514471662): titles, musicians and lengths
 - [Waven Concerts, playlist of the channel Ankama Audio on YouTube](https://www.youtube.com/playlist?list=PLc8h3LOqOSHW2rYrSrYcimmlH2t5yQa1W): the official videos
 - [Waven Astrub Song, video by the player Wivert](https://www.youtube.com/watch?v=mcxCG45ahfk): calls it the song of the goddess Cra
 - [Waven All Astrub Nation Songs, video by the player RageFilledAni](https://www.youtube.com/watch?v=-_uKIjg_iBs): shows the concert in the game, with the words as the player heard them
-- Waven game files: the sound of the pieces, heard on 31 December 2026 ([Waven](https://www.waven-game.com))
+- Waven game files: the sound of the pieces, heard on 31 December 2026 (game files, no web page)

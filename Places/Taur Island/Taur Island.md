@@ -49,8 +49,8 @@ Places on it: Taur Labyrinth.
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | [[Mandhal]] and the [[Minotoror]] live there with the [[Taurs]] | [[Taur Island]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Taur Island ([Waven](https://www.waven-game.com)) |
-| 2 | The Taurs train to hurt people, because they fear that people will hurt them first | [[Taur Island]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Taur Island ([Waven](https://www.waven-game.com)) |
+| 1 | [[Mandhal]] and the [[Minotoror]] live there with the [[Taurs]] | [[Taur Island]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Taur Island (game files, no web page) |
+| 2 | The Taurs train to hurt people, because they fear that people will hurt them first | [[Taur Island]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Taur Island (game files, no web page) |
 
 ## Names and translations
 
@@ -74,4 +74,4 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, talks and names of places ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, talks and names of places (game files, no web page)

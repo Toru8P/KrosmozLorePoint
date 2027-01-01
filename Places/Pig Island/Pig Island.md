@@ -52,9 +52,9 @@ Places on it: Imperial Palace, Sparerib Stockade.
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | The Pigs are ruled by [[Emperor Goetta]] and [[Empress Galantine]] and fight against [[Bonta]] | [[Pig Island]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Pig Island ([Waven](https://www.waven-game.com)) |
-| 2 | They catch Bontarians and hold them in cells | [[Pig Island]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Pig Island ([Waven](https://www.waven-game.com)) |
-| 3 | On a small island Pigs worship the [[Dragon Pig]], in [[Hamm's Sanctuary]] | [[Porkass]], [[Dragon Pig]] | To honour him | Waven era, about 1010 | official | Waven game text, the quest Dragon Pig Temple ([Waven](https://www.waven-game.com)) |
+| 1 | The Pigs are ruled by [[Emperor Goetta]] and [[Empress Galantine]] and fight against [[Bonta]] | [[Pig Island]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Pig Island (game files, no web page) |
+| 2 | They catch Bontarians and hold them in cells | [[Pig Island]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Pig Island (game files, no web page) |
+| 3 | On a small island Pigs worship the [[Dragon Pig]], in [[Hamm's Sanctuary]] | [[Porkass]], [[Dragon Pig]] | To honour him | Waven era, about 1010 | official | Waven game text, the quest Dragon Pig Temple (game files, no web page) |
 
 ## Names and translations
 
@@ -78,4 +78,4 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, talks and names of places ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, talks and names of places (game files, no web page)

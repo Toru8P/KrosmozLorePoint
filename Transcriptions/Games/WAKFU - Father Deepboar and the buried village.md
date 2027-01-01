@@ -23,7 +23,9 @@ summary: "The priest of the Snowbound Village recalls frost, flood and a dome of
 
 ## What happened before
 
-The hero gets into the Snowbound Village on [[Frigost Island]], which was closed under ice for a very long time.
+[[Frigost Island]] was closed under ice for a very long time. A village once stood there under the snow, [[Boundwons Village]], and its people are gone. The hero finds the ruined church and a priest beside it: [[Father Deepboar]].
+
+The priest says that an Ice Dofus, a dragon egg of great power, lies on top of the castle of [[Count Harebourg]]. The way to it goes through a portal, and the hero searches his clinic for a clue. His notes then carry the hero back into the past, to the days of [[Ogrest's Chaos]], when the great flood reached the village. So the hero meets the priest twice: today and in the past.
 
 ## The quest
 

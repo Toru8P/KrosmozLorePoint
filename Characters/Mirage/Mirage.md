@@ -54,10 +54,10 @@ When the god Enutrof is lost in the tunnels under [[Brakmar]], two small dragons
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | He takes the shape of the god Enutrof without his powers, so that [[Evangelyne]] and [[Ruel Stroud]] stand before two of them | [[Mirage]], [[Enutrof (god)\|Enutrof]] | To get to the god and his powers | Waven era, about 1010 | official | Waven game text, the scene [[Waven - Mirage is unmasked]] ([Waven](https://www.waven-game.com)) |
-| 2 | He calls himself a Major Shushu and says that someone sent him. He does not say who | [[Mirage]] | Unknown | Waven era, about 1010 | official | Waven game text, the scene [[Waven - Mirage is unmasked]] ([Waven](https://www.waven-game.com)) |
-| 3 | He says that the gods are not who they claim to be | [[Mirage]], [[Gods]] | Unknown | Waven era, about 1010 | official | Waven game text, the scene [[Waven - Mirage is unmasked]] ([Waven](https://www.waven-game.com)) |
-| 4 | A voice orders him to take it back. He calls it Master and leaves | [[Mirage]] | Unknown | Waven era, about 1010 | official | Waven game text, the scene [[Waven - Mirage is unmasked]] ([Waven](https://www.waven-game.com)) |
+| 1 | He takes the shape of the god Enutrof without his powers, so that [[Evangelyne]] and [[Ruel Stroud]] stand before two of them | [[Mirage]], [[Enutrof (god)\|Enutrof]] | To get to the god and his powers | Waven era, about 1010 | official | Waven game text, the scene [[Waven - Mirage is unmasked]] (game files, no web page) |
+| 2 | He calls himself a Major Shushu and says that someone sent him. He does not say who | [[Mirage]] | Unknown | Waven era, about 1010 | official | Waven game text, the scene [[Waven - Mirage is unmasked]] (game files, no web page) |
+| 3 | He says that the gods are not who they claim to be | [[Mirage]], [[Gods]] | Unknown | Waven era, about 1010 | official | Waven game text, the scene [[Waven - Mirage is unmasked]] (game files, no web page) |
+| 4 | A voice orders him to take it back. He calls it Master and leaves | [[Mirage]] | Unknown | Waven era, about 1010 | official | Waven game text, the scene [[Waven - Mirage is unmasked]] (game files, no web page) |
 
 ## Dialogues
 
@@ -89,4 +89,4 @@ None found.
 
 ## Sources
 
-- [Waven](https://www.waven-game.com): game text in English and French
+- Waven game text in English and French (game files, no web page)

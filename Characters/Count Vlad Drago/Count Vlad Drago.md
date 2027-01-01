@@ -60,7 +60,7 @@ He promises to stop his feasts after the hero survives one.
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | He promises to stop his feasts after the hero survives one | [[Count Vlad Drago]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on His own island ([Waven](https://www.waven-game.com)) |
+| 1 | He promises to stop his feasts after the hero survives one | [[Count Vlad Drago]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on His own island (game files, no web page) |
 
 ## Names and translations
 
@@ -84,4 +84,4 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, talks on His own island ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, talks on His own island (game files, no web page)

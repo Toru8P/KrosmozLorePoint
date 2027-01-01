@@ -23,7 +23,9 @@ summary: "The chief of a Puddly village in Sufokia reveals where she comes from"
 
 ## What happened before
 
-The [[Puddlies]] of the Jumpin' Jungle live under the [[Taurs]], who take all they own and make them rob travellers. A White Puddly wants to lead them away and asks the chief for help.
+The [[Puddlies]] are small, shy beings of blue jelly. One village of them lives in the Jumpin' Jungle in [[Sufokia]]. The [[Taurs]], strong people with the heads of bulls, rule over them, take all they own and make them rob travellers.
+
+The Guild of Mercenaries wants a golden Api, a rare object, and sends the hero into this jungle. The hero first speaks with [[Mandhal]], the leader of the Taurs, and works for him. Then a White Puddly asks for help: he wants to lead his people away. But their strongest warrior, the [[Royal Puddly]], refuses to go.
 
 ## The quest
 

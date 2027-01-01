@@ -11,7 +11,7 @@ work: "[[Waven]]"
 when: "About 1010"
 era: "after"
 status: official
-url: "https://www.waven-game.com"
+url: ""
 summary: "Draws Shushus, and once even a goddess"
 ---
 # Pin's Bird Call
@@ -39,4 +39,4 @@ The name of this note is ours. The texts have no fixed name for it.
 
 ## Sources
 
-- Waven game text in English, [[Waven - Cra is carried off]] ([Waven](https://www.waven-game.com))
+- Waven game text in English, [[Waven - Cra is carried off]] (game files, no web page)

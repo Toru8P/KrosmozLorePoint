@@ -61,9 +61,9 @@ Her mother [[Ava]] was taken from her, and she has wandered alone for a long tim
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Her mother [[Ava]] was taken from her, and she has wandered alone for a long time | [[Dove]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Chafer Island ([Waven](https://www.waven-game.com)) |
-| 2 | She frees [[Ava]] with the help of the hero | [[Dove]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Chafer Island ([Waven](https://www.waven-game.com)) |
-| 3 | A piece of music carries her name. The game has it once with a voice and once without, and plays it in the crypts where the hero looks for her and [[Ava]]. Who sings it is not written | [[Dove]] | Unknown | Waven era, about 1010 | official | Waven game files, the music of the crypts of Chafer Island ([Waven](https://www.waven-game.com)) |
+| 1 | Her mother [[Ava]] was taken from her, and she has wandered alone for a long time | [[Dove]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Chafer Island (game files, no web page) |
+| 2 | She frees [[Ava]] with the help of the hero | [[Dove]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Chafer Island (game files, no web page) |
+| 3 | A piece of music carries her name. The game has it once with a voice and once without, and plays it in the crypts where the hero looks for her and [[Ava]]. Who sings it is not written | [[Dove]] | Unknown | Waven era, about 1010 | official | Waven game files, the music of the crypts of Chafer Island (game files, no web page) |
 
 ## Names and translations
 
@@ -87,5 +87,5 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, talks on Chafer Island ([Waven](https://www.waven-game.com))
-- Waven game files, the music of the crypts of Chafer Island ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, talks on Chafer Island (game files, no web page)
+- Waven game files, the music of the crypts of Chafer Island (game files, no web page)

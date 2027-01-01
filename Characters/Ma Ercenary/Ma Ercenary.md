@@ -60,8 +60,8 @@ People of [[Amakna]] pay Ma Ercenary to fight the [[Minotoror]], because they ar
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | People of [[Amakna]] pay Ma Ercenary to fight the [[Minotoror]], because they are afraid that [[Mandhal]] comes back | [[Ma Ercenary]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Taur Island ([Waven](https://www.waven-game.com)) |
-| 2 | Ma Ercenary dreams of a retirement on the islands of [[Sufokia]] | [[Ma Ercenary]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Taur Island ([Waven](https://www.waven-game.com)) |
+| 1 | People of [[Amakna]] pay Ma Ercenary to fight the [[Minotoror]], because they are afraid that [[Mandhal]] comes back | [[Ma Ercenary]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Taur Island (game files, no web page) |
+| 2 | Ma Ercenary dreams of a retirement on the islands of [[Sufokia]] | [[Ma Ercenary]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Taur Island (game files, no web page) |
 
 ## Names and translations
 
@@ -85,4 +85,4 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, talks on Taur Island ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, talks on Taur Island (game files, no web page)

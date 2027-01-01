@@ -61,9 +61,9 @@ Creuzard leads others to treasure and then keeps it. Creuzard knows the cult tha
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Creuzard leads others to treasure and then keeps it | [[Creuzard the Crevar]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Chafer Island ([Waven](https://www.waven-game.com)) |
-| 2 | Creuzard knows the cult that poured gold over its dead to wake them again, and wants their golden skulls | [[Creuzard the Crevar]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Chafer Island ([Waven](https://www.waven-game.com)) |
-| 3 | [[Waven]] counts this character among the [[Enutrofs]] | [[Creuzard the Crevar]] | Unknown | Unknown | official | Waven game files: the class family of Creuzard the Crevar ([Waven](https://www.waven-game.com)) |
+| 1 | Creuzard leads others to treasure and then keeps it | [[Creuzard the Crevar]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Chafer Island (game files, no web page) |
+| 2 | Creuzard knows the cult that poured gold over its dead to wake them again, and wants their golden skulls | [[Creuzard the Crevar]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Chafer Island (game files, no web page) |
+| 3 | [[Waven]] counts this character among the [[Enutrofs]] | [[Creuzard the Crevar]] | Unknown | Unknown | official | Waven game files: the class family of Creuzard the Crevar (game files, no web page) |
 
 ## Names and translations
 
@@ -87,5 +87,5 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, talks on Chafer Island ([Waven](https://www.waven-game.com))
-- Waven game files: the class family of Creuzard the Crevar ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, talks on Chafer Island (game files, no web page)
+- Waven game files: the class family of Creuzard the Crevar (game files, no web page)

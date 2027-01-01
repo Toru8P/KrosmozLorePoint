@@ -60,7 +60,7 @@ He announces the Whale Wild Wrestling, where one must stay dry.
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | He announces the Whale Wild Wrestling, where one must stay dry | [[Mike the Antenna]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Whale Wild Wrestling and its talks ([Waven](https://www.waven-game.com)) |
+| 1 | He announces the Whale Wild Wrestling, where one must stay dry | [[Mike the Antenna]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Whale Wild Wrestling and its talks (game files, no web page) |
 
 ## Names and translations
 
@@ -84,4 +84,4 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, the quest Whale Wild Wrestling and its talks ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, the quest Whale Wild Wrestling and its talks (game files, no web page)

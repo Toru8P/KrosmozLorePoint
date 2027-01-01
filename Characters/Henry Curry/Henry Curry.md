@@ -60,7 +60,7 @@ He drives farm machines with the electricity of Supercharged [[Tofus]].
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | He drives farm machines with the electricity of Supercharged [[Tofus]] | [[Henry Curry]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Excess Tension and its talks ([Waven](https://www.waven-game.com)) |
+| 1 | He drives farm machines with the electricity of Supercharged [[Tofus]] | [[Henry Curry]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Excess Tension and its talks (game files, no web page) |
 
 ## Names and translations
 
@@ -84,4 +84,4 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, the quest Excess Tension and its talks ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, the quest Excess Tension and its talks (game files, no web page)

@@ -60,8 +60,8 @@ William follows the riddle of Lord John, who left a treasure for a true heir. Th
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | William follows the riddle of Lord John, who left a treasure for a true heir | [[William John Jr]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest The Count in the Crypt and its talks ([Waven](https://www.waven-game.com)) |
-| 2 | The ghost of Lord John is about to tell where it is, when Death comes for it | [[William John Jr]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest The Count in the Crypt and its talks ([Waven](https://www.waven-game.com)) |
+| 1 | William follows the riddle of Lord John, who left a treasure for a true heir | [[William John Jr]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest The Count in the Crypt and its talks (game files, no web page) |
+| 2 | The ghost of Lord John is about to tell where it is, when Death comes for it | [[William John Jr]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest The Count in the Crypt and its talks (game files, no web page) |
 
 ## Names and translations
 
@@ -85,4 +85,4 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, the quest The Count in the Crypt and its talks ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, the quest The Count in the Crypt and its talks (game files, no web page)

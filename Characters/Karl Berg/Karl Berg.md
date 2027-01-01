@@ -60,8 +60,8 @@ Karl keeps the underwear of important people, so that they can be brought back t
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Karl keeps the underwear of important people, so that they can be brought back to life | [[Karl Berg]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Rogue Undies and its talks ([Waven](https://www.waven-game.com)) |
-| 2 | Karl learns that the underwear keeps some of the powers of its owners | [[Karl Berg]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Rogue Undies and its talks ([Waven](https://www.waven-game.com)) |
+| 1 | Karl keeps the underwear of important people, so that they can be brought back to life | [[Karl Berg]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Rogue Undies and its talks (game files, no web page) |
+| 2 | Karl learns that the underwear keeps some of the powers of its owners | [[Karl Berg]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Rogue Undies and its talks (game files, no web page) |
 
 ## Names and translations
 
@@ -85,4 +85,4 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, the quest Rogue Undies and its talks ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, the quest Rogue Undies and its talks (game files, no web page)

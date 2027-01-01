@@ -16,7 +16,7 @@ who: "[[World of Twelve]]"
 where: "Unknown"
 why: "Unknown"
 status: official
-source: "[Waven](https://www.waven-game.com), text about the gods in the Temple of Scriptures and the opening text about Astrub"
+source: "Waven game text about the gods in the Temple of Scriptures and the opening text about Astrub (game files, no web page)"
 summary: "A great wave changes the world"
 ---
 # Great Wave
@@ -44,8 +44,8 @@ The opening text of [[Waven]] says that the wave struck ten years ago. The texts
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
 | 1 | A great wave changes the world | [[World of Twelve]] | Unknown | About year 1000 | reported | [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline), citing a plaque in Waven and the 2023 projects timeline image |
-| 2 | It ravaged everything in its path. A few places and a few survivors are left | [[World of Twelve]] | Unknown | Ten years before 1010, so about 1000 | official | Waven game text, the opening text about Astrub ([Waven](https://www.waven-game.com)) |
-| 3 | Other texts of the game say that the Eliocalypse ravaged the world and killed people | [[Four Horsemen of the Eliocalypse]] | Unknown | Unknown | official | Waven game text, a letter of Ava and texts about two islands ([Waven](https://www.waven-game.com)) |
+| 2 | It ravaged everything in its path. A few places and a few survivors are left | [[World of Twelve]] | Unknown | Ten years before 1010, so about 1000 | official | Waven game text, the opening text about Astrub (game files, no web page) |
+| 3 | Other texts of the game say that the Eliocalypse ravaged the world and killed people | [[Four Horsemen of the Eliocalypse]] | Unknown | Unknown | official | Waven game text, a letter of Ava and texts about two islands (game files, no web page) |
 
 ## Names and translations
 

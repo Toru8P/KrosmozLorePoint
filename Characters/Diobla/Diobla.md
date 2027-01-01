@@ -54,8 +54,8 @@ in_dofus: not checked
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | She brought the killed Shushus back to life again and again | [[Diobla]], [[Shushus]] | Unknown | Waven era, about 1010 | official | Waven game text, the scene [[Waven - Goultard hunts the Major Shushus]] and the quest text after it ([Waven](https://www.waven-game.com)) |
-| 2 | [[Goultard]] beats her in his last fight against the Major Shushus | [[Diobla]], [[Goultard]] | To stop the return of the Shushus | Waven era, about 1010 | official | Waven game text, quest text about the end of the hunt ([Waven](https://www.waven-game.com)) |
+| 1 | She brought the killed Shushus back to life again and again | [[Diobla]], [[Shushus]] | Unknown | Waven era, about 1010 | official | Waven game text, the scene [[Waven - Goultard hunts the Major Shushus]] and the quest text after it (game files, no web page) |
+| 2 | [[Goultard]] beats her in his last fight against the Major Shushus | [[Diobla]], [[Goultard]] | To stop the return of the Shushus | Waven era, about 1010 | official | Waven game text, quest text about the end of the hunt (game files, no web page) |
 
 ## Names and translations
 
@@ -80,4 +80,4 @@ None found.
 
 ## Sources
 
-- [Waven](https://www.waven-game.com): game text in English and French
+- Waven game text in English and French (game files, no web page)

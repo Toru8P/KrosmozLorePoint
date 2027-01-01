@@ -60,7 +60,7 @@ He builds machines and defences for the city, and [[Whisperers]] serve in his sm
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | He builds machines and defences for the city, and [[Whisperers]] serve in his smithy | [[Lanfist Twofist]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Conspiracy and its talks ([Waven](https://www.waven-game.com)) |
+| 1 | He builds machines and defences for the city, and [[Whisperers]] serve in his smithy | [[Lanfist Twofist]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Conspiracy and its talks (game files, no web page) |
 
 ## Names and translations
 
@@ -84,4 +84,4 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, the quest Conspiracy and its talks ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, the quest Conspiracy and its talks (game files, no web page)

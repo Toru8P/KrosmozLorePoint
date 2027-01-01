@@ -81,7 +81,7 @@ He carried a curse that he passed to [[Goultard]], died, and was called back by 
 | 3 | A book lists him as a possessed [[Sacriers\|Sacrier]] warrior (EN: "sacred warrior") who took [[Goultard]] by surprise | [[Katar]], [[Goultard]] | Unknown | Unknown | official | [DOFUS book: The Kikimaster](https://api.dofusdb.fr/documents/605) (DOFUS book, via DofusDB) |
 | 4 | Rumour said his ghost may have struck the final blow against the champion of [[Brakmar]] | [[Katar]], [[Hyrkul]] | Unknown | Unknown | official | [DOFUS book: Hyrkul's Demise](https://api.dofusdb.fr/documents/503) (DOFUS book, via DofusDB) |
 | 5 | He swore loyalty to the god in return for a body | [[Katar]], [[Cornu Mollu]] | He wanted a body | Unknown | reported | [Wakfu wiki.gg: Cornu Mollu](https://wakfu.wiki.gg/wiki/Cornu_Mollu) |
-| 6 | [[Waven]] counts him among the [[Sacriers]], as a companion to summon | [[Katar]] | Unknown | Unknown | official | Waven game files: the companion Katar ([Waven](https://www.waven-game.com)) |
+| 6 | [[Waven]] counts him among the [[Sacriers]], as a companion to summon | [[Katar]] | Unknown | Unknown | official | Waven game files: the companion Katar (game files, no web page) |
 
 ## Documents
 
@@ -119,5 +119,5 @@ None found.
 - [DOFUS book: The Kikimaster](https://api.dofusdb.fr/documents/605) (DOFUS book, via DofusDB)
 - [DOFUS book: Hyrkul's Demise](https://api.dofusdb.fr/documents/503) (DOFUS book, via DofusDB)
 - [Wakfu wiki.gg: Cornu Mollu](https://wakfu.wiki.gg/wiki/Cornu_Mollu)
-- Waven game files: the companion Katar ([Waven](https://www.waven-game.com))
+- Waven game files: the companion Katar (game files, no web page)
 - KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

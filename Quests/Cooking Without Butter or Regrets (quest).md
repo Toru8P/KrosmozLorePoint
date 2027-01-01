@@ -11,7 +11,7 @@ part: "Islands of the drowned world"
 when: "About 1010"
 era: "after"
 status: official
-url: "https://www.waven-game.com"
+url: ""
 summary: "Save an apprentice cook from the Pigs"
 ---
 # Cooking Without Butter or Regrets
@@ -44,4 +44,4 @@ In French the quest is called Cuisine sans beurre et sans reproche.
 
 ## Sources
 
-- Waven game text in English and French, the text of the quest in the journal and the talks in it ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, the text of the quest in the journal and the talks in it (game files, no web page)

@@ -60,7 +60,7 @@ Loti goes to Web Island again and again to make friends with [[Ariachnee]].
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Loti goes to Web Island again and again to make friends with [[Ariachnee]] | [[Loti]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Web Island and its talks ([Waven](https://www.waven-game.com)) |
+| 1 | Loti goes to Web Island again and again to make friends with [[Ariachnee]] | [[Loti]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Web Island and its talks (game files, no web page) |
 
 ## Names and translations
 
@@ -84,4 +84,4 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, the quest Web Island and its talks ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, the quest Web Island and its talks (game files, no web page)

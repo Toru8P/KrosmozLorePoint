@@ -23,7 +23,9 @@ summary: "Otomai tries to turn the hero back from the summit where Ogrest is, th
 
 ## What happened before
 
-[[Ullu]] called the player's hero to [[Mount Zinit]] as the hero of a prophecy. On the mountain the ground shakes, and Otomai speaks to the hero. The text does not name the exact spot.
+[[Ogrest]], the ogre whose anger flooded the world, lives on top of [[Mount Zinit]]. An old prophecy speaks of a hero who will face him. [[Ullu]], a scholar, believes that the player's hero is meant.
+
+A crevasse, a deep gap in the ground, cuts off the way. The hero had to win a magic instrument first, the Ocarina of [[Mimi the Marvelous]]. Its sound guides a young dragon that carries the hero across. On the other side lies the Wild Beach. The ground shakes, and [[Otomai]] stands there: the man who made Ogrest and calls him his son. The text does not name the exact spot.
 
 ## The quest
 

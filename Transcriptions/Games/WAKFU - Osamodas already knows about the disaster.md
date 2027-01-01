@@ -23,7 +23,9 @@ summary: "Osamodas takes Mishell's shape and says that a new world must come"
 
 ## What happened before
 
-The hero comes to the dimension [[Osamosa]] with [[Pandora]]. She can't go along, because the god does not always like it when Watchers interfere. Four dungeons give the keys to his throne room.
+The hero has beaten [[Count Harebourg]], and this showed a bigger problem. He said that the islands of the world will probably vanish even without the floods of [[Ogrest]], and that events between two ages are missing from time.
+
+[[Otomai]] and [[Pandora]] look for an answer. Pandora is the daughter of a Watcher. They hope that a god can help, so the hero goes to [[Osamosa]], the world of the god [[Osamodas (god)|Osamodas]], who makes animals and dragons. Pandora comes along, but not into his throne room, because he does not always like it when Watchers interfere. Four dungeons give the keys to this room.
 
 ## The quest
 

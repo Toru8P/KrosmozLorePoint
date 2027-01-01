@@ -52,7 +52,7 @@ She performs in [[Amakna]] while a family watches. The game tells nothing else a
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | She is the singer of the concert in [[Amakna]]. A pianist, Green DJ and a Tofu play with her | [[Green Katy]] | Unknown | Waven era, about 1010 | official | Waven game files, the concert of Amakna ([Waven](https://www.waven-game.com)) |
+| 1 | She is the singer of the concert in [[Amakna]]. A pianist, Green DJ and a Tofu play with her | [[Green Katy]] | Unknown | Waven era, about 1010 | official | Waven game files, the concert of Amakna (game files, no web page) |
 
 ## Names and translations
 
@@ -76,4 +76,4 @@ None found.
 
 ## Sources
 
-- Waven game files and texts in English and French: her name, her place and her model ([Waven](https://www.waven-game.com))
+- Waven game files and texts in English and French: her name, her place and her model (game files, no web page)

@@ -112,6 +112,7 @@ const WORDS = {
   'No link to another quest is known.': ['Aucun lien connu avec une autre quête.', 'Связь с другими квестами неизвестна.'],
   'Quests of one story': ['Les quêtes d\'une même histoire', 'Квесты одной истории'],
   'Click a story to open or close it. A line between two quests means that the second one follows right after the first.': ['Cliquez sur une histoire pour l\'ouvrir ou la fermer. Un trait entre deux quêtes signifie que la deuxième suit juste après la première.', 'Нажмите на историю, чтобы открыть или закрыть её. Линия между двумя квестами значит, что второй идёт сразу после первого.'],
+  'Picture: {0}, © Ankama': ['Image : {0}, © Ankama', 'Изображение: {0}, © Ankama'],
   'Find it by a person': ['Chercher par personnage', 'Поиск по персонажу'],
   'You can type the name of a quest, a person or a place, for example Ogrest.': ['Tapez le nom d\'une quête, d\'un personnage ou d\'un lieu, par exemple Ogrest.', 'Введите название квеста, имя персонажа или место, например Ogrest.'],
   'What the quest is about': ['De quoi parle la quête', 'О чём этот квест'],
@@ -359,6 +360,17 @@ function storyOf(part) {
   return { story, chapter: rest.join(', ') };
 }
 
+/** The quest badges that a note shows beside a name, the first one of each person: [{ file, to }]. */
+function badgesIn(text) {
+  const out = [];
+  for (const line of String(text || '').split('\n')) {
+    const file = badgeOf(line), to = file && linksIn(line).find(l => !/ \(quest\)$/.test(l));
+    if (to && !out.some(b => b.to === to)) out.push({ file, to });
+  }
+  return out;
+}
+const badgeOf = text => (text.match(/!\[[^\]]*\]\(<([^>]* badge(?: \d+)?\.webp)>\)/) || [])[1] || '';
+
 function readQuest({ path, name, fm, text }, namesOf = () => '') {
   const facts = {};
   for (const [key, ...value] of rowsUnder(text, 'Who and where')) facts[key] = value.join('|');
@@ -366,7 +378,7 @@ function readQuest({ path, name, fm, text }, namesOf = () => '') {
   const [reason = '', ask = '', get = ''] = (rowsUnder(text, 'The quest')[0] || []).map(known);
   const steps = v => known(v).split(';').map(s => ({ to: linksIn(s)[0], gap: /in between/.test(s) })).filter(s => s.to);
   return {
-    path, name, title: name.replace(/ \(quest\)$/, ''), fm, ...storyOf(fm.part), reason, ask, get,
+    path, name, title: name.replace(/ \(quest\)$/, ''), fm, badge: badgeOf(text), ...storyOf(fm.part), reason, ask, get,
     who: known(facts['Who has to do with it']), places: known(facts['Places']), told: known(facts['Told in']), game: known(facts['Game and version']),
     after: steps(facts['Comes after']), during: steps(facts['Takes place during']), next: steps(facts['Leads to']),
     // Also by the people and places in it, under each of their names, so "Tristepin" finds the quests of Percedal.
@@ -422,7 +434,7 @@ function buildStories(quests) {
   }));
 }
 
-const logic = { WORDS, tr, speak: code => { lang = code; }, tokens, rowsUnder, storyOf, readQuest, inOrder, placed, noAmounts, buildStories };
+const logic = { WORDS, tr, speak: code => { lang = code; }, tokens, rowsUnder, storyOf, badgesIn, readQuest, inOrder, placed, noAmounts, buildStories };
 
 /* ------------------------------------------------------------------ The screen */
 
@@ -776,6 +788,8 @@ class View extends ListView {
   }
 
   async read() {
+    const from = this.app.metadataCache.getFirstLinkpathDest('Waven', ''); // the note whose quest menu has badges
+    this.badges = from ? badgesIn(await this.app.vault.cachedRead(from)).map(b => ({ ...b, from: from.path })) : [];
     const notes = this.notes(p => p.startsWith('Quests/')).filter(n => asText(n.fm.type) === 'quest');
     return Promise.all(notes.map(async ({ file, path, name, fm }) => ({ path, name, fm, text: await this.app.vault.cachedRead(file) })));
   }
@@ -817,6 +831,34 @@ class View extends ListView {
     super.pick(id, focus, way);
   }
 
+  /** A badge from the quest menu of a game. Without pictures, or when the file is missing, nothing is drawn. */
+  drawBadge(el, file, from) {
+    const { metadataCache: mc, vault } = this.app;
+    const found = vault.getResourcePath && (mc.getFirstLinkpathDest(file, from) || mc.getFirstLinkpathDest(file.split('/').pop(), from));
+    if (found) el.createEl('img', { cls: 'lq-badge', attr: { src: this.app.vault.getResourcePath(found), alt: '', loading: 'lazy' } }).onerror = ev => ev.target.remove();
+    return !!found;
+  }
+
+  /** One button for each person with a badge who has quests here. A second press shows all quests again. */
+  drawBadges(list) {
+    const { metadataCache: mc } = this.app;
+    const people = (this.badges || []).map(b => ({ ...b, path: (mc.getFirstLinkpathDest(b.to, b.from) || {}).path })).filter(b => b.path && this.data.quests.some(q => (mc.resolvedLinks[q.path] || {})[b.path]));
+    if (people.length < 2) return;
+    const box = list.createDiv({ cls: 'lq-badges', attr: { role: 'group', 'aria-label': tr('Find it by a person') } });
+    for (const { file, from, path } of people) {
+      const on = this.about === path;
+      const b = box.createEl('button', { cls: 'lq-who', attr: { 'aria-pressed': String(on), 'data-who': path } });
+      this.drawBadge(b, file, from);
+      b.createSpan({ text: this.call(baseName(path)) });
+      b.onclick = () => {
+        if (on) { this.about = ''; this.found(); } else this.goTo(path);
+        const again = [...this.listEl.querySelectorAll('[data-who]')].find(el => el.dataset.who === path);
+        if (again) again.focus({ preventScroll: true });
+      };
+    }
+    list.createEl('p', { cls: 'lq-soft lq-legend', text: tr('Picture: {0}, © Ankama', 'Waven') });
+  }
+
   drawList(list) {
     const asked = !!plainKey(this.query);
     const fitting = new Set(siftBy(this.data.quests.filter(q => this.fits(q)), this.query, q => q.find));
@@ -827,6 +869,7 @@ class View extends ListView {
     }
     list.parentElement.toggleClass('is-empty', !this.data.quests.length); // then only the card speaks
     if (!this.data.quests.length) return;
+    if (!asked) this.drawBadges(list);
     if (!fitting.size) { list.createEl('p', { cls: 'lq-soft', text: tr('Nothing found.') }); return; }
     list.createEl('p', { cls: 'lq-soft lq-legend', text: tr('A line joins quests that follow each other.') });
     for (const story of this.data.stories) {
@@ -867,6 +910,7 @@ class View extends ListView {
     }
     if (!q) return this.title(card, tr('Nothing found.'));
     const title = localName(q.fm) || q.title;
+    const badge = q.badge && this.drawBadge(card, q.badge, q.path);
     this.title(card, title);
     card.createEl('p', { cls: 'lq-soft', text: [title !== q.title && q.title, q.story && [q.story, q.chapter].filter(Boolean).join(', '), q.game].filter(Boolean).join(' · ') });
     this.seeIn(card, q.path, q.path, title);
@@ -902,6 +946,7 @@ class View extends ListView {
       [...way.querySelectorAll('.lq-step')].forEach((el, i) => el.style.setProperty('--lq-turn', String(i)));
     } else way.createEl('p', { cls: 'lq-soft', text: tr('No link to another quest is known.') });
     card.createDiv({ cls: 'lq-actions' }).createEl('button', { cls: 'lq-main', text: tr('Open the note') }).onclick = () => this.openNote(q.path);
+    if (badge) card.createEl('p', { cls: 'lq-soft lq-foot', text: tr('Picture: {0}, © Ankama', 'Waven') });
     if (lang !== 'en') card.createEl('p', { cls: 'lq-soft lq-foot', text: tr('The notes themselves are in English.') });
   }
 

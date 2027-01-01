@@ -60,7 +60,7 @@ Alfie wants to help the nations to grow more food, like the great model Don Sant
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Alfie wants to help the nations to grow more food, like the great model Don Santo | [[Alfie Asco]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Alchemy in the Weeds and its talks ([Waven](https://www.waven-game.com)) |
+| 1 | Alfie wants to help the nations to grow more food, like the great model Don Santo | [[Alfie Asco]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Alchemy in the Weeds and its talks (game files, no web page) |
 
 ## Names and translations
 
@@ -84,4 +84,4 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, the quest Alchemy in the Weeds and its talks ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, the quest Alchemy in the Weeds and its talks (game files, no web page)

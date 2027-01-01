@@ -72,7 +72,7 @@ He lets people fight against five Tormenter Knights and makes sure that nobody w
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | He lets people fight against five Tormenter Knights and makes sure that nobody wins | [[Boris Eca]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest For a Few Kamas More and its talks ([Waven](https://www.waven-game.com)) |
+| 1 | He lets people fight against five Tormenter Knights and makes sure that nobody wins | [[Boris Eca]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest For a Few Kamas More and its talks (game files, no web page) |
 
 ## Names and translations
 
@@ -96,5 +96,5 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, the quest For a Few Kamas More and its talks ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, the quest For a Few Kamas More and its talks (game files, no web page)
 - KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

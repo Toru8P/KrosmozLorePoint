@@ -11,7 +11,7 @@ part: "Dungeon"
 when: "About 1010"
 era: "after"
 status: official
-url: "https://www.waven-game.com"
+url: ""
 summary: "Go in with Dafnis Ruddy, Dr. Frances Tinea or Raphl Lalen"
 ---
 # Shepherd's Idyl
@@ -44,4 +44,4 @@ In French the quest is called La Bergerade.
 
 ## Sources
 
-- Waven game text in English, the talks in this quest ([Waven](https://www.waven-game.com))
+- Waven game text in English, the talks in this quest (game files, no web page)

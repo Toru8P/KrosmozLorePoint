@@ -60,7 +60,7 @@ She asks the hero to help her to flee, and brings the hero to the king as a gift
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | She asks the hero to help her to flee, and brings the hero to the king as a gift | [[Claudia]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on World-Boat of the Vampyres ([Waven](https://www.waven-game.com)) |
+| 1 | She asks the hero to help her to flee, and brings the hero to the king as a gift | [[Claudia]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on World-Boat of the Vampyres (game files, no web page) |
 
 ## Names and translations
 
@@ -84,4 +84,4 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, talks on World-Boat of the Vampyres ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, talks on World-Boat of the Vampyres (game files, no web page)

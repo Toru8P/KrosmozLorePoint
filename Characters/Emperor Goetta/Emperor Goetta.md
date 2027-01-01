@@ -60,8 +60,8 @@ The emperor and his wife receive guests with a feast, and the guests may become 
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | The emperor and his wife receive guests with a feast, and the guests may become the meal | [[Emperor Goetta]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Pig Island ([Waven](https://www.waven-game.com)) |
-| 2 | The emperor speaks in short poems | [[Emperor Goetta]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Pig Island ([Waven](https://www.waven-game.com)) |
+| 1 | The emperor and his wife receive guests with a feast, and the guests may become the meal | [[Emperor Goetta]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Pig Island (game files, no web page) |
+| 2 | The emperor speaks in short poems | [[Emperor Goetta]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Pig Island (game files, no web page) |
 
 ## Names and translations
 
@@ -85,4 +85,4 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, talks on Pig Island ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, talks on Pig Island (game files, no web page)

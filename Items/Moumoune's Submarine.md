@@ -11,7 +11,7 @@ work: "[[Waven]]"
 when: "About 1010"
 era: "after"
 status: official
-url: "https://www.waven-game.com"
+url: ""
 summary: "Carries people to Brakmar for 500 kamas"
 ---
 # Moumoune's Submarine
@@ -39,4 +39,4 @@ The name of this note is ours. The texts have no fixed name for it.
 
 ## Sources
 
-- Waven game text in English, [[Waven - Moumoune and the cult of the Chest-King]] ([Waven](https://www.waven-game.com))
+- Waven game text in English, [[Waven - Moumoune and the cult of the Chest-King]] (game files, no web page)

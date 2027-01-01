@@ -84,7 +84,7 @@ In [[Waven]] the class is missing, and the story says so: nobody has seen a Pand
 | 23 | A newcomer to [[Pandala]] is asked by the shaman’s assistant to honour their goddess with a drink offering, which begins the initiation | [[Pandawas]] | To honour the goddess | MMO present | official | DOFUS 1.24 (July 2008) game text, quest “Good health to the Goddess!” ([DOFUS](https://www.dofus.com/)) |
 | 24 | A Pandawa without a name says Pandasiman, the art of fighting with a shield, was developed to limit losses in the wars among Pandawas | [[Pandawas]] | To limit losses in war | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk about Pandasiman, speaker without a name ([DOFUS](https://www.dofus.com/)) |
 | 25 | A Pandikaze calls the Pandikazes the true essence of the [[Pandawas]] and blames the Grandapan for opening the island and encouraging the hunt for the [[Dofus]] | [[Pandawas]], [[Grandapan]], [[Dofus]] | They say the Dofus bring only ruin, through greedy adventurers | MMO present | official | DOFUS 1.24 (July 2008) game text, a talk of a Pandikaze, speaker without a name ([DOFUS](https://www.dofus.com/)) |
-| 26 | None of the followers of [[Pandawa (god)\|Pandawa]] have been seen since the [[Great Wave]]. The writers have not given up hope | [[Pandawas]] | Unknown | 1010 | official | Waven game text, the text about the goddess Pandawa in the Temple of Scriptures ([Waven](https://www.waven-game.com)) |
+| 26 | None of the followers of [[Pandawa (god)\|Pandawa]] have been seen since the [[Great Wave]]. The writers have not given up hope | [[Pandawas]] | Unknown | 1010 | official | Waven game text, the text about the goddess Pandawa in the Temple of Scriptures (game files, no web page) |
 
 ## Names and translations
 
@@ -118,4 +118,4 @@ None found.
 - [DOFUS quest dialogue: The Balance of Power](https://dofuswiki.fandom.com/wiki/The_Balance_of_Power) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: Two Breaths, One Inhalation](https://dofuswiki.fandom.com/wiki/Two_Breaths%2C_One_Inhalation) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: The Saga of the Pilgrim Monk](https://dofuswiki.fandom.com/wiki/The_Saga_of_the_Pilgrim_Monk) (game text copied on the Dofus Wiki)
-- Waven game text, the text about the goddess Pandawa in the Temple of Scriptures ([Waven](https://www.waven-game.com))
+- Waven game text, the text about the goddess Pandawa in the Temple of Scriptures (game files, no web page)

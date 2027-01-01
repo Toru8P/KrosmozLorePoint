@@ -39,7 +39,7 @@ summary: "Meeting of the nations in the Waven era"
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | [[Evangelyne]] calls it together to report about the search for the gods. She asks all nations to beware of the Shushus | [[Evangelyne]], [[Joris Jurgen]], [[Moumoune Stroud]] | A god has been found, and the Shushus hunt them | Waven era, about 1010 | official | Waven game text, talk of Evangelyne at the Council ([Waven](https://www.waven-game.com)) |
+| 1 | [[Evangelyne]] calls it together to report about the search for the gods. She asks all nations to beware of the Shushus | [[Evangelyne]], [[Joris Jurgen]], [[Moumoune Stroud]] | A god has been found, and the Shushus hunt them | Waven era, about 1010 | official | Waven game text, talk of Evangelyne at the Council (game files, no web page) |
 
 ## Names and translations
 
@@ -63,4 +63,4 @@ None found.
 
 ## Sources
 
-- [Waven](https://www.waven-game.com): game text in English and French
+- Waven game text in English and French (game files, no web page)

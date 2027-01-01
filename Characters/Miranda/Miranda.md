@@ -88,7 +88,7 @@ in_dofus: not checked
 | 2 | Takes [[Kabrok]] on the road to the [[Kelba]] market | [[Miranda]], [[Kabrok]] | Company on the trip | 961 | reported | [Krosmoz FR wiki: Kabrok](https://krosmoz.fandom.com/fr/wiki/Kabrok) |
 | 3 | Appears in the card work La Roue du destin 3 | [[Miranda]] | Unknown | Unknown | reported | [Krosmoz FR wiki: Miranda](https://krosmoz.fandom.com/fr/wiki/Miranda) |
 | 4 | [[Miranda]] says a parcel is the end result of several years of research, matters more than anything, and that a decoy sent earlier was attacked | [[Miranda]] | The earlier deliveryman was attacked on the main road | MMO present | official | WAKFU 1.80 game text, talk of Miranda ([WAKFU](https://www.wakfu.com/)) |
-| 5 | She sets the prices in the emporium of [[Kabrok]] | [[Miranda]], [[Kabrok]] | Unknown | Waven era, about 1010 | official | Waven game text, sign of Kabrok's Emporium ([Waven](https://www.waven-game.com)) |
+| 5 | She sets the prices in the emporium of [[Kabrok]] | [[Miranda]], [[Kabrok]] | Unknown | Waven era, about 1010 | official | Waven game text, sign of Kabrok's Emporium (game files, no web page) |
 
 ## Documents
 

@@ -23,7 +23,9 @@ summary: "A new student uncovers a plot of the Hoodlums inside the school of the
 
 ## What happened before
 
-The [[Huppermages]] had disappeared at the time of [[Ogrest's Chaos]]. Now Jang Offett looks for students in [[Astrub]].
+The [[Huppermages]] are scholars of magic who try to keep the forces of the world in balance. They disappeared at the time of [[Ogrest's Chaos]], the great flood. Now they are back, and their school on [[Rok Island]] needs new talents. Jang Offett looks for them in [[Astrub]], the city where new adventurers arrive.
+
+The hero becomes a student. The talks below cover three years of study. Behind the lessons there is a second story: somebody searches the rooms of the old teacher [[Hu-Sed-Tusei-Bald]] for an artifact. The trail leads to the [[Hoodlums]], a secret society of masked robbers who are already inside the school.
 
 ## The quest
 

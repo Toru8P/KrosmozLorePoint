@@ -12,7 +12,7 @@ speakers_from: shown
 performers: []
 language: "en, fr"
 status: official
-url: "https://www.waven-game.com"
+url: ""
 saved_on:
 source_state:
 summary: "Moumoune finds out where the food of Brakmar comes from"
@@ -23,7 +23,11 @@ summary: "Moumoune finds out where the food of Brakmar comes from"
 
 ## What happened before
 
-Guards want to close the shop of [[Moumoune Stroud]]: in Brakmar one eats local. But nothing grows there. She goes to look in the Cathedral and finds piles of food.
+The [[Great Wave]] took part of the land of [[Brakmar]], and nothing grows there. [[Moumoune Stroud]], the grandmother of [[Ruel Stroud]], has a shop in the city. Hooded guards want to close it, because in Brakmar one eats only local food. Moumoune asks herself where this food comes from.
+
+She follows the guards to the Cathedral. Inside she finds piles of food, and stained glass that tells a story about a chest.
+
+Ruel needs her help at this time: the god Enutrof has buried his powers somewhere near Brakmar ([[Waven - Ruel finds Enutrof in a chest]]). She is too busy to listen, so he goes alone. Neither of them knows yet that they are looking for the same chest.
 
 ## What is said
 
@@ -52,4 +56,4 @@ Not compared line by line. The names are in the notes of the characters.
 
 ## Sources
 
-- [Waven](https://www.waven-game.com): game text in English, the talks of Moumoune in Brakmar, in the Cathedral and in the Bloodhaven, and the quest texts
+- Waven game text in English, the talks of Moumoune in Brakmar, in the Cathedral and in the Bloodhaven, and the quest texts (game files, no web page)

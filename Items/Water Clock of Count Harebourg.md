@@ -11,7 +11,7 @@ work: "[[Waven]]"
 when: "About 1010"
 era: "after"
 status: official
-url: "https://www.waven-game.com"
+url: ""
 summary: "Keeps the body of Count Harebourg going"
 ---
 # Water Clock of Count Harebourg
@@ -39,4 +39,4 @@ The name of this note is ours. The texts have no fixed name for it.
 
 ## Sources
 
-- Waven game text in English, [[Waven - Harebourg returns to Frigost]] ([Waven](https://www.waven-game.com))
+- Waven game text in English, [[Waven - Harebourg returns to Frigost]] (game files, no web page)

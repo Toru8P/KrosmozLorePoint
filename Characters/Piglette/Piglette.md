@@ -61,8 +61,8 @@ Piglette promises glory and fortune, and calls the guards as soon as the vault i
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Piglette promises glory and fortune, and calls the guards as soon as the vault is open | [[Piglette]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Pig Island ([Waven](https://www.waven-game.com)) |
-| 2 | [[Jet Leeway]] catches Piglette and takes the treasure to [[Bonta]] | [[Piglette]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Pig Island ([Waven](https://www.waven-game.com)) |
+| 1 | Piglette promises glory and fortune, and calls the guards as soon as the vault is open | [[Piglette]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Pig Island (game files, no web page) |
+| 2 | [[Jet Leeway]] catches Piglette and takes the treasure to [[Bonta]] | [[Piglette]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Pig Island (game files, no web page) |
 
 ## Names and translations
 
@@ -86,4 +86,4 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, talks on Pig Island ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, talks on Pig Island (game files, no web page)

@@ -23,7 +23,9 @@ summary: "The hero joins a survival game to find a blessed nut"
 
 ## What happened before
 
-A chef of [[Sufokia]] plans the next banquet of the Cartel and asks the mercenaries for a Divine Koko.
+In [[Sufokia]] a group of rich merchants, the Cartel, plans a banquet. Their chef wants to serve something that nobody else has: a Divine Koko. This is a nut blessed by the [[Kokokos]], living palm trees. He asks the mercenaries, and the hero takes the job.
+
+The nut grows only on the island of Kokokobana. [[Hugo Tydal]], a fisher, knows the place. But the island belongs to a rich man who holds a game there. Two teams try to survive, and people far away watch them. Only players of the game may land. So the hero has to become one and join the red or the yellow team.
 
 ## The quest
 

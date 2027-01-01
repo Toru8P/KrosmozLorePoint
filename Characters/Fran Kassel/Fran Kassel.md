@@ -60,8 +60,8 @@ in_dofus: not checked
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | [[Mandhal]] destroyed the farm of Fran's parents, and Fran's father has been missing since | [[Fran Kassel]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Taur Island ([Waven](https://www.waven-game.com)) |
-| 2 | After the revenge Fran calls to the father that they are all dead, and asks for a moment alone | [[Fran Kassel]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Taur Island ([Waven](https://www.waven-game.com)) |
+| 1 | [[Mandhal]] destroyed the farm of Fran's parents, and Fran's father has been missing since | [[Fran Kassel]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Taur Island (game files, no web page) |
+| 2 | After the revenge Fran calls to the father that they are all dead, and asks for a moment alone | [[Fran Kassel]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Taur Island (game files, no web page) |
 
 ## Names and translations
 
@@ -85,4 +85,4 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, talks on Taur Island ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, talks on Taur Island (game files, no web page)

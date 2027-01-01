@@ -11,7 +11,7 @@ work: "[[Waven]]"
 when: "About 1010"
 era: "after"
 status: official
-url: "https://www.waven-game.com"
+url: ""
 summary: "Kept so that Julith can be brought back to life"
 ---
 # Julith's Underwear
@@ -39,4 +39,4 @@ The English texts of the game use this name.
 
 ## Sources
 
-- Waven game text in English, the talks and quests in which it appears ([Waven](https://www.waven-game.com))
+- Waven game text in English, the talks and quests in which it appears (game files, no web page)

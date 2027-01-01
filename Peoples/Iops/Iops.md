@@ -92,7 +92,7 @@ In [[Krosmaga]] the player is a god and summons them with cards.
 | 5 | Iop Temple: legend says the god built it in a day; archives point to brave followers | [[Iop (god)]] | Unknown | Unknown | official | [Iop's Heart](https://api.dofusdb.fr/documents/218) (DOFUS book, via DofusDB) |
 | 6 | The Iop god's commandments include to come, see and conquer | [[Iop (god)]] | Unknown | Unknown | official | [IOP](https://api.dofusdb.fr/documents/227) (DOFUS book, via DofusDB) |
 | 7 | [[Ogrest's Chaos]] did not change the attitude of the Iops | [[Iops]] | Unknown | After [[Ogrest's Chaos]] | reported | [English WAKFU wiki: Iops](https://wakfu.fandom.com/wiki/Iop) |
-| 8 | Iops strike first and talk later. The game calls this their motto | [[Iops]] | Unknown | Unknown | official | Waven game text, class description of the Iops ([Waven](https://www.waven-game.com)) |
+| 8 | Iops strike first and talk later. The game calls this their motto | [[Iops]] | Unknown | Unknown | official | Waven game text, class description of the Iops (game files, no web page) |
 | 9 | A speaker says Tyreal was an ancient Iop hero who fought for justice and cut down with a sword the vermin that were terrorising the Amaknians | Tyreal, [[Iops]] | Unknown | Long ago | reported | [DOFUS quest dialogue: Holbaid's Fury](https://dofuswiki.fandom.com/wiki/Holbaid%27s_Fury) (game text copied on the Dofus Wiki) |
 | 10 | An Iop proverb says to attack when the enemies are too many | [[Iops]] | Unknown | 981 | official | [Wakfu novel 1, L'Attaque surprise](https://archive.org/details/wakfu-romans) |
 
@@ -124,7 +124,7 @@ None found.
 - [IOP](https://api.dofusdb.fr/documents/227) (DOFUS book, via DofusDB): used in the facts table
 - [English WAKFU wiki: Iops](https://wakfu.fandom.com/wiki/Iop): used in the facts table
 - [French Krosmoz wiki: Iops](https://krosmoz.fandom.com/fr/wiki/Iops): used for names and context
-- Waven game text, class description of the Iops ([Waven](https://www.waven-game.com))
+- Waven game text, class description of the Iops (game files, no web page)
 - [DOFUS quest dialogue: Holbaid's Fury](https://dofuswiki.fandom.com/wiki/Holbaid%27s_Fury) (game text copied on the Dofus Wiki)
 - KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))
 - [Wakfu novel 1, L'Attaque surprise](https://archive.org/details/wakfu-romans)

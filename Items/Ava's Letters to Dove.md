@@ -11,7 +11,7 @@ work: "[[Waven]]"
 when: "About 1010"
 era: "after"
 status: official
-url: "https://www.waven-game.com"
+url: ""
 summary: "A mother writes to her child in the crypt"
 ---
 # Ava's Letters to Dove
@@ -39,4 +39,4 @@ The name of this note is ours. The texts have no fixed name for it.
 
 ## Sources
 
-- Waven game text in English, the talks and quests in which it appears ([Waven](https://www.waven-game.com))
+- Waven game text in English, the talks and quests in which it appears (game files, no web page)

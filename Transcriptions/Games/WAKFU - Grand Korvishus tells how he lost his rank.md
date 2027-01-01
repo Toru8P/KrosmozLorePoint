@@ -23,7 +23,9 @@ summary: "The banished chief of the Raskaws and a prophecy that somebody makes c
 
 ## What happened before
 
-Raskaws under a strange spell have robbed the Black Crow. [[Kabrok]] takes the hero to the one Raskaw he knows.
+[[Kelba]] is an island with a big market near [[Amakna]]. The [[Raskaws]], clever bird folk, live in its high peaks. The way there was closed for a long time.
+
+A robber called the Black Crow stole a divine artifact from [[Miranda]], the wife of the trader [[Kabrok]]. Then he was robbed himself, by Raskaws who seemed to be under a spell. The Black Crow is Kabrok in disguise ([[WAKFU - Kabrok admits that he is the Black Crow]]). He takes the hero to the one Raskaw he knows: [[Grand Korvishus]], an old outcast who lives alone. He gives nothing for free, so the hero has to do him a favour first.
 
 ## The quest
 

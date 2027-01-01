@@ -60,8 +60,8 @@ The log of the Captain tells how the ship reached the island of the [[Bworks]] o
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | The log of the Captain tells how the ship reached the island of the [[Bworks]] on day 342 and was attacked | [[Captain Raskass]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Bwork Island ([Waven](https://www.waven-game.com)) |
-| 2 | The Captain wants the cargo back | [[Captain Raskass]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Bwork Island ([Waven](https://www.waven-game.com)) |
+| 1 | The log of the Captain tells how the ship reached the island of the [[Bworks]] on day 342 and was attacked | [[Captain Raskass]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Bwork Island (game files, no web page) |
+| 2 | The Captain wants the cargo back | [[Captain Raskass]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Bwork Island (game files, no web page) |
 
 ## Names and translations
 
@@ -85,4 +85,4 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, talks on Bwork Island ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, talks on Bwork Island (game files, no web page)

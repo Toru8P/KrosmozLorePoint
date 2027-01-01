@@ -89,7 +89,7 @@ In [[Krosmaga]] the player is a god and summons them with cards.
 | 6 | A speaker of the [[Sacriers]] says their people are slowly gaining a place in the World and the goddess only very recently revealed their art | [[Sacriers]], [[Sacrier (god)\|Sacrier]] | Unknown | Very recently, says the speaker | official | DOFUS 1.24 (July 2008) game text, talk of an unnamed Sacrier teacher ([DOFUS](https://www.dofus.com/)) |
 | 7 | Disciples of Sacrier stand out by the Marks that they wear proudly | [[Sacriers]] | Unknown | MMO present | official | WAKFU beta 0.107 (January 2009) game text, descriptions of the Sacrier mark spells ([WAKFU](https://www.wakfu.com/)) |
 | 8 | A Sacrier can use the tattoo as a whip, even a flaming one, to strike foes; the lashing also hurts the Sacrier | [[Sacriers]] | Unknown | MMO present | official | WAKFU beta 0.107 (January 2009) game text, descriptions of the spells Flagellation and Gouging ([WAKFU](https://www.wakfu.com/)) |
-| 9 | Sacriers risk their lives for their companions. They draw strength from pain and are most dangerous when hurt or cornered | [[Sacriers]] | They are like their goddess | 1010 | official | Waven game text, the text about the goddess Sacrier in the Temple of Scriptures ([Waven](https://www.waven-game.com)) |
+| 9 | Sacriers risk their lives for their companions. They draw strength from pain and are most dangerous when hurt or cornered | [[Sacriers]] | They are like their goddess | 1010 | official | Waven game text, the text about the goddess Sacrier in the Temple of Scriptures (game files, no web page) |
 
 ## Names and translations
 
@@ -117,5 +117,5 @@ None found.
 - [Sacrier's Blood](https://api.dofusdb.fr/documents/220) (DOFUS book, via DofusDB): used in the facts table
 - [English WAKFU wiki: Sacriers](https://wakfu.fandom.com/wiki/Sacrier): used in the facts table
 - [French Krosmoz wiki: Sacriers](https://krosmoz.fandom.com/fr/wiki/Sacrieurs): used for names and context
-- Waven game text, the text about the goddess Sacrier in the Temple of Scriptures ([Waven](https://www.waven-game.com))
+- Waven game text, the text about the goddess Sacrier in the Temple of Scriptures (game files, no web page)
 - KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

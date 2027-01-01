@@ -87,7 +87,7 @@ In [[Krosmaga]] the player is a god and summons them with cards.
 | 4 | The [[Minotoror]] is listed by a wiki as a Taur | [[Minotoror]] | Unknown | Unknown | reported | [Krosmoz wiki FR: Minotoror](https://krosmoz.fandom.com/fr/wiki/Minotoror) |
 | 5 | [[Mandhal]], a Taur chief, banishes young [[Goultard]] and his mother, then is beaten by him | [[Mandhal]], [[Goultard]], [[Cabotine]] | Goultard killed a Taur in the forest | Unknown | reported | [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) |
 | 6 | It is the custom for one of the [[Taurs]] to keep the same tunic all his life, turning it inside out every day | [[Taurs]] | Unknown | Unknown | official | WAKFU 1.80 game text, description of the item “Taur Tunic” ([WAKFU](https://www.wakfu.com/)) |
-| 7 | Taurs of the Taurist Cult train against humans, because they believe that humans would hurt them otherwise | [[Taurs]] | Fear of humans | Waven era, about 1010 | official | Waven game text, the quest Taurrible Training ([Waven](https://www.waven-game.com)) |
+| 7 | Taurs of the Taurist Cult train against humans, because they believe that humans would hurt them otherwise | [[Taurs]] | Fear of humans | Waven era, about 1010 | official | Waven game text, the quest Taurrible Training (game files, no web page) |
 
 ## Documents
 

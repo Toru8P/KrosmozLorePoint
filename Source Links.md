@@ -4,7 +4,7 @@ type: generated
 ---
 # Source Links
 
-Every web page that the notes cite: 2830 pages on 160 sites. Click a page to open it, or a note to see what was taken from it. Look here first to see whether a site was used before. *Kind*: `Ankama` = a site of the publisher, `staff blog` = Tot's own blog, `fan site` = has a note in `Community/`, `not used` = a site we chose not to use, `other` = not sorted by us. For the works themselves see [[World of Twelve Sources]].
+Every web page that the notes cite: 2832 pages on 160 sites. Click a page to open it, or a note to see what was taken from it. Look here first to see whether a site was used before. *Kind*: `Ankama` = a site of the publisher, `staff blog` = Tot's own blog, `fan site` = has a note in `Community/`, `not used` = a site we chose not to use, `other` = not sorted by us. For the works themselves see [[World of Twelve Sources]].
 
 *Written by `_tools/build_vault.py`. Change the notes, not this page.*
 
@@ -38,7 +38,7 @@ Every web page that the notes cite: 2830 pages on 160 sites. Click a page to ope
 | [en.wikipedia.org](https://en.wikipedia.org/) | other | - | [[#en.wikipedia.org\|8]] | 110 | - |
 | [gamosaurus.com](https://www.gamosaurus.com/) | other | - | [[#gamosaurus.com\|8]] | 27 | - |
 | [otakia.com](https://www.otakia.com/) | other | - | [[#otakia.com\|7]] | 18 | - |
-| [store.steampowered.com](https://store.steampowered.com/) | other | - | [[#store.steampowered.com\|5]] | 221 | - |
+| [store.steampowered.com](https://store.steampowered.com/) | other | - | [[#store.steampowered.com\|7]] | 224 | - |
 | [boardgamegeek.com](https://boardgamegeek.com/) | other | - | [[#boardgamegeek.com\|4]] | 8 | - |
 | [cdn.1j1ju.com](https://cdn.1j1ju.com/) | other | - | [[#cdn.1j1ju.com\|4]] | 7 | - |
 | [dofus-rp.fandom.com](https://dofus-rp.fandom.com/fr/wiki/Wiki_Role_Play_Dofus) | fan site | [[Dofus RP wiki (French)]] | [[#dofus-rp.fandom.com\|4]] | 4 | A French wiki on the lore of DOFUS, made for role play. |
@@ -168,7 +168,7 @@ Every web page that the notes cite: 2830 pages on 160 sites. Click a page to ope
 | [vk.company](https://vk.company/) | other | - | [[#vk.company\|1]] | 1 | - |
 | [wakfufrance.kazeo.com](http://wakfufrance.kazeo.com/) | other | - | [[#wakfufrance.kazeo.com\|1]] | 1 | - |
 | [waooh.be](http://www.waooh.be/) | other | - | [[#waooh.be\|1]] | 1 | - |
-| [waven-game.com](https://www.waven-game.com/) | Ankama | - | [[#waven-game.com\|1]] | 363 | - |
+| [waven-game.com](https://www.waven-game.com/) | Ankama | - | [[#waven-game.com\|1]] | 1 | - |
 | [wikipedia.org](https://Www.wikipedia.org/) | other | - | [[#wikipedia.org\|1]] | 1 | - |
 | [xbox.com](https://www.xbox.com/) | other | - | [[#xbox.com\|1]] | 1 | - |
 | [zombicide.com](https://www.zombicide.com/) | other | - | [[#zombicide.com\|1]] | 1 | - |
@@ -2945,6 +2945,8 @@ Every web page that the notes cite: 2830 pages on 160 sites. Click a page to ope
 | [Steam: Krosfighter](https://store.steampowered.com/app/2635820/Krosfighter/) | [[Krosfighter]] |
 | [Savara](https://store.steampowered.com/app/3021630/) | [[Astrub]], [[Black Dofus]], [[Bonk]], [[Bonta]], [[Brakmar]], [[Cabotine]], [[Demigods]], [[Dimension of Iop]], [[Dofus]], [[Dragons (people)]], [[Dragoturkeys]], [[Dualine]], [[Frigost Island]], [[Gargoylar]], [[Gods]], [[Iop (god)]], [[Karn]], [[Moowolf]], [[Okarus]], [[Osamodas (god)]], [[Poultragons]], [[Puginokos]], [[Rhinobutos]], [[Ryusalars]], [[Savara]], [[Savara (video game)]], [[Savara - Talks with Bonk]], [[Savara - Talks with Dualine]], [[Savara - Talks with Karn]], [[Savara - Talks with Tim]], [[Savara - The heir of the god Iop]], [[Scaraleaves]], [[Stories of the Badges in Savara]], [[Tim Vik]] |
 | [KROSMAGA](https://store.steampowered.com/app/609940/) | [[Adamai]], [[Alibert]], [[Amalia Sheran Sharm]], [[Anathar]], [[Arachnees]], [[Arpagone]], [[Atcham Crepin]], [[Az]], [[Bakara Jurgen]], [[Beelzebug]], [[Bellaphones]], [[Bill Tell]], [[Black Bump]], [[Boowolves]], [[Boris Eca]], [[Bow Meows]], [[Brotherhood of the Forgotten]], [[Bworks]], [[Cancane]], [[Chafers]], [[Cleophee]], [[Count Harebourg]], [[Cra (god)]], [[Cracklers]], [[Crail]], [[Cras]], [[Dark Vlad]], [[Dathura]], [[Dragon Pig]], [[Drhellers]], [[Ecaflip (god)]], [[Ecaflips]], [[Echo]], [[Ejipe]], [[Elely]], [[Empress Galantine]], [[Eniripsa (god)]], [[Eniripsas]], [[Enutrof (god)]], [[Eratz]], [[Evangelyne]], [[Excarnus]], [[Feca (god)]], [[Fecas]], [[Flopin]], [[Gobball War Chief]], [[Gobballs]], [[Gods]], [[Goultard]], [[Grambos]], [[Grany Smisse]], [[Grougaloragran]], [[Grufon]], [[Ignemikhal]], [[Indie]], [[Ingloriom]], [[Iop (god)]], [[Iops]], [[Jahash Jurgen]], [[Jellies]], [[Jems Blond]], [[Joris Jurgen]], [[Julith Jurgen]], [[Justice Knight]], [[Kabrok]], [[Katar]], [[Kerubim Crepin]], [[Khan Karkass]], [[King Jellix]], [[Kokokos]], [[Kraloves]], [[Kriss Krass]], [[Krobax]], [[Krosmaga]], [[KROSMAGA - Ecaflip invents a game for the gods]], [[Larvae]], [[Lilotte]], [[Lines of the Gods and Rushu in KROSMAGA]], [[Lou]], [[Lumino]], [[Magmog]], [[Mandhal]], [[Many]], [[Maskemane]], [[Maude]], [[Merkator]], [[Miranda]], [[Mishell]], [[Misses Ugly]], [[Missiz Freezz]], [[Moogrrs]], [[Moon (monkey)]], [[Moskitos]], [[Moumoune Stroud]], [[Necromes]], [[Nomekop]], [[Nox]], [[Noxines]], [[Ogivol Scalarcin]], [[Ogrest]], [[Oropo]], [[Otomai]], [[Percedal]], [[Phaeris]], [[Piwis]], [[Polters]], [[Poo]], [[Porkass]], [[Prespics]], [[Protoflex]], [[Puddlies]], [[Pupuce]], [[Qilby]], [[Rats]], [[Remington Smisse]], [[Renate]], [[Royal Gobball]], [[Royal Tofu]], [[Ruel Stroud]], [[Rushu]], [[Sacrier (god)]], [[Sacriers]], [[Sadida (god)]], [[Sadidas]], [[Scaraleaves]], [[Shadow]], [[Shushus]], [[Sigrun]], [[Silos]], [[Sipho]], [[Skale]], [[Snappers]], [[Sphincter Cell]], [[Sram (god)]], [[Srams]], [[Taurs]], [[Tofus]], [[Toxine]], [[Trank]], [[Treechnids]], [[Trools]], [[Ush Galesh]], [[Vampyro]], [[Wa Wabbit]], [[Wabbits]], [[Welsh]], [[Whisperers]], [[Xelor (god)]], [[Xelors]], [[XII Razortime]], [[Yugo]] |
+| [Waven on Steam, Version 0.22.0](https://store.steampowered.com/news/app/2343650/view/1785321795762801) | [[Waven]], [[Waven - Harebourg returns to Frigost]], [[Waven - Joris shows the sleeping Bontarians]] |
+| [Waven on Steam, AnkamaLive: WAVEN in 2025](https://store.steampowered.com/news/app/2343650/view/1797185861607291) | [[Waven]], [[Waven - Harebourg returns to Frigost]], [[Waven - Joris shows the sleeping Bontarians]] |
 
 ## boardgamegeek.com
 
@@ -3790,7 +3792,7 @@ Every web page that the notes cite: 2830 pages on 160 sites. Click a page to ope
 
 | Page | Cited in |
 |---|---|
-| [Waven](https://www.waven-game.com) | [[50 Shades of Creakrock (quest)]], [[A Horn in the Heart of the Volcano (quest)]], [[A Tall Order (quest)]], [[A Thorny Investigation (quest)]], [[AFT (Amakna Fried Tofu) (quest)]], [[Albuera]], [[Alchemy in the Weeds (quest)]], [[Alfie Asco]], [[Alfredo Bebel]], [[All Eggs on Deck (quest)]], [[Amakna]], [[Amakna Big Leagues (quest)]], [[Amara (baker)]], [[Anja]], [[Arena Games (quest)]], [[Ariachnee]], [[Arti Huggett]], [[Assembly Lineless Slaughter (quest)]], [[Astrub]], [[Ava]], [[Ava's Letters to Dove]], [[Babysittaur (quest)]], [[Baron Romero]], [[Beginning of the Waven era]], [[Better Beatings in Bonta! (quest)]], [[Beware the Boowolf! (quest)]], [[Bill Durr]], [[Bill MacMorgal]], [[Birgit Bejo]], [[Black Knight (Whisperer)]], [[Blibli Grove (quest)]], [[Bloodforge (quest)]], [[Blue-Heads (quest)]], [[Boarding (quest)]], [[Boddy the Whisperer]], [[Bonta]], [[Borbat Take the Hindmost! (quest)]], [[Bordegann]], [[Borden the Prestigious]], [[Boris Eca]], [[Bow Meows]], [[Brakmar]], [[Brawl-for-All (quest)]], [[Bwork Baths (quest)]], [[Bwork Island]], [[Bworkover (quest)]], [[Bworks]], [[Bworks Afoot! (quest)]], [[Captain Fury]], [[Captain Raskass]], [[Captain Sabock]], [[Chafer Dawn (quest)]], [[Chafer Island]], [[Chomper]], [[Clans of Waven]], [[Claudia]], [[Conspiracy (quest)]], [[Controlled Deboning (quest)]], [[Controlled Explosion (quest)]], [[Cooking Without Butter or Regrets (quest)]], [[Corporal Rookie]], [[Council of Nations]], [[Count Harebourg]], [[Count Vlad Drago]], [[Counterfeit Blood (quest)]], [[Cra (god)]], [[Crackapult (quest)]], [[Cracking On (quest)]], [[Crackler Island]], [[Cracklered Mountain (quest)]], [[Cracklers]], [[Cracklette's Stone (quest)]], [[Cras]], [[Creuzard the Crevar]], [[Cult of the Chest-King]], [[Cut and Run or Be Cut Down (quest)]], [[Dafnis Ruddy]], [[Dan Joss]], [[Danny Zepig]], [[Dark Vlad]], [[Delivery Not Guaranteed (quest)]], [[Diobla]], [[Don Quishhhote]], [[Don Quishhhote (quest)]], [[Don Santo]], [[Dove]], [[Dr. Frances Tinea]], [[Dr. Kykill]], [[Dr. Vik Taurenstein]], [[Dragon Pig]], [[Dragon Pig Temple (quest)]], [[Draw Me a Gobbly (quest)]], [[Ecaflips]], [[Elaine]], [[Electrocropping (quest)]], [[Ellen]], [[Emperor Goetta]], [[Empress Galantine]], [[Endangered Vegetable Patch (quest)]], [[Eniripsa (god)]], [[Eniripsas]], [[Enutrof (god)]], [[Enutrof's Power-Chest]], [[Enutrofs]], [[Ephedrya]], [[Ephedrya (quest)]], [[Ereboria]], [[Ereboria (quest)]], [[Escape from Zartacla (quest)]], [[Evangelyne]], [[Excess Tension (quest)]], [[Exterminating Rats (quest)]], [[Feca (god)]], [[Fecas]], [[Fertilizer of Don Santo]], [[Fish Out of Sorts (quest)]], [[Fishing for Snapper (quest)]], [[Five Club (quest)]], [[Flayed King]], [[Flight of the Piwis (quest)]], [[Foggernauts]], [[Fools for Fun (quest)]], [[For a Few Kamas More (quest)]], [[Forgotten Crypt (quest)]], [[Fran Kassel]], [[Frigost Island]], [[Garlic Galore (quest)]], [[Garlic vs. Vampyre (quest)]], [[Giles Mapit]], [[Gobball Island]], [[Gobbeauty Contest (quest)]], [[Goldester Sterone]], [[Goultard]], [[Gran Problemo (quest)]], [[Grany Smisse]], [[Great Balls of Tofu (quest)]], [[Great Wave]], [[Green Katy]], [[Gus Ofild]], [[Hal Skoll]], [[Ham Hocks in Hiding (quest)]], [[Hamm's Sanctuary]], [[Hard Cider (quest)]], [[Hard Rocks (quest)]], [[Haven World Chest of Enutrof]], [[Henry Curry]], [[High Seas Expedition (quest)]], [[Hiking with Cracklers (quest)]], [[Home Sweet Home (quest)]], [[Horn of the Bwork Chief]], [[House of Horror (quest)]], [[Household Help (quest)]], [[Incandescent Incantations (quest)]], [[Iop (god)]], [[Iops]], [[Ironside Island (quest)]], [[Isabelle Mont]], [[Jet Leeway]], [[Joe Searchall]], [[Jojo Bigtooth]], [[Joris Jurgen]], [[Juiced Crops (quest)]], [[Julith Jurgen]], [[Julith's Underwear]], [[Just a Pinch of Sugar (quest)]], [[Kabrok]], [[Kamasu-Tar Junior]], [[Karl Berg]], [[Katar]], [[Katastrophe (quest)]], [[Kawaii Island (quest)]], [[Kychu, the Rag Doll (quest)]], [[Lance Dur]], [[Lanfist Twofist]], [[Lava Heist (quest)]], [[Less than a League Under the Sea (quest)]], [[Liberation (quest)]], [[Lightaurning Rod (quest)]], [[Like Pigs in a Poke (quest)]], [[Living Sand (quest)]], [[Loti]], [[Louise Bowdoo]], [[Ma Ercenary]], [[Mamie Muffin]], [[Mandhal]], [[Mano]], [[Map of Albuera (Waven)]], [[Map of Amakna (Waven)]], [[Map of Astrub (Waven)]], [[Map of Bonta (Waven)]], [[Map of Brakmar (Waven)]], [[Map of Bwork Island (Waven)]], [[Map of Chafer Island (Waven)]], [[Map of Crackler Island (Waven)]], [[Map of Gobball Island (Waven)]], [[Map of Necroworld (Waven)]], [[Map of Pig Island (Waven)]], [[Map of Taur Island (Waven)]], [[Map of the World of Twelve (Waven)]], [[Map of Tofu Island (Waven)]], [[Map of Vampyre Boat (Waven)]], [[Map of Whisperer Island (Waven)]], [[Marco Meltone]], [[Market Garden Woes (quest)]], [[Masqueraiders]], [[Memento Mori (quest)]], [[Migratory Tofus (quest)]], [[Mike the Antenna]], [[Milora]], [[Minecrack (quest)]], [[Mirage]], [[Miranda]], [[Mossy Island (quest)]], [[Mother Lode (quest)]], [[Moumoune Stroud]], [[Moumoune's Submarine]], [[Nathan Arker]], [[Nausica]], [[Necromancy for Ninnies (quest)]], [[Necromes]], [[Necromonde]], [[Nick-No-Body]], [[Niels Laren]], [[Night Father (quest)]], [[Nothing Is Impossible for the Valiant of Heart (quest)]], [[Oblero]], [[Of Dinghies and Teeth (quest)]], [[Ogrest]], [[Osamodas]], [[Osamodas (god)]], [[Otomai]], [[Over Wool (quest)]], [[Pandawa (god)]], [[Pandawas]], [[Paul Ack]], [[Percedal]], [[Pig Island]], [[Piglette]], [[Pin]], [[Pin's Bird Call]], [[Place Your Bets! (quest)]], [[Polo Nyan]], [[Porkass]], [[Prank & Catch (quest)]], [[Princess Piggy]], [[Princess Piggy (quest)]], [[Prov Olone]], [[Raphl Lalen]], [[Rats]], [[Ratting About (quest)]], [[Red Jack]], [[Rogue Undies (quest)]], [[Rogues]], [[Ronald]], [[Rough-n-Tumble - Garlic and Fine Arrows (quest)]], [[Royal Rowings (quest)]], [[Ruel Stroud]], [[Sacrier (god)]], [[Sacriers]], [[Sadida (god)]], [[Sadidas]], [[Sam O'Lala]], [[Savara]], [[Scar]], [[Scrapple Scamper (quest)]], [[Scrounger (quest)]], [[Servi Val]], [[Shepherd's Idyl (quest)]], [[Shushupernatural Events (quest)]], [[Shushus]], [[Sick as a Gobball (quest)]], [[Sir Hector]], [[Skull Army (quest)]], [[Slice and Dice (quest)]], [[Smashem]], [[Someone's Ruse (quest)]], [[Sparerib Stockade (quest)]], [[Spontaneous Bworkbowl (quest)]], [[Sram (god)]], [[Srams]], [[Stubbyobs]], [[Surprise Catch (quest)]], [[Tatty Campington]], [[Taur Fleece (quest)]], [[Taur Island]], [[Taur Labyrinth (quest)]], [[Taurrible Training (quest)]], [[Taurs]], [[Temple of Scriptures]], [[Tendynite]], [[The Animated House (quest)]], [[The Byway (quest)]], [[The Collector (quest)]], [[The Count in the Crypt (quest)]], [[The Cursed Ship (quest)]], [[The Gold Skull Sulks (quest)]], [[The Headless Knight (quest)]], [[The House of Bow Meows (quest)]], [[The Imperial Palace (quest)]], [[The Path of the Dead (quest)]], [[The Pool (quest)]], [[The Strange Case of Dr. Kykill (quest)]], [[The Two Brothers and the Sea (quest)]], [[The Ugly Taurling (quest)]], [[The Wheel of Flour (quest)]], [[The Whisperer King's Mine (quest)]], [[Them's the Stakes (quest)]], [[There (quest)]], [[To Love, to Death (quest)]], [[Tofu Island]], [[Tofu Sniping (quest)]], [[Tofuhouse (quest)]], [[Tofus]], [[Toma Tonion]], [[Toross Mordal]], [[Uncle Serge]], [[Undesirables (quest)]], [[Valia]], [[Vampyre Busters (quest)]], [[Vampyre Salsa (quest)]], [[Vampyre Tween Deck (quest)]], [[Vampyres]], [[Veggies or a Taur (quest)]], [[Village Festival (quest)]], [[Vital Species (quest)]], [[Voicing Toward Freedom (quest)]], [[Volcano (quest)]], [[Vonakatsism (quest)]], [[Vorti the Rebel]], [[Wabbits]], [[Walls and Whispers (quest)]], [[Water Clock of Count Harebourg]], [[Wave of Troubles (quest)]], [[Waven]], [[Waven - A horned band plays in the rift of Albuera]], [[Waven - A skeleton band plays in Brakmar]], [[Waven - Cra is carried off]], [[Waven - Goultard hunts the Major Shushus]], [[Waven - Green Katy sings in Amakna]], [[Waven - Harebourg returns to Frigost]], [[Waven - Joris shows the sleeping Bontarians]], [[Waven - Mirage is unmasked]], [[Waven - Moumoune and the cult of the Chest-King]], [[Waven - Ogrest and the singing peonies]], [[Waven - Ruel finds Enutrof in a chest]], [[Waven - The head of Cra sings in Astrub]], [[Waven - The Whisperer orchestra plays in Bonta]], [[Waven Concerts]], [[Web Island (quest)]], [[Well Deep (quest)]], [[Whale Wild Wrestling (quest)]], [[Wheat Troubles (quest)]], [[Whisperer Island]], [[Whisperer Prison (quest)]], [[Whisperers]], [[Whisperocracy (quest)]], [[William John Jr]], [[Willy the Sailor]], [[Windy Rowbell]], [[World of Twelve]], [[World-Boat of the Vampyres]], [[Xelor (god)]], [[Xelors]] |
+| [Official site of Waven](https://www.waven-game.com) | [[Waven]] |
 
 ## wikipedia.org
 
@@ -4335,3 +4337,239 @@ Mostly texts from the game files, which have no web page of their own. `through 
 | Wakfu Raiders 3.1.1 game text in English and French | **missing** | [[Tachye]], [[Yakusha]] |
 | Wakfu Raiders 3.1.1 game text in English and French (Android, March 2016) | **missing** | [[Wakfu Raiders - The shards of the gods]] |
 | Wakfu Raiders 3.1.1 game text, Android, March 2016, read in English and French | **missing** | [[Wakfu Raiders]] |
+| Waven files of October 2026, map files of the game (game files, no web page) | game files, no web page | [[Map of Albuera (Waven)]], [[Map of Amakna (Waven)]], [[Map of Astrub (Waven)]], [[Map of Bonta (Waven)]], [[Map of Brakmar (Waven)]], [[Map of Bwork Island (Waven)]], [[Map of Chafer Island (Waven)]], [[Map of Crackler Island (Waven)]], [[Map of Gobball Island (Waven)]], [[Map of Necroworld (Waven)]], [[Map of Pig Island (Waven)]], [[Map of Taur Island (Waven)]], [[Map of the World of Twelve (Waven)]], [[Map of Tofu Island (Waven)]], [[Map of Vampyre Boat (Waven)]], [[Map of Whisperer Island (Waven)]] |
+| Waven game files | game files, no web page | [[Baron Romero]], [[Creuzard the Crevar]], [[Dafnis Ruddy]], [[Dark Vlad]], [[Dr. Frances Tinea]], [[Grany Smisse]], [[Katar]], [[Raphl Lalen]], [[Waven - A horned band plays in the rift of Albuera]], [[Waven - A skeleton band plays in Brakmar]], [[Waven - Green Katy sings in Amakna]], [[Waven - The head of Cra sings in Astrub]], [[Waven - The Whisperer orchestra plays in Bonta]], [[Waven Concerts]] |
+| Waven game files and texts in English and French | game files, no web page | [[Green Katy]] |
+| Waven game files, the concert of Albuera (game files, no web page) | game files, no web page | [[Albuera]] |
+| Waven game files, the concert of Amakna (game files, no web page) | game files, no web page | [[Amakna]], [[Green Katy]] |
+| Waven game files, the concert of Astrub (game files, no web page) | game files, no web page | [[Astrub]], [[Cra (god)]] |
+| Waven game files, the concert of Bonta (game files, no web page) | game files, no web page | [[Bonta]], [[Whisperers]] |
+| Waven game files, the concert of Brakmar (game files, no web page) | game files, no web page | [[Brakmar]] |
+| Waven game files, the music of the crypts of Chafer Island (game files, no web page) | game files, no web page | [[Dove]] |
+| Waven game text in English and French (game files, no web page) | game files, no web page | [[Clans of Waven]], [[Council of Nations]], [[Cult of the Chest-King]], [[Diobla]], [[Mirage]], [[Vampyres]] |
+| Waven game text in English and French, all of it, read on 31 December 2026 (game files, no web page) | game files, no web page | [[Waven]] |
+| Waven game text in English and French, talks and names of places (game files, no web page) | game files, no web page | [[Bwork Island]], [[Chafer Island]], [[Crackler Island]], [[Ephedrya]], [[Gobball Island]], [[Pig Island]], [[Taur Island]], [[Tofu Island]], [[Whisperer Island]], [[World-Boat of the Vampyres]] |
+| Waven game text in English and French, talks in Bonta and on Pig Island (game files, no web page) | game files, no web page | [[Jet Leeway]] |
+| Waven game text in English and French, talks on Bushido Temple (game files, no web page) | game files, no web page | [[Danny Zepig]] |
+| Waven game text in English and French, talks on Bwork Island (game files, no web page) | game files, no web page | [[Captain Raskass]], [[Servi Val]], [[Vorti the Rebel]] |
+| Waven game text in English and French, talks on Chafer Island (game files, no web page) | game files, no web page | [[Ava]], [[Baron Romero]], [[Chomper]], [[Creuzard the Crevar]], [[Dove]], [[Oblero]] |
+| Waven game text in English and French, talks on Crackler Island (game files, no web page) | game files, no web page | [[Giles Mapit]], [[Prov Olone]] |
+| Waven game text in English and French, talks on Gobball Island (game files, no web page) | game files, no web page | [[Dafnis Ruddy]], [[Dr. Frances Tinea]], [[Raphl Lalen]] |
+| Waven game text in English and French, talks on His own island (game files, no web page) | game files, no web page | [[Count Vlad Drago]] |
+| Waven game text in English and French, talks on near Astrub (game files, no web page) | game files, no web page | [[Ariachnee]] |
+| Waven game text in English and French, talks on Pig Island (game files, no web page) | game files, no web page | [[Emperor Goetta]], [[Empress Galantine]], [[Piglette]] |
+| Waven game text in English and French, talks on Taur Island (game files, no web page) | game files, no web page | [[Fran Kassel]], [[Ma Ercenary]], [[Uncle Serge]] |
+| Waven game text in English and French, talks on Tofu Island (game files, no web page) | game files, no web page | [[Amara (baker)]], [[Anja]], [[Don Santo]], [[Scar]], [[Valia]] |
+| Waven game text in English and French, talks on Whisperer Island (game files, no web page) | game files, no web page | [[Black Knight (Whisperer)]], [[Don Quishhhote]], [[Sir Hector]] |
+| Waven game text in English and French, talks on World-Boat of the Vampyres (game files, no web page) | game files, no web page | [[Claudia]], [[Flayed King]], [[Isabelle Mont]], [[Nathan Arker]] |
+| Waven game text in English and French, the quest A Tall Order and its talks (game files, no web page) | game files, no web page | [[Ronald]] |
+| Waven game text in English and French, the quest A Thorny Investigation and its talks (game files, no web page) | game files, no web page | [[Corporal Rookie]] |
+| Waven game text in English and French, the quest Alchemy in the Weeds and its talks (game files, no web page) | game files, no web page | [[Alfie Asco]] |
+| Waven game text in English and French, the quest All Eggs on Deck and its talks (game files, no web page) | game files, no web page | [[Dan Joss]] |
+| Waven game text in English and French, the quest Amakna Big Leagues and its talks (game files, no web page) | game files, no web page | [[Jojo Bigtooth]] |
+| Waven game text in English and French, the quest Arena Games and its talks (game files, no web page) | game files, no web page | [[Tendynite]] |
+| Waven game text in English and French, the quest Better Beatings in Bonta! and its talks (game files, no web page) | game files, no web page | [[Goldester Sterone]] |
+| Waven game text in English and French, the quest Blibli Grove and its talks (game files, no web page) | game files, no web page | [[Birgit Bejo]] |
+| Waven game text in English and French, the quest Boarding and its talks (game files, no web page) | game files, no web page | [[Captain Fury]] |
+| Waven game text in English and French, the quest Conspiracy and its talks (game files, no web page) | game files, no web page | [[Lanfist Twofist]] |
+| Waven game text in English and French, the quest Controlled Explosion and its talks (game files, no web page) | game files, no web page | [[Alfredo Bebel]] |
+| Waven game text in English and French, the quest Dragon Pig Temple, the talks in it and names of places (game files, no web page) | game files, no web page | [[Hamm's Sanctuary]] |
+| Waven game text in English and French, the quest Excess Tension and its talks (game files, no web page) | game files, no web page | [[Henry Curry]] |
+| Waven game text in English and French, the quest Exterminating Rats and its talks (game files, no web page) | game files, no web page | [[Louise Bowdoo]] |
+| Waven game text in English and French, the quest Fishing for Snapper and its talks (game files, no web page) | game files, no web page | [[Captain Sabock]] |
+| Waven game text in English and French, the quest For a Few Kamas More and its talks (game files, no web page) | game files, no web page | [[Boris Eca]] |
+| Waven game text in English and French, the quest Garlic Galore and its talks (game files, no web page) | game files, no web page | [[Toma Tonion]] |
+| Waven game text in English and French, the quest Gobbeauty Contest and its talks (game files, no web page) | game files, no web page | [[Arti Huggett]] |
+| Waven game text in English and French, the quest Hard Cider and its talks (game files, no web page) | game files, no web page | [[Hal Skoll]] |
+| Waven game text in English and French, the quest High Seas Expedition and its talks (game files, no web page) | game files, no web page | [[Red Jack]] |
+| Waven game text in English and French, the quest Home Sweet Home and its talks (game files, no web page) | game files, no web page | [[Milora]] |
+| Waven game text in English and French, the quest House of Horror and its talks (game files, no web page) | game files, no web page | [[Dr. Vik Taurenstein]] |
+| Waven game text in English and French, the quest Household Help and its talks (game files, no web page) | game files, no web page | [[Boddy the Whisperer]] |
+| Waven game text in English and French, the quest Ironside Island and its talks (game files, no web page) | game files, no web page | [[Sam O'Lala]] |
+| Waven game text in English and French, the quest Just a Pinch of Sugar and its talks (game files, no web page) | game files, no web page | [[Mamie Muffin]] |
+| Waven game text in English and French, the quest Kawaii Island and its talks (game files, no web page) | game files, no web page | [[Bordegann]] |
+| Waven game text in English and French, the quest Lava Heist and its talks (game files, no web page) | game files, no web page | [[Smashem]] |
+| Waven game text in English and French, the quest Less than a League Under the Sea and its talks (game files, no web page) | game files, no web page | [[Joe Searchall]] |
+| Waven game text in English and French, the quest Market Garden Woes and its talks (game files, no web page) | game files, no web page | [[Tatty Campington]] |
+| Waven game text in English and French, the quest Mossy Island and its talks (game files, no web page) | game files, no web page | [[Nausica]] |
+| Waven game text in English and French, the quest Night Father and its talks (game files, no web page) | game files, no web page | [[Ellen]] |
+| Waven game text in English and French, the quest Prank & Catch and its talks (game files, no web page) | game files, no web page | [[Borden the Prestigious]] |
+| Waven game text in English and French, the quest Princess Piggy and its talks (game files, no web page) | game files, no web page | [[Princess Piggy]] |
+| Waven game text in English and French, the quest Rogue Undies and its talks (game files, no web page) | game files, no web page | [[Karl Berg]] |
+| Waven game text in English and French, the quest Surprise Catch and its talks (game files, no web page) | game files, no web page | [[Willy the Sailor]] |
+| Waven game text in English and French, the quest The Collector and its talks (game files, no web page) | game files, no web page | [[Marco Meltone]] |
+| Waven game text in English and French, the quest The Count in the Crypt and its talks (game files, no web page) | game files, no web page | [[William John Jr]] |
+| Waven game text in English and French, the quest The Headless Knight and its talks (game files, no web page) | game files, no web page | [[Nick-No-Body]] |
+| Waven game text in English and French, the quest The Pool and its talks (game files, no web page) | game files, no web page | [[Paul Ack]] |
+| Waven game text in English and French, the quest The Strange Case of Dr. Kykill and its talks (game files, no web page) | game files, no web page | [[Dr. Kykill]] |
+| Waven game text in English and French, the quest The Two Brothers and the Sea and its talks (game files, no web page) | game files, no web page | [[Mano]] |
+| Waven game text in English and French, the quest The Wheel of Flour and its talks (game files, no web page) | game files, no web page | [[Windy Rowbell]] |
+| Waven game text in English and French, the quest Veggies or a Taur and its talks (game files, no web page) | game files, no web page | [[Bill MacMorgal]] |
+| Waven game text in English and French, the quest Vital Species and its talks (game files, no web page) | game files, no web page | [[Polo Nyan]] |
+| Waven game text in English and French, the quest Walls and Whispers and its talks (game files, no web page) | game files, no web page | [[Bill Durr]] |
+| Waven game text in English and French, the quest Wave of Troubles and its talks (game files, no web page) | game files, no web page | [[Niels Laren]] |
+| Waven game text in English and French, the quest Web Island and its talks (game files, no web page) | game files, no web page | [[Loti]] |
+| Waven game text in English and French, the quest Well Deep and its talks (game files, no web page) | game files, no web page | [[Gus Ofild]] |
+| Waven game text in English and French, the quest Whale Wild Wrestling and its talks (game files, no web page) | game files, no web page | [[Mike the Antenna]] |
+| Waven game text in English and French, the text of the quest in the journal and the talks in it (game files, no web page) | game files, no web page | [[50 Shades of Creakrock (quest)]], [[AFT (Amakna Fried Tofu) (quest)]], [[Assembly Lineless Slaughter (quest)]], [[Babysittaur (quest)]], [[Beware the Boowolf! (quest)]], [[Bloodforge (quest)]], [[Blue-Heads (quest)]], [[Borbat Take the Hindmost! (quest)]], [[Brawl-for-All (quest)]], [[Bwork Baths (quest)]], [[Bworkover (quest)]], [[Chafer Dawn (quest)]], [[Cooking Without Butter or Regrets (quest)]], [[Cracking On (quest)]], [[Cracklette's Stone (quest)]], [[Cut and Run or Be Cut Down (quest)]], [[Dragon Pig Temple (quest)]], [[Draw Me a Gobbly (quest)]], [[Endangered Vegetable Patch (quest)]], [[Escape from Zartacla (quest)]], [[Flight of the Piwis (quest)]], [[Fools for Fun (quest)]], [[Great Balls of Tofu (quest)]], [[Ham Hocks in Hiding (quest)]], [[Hard Rocks (quest)]], [[Incandescent Incantations (quest)]], [[Juiced Crops (quest)]], [[Katastrophe (quest)]], [[Kychu, the Rag Doll (quest)]], [[Liberation (quest)]], [[Lightaurning Rod (quest)]], [[Like Pigs in a Poke (quest)]], [[Living Sand (quest)]], [[Migratory Tofus (quest)]], [[Necromancy for Ninnies (quest)]], [[Of Dinghies and Teeth (quest)]], [[Over Wool (quest)]], [[Place Your Bets! (quest)]], [[Rough-n-Tumble - Garlic and Fine Arrows (quest)]], [[Scrounger (quest)]], [[Shushupernatural Events (quest)]], [[Sick as a Gobball (quest)]], [[Skull Army (quest)]], [[Slice and Dice (quest)]], [[Someone's Ruse (quest)]], [[Spontaneous Bworkbowl (quest)]], [[Taur Fleece (quest)]], [[Taurrible Training (quest)]], [[The Animated House (quest)]], [[The Cursed Ship (quest)]], [[The House of Bow Meows (quest)]], [[The Ugly Taurling (quest)]], [[Them's the Stakes (quest)]], [[Tofu Sniping (quest)]], [[Vampyre Busters (quest)]], [[Village Festival (quest)]], [[Vonakatsism (quest)]], [[Wheat Troubles (quest)]] |
+| Waven game text in English, [[Waven - Cra is carried off]] (game files, no web page) | through its note | [[Pin's Bird Call]] |
+| Waven game text in English, [[Waven - Harebourg returns to Frigost]] (game files, no web page) | through its note | [[Water Clock of Count Harebourg]] |
+| Waven game text in English, [[Waven - Moumoune and the cult of the Chest-King]] (game files, no web page) | through its note | [[Enutrof's Power-Chest]], [[Moumoune's Submarine]] |
+| Waven game text in English, [[Waven - Ruel finds Enutrof in a chest]] (game files, no web page) | through its note | [[Haven World Chest of Enutrof]] |
+| Waven game text in English, the talks and quests in which it appears (game files, no web page) | game files, no web page | [[Ava's Letters to Dove]], [[Fertilizer of Don Santo]], [[Horn of the Bwork Chief]], [[Julith's Underwear]] |
+| Waven game text in English, the talks in this quest (game files, no web page) | game files, no web page | [[A Horn in the Heart of the Volcano (quest)]], [[Bworks Afoot! (quest)]], [[Controlled Deboning (quest)]], [[Crackapult (quest)]], [[Cracklered Mountain (quest)]], [[Don Quishhhote (quest)]], [[Electrocropping (quest)]], [[Forgotten Crypt (quest)]], [[Garlic vs. Vampyre (quest)]], [[Hiking with Cracklers (quest)]], [[Memento Mori (quest)]], [[Minecrack (quest)]], [[Mother Lode (quest)]], [[Royal Rowings (quest)]], [[Scrapple Scamper (quest)]], [[Shepherd's Idyl (quest)]], [[Sparerib Stockade (quest)]], [[Taur Labyrinth (quest)]], [[The Gold Skull Sulks (quest)]], [[The Imperial Palace (quest)]], [[The Path of the Dead (quest)]], [[The Whisperer King's Mine (quest)]], [[There (quest)]], [[To Love, to Death (quest)]], [[Tofuhouse (quest)]], [[Undesirables (quest)]], [[Vampyre Salsa (quest)]], [[Vampyre Tween Deck (quest)]], [[Voicing Toward Freedom (quest)]], [[Volcano (quest)]], [[Whisperer Prison (quest)]], [[Whisperocracy (quest)]] |
+| Waven game text in English, the talks of Evangelyne in the tower of Otomai, and the quest text after it (game files, no web page) | game files, no web page | [[Waven - Mirage is unmasked]] |
+| Waven game text in English, the talks of Goultard on the islands and the quest texts (game files, no web page) | game files, no web page | [[Waven - Goultard hunts the Major Shushus]] |
+| Waven game text in English, the talks of Harebourg and Evangelyne (game files, no web page) | game files, no web page | [[Waven - Harebourg returns to Frigost]] |
+| Waven game text in English, the talks of Joris, Evangelyne and Harebourg in Bonta (game files, no web page) | game files, no web page | [[Waven - Joris shows the sleeping Bontarians]] |
+| Waven game text in English, the talks of Moumoune in Brakmar, in the Cathedral and in the Bloodhaven, and the quest texts (game files, no web page) | game files, no web page | [[Waven - Moumoune and the cult of the Chest-King]] |
+| Waven game text in English, the talks of Ogrest and the quest texts (game files, no web page) | game files, no web page | [[Waven - Ogrest and the singing peonies]] |
+| Waven game text in English, the talks of Percedal and Evangelyne in Astrub and in the tunnels, and the quest texts (game files, no web page) | game files, no web page | [[Waven - Cra is carried off]] |
+| Waven game text in English, the talks of Ruel and Evangelyne, and the quest texts (game files, no web page) | game files, no web page | [[Waven - Ruel finds Enutrof in a chest]] |
+| Waven game text in English, the text of the quest in the journal and the talks in it (game files, no web page) | game files, no web page | [[A Tall Order (quest)]], [[A Thorny Investigation (quest)]], [[Alchemy in the Weeds (quest)]], [[All Eggs on Deck (quest)]], [[Amakna Big Leagues (quest)]], [[Arena Games (quest)]], [[Better Beatings in Bonta! (quest)]], [[Blibli Grove (quest)]], [[Boarding (quest)]], [[Conspiracy (quest)]], [[Controlled Explosion (quest)]], [[Counterfeit Blood (quest)]], [[Delivery Not Guaranteed (quest)]], [[Ephedrya (quest)]], [[Ereboria (quest)]], [[Excess Tension (quest)]], [[Exterminating Rats (quest)]], [[Fish Out of Sorts (quest)]], [[Fishing for Snapper (quest)]], [[Five Club (quest)]], [[For a Few Kamas More (quest)]], [[Garlic Galore (quest)]], [[Gobbeauty Contest (quest)]], [[Gran Problemo (quest)]], [[Hard Cider (quest)]], [[High Seas Expedition (quest)]], [[Home Sweet Home (quest)]], [[House of Horror (quest)]], [[Household Help (quest)]], [[Ironside Island (quest)]], [[Just a Pinch of Sugar (quest)]], [[Kawaii Island (quest)]], [[Lava Heist (quest)]], [[Less than a League Under the Sea (quest)]], [[Market Garden Woes (quest)]], [[Mossy Island (quest)]], [[Night Father (quest)]], [[Nothing Is Impossible for the Valiant of Heart (quest)]], [[Prank & Catch (quest)]], [[Princess Piggy (quest)]], [[Ratting About (quest)]], [[Rogue Undies (quest)]], [[Surprise Catch (quest)]], [[The Byway (quest)]], [[The Collector (quest)]], [[The Count in the Crypt (quest)]], [[The Headless Knight (quest)]], [[The Pool (quest)]], [[The Strange Case of Dr. Kykill (quest)]], [[The Two Brothers and the Sea (quest)]], [[The Wheel of Flour (quest)]], [[Veggies or a Taur (quest)]], [[Vital Species (quest)]], [[Walls and Whispers (quest)]], [[Wave of Troubles (quest)]], [[Web Island (quest)]], [[Well Deep (quest)]], [[Whale Wild Wrestling (quest)]] |
+| Waven game text, a letter of Ava and texts about two islands (game files, no web page) | game files, no web page | [[Great Wave]] |
+| Waven game text, class description of the Iops (game files, no web page) | game files, no web page | [[Iops]] |
+| Waven game text, names and talks on Pig Island (game files, no web page) | game files, no web page | [[Porkass]] |
+| Waven game text, quest text about the end of the hunt (game files, no web page) | game files, no web page | [[Diobla]] |
+| Waven game text, quest text about the search for the gods (game files, no web page) | game files, no web page | [[Otomai]], [[Temple of Scriptures]] |
+| Waven game text, sign of Kabrok's Emporium (game files, no web page) | game files, no web page | [[Kabrok]], [[Miranda]] |
+| Waven game text, talk of a ferryman (game files, no web page) | game files, no web page | [[Vampyres]] |
+| Waven game text, talk of a Paladir and names of places (game files, no web page) | game files, no web page | [[Necromonde]] |
+| Waven game text, talk of a Paladir at the door of the Necroworld (game files, no web page) | game files, no web page | [[Necromes]], [[Toross Mordal]] |
+| Waven game text, talk of Evangelyne and Lance Dur (game files, no web page) | game files, no web page | [[Lance Dur]] |
+| Waven game text, talk of Evangelyne at the Council (game files, no web page) | game files, no web page | [[Council of Nations]] |
+| Waven game text, talk of Ma Ercenary, names of places (game files, no web page) | game files, no web page | [[Mandhal]] |
+| Waven game text, talk of Percedal and Lance Dur in Albuera (game files, no web page) | game files, no web page | [[Percedal]] |
+| Waven game text, talks at Hamm's Sanctuary (game files, no web page) | game files, no web page | [[Dragon Pig]], [[Hamm's Sanctuary]] |
+| Waven game text, talks at the start of the game (game files, no web page) | game files, no web page | [[Beginning of the Waven era]] |
+| Waven game text, talks in Bonta and on Pig Island (game files, no web page) | game files, no web page | [[Jet Leeway]] |
+| Waven game text, talks of a child in the castle of Albuera (game files, no web page) | game files, no web page | [[Albuera]] |
+| Waven game text, talks of Evangelyne in Astrub (game files, no web page) | game files, no web page | [[Evangelyne]] |
+| Waven game text, talks of Evangelyne, text of the quest Kawaii Island (game files, no web page) | game files, no web page | [[Clans of Waven]] |
+| Waven game text, talks of Goultard at the start of the game (game files, no web page) | game files, no web page | [[Goultard]] |
+| Waven game text, talks of Gus Ofild and texts of the quests in Amakna (game files, no web page) | game files, no web page | [[Amakna]] |
+| Waven game text, talks of Lance Dur in Albuera (game files, no web page) | game files, no web page | [[Albuera]], [[Lance Dur]] |
+| Waven game text, talks of Moumoune in Brakmar (game files, no web page) | game files, no web page | [[Moumoune Stroud]] |
+| Waven game text, talks of Nathan Arker (game files, no web page) | game files, no web page | [[Vampyres]] |
+| Waven game text, talks of Percedal and Pin at the rift (game files, no web page) | game files, no web page | [[Pin]] |
+| Waven game text, talks of the soldiers of Albuera (game files, no web page) | game files, no web page | [[Ereboria]] |
+| Waven game text, talks of two soldiers of Albuera (game files, no web page) | game files, no web page | [[Lance Dur]] |
+| Waven game text, talks on Bushido Temple (game files, no web page) | game files, no web page | [[Danny Zepig]] |
+| Waven game text, talks on Bwork Island (game files, no web page) | game files, no web page | [[Bwork Island]], [[Captain Raskass]], [[Servi Val]], [[Vorti the Rebel]] |
+| Waven game text, talks on Chafer Island (game files, no web page) | game files, no web page | [[Ava]], [[Baron Romero]], [[Chafer Island]], [[Chomper]], [[Creuzard the Crevar]], [[Dove]], [[Oblero]] |
+| Waven game text, talks on Crackler Island (game files, no web page) | game files, no web page | [[Crackler Island]], [[Giles Mapit]], [[Prov Olone]] |
+| Waven game text, talks on Ephedrya (game files, no web page) | game files, no web page | [[Ephedrya]] |
+| Waven game text, talks on Gobball Island (game files, no web page) | game files, no web page | [[Dafnis Ruddy]], [[Dr. Frances Tinea]], [[Gobball Island]], [[Raphl Lalen]] |
+| Waven game text, talks on His own island (game files, no web page) | game files, no web page | [[Count Vlad Drago]] |
+| Waven game text, talks on near Astrub (game files, no web page) | game files, no web page | [[Ariachnee]] |
+| Waven game text, talks on Pig Island (game files, no web page) | game files, no web page | [[Emperor Goetta]], [[Empress Galantine]], [[Pig Island]], [[Piglette]] |
+| Waven game text, talks on Taur Island (game files, no web page) | game files, no web page | [[Fran Kassel]], [[Ma Ercenary]], [[Taur Island]], [[Uncle Serge]] |
+| Waven game text, talks on the ship (game files, no web page) | game files, no web page | [[Vampyres]] |
+| Waven game text, talks on Tofu Island (game files, no web page) | game files, no web page | [[Amara (baker)]], [[Anja]], [[Don Santo]], [[Scar]], [[Tofu Island]], [[Valia]] |
+| Waven game text, talks on Whisperer Island (game files, no web page) | game files, no web page | [[Black Knight (Whisperer)]], [[Don Quishhhote]], [[Sir Hector]], [[Whisperer Island]], [[Whisperers]] |
+| Waven game text, talks on World-Boat of the Vampyres (game files, no web page) | game files, no web page | [[Claudia]], [[Flayed King]], [[Isabelle Mont]], [[Nathan Arker]], [[World-Boat of the Vampyres]] |
+| Waven game text, text about Bonta, talk of Joris (game files, no web page) | game files, no web page | [[Joris Jurgen]] |
+| Waven game text, text of an achievement (game files, no web page) | game files, no web page | [[Rogues]] |
+| Waven game text, text of the journal about the fight for Danny’s honour (game files, no web page) | game files, no web page | [[Danny Zepig]] |
+| Waven game text, text of the quest Counterfeit Blood (game files, no web page) | game files, no web page | [[Vampyres]] |
+| Waven game text, text of the quest Lava Heist (game files, no web page) | game files, no web page | [[Stubbyobs]] |
+| Waven game text, text of the quest Market Garden Woes (game files, no web page) | game files, no web page | [[Wabbits]] |
+| Waven game text, text of the quest Night Father (game files, no web page) | game files, no web page | [[Vampyres]] |
+| Waven game text, text of the quest Princess Piggy (game files, no web page) | game files, no web page | [[Bonta]] |
+| Waven game text, text of the quest Ratting About (game files, no web page) | game files, no web page | [[Rats]] |
+| Waven game text, text of the quest Rogue Undies (game files, no web page) | game files, no web page | [[Julith Jurgen]] |
+| Waven game text, text of the quest The Byway (game files, no web page) | game files, no web page | [[Elaine]] |
+| Waven game text, text of the quest The Collector (game files, no web page) | game files, no web page | [[World of Twelve]] |
+| Waven game text, text of the quest Walls and Whispers (game files, no web page) | game files, no web page | [[Bonta]] |
+| Waven game text, texts of the first quests in Astrub (game files, no web page) | game files, no web page | [[Astrub]] |
+| Waven game text, texts of the quests Mossy Island and The Pool (game files, no web page) | game files, no web page | [[Clans of Waven]] |
+| Waven game text, texts of the quests Web Island and Blibli Grove (game files, no web page) | game files, no web page | [[Clans of Waven]] |
+| Waven game text, the opening text about Astrub (game files, no web page) | game files, no web page | [[Astrub]], [[Clans of Waven]], [[Great Wave]], [[World of Twelve]] |
+| Waven game text, the opening text about Bonta (game files, no web page) | game files, no web page | [[Bonta]], [[Clans of Waven]] |
+| Waven game text, the opening text about Brakmar (game files, no web page) | game files, no web page | [[Brakmar]] |
+| Waven game text, the opening text about Brakmar, sign of Kabrok's Emporium, text of the quest The Collector (game files, no web page) | game files, no web page | [[Clans of Waven]] |
+| Waven game text, the quest A Tall Order and its talks (game files, no web page) | game files, no web page | [[Ronald]] |
+| Waven game text, the quest A Thorny Investigation and its talks (game files, no web page) | game files, no web page | [[Corporal Rookie]] |
+| Waven game text, the quest Alchemy in the Weeds and its talks (game files, no web page) | game files, no web page | [[Alfie Asco]] |
+| Waven game text, the quest All Eggs on Deck and its talks (game files, no web page) | game files, no web page | [[Dan Joss]] |
+| Waven game text, the quest Amakna Big Leagues and its talks (game files, no web page) | game files, no web page | [[Jojo Bigtooth]] |
+| Waven game text, the quest Arena Games and its talks (game files, no web page) | game files, no web page | [[Tendynite]] |
+| Waven game text, the quest Better Beatings in Bonta! and its talks (game files, no web page) | game files, no web page | [[Goldester Sterone]] |
+| Waven game text, the quest Blibli Grove and its talks (game files, no web page) | game files, no web page | [[Birgit Bejo]] |
+| Waven game text, the quest Bloodforge (game files, no web page) | game files, no web page | [[Vampyres]] |
+| Waven game text, the quest Boarding and its talks (game files, no web page) | game files, no web page | [[Captain Fury]] |
+| Waven game text, the quest Conspiracy and its talks (game files, no web page) | game files, no web page | [[Lanfist Twofist]] |
+| Waven game text, the quest Controlled Explosion and its talks (game files, no web page) | game files, no web page | [[Alfredo Bebel]] |
+| Waven game text, the quest Cracklette's Stone (game files, no web page) | game files, no web page | [[Cracklers]] |
+| Waven game text, the quest Dragon Pig Temple (game files, no web page) | game files, no web page | [[Hamm's Sanctuary]], [[Pig Island]], [[Porkass]] |
+| Waven game text, the quest Escape from Zartacla (game files, no web page) | game files, no web page | [[Bworks]] |
+| Waven game text, the quest Excess Tension and its talks (game files, no web page) | game files, no web page | [[Henry Curry]] |
+| Waven game text, the quest Exterminating Rats and its talks (game files, no web page) | game files, no web page | [[Louise Bowdoo]] |
+| Waven game text, the quest Fishing for Snapper and its talks (game files, no web page) | game files, no web page | [[Captain Sabock]] |
+| Waven game text, the quest For a Few Kamas More and its talks (game files, no web page) | game files, no web page | [[Boris Eca]] |
+| Waven game text, the quest Garlic Galore and its talks (game files, no web page) | game files, no web page | [[Toma Tonion]] |
+| Waven game text, the quest Gobbeauty Contest and its talks (game files, no web page) | game files, no web page | [[Arti Huggett]] |
+| Waven game text, the quest Great Balls of Tofu (game files, no web page) | game files, no web page | [[Tofus]] |
+| Waven game text, the quest Hard Cider and its talks (game files, no web page) | game files, no web page | [[Hal Skoll]] |
+| Waven game text, the quest High Seas Expedition and its talks (game files, no web page) | game files, no web page | [[Red Jack]] |
+| Waven game text, the quest Home Sweet Home and its talks (game files, no web page) | game files, no web page | [[Milora]] |
+| Waven game text, the quest House of Horror and its talks (game files, no web page) | game files, no web page | [[Dr. Vik Taurenstein]] |
+| Waven game text, the quest Household Help and its talks (game files, no web page) | game files, no web page | [[Boddy the Whisperer]] |
+| Waven game text, the quest Ironside Island and its talks (game files, no web page) | game files, no web page | [[Sam O'Lala]] |
+| Waven game text, the quest Just a Pinch of Sugar and its talks (game files, no web page) | game files, no web page | [[Mamie Muffin]] |
+| Waven game text, the quest Kawaii Island and its talks (game files, no web page) | game files, no web page | [[Bordegann]] |
+| Waven game text, the quest Lava Heist and its talks (game files, no web page) | game files, no web page | [[Smashem]] |
+| Waven game text, the quest Less than a League Under the Sea and its talks (game files, no web page) | game files, no web page | [[Joe Searchall]] |
+| Waven game text, the quest Liberation (game files, no web page) | game files, no web page | [[Bworks]] |
+| Waven game text, the quest Lightaurning Rod (game files, no web page) | game files, no web page | [[Mandhal]] |
+| Waven game text, the quest Market Garden Woes and its talks (game files, no web page) | game files, no web page | [[Tatty Campington]] |
+| Waven game text, the quest Mossy Island and its talks (game files, no web page) | game files, no web page | [[Nausica]] |
+| Waven game text, the quest Night Father and its talks (game files, no web page) | game files, no web page | [[Ellen]] |
+| Waven game text, the quest Prank & Catch and its talks (game files, no web page) | game files, no web page | [[Borden the Prestigious]] |
+| Waven game text, the quest Princess Piggy and its talks (game files, no web page) | game files, no web page | [[Princess Piggy]] |
+| Waven game text, the quest Rogue Undies and its talks (game files, no web page) | game files, no web page | [[Karl Berg]] |
+| Waven game text, the quest Scrounger (game files, no web page) | game files, no web page | [[Corporal Rookie]] |
+| Waven game text, the quest Surprise Catch and its talks (game files, no web page) | game files, no web page | [[Willy the Sailor]] |
+| Waven game text, the quest Taur Fleece (game files, no web page) | game files, no web page | [[Raphl Lalen]] |
+| Waven game text, the quest Taurrible Training (game files, no web page) | game files, no web page | [[Taurs]] |
+| Waven game text, the quest The Collector and its talks (game files, no web page) | game files, no web page | [[Marco Meltone]] |
+| Waven game text, the quest The Count in the Crypt and its talks (game files, no web page) | game files, no web page | [[William John Jr]] |
+| Waven game text, the quest The Headless Knight and its talks (game files, no web page) | game files, no web page | [[Nick-No-Body]] |
+| Waven game text, the quest The House of Bow Meows (game files, no web page) | game files, no web page | [[Bow Meows]] |
+| Waven game text, the quest The Pool and its talks (game files, no web page) | game files, no web page | [[Paul Ack]] |
+| Waven game text, the quest The Strange Case of Dr. Kykill and its talks (game files, no web page) | game files, no web page | [[Dr. Kykill]] |
+| Waven game text, the quest The Two Brothers and the Sea and its talks (game files, no web page) | game files, no web page | [[Mano]] |
+| Waven game text, the quest The Wheel of Flour and its talks (game files, no web page) | game files, no web page | [[Windy Rowbell]] |
+| Waven game text, the quest Veggies or a Taur and its talks (game files, no web page) | game files, no web page | [[Bill MacMorgal]] |
+| Waven game text, the quest Vital Species and its talks (game files, no web page) | game files, no web page | [[Polo Nyan]] |
+| Waven game text, the quest Walls and Whispers and its talks (game files, no web page) | game files, no web page | [[Bill Durr]] |
+| Waven game text, the quest Wave of Troubles and its talks (game files, no web page) | game files, no web page | [[Niels Laren]] |
+| Waven game text, the quest Web Island and its talks (game files, no web page) | game files, no web page | [[Loti]] |
+| Waven game text, the quest Well Deep and its talks (game files, no web page) | game files, no web page | [[Gus Ofild]] |
+| Waven game text, the quest Whale Wild Wrestling and its talks (game files, no web page) | game files, no web page | [[Mike the Antenna]] |
+| Waven game text, the scene [[Waven - Cra is carried off]] (game files, no web page) | through its note | [[Beginning of the Waven era]], [[Cra (god)]], [[Percedal]], [[Pin]], [[Shushus]] |
+| Waven game text, the scene [[Waven - Cra is carried off]] and the quest text after it (game files, no web page) | through its note | [[Evangelyne]] |
+| Waven game text, the scene [[Waven - Cra is carried off]] and the scene [[Waven - Ruel finds Enutrof in a chest]] (game files, no web page) | through its note | [[Shushus]] |
+| Waven game text, the scene [[Waven - Goultard hunts the Major Shushus]] (game files, no web page) | through its note | [[Beginning of the Waven era]], [[Goultard]] |
+| Waven game text, the scene [[Waven - Goultard hunts the Major Shushus]] and the quest text after it (game files, no web page) | through its note | [[Diobla]] |
+| Waven game text, the scene [[Waven - Harebourg returns to Frigost]] (game files, no web page) | through its note | [[Beginning of the Waven era]], [[Count Harebourg]], [[Frigost Island]] |
+| Waven game text, the scene [[Waven - Joris shows the sleeping Bontarians]] (game files, no web page) | through its note | [[Beginning of the Waven era]], [[Bonta]], [[Count Harebourg]], [[Joris Jurgen]], [[Xelor (god)]] |
+| Waven game text, the scene [[Waven - Mirage is unmasked]] (game files, no web page) | through its note | [[Beginning of the Waven era]], [[Enutrof (god)]], [[Mirage]] |
+| Waven game text, the scene [[Waven - Moumoune and the cult of the Chest-King]] (game files, no web page) | through its note | [[Brakmar]], [[Cult of the Chest-King]], [[Enutrof (god)]], [[Moumoune Stroud]], [[Ruel Stroud]] |
+| Waven game text, the scene [[Waven - Moumoune and the cult of the Chest-King]], talk at the Council (game files, no web page) | through its note | [[Cult of the Chest-King]] |
+| Waven game text, the scene [[Waven - Ogrest and the singing peonies]] (game files, no web page) | through its note | [[Ogrest]], [[Otomai]] |
+| Waven game text, the scene [[Waven - Ruel finds Enutrof in a chest]] (game files, no web page) | through its note | [[Enutrof (god)]], [[Kamasu-Tar Junior]], [[Ruel Stroud]], [[Shushus]] |
+| Waven game text, the scene [[Waven - Ruel finds Enutrof in a chest]] and the scene [[Waven - Moumoune and the cult of the Chest-King]] (game files, no web page) | through its note | [[Beginning of the Waven era]] |
+| Waven game text, the season of Savara (game files, no web page) | game files, no web page | [[Savara]] |
+| Waven game text, the text about the god Ecaflip in the Temple of Scriptures (game files, no web page) | game files, no web page | [[Ecaflips]] |
+| Waven game text, the text about the god Enutrof in the Temple of Scriptures (game files, no web page) | game files, no web page | [[Enutrofs]] |
+| Waven game text, the text about the god Iop in the Temple of Scriptures (game files, no web page) | game files, no web page | [[Goultard]], [[Iop (god)]], [[Percedal]] |
+| Waven game text, the text about the god Osamodas in the Temple of Scriptures (game files, no web page) | game files, no web page | [[Foggernauts]], [[Osamodas]], [[Osamodas (god)]] |
+| Waven game text, the text about the god Sadida in the Temple of Scriptures (game files, no web page) | game files, no web page | [[Masqueraiders]], [[Sadida (god)]], [[Sadidas]] |
+| Waven game text, the text about the god Sram in the Temple of Scriptures (game files, no web page) | game files, no web page | [[Rogues]], [[Sram (god)]], [[Srams]] |
+| Waven game text, the text about the god Xelor in the Temple of Scriptures (game files, no web page) | game files, no web page | [[Xelor (god)]], [[Xelors]] |
+| Waven game text, the text about the goddess Cra in the Temple of Scriptures (game files, no web page) | game files, no web page | [[Cra (god)]], [[Cras]] |
+| Waven game text, the text about the goddess Eniripsa in the Temple of Scriptures (game files, no web page) | game files, no web page | [[Eniripsa (god)]], [[Eniripsas]] |
+| Waven game text, the text about the goddess Feca in the Temple of Scriptures (game files, no web page) | game files, no web page | [[Feca (god)]], [[Fecas]] |
+| Waven game text, the text about the goddess Pandawa in the Temple of Scriptures (game files, no web page) | game files, no web page | [[Pandawa (god)]], [[Pandawas]] |
+| Waven game text, the text about the goddess Sacrier in the Temple of Scriptures (game files, no web page) | game files, no web page | [[Sacrier (god)]], [[Sacriers]] |

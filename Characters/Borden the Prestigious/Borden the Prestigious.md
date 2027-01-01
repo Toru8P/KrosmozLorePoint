@@ -60,7 +60,7 @@ He shows tricks on the market of Bonta and fights with doubles of himself.
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | He shows tricks on the market of Bonta and fights with doubles of himself | [[Borden the Prestigious]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Prank & Catch and its talks ([Waven](https://www.waven-game.com)) |
+| 1 | He shows tricks on the market of Bonta and fights with doubles of himself | [[Borden the Prestigious]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Prank & Catch and its talks (game files, no web page) |
 
 ## Names and translations
 
@@ -84,4 +84,4 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, the quest Prank & Catch and its talks ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, the quest Prank & Catch and its talks (game files, no web page)

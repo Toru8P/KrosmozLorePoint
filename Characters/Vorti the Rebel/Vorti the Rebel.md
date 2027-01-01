@@ -61,8 +61,8 @@ Vorti says that he is smarter than the chief, and helps the hero in return for h
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Vorti says that he is smarter than the chief, and helps the hero in return for help against the chief | [[Vorti the Rebel]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Bwork Island ([Waven](https://www.waven-game.com)) |
-| 2 | The other Bworks find that Vorti is a bad chief too | [[Vorti the Rebel]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Bwork Island ([Waven](https://www.waven-game.com)) |
+| 1 | Vorti says that he is smarter than the chief, and helps the hero in return for help against the chief | [[Vorti the Rebel]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Bwork Island (game files, no web page) |
+| 2 | The other Bworks find that Vorti is a bad chief too | [[Vorti the Rebel]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Bwork Island (game files, no web page) |
 
 ## Names and translations
 
@@ -86,4 +86,4 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, talks on Bwork Island ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, talks on Bwork Island (game files, no web page)

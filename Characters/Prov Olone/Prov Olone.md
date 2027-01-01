@@ -60,7 +60,7 @@ A creature of stone petrified the other miners. Prov is too scared to work any m
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | A creature of stone petrified the other miners. Prov is too scared to work any more | [[Prov Olone]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Crackler Island ([Waven](https://www.waven-game.com)) |
+| 1 | A creature of stone petrified the other miners. Prov is too scared to work any more | [[Prov Olone]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Crackler Island (game files, no web page) |
 
 ## Names and translations
 
@@ -84,4 +84,4 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, talks on Crackler Island ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, talks on Crackler Island (game files, no web page)

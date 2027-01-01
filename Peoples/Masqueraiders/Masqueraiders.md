@@ -56,7 +56,7 @@ In [[Waven]] no Masqueraider was found. Only the text about the god [[Sadida (go
 | 9 | "Dopu" was a famous Masqueraider who fought by pushing rivals into things. The art was thought lost since the Dofus age | Dopu | Unknown | Age of the Dofus | reported | WAKFU 1.80 game text, card of a power ([WAKFU](https://www.wakfu.com/)) |
 | 10 | Scouts of the [[Masqueraiders]] unfold their cloak with two buttons in the collar and hide behind it. Outside fights they wear a mask that still carries their energy | Scouts of the [[Masqueraiders]] | To hide | Unknown | official | WAKFU beta of October 2016, game text, descriptions of the scout’s cloak and mask. 1.80 no longer has this text ([WAKFU](https://www.wakfu.com/)) |
 | 11 | The mask of a master scout has tiny holes that muffle the breath | Master scouts of the [[Masqueraiders]] | So that nobody hears them | Unknown | official | WAKFU beta of October 2016, game text, description of the master scout’s mask. 1.80 no longer has this text ([WAKFU](https://www.wakfu.com/)) |
-| 12 | Masqueraiders also worship [[Sadida (god)\|Sadida]]. The masks he makes hold magic and are a link to the world of spirits | [[Masqueraiders]], [[Sadida (god)\|Sadida]] | For his skill in making masks | 1010 | official | Waven game text, the text about the god Sadida in the Temple of Scriptures ([Waven](https://www.waven-game.com)) |
+| 12 | Masqueraiders also worship [[Sadida (god)\|Sadida]]. The masks he makes hold magic and are a link to the world of spirits | [[Masqueraiders]], [[Sadida (god)\|Sadida]] | For his skill in making masks | 1010 | official | Waven game text, the text about the god Sadida in the Temple of Scriptures (game files, no web page) |
 
 ## Names and translations
 
@@ -88,4 +88,4 @@ None found.
 - [French Krosmoz wiki: Rogues](https://krosmoz.fandom.com/fr/wiki/Roublards): used in the facts table
 - [JeuxOnline: Roublards et Zobals disponibles pour tous](https://dofus.jeuxonline.info/actualite/30652/roublards-zobals-disponibles): used in the facts table
 - [English WAKFU wiki: Masqueraiders](https://wakfu.fandom.com/wiki/Masqueraider): used for names and context
-- Waven game text, the text about the god Sadida in the Temple of Scriptures ([Waven](https://www.waven-game.com))
+- Waven game text, the text about the god Sadida in the Temple of Scriptures (game files, no web page)

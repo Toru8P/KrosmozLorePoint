@@ -86,6 +86,12 @@
 .lore-quests .lq-loose { margin: 14px 0 0; padding-top: 8px; border-top: 1px dashed var(--lq-line); }
 .lore-quests .lq-row.is-start { margin-top: 14px; }
 .lore-quests .lq-legend { margin: 0; }
+.lq-badges { display: flex; flex-wrap: wrap; gap: 6px; }
+.lore-quests button.lq-who { display: inline-flex; align-items: center; gap: 8px; height: auto; min-height: 44px; padding: 3px 12px 3px 6px; white-space: normal; text-align: start; background: var(--lq-panel); color: var(--lq-ink); border: 1px solid var(--lq-line); border-radius: 8px; box-shadow: none; }
+.lore-quests button.lq-who:hover { border-color: var(--lq-accent); }
+.lore-quests button.lq-who[aria-pressed="true"] { background: var(--lq-accent); color: var(--lq-on); border-color: var(--lq-accent); }
+.lq-who .lq-badge { width: 28px; height: auto; flex: none; }
+.lq-card > .lq-badge { float: inline-end; width: 84px; height: auto; margin: 0 0 8px 14px; }
 @container (max-width: 720px) {
   .lq-inner { grid-template-columns: minmax(0, 1fr); padding: 14px 12px 40px; }
   .lq-inner:not(.is-reading) > .lq-card, .lq-inner.is-reading > .lq-list { display: none; }

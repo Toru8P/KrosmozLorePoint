@@ -91,7 +91,7 @@ In [[Krosmaga]] the player is a god and summons them with cards.
 | 12 | A speaker without a name says Epyss grain is rare, nearly useless, used often only by Xelors, and can grow almost in the heart of volcanoes | [[Xelors]] | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk about Epyss grain, speaker without a name ([DOFUS](https://www.dofus.com/)) |
 | 13 | A speaker without a name sends the hero to the village of Amakna in the year 633, before the trouble began, with a letter for the speaker’s own past self | [[Xelors]], [[Amakna]] | To stop the time breach from forming | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk about a journey through time, speaker without a name ([DOFUS](https://www.dofus.com/)) |
 | 14 | Followers of [[Xelor (god)\|Xelor]] invented cogs to keep the flow of time steady, because the laws of the World of Twelve do not control it | [[Xelors]] | Time is less stable than fate | Unknown | official | WAKFU 1.94 game text, description of the item “The Cogs of Time” ([WAKFU](https://www.wakfu.com/)) |
-| 15 | Xelors are mages who use mechanical engineering to control time, space, matter and force. This makes them hard to catch | [[Xelors]] | They follow the example of their god | 1010 | official | Waven game text, the text about the god Xelor in the Temple of Scriptures ([Waven](https://www.waven-game.com)) |
+| 15 | Xelors are mages who use mechanical engineering to control time, space, matter and force. This makes them hard to catch | [[Xelors]] | They follow the example of their god | 1010 | official | Waven game text, the text about the god Xelor in the Temple of Scriptures (game files, no web page) |
 
 ## Names and translations
 
@@ -120,5 +120,5 @@ None found.
 - [English WAKFU wiki: Xelors](https://wakfu.fandom.com/wiki/Xelor): used in the facts table
 - [French Krosmoz wiki: Xelors](https://krosmoz.fandom.com/fr/wiki/X%C3%A9lors): used for names and context
 - WAKFU 1.94 game text: talks, scenes, items and quests, in English and French ([WAKFU](https://www.wakfu.com/))
-- Waven game text, the text about the god Xelor in the Temple of Scriptures ([Waven](https://www.waven-game.com))
+- Waven game text, the text about the god Xelor in the Temple of Scriptures (game files, no web page)
 - KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

@@ -14,7 +14,7 @@ place: "[[World-Boat of the Vampyres]]"
 inside: "[[Map of the World of Twelve (Waven)]]"
 points: []
 status: official
-url: "https://www.waven-game.com/"
+url: ""
 summary: "Map of World-Boat of the Vampyres, called Vampyre Boat in the game"
 ---
 # Map of Vampyre Boat (Waven)
@@ -38,4 +38,4 @@ None found.
 
 ## Sources
 
-- Waven files of October 2026, map files of the game ([Waven](https://www.waven-game.com/))
+- Waven files of October 2026, map files of the game (game files, no web page)

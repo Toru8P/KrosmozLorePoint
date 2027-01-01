@@ -61,12 +61,12 @@ In [[Waven]] most of them live on or around [[World-Boat of the Vampyres]]. Many
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | The Pure-Blood line sails in the [[World-Boat of the Vampyres]] | [[Vampyres]], [[Flayed King]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on the ship ([Waven](https://www.waven-game.com)) |
-| 2 | They go out only at night. Daylight is a risk for them | [[Vampyres]] | Unknown | Waven era, about 1010 | official | Waven game text, talk of a ferryman ([Waven](https://www.waven-game.com)) |
-| 3 | They took Maria, the beloved of [[Nathan Arker]], and made her one of them | [[Vampyres]], [[Nathan Arker]] | Unknown | Waven era, about 1010 | official | Waven game text, talks of Nathan Arker ([Waven](https://www.waven-game.com)) |
-| 4 | In [[Brakmar]] a cult of eternal life under the inn is their trap for people | [[Vampyres]], [[Ellen]] | Unknown | Waven era, about 1010 | official | Waven game text, text of the quest Night Father ([Waven](https://www.waven-game.com)) |
-| 5 | They smuggle blood in crates through the port of [[Brakmar]] | [[Vampyres]] | Unknown | Waven era, about 1010 | official | Waven game text, text of the quest Counterfeit Blood ([Waven](https://www.waven-game.com)) |
-| 6 | A smith among them, Bloodforge, turns people into weapons of blood | [[Vampyres]], Bloodforge | Unknown | Waven era, about 1010 | official | Waven game text, the quest Bloodforge ([Waven](https://www.waven-game.com)) |
+| 1 | The Pure-Blood line sails in the [[World-Boat of the Vampyres]] | [[Vampyres]], [[Flayed King]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on the ship (game files, no web page) |
+| 2 | They go out only at night. Daylight is a risk for them | [[Vampyres]] | Unknown | Waven era, about 1010 | official | Waven game text, talk of a ferryman (game files, no web page) |
+| 3 | They took Maria, the beloved of [[Nathan Arker]], and made her one of them | [[Vampyres]], [[Nathan Arker]] | Unknown | Waven era, about 1010 | official | Waven game text, talks of Nathan Arker (game files, no web page) |
+| 4 | In [[Brakmar]] a cult of eternal life under the inn is their trap for people | [[Vampyres]], [[Ellen]] | Unknown | Waven era, about 1010 | official | Waven game text, text of the quest Night Father (game files, no web page) |
+| 5 | They smuggle blood in crates through the port of [[Brakmar]] | [[Vampyres]] | Unknown | Waven era, about 1010 | official | Waven game text, text of the quest Counterfeit Blood (game files, no web page) |
+| 6 | A smith among them, Bloodforge, turns people into weapons of blood | [[Vampyres]], Bloodforge | Unknown | Waven era, about 1010 | official | Waven game text, the quest Bloodforge (game files, no web page) |
 
 ## Names and translations
 
@@ -91,4 +91,4 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French ([Waven](https://www.waven-game.com))
+- Waven game text in English and French (game files, no web page)

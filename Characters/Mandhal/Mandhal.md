@@ -88,8 +88,8 @@ Young [[Goultard]] sends [[Mandhal]] flying; in 981 [[Yugo]] turns the Taur's ow
 | 1 | Is thrown far by young [[Goultard]] | [[Goultard]], [[Mandhal]] | Goultard was banished for hitting a Taur | Goultard's childhood | reported | [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) |
 | 2 | Leads his sons' raids on the Puddlies | [[Mandhal]] | Food | 981 | reported | [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) |
 | 3 | Is beaten when [[Yugo]] reflects his beam | [[Yugo]] | To protect the village | 981 | reported | [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) |
-| 4 | Taurs of a cult worship him. The people of [[Amakna]] fear that he could come back | [[Mandhal]], [[Taurs]] | Unknown | Waven era, about 1010 | official | Waven game text, talk of Ma Ercenary, names of places ([Waven](https://www.waven-game.com)) |
-| 5 | [[Taurs]] try to learn his lightning strike on an island | [[Mandhal]], [[Taurs]] | They want to do what he can do | Waven era, about 1010 | official | Waven game text, the quest Lightaurning Rod ([Waven](https://www.waven-game.com)) |
+| 4 | Taurs of a cult worship him. The people of [[Amakna]] fear that he could come back | [[Mandhal]], [[Taurs]] | Unknown | Waven era, about 1010 | official | Waven game text, talk of Ma Ercenary, names of places (game files, no web page) |
+| 5 | [[Taurs]] try to learn his lightning strike on an island | [[Mandhal]], [[Taurs]] | They want to do what he can do | Waven era, about 1010 | official | Waven game text, the quest Lightaurning Rod (game files, no web page) |
 
 ## Names and translations
 

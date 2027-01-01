@@ -11,7 +11,7 @@ part: "Nation of Amakna"
 when: "About 1010"
 era: "after"
 status: official
-url: "https://www.waven-game.com"
+url: ""
 summary: "Calm the Tofus on the deck and in the hold"
 ---
 # All Eggs on Deck
@@ -44,4 +44,4 @@ In French the quest is called Embrouille sur la coque.
 
 ## Sources
 
-- Waven game text in English, the text of the quest in the journal and the talks in it ([Waven](https://www.waven-game.com))
+- Waven game text in English, the text of the quest in the journal and the talks in it (game files, no web page)

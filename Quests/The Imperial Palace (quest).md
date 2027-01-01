@@ -11,7 +11,7 @@ part: "Dungeon"
 when: "About 1010"
 era: "after"
 status: official
-url: "https://www.waven-game.com"
+url: ""
 summary: "Go through the palace with Danny Zepig, Niels Laren or Piglette"
 ---
 # The Imperial Palace
@@ -44,4 +44,4 @@ In French the quest is called Le Palais Impérial.
 
 ## Sources
 
-- Waven game text in English, the talks in this quest ([Waven](https://www.waven-game.com))
+- Waven game text in English, the talks in this quest (game files, no web page)

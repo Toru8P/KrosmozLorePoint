@@ -85,7 +85,7 @@ In [[Krosmaga]] the player is a god and summons them with cards.
 | 6 | The ruler of the Sadida people is the Sheran Sharm king (wiki infobox) | [[Sadidas]] | Unknown | Era of Wakfu | reported | [French Krosmoz wiki: Sadidas](https://krosmoz.fandom.com/fr/wiki/Sadidas) |
 | 7 | The name Kobalte means devil’s copper in old Sadida | [[Sadidas]] | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, description of the item “Kobalt Stone” ([DOFUS](https://www.dofus.com/)) |
 | 8 | Hornbeam wood is said to owe its French name, charme, to the Sadidas, who always mate under hornbeams | [[Sadidas]] | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, description of the item “Hornbeam Wood” ([DOFUS](https://www.dofus.com/)) |
-| 9 | Sadidas talk with their god through trees and flowers. They believe that all plants are living beings which together form one mind | [[Sadidas]], [[Sadida (god)\|Sadida]] | Unknown | 1010 | official | Waven game text, the text about the god Sadida in the Temple of Scriptures ([Waven](https://www.waven-game.com)) |
+| 9 | Sadidas talk with their god through trees and flowers. They believe that all plants are living beings which together form one mind | [[Sadidas]], [[Sadida (god)\|Sadida]] | Unknown | 1010 | official | Waven game text, the text about the god Sadida in the Temple of Scriptures (game files, no web page) |
 
 ## Names and translations
 
@@ -114,5 +114,5 @@ None found.
 - [Sadida's Shoe](https://api.dofusdb.fr/documents/221) (DOFUS book, via DofusDB): used in the facts table
 - [French Krosmoz wiki: Sadidas](https://krosmoz.fandom.com/fr/wiki/Sadidas): used in the facts table
 - [English WAKFU wiki: Sadidas](https://wakfu.fandom.com/wiki/Sadida): used for names and context
-- Waven game text, the text about the god Sadida in the Temple of Scriptures ([Waven](https://www.waven-game.com))
+- Waven game text, the text about the god Sadida in the Temple of Scriptures (game files, no web page)
 - KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

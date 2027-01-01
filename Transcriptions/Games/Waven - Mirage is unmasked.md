@@ -12,7 +12,7 @@ speakers_from: shown
 performers: []
 language: "en, fr"
 status: official
-url: "https://www.waven-game.com"
+url: ""
 saved_on:
 source_state:
 summary: "Two gods Enutrof, and one of them is a Shushu"
@@ -23,7 +23,11 @@ summary: "Two gods Enutrof, and one of them is a Shushu"
 
 ## What happened before
 
-Ruel lost the god in the tunnels and found him again. [[Evangelyne]] found him too, in another place.
+The god Enutrof has hidden from the [[Shushus]], a kind of demon, in the shape of a tiny golden dragon without powers ([[Waven - Ruel finds Enutrof in a chest]]). His powers are in a chest in [[Brakmar]], in the hands of a cult.
+
+[[Ruel Stroud]] takes the little dragon along to look for the powers. In the tunnels under Brakmar Shushus attack, and the god is gone. Ruel and [[Evangelyne]] search on two different ways, and each of them comes back with a little dragon. Both look the same, and both say that they are Enutrof.
+
+Meanwhile [[Moumoune Stroud]] steals the chest from the cult ([[Waven - Moumoune and the cult of the Chest-King]]). Evangelyne and Ruel bring the two dragons to the tower of [[Otomai]], where she keeps all that is known about the gods.
 
 ## What is said
 
@@ -54,4 +58,4 @@ Not compared line by line. The names are in the notes of the characters.
 
 ## Sources
 
-- [Waven](https://www.waven-game.com): game text in English, the talks of Evangelyne in the tower of Otomai, and the quest text after it
+- Waven game text in English, the talks of Evangelyne in the tower of Otomai, and the quest text after it (game files, no web page)

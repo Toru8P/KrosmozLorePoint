@@ -11,7 +11,7 @@ part: "Nation of Bonta"
 when: "About 1010"
 era: "after"
 status: official
-url: "https://www.waven-game.com"
+url: ""
 summary: "Protect Joe Searchall while he dives"
 ---
 # Less than a League Under the Sea
@@ -44,4 +44,4 @@ In French the quest is called Moins d'une lieue sous la mer.
 
 ## Sources
 
-- Waven game text in English, the text of the quest in the journal and the talks in it ([Waven](https://www.waven-game.com))
+- Waven game text in English, the text of the quest in the journal and the talks in it (game files, no web page)

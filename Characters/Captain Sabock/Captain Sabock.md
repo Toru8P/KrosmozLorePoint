@@ -60,7 +60,7 @@ The captain feeds [[Snappers]] with vegetables from Amakna, which makes them tas
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | The captain feeds [[Snappers]] with vegetables from Amakna, which makes them taste good and turns them wild | [[Captain Sabock]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Fishing for Snapper and its talks ([Waven](https://www.waven-game.com)) |
+| 1 | The captain feeds [[Snappers]] with vegetables from Amakna, which makes them taste good and turns them wild | [[Captain Sabock]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Fishing for Snapper and its talks (game files, no web page) |
 
 ## Names and translations
 
@@ -84,4 +84,4 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, the quest Fishing for Snapper and its talks ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, the quest Fishing for Snapper and its talks (game files, no web page)

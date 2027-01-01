@@ -14,7 +14,7 @@ place: "[[Brakmar]]"
 inside: "[[Map of the World of Twelve (Waven)]]"
 points: []
 status: official
-url: "https://www.waven-game.com/"
+url: ""
 summary: "Map of Brakmar"
 ---
 # Map of Brakmar (Waven)
@@ -38,4 +38,4 @@ In French it is called Brâkmar.
 
 ## Sources
 
-- Waven files of October 2026, map files of the game ([Waven](https://www.waven-game.com/))
+- Waven files of October 2026, map files of the game (game files, no web page)

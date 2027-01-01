@@ -79,7 +79,7 @@ In [[Krosmaga]] the player is a god and summons them with cards.
 | 6 | The Black Bow Meow is a loyal companion of an [[Ecaflips\|Ecaflip]] that attacks enemies as fiercely as its master | [[Bow Meows]], [[Ecaflips]] | Unknown | MMO present | official | WAKFU 1.80 game text, a presentation of the Ecaflip class ([WAKFU](https://www.wakfu.com/)) |
 | 7 | A text on the history of weapons estimates that saber-toothed Bow Meows were bartered for arms around year -5990 | [[Bow Meows]] | Early trade still used barter | -5990 (an estimate) | official | WAKFU 1.80 game text, a study of the history of weapons, author not named ([WAKFU](https://www.wakfu.com/)) |
 | 8 | A pet Bow Meow can grow into six forms: Measured, Charming, Paunchy, Icky, Bontarian or Brakmarian | [[Bow Meows]] | The way its master raises it | MMO present | official | WAKFU 1.80 game text, descriptions of the pets called Bow Meow ([WAKFU](https://www.wakfu.com/)) |
-| 9 | After a giant head appeared in [[Astrub]], the Bow Meows of an old man went wild in one night and wrecked his house | [[Bow Meows]], Old Man Bow Meow | The Shushus are behind the strange events in the city | Waven era, about 1010 | official | Waven game text, the quest The House of Bow Meows ([Waven](https://www.waven-game.com)) |
+| 9 | After a giant head appeared in [[Astrub]], the Bow Meows of an old man went wild in one night and wrecked his house | [[Bow Meows]], Old Man Bow Meow | The Shushus are behind the strange events in the city | Waven era, about 1010 | official | Waven game text, the quest The House of Bow Meows (game files, no web page) |
 
 ## Documents
 

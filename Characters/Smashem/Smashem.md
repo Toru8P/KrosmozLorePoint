@@ -60,8 +60,8 @@ With his brothers Bashem and Mashem he makes the weapons of [[Brakmar]]. A text 
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | With his brothers Bashem and Mashem he makes the weapons of [[Brakmar]] | [[Smashem]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Lava Heist and its talks ([Waven](https://www.waven-game.com)) |
-| 2 | A text calls the Firebrand brothers the last [[Stubbyobs]] of their line | [[Smashem]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Lava Heist and its talks ([Waven](https://www.waven-game.com)) |
+| 1 | With his brothers Bashem and Mashem he makes the weapons of [[Brakmar]] | [[Smashem]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Lava Heist and its talks (game files, no web page) |
+| 2 | A text calls the Firebrand brothers the last [[Stubbyobs]] of their line | [[Smashem]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Lava Heist and its talks (game files, no web page) |
 
 ## Names and translations
 
@@ -85,4 +85,4 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, the quest Lava Heist and its talks ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, the quest Lava Heist and its talks (game files, no web page)

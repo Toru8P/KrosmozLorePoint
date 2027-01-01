@@ -23,7 +23,9 @@ summary: "A boy followed pirates over the sea to free his bird"
 
 ## What happened before
 
-Pirates hold the western beach of [[Ereboria]] and look for the treasure of [[Cire Momore]].
+[[Ereboria]] is a cursed volcanic island. It holds a famous treasure, guarded by a living armour called [[Cire Momore]]. Many want it. Pirates of the Octopus Crew hold the western beach.
+
+The hero comes to this beach and meets a small pirate on guard, [[Nao (boy)|Nao]]. He does not trust anyone who is weak, and sends the hero to beat ten pirates first. Only after this does he tell who he really is. Azozu, the friend that he looks for, is a macawker, a colourful bird.
 
 ## The quest
 

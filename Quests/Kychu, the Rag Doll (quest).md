@@ -11,12 +11,18 @@ part: "Main story, Book I"
 when: "About 1010"
 era: "after"
 status: official
-url: "https://www.waven-game.com"
+url: ""
 summary: "Fight a doll that has come to life"
 ---
 # Kychu, the Rag Doll
 
 > A quest of [[Waven]].
+
+| The badge of this quest |
+|---|
+| ![Quest badge of the Little Girl in Waven](<../Sources/Villagers of Astrub - Waven badge.webp>) |
+
+*Picture: Waven, quest badge, © Ankama. Not under the vault's license. Chapter 1 of book I, given by the Little Girl.*
 
 ## The quest
 
@@ -45,4 +51,4 @@ In French the quest is called Kychu, le Doudou de Chiffon.
 
 ## Sources
 
-- Waven game text in English and French, the text of the quest in the journal and the talks in it ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, the text of the quest in the journal and the talks in it (game files, no web page)

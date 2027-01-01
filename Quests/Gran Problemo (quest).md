@@ -11,7 +11,7 @@ part: "Nation of Albuera"
 when: "About 1010"
 era: "after"
 status: official
-url: "https://www.waven-game.com"
+url: ""
 summary: "Drive a sea creature back from an old house"
 ---
 # Gran Problemo
@@ -44,4 +44,4 @@ In French the quest is called Gran problemo.
 
 ## Sources
 
-- Waven game text in English, the text of the quest in the journal and the talks in it ([Waven](https://www.waven-game.com))
+- Waven game text in English, the text of the quest in the journal and the talks in it (game files, no web page)

@@ -12,7 +12,7 @@ speakers_from: shown
 performers: []
 language: "en, fr"
 status: official
-url: "https://www.waven-game.com"
+url: ""
 saved_on:
 source_state:
 summary: "Ogrest is afraid that his Wakfu harms the flowers that he guards"
@@ -23,7 +23,9 @@ summary: "Ogrest is afraid that his Wakfu harms the flowers that he guards"
 
 ## What happened before
 
-Since the head of the goddess appeared in [[Astrub]], the peonies sing. [[Otomai]] studies them, and insects and Shushus want to eat them.
+About ten years after the [[Great Wave]], a giant head, an echo of the goddess Cra, appears in the middle of [[Astrub]]. Since then strange things happen in the city: furniture and toys come to life, and the peonies in a meadow sing.
+
+[[Otomai]], whom [[Ogrest]] calls his Daddy, studies these flowers and asks Ogrest to guard them. Insects want to eat them, then insects that [[Shushus]], a kind of demon, control. Ogrest drives them away. But he remembers a huge disaster that he once caused with his Wakfu, and is afraid that he is the danger for the flowers. A Shushu called Arpok uses this fear.
 
 ## What is said
 
@@ -52,4 +54,4 @@ Not compared line by line. The names are in the notes of the characters.
 
 ## Sources
 
-- [Waven](https://www.waven-game.com): game text in English, the talks of Ogrest and the quest texts
+- Waven game text in English, the talks of Ogrest and the quest texts (game files, no web page)

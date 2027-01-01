@@ -29,7 +29,7 @@ points:
   - "Vampyre Boat | World-Boat of the Vampyres | Map of Vampyre Boat (Waven) | 74.4 | 45.9 | 4.6 | 8.0"
   - "Necroworld | Necromonde | Map of Necroworld (Waven) | 71.5 | 25.2 | 3.9 | 5.3"
 status: official
-url: "https://www.waven-game.com/"
+url: ""
 summary: "The World of Twelve in the time of Waven, a sea with its islands"
 ---
 # Map of the World of Twelve (Waven)
@@ -73,4 +73,4 @@ None found.
 
 ## Sources
 
-- Waven files of October 2026, map files of the game ([Waven](https://www.waven-game.com/))
+- Waven files of October 2026, map files of the game (game files, no web page)

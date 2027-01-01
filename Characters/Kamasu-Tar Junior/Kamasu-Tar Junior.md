@@ -58,7 +58,7 @@ in_dofus: not checked
 | 2 | Is turned away at first because of Ruel's lost drheller | [[Ruel Stroud\|Ruel]] | Grief | 981 | reported | [Wikipedia: Wakfu (TV series)](https://en.wikipedia.org/wiki/Wakfu_(TV_series)) |
 | 3 | Saves [[Ruel Stroud\|Ruel]] from a Sadida prison | [[Kamasu-Tar Junior\|Junior]] | Unknown | 981 | reported | [Wikipedia: Wakfu (TV series)](https://en.wikipedia.org/wiki/Wakfu_(TV_series)) |
 | 4 | Grows big and can merge with Ruel | [[Kamasu-Tar Junior\|Junior]] | Unknown | Special episodes | reported | [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) |
-| 5 | He finds the chest in which the god Enutrof hides | [[Kamasu-Tar Junior]], [[Enutrof (god)\|Enutrof]] | He has a nose for treasure | Waven era, about 1010 | official | Waven game text, the scene [[Waven - Ruel finds Enutrof in a chest]] ([Waven](https://www.waven-game.com)) |
+| 5 | He finds the chest in which the god Enutrof hides | [[Kamasu-Tar Junior]], [[Enutrof (god)\|Enutrof]] | He has a nose for treasure | Waven era, about 1010 | official | Waven game text, the scene [[Waven - Ruel finds Enutrof in a chest]] (game files, no web page) |
 
 ## Names and translations
 

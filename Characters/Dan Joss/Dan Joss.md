@@ -60,7 +60,7 @@ He puts on Tofu fights in the hold of a ship and loses control of the birds.
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | He puts on Tofu fights in the hold of a ship and loses control of the birds | [[Dan Joss]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest All Eggs on Deck and its talks ([Waven](https://www.waven-game.com)) |
+| 1 | He puts on Tofu fights in the hold of a ship and loses control of the birds | [[Dan Joss]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest All Eggs on Deck and its talks (game files, no web page) |
 
 ## Names and translations
 
@@ -84,4 +84,4 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, the quest All Eggs on Deck and its talks ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, the quest All Eggs on Deck and its talks (game files, no web page)

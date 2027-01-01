@@ -61,8 +61,8 @@ Jet belongs to the elite guard of [[Bonta]] and is sent on secret missions. Jet 
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Jet belongs to the elite guard of [[Bonta]] and is sent on secret missions | [[Jet Leeway]] | Unknown | Waven era, about 1010 | official | Waven game text, talks in Bonta and on Pig Island ([Waven](https://www.waven-game.com)) |
-| 2 | Jet takes the treasure of the emperor of the Pigs to [[Bonta]] | [[Jet Leeway]] | Unknown | Waven era, about 1010 | official | Waven game text, talks in Bonta and on Pig Island ([Waven](https://www.waven-game.com)) |
+| 1 | Jet belongs to the elite guard of [[Bonta]] and is sent on secret missions | [[Jet Leeway]] | Unknown | Waven era, about 1010 | official | Waven game text, talks in Bonta and on Pig Island (game files, no web page) |
+| 2 | Jet takes the treasure of the emperor of the Pigs to [[Bonta]] | [[Jet Leeway]] | Unknown | Waven era, about 1010 | official | Waven game text, talks in Bonta and on Pig Island (game files, no web page) |
 
 ## Names and translations
 
@@ -86,4 +86,4 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, talks in Bonta and on Pig Island ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, talks in Bonta and on Pig Island (game files, no web page)

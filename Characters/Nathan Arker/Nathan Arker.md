@@ -60,7 +60,7 @@ Vampyres took his beloved Maria and made her one of them. He has tried to find a
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Vampyres took his beloved Maria and made her one of them. He has tried to find a cure for so long that he does not know if it was months or years | [[Nathan Arker]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on World-Boat of the Vampyres ([Waven](https://www.waven-game.com)) |
+| 1 | Vampyres took his beloved Maria and made her one of them. He has tried to find a cure for so long that he does not know if it was months or years | [[Nathan Arker]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on World-Boat of the Vampyres (game files, no web page) |
 
 ## Names and translations
 
@@ -84,4 +84,4 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, talks on World-Boat of the Vampyres ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, talks on World-Boat of the Vampyres (game files, no web page)

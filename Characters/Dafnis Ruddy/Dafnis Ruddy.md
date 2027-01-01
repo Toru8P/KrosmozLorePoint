@@ -60,8 +60,8 @@ Dafnis's Gobbewe Gobtail has run away to the shepherds. The game lets it end wel
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Dafnis's Gobbewe Gobtail has run away to the shepherds. The game lets it end well or badly | [[Dafnis Ruddy]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Gobball Island ([Waven](https://www.waven-game.com)) |
-| 2 | [[Waven]] counts this character among the [[Fecas]] | [[Dafnis Ruddy]] | Unknown | Unknown | official | Waven game files: the class family of Dafnis Ruddy ([Waven](https://www.waven-game.com)) |
+| 1 | Dafnis's Gobbewe Gobtail has run away to the shepherds. The game lets it end well or badly | [[Dafnis Ruddy]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Gobball Island (game files, no web page) |
+| 2 | [[Waven]] counts this character among the [[Fecas]] | [[Dafnis Ruddy]] | Unknown | Unknown | official | Waven game files: the class family of Dafnis Ruddy (game files, no web page) |
 
 ## Names and translations
 
@@ -85,5 +85,5 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, talks on Gobball Island ([Waven](https://www.waven-game.com))
-- Waven game files: the class family of Dafnis Ruddy ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, talks on Gobball Island (game files, no web page)
+- Waven game files: the class family of Dafnis Ruddy (game files, no web page)

@@ -60,8 +60,8 @@ The mission of Niels on Pig Island failed, and so the soldier has to guard crate
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | The mission of Niels on Pig Island failed, and so the soldier has to guard crates | [[Niels Laren]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Wave of Troubles and its talks ([Waven](https://www.waven-game.com)) |
-| 2 | Niels fights the Pigs who come for the weapons and hopes to win back a good name | [[Niels Laren]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Wave of Troubles and its talks ([Waven](https://www.waven-game.com)) |
+| 1 | The mission of Niels on Pig Island failed, and so the soldier has to guard crates | [[Niels Laren]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Wave of Troubles and its talks (game files, no web page) |
+| 2 | Niels fights the Pigs who come for the weapons and hopes to win back a good name | [[Niels Laren]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Wave of Troubles and its talks (game files, no web page) |
 
 ## Names and translations
 
@@ -85,4 +85,4 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, the quest Wave of Troubles and its talks ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, the quest Wave of Troubles and its talks (game files, no web page)

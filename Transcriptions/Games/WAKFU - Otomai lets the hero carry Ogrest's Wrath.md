@@ -23,7 +23,9 @@ summary: "An experiment with the anger of Ogrest almost kills the hero"
 
 ## What happened before
 
-The hero has fought [[Ogrest]] and brought back an old book that Ogrest had kept like a treasure.
+[[Ogrest]] lives on [[Mount Zinit]], full of grief and anger. This anger flooded the world. [[Otomai]], the alchemist who made him, has met the hero on the mountain and helped with advice.
+
+The hero has fought Ogrest and brought back an old book that the ogre had kept like a treasure. The hero now wants a piece of Ogrest's power, and Otomai is curious whether a mortal can hold it. This power is called Ogrest's Wrath. A part of it is stored in the monsters of the mountain, so the hero has to win many fights there first.
 
 ## The quest
 

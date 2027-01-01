@@ -67,7 +67,7 @@ In [[Waven]] no Foggernaut was found. Only the text about the god [[Osamodas (go
 | 19 | The [[Foggernauts]] have factories on the Cursed Island, where a belt first meant to hold pipes was forged | [[Foggernauts]] | Unknown | Unknown | official | WAKFU 1.80 game text, description of the item “Factory Belt” ([WAKFU](https://www.wakfu.com/)) |
 | 21 | [[Foggernauts]] store [[Stasis]] in their claws and can let it out in a fight | [[Foggernauts]] | Unknown | Unknown | official | WAKFU 1.55 game text, description of a spell. 1.80 no longer has this text ([WAKFU](https://www.wakfu.com/)) |
 | 22 | Deserters from [[Sufokia]] hide on the [[Misty Isle]]. With all the [[Wakfu]] there they could make weapons that join Wakfu and [[Stasis]] | [[Foggernauts]] | They look for balance | MMO present | official | WAKFU 1.94 game text, a task on the Misty Isle ([WAKFU](https://www.wakfu.com/)) |
-| 23 | Foggernauts worship [[Osamodas (god)\|Osamodas]] in the shape of the Giant Kralove, as protector of the oceans and the sea animals | [[Foggernauts]], [[Osamodas (god)\|Osamodas]] | Unknown | 1010 | official | Waven game text, the text about the god Osamodas in the Temple of Scriptures ([Waven](https://www.waven-game.com)) |
+| 23 | Foggernauts worship [[Osamodas (god)\|Osamodas]] in the shape of the Giant Kralove, as protector of the oceans and the sea animals | [[Foggernauts]], [[Osamodas (god)\|Osamodas]] | Unknown | 1010 | official | Waven game text, the text about the god Osamodas in the Temple of Scriptures (game files, no web page) |
 | 24 | The Oktovate says few technomages speak of Stasis besides [[Captain Meno]] and Merkator, and most new Foggernauts do not know the word, relying on steam and Oktapodas's magic | [[Foggernauts]], [[Merkator]], [[Captain Meno]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Insectarianism](https://dofuswiki.fandom.com/wiki/Insectarianism) (game text copied on the Dofus Wiki) |
 | 25 | Mel Well says the machine in [[Leanor]]'s Sanctuary looks like the Eliopile of Rheon, the first Foggernaut: the first steam machine, without which Sufokians would never have become Foggernauts | Mel Well, Rheon, [[Leanor]] | Unknown | Unknown | reported | [DOFUS quest dialogue: A Door to the Past](https://dofuswiki.fandom.com/wiki/A_Door_to_the_Past) (game text copied on the Dofus Wiki) |
 
@@ -107,6 +107,6 @@ None found.
 - [Foggernauts' Steam](https://api.dofusdb.fr/documents/317)
 - WAKFU beta 2016-10 game text, an old quest about Foggernauts ([WAKFU](https://www.wakfu.com/))
 - WAKFU 1.94 game text: talks, scenes, items and quests, in English and French ([WAKFU](https://www.wakfu.com/))
-- Waven game text, the text about the god Osamodas in the Temple of Scriptures ([Waven](https://www.waven-game.com))
+- Waven game text, the text about the god Osamodas in the Temple of Scriptures (game files, no web page)
 - [DOFUS quest dialogue: Insectarianism](https://dofuswiki.fandom.com/wiki/Insectarianism) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: A Door to the Past](https://dofuswiki.fandom.com/wiki/A_Door_to_the_Past) (game text copied on the Dofus Wiki)

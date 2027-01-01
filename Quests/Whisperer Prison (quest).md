@@ -11,7 +11,7 @@ part: "Dungeon"
 when: "About 1010"
 era: "after"
 status: official
-url: "https://www.waven-game.com"
+url: ""
 summary: "Go through the castle with Sir Hector, a whispered Crackler or the soldiers of the king"
 ---
 # Whisperer Prison
@@ -44,4 +44,4 @@ In French the quest is called Prison Chuchotée.
 
 ## Sources
 
-- Waven game text in English, the talks in this quest ([Waven](https://www.waven-game.com))
+- Waven game text in English, the talks in this quest (game files, no web page)

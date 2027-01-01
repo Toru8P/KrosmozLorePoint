@@ -23,7 +23,9 @@ summary: "A Foggernaut scientist harms farmers, Cracklers and Riktus and calls i
 
 ## What happened before
 
-The mercenaries of [[Amakna]] give the hero four jobs that seem to have nothing in common. Farmers speak of a strange [[Foggernauts|Foggernaut]] who walks around their fields.
+[[Amakna]] feeds the other nations, but since [[Ogrest's Chaos]] the soil is hard to work. The mercenaries give the hero four jobs there that seem to have nothing in common: a prize [[Moogrrs|Moogrr]], a kind of cow, has run away; wild plants cover a field; the [[Cracklers]], giants of stone, shake the ground; and a gang, the Magik Riktus, attacks the nation.
+
+In each place people speak of the same stranger, a [[Foggernauts|Foggernaut]] who walks around the fields. The Foggernauts are a people who live with the help of [[Stasis]], the energy of destruction. All tracks lead to the mine, where the hero finds [[Grossanto]].
 
 ## The quest
 

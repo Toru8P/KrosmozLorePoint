@@ -61,8 +61,8 @@ She writes letters to her daughter [[Dove]] about their life in a castle before 
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | She writes letters to her daughter [[Dove]] about their life in a castle before the Eliocalypse | [[Ava]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Chafer Island ([Waven](https://www.waven-game.com)) |
-| 2 | The [[Chomper]] wants her as his queen for eternity. She would rather die again | [[Ava]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Chafer Island ([Waven](https://www.waven-game.com)) |
+| 1 | She writes letters to her daughter [[Dove]] about their life in a castle before the Eliocalypse | [[Ava]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Chafer Island (game files, no web page) |
+| 2 | The [[Chomper]] wants her as his queen for eternity. She would rather die again | [[Ava]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Chafer Island (game files, no web page) |
 
 ## Names and translations
 
@@ -86,4 +86,4 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, talks on Chafer Island ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, talks on Chafer Island (game files, no web page)

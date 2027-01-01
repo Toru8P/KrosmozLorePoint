@@ -60,9 +60,9 @@ As a youth he travelled with Mouche, Biste, Chaille and Cadence; Cadence died wh
 | 4 | Sets off to save his granddaughter Ozie from a witch | [[Lance Dur]] | Kidnapping | About thirty years after Wakfu | reported | [Gameblog: Forgelances](https://www.gameblog.fr/jeu-video/ed/news/dofus-accueille-une-nouvelle-classe-les-forgelances-412187) |
 | 5 | Dies | [[Lance Dur]] | Unknown | 1023 | reported | [Krosmoz wiki FR: Lance Dur](https://krosmoz.fandom.com/fr/wiki/Lance_Dur) |
 | 6 | Is called the Prince by a Forgelance who looks for him in the archipelago | [[Lance Dur]], [[Cyross]] | Unknown | MMO present | official | WAKFU 1.80 game text, talk of Cyross |
-| 7 | He calls himself Count and Sovereign of [[Albuera]], and fights the Shushus on its reef | [[Lance Dur]] | They come for the Wakfu in the coral | Waven era, about 1010 | official | Waven game text, talks of Lance Dur in Albuera ([Waven](https://www.waven-game.com)) |
-| 8 | He says that his people were right to pray to no gods | [[Lance Dur]], People of Albuera | Unknown | Waven era, about 1010 | official | Waven game text, talk of Evangelyne and Lance Dur ([Waven](https://www.waven-game.com)) |
-| 9 | He forbids to go to the island of Ephedrya. People tell that he got into trouble there himself | [[Lance Dur]] | It holds a cursed treasure and lost souls | Waven era, about 1010 | official | Waven game text, talks of two soldiers of Albuera ([Waven](https://www.waven-game.com)) |
+| 7 | He calls himself Count and Sovereign of [[Albuera]], and fights the Shushus on its reef | [[Lance Dur]] | They come for the Wakfu in the coral | Waven era, about 1010 | official | Waven game text, talks of Lance Dur in Albuera (game files, no web page) |
+| 8 | He says that his people were right to pray to no gods | [[Lance Dur]], People of Albuera | Unknown | Waven era, about 1010 | official | Waven game text, talk of Evangelyne and Lance Dur (game files, no web page) |
+| 9 | He forbids to go to the island of Ephedrya. People tell that he got into trouble there himself | [[Lance Dur]] | It holds a cursed treasure and lost souls | Waven era, about 1010 | official | Waven game text, talks of two soldiers of Albuera (game files, no web page) |
 
 ## Names and translations
 

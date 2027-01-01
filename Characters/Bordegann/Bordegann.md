@@ -60,7 +60,7 @@ Bordegann looks for Julienne Cape-Ullet and Romuald Mount-Eggu, who ran away tog
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Bordegann looks for Julienne Cape-Ullet and Romuald Mount-Eggu, who ran away together | [[Bordegann]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Kawaii Island and its talks ([Waven](https://www.waven-game.com)) |
+| 1 | Bordegann looks for Julienne Cape-Ullet and Romuald Mount-Eggu, who ran away together | [[Bordegann]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Kawaii Island and its talks (game files, no web page) |
 | 2 | In this story Bordegann comes from an island flooded by Ogrest's Chaos; he wants to rejoin its people and mount an expedition to Ohwymi in a boat built with Sindrya's help | [[Bordegann]], [[Sindrya]] | Their island was flooded | MMO present | official | WAKFU 1.94 game text, talk of Bordegann ([WAKFU](https://www.wakfu.com/)) |
 | 3 | Bordegann says shyly that Alia is, he thinks, his girlfriend; he feels he has known her a very long time and wants to protect her | [[Bordegann]], [[Alia]] | Unknown | MMO present | official | WAKFU 1.94 game text, talk of Bordegann ([WAKFU](https://www.wakfu.com/)) |
 | 4 | On Wabbit Island, Bordegann says he was once chased off by Wabbits when he crossed into their land to ask for help | [[Bordegann]], [[Wabbits]] | He went to ask them for help | MMO present | official | WAKFU 1.94 game text, a talk whose answer names Bordegann ([WAKFU](https://www.wakfu.com/)) |
@@ -89,5 +89,5 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, the quest Kawaii Island and its talks ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, the quest Kawaii Island and its talks (game files, no web page)
 - WAKFU 1.94 game text: talks, scenes, quests and books of this story, in English and French ([WAKFU](https://www.wakfu.com/))

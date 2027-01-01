@@ -60,7 +60,7 @@ He leads rebels against the king and wants to rule the Whisperers himself. He is
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | He leads rebels against the king and wants to rule the Whisperers himself. He is not the [[Black Knight]] of Wakfu | [[Black Knight (Whisperer)]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Whisperer Island ([Waven](https://www.waven-game.com)) |
+| 1 | He leads rebels against the king and wants to rule the Whisperers himself. He is not the [[Black Knight]] of Wakfu | [[Black Knight (Whisperer)]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Whisperer Island (game files, no web page) |
 
 ## Names and translations
 
@@ -84,4 +84,4 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, talks on Whisperer Island ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, talks on Whisperer Island (game files, no web page)

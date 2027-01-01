@@ -23,7 +23,9 @@ summary: "Kabrok explains why he wears the Black Crow's mask again and what Mira
 
 ## What happened before
 
-[[Miranda]] wanted a very important parcel brought to her safely. The Black Crow stole it from the convoy. Kabrok first tried to send the hero home, then pointed at the trader Hadibal as the one to suspect. Hadibal gave the clue that leads to the Black Crow's hideout.
+[[Kabrok]] and his wife [[Miranda]] have a shop on [[Kelba]]. Long ago he robbed travellers behind a mask, as the Black Crow. His wife does not know it.
+
+Miranda waited for a very important parcel, the result of years of research, and wanted it brought to her safely. The Black Crow stole it from the convoy. Kabrok first tried to send the hero home. Then he pointed at the trader Hadibal Toot as the one to suspect. The hero found a proof against Hadibal and spoke to him, but he was not the thief. He gave the clue that leads to the hideout of the Black Crow.
 
 ## The quest
 

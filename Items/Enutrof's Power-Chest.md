@@ -11,7 +11,7 @@ work: "[[Waven]]"
 when: "About 1010"
 era: "after"
 status: official
-url: "https://www.waven-game.com"
+url: ""
 summary: "Holds the powers of the god Enutrof and turns bodies into food"
 ---
 # Enutrof's Power-Chest
@@ -39,4 +39,4 @@ The English texts of the game use this name.
 
 ## Sources
 
-- Waven game text in English, [[Waven - Moumoune and the cult of the Chest-King]] ([Waven](https://www.waven-game.com))
+- Waven game text in English, [[Waven - Moumoune and the cult of the Chest-King]] (game files, no web page)

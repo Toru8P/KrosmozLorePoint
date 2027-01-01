@@ -58,7 +58,7 @@ She and [[Black Ink]] help the [[Brotherhood of the Tofu]] find a boat to the [[
 | 2 | Helps the Brotherhood find a boat to the Crimson Claw islands | [[Brotherhood of the Tofu]] | Unknown | Season 2 | reported | [WAKFU wiki (wiki.gg): Elaine](https://wakfu.wiki.gg/wiki/Elaine) |
 | 3 | Sails home with [[Black Ink]] and [[Cleophee]] at the end of season 2 | [[Black Ink]], [[Cleophee]] | Unknown | End of season 2 | reported | [WAKFU wiki (wiki.gg): Elaine](https://wakfu.wiki.gg/wiki/Elaine) |
 | 4 | Is shown at about twelve years old | [[Elaine]] | Unknown | Season 2 | reported | [WAKFU wiki (wiki.gg): Elaine](https://wakfu.wiki.gg/wiki/Elaine) |
-| 5 | She belongs to the Trade Clan and waits in [[Astrub]] for ships that do not come | [[Elaine]], [[Clans of Waven]] | Trees and Arachnees on a foggy island catch the ships | Waven era, about 1010 | official | Waven game text, text of the quest The Byway ([Waven](https://www.waven-game.com)) |
+| 5 | She belongs to the Trade Clan and waits in [[Astrub]] for ships that do not come | [[Elaine]], [[Clans of Waven]] | Trees and Arachnees on a foggy island catch the ships | Waven era, about 1010 | official | Waven game text, text of the quest The Byway (game files, no web page) |
 
 ## Names and translations
 

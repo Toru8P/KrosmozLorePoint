@@ -23,7 +23,9 @@ summary: "Four cursed princesses catch knights, because only a true kiss can fre
 
 ## What happened before
 
-People disappear in Emelka Forest. All were adventurers who had gone out to save a princess. Farle Ingalsse and [[Alibert]] send the hero to look, and the forest is full of Prancing Chimeras.
+Near [[Emelka]], a small village of [[Amakna]], lies a forest with an old tower. A princess calls for help there. Adventurers go to save her, and none of them comes back.
+
+Farle Ingalsse and [[Alibert]], the mayor of Emelka, ask the hero to look for the missing people. The forest is full of Prancing Chimeras, strange creatures. The hero does not know yet that they are the missing adventurers. The voice from the tower belongs to one of the [[Misses Ugly]], four princesses under a curse of the god [[Osamodas (god)|Osamodas]].
 
 ## The quest
 

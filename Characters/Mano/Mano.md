@@ -60,7 +60,7 @@ Mano and his brother Tiago want to become fishers, but people say that they brin
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Mano and his brother Tiago want to become fishers, but people say that they bring bad luck | [[Mano]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest The Two Brothers and the Sea and its talks ([Waven](https://www.waven-game.com)) |
+| 1 | Mano and his brother Tiago want to become fishers, but people say that they bring bad luck | [[Mano]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest The Two Brothers and the Sea and its talks (game files, no web page) |
 
 ## Names and translations
 
@@ -84,4 +84,4 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, the quest The Two Brothers and the Sea and its talks ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, the quest The Two Brothers and the Sea and its talks (game files, no web page)

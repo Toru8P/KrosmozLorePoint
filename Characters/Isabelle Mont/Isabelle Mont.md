@@ -61,8 +61,8 @@ Isabelle hunts Vampyres, because they attack weaker people and are proud of it. 
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Isabelle hunts Vampyres, because they attack weaker people and are proud of it | [[Isabelle Mont]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on World-Boat of the Vampyres ([Waven](https://www.waven-game.com)) |
-| 2 | A cousin, Rubel Mont, counts the kills to beat Isabelle's score | [[Isabelle Mont]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on World-Boat of the Vampyres ([Waven](https://www.waven-game.com)) |
+| 1 | Isabelle hunts Vampyres, because they attack weaker people and are proud of it | [[Isabelle Mont]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on World-Boat of the Vampyres (game files, no web page) |
+| 2 | A cousin, Rubel Mont, counts the kills to beat Isabelle's score | [[Isabelle Mont]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on World-Boat of the Vampyres (game files, no web page) |
 
 ## Names and translations
 
@@ -86,4 +86,4 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, talks on World-Boat of the Vampyres ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, talks on World-Boat of the Vampyres (game files, no web page)

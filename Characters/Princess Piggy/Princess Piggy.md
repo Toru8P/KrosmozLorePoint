@@ -60,7 +60,7 @@ The Pigs love her and try everything to free her from the prison of [[Bonta]].
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | The Pigs love her and try everything to free her from the prison of [[Bonta]] | [[Princess Piggy]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Princess Piggy and its talks ([Waven](https://www.waven-game.com)) |
+| 1 | The Pigs love her and try everything to free her from the prison of [[Bonta]] | [[Princess Piggy]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Princess Piggy and its talks (game files, no web page) |
 
 ## Names and translations
 
@@ -84,4 +84,4 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, the quest Princess Piggy and its talks ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, the quest Princess Piggy and its talks (game files, no web page)

@@ -48,7 +48,7 @@ The map: [[Map of Temple of Scriptures (WAKFU)]].
 | 3 | A book about a great secret opens the way to a well hidden room | [[Pandora]] | Unknown | MMO present | official | WAKFU 1.94 game text, quest “Phase B” ([WAKFU](https://www.wakfu.com/)) |
 | 4 | The hidden room holds a machine that can open huge portals. [[Pandora]] feeds it with condensed Wakfu | [[Pandora]] | To open a way to a new world | MMO present | official | WAKFU 1.94 game text, quests “The Pandora Directive” and “Unusual Materials” ([WAKFU](https://www.wakfu.com/)) |
 | 5 | Offerings for the Almanax are exchanged there | [[Meridia]] | Unknown | MMO present | official | WAKFU 1.94 game text, the guide to the quests of the Almanax ([WAKFU](https://www.wakfu.com/)) |
-| 6 | In the time of [[Waven]], the tower of [[Otomai]] holds a Temple of Scriptures, where [[Evangelyne]] keeps the knowledge about the gods | [[Otomai]], [[Evangelyne]] | Unknown | Waven era, about 1010 | official | Waven game text, quest text about the search for the gods ([Waven](https://www.waven-game.com)) |
+| 6 | In the time of [[Waven]], the tower of [[Otomai]] holds a Temple of Scriptures, where [[Evangelyne]] keeps the knowledge about the gods | [[Otomai]], [[Evangelyne]] | Unknown | Waven era, about 1010 | official | Waven game text, quest text about the search for the gods (game files, no web page) |
 | 7 | [[Antyklime Ax]] says that the Temple of Scriptures was built in the [[Cania Plains]] | [[Antyklime Ax]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Offering for Bo](https://dofuswiki.fandom.com/wiki/Offering_for_Bo) (game text copied on the Dofus Wiki) |
 
 ## Names and translations
@@ -75,5 +75,5 @@ None found.
 ## Sources
 
 - WAKFU 1.94 game text, talks and quests with this name, in English and French ([WAKFU](https://www.wakfu.com/))
-- Waven game text, quest text about the search for the gods ([Waven](https://www.waven-game.com))
+- Waven game text, quest text about the search for the gods (game files, no web page)
 - [DOFUS quest dialogue: Offering for Bo](https://dofuswiki.fandom.com/wiki/Offering_for_Bo) (game text copied on the Dofus Wiki)

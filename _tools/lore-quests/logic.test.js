@@ -67,3 +67,13 @@ test('every text of the screen has French and Russian', () => {
   for (const [, key] of code.matchAll(/\btr\('((?:[^'\\]|\\.)*)'/g)) assert.ok(L.WORDS[key.replace(/\\'/g, "'")], key);
   for (const key in L.WORDS) assert.ok(L.WORDS[key].length === 2 && L.WORDS[key].every(Boolean), key);
 });
+
+test('the badges of the quest menu: one for each person with a note', () => {
+  const text = '| ![A\\|54](<Ogrest - Waven badge.webp>) | 8 | [[Ogrest]] | [[X (quest)\\|X]] |\n| ![A](<Ogrest - Waven badge 2.webp>) | 9 | [[Ogrest]] |\n| ![A](<Bozu - Waven badge.webp>) | 15 | Bozu |\n| ![A](<Ruel Stroud - Waven badge.webp>) | 2 | [[Ruel Stroud\\|Ruel]] |';
+  assert.deepEqual(L.badgesIn(text).slice(0, 1), [{ file: 'Ogrest - Waven badge.webp', to: 'Ogrest' }]);
+  assert.ok(L.badgesIn(text).some(b => b.to === 'Ruel Stroud'));
+  const real = L.badgesIn(read('Sources/Waven.md'));
+  for (const name of ['Evangelyne', 'Ogrest', 'Percedal', 'Goultard', 'Count Harebourg']) assert.ok(real.some(b => b.to === name), name);
+  assert.ok(!real.some(b => / \(quest\)$/.test(b.to)), 'a quest is no person');
+  for (const { file } of real) assert.ok(fs.existsSync(path.join(VAULT, 'Sources', file)), file);
+});

@@ -62,8 +62,8 @@ Giles wrote the book "Me, Adventurer" and an anti-Vampyre guide. Giles hides whe
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Giles wrote the book "Me, Adventurer" and an anti-Vampyre guide | [[Giles Mapit]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Crackler Island ([Waven](https://www.waven-game.com)) |
-| 2 | Giles hides when Cracklers come and asks the hero to keep it secret | [[Giles Mapit]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Crackler Island ([Waven](https://www.waven-game.com)) |
+| 1 | Giles wrote the book "Me, Adventurer" and an anti-Vampyre guide | [[Giles Mapit]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Crackler Island (game files, no web page) |
+| 2 | Giles hides when Cracklers come and asks the hero to keep it secret | [[Giles Mapit]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Crackler Island (game files, no web page) |
 
 ## Names and translations
 
@@ -87,4 +87,4 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, talks on Crackler Island ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, talks on Crackler Island (game files, no web page)

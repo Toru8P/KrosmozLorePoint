@@ -60,7 +60,7 @@ He serves only dishes made of local vegetables, to the regret of those who love 
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | He serves only dishes made of local vegetables, to the regret of those who love meat | [[Ronald]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest A Tall Order and its talks ([Waven](https://www.waven-game.com)) |
+| 1 | He serves only dishes made of local vegetables, to the regret of those who love meat | [[Ronald]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest A Tall Order and its talks (game files, no web page) |
 
 ## Names and translations
 
@@ -84,4 +84,4 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, the quest A Tall Order and its talks ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, the quest A Tall Order and its talks (game files, no web page)

@@ -88,7 +88,7 @@ In [[Krosmaga]] the player is a god and summons them with cards.
 | 5 | Cras look human, with long pointed ears | [[Cras]] | Unknown | Unknown | reported | [English WAKFU wiki: Cras](https://wakfu.fandom.com/wiki/Cra) |
 | 6 | A French wiki dates the creation of the Cras to year -600, with no source on the page | [[Cras]] | Unknown | -600 | reported | [French Krosmoz wiki: Cras](https://krosmoz.fandom.com/fr/wiki/Cr%C3%A2s) |
 | 7 | The [[Cras]] invented a strong poison named Crarsenic | [[Cras]] | To beat the toughest opponents | Unknown | official | WAKFU 1.55 game text, description of a fight state. 1.80 no longer has this text ([WAKFU](https://www.wakfu.com/)) |
-| 8 | Cras see their goddess as a guide who helps them to aim well and to choose well | [[Cras]], [[Cra (god)\|Cra]] | She stands for tactics and logic | 1010 | official | Waven game text, the text about the goddess Cra in the Temple of Scriptures ([Waven](https://www.waven-game.com)) |
+| 8 | Cras see their goddess as a guide who helps them to aim well and to choose well | [[Cras]], [[Cra (god)\|Cra]] | She stands for tactics and logic | 1010 | official | Waven game text, the text about the goddess Cra in the Temple of Scriptures (game files, no web page) |
 | 9 | [[Evangelyne]] says that only [[Cras]] can use the weapons made by the craftsmen of their people, and that everyone knows it | [[Evangelyne]], [[Cras]] | A thief wants to use her bow | 981 | official | [Wakfu novel 5, Danger dans la jungle](https://archive.org/details/wakfu-romans) |
 | 10 | The bow is the dearest thing that a warrior of the [[Cras]] owns | [[Cras]] | Unknown | 981 | official | [Wakfu novel 1, L'Attaque surprise](https://archive.org/details/wakfu-romans) |
 
@@ -120,7 +120,7 @@ None found.
 - [CRA](https://api.dofusdb.fr/documents/229) (DOFUS book, via DofusDB): used in the facts table
 - [English WAKFU wiki: Cras](https://wakfu.fandom.com/wiki/Cra): used in the facts table
 - [French Krosmoz wiki: Cras](https://krosmoz.fandom.com/fr/wiki/Cr%C3%A2s): used in the facts table
-- Waven game text, the text about the goddess Cra in the Temple of Scriptures ([Waven](https://www.waven-game.com))
+- Waven game text, the text about the goddess Cra in the Temple of Scriptures (game files, no web page)
 - KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))
 - [Wakfu novel 5, Danger dans la jungle](https://archive.org/details/wakfu-romans)
 - [Wakfu novel 1, L'Attaque surprise](https://archive.org/details/wakfu-romans)

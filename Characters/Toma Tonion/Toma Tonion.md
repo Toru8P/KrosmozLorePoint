@@ -60,7 +60,7 @@ He came from [[Amakna]] to make his fortune with vegetables in [[Brakmar]].
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | He came from [[Amakna]] to make his fortune with vegetables in [[Brakmar]] | [[Toma Tonion]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Garlic Galore and its talks ([Waven](https://www.waven-game.com)) |
+| 1 | He came from [[Amakna]] to make his fortune with vegetables in [[Brakmar]] | [[Toma Tonion]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Garlic Galore and its talks (game files, no web page) |
 
 ## Names and translations
 
@@ -84,4 +84,4 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, the quest Garlic Galore and its talks ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, the quest Garlic Galore and its talks (game files, no web page)

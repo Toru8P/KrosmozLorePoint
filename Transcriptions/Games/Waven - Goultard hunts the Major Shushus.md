@@ -12,7 +12,7 @@ speakers_from: shown
 performers: []
 language: "en, fr"
 status: official
-url: "https://www.waven-game.com"
+url: ""
 saved_on:
 source_state:
 summary: "Goultard hunts Major Shushus who come back to life"
@@ -23,7 +23,9 @@ summary: "Goultard hunts Major Shushus who come back to life"
 
 ## What happened before
 
-[[Evangelyne]] asked him to look for big Shushus on the islands around [[Astrub]].
+The head of the goddess Cra has appeared over a rift in [[Astrub]], and more and more [[Shushus]], a kind of demon, come up from below. [[Evangelyne]] shares out the work. [[Percedal]] and [[Pin]] guard the rift. [[Goultard]], who knows the Shushus well, searches the islands around Astrub for the big ones, the Major Shushus.
+
+One of them, Arpok, had tormented [[Ogrest]] and then fled ([[Waven - Ogrest and the singing peonies]]). Goultard goes from island to island: to the Bworks, the Taurs, the Vampyres and others. The talks below follow this hunt from the first island to the last fight on his own island.
 
 ## What is said
 
@@ -50,4 +52,4 @@ Not compared line by line. The names are in the notes of the characters.
 
 ## Sources
 
-- [Waven](https://www.waven-game.com): game text in English, the talks of Goultard on the islands and the quest texts
+- Waven game text in English, the talks of Goultard on the islands and the quest texts (game files, no web page)

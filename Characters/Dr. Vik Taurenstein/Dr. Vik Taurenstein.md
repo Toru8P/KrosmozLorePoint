@@ -60,8 +60,8 @@ The doctor collects rare creatures and mixes them to make new ones. The creature
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | The doctor collects rare creatures and mixes them to make new ones | [[Dr. Vik Taurenstein]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest House of Horror and its talks ([Waven](https://www.waven-game.com)) |
-| 2 | The creature No. 8045 rebels, and the doctor decides to destroy it | [[Dr. Vik Taurenstein]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest House of Horror and its talks ([Waven](https://www.waven-game.com)) |
+| 1 | The doctor collects rare creatures and mixes them to make new ones | [[Dr. Vik Taurenstein]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest House of Horror and its talks (game files, no web page) |
+| 2 | The creature No. 8045 rebels, and the doctor decides to destroy it | [[Dr. Vik Taurenstein]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest House of Horror and its talks (game files, no web page) |
 
 ## Names and translations
 
@@ -85,4 +85,4 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, the quest House of Horror and its talks ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, the quest House of Horror and its talks (game files, no web page)

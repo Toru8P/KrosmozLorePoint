@@ -71,7 +71,7 @@ She stays for a while, fights for the joy of it and prepares a journey to a wild
 | 4 | Wants to live on a wild island where animals rage day and night | [[Savara]] | To find new monsters and grow stronger | After Iop left | official | Savara game text in English and French, the talks in the audience chamber ([Savara](https://store.steampowered.com/app/3021630/)) |
 | 5 | Is to bring back ferocious creatures for the festival | [[Savara]], [[Dualine]] | The crowd may lose interest without something new | After Iop left | official | Savara game text in English and French, the talks in the audience chamber ([Savara](https://store.steampowered.com/app/3021630/)) |
 | 6 | Set fire to the ship in a moment, the last time she cooked | [[Savara]], [[Karn]] | Unknown | Before the festival | official | Savara game text in English and French, talks with Karn ([Savara](https://store.steampowered.com/app/3021630/)) |
-| 7 | A season of [[Waven]] lets you play as her while she prepares for very lively festivities. It calls her one of Iop’s own champions | [[Savara]], [[Iop (god)\|Iop]] | Unknown | Before the festival | official | Waven game text, the season of Savara ([Waven](https://www.waven-game.com)) |
+| 7 | A season of [[Waven]] lets you play as her while she prepares for very lively festivities. It calls her one of Iop’s own champions | [[Savara]], [[Iop (god)\|Iop]] | Unknown | Before the festival | official | Waven game text, the season of Savara (game files, no web page) |
 
 ## Dialogues
 
@@ -111,4 +111,4 @@ None found.
 - Savara game text in English and French, talks with Karn ([Savara](https://store.steampowered.com/app/3021630/))
 - Savara game text in English and French, talks with Bonk ([Savara](https://store.steampowered.com/app/3021630/))
 - Savara game text in English and French, the pictures at the end of the story ([Savara](https://store.steampowered.com/app/3021630/))
-- Waven game text, the season of Savara ([Waven](https://www.waven-game.com))
+- Waven game text, the season of Savara (game files, no web page)

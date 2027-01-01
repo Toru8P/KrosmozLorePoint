@@ -64,7 +64,7 @@ Eniripsa is one of the gods who first took shape at [[Incarnam]] ([[Arrival of t
 | 7 | She flew to the young souls praying on Incarnam and later gave Enutrof her elixir flask | [[Eniripsa (god)\|Eniripsa]] | He was wasting away from greed | When [[Incarnam]] was young | official | [Eniripsa's Flask](https://api.dofusdb.fr/documents/282) (DOFUS book, via DofusDB) |
 | 8 | She doubted that black-magic gods create worlds | [[Eniripsa (god)\|Eniripsa]] | They usually destroy | At the founding | official | [The Choice of the Gods](https://api.dofusdb.fr/documents/102) (DOFUS book, via DofusDB) |
 | 9 | The wiki names [[Echo]] and [[Harcelo Estep]] as her demigod children | [[Eniripsa (god)\|Eniripsa]] | Unknown | Unknown | reported | [Krosmoz wiki FR: Demi-Dieux](https://krosmoz.fandom.com/fr/wiki/Demi-Dieux) |
-| 10 | The Clans think that she may help survivors in one of the refuges. They have begun to look for her | [[Eniripsa (god)]] | Unknown | 1010 | official | Waven game text, the text about the goddess Eniripsa in the Temple of Scriptures ([Waven](https://www.waven-game.com)) |
+| 10 | The Clans think that she may help survivors in one of the refuges. They have begun to look for her | [[Eniripsa (god)]] | Unknown | 1010 | official | Waven game text, the text about the goddess Eniripsa in the Temple of Scriptures (game files, no web page) |
 
 ## Documents
 

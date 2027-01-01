@@ -53,8 +53,8 @@ Places on it: Volcano, Bwork Inn.
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | One of the last clans of [[Bworks]] that outlived the cataclysm lives there | [[Bwork Island]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Bwork Island ([Waven](https://www.waven-game.com)) |
-| 2 | Their chief lets a horn be made in the volcano to unite all Bworks under him | [[Bwork Island]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Bwork Island ([Waven](https://www.waven-game.com)) |
+| 1 | One of the last clans of [[Bworks]] that outlived the cataclysm lives there | [[Bwork Island]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Bwork Island (game files, no web page) |
+| 2 | Their chief lets a horn be made in the volcano to unite all Bworks under him | [[Bwork Island]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Bwork Island (game files, no web page) |
 
 ## Names and translations
 
@@ -78,4 +78,4 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, talks and names of places ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, talks and names of places (game files, no web page)

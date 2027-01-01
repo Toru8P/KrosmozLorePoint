@@ -41,9 +41,9 @@ The [[Porkass\|Pigs]] are said to have built a temple here for the [[Dragon Pig]
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | The Pigs are said to have built a temple here in honour of the [[Dragon Pig]] | [[Porkass]], [[Dragon Pig]] | To honour him | Waven era, about 1010 | official | Waven game text, the quest Dragon Pig Temple ([Waven](https://www.waven-game.com)) |
-| 2 | Lanterns rise into the sky in honour of the [[Dragon Pig]], whom his followers call divine | [[Porkass]], [[Dragon Pig]] | To honour him | Waven era, about 1010 | official | Waven game text, talks at Hamm's Sanctuary ([Waven](https://www.waven-game.com)) |
-| 3 | The [[Dragon Pig]] calls the island his land and punishes those who enter it | [[Dragon Pig]] | He does not like visits from people who do not believe in him | Waven era, about 1010 | official | Waven game text, talks at Hamm's Sanctuary ([Waven](https://www.waven-game.com)) |
+| 1 | The Pigs are said to have built a temple here in honour of the [[Dragon Pig]] | [[Porkass]], [[Dragon Pig]] | To honour him | Waven era, about 1010 | official | Waven game text, the quest Dragon Pig Temple (game files, no web page) |
+| 2 | Lanterns rise into the sky in honour of the [[Dragon Pig]], whom his followers call divine | [[Porkass]], [[Dragon Pig]] | To honour him | Waven era, about 1010 | official | Waven game text, talks at Hamm's Sanctuary (game files, no web page) |
+| 3 | The [[Dragon Pig]] calls the island his land and punishes those who enter it | [[Dragon Pig]] | He does not like visits from people who do not believe in him | Waven era, about 1010 | official | Waven game text, talks at Hamm's Sanctuary (game files, no web page) |
 
 ## Names and translations
 
@@ -68,4 +68,4 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, the quest Dragon Pig Temple, the talks in it and names of places ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, the quest Dragon Pig Temple, the talks in it and names of places (game files, no web page)

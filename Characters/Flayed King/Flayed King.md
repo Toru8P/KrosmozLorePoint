@@ -60,7 +60,7 @@ He has an endless thirst and wants to be bowed to.
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | He has an endless thirst and wants to be bowed to | [[Flayed King]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on World-Boat of the Vampyres ([Waven](https://www.waven-game.com)) |
+| 1 | He has an endless thirst and wants to be bowed to | [[Flayed King]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on World-Boat of the Vampyres (game files, no web page) |
 
 ## Names and translations
 
@@ -84,4 +84,4 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, talks on World-Boat of the Vampyres ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, talks on World-Boat of the Vampyres (game files, no web page)

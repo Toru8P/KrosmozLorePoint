@@ -23,7 +23,9 @@ summary: "Prince Adal takes a bribe, then explains why he collects money and Sta
 
 ## What happened before
 
-The hero looks into the Foggernauts in the tunnels of [[Ereboria]] for [[Cyross]]. Nobody gives a straight answer. Adal is there with Colonel Mofette to find mines of Stasili.
+[[Ereboria]] is a volcanic island with a famous treasure, guarded by the living armour [[Cire Momore]]. The [[Foggernauts]], a people who live with the help of [[Stasis]], have taken over its tunnels. They dig for Stasili, a mineral full of Stasis, and build machines. They say that it is for science.
+
+The warrior [[Cyross]] asks the hero to find out why they are there. Nobody gives a straight answer, not even [[Prince Adal]], who is there with Colonel Frida Mofette. The experiments take place in a closed complex, and one needs a code to get in. So the hero tries a bribe.
 
 ## The quest
 

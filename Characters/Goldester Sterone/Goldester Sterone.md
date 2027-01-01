@@ -60,7 +60,7 @@ The Captain leads the elite guard, the best fighters of Bonta.
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | The Captain leads the elite guard, the best fighters of Bonta | [[Goldester Sterone]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Better Beatings in Bonta! and its talks ([Waven](https://www.waven-game.com)) |
+| 1 | The Captain leads the elite guard, the best fighters of Bonta | [[Goldester Sterone]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Better Beatings in Bonta! and its talks (game files, no web page) |
 
 ## Names and translations
 
@@ -84,4 +84,4 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, the quest Better Beatings in Bonta! and its talks ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, the quest Better Beatings in Bonta! and its talks (game files, no web page)

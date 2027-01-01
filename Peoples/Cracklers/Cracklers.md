@@ -146,7 +146,7 @@ In [[Krosmaga]] the player is a god and summons them with cards.
 | 10 | Soldiers of a camp hold night fights between [[Cracklers]] under the castle, says a speaker without a name who finds it disrespectful and wants it stopped | [[Cracklers]], soldiers | Unknown | MMO present | official | WAKFU 1.55 game text, a talk about Crackler fights. 1.80 no longer has this text ([WAKFU](https://www.wakfu.com/)) |
 | 11 | Tasmalin says the Cracklers were greedy miners who dug under a sacred mountain, and that he turned them into creatures of stone centuries ago | Tasmalin, [[Cracklers]] | The miners ignored the warnings of Tasmalin's disciples | Centuries ago | reported | [DOFUS quest dialogue: Offering for Tasmalin](https://dofuswiki.fandom.com/wiki/Offering_for_Tasmalin) (game text copied on the Dofus Wiki) |
 | 12 | A speaker without a name says Nufrank, Meridia of Hardness, gave the Cracklers their tough exterior and helped Iop harden his disciples' heads | Nufrank, [[Cracklers]], [[Iop (god)\|Iop]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Offering for Nufrank](https://dofuswiki.fandom.com/wiki/Offering_for_Nufrank) (game text copied on the Dofus Wiki) |
-| 13 | Magic formulas are carved into the body of a Crackler. Nobody knows who did it | [[Cracklers]], Jean Pollion | Unknown | Waven era, about 1010 | official | Waven game text, the quest Cracklette's Stone ([Waven](https://www.waven-game.com)) |
+| 13 | Magic formulas are carved into the body of a Crackler. Nobody knows who did it | [[Cracklers]], Jean Pollion | Unknown | Waven era, about 1010 | official | Waven game text, the quest Cracklette's Stone (game files, no web page) |
 
 ## Documents
 

@@ -60,7 +60,7 @@ She waits for her parents, who went to the Arena of Brakmar, and frightens every
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | She waits for her parents, who went to the Arena of Brakmar, and frightens everyone who wants her house | [[Milora]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Home Sweet Home and its talks ([Waven](https://www.waven-game.com)) |
+| 1 | She waits for her parents, who went to the Arena of Brakmar, and frightens everyone who wants her house | [[Milora]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Home Sweet Home and its talks (game files, no web page) |
 
 ## Names and translations
 
@@ -84,4 +84,4 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, the quest Home Sweet Home and its talks ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, the quest Home Sweet Home and its talks (game files, no web page)

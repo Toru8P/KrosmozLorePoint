@@ -23,7 +23,11 @@ summary: "Otomai and a newborn soul follow Olavrann, who brings Stasis into Inca
 
 ## What happened before
 
-Otomai is face to face with Olavrann when a wave of pure [[Wakfu]] strikes: the hero is being born. Olavrann runs away. Otomai can't leave the newborn alone, so he takes the hero with him.
+[[Incarnam]] is a land in the sky where souls get a body before they go down to the [[World of Twelve]]. New players started there in this version of the game: the hero is such a soul, just being born.
+
+[[Stasis]], the energy of destruction, should hardly exist in this place, because souls leave it behind in the land of the dead. But now it spreads and spoils the creatures. The alchemist [[Otomai]] has come to find the cause. He thinks that it is Olavrann, a soul who came back from death in the wrong way.
+
+Otomai stands face to face with him when a wave of pure [[Wakfu]], the energy of life, strikes: the birth of the hero. Olavrann runs away. Otomai can't leave the newborn alone, so he takes the hero with him.
 
 ## The quest
 

@@ -88,7 +88,7 @@ In [[Krosmaga]] the player is a god and summons them with cards.
 | 5 | Sram took over the Rogue worshippers under the name Eugor | [[Sram (god)]], [[Rogues]] | He misses no chance | Unknown, long after [[Raval]] founded the clan | official | [Rogue's Ruse](https://api.dofusdb.fr/documents/224) (DOFUS book, via DofusDB) |
 | 6 | Aj’Deh’Là was a legendary hermit and disciple of Sram who refused all contact all his life; his daggers were found beside his body | Aj'Deh'Là (French) | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, description of the item “Otof'Mai'We Daggers” ([DOFUS](https://www.dofus.com/)) |
 | 7 | A skull ring was traditionally given to Sram children at a feast rewarding all of them for their treachery and low blows | Sram children | To reward treachery | Traditional | official | DOFUS 1.24 (July 2008) game text, description of the item “Elkebi Ring” ([DOFUS](https://www.dofus.com/)) |
-| 8 | Srams specialise in traps and sneak attacks and are at their best in the shadows | [[Srams]] | Unknown | 1010 | official | Waven game text, the text about the god Sram in the Temple of Scriptures ([Waven](https://www.waven-game.com)) |
+| 8 | Srams specialise in traps and sneak attacks and are at their best in the shadows | [[Srams]] | Unknown | 1010 | official | Waven game text, the text about the god Sram in the Temple of Scriptures (game files, no web page) |
 
 ## Documents
 
@@ -125,5 +125,5 @@ None found.
 - [Sram's Shadow](https://api.dofusdb.fr/documents/212) (DOFUS book, via DofusDB): used in the facts table
 - [Rogue's Ruse](https://api.dofusdb.fr/documents/224) (DOFUS book, via DofusDB): used in the facts table
 - [French Krosmoz wiki: Srams](https://krosmoz.fandom.com/fr/wiki/Srams): used for names and context
-- Waven game text, the text about the god Sram in the Temple of Scriptures ([Waven](https://www.waven-game.com))
+- Waven game text, the text about the god Sram in the Temple of Scriptures (game files, no web page)
 - KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

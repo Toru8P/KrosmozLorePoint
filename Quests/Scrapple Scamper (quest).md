@@ -11,7 +11,7 @@ part: "Islands of the drowned world"
 when: "About 1010"
 era: "after"
 status: official
-url: "https://www.waven-game.com"
+url: ""
 summary: "Get the treasure of the emperor of the Pigs"
 ---
 # Scrapple Scamper
@@ -44,4 +44,4 @@ In French the quest is called Prendre la poudre de Cochonnette.
 
 ## Sources
 
-- Waven game text in English, the talks in this quest ([Waven](https://www.waven-game.com))
+- Waven game text in English, the talks in this quest (game files, no web page)

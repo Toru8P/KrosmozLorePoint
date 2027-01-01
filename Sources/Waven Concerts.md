@@ -88,6 +88,6 @@ None found.
 ## Sources
 
 - [Waven Concerts, album page on Deezer](https://www.deezer.com/album/514471662)
-- Waven game files: the concerts, their places and musicians ([Waven](https://www.waven-game.com))
+- Waven game files: the concerts, their places and musicians (game files, no web page)
 - [Playlist of the channel Ankama Audio on YouTube](https://www.youtube.com/playlist?list=PLc8h3LOqOSHW2rYrSrYcimmlH2t5yQa1W): the 16 official videos
 - [Waven Concerts on Apple Music](https://music.apple.com/fr/album/waven-concerts/1717317389)

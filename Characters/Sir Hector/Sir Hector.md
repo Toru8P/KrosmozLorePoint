@@ -60,7 +60,7 @@ The guard of the Whisperer King took Sir Hector's armour. The knight gets it bac
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | The guard of the Whisperer King took Sir Hector's armour. The knight gets it back and fights in the name of [[Bonta]] | [[Sir Hector]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Whisperer Island ([Waven](https://www.waven-game.com)) |
+| 1 | The guard of the Whisperer King took Sir Hector's armour. The knight gets it back and fights in the name of [[Bonta]] | [[Sir Hector]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Whisperer Island (game files, no web page) |
 
 ## Names and translations
 
@@ -84,4 +84,4 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, talks on Whisperer Island ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, talks on Whisperer Island (game files, no web page)

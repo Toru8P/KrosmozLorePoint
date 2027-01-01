@@ -11,7 +11,7 @@ work: "[[Waven]]"
 when: "About 1010"
 era: "after"
 status: official
-url: "https://www.waven-game.com"
+url: ""
 summary: "Hides a whole Haven World and a poor god"
 ---
 # Haven World Chest of Enutrof
@@ -39,4 +39,4 @@ The name of this note is ours. The texts have no fixed name for it.
 
 ## Sources
 
-- Waven game text in English, [[Waven - Ruel finds Enutrof in a chest]] ([Waven](https://www.waven-game.com))
+- Waven game text in English, [[Waven - Ruel finds Enutrof in a chest]] (game files, no web page)

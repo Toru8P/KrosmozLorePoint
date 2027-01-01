@@ -11,7 +11,7 @@ part: "Nation of Brakmar"
 when: "About 1010"
 era: "after"
 status: official
-url: "https://www.waven-game.com"
+url: ""
 summary: "Find out why no lava reaches the forge"
 ---
 # Lava Heist
@@ -44,4 +44,4 @@ In French the quest is called Cambriolave.
 
 ## Sources
 
-- Waven game text in English, the text of the quest in the journal and the talks in it ([Waven](https://www.waven-game.com))
+- Waven game text in English, the text of the quest in the journal and the talks in it (game files, no web page)

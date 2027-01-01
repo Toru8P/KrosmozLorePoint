@@ -23,7 +23,9 @@ summary: "What happens on Mount Zinit after the fight, and why the rain grows we
 
 ## What happened before
 
-The hero climbed [[Mount Zinit]] with the help of [[Otomai]], who built a machine that keeps a beaten hero from dying.
+[[Ogrest]] is a young ogre. The alchemist [[Otomai]] made him and calls him his son. Ogrest brought the six Dofus together, dragon eggs of great power, and lost control. His grief and anger flooded the world. This time is called [[Ogrest's Chaos]]. Since then he has lived on top of [[Mount Zinit]], and the water keeps rising.
+
+A prophecy calls the player's hero the one who can end this. The hero climbs the mountain. Otomai first warned against it ([[WAKFU - Otomai warns the hero on Mount Zinit]]), but then he helped: he built a machine that keeps a beaten hero from dying.
 
 ## What you see
 

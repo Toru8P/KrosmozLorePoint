@@ -60,7 +60,7 @@ She stays awake for nights to guard her tuwnips and finds tunnels of [[Wabbits]]
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | She stays awake for nights to guard her tuwnips and finds tunnels of [[Wabbits]] under her field | [[Tatty Campington]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Market Garden Woes and its talks ([Waven](https://www.waven-game.com)) |
+| 1 | She stays awake for nights to guard her tuwnips and finds tunnels of [[Wabbits]] under her field | [[Tatty Campington]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Market Garden Woes and its talks (game files, no web page) |
 
 ## Names and translations
 
@@ -84,4 +84,4 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, the quest Market Garden Woes and its talks ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, the quest Market Garden Woes and its talks (game files, no web page)

@@ -11,12 +11,18 @@ part: "Main story, Book I"
 when: "About 1010"
 era: "after"
 status: official
-url: "https://www.waven-game.com"
+url: ""
 summary: "Calm the Bow Meows of an old man"
 ---
 # The House of Bow Meows
 
 > A quest of [[Waven]].
+
+| The badge of this quest |
+|---|
+| ![Quest badge of the Old Man Bow Meow in Waven](<../Sources/Villagers of Astrub - Waven badge.webp>) |
+
+*Picture: Waven, quest badge, © Ankama. Not under the vault's license. Chapter 2 of book I, given by the Old Man Bow Meow.*
 
 ## The quest
 
@@ -46,4 +52,4 @@ In French the quest is called La Maison aux Chachas.
 
 ## Sources
 
-- Waven game text in English and French, the text of the quest in the journal and the talks in it ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, the text of the quest in the journal and the talks in it (game files, no web page)

@@ -61,8 +61,8 @@ The Militia sends the Corporal to find out who wrecks the market at night.
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | The Militia sends the Corporal to find out who wrecks the market at night | [[Corporal Rookie]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest A Thorny Investigation and its talks ([Waven](https://www.waven-game.com)) |
-| 2 | The Corporal frees Bontarians whom a band of Pigs has carried off, with the help of the hero | [[Corporal Rookie]], [[Porkass]] | The Pigs took them home | Waven era, about 1010 | official | Waven game text, the quest Scrounger ([Waven](https://www.waven-game.com)) |
+| 1 | The Militia sends the Corporal to find out who wrecks the market at night | [[Corporal Rookie]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest A Thorny Investigation and its talks (game files, no web page) |
+| 2 | The Corporal frees Bontarians whom a band of Pigs has carried off, with the help of the hero | [[Corporal Rookie]], [[Porkass]] | The Pigs took them home | Waven era, about 1010 | official | Waven game text, the quest Scrounger (game files, no web page) |
 
 ## Names and translations
 
@@ -86,4 +86,4 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, the quest A Thorny Investigation and its talks ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, the quest A Thorny Investigation and its talks (game files, no web page)

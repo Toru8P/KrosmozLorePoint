@@ -82,7 +82,7 @@ In [[Krosmaga]] the player is a god and summons them with cards.
 | 3 | The goddess Feca distrusts [[Rushu]] | [[Feca (god)]], [[Rushu]] | Unknown | Unknown | official | [Feca's Shield](https://api.dofusdb.fr/documents/217) (DOFUS book, via DofusDB) |
 | 4 | The Feca temple stands on the Asse Coast | [[Fecas]] | Unknown | Unknown | official | [Feca's Shield](https://api.dofusdb.fr/documents/217) (DOFUS book, via DofusDB) |
 | 5 | A wiki lists [[Otomai]] and [[Black Bump]] as Fecas | [[Otomai]], [[Black Bump]] | Unknown | Unknown | reported | [French Krosmoz wiki: Fecas](https://krosmoz.fandom.com/fr/wiki/F%C3%A9cas) |
-| 6 | Fecas have been without their goddess since she went missing. They used to count on her as a firm support | [[Fecas]], [[Feca (god)\|Feca]] | Unknown | 1010 | official | Waven game text, the text about the goddess Feca in the Temple of Scriptures ([Waven](https://www.waven-game.com)) |
+| 6 | Fecas have been without their goddess since she went missing. They used to count on her as a firm support | [[Fecas]], [[Feca (god)\|Feca]] | Unknown | 1010 | official | Waven game text, the text about the goddess Feca in the Temple of Scriptures (game files, no web page) |
 
 ## Documents
 
@@ -118,5 +118,5 @@ None found.
 - [Feca's Shield](https://api.dofusdb.fr/documents/217) (DOFUS book, via DofusDB): used in the facts table
 - [French Krosmoz wiki: Fecas](https://krosmoz.fandom.com/fr/wiki/F%C3%A9cas): used in the facts table
 - [English WAKFU wiki: Fecas](https://wakfu.fandom.com/wiki/Feca): used for names and context
-- Waven game text, the text about the goddess Feca in the Temple of Scriptures ([Waven](https://www.waven-game.com))
+- Waven game text, the text about the goddess Feca in the Temple of Scriptures (game files, no web page)
 - KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

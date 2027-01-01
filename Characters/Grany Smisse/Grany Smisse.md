@@ -71,7 +71,7 @@ in_dofus: not checked
 | 3 | Takes a Shushu and grows into a beast for a while | [[Grany Smisse\|Grany]] | Greed | 982 | reported | [Wakfu wiki: Grany Smisse](https://wakfu.fandom.com/wiki/Grany_Smisse) |
 | 4 | Is swallowed by the monster [[Anathar]] releases | [[Anathar]] | Unknown | 982 | reported | [Krosmoz FR wiki: Anathar](https://krosmoz.fandom.com/fr/wiki/Anathar) |
 | 5 | A notable of [[Bonta]] turned Grany into a Bow Meow, and Remington looks for a way to give him back his old shape | [[Remington Smisse]], [[Grany Smisse]] | Unknown | Unknown | official | [krosmaster.com (Ankama, archived): Remington Smisse](https://web.archive.org/web/20151122080436/http://www.krosmaster.com/fr/figurines/24-remington-smis) |
-| 6 | [[Waven]] counts this character among the [[Rogues]] | [[Grany Smisse]] | Unknown | Unknown | official | Waven game files: the class family of Grany Smisse ([Waven](https://www.waven-game.com)) |
+| 6 | [[Waven]] counts this character among the [[Rogues]] | [[Grany Smisse]] | Unknown | Unknown | official | Waven game files: the class family of Grany Smisse (game files, no web page) |
 | 7 | The brothers sit in a prison cell with Fraise, a young Eliatrope of [[Emrub]] | [[Remington Smisse]], [[Grany Smisse]], Fraise | Remington fell into his own trap | In [[Wakfu The Guardians]], second version | reported | [[Wakfu The Guardians]], second version, French game text in the files of [[ASHES]] |
 
 ## Documents
@@ -108,5 +108,5 @@ None found.
 - [Krosmoz FR wiki: Anathar](https://krosmoz.fandom.com/fr/wiki/Anathar)
 - [Wakfu wiki: Timeline](https://wakfu.fandom.com/wiki/Timeline)
 - [krosmaster.com (Ankama, archived): Remington Smisse](https://web.archive.org/web/20151122080436/http://www.krosmaster.com/fr/figurines/24-remington-smis)
-- Waven game files: the class family of Grany Smisse ([Waven](https://www.waven-game.com))
+- Waven game files: the class family of Grany Smisse (game files, no web page)
 - KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))

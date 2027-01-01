@@ -21,6 +21,12 @@ summary: "Ogrest was a failed experiment and still the pride of his maker"
 
 > The video shown to new heroes. It says a little more about [[Ogrest]] than the opening video.
 
+## What happened before
+
+New players see this video at the start of their first lessons. It tells of the same events as [[WAKFU - The opening video]]: the six Dofus, [[Ogrest]] and the flood, which is called [[Ogrest's Chaos]]. It adds where Ogrest comes from. The alchemist [[Otomai]] made him, but the video only says "his creator".
+
+It also leads to the place where the player begins. The adventurers who attack [[Mount Zinit]] die, and their souls go to an island in the sky. Souls get a new body in such a place: see [[Incarnam]].
+
 ## What is said
 
 The video has no named speaker. The words come from its own subtitles.

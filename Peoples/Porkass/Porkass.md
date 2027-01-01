@@ -84,8 +84,8 @@ In [[Krosmaga]] the player is a god and summons them with cards.
 | 7 | The Porco Rustos are nomads who camp in the open until they seize lands they like, as happened south of [[Amakna]] | [[Porkass]] | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, talk of a guide in the Dragon Pig maze ([DOFUS](https://www.dofus.com/)) |
 | 8 | The Porcos worship the [[Dragon Pig]] as their god, in a cult run by a Sorcerer Shonouh (French) whose identity nobody knows | [[Porkass]], [[Dragon Pig]], Shonouh | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, talk of a guide in the Dragon Pig maze ([DOFUS](https://www.dofus.com/)) |
 | 9 | The Porcos hold the Mush Mushes to be minor gods; their cult’s emblem is Ougaa, a minor god with a mushroom head, with altars across the continent | [[Porkass]], Ougaa | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, talk of a guide in the Dragon Pig maze ([DOFUS](https://www.dofus.com/)) |
-| 10 | On Pig Island the Pigs have an emperor called Goetta, an empress called Galantine and a princess, and fight against [[Bonta]] | [[Porkass]] | Unknown | Waven era, about 1010 | official | Waven game text, names and talks on Pig Island ([Waven](https://www.waven-game.com)) |
-| 11 | Pigs are said to have built a temple for the [[Dragon Pig]], called Hamm, on a small island, [[Hamm's Sanctuary]] | [[Porkass]], [[Dragon Pig]] | To honour him | Waven era, about 1010 | official | Waven game text, the quest Dragon Pig Temple ([Waven](https://www.waven-game.com)) |
+| 10 | On Pig Island the Pigs have an emperor called Goetta, an empress called Galantine and a princess, and fight against [[Bonta]] | [[Porkass]] | Unknown | Waven era, about 1010 | official | Waven game text, names and talks on Pig Island (game files, no web page) |
+| 11 | Pigs are said to have built a temple for the [[Dragon Pig]], called Hamm, on a small island, [[Hamm's Sanctuary]] | [[Porkass]], [[Dragon Pig]] | To honour him | Waven era, about 1010 | official | Waven game text, the quest Dragon Pig Temple (game files, no web page) |
 
 ## Names and translations
 

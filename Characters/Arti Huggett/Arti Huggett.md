@@ -60,7 +60,7 @@ He takes his Gobball to a contest whose winner is mated with the Gobbewes of the
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | He takes his Gobball to a contest whose winner is mated with the Gobbewes of the region | [[Arti Huggett]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Gobbeauty Contest and its talks ([Waven](https://www.waven-game.com)) |
+| 1 | He takes his Gobball to a contest whose winner is mated with the Gobbewes of the region | [[Arti Huggett]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Gobbeauty Contest and its talks (game files, no web page) |
 
 ## Names and translations
 
@@ -84,4 +84,4 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, the quest Gobbeauty Contest and its talks ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, the quest Gobbeauty Contest and its talks (game files, no web page)

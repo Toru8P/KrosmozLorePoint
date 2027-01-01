@@ -21,6 +21,10 @@ summary: "How the game itself sums up the Chaos and the search for the Chosen On
 
 > The video that opens the game. In a little over a minute it tells why the world is under water and what a hero can do about it.
 
+## What happened before
+
+The video plays before the game starts, so it explains the world to somebody who knows nothing yet. WAKFU takes place after a great flood. [[Ogrest]], a young ogre, had brought together the six Dofus, dragon eggs of great power. This age of storms and floods is called [[Ogrest's Chaos]]. He now lives on [[Mount Zinit]], the highest mountain, and the player's hero is one of many who want to end the disaster.
+
 ## What is said
 
 The video has no named speaker. The words come from its own subtitles.

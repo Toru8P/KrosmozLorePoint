@@ -60,7 +60,7 @@ Anja wants to show her sister [[Valia]] what the work for [[Don Santo]] does to 
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
-| 1 | Anja wants to show her sister [[Valia]] what the work for [[Don Santo]] does to the [[Tofus]] | [[Anja]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Tofu Island ([Waven](https://www.waven-game.com)) |
+| 1 | Anja wants to show her sister [[Valia]] what the work for [[Don Santo]] does to the [[Tofus]] | [[Anja]] | Unknown | Waven era, about 1010 | official | Waven game text, talks on Tofu Island (game files, no web page) |
 
 ## Names and translations
 
@@ -84,4 +84,4 @@ None found.
 
 ## Sources
 
-- Waven game text in English and French, talks on Tofu Island ([Waven](https://www.waven-game.com))
+- Waven game text in English and French, talks on Tofu Island (game files, no web page)
