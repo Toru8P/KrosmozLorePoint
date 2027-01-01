@@ -3994,6 +3994,7 @@ Mostly texts from the game files, which have no web page of their own. `through 
 | DOFUS 1.24 (July 2008) game text, spells named after Djaul (no description of where they are used) | **missing** | [[Djaul]] |
 | DOFUS 1.24 (July 2008) game text, spells named after Hécate (no description of where they are used) | **missing** | [[Hecate]] |
 | DOFUS 1.24 (July 2008) game text, spells named after Silouate (no description of where they are used) | **missing** | [[Silouate]] |
+| DOFUS 2.7.6 (August 2012) game text in French and English, the quest in the journal (game files, no web page) | game files, no web page | [[A Bear in the Gobballs' House (quest)]], [[A Dark Power (quest)]], [[A Difficult Choice (quest)]], [[A Friend Who Doesn't Have Your Best Interests at Heart (quest)]], [[A Frosty Mayor (quest)]], [[A Game of Hide and Seek (quest)]], [[A Gift Worthy of a Turtle (quest)]], [[A Manishian Conflict (quest)]], [[A Muddy Joke (quest)]], [[A Pwincely Wedding (quest)]], [[A Remedy for All Ills (quest)]], [[A Soft-Shelled Turtle (quest)]], [[A Statuesque Addiction (quest)]], [[A Tempting Tumour (quest)]], [[A Torturous Enquiry - Confrontation (quest)]], [[A Torturous Enquiry - Identification (quest)]], [[A Torturous Enquiry - Investigation (quest)]], [[A Torturous Enquiry - Resolution (quest)]], [[A Volcano Subsides (quest)]], [[A Walk Along the Quays (quest)]], [[Acidrik Gutsplitter's Book (quest)]], [[Acute Paranoia (quest)]], [[All Roads Lead to Rum (quest)]], [[All's Well That Ends, Well, with a Beer (quest)]], [[Ambiguous Ambition (quest)]], [[An Eca Never Flips (quest)]], [[An Eternal Harvest (quest)]], [[An Interesting Rumour (quest)]], [[Antiroyalist (quest)]], [[Apprenticeship - Dark Apprentice (quest)]], [[Apprenticeship - Dark Spy (quest)]], [[Apprenticeship - Enlightened Apprentice (quest)]], [[Apprenticeship - Follower of Pain (quest)]], [[Apprenticeship - Follower of Writing (quest)]], [[Apprenticeship - Knife Fighter (quest)]], [[Apprenticeship - Knight of Despair (quest)]], [[Apprenticeship - Knight of Hope (quest)]], [[Apprenticeship - Renegade Hunter (quest)]], [[Apprenticeship - Silent Spy (quest)]], [[Apprenticeship - Soul Hunter (quest)]], [[Apprenticeship - Squire (quest)]], [[Are Orders Orders (quest)]], [[Assault on the Patrol (quest)]], [[Assault on Wa Castle (quest)]], [[Astrubian Rumours (quest)]], [[At Danathor's Service (quest)]], [[Bank Robbing, Rogue Style (quest)]], [[Be Fecaful! My Herd! (quest)]], [[Bemused Suze Has Lost Her Bow Meow (quest)]], [[Beware of the Beast! (quest)]], [[Black Cat, White Cat (quest)]], [[Blood Above, Blood Below (quest)]], [[Bop a Roach (quest)]], [[Brakmar's Gone Too Far (quest)]], [[Breaking the Ice (quest)]], [[Burglary (quest)]], [[Bushwhacking, or Not! (quest)]], [[But Why Is He So Mean (quest)]], [[By a Whisker (quest)]], [[By Hook or by Crook (quest)]], [[By the Skin of Your Teeth (quest)]], [[Calm Down! (quest)]], [[Capture (quest)]], [[Castaway Island (quest)]], [[Catch the Spy! (quest)]], [[Cereal Killer (quest)]], [[Coming Across a Beak (quest)]], [[Confrontation! (quest)]], [[Counter-Spy (quest)]], [[Creature from the Blue Lagoon (quest)]], [[Crypt Tonight (quest)]], [[Cum Grano Salis (quest)]], [[Defensive Preparation (quest)]], [[Delayed Attack (quest)]], [[Destiny (quest)]], [[Devotion to Eugor (quest)]], [[Devotion to Oktapodas (quest)]], [[Don't Judge a Book by Its Cover (quest)]], [[Don't Let the Son Go Down - Bonta (quest)]], [[Don't Let the Son Go Down - Brakmar (quest)]], [[Ellie Who Ellie Mental (quest)]], [[Emi's Ears (quest)]], [[Emissary of the King (quest)]], [[Entomological Souvenirs (quest)]], [[Epic Beard, Man (quest)]], [[Equip the Garrison (quest)]], [[Fate (quest)]], [[First Time in Brakmar (quest)]], [[Fishing in Frozen Waters (quest)]], [[Fishing with Mel (quest)]], [[Flower Power (quest)]], [[Forged in a Bet, True to the Ecaflip Way (quest)]], [[Full Contact (quest)]], [[Futuramakna (quest)]], [[Gin 'n' Ticks (quest)]], [[Go with the Flow (quest)]], [[Goblins of the Workshop (quest)]], [[Gobrator Vibrates for Pinkgob (quest)]], [[Grease Is the Word (quest)]], [[Gromeo and Julie (quest)]], [[Handygirl (quest)]], [[He Wants to Be Buried at Sea (quest)]], [[Holbaid's Fury (quest)]], [[Hot P.A.N.T.S (quest)]], [[House Hunting (quest)]], [[Humanitarian Convoy (quest)]], [[In Search of A Lost Time (quest)]], [[In Search of Al Ive (quest)]], [[In Search of the Missing Enus (quest)]], [[In Sphincter Cell's Shoes (quest)]], [[Information for a Real Traitor (quest)]], [[Instant Delivery (quest)]], [[Investigation on Moon (quest)]], [[Is Danathor Wrong (quest)]], [[It's for Cutting, Dear (quest)]], [[Just Call Me Poison (quest)]], [[Kain Dharyn's Crystal (quest)]], [[Kamas Make the World Go Round (quest)]], [[Lack of Mussels (quest)]], [[Lavomatic (quest)]], [[Lenald Legend (quest)]], [[Let's Go for a Walk in the Woods (quest)]], [[Life After Death (quest)]], [[Like Brakmarians Do (quest)]], [[Litol Goblait the Goblinmagus (quest)]], [[Little Father Kwismas (quest)]], [[Lord of the Rings (quest)]], [[Lost Memories (quest)]], [[Low-Cost Heating (quest)]], [[Lyeno, Treechnid Against His Will (quest)]], [[Lykhen's Lament (quest)]], [[Magnanimity (quest)]], [[Masqueraider Babali and the 40 Rogues (quest)]], [[Maya the Bee-Autiful (quest)]], [[Metamoooorphosis! (quest)]], [[Mighty Militiaman (quest)]], [[Modern Warrior - Special Tactics (quest)]], [[Moment of Truth (quest)]], [[Moon Island Investigations (quest)]], [[Murder Mostly Foul (quest)]], [[Mysteries in Pandala (quest)]], [[Nowa's Ark (quest)]], [[On the Trail of the Dofus (quest)]], [[Operation Commando (quest)]], [[Pandala - An Island Like No Other (quest)]], [[Pandala - Its Fresh Air (quest)]], [[Pandala - Its Goddess (quest)]], [[Pandavignon (quest)]], [[Pandawushuka Follower (quest)]], [[Party Pooper (quest)]], [[Pinta Gone Wants to Fill Himself with Bwork Beer (quest)]], [[Please Sir, Can I Have Some More (quest)]], [[Pot, Double Agent (quest)]], [[Priority to the Documents (quest)]], [[Proud to Be a Pandawa (quest)]], [[Pwince Chawming (quest)]], [[Red-Handed (quest)]], [[Return of the Jetty (quest)]], [[Rogue Guide (quest)]], [[Saint in Body and Spirit (quest)]], [[Salad Days Revisited (quest)]], [[Santho's Lies (quest)]], [[Second-Rate Task (quest)]], [[See Dark Vlad and Live (quest)]], [[Seven Bandits (quest)]], [[Slaughter in the Plains (quest)]], [[Softly, Softly (quest)]], [[Sowing's So In (quest)]], [[Strange Encounter of the First Kind (quest)]], [[Strange Springs (quest)]], [[Supply Depot (quest)]], [[Tarada Bay's Secret (quest)]], [[Temporary Death (quest)]], [[Terra Cogita's Manuscript (quest)]], [[The Angel Gobriel (quest)]], [[The Anonymous Letter (quest)]], [[The Birth of a Kingdom (quest)]], [[The Crystal Trance (quest)]], [[The Death of Rimaraf (quest)]], [[The Divine Child (quest)]], [[The Drink of Champions (quest)]], [[The Frigominable Snowman (quest)]], [[The Future's Made of Trool Dung (quest)]], [[The Grafioze Curse (quest)]], [[The Hunt for Red Octolliard (quest)]], [[The Ice Foundry (quest)]], [[The Icefields (quest)]], [[The Illness (quest)]], [[The Key to Success (quest)]], [[The Kwismas Shops (quest)]], [[The Kwismas Stars (quest)]], [[The L.O. Peril (quest)]], [[The Lost Woman (quest)]], [[The March of the Emperor (quest)]], [[The Militiaman's New Clothes (quest)]], [[The Panta Maria's Treasure (quest)]], [[The Pirate of Men's Pants (quest)]], [[The Plant Dissension (quest)]], [[The Port Salutes (quest)]], [[The Priest and Menalt's Head (quest)]], [[The Primitive Cemetery (quest)]], [[The Relics of Ryzsun (quest)]], [[The Relics of Setsun (quest)]], [[The Seeds of Discord (quest)]], [[The Smith (quest)]], [[The Smith with Two Left Hands (quest)]], [[The Spy That Keeps On Giving (quest)]], [[The Subterfuge of the Horn (quest)]], [[The Survivors of Frigost (quest)]], [[The Thwee Kings' Rough Deal (quest)]], [[The Tsog Ghost (quest)]], [[The Vaccine Monologues (quest)]], [[There's Always Someone More Roguish Than You (quest)]], [[There's One Mole Too Many in My Astrub (quest)]], [[They Call Me Snail (quest)]], [[Thunderheart (quest)]], [[To Betray, or not to Betray - That Is the Question (quest)]], [[Topside Down (quest)]], [[Trool Fair Suspected (quest)]], [[Tyler Rose, Tyler Rose, Oh! (quest)]], [[Up Hill and Down Dale (quest)]], [[Uprising Damp (quest)]], [[Use of Strength (quest)]], [[Usuwpation of Identity (quest)]], [[Volcanic Activities (quest)]], [[Walky Talky Hawky (quest)]], [[Welcome to Frigost (quest)]], [[Welcome to the Krazybwork Saloon (quest)]], [[Well I'll be! (quest)]], [[What Shall We Do with the Drunken Sailor (quest)]], [[When Threats Don't Work (quest)]], [[Where Did the 7th Company Go (quest)]], [[Whipping Boy (quest)]], [[Who Benefits from the Mastogob (quest)]], [[Who Framed the Wabbit (quest)]], [[Woyal Suite (quest)]], [[X for Xephires (quest)]], [[Zaap Away! (quest)]], [[Zam to the Slaughter (quest)]] |
 | DOFUS 2.7.6 (August 2012) game text in Russian (Mail.Ru), compared with the French and English (game files, no web page) | game files, no web page | [[Akornaddict the Squirrel]], [[Allisteria]], [[Asselo]], [[Assembly of the Protectors of the Months]], [[Az le Tech]], [[Bearendizer]], [[Bob the Enutrof]], [[Captain Haddock'n'roll]], [[Daggero]], [[Discovery of Vulkania]], [[Dremoan]], [[Dyhas]], [[Flasho]], [[Fuji Snowfoux]], [[Herdegrize]], [[Jeff Stobbs]], [[Kolosso]], [[Kroula]], [[Marzwel the Goblin]], [[Mastoslob]], [[Mister Penguin]], [[Musha the Oni]], [[Nomarow Transplent]], [[Pirate Bhey]], [[Rok Gnorok]], [[Santho family]], [[Stellia Blutzell]], [[Sylpester]], [[Terra Bitya]], [[The Masked Avenger]], [[The YeCh'Ti]], [[Tyler Dendur]], [[Vinnie the Bearbarian]], [[Xephires]], [[Zam Bono]] |
 | DOFUS 2.7.6 (August 2012) game text, book of the class Eniripsa (game files, no web page) | game files, no web page | [[Eniripsa (god)]] |
 | DOFUS 2.7.6 (August 2012) game text, book of the class Osamodas (game files, no web page) | game files, no web page | [[Osamodas (god)]] |
@@ -4066,79 +4067,246 @@ Mostly texts from the game files, which have no web page of their own. `through 
 | DOFUS 2.7.6 (August 2012) game text, quest “Hot P.A.N.T.S.” (game files, no web page) | game files, no web page | [[Sylpester]] |
 | DOFUS 2.7.6 (August 2012) game text, quest “Strange Encounter of the First Kind” (game files, no web page) | game files, no web page | [[Xephires]] |
 | DOFUS 2.7.6 (August 2012) game text, quest “Zam to the Slaughter” (game files, no web page) | game files, no web page | [[Zam Bono]] |
-| DOFUS 2.7.6 (August 2012) game text, talk of Acidrik Gutsplitter (game files, no web page) | game files, no web page | [[Acidrik Fenlapanse]], [[Herdegrize]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Abrazelon Sixgriffe (game files, no web page) | game files, no web page | [[A Bear in the Gobballs' House (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Acidrik Gutsplitter (game files, no web page) | game files, no web page | [[Acidrik Fenlapanse]], [[Acidrik Gutsplitter's Book (quest)]], [[Herdegrize]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Acidrik Gutsplitter, Nistracolamus (game files, no web page) | game files, no web page | [[Saint in Body and Spirit (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Acidrik Gutsplitter, Oz Dralett (game files, no web page) | game files, no web page | [[All's Well That Ends, Well, with a Beer (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Adelaide, Petrified Lumberjack, Moutou Louse, Father Deepboar (game files, no web page) | game files, no web page | [[Supply Depot (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Adrienne (game files, no web page) | game files, no web page | [[The Drink of Champions (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Adrienne, Blimpboa (game files, no web page) | game files, no web page | [[Go with the Flow (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Adrienne, Docker Hiseze, Blimpboa (game files, no web page) | game files, no web page | [[Breaking the Ice (quest)]] |
 | DOFUS 2.7.6 (August 2012) game text, talk of Al Ive (game files, no web page) | game files, no web page | [[Frigost Island]] |
-| DOFUS 2.7.6 (August 2012) game text, talk of Alberta Borida (game files, no web page) | game files, no web page | [[Foggernauts]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Albert Lioz, Maya (game files, no web page) | game files, no web page | [[Maya the Bee-Autiful (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Alberta Borida (game files, no web page) | game files, no web page | [[Devotion to Oktapodas (quest)]], [[Foggernauts]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Alberta Borida, Ness Lok, Bish Fone, Ygat Chouse (game files, no web page) | game files, no web page | [[Creature from the Blue Lagoon (quest)]] |
 | DOFUS 2.7.6 (August 2012) game text, talk of Allisteria (game files, no web page) | game files, no web page | [[Allisteria]] |
-| DOFUS 2.7.6 (August 2012) game text, talk of Amayiro (game files, no web page) | game files, no web page | [[Xephires]] |
-| DOFUS 2.7.6 (August 2012) game text, talk of Asselo (game files, no web page) | game files, no web page | [[Asselo]], [[Kallishindri]], [[Nileza]] |
-| DOFUS 2.7.6 (August 2012) game text, talk of Babali (game files, no web page) | game files, no web page | [[Masqueraiders]], [[Zam Bono]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Allisteria, Fallanster (game files, no web page) | game files, no web page | [[Be Fecaful! My Herd! (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Amayiro (game files, no web page) | game files, no web page | [[An Eca Never Flips (quest)]], [[An Interesting Rumour (quest)]], [[Assault on the Patrol (quest)]], [[Assault on Wa Castle (quest)]], [[Capture (quest)]], [[Delayed Attack (quest)]], [[Destiny (quest)]], [[First Time in Brakmar (quest)]], [[Pot, Double Agent (quest)]], [[Red-Handed (quest)]], [[The Militiaman's New Clothes (quest)]], [[The Port Salutes (quest)]], [[The Subterfuge of the Horn (quest)]], [[The Tsog Ghost (quest)]], [[Topside Down (quest)]], [[Trool Fair Suspected (quest)]], [[Xephires]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Amayiro, Colonel Lyeno, Larry Poller (game files, no web page) | game files, no web page | [[Lyeno, Treechnid Against His Will (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Amayiro, Danathor (game files, no web page) | game files, no web page | [[Catch the Spy! (quest)]], [[The Death of Rimaraf (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Amayiro, Elturt (game files, no web page) | game files, no web page | [[Moon Island Investigations (quest)]], [[Softly, Softly (quest)]], [[Walky Talky Hawky (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Amayiro, Hersa Dark Claw (game files, no web page) | game files, no web page | [[Black Cat, White Cat (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Amayiro, Hersa Dark Claw, Grimpil (game files, no web page) | game files, no web page | [[Bushwhacking, or Not! (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Amayiro, Innkeeper Bagrutte (game files, no web page) | game files, no web page | [[Well I'll be! (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Amayiro, Justfa Lafs, Gomery Mont (game files, no web page) | game files, no web page | [[Modern Warrior - Special Tactics (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Amayiro, Kosuke Ichazum, Danathor (game files, no web page) | game files, no web page | [[Equip the Garrison (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Amayiro, Magus Ax (game files, no web page) | game files, no web page | [[A Dark Power (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Amayiro, Milone Corichel, Warrior Bishom Pot (game files, no web page) | game files, no web page | [[Brakmar's Gone Too Far (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Amayiro, Nara (game files, no web page) | game files, no web page | [[A Game of Hide and Seek (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Amayiro, Rigal Hookhand (game files, no web page) | game files, no web page | [[Whipping Boy (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Amayiro, Spy on the run (game files, no web page) | game files, no web page | [[The Hunt for Red Octolliard (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Amayiro, Ture Inge (game files, no web page) | game files, no web page | [[Please Sir, Can I Have Some More (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Amayiro, Zeurg (game files, no web page) | game files, no web page | [[Holbaid's Fury (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Asselo (game files, no web page) | game files, no web page | [[Asselo]], [[Kallishindri]], [[Nileza]], [[The Crystal Trance (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Assistant Shaman, Shaman Surivitna (game files, no web page) | game files, no web page | [[Proud to Be a Pandawa (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Babali (game files, no web page) | game files, no web page | [[Masqueraider Babali and the 40 Rogues (quest)]], [[Masqueraiders]], [[Zam Bono]] |
 | DOFUS 2.7.6 (August 2012) game text, talk of Bambelle (game files, no web page) | game files, no web page | [[Freezing of Frigost]] |
-| DOFUS 2.7.6 (August 2012) game text, talk of Bapapa (game files, no web page) | game files, no web page | [[Fallanster]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Bapapa (game files, no web page) | game files, no web page | [[Bank Robbing, Rogue Style (quest)]], [[Devotion to Eugor (quest)]], [[Fallanster]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Bea Fortax, Lavaz Za (game files, no web page) | game files, no web page | [[In Search of Al Ive (quest)]] |
 | DOFUS 2.7.6 (August 2012) game text, talk of Bisale Vinlenta (game files, no web page) | game files, no web page | [[Count Harebourg]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Blimpilator (game files, no web page) | game files, no web page | [[But Why Is He So Mean (quest)]], [[The Key to Success (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Blimpilator, Balt Hasaw (game files, no web page) | game files, no web page | [[Grease Is the Word (quest)]] |
 | DOFUS 2.7.6 (August 2012) game text, talk of Bob the Enutrof (game files, no web page) | game files, no web page | [[Bob the Enutrof]], [[Captain Haddock'n'roll]], [[Otomai Island]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Brett Ernal (game files, no web page) | game files, no web page | [[Temporary Death (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Bworknroll (game files, no web page) | game files, no web page | [[Lack of Mussels (quest)]] |
 | DOFUS 2.7.6 (August 2012) game text, talk of Cabotine's Ghost (game files, no web page) | game files, no web page | [[Cabotine]] |
-| DOFUS 2.7.6 (August 2012) game text, talk of Captain Haddock'n'roll (game files, no web page) | game files, no web page | [[Captain Haddock'n'roll]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Captain Ardier (game files, no web page) | game files, no web page | [[The Icefields (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Captain Haddock'n'roll (game files, no web page) | game files, no web page | [[Captain Haddock'n'roll]], [[Castaway Island (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Chief Anbifketf, Red Richard, Grimmben (game files, no web page) | game files, no web page | [[Let's Go for a Walk in the Woods (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Chief YeCh'Ti Hunter (game files, no web page) | game files, no web page | [[The Frigominable Snowman (quest)]] |
 | DOFUS 2.7.6 (August 2012) game text, talk of Corpstive (game files, no web page) | game files, no web page | [[Freezing of Frigost]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Corpstive, Ghislaine (game files, no web page) | game files, no web page | [[By the Skin of Your Teeth (quest)]] |
 | DOFUS 2.7.6 (August 2012) game text, talk of Counsellor Boyowa (game files, no web page) | game files, no web page | [[Grandapan]] |
-| DOFUS 2.7.6 (August 2012) game text, talk of Danathor (game files, no web page) | game files, no web page | [[Danathor]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Counsellor Yse Vewybad (game files, no web page) | game files, no web page | [[Rogue Guide (quest)]], [[To Betray, or not to Betray - That Is the Question (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Counsellor Yse Vewybad, Zeven Dubleho (game files, no web page) | game files, no web page | [[Crypt Tonight (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Damar, Valy Domidat (game files, no web page) | game files, no web page | [[Fishing in Frozen Waters (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Danaida, Laura (game files, no web page) | game files, no web page | [[It's for Cutting, Dear (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Danathor (game files, no web page) | game files, no web page | [[At Danathor's Service (quest)]], [[Danathor]], [[Is Danathor Wrong (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Danathor, Jibworknouille, Pol Dullbow (game files, no web page) | game files, no web page | [[Ambiguous Ambition (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Danathor, Touh Flowa, Pol Dullbow (game files, no web page) | game files, no web page | [[The Grafioze Curse (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Dark Vlad, Ronald the Wise Lenald, Wanald the wise Lenald (game files, no web page) | game files, no web page | [[See Dark Vlad and Live (quest)]] |
 | DOFUS 2.7.6 (August 2012) game text, talk of Disciple of Djaul (game files, no web page) | game files, no web page | [[Djaul]], [[Kwismas Island]] |
 | DOFUS 2.7.6 (August 2012) game text, talk of Divad Dleifrepok (game files, no web page) | game files, no web page | [[Assembly of the Protectors of the Months]], [[Maimane]], [[Terra Bitya]] |
-| DOFUS 2.7.6 (August 2012) game text, talk of Domen (game files, no web page) | game files, no web page | [[Domen]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Divad Dleifrepok, Soul of Terra Bitya (game files, no web page) | game files, no web page | [[Apprenticeship - Dark Apprentice (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Docker Hiseze (game files, no web page) | game files, no web page | [[What Shall We Do with the Drunken Sailor (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Doctor Morose, Marguerite Morose (game files, no web page) | game files, no web page | [[The Lost Woman (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Doctor Niwrad, Docker Hiseze (game files, no web page) | game files, no web page | [[Metamoooorphosis! (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Domen (game files, no web page) | game files, no web page | [[A Difficult Choice (quest)]], [[Domen]] |
 | DOFUS 2.7.6 (August 2012) game text, talk of Dragonsly (game files, no web page) | game files, no web page | [[Amakna]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Ebru Of El (game files, no web page) | game files, no web page | [[Apprenticeship - Renegade Hunter (quest)]] |
 | DOFUS 2.7.6 (August 2012) game text, talk of Ebru Of El (only in the French text) (game files, no web page) | game files, no web page | [[Sumens]] |
-| DOFUS 2.7.6 (August 2012) game text, talk of Elviana Tirips (game files, no web page) | game files, no web page | [[Assembly of the Protectors of the Months]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Ebru Of El, Fidji Merline (game files, no web page) | game files, no web page | [[Apprenticeship - Silent Spy (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Elviana Tirips (game files, no web page) | game files, no web page | [[Apprenticeship - Enlightened Apprentice (quest)]], [[Apprenticeship - Follower of Writing (quest)]], [[Assembly of the Protectors of the Months]] |
 | DOFUS 2.7.6 (August 2012) game text, talk of Elviana Tirips, who reads from an old book (only in the French text) (game files, no web page) | game files, no web page | [[Dardondakal]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Emia Elliesol, Dragonsly (game files, no web page) | game files, no web page | [[Santho's Lies (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Emia Elliesol, Magus Ax (game files, no web page) | game files, no web page | [[Uprising Damp (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Emia Elliesol, Magus Ax, Fuu Yie (game files, no web page) | game files, no web page | [[Cereal Killer (quest)]] |
 | DOFUS 2.7.6 (August 2012) game text, talk of Erika Barley (game files, no web page) | game files, no web page | [[Foggernauts]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Erty Trapchet, Three-Flower (game files, no web page) | game files, no web page | [[The Plant Dissension (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Fallanster, Adviser Arky (game files, no web page) | game files, no web page | [[Astrubian Rumours (quest)]] |
 | DOFUS 2.7.6 (August 2012) game text, talk of Fixou the Fox (game files, no web page) | game files, no web page | [[Wabbit invasion of Lenald Island]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Francky, Jean-Pierre Kofkof, Valy Domidat (game files, no web page) | game files, no web page | [[Handygirl (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Fred Handed, Kack Handed (game files, no web page) | game files, no web page | [[He Wants to Be Buried at Sea (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Gas Pawd, Blimpilator (game files, no web page) | game files, no web page | [[The Thwee Kings' Rough Deal (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Gasdaure, Wilde Pyrite (game files, no web page) | game files, no web page | [[In Search of the Missing Enus (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of George Segrob (game files, no web page) | game files, no web page | [[The Birth of a Kingdom (quest)]] |
 | DOFUS 2.7.6 (August 2012) game text, talk of Giles Vern (game files, no web page) | game files, no web page | [[Foggernauts]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Gobatchef (game files, no web page) | game files, no web page | [[Goblins of the Workshop (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Gobrator, Pinkgob, Bworkcine (game files, no web page) | game files, no web page | [[Gobrator Vibrates for Pinkgob (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Gobriel (game files, no web page) | game files, no web page | [[The Angel Gobriel (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Grace Malcean, Hata Marie, Cabotine's Ghost (game files, no web page) | game files, no web page | [[Don't Let the Son Go Down - Bonta (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Grandapan, Assistant Shaman, Ronald the Wise Lenald, Master of Akwadala (game files, no web page) | game files, no web page | [[Pandala - Its Goddess (quest)]] |
 | DOFUS 2.7.6 (August 2012) game text, talk of Grizmine (game files, no web page) | game files, no web page | [[Nosilla Budois]] |
 | DOFUS 2.7.6 (August 2012) game text, talk of Hairader (game files, no web page) | game files, no web page | [[Masqueraiders]] |
 | DOFUS 2.7.6 (August 2012) game text, talk of Harry Stottel (game files, no web page) | game files, no web page | [[Goultard]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Harry Stottel, Lethaline Sigisbul (game files, no web page) | game files, no web page | [[The Divine Child (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Hector Kwismas (game files, no web page) | game files, no web page | [[Little Father Kwismas (quest)]] |
 | DOFUS 2.7.6 (August 2012) game text, talk of Heike Holo (game files, no web page) | game files, no web page | [[Santho family]] |
 | DOFUS 2.7.6 (August 2012) game text, talk of Herb Cut (game files, no web page) | game files, no web page | [[The YeCh'Ti]] |
 | DOFUS 2.7.6 (August 2012) game text, talk of Herdegrize (game files, no web page) | game files, no web page | [[Herdegrize]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Herr Peece (game files, no web page) | game files, no web page | [[Blood Above, Blood Below (quest)]], [[Emi's Ears (quest)]], [[The Illness (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Herr Peece, Cap'n Tankerous (game files, no web page) | game files, no web page | [[The Vaccine Monologues (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Herr Peece, Clarisse Tocate, Albert Lioz (game files, no web page) | game files, no web page | [[Humanitarian Convoy (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Herr Peece, Lavaz Za, Asselo (game files, no web page) | game files, no web page | [[A Remedy for All Ills (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Het Dawa, Pandale Soft, Phil Arthur (game files, no web page) | game files, no web page | [[A Statuesque Addiction (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Hippolyte Thermia, Plinee the Elder, Cap'n Tankerous, Jamie Coggut (game files, no web page) | game files, no web page | [[Low-Cost Heating (quest)]] |
 | DOFUS 2.7.6 (August 2012) game text, talk of Hugo Frost (game files, no web page) | game files, no web page | [[Cantile]] |
-| DOFUS 2.7.6 (August 2012) game text, talk of Isgrate Giftoyu (game files, no web page) | game files, no web page | [[Allister]] |
-| DOFUS 2.7.6 (August 2012) game text, talk of Jeff Stobbs (game files, no web page) | game files, no web page | [[Herdegrize]], [[Jeff Stobbs]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Isgrate Giftoyu (game files, no web page) | game files, no web page | [[Allister]], [[Flower Power (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Ivan Hartvigg (game files, no web page) | game files, no web page | [[Lost Memories (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Jeff Stobbs (game files, no web page) | game files, no web page | [[Herdegrize]], [[In Search of A Lost Time (quest)]], [[Jeff Stobbs]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Joe Stonefiddler, Howard the Yeahbutno, Mon'Hawt'Wit' (game files, no web page) | game files, no web page | [[There's One Mole Too Many in My Astrub (quest)]] |
 | DOFUS 2.7.6 (August 2012) game text, talk of John Lorke (game files, no web page) | game files, no web page | [[Rediscovery of Frigost]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of José Bovey, Herb Cut, Ernest Laye, Clarice Peseay (game files, no web page) | game files, no web page | [[Who Benefits from the Mastogob (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of José Bovey, Oshimo, Wogew the Hewmit (game files, no web page) | game files, no web page | [[Gin 'n' Ticks (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Julie Lattecup, Gromeo Oatmenu, Lattecup Elder, Heike Holo, Robin Marimoni (game files, no web page) | game files, no web page | [[Gromeo and Julie (quest)]] |
 | DOFUS 2.7.6 (August 2012) game text, talk of Justfa Lafs (game files, no web page) | game files, no web page | [[Terra family]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Justfa Lafs, Setag, Terra Cogita (game files, no web page) | game files, no web page | [[Apprenticeship - Knight of Hope (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Kaffra Keeper (game files, no web page) | game files, no web page | [[Apprenticeship - Knight of Despair (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Kaffra Keeper, Raymond Santho (game files, no web page) | game files, no web page | [[Apprenticeship - Knife Fighter (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Ken Tucky (game files, no web page) | game files, no web page | [[The March of the Emperor (quest)]] |
 | DOFUS 2.7.6 (August 2012) game text, talk of Kimiya (game files, no web page) | game files, no web page | [[Otomai Island]] |
 | DOFUS 2.7.6 (August 2012) game text, talk of Kosuke Ichazum (game files, no web page) | game files, no web page | [[Danathor]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Krazybwork (game files, no web page) | game files, no web page | [[Welcome to the Krazybwork Saloon (quest)]] |
 | DOFUS 2.7.6 (August 2012) game text, talk of Kroula (game files, no web page) | game files, no web page | [[Kroula]], [[Otomai Island]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Kwartzwatch (game files, no web page) | game files, no web page | [[Futuramakna (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Larry Tutthe (game files, no web page) | game files, no web page | [[A Muddy Joke (quest)]] |
 | DOFUS 2.7.6 (August 2012) game text, talk of Lattecup Elder (game files, no web page) | game files, no web page | [[Santho family]] |
-| DOFUS 2.7.6 (August 2012) game text, talk of Lethaline Sigisbul (game files, no web page) | game files, no web page | [[Cabotine]], [[Lethaline Sigisbul]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Lavaz Za (game files, no web page) | game files, no web page | [[Lavomatic (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Leo Slayer (game files, no web page) | game files, no web page | [[The Kwismas Stars (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Lethaline Sigisbul (game files, no web page) | game files, no web page | [[Cabotine]], [[Don't Let the Son Go Down - Brakmar (quest)]], [[Lethaline Sigisbul]] |
 | DOFUS 2.7.6 (August 2012) game text, talk of Lou Bricante (game files, no web page) | game files, no web page | [[Cantile]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Lykhen Zisurvivor (game files, no web page) | game files, no web page | [[Lykhen's Lament (quest)]] |
 | DOFUS 2.7.6 (August 2012) game text, talk of Mac Gayver (game files, no web page) | game files, no web page | [[Count Harebourg]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Mac Gayver, Aurora Borealis, Valy Domidat (game files, no web page) | game files, no web page | [[The Ice Foundry (quest)]] |
 | DOFUS 2.7.6 (August 2012) game text, talk of Magus Ax (game files, no web page) | game files, no web page | [[Pouchecot]], [[Silvosse]] |
 | DOFUS 2.7.6 (August 2012) game text, talk of Magus Ax (only in the French text) (game files, no web page) | game files, no web page | [[Ilyzaelle]] |
 | DOFUS 2.7.6 (August 2012) game text, talk of Marge Gondersun (game files, no web page) | game files, no web page | [[Xephires]] |
-| DOFUS 2.7.6 (August 2012) game text, talk of Mayor Cantile (game files, no web page) | game files, no web page | [[Cantile]], [[Disappearance of Bonta and Brakmar]], [[Frigost Island]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Master of Pandawushu, Shaman Surivitna (game files, no web page) | game files, no web page | [[Pandawushuka Follower (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Master Yakasi (game files, no web page) | game files, no web page | [[On the Trail of the Dofus (quest)]], [[The Relics of Ryzsun (quest)]], [[The Relics of Setsun (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Master Yakasi, Brett Ernal (game files, no web page) | game files, no web page | [[Life After Death (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Matt Hematik, Dina Tapio, Tony Bleurgh, Captain Ebrous (game files, no web page) | game files, no web page | [[Tarada Bay's Secret (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Matt Hematik, Tony Bleurgh, Pink Punter, Owlin Mad, Nitro, Odetta Nait, Charlie Endstown-Smisse (game files, no web page) | game files, no web page | [[Thunderheart (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Mayor Cantile (game files, no web page) | game files, no web page | [[Cantile]], [[Disappearance of Bonta and Brakmar]], [[Frigost Island]], [[Full Contact (quest)]], [[The Survivors of Frigost (quest)]], [[Welcome to Frigost (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Mayor Cantile, Mousse Haka (game files, no web page) | game files, no web page | [[A Frosty Mayor (quest)]] |
 | DOFUS 2.7.6 (August 2012) game text, talk of Mel Chiow (game files, no web page) | game files, no web page | [[Kwismas Island]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Mel Chiow, Balt Hasaw (game files, no web page) | game files, no web page | [[The L.O. Peril (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Mel, Damar (game files, no web page) | game files, no web page | [[Fishing with Mel (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Meow Moew (game files, no web page) | game files, no web page | [[Forged in a Bet, True to the Ecaflip Way (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Merlinmagus Ambrosius, Mac Ronald, Raymond Santho (game files, no web page) | game files, no web page | [[Apprenticeship - Squire (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Moira, Yuan Hermetical, Asselo (game files, no web page) | game files, no web page | [[A Friend Who Doesn't Have Your Best Interests at Heart (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Moku (game files, no web page) | game files, no web page | [[Pandavignon (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Nara (game files, no web page) | game files, no web page | [[House Hunting (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Narber the Merchant, Shaman Surivitna (game files, no web page) | game files, no web page | [[Pandala - An Island Like No Other (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Nicholas Kwismas, Blimprover (game files, no web page) | game files, no web page | [[The Kwismas Shops (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Nicholas Kwismas, Shuga Kane, Michaela Winner (game files, no web page) | game files, no web page | [[All Roads Lead to Rum (quest)]] |
 | DOFUS 2.7.6 (August 2012) game text, talk of Nick (game files, no web page) | game files, no web page | [[Count Harebourg]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Nistracolamus, Arpagnagrobis (game files, no web page) | game files, no web page | [[The Priest and Menalt's Head (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Nowa, Magus Ax, Igor Ant (game files, no web page) | game files, no web page | [[Nowa's Ark (quest)]] |
 | DOFUS 2.7.6 (August 2012) game text, talk of Oli Venders (game files, no web page) | game files, no web page | [[Sadidas]] |
 | DOFUS 2.7.6 (August 2012) game text, talk of Onme Eadson (game files, no web page) | game files, no web page | [[Boundwons Village]] |
-| DOFUS 2.7.6 (August 2012) game text, talk of Oto Mustam (game files, no web page) | game files, no web page | [[Elturt]], [[Menalt]], [[Xephires]] |
-| DOFUS 2.7.6 (August 2012) game text, talk of Otomai (game files, no web page) | game files, no web page | [[Otomai]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Onme Eadson, Long John, Nicki Kerrs (game files, no web page) | game files, no web page | [[Hot P.A.N.T.S (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Oshimo, Herr Palp Itane (game files, no web page) | game files, no web page | [[Second-Rate Task (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Oshimo, Old Time Lenald (game files, no web page) | game files, no web page | [[A Gift Worthy of a Turtle (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Oto Mustam (game files, no web page) | game files, no web page | [[Are Orders Orders (quest)]], [[Elturt]], [[Fate (quest)]], [[Just Call Me Poison (quest)]], [[Like Brakmarians Do (quest)]], [[Menalt]], [[Mighty Militiaman (quest)]], [[Priority to the Documents (quest)]], [[Salad Days Revisited (quest)]], [[The Spy That Keeps On Giving (quest)]], [[They Call Me Snail (quest)]], [[Xephires]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Oto Mustam, Captain Banwana (game files, no web page) | game files, no web page | [[The Panta Maria's Treasure (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Oto Mustam, Captain Starky, Sabine (game files, no web page) | game files, no web page | [[Kain Dharyn's Crystal (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Oto Mustam, Divad Dleifrepok (game files, no web page) | game files, no web page | [[Seven Bandits (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Oto Mustam, Elturt (game files, no web page) | game files, no web page | [[Investigation on Moon (quest)]], [[Use of Strength (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Oto Mustam, Elturt, Sadida in a Bontarian cape (game files, no web page) | game files, no web page | [[Confrontation! (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Oto Mustam, Exoram (game files, no web page) | game files, no web page | [[Operation Commando (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Oto Mustam, Exoram, Innkeeper (game files, no web page) | game files, no web page | [[X for Xephires (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Oto Mustam, Harry Stottel (game files, no web page) | game files, no web page | [[A Tempting Tumour (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Oto Mustam, Innkeeper (game files, no web page) | game files, no web page | [[When Threats Don't Work (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Oto Mustam, Kaffra Keeper (game files, no web page) | game files, no web page | [[Slaughter in the Plains (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Oto Mustam, Kosuke Ichazum, Latem Sa (game files, no web page) | game files, no web page | [[The Smith with Two Left Hands (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Oto Mustam, Larry Poller (game files, no web page) | game files, no web page | [[Counter-Spy (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Oto Mustam, Milone Corichel (game files, no web page) | game files, no web page | [[Burglary (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Oto Mustam, Mulic Bere (game files, no web page) | game files, no web page | [[In Sphincter Cell's Shoes (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Oto Mustam, Mulic Bere, Elturt (game files, no web page) | game files, no web page | [[A Soft-Shelled Turtle (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Oto Mustam, Nara (game files, no web page) | game files, no web page | [[Acute Paranoia (quest)]], [[The Smith (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Oto Mustam, Pandalida (game files, no web page) | game files, no web page | [[Instant Delivery (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Oto Mustam, Petra, Burnd Nettik (game files, no web page) | game files, no web page | [[Defensive Preparation (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Oto Mustam, Roy Sigfred (game files, no web page) | game files, no web page | [[Kamas Make the World Go Round (quest)]], [[Magnanimity (quest)]], [[Murder Mostly Foul (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Oto Mustam, Xephires (game files, no web page) | game files, no web page | [[Moment of Truth (quest)]], [[Strange Encounter of the First Kind (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Otomai (game files, no web page) | game files, no web page | [[An Eternal Harvest (quest)]], [[Otomai]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Otomai's Apprentice, Jykel (game files, no web page) | game files, no web page | [[Beware of the Beast! (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Oynop (game files, no web page) | game files, no web page | [[Ellie Who Ellie Mental (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Oynop, Kimiya (game files, no web page) | game files, no web page | [[A Volcano Subsides (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Pandikaze Chief, Ronald the Wise Lenald (game files, no web page) | game files, no web page | [[Pandala - Its Fresh Air (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Paro Cabanne, Larry Poller (game files, no web page) | game files, no web page | [[The Anonymous Letter (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Phantomahawk (game files, no web page) | game files, no web page | [[The Pirate of Men's Pants (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Pinta Gone, Bworknroll (game files, no web page) | game files, no web page | [[Pinta Gone Wants to Fill Himself with Bwork Beer (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Plastic Goblait, Bworknroll (game files, no web page) | game files, no web page | [[Litol Goblait the Goblinmagus (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Poochan, Akane, Sli (game files, no web page) | game files, no web page | [[Strange Springs (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Prent, Virgil Onamaz, Cirle Drawde, Odetta Nait (game files, no web page) | game files, no web page | [[Don't Judge a Book by Its Cover (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Pwince of Wa (game files, no web page) | game files, no web page | [[Pwince Chawming (quest)]], [[Woyal Suite (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Pwince of Wa, Steward San Lavalss (game files, no web page) | game files, no web page | [[Who Framed the Wabbit (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Qwizitor Nhin (game files, no web page) | game files, no web page | [[Up Hill and Down Dale (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Raaga, Oto Mustam (game files, no web page) | game files, no web page | [[Volcanic Activities (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Raxitik (game files, no web page) | game files, no web page | [[The Future's Made of Trool Dung (quest)]] |
 | DOFUS 2.7.6 (August 2012) game text, talk of Raymond Santho (game files, no web page) | game files, no web page | [[Santho family]] |
 | DOFUS 2.7.6 (August 2012) game text, talk of Rish Claymore (game files, no web page) | game files, no web page | [[Brumen Tinctorias]], [[Disappearance of Bonta and Brakmar]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Rish Claymore, Yzua the Suspect, Tassa (game files, no web page) | game files, no web page | [[Where Did the 7th Company Go (quest)]] |
 | DOFUS 2.7.6 (August 2012) game text, talk of Robin Marimoni (game files, no web page) | game files, no web page | [[Santho family]] |
 | DOFUS 2.7.6 (August 2012) game text, talk of Ronald the Wise Lenald (game files, no web page) | game files, no web page | [[Lenalds]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Ronald the Wise Lenald, Wanald the wise Lenald (game files, no web page) | game files, no web page | [[Lenald Legend (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Saketsu (game files, no web page) | game files, no web page | [[Calm Down! (quest)]] |
 | DOFUS 2.7.6 (August 2012) game text, talk of Salah Connol (game files, no web page) | game files, no web page | [[Boundwons Village]] |
 | DOFUS 2.7.6 (August 2012) game text, talk of Setag (game files, no web page) | game files, no web page | [[Terra Bitya]], [[Terra family]] |
 | DOFUS 2.7.6 (August 2012) game text, talk of Shaman Surivitna (game files, no web page) | game files, no web page | [[Akwadala]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Shaman Surivitna, Grandapan, Ronald the Wise Lenald, Master of Akwadala (game files, no web page) | game files, no web page | [[Mysteries in Pandala (quest)]] |
 | DOFUS 2.7.6 (August 2012) game text, talk of Shika Ingalsse (game files, no web page) | game files, no web page | [[Capture of Uk'Not'Allag]], [[Ilyzaelle]] |
 | DOFUS 2.7.6 (August 2012) game text, talk of Shika Ingalsse (only in the French text) (game files, no web page) | game files, no web page | [[Ilyzaelle]] |
 | DOFUS 2.7.6 (August 2012) game text, talk of Shush Tercesasti (game files, no web page) | game files, no web page | [[Assembly of the Protectors of the Months]], [[Sumens]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Shush Tercesasti, Finche Aticus (game files, no web page) | game files, no web page | [[Apprenticeship - Dark Spy (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Shush Tercesasti, Setag (game files, no web page) | game files, no web page | [[Apprenticeship - Soul Hunter (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Snori Nairb, Bontarian Militialady, Brakmarian Militialady (game files, no web page) | game files, no web page | [[A Manishian Conflict (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Spike Izzy, Michaela Winner (game files, no web page) | game files, no web page | [[Return of the Jetty (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Steward San Lavalss (game files, no web page) | game files, no web page | [[A Pwincely Wedding (quest)]], [[Emissary of the King (quest)]] |
 | DOFUS 2.7.6 (August 2012) game text, talk of Steward San Lavalss (only in the French text) (game files, no web page) | game files, no web page | [[Ilyzaelle]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Steward San Lavalss, Father-in-Law of Wa (game files, no web page) | game files, no web page | [[By a Whisker (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Suze McGraff, Ivan Hartvigg (game files, no web page) | game files, no web page | [[Bemused Suze Has Lost Her Bow Meow (quest)]] |
 | DOFUS 2.7.6 (August 2012) game text, talk of Sylpester (game files, no web page) | game files, no web page | [[Boundwons Village]], [[Sylpester]] |
 | DOFUS 2.7.6 (August 2012) game text, talk of Syn Jorge (game files, no web page) | game files, no web page | [[Second awakening of Grozilla and Grasmera]] |
 | DOFUS 2.7.6 (August 2012) game text, talk of Terra Bitya (game files, no web page) | game files, no web page | [[Terra Bitya]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Terra Bitya, Divad Dleifrepok (game files, no web page) | game files, no web page | [[Apprenticeship - Follower of Pain (quest)]] |
 | DOFUS 2.7.6 (August 2012) game text, talk of Terra Cogita (game files, no web page) | game files, no web page | [[Terra Bitya]] |
 | DOFUS 2.7.6 (August 2012) game text, talk of the hunters of the YeCh'Ti (game files, no web page) | game files, no web page | [[The YeCh'Ti]] |
 | DOFUS 2.7.6 (August 2012) game text, talk of The Inflatable (game files, no web page) | game files, no web page | [[Sadida (god)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Tom Stone (game files, no web page) | game files, no web page | [[Lord of the Rings (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Tony Bleurgh (game files, no web page) | game files, no web page | [[A Torturous Enquiry - Identification (quest)]], [[A Torturous Enquiry - Investigation (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Tony Bleurgh, Suze McGraff, Stak, Stok, Tom Stone, Ivan Hartvigg (game files, no web page) | game files, no web page | [[A Torturous Enquiry - Confrontation (quest)]], [[A Torturous Enquiry - Resolution (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Tray Beard (game files, no web page) | game files, no web page | [[Epic Beard, Man (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Truffo (game files, no web page) | game files, no web page | [[Antiroyalist (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Vil Smisse (game files, no web page) | game files, no web page | [[Coming Across a Beak (quest)]], [[Information for a Real Traitor (quest)]], [[Party Pooper (quest)]], [[There's Always Someone More Roguish Than You (quest)]] |
 | DOFUS 2.7.6 (August 2012) game text, talk of Vil Smisse (only in the French text) (game files, no web page) | game files, no web page | [[Amayiro]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Vil Smisse, Captain Ebrous (game files, no web page) | game files, no web page | [[By Hook or by Crook (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Vil Smisse, Steward San Lavalss (game files, no web page) | game files, no web page | [[Usuwpation of Identity (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Wally Elconom (game files, no web page) | game files, no web page | [[Terra Cogita's Manuscript (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Warko Linch (game files, no web page) | game files, no web page | [[The Primitive Cemetery (quest)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Xelorat Masket (game files, no web page) | game files, no web page | [[Zaap Away! (quest)]] |
 | DOFUS 2.7.6 (August 2012) game text, talk of Xeloro Verpowered (game files, no web page) | game files, no web page | [[Nosilla Budois]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Zam Bono, Blimpilator (game files, no web page) | game files, no web page | [[Zam to the Slaughter (quest)]] |
 | DOFUS 2.7.6 (August 2012) game text, talks of Amayiro and Divad Dleifrepok (game files, no web page) | game files, no web page | [[Maimane]] |
 | DOFUS 2.7.6 (August 2012) game text, talks of Amayiro and Oto Mustam (game files, no web page) | game files, no web page | [[Amayiro]], [[Disappearance of Bonta and Brakmar]] |
 | DOFUS 2.7.6 (August 2012) game text, talks of Bouwada and Raymond Santho (game files, no web page) | game files, no web page | [[Santho family]] |
@@ -4151,6 +4319,7 @@ Mostly texts from the game files, which have no web page of their own. `through 
 | DOFUS 2.7.6 (August 2012) game text, talks of Terra Cogita and Elviana Tirips (game files, no web page) | game files, no web page | [[Terra family]] |
 | DOFUS 2.7.6 (August 2012) game text, text of a Bonta quest (game files, no web page) | game files, no web page | [[Sacrier (god)]] |
 | DOFUS 2.7.6 (August 2012) game text, text of a Brakmar quest (game files, no web page) | game files, no web page | [[Akwadala]], [[Order of the Unsound Mind]] |
+| DOFUS 2.7.6 (August 2012) game text, the talks in this quest (game files, no web page) | game files, no web page | [[Cum Grano Salis (quest)]], [[Entomological Souvenirs (quest)]], [[Sowing's So In (quest)]], [[The Seeds of Discord (quest)]], [[Tyler Rose, Tyler Rose, Oh! (quest)]] |
 | DOFUS 2.7.6 (August 2012) game text, wanted notice for Akornaddict the Squirrel (game files, no web page) | game files, no web page | [[Akornaddict the Squirrel]] |
 | DOFUS 2.7.6 (August 2012) game text, wanted notice for Dremoan (game files, no web page) | game files, no web page | [[Dremoan]] |
 | DOFUS 2.7.6 (August 2012) game text, wanted notice for Flasho (game files, no web page) | game files, no web page | [[Flasho]] |
