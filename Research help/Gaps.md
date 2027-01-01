@@ -530,7 +530,7 @@ What is still open, one row per name, the biggest gaps first. The numbers under 
 | [[Septangel (Watcher)]] | Characters | facts not complete, open questions | - | 1, 2, 4, 6 | 1, 3 | No open question beyond the Unknown cells above. | 14 |
 | [[Sidoas]] | Peoples | facts not complete, open questions | - | 1, 2, 3, 4 | 1, 3 | Their origin and leaders. | 8 |
 | [[Skori Whitebeerd]] | Characters | facts not complete, open questions | - | 3, 5 | 1, 2, 5 | His birth year.<br>Who exactly killed him. | 19 |
-| [[Smisse family]] | Groups | facts not complete, open questions | - | 1, 4, 7, 11 | - | How Kouto, Vil and Aero are related to Messer.<br>Whether the family of the novels is the family of [[Remington Smisse]]. No text that we read says so.<br>What becomes of Chato. We found no copy of the next book. | 37 |
+| [[Smisse family]] | Groups | facts not complete, open questions | - | 1, 4, 7, 11 | - | How Kouto, Vil and Aero are related to Messer.<br>Whether the family of the novels is the family of [[Remington Smisse]]. No text that we read says so.<br>What becomes of Chato. We found no copy of the next book. | 38 |
 | [[Speedy Bird]] | Companies | facts not complete, open questions | - | 2, 6, 7, 8 | 4 | The exact day of the closing, and the official reason. Players blamed the small new company, or said that Ankama made the decisions without knowing China; these are opinions.<br>Who translated the game, and whether the Chinese version changed any content. | 11 |
 | [[Square Enix]] | Companies | facts not complete, open questions | - | 1, 3, 7, 9, 10 | - | Why the agreement ended. Square Enix had cut jobs in its Los Angeles office in December 2012, but said that its online games were not affected ([Engadget, 2012-12-16](https://www.engadget.com/2012-12-16-square-enix-confirms-layoff-rumors-denies-any-impact-on-mmo-ope.html)). No source connects the two.<br>Who wrote the English text. Square Enix planned to help with the translation, but no source names the translators. | 17 |
 | [[Srambad]] | Places | facts not complete, open questions | - | 1, 4, 7, 9 | 9, 10 | Nothing more was found in the sources opened. | 51 |
@@ -555,7 +555,7 @@ What is still open, one row per name, the biggest gaps first. The numbers under 
 | [[Az]] | Characters | facts not complete, open questions | - | 3, 4, 5, 6, 8 | - | The names of his parents. They are two Tofus in the story Az's First Flight of 2019. | 44 |
 | [[Bash Squale]] | Characters | facts not complete, open questions | - | 3, 5 | 2, 3 | His people or class.<br>Birth year. | 10 |
 | [[Bilby]] | Characters | facts not complete, open questions | - | 1, 2, 3 | 1, 2 | Origin and fate. | 4 |
-| [[Bizu]] | Characters | facts not complete, open questions | - | 2, 3, 4, 8 | - | What becomes of Bizu after book 5.<br>Whether the animal exists in another work. We found the word in no game text. | 15 |
+| [[Bizu]] | Characters | facts not complete, open questions | - | 2, 3, 4, 8 | - | What becomes of Bizu after book 5.<br>Whether the animal exists in another work. We found the word in no game text. | 16 |
 | [[Black Knight]] | Characters | facts not complete, open questions | - | 1, 2, 3 | 2, 3 | Who else wore the costume and whether [[Tenebre]] is the first. | 18 |
 | [[Building of Qilby's hidden island]] | Events | no year in any source, facts not complete, open questions | - | 5, 6, 7 | - | The name of the brother. A poet and patriarch who names the next king fits [[Chibi]], but the reports do not name him.<br>Whether the island is the [[Misty Isle]]. Reports of Qilby lie in its heart, but no text says it in plain words. | 3 |
 | [[Bworkana]] | Characters | facts not complete, open questions | - | 1, 2, 4, 5, 6 | - | How a member of a barren clan could have a child. | 32 |
@@ -685,7 +685,7 @@ What is still open, one row per name, the biggest gaps first. The numbers under 
 | [[Feudala]] | Places | facts not complete | - | 1, 4, 5 | 4, 5 | - | 10 |
 | [[Fire Spirit]] | Characters | facts not complete, open questions | - | 1, 2 | 1, 2 | The French name in the game. | 1 |
 | [[Flight of the Crocodyls to the Misty Isle]] | Events | no year in any source, facts not complete, open questions | - | 1, 3, 5 | - | The year in which they reached the island. In WAKFU 1.94 [[Jenry Hones]] reads in the journal that they were castaways of [[Ogrest's Chaos]]. | 0 |
-| [[Floating Island]] | Places | facts not complete, open questions | - | 1, 3, 4 | - | Who built the city, and what the crystals are.<br>Who the scholar was. Shwarz is not sure about the place either. | 16 |
+| [[Floating Island]] | Places | facts not complete, open questions | - | 1, 3, 4 | - | Who built the city, and what the crystals are.<br>Who the scholar was. Shwarz is not sure about the place either. | 17 |
 | [[Founding of Astrub]] | Events | no year in any source, facts not complete | - | 3 | 1, 2, 3 | - | 1 |
 | [[Founding of Boundwons]] | Events | facts not complete, open questions | 3 | 2 | 2, 3 | No open question beyond the Unknown cells above. | 1 |
 | [[Fountain of Youth Island]] | Places | facts not complete, open questions | - | 1, 5, 6 | - | Who or what made the spring.<br>Whether it is the same as the fountains of youth in the games. [[DOFUS (MMORPG)\|DOFUS]] of 2008 has one that gives back health. | 5 |
