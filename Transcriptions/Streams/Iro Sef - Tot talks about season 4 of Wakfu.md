@@ -48,15 +48,15 @@ In our own words. Where the exact words matter, a short piece of the French is k
 | [8:12](https://www.youtube.com/watch?v=6Ry2zHP7qNs&t=492s) | After so many episodes the characters decide for themselves. He can only put them into hard situations and watch what they do |
 | [9:29](https://www.youtube.com/watch?v=6Ry2zHP7qNs&t=569s) | He does not want to invent a past for [[Evangelyne]] only to make her look greater. She is strong as she is: she beat [[Toxine]] while pregnant |
 | [10:09](https://www.youtube.com/watch?v=6Ry2zHP7qNs&t=609s) | [[Qilby]] was to come back in the second half: « Qilby est pas mort et il sait plein de choses » |
-| [10:20](https://www.youtube.com/watch?v=6Ry2zHP7qNs&t=620s) | The second half was prepared in season 3. [[Armand Sheran Sharm|Armand]] is married to an [[Osamodas]], who wants to marry [[Amalia Sheran Sharm|Amalia]] to her cousin. That was no simple joke |
-| [10:40](https://www.youtube.com/watch?v=6Ry2zHP7qNs&t=640s) | A finished, animated scene was cut from the end of episode 13: [[Armand Sheran Sharm|Armand]] is crowned, because the sick king is no more. The second half would have asked what place [[Amalia Sheran Sharm|Amalia]] has then |
+| [10:20](https://www.youtube.com/watch?v=6Ry2zHP7qNs&t=620s) | The second half was prepared in season 3. [[Armand Sheran Sharm\|Armand]] is married to an [[Osamodas]], who wants to marry [[Amalia Sheran Sharm\|Amalia]] to her cousin. That was no simple joke |
+| [10:40](https://www.youtube.com/watch?v=6Ry2zHP7qNs&t=640s) | A finished, animated scene was cut from the end of episode 13: [[Armand Sheran Sharm\|Armand]] is crowned, because the sick king is no more. The second half would have asked what place [[Amalia Sheran Sharm\|Amalia]] has then |
 | [11:34](https://www.youtube.com/watch?v=6Ry2zHP7qNs&t=694s) | Tests for the online comic are being drawn by the artist who finishes the fifth volume of the Wakfu manga. It would be free, so that nobody starts [[Waven]] without the keys to the story. He may tell the same story again as animation |
 | [13:02](https://www.youtube.com/watch?v=6Ry2zHP7qNs&t=782s) | For him it was the end: « pour moi c'était la fin ». It was thought of as a trilogy, like the Dofus film |
 | [13:25](https://www.youtube.com/watch?v=6Ry2zHP7qNs&t=805s) | He would like new heroes: [[Elely]], [[Flopin]] and [[Pin]], with the more playful tone of seasons 1 and 2 |
 | [13:37](https://www.youtube.com/watch?v=6Ry2zHP7qNs&t=817s) | [[Pin]] was to have very many powers, and his brother and sister would have to handle his moods. The film Incredibles 2 did the same with Jack-Jack, so he fears that people would say he copied it |
 | [14:25](https://www.youtube.com/watch?v=6Ry2zHP7qNs&t=865s) | The nightmare of the mother in season 3 already shows the children turning a little evil, and [[Pin]] a little like a demon |
 | [15:03](https://www.youtube.com/watch?v=6Ry2zHP7qNs&t=903s) | He thanks the visitors. He needs to meet the people who like the works, to see what works and what does not |
-| [16:54](https://www.youtube.com/watch?v=6Ry2zHP7qNs&t=1014s) | After the end, a joke about someone who collects underwear and even has that of [[Jahash Jurgen|Jahash]]. The person is not named |
+| [16:54](https://www.youtube.com/watch?v=6Ry2zHP7qNs&t=1014s) | After the end, a joke about someone who collects underwear and even has that of [[Jahash Jurgen\|Jahash]]. The person is not named |
 
 ## Key line
 

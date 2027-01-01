@@ -35,12 +35,18 @@ in_dofus: not checked
 | Home | Unknown |
 | Born | Unknown |
 | Died | Unknown |
-| Powers | A [[Shushus|Shushu]] in his sabre can change his body |
+| Powers | A [[Shushus\|Shushu]] in his sabre can change his body |
 | Appears in | [[Wakfu (novels)]] |
 
 ## Looks
 
 Tall and handsome, with wild black hair, black make-up round the eyes and a dark cape. When the [[Shushus|Shushu]] changes him, he grows to a giant with a third eye on his forehead. His face still looks a little like his own.
+
+| Ober Smisse | Changed by the Shushu |
+|---|---|
+| ![Ober Smisse in the Wakfu novels](<Ober Smisse - Wakfu novel.webp>) | ![Ober Smisse, changed by the Shushu of his sabre](<Ober Smisse - Wakfu novel, changed.webp>) |
+
+*Pictures: [[Wakfu (novels)]], book 1, L'Attaque surprise, pages 133 and 136, © Ankama. Not under the vault's license. They are cut from [photos of the printed pages](https://archive.org/details/wakfu-romans).*
 
 ## Story
 
