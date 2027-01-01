@@ -42,6 +42,12 @@ in_dofus: not checked
 
 A strong old man with white hair in a long thin plait, a big moustache, a black mask and dark clothes. A golden eye, the sign of the family, is on his clasp and his belt.
 
+| Messer Smisse |
+|---|
+| ![Messer Smisse in the Wakfu novels](<Messer Smisse - Wakfu novel.webp>) |
+
+*Picture: [[Wakfu (novels)]], book 3, L'affaire est dans le sac, page 33, © Ankama. Not under the vault's license. It is cut from a [photo of the printed page](https://archive.org/details/wakfu-romans).*
+
 ## Story
 
 He puts the Haven Bag of [[Ruel Stroud|Ruel]] up for auction to lure the friends into a trap. They escape him three times. When the city sinks he hunts them through a storm, and his airship has to come down on the sea.

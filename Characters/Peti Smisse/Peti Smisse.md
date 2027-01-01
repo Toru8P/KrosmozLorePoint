@@ -42,6 +42,12 @@ in_dofus: not checked
 
 Very small, with thick brown hair and one curl on top, a mask, a red shirt and a gap in her teeth.
 
+| Peti Smisse |
+|---|
+| ![Peti Smisse in the Wakfu novels](<Peti Smisse - Wakfu novel.webp>) |
+
+*Picture: [[Wakfu (novels)]], book 4, L'Eau et la Glace, page 62, © Ankama. Not under the vault's license. It is cut from a [photo of the printed page](https://archive.org/details/wakfu-romans).*
+
 ## Story
 
 One of her men steals the doll of [[Amalia Sheran Sharm|Amalia]] for her. Book 2 tells how Amalia gets it back. We have not read that book.

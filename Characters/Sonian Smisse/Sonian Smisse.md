@@ -42,6 +42,12 @@ in_dofus: not checked
 
 Tall and thin, with a mask, a brown cap and a coat with a fur collar.
 
+| Sonian Smisse |
+|---|
+| ![Sonian Smisse in the Wakfu novels](<Sonian Smisse - Wakfu novel.webp>) |
+
+*Picture: [[Wakfu (novels)]], book 4, L'Eau et la Glace, page 107, © Ankama. Not under the vault's license. It is cut from a [photo of the printed page](https://archive.org/details/wakfu-romans).*
+
 ## Story
 
 He brings his family a potion for the ambush on the friends, and spends his time in the casino. When the city falls, [[Ruel Stroud|Ruel]] knocks him into the sea and takes his airship.

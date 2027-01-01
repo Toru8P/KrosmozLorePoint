@@ -42,6 +42,12 @@ in_dofus: not checked
 
 Dark grey fur, lighter on the belly, with a thick tail, orange spots above big round eyes and an orange nose.
 
+| Bizu |
+|---|
+| ![Bizu in the Wakfu novels](<Bizu - Wakfu novel.webp>) |
+
+*Picture: [[Wakfu (novels)]], book 5, Danger dans la jungle, page 128, © Ankama. Not under the vault's license. It is cut from a [photo of the printed page](https://archive.org/details/wakfu-romans).*
+
 ## Story
 
 At an auction of the [[Smisse family|Smisses]], [[Percedal]] lifts his arm to scratch himself and so buys the animal. It follows him through two more books, and a tribe of [[Bworks]] takes it for a god.

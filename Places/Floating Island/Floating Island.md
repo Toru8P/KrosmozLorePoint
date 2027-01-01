@@ -37,6 +37,12 @@ The city has more than fifty floors, one below the other. Each floor has its own
 
 In a drawing the city looks like a great red and brown mushroom with a town on top, small rocks floating around it and cables hanging down.
 
+| Floating Island |
+|---|
+| ![Floating Island in the Wakfu novels](<Floating Island - Wakfu novel.webp>) |
+
+*Picture: [[Wakfu (novels)]], book 4, L'Eau et la Glace, page 105, © Ankama. Not under the vault's license. It is cut from a [photo of the printed page](https://archive.org/details/wakfu-romans).*
+
 | Floor | What is there |
 |---|---|
 | Top | The homes of the rich, with the house of the Smisses |

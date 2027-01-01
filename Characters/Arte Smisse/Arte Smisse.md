@@ -42,6 +42,12 @@ in_dofus: not checked
 
 Tall, slim and strong, with thick dark curls, a black mask and cap with a skull, a red corset and a golden belt with the eye of the family. On one hand she wears a glove of metal.
 
+| Arte Smisse |
+|---|
+| ![Arte Smisse in the Wakfu novels](<Arte Smisse - Wakfu novel.webp>) |
+
+*Picture: [[Wakfu (novels)]], book 5, Danger dans la jungle, page 30, © Ankama. Not under the vault's license. It is cut from a [photo of the printed page](https://archive.org/details/wakfu-romans).*
+
 ## Story
 
 She brings down the airship of the friends and hunts them through the jungle. She wants [[Evangelyne]] alive, to learn how the bow works. In the end [[Percedal]] and the [[Bworks]] beat her, and she is a prisoner.

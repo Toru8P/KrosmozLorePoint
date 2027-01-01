@@ -42,6 +42,12 @@ in_dofus: not checked
 
 A stout old woman with grey hair in a big bun, small round glasses over a black mask, pearls and a white fur collar.
 
+| Missiz Smisse |
+|---|
+| ![Missiz Smisse in the Wakfu novels](<Missiz Smisse - Wakfu novel.webp>) |
+
+*Picture: [[Wakfu (novels)]], book 4, L'Eau et la Glace, page 42, © Ankama. Not under the vault's license. It is cut from a [photo of the printed page](https://archive.org/details/wakfu-romans).*
+
 ## Story
 
 She helps her husband to set the trap with the Haven Bag, and later takes part in the ambush with the potion that makes people invisible.

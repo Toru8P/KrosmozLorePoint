@@ -42,6 +42,12 @@ in_dofus: not checked
 
 A giant with long blond hair, a black mask and a red coat.
 
+| Shwarz Smisse |
+|---|
+| ![Shwarz Smisse in the Wakfu novels](<Shwarz Smisse - Wakfu novel.webp>) |
+
+*Picture: [[Wakfu (novels)]], book 3, L'affaire est dans le sac, page 42, © Ankama. Not under the vault's license. It is cut from a [photo of the printed page](https://archive.org/details/wakfu-romans).*
+
 ## Story
 
 He does the same things every day and lets the friends follow him. It is a trap, but he loses in the end: [[Percedal]] gets the sword back, and Shwarz is left frozen in the sinking city.
