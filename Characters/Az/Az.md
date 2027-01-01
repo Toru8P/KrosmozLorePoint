@@ -71,6 +71,9 @@ in_dofus: not checked
 | 3 | Weakens [[Vampyro]], who is allergic to him | [[Az]] | Unknown | 981 | reported | [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) |
 | 4 | Is 12 in season 1 and 19 in the special episodes | [[Az]] | Unknown | Series years | reported | [Krosmoz FR wiki: Az](https://krosmoz.fandom.com/fr/wiki/Az) |
 | 5 | Has a family of five Tofus, one named Ad | [[Az]] | Unknown | Special episodes | reported | [Krosmoz FR wiki: Az](https://krosmoz.fandom.com/fr/wiki/Az) |
+| 6 | Is caught in a net by the pirates of the [[Smisse family\|Smisses]] and nearly stuffed by [[Ober Smisse]] | [[Az]], [[Ober Smisse]] | Unknown | 981 | official | [Wakfu novel 1, L'Attaque surprise](https://archive.org/details/wakfu-romans) |
+| 7 | Finds the way to a treasure room through the air shafts of a museum, and draws the plan from memory with ink on his beak | [[Az]] | To help [[Ruel Stroud]] | 981 | official | [Wakfu novel 3, L'affaire est dans le sac](https://archive.org/details/wakfu-romans) |
+| 8 | Was made to be a friend of the same age as [[Yugo]], who can also keep the secret of his origin | [[Az]], Goss | Unknown | Real world, before 2009 | staff | [Making Of Wakfu, book 1, page 27](https://archive.org/details/artbook-wakfu-01-1), comment by Goss |
 
 ## Names and translations
 
@@ -98,3 +101,5 @@ None found.
 - [Wakfu wiki: Alibert](https://wakfu.fandom.com/wiki/Alibert): arrival
 - [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes): episodes
 - KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))
+- [Wakfu novel 1, L'Attaque surprise](https://archive.org/details/wakfu-romans)
+- [Wakfu novel 3, L'affaire est dans le sac](https://archive.org/details/wakfu-romans)

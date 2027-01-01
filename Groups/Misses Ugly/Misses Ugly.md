@@ -65,6 +65,7 @@ In [[Krosmaga]] the player is a god and summons them with cards.
 |---|---|---|---|---|---|---|
 | 1 | Were cursed by the god Osamodas | [[Misses Ugly]], [[Osamodas (god)\|Osamodas]] | Unknown | Some months before the MMO present | official | WAKFU 1.80 game text, [[WAKFU - The Misses Ugly explain their curse]] ([WAKFU](https://www.wakfu.com/)) |
 | 2 | Turned dozens of adventurers into Prancing Chimeras by a stolen kiss | [[Misses Ugly]] | They hoped to break the curse | MMO present | official | WAKFU 1.80 game text, [[WAKFU - The Misses Ugly explain their curse]] ([WAKFU](https://www.wakfu.com/)) |
+| 3 | There is a secret garden on top of their tower. It was drawn, but the episode never shows it | Santiago | He likes to add such things | Real world, before 2010 | staff | [Making Of Wakfu, book 2, page 46](https://archive.org/details/artbook-wakfu-01-1), comment by Santiago |
 
 ## Dialogues
 
@@ -74,7 +75,7 @@ In [[Krosmaga]] the player is a god and summons them with cards.
 
 ## Names and translations
 
-In French they are the Miss Moches: Lela, Eenca, Erpel and Ydalipe.
+In French they are the Miss Moches: Lela, Eenca, Erpel and Ydalipe. In the English text of [Making Of Wakfu, book 2, pages 113 to 117](https://archive.org/details/artbook-wakfu-01-1) Eenca is Enka and Ydalipe is Jolene.
 
 ## Changes by version
 
@@ -96,3 +97,4 @@ None found.
 
 - WAKFU 1.80 game text, [[WAKFU - The Misses Ugly explain their curse]] ([WAKFU](https://www.wakfu.com/)), in English and French
 - KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))
+- [Making Of Wakfu, book 2, scan](https://archive.org/details/artbook-wakfu-01-1)

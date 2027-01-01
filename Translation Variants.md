@@ -49,6 +49,7 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[Arlemia Tchatch]] | Arlémia Tchatch | ? | - | - | - |
 | [[Armand Sheran Sharm]] | Armant Sheran Sharm | Арманд Шеран Шарм | dub | - | yes |
 | [[Arpagone]] | Arpagone | Арпагона / Арпагоне | game / dub | - | yes |
+| [[Arte Smisse]] | Arte Smisse | ? | - | - | yes |
 | [[Arthodan]] | Arthodan | Артодан | ours | - | - |
 | [[Arti Huggett]] | Artus Huguette | ? | - | - | yes |
 | [[Astrub Knight]] | Chevalier d'Astrub | ? | - | - | yes |
@@ -78,6 +79,7 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[Bill MacMorgal]] | Bill McPlouk | ? | - | - | yes |
 | [[Bill Tell]] | ? | Билл Телл | game | - | - |
 | [[Birgit Bejo]] | Birgit Béjo | ? | - | - | yes |
+| [[Bizu]] | Bizu | ? | - | - | yes |
 | [[Black Bump]] | Black Bump | Чёрный Бамп | dub | - | - |
 | [[Black Ink]] | Encre Noire | Чёрная Тушь | ours | - | - |
 | [[Black Knight]] | Chevalier Noir | Чёрный Рыцарь | ours | - | yes |
@@ -114,6 +116,7 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[Chad]] | Chad | ? | - | - | yes |
 | [[Chafer Eeka]] | Chafer Ecca | ? | - | - | yes |
 | [[Charles-Henri]] | Charles-Aigri | ? | - | - | yes |
+| [[Chato Smisse]] | Chato Smisse O. Laffit | ? | - | - | yes |
 | [[Chester Copperpot]] | Chester Cuivrepot | Честер Копперпот | ours | - | - |
 | [[Chibi]] | Chibi | Чиби | ours | - | - |
 | [[Chokao]] | ? | ? | - | - | - |
@@ -392,6 +395,7 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[Merina]] | Mérina | Мерина | ours | - | - |
 | [[Merkator]] | Merkator | Меркатор | game | - | - |
 | [[Messer]] | Messer | Мессер | ours | - | - |
+| [[Messer Smisse]] | Messer Smisse | ? | - | - | yes |
 | [[Methea]] | Méthée | ? | - | - | - |
 | [[Mike the Antenna]] | Mike L'Antenne | ? | - | - | yes |
 | [[Milo Tchatch]] | Milo Tchatch | ? | - | - | - |
@@ -405,6 +409,7 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[Misery]] | Misère | Нищета | ours | - | - |
 | [[Mishell]] | Coqueline | Мишель | game, dub | es: Kaskarina, pt: Conchita | yes |
 | [[Missiz Freezz]] | Missiz Frizz | Миссиз Фризз | game | - | - |
+| [[Missiz Smisse]] | Missiz Smisse | ? | - | - | yes |
 | [[Moe Kneetorks]] | Lefwick Cechick | ? | - | - | yes |
 | [[Mongrelamus]] | Médoroziam | Монгреламус | ours | - | yes |
 | [[Moon (monkey)]] | Moon | Мун | game | - | - |
@@ -436,6 +441,7 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[Nosilla Budois]] | ? | ? | - | - | - |
 | [[Nox]] | Nox | Нокс | game, dub | - | yes |
 | [[Oakheart Sheran Sharm]] | Roi Sheran Sharm | Король Шеран Шарм / Окхарт Шеран Шарм | game / dub | - | yes |
+| [[Ober Smisse]] | Ober Smisse | ? | - | - | yes |
 | [[Oblero]] | Obléro | ? | - | - | yes |
 | [[Odo]] | Odo | ? | - | - | - |
 | [[Ogivol Scalarcin]] | Ogivol Scalarcin | Огивол Скаларсен | ours | - | - |
@@ -462,6 +468,7 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[Paul Ack]] | Ash Polak | ? | - | - | yes |
 | [[Percedal]] | Tristepin de Percedal | Персидаль / Сэр Персидаль (Сэдлигроув) | game / dub | - | yes |
 | [[Percimol]] | Percimol | Персимоль | game | - | - |
+| [[Peti Smisse]] | Peti Smisse | ? | - | - | yes |
 | [[Phaeris]] | Phaéris | Фэрис / Фаэрис | game / dub | - | - |
 | [[Phil Harmonic]] | Phil Harmonic | Фил Гармоник | game | - | - |
 | [[Piglette]] | Cochonnette | ? | - | - | yes |
@@ -534,6 +541,7 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[Shinonome]] | Shinonomé | Шинономе | dub | - | - |
 | [[Shogun Tofugawa]] | ? | ? | - | - | - |
 | [[Shun Gokong]] | ? | ? | - | - | - |
+| [[Shwarz Smisse]] | Shwarz Smisse | ? | - | - | yes |
 | [[Sigrid of Korussant]] | Sigrid de Korussant | ? | - | - | - |
 | [[Sigrun]] | Sigrun | Сигрун | ours | - | - |
 | [[Silar]] | Silar | Силар | ours | - | - |
@@ -553,6 +561,7 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[Snedon]] | ? | ? | - | - | - |
 | [[Soft Oak]] | Chêne Mou | Мягкий Дуб | ours | - | - |
 | [[Solar]] | Solar | Солар | game | - | - |
+| [[Sonian Smisse]] | Sonian Smisse | ? | - | - | yes |
 | [[Sphincter Cell]] | Sphincter Cell | Сфинктер Целл | game | - | - |
 | [[Spiritia]] | Spiritia | Спиритиа | ours | - | - |
 | [[Spriggiss]] | Spriggiss | ? | - | - | - |
@@ -675,6 +684,8 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[Fallen Souls' Crossing]] | Croisée des âmes déchues | ? | - | - | - |
 | [[Feudala]] | Feudala | Феудала | ours | - | - |
 | [[Fleaster Island]] | ? | ? | - | - | - |
+| [[Floating Island]] | Île Flottante | ? | - | - | yes |
+| [[Fountain of Youth Island]] | Île de la Source de jouvence | ? | - | - | yes |
 | [[Frigost Island]] | Île de Frigost | Остров Фригост | game | - | - |
 | [[Fungus Cavern]] | Caverne fongique | ? | - | - | yes |
 | [[Gisgoul]] | Gisgoul | Гисгуль | ours | - | - |
@@ -930,6 +941,7 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[Sheran Sharm family]] | ? | Семья Шеран Шарм | ours | - | - |
 | [[Shushu Guardians]] | Ordre des Gardiens de Shushu | Стражи Шушу | ours | - | - |
 | [[Sisters of Dathura]] | Sœurs de Dathura | Сёстры Датуры | game | - | - |
+| [[Smisse family]] | Famille Smisse | ? | - | - | yes |
 | [[Stasurvivors]] | ? | ? | - | - | - |
 | [[Tangomango]] | Tangomango | Тангоманго | ours | - | yes |
 | [[Terra family]] | ? | ? | - | - | - |

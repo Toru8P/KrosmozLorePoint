@@ -107,6 +107,10 @@ Born in the Sidimote lands, [[Kabrok]] once chased a bandit called the Black Cro
 | 12 | Says that as the Black Crow he has never hurt anybody, only some pride and some purses | [[Kabrok]] | He asks the hero not to ruin his marriage | MMO present | official | WAKFU 1.80 game text, talk of Kabrok ([WAKFU](https://www.wakfu.com/)) |
 | 13 | He has a big shop on an island of his own, with goods from all over the world | [[Kabrok]], [[Miranda]] | Unknown | Waven era, about 1010 | official | Waven game text, sign of Kabrok's Emporium ([Waven](https://www.waven-game.com)) |
 | 14 | Kabrok says he has heard of Aligias, a seeker of collector's items with strange rumours about him, never dealt with him directly and has always tried to avoid him | [[Kabrok]], [[Aligias]] | His other passions do not agree with Kabrok's | MMO present | official | WAKFU 1.94 game text, talk of Kabrok ([WAKFU](https://www.wakfu.com/)) |
+| 15 | Keeps trophies of monsters in a room of his shop. He beat them when he was young | [[Kabrok]] | Unknown | Before 981 | staff | [Making Of Wakfu, book 2, page 26](https://archive.org/details/artbook-wakfu-01-1), comment by Will |
+| 16 | His weapon as the Black Crow is a crow on his arm that shoots eggs | [[Kabrok]], Tiko | Unknown | 981 | staff | [Making Of Wakfu, book 2, page 13](https://archive.org/details/artbook-wakfu-01-1), comment by Tiko |
+| 17 | His slippers and his bent walk hide that he was once a hero | [[Kabrok]], Xa | The makers wanted to hide his past | Real world, before 2010 | staff | [Making Of Wakfu, book 2, page 23](https://archive.org/details/artbook-wakfu-01-1), comment by Xa |
+| 18 | His shop lies under the ground. The makers first thought of giving it the shape of a drill | Santiago | It was too much work | Real world, before 2010 | staff | [Making Of Wakfu, book 2, page 19](https://archive.org/details/artbook-wakfu-01-1), comment by Santiago |
 
 ## Dialogues
 
@@ -152,3 +156,4 @@ None found.
 - [Wakfu wiki: Timeline](https://wakfu.fandom.com/wiki/Timeline)
 - WAKFU 1.94 game text: talks, scenes and quests, in English and French ([WAKFU](https://www.wakfu.com/))
 - KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))
+- [Making Of Wakfu, books 1 and 2, scans](https://archive.org/details/artbook-wakfu-01-1)

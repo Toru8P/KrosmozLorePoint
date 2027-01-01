@@ -147,6 +147,12 @@ In [[Krosmaga]] the player is a god and summons them with cards.
 | 27 | Tablets found north of Brakmar describe the Spore Boots, of rare power, as having belonged to the Bworker's clan | Bworker clan | Unknown | Unknown | official | WAKFU 1.94 game text, quest 'Spore Boots' ([WAKFU](https://www.wakfu.com/)) |
 | 28 | They have a prison called Zartacla, where they hold the crew of a merchant ship | [[Bworks]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Escape from Zartacla ([Waven](https://www.waven-game.com)) |
 | 29 | They breed rats on a small island and train them with violence to make them docile mounts | [[Bworks]] | To ride them | Waven era, about 1010 | official | Waven game text, the quest Liberation ([Waven](https://www.waven-game.com)) |
+| 30 | A tribe of [[Bworks]] lives in caves around a crater on a jungle island. Its chief is Bworkinprogress, and the old mage Bworkadict keeps its memory | Bworkinprogress, Bworkadict | Unknown | 981 | official | [Wakfu novel 5, Danger dans la jungle](https://archive.org/details/wakfu-romans) |
+| 31 | A legend of this tribe says that a furry chosen one will fall from the sky with five disciples and bring the [[Bworks]] glory. They take [[Bizu]], the small pet of [[Percedal]], for the chosen one | Bworkadict, [[Percedal]] | An old painting shows a pink balloon that falls into the jungle | 981 | official | [Wakfu novel 5, Danger dans la jungle](https://archive.org/details/wakfu-romans) |
+| 32 | Before this tribe helps strangers, one of them must fight Norman, a giant [[Trools\|Trool]] of the caves. [[Evangelyne]] fights him, and Bizu scares him away | [[Evangelyne]], Norman | The legend asks for a test | 981 | official | [Wakfu novel 5, Danger dans la jungle](https://archive.org/details/wakfu-romans) |
+| 33 | The tribe tells that a people from very far away built a temple on the island, in flight from enemies with advanced machines. The [[Bworks]] say it is cursed and do not go there | [[Bworks]], an unnamed people | The builders fled | Unknown | official | [Wakfu novel 5, Danger dans la jungle](https://archive.org/details/wakfu-romans) |
+| 34 | The [[Bworks]] of the jungle island know leaves that heal wounds fast. The mage Bworkadict puts them on the shoulder of [[Evangelyne]] | Bworkadict, [[Evangelyne]] | She was shot | 981 | official | [Wakfu novel 5, Danger dans la jungle](https://archive.org/details/wakfu-romans) |
+| 35 | Flowers of forgetting grow all round the temple on the jungle island. Who breathes their scent goes mad for a while and loses some memories. [[Amalia Sheran Sharm]] takes them for an aggressive kind of Dzibi | [[Bworks]], [[Amalia Sheran Sharm]] | Unknown | 981 | official | [Wakfu novel 5, Danger dans la jungle](https://archive.org/details/wakfu-romans) |
 
 ## Names and translations
 
@@ -179,3 +185,4 @@ None found.
 - [WAKFU book 431, journal of the Bworkana clan, page 1247](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]])
 - WAKFU 1.94 game text: talks, scenes and quests, in English and French ([WAKFU](https://www.wakfu.com/))
 - KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))
+- [Wakfu novel 5, Danger dans la jungle](https://archive.org/details/wakfu-romans)

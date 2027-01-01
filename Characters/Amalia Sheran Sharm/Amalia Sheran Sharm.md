@@ -98,6 +98,9 @@ After the queen's death [[Amalia Sheran Sharm|Amalia]] felt boxed in at court. S
 | 8 | Becomes queen after her father and brother die, and marries [[Yugo]] | [[Amalia Sheran Sharm\|Amalia]] | Succession | Season 4 | reported | [Wikipedia: Wakfu (TV series)](https://en.wikipedia.org/wiki/Wakfu_(TV_series)) |
 | 9 | Is 13 in season 1 and 22 or 23 by seasons 3 and 4 | [[Amalia Sheran Sharm\|Amalia]] | Unknown | Series years | reported | [Wikipedia: Wakfu (TV series)](https://en.wikipedia.org/wiki/Wakfu_(TV_series)) |
 | 11 | Wolfram says a young Sadida's lingering memories of crozolilies, a flower erased from history, brought them back into existence in his dimension | [[Wolfram]], Amalia | Unknown | MMO present | official | WAKFU 1.94 game text, talk of Wolfram (quest “The Lost Prophecy”) ([WAKFU](https://www.wakfu.com/)) |
+| 12 | Made her doll herself, from cloth, bark and leaves of the province where she was born. It is dearer to her than anything else she owns | [[Amalia Sheran Sharm]] | Unknown | Before 981 | official | [Wakfu novel 1, L'Attaque surprise](https://archive.org/details/wakfu-romans) |
+| 13 | Her doll is magic and obeys her smallest wish. It is often nasty | [[Amalia Sheran Sharm]] | Unknown | 981 | official | [Wakfu novel 1, L'Attaque surprise](https://archive.org/details/wakfu-romans) |
+| 14 | Loses the doll to [[Peti Smisse]] and gets it back in the bedroom of the girl | [[Amalia Sheran Sharm]], [[Peti Smisse]] | Book 2 tells it. Book 5 sums it up | 981 | official | [Wakfu novel 5, Danger dans la jungle](https://archive.org/details/wakfu-romans) |
 
 ## Documents
 
@@ -138,3 +141,5 @@ None found.
 - [Wakfu wiki: Timeline](https://wakfu.fandom.com/wiki/Timeline): born 968
 - WAKFU 1.94 game text: talks, scenes and quests, in English and French ([WAKFU](https://www.wakfu.com/))
 - KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))
+- [Wakfu novel 1, L'Attaque surprise](https://archive.org/details/wakfu-romans)
+- [Wakfu novel 5, Danger dans la jungle](https://archive.org/details/wakfu-romans)

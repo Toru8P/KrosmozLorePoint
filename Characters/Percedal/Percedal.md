@@ -123,6 +123,10 @@ In WAKFU 1.94: [[Goultard trains Percedal in Astrub]].
 | 17 | A young fighter the hero calls Daldal (Pipoune in French, Goultard's name for young Percedal in other talks) trains to match Goultard and dreams of beating Ogrest | [[Goultard]], Daldal, [[Ogrest]] | Admires Goultard | MMO present | official | WAKFU 1.94 game text, a talk of a young fighter ([WAKFU](https://www.wakfu.com/)) |
 | 18 | The hero and Percedal save a Gemlin from bow meows at Astrub, and it joins the hero | [[Gemlin]], [[Percedal]] | It asked to be saved and offered help | MMO present | official | WAKFU 1.94 game text, scene astrub.chacha ([WAKFU](https://www.wakfu.com/)) |
 | 19 | Goultard goes back to training Percedal alone, finding two full-time disciples too much | [[Goultard]], [[Percedal]] | Two disciples at once are a pain | MMO present | official | WAKFU 1.94 game text, talk of Goultard ([WAKFU](https://www.wakfu.com/)) |
+| 20 | Buys a small animal by accident and calls it [[Bizu]] | [[Percedal]], [[Bizu]] | Fleas made him scratch himself at an auction | 981 | official | [Wakfu novel 3, L'affaire est dans le sac](https://archive.org/details/wakfu-romans) |
+| 21 | Is frozen in a block of ice and thawed again by [[Evangelyne]] | [[Percedal]], [[Evangelyne]], [[Messer Smisse]] | He did not want her to betray the others | 981 | official | [Wakfu novel 4, L'Eau et la Glace](https://archive.org/details/wakfu-romans) |
+| 22 | Says that [[Yugo]] would be worthy to become an Iop knight | [[Percedal]], [[Yugo]] | Yugo made a good plan | 981 | official | [Wakfu novel 1, L'Attaque surprise](https://archive.org/details/wakfu-romans) |
+| 23 | His sword can magically change its length, so that he can hide it under his robe. The makers first drew it much bigger | [[Percedal]], Xa | To move him more easily | Real world, before 2009 | staff | [Making Of Wakfu, book 1, page 54](https://archive.org/details/artbook-wakfu-01-1), comment by Xa |
 
 ## Documents
 
@@ -172,3 +176,6 @@ None found.
 - [Wikipedia: Wakfu (TV series)](https://en.wikipedia.org/wiki/Wakfu_(TV_series))
 - WAKFU 1.94 game text: talks, scenes and quests, in English and French ([WAKFU](https://www.wakfu.com/))
 - KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))
+- [Wakfu novel 4, L'Eau et la Glace](https://archive.org/details/wakfu-romans)
+- [Wakfu novel 1, L'Attaque surprise](https://archive.org/details/wakfu-romans)
+- [Wakfu novel 3, L'affaire est dans le sac](https://archive.org/details/wakfu-romans)

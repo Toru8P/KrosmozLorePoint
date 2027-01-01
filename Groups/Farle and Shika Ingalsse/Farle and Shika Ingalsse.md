@@ -55,6 +55,7 @@ Farle and Shika married in a field of spring barley. A farmer without a name in 
 | 6 | A legend says Shika’s haystacks were so tall that sailors used them to tell whether they were nearing the coast of [[Amakna]] | Shika | Her staff let her build the highest stacks in Amakna | Unknown | official | DOFUS 1.24 (July 2008) game text, description of the item “Shika’s Staff” ([DOFUS](https://www.dofus.com/)) |
 | 7 | Farle was the greatest pig breeder, and Farle’s Pigs carry his name because he created them in his image | Farle | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, description of the item “Farle’s Pig Skin” ([DOFUS](https://www.dofus.com/)) |
 | 8 | The Tofu dungeon is the Tofuhouse of Farle Ingalsse | Farle Ingalsse | Unknown | MMO present | official | DOFUS 1.24 (July 2008) game text, description of the item “Tofu Dungeon Key” ([DOFUS](https://www.dofus.com/)) |
+| 9 | A man on the toilet in the inn of [[Alibert]] is Farle Ingalsse or one of his descendants, says a maker of the series | Farle Ingalsse | Unknown | 981 | staff | [Making Of Wakfu, book 1, page 45](https://archive.org/details/artbook-wakfu-01-1), comment by Kuri |
 
 ## Names and translations
 
@@ -79,3 +80,4 @@ None found.
 ## Sources
 
 - [DOFUS](https://www.dofus.com/): texts of the game client of version 1.24, July 2008
+- [Making Of Wakfu, book 1, page 45](https://archive.org/details/artbook-wakfu-01-1)

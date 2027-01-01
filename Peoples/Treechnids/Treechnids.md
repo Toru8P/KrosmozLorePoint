@@ -114,6 +114,7 @@ In [[Krosmaga]] the player is a god and summons them with cards.
 | 13 | Josette Moresyca says they were taken from their parents, turned into a Treechnid at about five months and raised by a family of Treecklers | Josette Moresyca | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, talk of Josette Moresyca ([DOFUS](https://www.dofus.com/)) |
 | 14 | A speaker without a name says a [[Treechnids\|Treechnid]] bite in their dungeon can bring a curse that turns the bitten person into a Treechnid | [[Treechnids]] | The curse of the forest | MMO present | official | DOFUS 1.24 (July 2008) game text, a talk, speaker without a name in the Treechnid dungeon ([DOFUS](https://www.dofus.com/)) |
 | 15 | [[Treechnids]] always have a few Arachnees nesting in their leaves, which are often disturbed and come to help them fight | [[Treechnids]], [[Arachnees]] | The Arachnees are disturbed | MMO present | official | WAKFU beta 0.107 (January 2009) game text, description of the spell that calls an Arachnee ([WAKFU](https://www.wakfu.com/)) |
+| 16 | The makers hid things from DOFUS in the cemetery of the [[Treechnids]] in the second episode, such as the Moskito helmet and the Raziel sword | Kuri | For players who know the game | Real world, before 2009 | staff | [Making Of Wakfu, book 1, page 98](https://archive.org/details/artbook-wakfu-01-1), comment by Kuri |
 
 ## Documents
 
@@ -149,3 +150,4 @@ None found.
 - [How to Travel Without Ever Losing Your Way](https://api.dofusdb.fr/documents/128) (DOFUS book, via DofusDB): used in the facts table
 - [French Krosmoz wiki: Polters](https://krosmoz.fandom.com/fr/wiki/Polters): used in the facts table
 - KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))
+- [Making Of Wakfu, books 1 and 2, scans](https://archive.org/details/artbook-wakfu-01-1)

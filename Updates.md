@@ -12,6 +12,7 @@ What is new in the vault, the newest first. Big additions are summed up here. Th
 - **Krosmaster:** 65 more characters tell what the text of their figure says about them, and [[Atcham Crepin|Atcham]], [[Bakara Jurgen|Bakara]] and three others show their card.
 - **More on old friends:** The [[Eliotropes]] have a fuller page, now with the words of [[Oropo]] from the series and four drawings by Ankama. The [[Eliacube]] now shows itself as a cube and tells which pictures [[Yugo]] sees when he holds it, the [[Krosmoz]] shows itself as an egg, and [[Iro Sef - Tot talks about season 4 of Wakfu|an interview from 2019]] tells what [[Tot]] had planned. The goddess [[Pandawa (god)|Pandawa]] has three pictures and her four titles.
 - **Forgotten games:** [[Dofus Pogo]] has a page now. In this mobile game of the film [[Dofus Book 1 - Julith|Julith]], [[Tofus]] guard the [[Ebony Dofus]]. [[Krosmaster Quest]], [[Krosmaster Blast]] and [[Wakfu The Adventure Game]] tell more about their heroes and tasks.
+- **New people and places:** The [[Smisse family]] of sky pirates and eight of its people, its city [[Floating Island]], the [[Fountain of Youth Island]] and [[Bizu]], the pet of [[Percedal]], have pages.
 - **Corrected:** that Eliotropes are forgotten when they die is no longer a fact, because no text by Ankama says it clearly.
 
 ## 31 December 2026

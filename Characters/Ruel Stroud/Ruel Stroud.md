@@ -114,6 +114,11 @@ This character is also a figure of the game [[Krosmaster]].
 | 19 | In a special fight [[Goultard]] calls [[Ruel Stroud]] to help him against [[Ignemikhal]] | [[Goultard]], [[Ruel Stroud]], [[Ignemikhal]] | The dragon is a very strong opponent | MMO present | official | WAKFU 1.94 game text, help page about the fight against Ignemikhal ([WAKFU](https://www.wakfu.com/)) |
 | 20 | Can fuse with [[Kamasu-Tar Junior\|Junior]] by an old technique that his grandmother taught him | [[Ruel Stroud]], [[Moumoune Stroud]], [[Kamasu-Tar Junior]] | To become stronger | Unknown | official | [Krosmaster card: Ruel - Drhellzerker](https://krosarchive.es/EN/profile/s6-botf-14) (Ankama, 2018, shown on the fan site KrosArchive) |
 | 21 | Has a home village with houses cut into the rock of a cliff. Nobody seems to live there now. His tiny dog stays there and can grow into a giant | [[Ruel Stroud]] | Unknown | 981 | official | [Wakfu novel 3, L'affaire est dans le sac](https://archive.org/details/wakfu-romans) |
+| 22 | Keeps a tent for about ten people inside his Haven Bag, with chests, maps, shovels, a camp bed and a box of recall potions | [[Ruel Stroud]] | It is his secret hideout | 981 | official | [Wakfu novel 3, L'affaire est dans le sac](https://archive.org/details/wakfu-romans) |
+| 23 | Makes his tiny dog grow with words that he whispers, and small again with the words “Money makes you happy” (our translation) | [[Ruel Stroud]] | To chase away the guard dog of the [[Smisse family\|Smisses]] | 981 | official | [Wakfu novel 3, L'affaire est dans le sac](https://archive.org/details/wakfu-romans) |
+| 24 | Speaks the language of the [[Bworks]]. He says that he has travelled a lot | [[Ruel Stroud]] | Unknown | 981 | official | [Wakfu novel 5, Danger dans la jungle](https://archive.org/details/wakfu-romans) |
+| 25 | Says that he once had a [[Drhellers\|Drheller]] | [[Ruel Stroud]] | Unknown | Before 981 | official | [Wakfu novel 3, L'affaire est dans le sac](https://archive.org/details/wakfu-romans) |
+| 26 | Wins a heap of kamas at a slot machine in the casino of the [[Floating Island]] | [[Ruel Stroud]] | He should have watched [[Shwarz Smisse]] | 981 | official | [Wakfu novel 4, L'Eau et la Glace](https://archive.org/details/wakfu-romans) |
 
 ## Documents
 
@@ -165,3 +170,5 @@ None found.
 - [Krosmaster card: Ruel - Drhellzerker](https://krosarchive.es/EN/profile/s6-botf-14) (Ankama, 2018, shown on the fan site KrosArchive)
 - KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))
 - [Wakfu novel 3, L'affaire est dans le sac](https://archive.org/details/wakfu-romans)
+- [Wakfu novel 4, L'Eau et la Glace](https://archive.org/details/wakfu-romans)
+- [Wakfu novel 5, Danger dans la jungle](https://archive.org/details/wakfu-romans)

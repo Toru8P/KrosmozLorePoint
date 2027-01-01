@@ -110,6 +110,10 @@ In season 2 she grieves at his statue, hears him calling and goes alone to [[Rub
 | 12 | Her bow is her most precious possession | [[Evangelyne]] | Unknown | Era of Wakfu | official | [krosmoz.com: Evangelyne](http://web.archive.org/web/20130124020954/http://www.krosmoz.com/fr/5-wakfu/12-confrerie-tofu/92-devoreur-wakfu/59-evangelyne) |
 | 14 | She belongs to the Order Clan, which has watched over [[Astrub]] since it was rebuilt | [[Evangelyne]], [[Clans of Waven]] | Unknown | After the [[Great Wave]], about 1000 | official | Waven game text, talks of Evangelyne in Astrub ([Waven](https://www.waven-game.com)) |
 | 15 | She looks for the gods in order to protect them, and gathers all that is known about them in the tower of [[Otomai]] | [[Evangelyne]], [[Gods]] | [[Cra (god)\|Cra]] was carried off, and asked her to help the others | Waven era, about 1010 | official | Waven game text, the scene [[Waven - Cra is carried off]] and the quest text after it ([Waven](https://www.waven-game.com)) |
+| 16 | Loses her bow to Arte Smisse and wins it back with the help of a tribe of [[Bworks]]. An arrow hits her shoulder in the fight | [[Evangelyne]], Arte Smisse of the [[Smisse family]] | Arte wanted the bow | 981 | official | [Wakfu novel 5, Danger dans la jungle](https://archive.org/details/wakfu-romans) |
+| 17 | Her bow is her dearest possession. Most arrows she shoots with it are called up by magic | [[Evangelyne]] | Unknown | 981 | official | [Wakfu novel 1, L'Attaque surprise](https://archive.org/details/wakfu-romans) |
+| 18 | Admits to herself, in prison, that she has grown fond of [[Percedal]] | [[Evangelyne]], [[Percedal]] | He is frozen in ice | 981 | official | [Wakfu novel 4, L'Eau et la Glace](https://archive.org/details/wakfu-romans) |
+| 19 | Gives [[Percedal]] a quick kiss on the cheek | [[Evangelyne]], [[Percedal]] | He saved her life | 981 | official | [Wakfu novel 5, Danger dans la jungle](https://archive.org/details/wakfu-romans) |
 
 ## Documents
 
@@ -162,3 +166,6 @@ None found.
 - [Wakfu wiki: Timeline](https://wakfu.fandom.com/wiki/Timeline): birth year 964
 - [krosmoz.com: Evangelyne](http://web.archive.org/web/20130124020954/http://www.krosmoz.com/fr/5-wakfu/12-confrerie-tofu/92-devoreur-wakfu/59-evangelyne)
 - KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))
+- [Wakfu novel 5, Danger dans la jungle](https://archive.org/details/wakfu-romans)
+- [Wakfu novel 4, L'Eau et la Glace](https://archive.org/details/wakfu-romans)
+- [Wakfu novel 1, L'Attaque surprise](https://archive.org/details/wakfu-romans)

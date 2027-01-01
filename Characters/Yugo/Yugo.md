@@ -118,6 +118,11 @@ He was reborn from his Dofus in the [[Era of Wakfu]]. [[Grougaloragran]] gave th
 | 20 | He holds the [[Eliacube]] and sees pictures of the [[Eliatropes]], a dragon, a dark hooded figure and more. See the page of the [[Eliacube]] | [[Yugo]], [[Eliacube]] | Nobody explains it | 981 and 982 | official | [Wakfu S01E26: Mount Zinit](https://www.youtube.com/watch?v=cpr70dV-6eQ&t=508s); [Wakfu S02E06: Qilby](https://www.youtube.com/watch?v=3CwzxDf-nKo&t=446s) |
 | 21 | He meets the Eliatrope children and [[Balthazar]] for the first time in this life, and they call him their king | [[Yugo]], [[Balthazar]] | [[Qilby]] took him along | 982 | official | [Wakfu S02E26: The Eliatropes](https://www.youtube.com/watch?v=8rb04TlHRxc&t=70s) |
 | 22 | [[Oropo]] calls him the father of the [[Eliotropes]]. Yugo himself says that the people he saw when he used the Dofus were versions of him | [[Yugo]], [[Oropo]] | He used the six [[Eliatrope Dofus]] against [[Ogrest]] | Told in 990 | official | [Wakfu S03E11: Oropo](https://www.youtube.com/watch?v=QHTHlXhlCtY&t=555s) |
+| 23 | When Xa first drew [[Yugo]], the makers did not know what was under his hat | [[Yugo]], Xa | Unknown | Real world, before 2009 | staff | [Making Of Wakfu, book 1, page 36](https://archive.org/details/artbook-wakfu-01-1), comment by Xa |
+| 24 | Never shows himself without his hat, not even to his best friends | [[Yugo]] | He is very touchy about it | 981 | official | [Wakfu novel 5, Danger dans la jungle](https://archive.org/details/wakfu-romans) |
+| 25 | His portals make his friends sick. He himself feels nothing | [[Yugo]], [[Ruel Stroud]], [[Amalia Sheran Sharm]] | Unknown | 981 | official | [Wakfu novel 4, L'Eau et la Glace](https://archive.org/details/wakfu-romans) |
+| 26 | Many portals in a row tire him, and then he can make no more for a while | [[Yugo]] | Unknown | 981 | official | [Wakfu novel 4, L'Eau et la Glace](https://archive.org/details/wakfu-romans) |
+| 27 | First made portals by drawing a circle with his hand. Later a flick of the hand was enough | [[Yugo]], Kuri | To make the fights faster | Real world, before 2010 | staff | [Making Of Wakfu, book 2, page 96](https://archive.org/details/artbook-wakfu-01-1), comment by Kuri |
 
 ## Documents
 
@@ -171,3 +176,6 @@ None found.
 - [krosmoz.com: Yugo (Age Primitif)](http://web.archive.org/web/20170915083953/http://www.krosmoz.com/fr/3-primitive/1-genese/11-premiers-nes/26-yugo-age-primitif)
 - [krosmoz.com: La Re-Naissance de Yugo et Adamaï](http://web.archive.org/web/20161002182729/http://www.krosmoz.com/fr/5-wakfu/11-cataclysme-renouveau/91-re-naissance-yugo-adamai): read in the saved copy
 - KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))
+- [Making Of Wakfu, book 1, page 36](https://archive.org/details/artbook-wakfu-01-1)
+- [Wakfu novel 4, L'Eau et la Glace](https://archive.org/details/wakfu-romans)
+- [Wakfu novel 5, Danger dans la jungle](https://archive.org/details/wakfu-romans)

@@ -63,6 +63,7 @@ In [[Krosmaga]] the player is a god and summons them with cards.
 | 1 | Polters are born of the deep torments and doubts of Twelvians | [[Polters]] | Fear and doubt | Unknown | reported | [French Krosmoz wiki: Polters](https://krosmoz.fandom.com/fr/wiki/Polters) |
 | 2 | Polters can fuse with any creature and possess it | [[Polters]] | Unknown | Unknown | reported | [French Krosmoz wiki: Polters](https://krosmoz.fandom.com/fr/wiki/Polters) |
 | 3 | A village, Emelka, is attacked by Polters | [[Polters]] | Unknown | 969 | reported | [French Krosmoz wiki: Polters](https://krosmoz.fandom.com/fr/wiki/Polters) |
+| 4 | [[Polters]] can melt into nature, and they use dead bodies to move and to attack | [[Polters]] | Unknown | Unknown | staff | [Making Of Wakfu, book 1, page 69](https://archive.org/details/artbook-wakfu-01-1), comment by Kuri and Tiko |
 
 ## Names and translations
 
@@ -89,3 +90,4 @@ None found.
 - [French Krosmoz wiki: Polters](https://krosmoz.fandom.com/fr/wiki/Polters): used in the facts table
 - WAKFU 1.63 game text, name of the spell effect “Polterization”: used in the facts table
 - KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))
+- [Making Of Wakfu, book 1, page 69](https://archive.org/details/artbook-wakfu-01-1)

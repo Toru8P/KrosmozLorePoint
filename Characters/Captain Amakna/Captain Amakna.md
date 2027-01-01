@@ -69,6 +69,7 @@ He arrested the Pink Skull, investigated the theft of robot parts in the [[Imp V
 | 7 | [[Captain Amakna]] is said to have trained at the Kanojedo of Incarnam | [[Captain Amakna]] | Unknown | Unknown | official | WAKFU 1.80 game text, words before a fight, speaker unknown ([WAKFU](https://www.wakfu.com/)) |
 | 8 | Was judged too frail for the militia of [[Bonta]]. A potion of a mysterious alchemist then made him extraordinarily strong | [[Captain Amakna]] | He tried the potion | Unknown | official | [krosmaster.com (Ankama, archived): Captain Amakna](https://web.archive.org/web/20160710215450/http://www.krosmaster.com/fr/figurines/45-capitan-amakna) |
 | 9 | A young man rejected by [[Bonta]]’s militia as too weak was turned into a strong but stupid [[Iops\|Iop]] by an alchemist’s potion, and became Captain Amakna | [[Captain Amakna]] | An alchemist of Amakna used him to test a new potion | Unknown | official | DOFUS 1.24 (July 2008) game text, description of the item “Amakna Captain Shield” ([DOFUS](https://www.dofus.com/)) |
+| 10 | His shield is for sale in the shop of [[Kabrok]], and [[Percedal]] admires it | [[Captain Amakna]], [[Kabrok]], [[Percedal]] | Unknown | 981 | staff | [Making Of Wakfu, book 2, page 20](https://archive.org/details/artbook-wakfu-01-1), comment by Kuri |
 
 ## Documents
 
@@ -106,3 +107,4 @@ None found.
 - [DOFUS quest: Protect and Scourge](https://api.dofusdb.fr/quest-steps/2043) (via DofusDB)
 - WAKFU 1.94 item data, item 27812
 - [krosmaster.com (Ankama, archived): Captain Amakna](https://web.archive.org/web/20160710215450/http://www.krosmaster.com/fr/figurines/45-capitan-amakna)
+- [Making Of Wakfu, books 1 and 2, scans](https://archive.org/details/artbook-wakfu-01-1)

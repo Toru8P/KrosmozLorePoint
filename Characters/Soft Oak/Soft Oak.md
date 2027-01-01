@@ -86,6 +86,7 @@ When settlers burned the forests, one part north-west of Amakna could not be des
 | 8 | A legend says that the [[Soft Oak]] found refuge in a cavern of [[Amakna]] when he first pulled his roots out of the ground | [[Soft Oak]] | Unknown | Long ago | official | WAKFU 1.80 game text, text about a place in Amakna ([WAKFU](https://www.wakfu.com/)) |
 | 9 | A curse of the Soft Oak can turn a person into a Treechnid | [[Soft Oak]], [[Treechnids]] | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, description of the item “Treechnid Transformation” ([DOFUS](https://www.dofus.com/)) |
 | 10 | More than 200 years ago a piece of cloth caught in the [[Soft Oak]]’s branches; the tree grew around and through it, filling it with magic | [[Soft Oak]] | Unknown | More than 200 years before | official | DOFUS 1.24 (July 2008) game text, description of the item “Worn Soft Oak Cape” ([DOFUS](https://www.dofus.com/)) |
+| 11 | The tree that the heroes meet in the second episode was not the [[Soft Oak]] at first. The idea came much later | Makers of [[Wakfu (TV series)]] | Unknown | Real world, before 2009 | staff | [Making Of Wakfu, book 1, page 104](https://archive.org/details/artbook-wakfu-01-1), comment by Tiko |
 
 ## Documents
 
@@ -124,3 +125,4 @@ None found.
 - [The Turquoise Dofus](https://api.dofusdb.fr/documents/751): facts above
 - [Krosmoz wiki FR: Chêne Mou](https://krosmoz.fandom.com/fr/wiki/Ch%C3%AAne_Mou): facts above
 - [DOFUS quest dialogue: Meridiawful Power](https://dofuswiki.fandom.com/wiki/Meridiawful_Power) (game text copied on the Dofus Wiki)
+- [Making Of Wakfu, book 1, page 104](https://archive.org/details/artbook-wakfu-01-1)

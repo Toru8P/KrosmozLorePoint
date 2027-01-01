@@ -94,6 +94,7 @@ In [[Krosmaga]] the player is a god and summons them with cards.
 | 7 | [[Ogrest's Chaos]] did not change the attitude of the Iops | [[Iops]] | Unknown | After [[Ogrest's Chaos]] | reported | [English WAKFU wiki: Iops](https://wakfu.fandom.com/wiki/Iop) |
 | 8 | Iops strike first and talk later. The game calls this their motto | [[Iops]] | Unknown | Unknown | official | Waven game text, class description of the Iops ([Waven](https://www.waven-game.com)) |
 | 9 | A speaker says Tyreal was an ancient Iop hero who fought for justice and cut down with a sword the vermin that were terrorising the Amaknians | Tyreal, [[Iops]] | Unknown | Long ago | reported | [DOFUS quest dialogue: Holbaid's Fury](https://dofuswiki.fandom.com/wiki/Holbaid%27s_Fury) (game text copied on the Dofus Wiki) |
+| 10 | An Iop proverb says to attack when the enemies are too many | [[Iops]] | Unknown | 981 | official | [Wakfu novel 1, L'Attaque surprise](https://archive.org/details/wakfu-romans) |
 
 ## Names and translations
 
@@ -126,3 +127,4 @@ None found.
 - Waven game text, class description of the Iops ([Waven](https://www.waven-game.com))
 - [DOFUS quest dialogue: Holbaid's Fury](https://dofuswiki.fandom.com/wiki/Holbaid%27s_Fury) (game text copied on the Dofus Wiki)
 - KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))
+- [Wakfu novel 1, L'Attaque surprise](https://archive.org/details/wakfu-romans)

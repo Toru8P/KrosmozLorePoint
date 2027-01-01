@@ -126,6 +126,12 @@ For about two centuries he gathered wakfu with [[Noxines]] and machines, drained
 | 45 | Made a cape with many small compasses in it and called it Complication | [[Nox]] | He liked to make his life complicated with watches | Unknown | official | WAKFU 1.94 game text, description of the item “The Complication” ([WAKFU](https://www.wakfu.com/)) |
 | 46 | A helmet with a screen for the face may be his first try at a jellyvision | [[Nox]] | Unknown | Unknown | reported | WAKFU 1.94 game text, description of the item “Cathode-Ray Helmet” ([WAKFU](https://www.wakfu.com/)) |
 | 47 | Follows [[Yugo]] and his friends on their way to [[Oma Island]] in a flying fortress that looks like a crab of metal, and helps them in secret | [[Nox]], [[Yugo]] | They shall lead him to the island and to the Wakfu of [[Grougaloragran]] | 981 | official | [Wakfu novel 4, L'Eau et la Glace](https://archive.org/details/wakfu-romans) |
+| 48 | His look was inspired by Japanese monks. The slit in his hat shows a single mechanical eye, to disturb the viewer | [[Nox]], Xa | Unknown | Real world, before 2009 | staff | [Making Of Wakfu, book 1, page 16](https://archive.org/details/artbook-wakfu-01-1), comment by Xa |
+| 49 | His flying fortress has long jointed legs and hides in a bubble that makes it invisible. Inside there is nothing but cogs and gears | [[Nox]] | To follow [[Yugo]] unseen | 981 | official | [Wakfu novel 4, L'Eau et la Glace](https://archive.org/details/wakfu-romans) |
+| 50 | Sends lightning against the airship of [[Messer Smisse]] and so saves the friends. He calls their victory his own too | [[Nox]], [[Messer Smisse]] | They shall find [[Oma Island]] for him | 981 | official | [Wakfu novel 4, L'Eau et la Glace](https://archive.org/details/wakfu-romans) |
+| 51 | His mind begins to crumble after he has met a dragon. From then on he thinks of nothing else | [[Nox]], [[Grougaloragran]] | He wants to find the dragon again | Before 981 | staff | [Making Of Wakfu, book 1, page 24](https://archive.org/details/artbook-wakfu-01-1), comment by Goss |
+| 52 | Takes in the energy he needs to live through a key. It does not work well, so he swallows the [[Wakfu]] that the [[Noxines]] bring him | [[Nox]] | Unknown | Before 981 | staff | [Making Of Wakfu, book 1, page 82](https://archive.org/details/artbook-wakfu-01-1), comment by Goss |
+| 53 | Was going to have his Crawlies with him when he first faces the heroes. The makers left them out, because he might look weak | [[Nox]], Goss | To show him as strong | Real world, before 2009 | staff | [Making Of Wakfu, book 1, page 108](https://archive.org/details/artbook-wakfu-01-1), comment by Goss |
 
 ## Documents
 
@@ -178,3 +184,4 @@ None found.
 - WAKFU 1.94 game text: talks, scenes, quests and books of this story, in English and French ([WAKFU](https://www.wakfu.com/))
 - KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))
 - [Wakfu novel 4, L'Eau et la Glace](https://archive.org/details/wakfu-romans)
+- [Making Of Wakfu, book 1, page 16](https://archive.org/details/artbook-wakfu-01-1)

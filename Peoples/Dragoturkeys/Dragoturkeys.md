@@ -59,6 +59,7 @@ A character recalls joyriding them before becoming a racer. A wiki calls them a 
 | 8 | An old hunter lost in the mountains teaches worthy adventurers the spell that hypnotises a wild Dragoturkey; Oshar Marif caught the first ones thanks to him | An old hunter, Oshar Marif | To capture and tame wild [[Dragoturkeys]] | MMO present | official | DOFUS 1.24 (July 2008) game text, book “Dragoturkeys” by Oshar Marif ([DOFUS](https://www.dofus.com/)) |
 | 9 | Oshar Marif personally wrote the big book on capturing, breeding and riding Dragoturkeys | Oshar Marif | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, description of the item “Dragoturkey: How to Breed your Mount” ([DOFUS](https://www.dofus.com/)) |
 | 10 | Admire dragons and try to copy them. Some of them turned into [[Poultragons]] | [[Dragoturkeys]], [[Poultragons]] | They wanted to be dragons | Unknown | official | Savara game text in English and French, the stories of the badges ([Savara](https://store.steampowered.com/app/3021630/)) |
+| 11 | Were partly drawn after the ostrich. In the series they are smarter and nobler than in the game | Xa | They bring [[Evangelyne]] and [[Amalia Sheran Sharm]] into the story | Real world, before 2009 | staff | [Making Of Wakfu, book 1, page 31](https://archive.org/details/artbook-wakfu-01-1), comment by Xa |
 
 ## Names and translations
 
@@ -86,3 +87,4 @@ None found.
 - [Big Days for Little Gods](https://api.dofusdb.fr/documents/678) (DOFUS book, via DofusDB): used in the facts table
 - [English WAKFU wiki: Dragoturkeys](https://wakfu.fandom.com/wiki/Dragoturkey): used in the facts table
 - Savara game text in English and French, the stories of the badges ([Savara](https://store.steampowered.com/app/3021630/))
+- [Making Of Wakfu, books 1 and 2, scans](https://archive.org/details/artbook-wakfu-01-1)

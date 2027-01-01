@@ -44,6 +44,12 @@ Books about how season 1 of [[Wakfu (TV series)]] was made. On nearly every page
 - **Noxine** is a word made from [[Nox]] and toxin. One that breaks makes everything around it grow, because it is full of Wakfu.
 - **The Muncher** in episode 1 first had only a mark on his forehead. The eye was added to show that [[Rubilax]] had taken over [[Percedal]].
 - **Episode 5 was made first.** Its Dripples replaced human villagers at the last minute, and its bull people come from the short film about [[Goultard]].
+- **Dragonish writing:** Bruno Hoareau made a script for the letter that comes with baby [[Yugo]]. Xa says that you can read the text if you look closely (book 1, page 27). A whole Wakfu alphabet did not exist yet (book 2, page 48).
+- **The fresco** of [[Eliatropes]] and [[Dragons (people)|dragons]] was to show the harmony between them (book 1, page 86).
+- **Dripples** hide their houses half in the ground, because they are cowards. They were to put things out for the [[Taurs|Taurus]], to avoid a fight (book 2, page 85).
+- **The fight of [[Nox]] and [[Grougaloragran]]** was longer at first. The makers cut it and made it harder (book 1, page 50).
+- **Three early episodes disappointed [[Tot]]:** outside writers wrote episodes 4 and 5 and the one called Poisonous. After that the team wrote the stories itself, in Roubaix. He found the style of the series with The Black Crow (book 2, page 8).
+- **The Snuffle** is a pet that sniffs out gold (book 2, page 24). French works call this animal Phorreur, and the vault calls its people [[Drhellers]].
 - **What the makers say about the story:** [[Kuri on Ogrines and the Zaaps]], [[Goss on Grougaloragran, Az and Alibert]] and [[Tot on the model for Kabrok]].
 
 ## Parts

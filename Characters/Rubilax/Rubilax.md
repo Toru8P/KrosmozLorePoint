@@ -59,6 +59,9 @@ in_dofus: not checked
 | 11 | A challenge voice warns that those who touch [[Rubilax]]’s treasures will soon find their souls shut in the speaker's strongbox | [[Rubilax]], an unnamed speaker | Because they touched the treasures | MMO present | official | WAKFU beta 0.107 (January 2009) game text, challenge words in the Rubilax dungeon, speaker without a name ([WAKFU](https://www.wakfu.com/)) |
 | 12 | [[Rubilax]] has an odd way of fighting: he draws his foes close to him with a series of traps, to soften them up | [[Rubilax]] | To soften the foe | MMO present | official | WAKFU beta 0.107 (January 2009) game text, description of the spell Embrace of Rubliax ([WAKFU](https://www.wakfu.com/)) |
 | 13 | Has taken over the body of his guardian and rules the moving town Rubilaxia | [[Rubilax]] | Unknown | In [[Wakfu The Guardians]], second version | reported | [[Wakfu The Guardians]], second version, French game text in the files of [[ASHES]] |
+| 14 | [[Percedal]] lets him take over his body to save [[Evangelyne]]. Percedal grows, and a third eye shines on his forehead. Afterwards he is himself again | [[Rubilax]], [[Percedal]] | A strong Rogue was about to beat him | 981 | official | [Wakfu novel 5, Danger dans la jungle](https://archive.org/details/wakfu-romans) |
+| 15 | While Shwarz Smisse fights with his sword, he stops the blade before it kills [[Percedal]]. He calls it a short moment of weakness | [[Rubilax]], [[Percedal]], Shwarz Smisse of the [[Smisse family]] | He could not do it | 981 | official | [Wakfu novel 4, L'Eau et la Glace](https://archive.org/details/wakfu-romans) |
+| 16 | Was going to show each change into his earth form, with a whirl of stones round the sword. The makers dropped it | Tiko | It slowed down the fights | Real world, before 2010 | staff | [Making Of Wakfu, book 2, page 35](https://archive.org/details/artbook-wakfu-01-1), comment by Tiko |
 
 ## Documents
 
@@ -96,3 +99,6 @@ None found.
 - [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes)
 - [krosmoz.com: Tristepin](http://web.archive.org/web/20171213114047/http://www.krosmoz.com/fr/5-wakfu/12-confrerie-tofu/92-devoreur-wakfu/58-tristepin)
 - [krosmoz.com: Chevalier Justice](http://web.archive.org/web/20170711141651/http://www.krosmoz.com/fr/5-wakfu/12-confrerie-tofu/122-wakfu-manga-tome-1-2/36-chevalier-justice)
+- [Wakfu novel 5, Danger dans la jungle](https://archive.org/details/wakfu-romans)
+- [Wakfu novel 4, L'Eau et la Glace](https://archive.org/details/wakfu-romans)
+- [Making Of Wakfu, books 1 and 2, scans](https://archive.org/details/artbook-wakfu-01-1)

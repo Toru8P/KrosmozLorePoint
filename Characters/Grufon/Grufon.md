@@ -70,6 +70,7 @@ in_dofus: not checked
 | 2 | Possesses an arachnee on the ship and is calmed by [[Yugo]] | [[Grufon]] | Yugo offered to be his guardian | 981 | reported | [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) |
 | 3 | Had a previous master, Ratweasel, Xav's father | [[Grufon]] | Unknown | Before 981 | reported | [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) |
 | 4 | Goes with [[Evangelyne]] to [[Rubilaxia]] | [[Grufon]] | To find [[Percedal]] | 982 | reported | [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) |
+| 5 | Is stolen by Chato Smisse and tells him of a treasure in an old temple. This leads the thieves to a jungle island | [[Grufon]], Chato Smisse of the [[Smisse family]] | Unknown | 981 | official | [Wakfu novel 5, Danger dans la jungle](https://archive.org/details/wakfu-romans) |
 
 ## Names and translations
 
@@ -96,3 +97,4 @@ None found.
 - [Wikipedia: Wakfu (TV series)](https://en.wikipedia.org/wiki/Wakfu_(TV_series))
 - [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes)
 - KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))
+- [Wakfu novel 5, Danger dans la jungle](https://archive.org/details/wakfu-romans)
