@@ -31,7 +31,7 @@ in_dofus: not checked
 | Kind | Mortal |
 | People or class | [[Foggernauts]] |
 | Family | Unknown |
-| Groups | Elite Riktus |
+| Groups | [[Riktus Clan\|Elite Riktus]] |
 | Home | Unknown |
 | Born | Unknown |
 | Died | Unknown |
@@ -82,7 +82,7 @@ None found.
 
 ## Canon conflicts
 
-None found.
+- [[What the Elite Riktus are]]
 
 ## Community
 

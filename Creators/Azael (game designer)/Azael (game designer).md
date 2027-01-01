@@ -26,7 +26,7 @@ Classes, dungeons, pets and monster-fight balance of [[WAKFU (MMORPG)]].
 
 ## In their own words
 
-None found.
+- [[Azael on the Riktus Clan]]
 
 ## Facts
 
@@ -42,7 +42,7 @@ None found.
 
 ## Not known
 
-- Any lore writing.
+- Any lore writing, except the plan for the [[Riktus Clan]].
 
 ## Sources
 

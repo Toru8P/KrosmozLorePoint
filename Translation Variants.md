@@ -351,6 +351,7 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[LeChouque]] | Le Chouque | Капитан Лешук | game | - | yes |
 | [[Leorictus]] | Léorictus | Леориктус | ours | - | - |
 | [[Lethaline Sigisbul]] | Léthaline Sigisbul | Леталина Сигисбюль | ours | - | - |
+| [[Ligoriss]] | Riglesse | ? | - | - | yes |
 | [[Lilotte]] | Lilotte | Лилотта | ours | es: Lilota, pt: Lilota | yes |
 | [[Lily]] | Lily | Лили | ours | - | - |
 | [[Lin Shi]] | Lin Shi | ? | - | - | yes |
@@ -936,7 +937,7 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[Order of the Valiant Heart]] | Ordre du Cœur Vaillant | Орден Доблестного Сердца | ours | - | - |
 | [[Otomai's Disciples]] | Disciples d'Otomaï | Последователи Отомаи | game | - | - |
 | [[Protectors of the Months]] | Protecteurs des mois | Хранители Месяцев | ours | es: Protectores de los Meses, de: Beschützer der Monate, pt: Protetores dos Meses | - |
-| [[Riktus Clan]] | Clan Riktus | Клан Риктусов | game | - | - |
+| [[Riktus Clan]] | Clan Riktus | Клан Риктусов | game | - | yes |
 | [[Servants of the Unspeakable]] | Serviteurs de l’indicible | ? | - | - | - |
 | [[Sheran Sharm family]] | ? | Семья Шеран Шарм | ours | - | - |
 | [[Shushu Guardians]] | Ordre des Gardiens de Shushu | Стражи Шушу | ours | - | - |

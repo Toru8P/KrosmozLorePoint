@@ -70,6 +70,7 @@ She owns a cable car the heroes need in season 2. [[Ruel Stroud]] was raised by 
 | 2 | Owns a funicular that the group must board in season 2 | [[Yugo]] | To get the Dofus of [[Qilby]] | Season 2 | reported | [Krosmoz wiki FR: Wakfu Saison 2](https://krosmoz.fandom.com/fr/wiki/Wakfu_Saison_2) |
 | 3 | She is the grandmother of [[Ruel Stroud]], has a shop in [[Brakmar]] and takes people across the sea in her own submarine for 500 kamas | [[Moumoune Stroud]], [[Ruel Stroud]] | Unknown | Waven era, about 1010 | official | Waven game text, talks of Moumoune in Brakmar (game files, no web page) |
 | 4 | She uncovers the [[Cult of the Chest-King]], and later swaps its chest for a copy | [[Moumoune Stroud]], [[Cult of the Chest-King]] | Its guards want to drive her out of the city | Waven era, about 1010 | official | Waven game text, the scene [[Waven - Moumoune and the cult of the Chest-King]] (game files, no web page) |
+| 5 | Has an old deal with the Magik Riktus. Their new chief [[Ligoriss]] ends it and has her cable car attacked, but the bandits lose | [[Moumoune Stroud]], [[Ligoriss]], [[Riktus Clan]] | Unknown | 982 | reported | [Otakia: summary of Wakfu S2E7 (French)](https://www.otakia.com/27742/produit/serie-tv/serie-tv-danimation/wakfu-s2-episode-07-ep-34-guet-apens-resume/), [Krosmoz wiki FR: Guet-Apens](https://krosmoz.fandom.com/fr/wiki/Guet-Apens) |
 
 ## Dialogues
 
@@ -100,6 +101,8 @@ None found.
 
 ## Sources
 
+- [Otakia: summary of Wakfu S2E7 (French)](https://www.otakia.com/27742/produit/serie-tv/serie-tv-danimation/wakfu-s2-episode-07-ep-34-guet-apens-resume/)
+- [Krosmoz wiki FR: Guet-Apens](https://krosmoz.fandom.com/fr/wiki/Guet-Apens)
 - [Krosmoz wiki FR: Ruel Stroud](https://krosmoz.fandom.com/fr/wiki/Ruel_Stroud)
 - [Krosmoz wiki FR: Wakfu Saison 2](https://krosmoz.fandom.com/fr/wiki/Wakfu_Saison_2)
 - KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))
