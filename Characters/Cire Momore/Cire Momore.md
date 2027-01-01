@@ -73,6 +73,9 @@ It was made to protect the treasure and comes from the madness of the queen. Tho
 | 7 | A Stubbyob manual says the only weapon against Cire Momore is an Ashenstone Crackrock, offered an Ashenstone Flower at each entry to the armour's cavern | [[Stubbyobs]], [[Cire Momore]] | Unknown | Unknown | official | [DOFUS book: Creator's Manual: Ashenstone Flower](https://api.dofusdb.fr/documents/661) (DOFUS book, via DofusDB) |
 | 8 | Stubbyob squads go to Ephedrya for belladonna and Protectors' remains to craft the Ashenstone flowers needed for their attempts to kill Cire Momore | [[Stubbyobs]], [[Cire Momore]] | To kill Cire Momore | Unknown | official | [DOFUS quest: Occupational Hazard](https://api.dofusdb.fr/quest-steps/3139) (DOFUS quest, via DofusDB) |
 | 9 | Monks who were lost at sea had to land on Deathburn Beach, and now mean to take the treasure of [[Cire Momore]] | Monks, [[Cire Momore]] | Unknown | MMO present | official | WAKFU 1.80 game text, task text in Ereboria ([WAKFU](https://www.wakfu.com/)) |
+| 10 | Breaks the lance of a [[Forgelances\|Forgelance]] near [[Astrub]] and takes his brother Dayd. It pays no attention to the other one | [[Cire Momore]], [[Klimti Swood]], Dayd Swood | A smith guesses that Dayd had touched its treasure | Unknown | official | [Forgenews #1: The Stranger, WAKFU news of 22 September 2022](https://www.wakfu.com/en/mmorpg/news/announcements/1512468-forgenews-1-stranger) |
+| 11 | People know it from a nursery rhyme that scares children. A witness saw a purplish glow and a candle where its head should be | [[Cire Momore]], [[Klimti Swood]] | Unknown | Unknown | official | [Forgenews #2: The Blacksmith, WAKFU news of 26 October 2022](https://www.wakfu.com/en/mmorpg/news/announcements/1523706-forgenews-2-blacksmith) |
+| 12 | Stands above the channel of the cave with a red stain on its chest when [[Reska]] flees the island | [[Cire Momore]], [[Reska]] | Her guild had come for the treasure | Seven years before the story of [[Forgenews]] | official | [Forgenews #4: The Survivor, WAKFU news of 1 December 2022](https://www.wakfu.com/en/mmorpg/news/announcements/1552478-forgenews-4-survivor) |
 
 ## Documents
 
@@ -111,3 +114,6 @@ None found.
 - [DOFUS book: The Queen, the Painter and the Princess](https://api.dofusdb.fr/documents/744) (DOFUS book, via DofusDB)
 - [DOFUS book: Creator's Manual: Ashenstone Flower](https://api.dofusdb.fr/documents/661) (DOFUS book, via DofusDB)
 - [DOFUS quest: Occupational Hazard](https://api.dofusdb.fr/quest-steps/3139) (DOFUS quest, via DofusDB)
+- [Forgenews #1: The Stranger, WAKFU news of 22 September 2022](https://www.wakfu.com/en/mmorpg/news/announcements/1512468-forgenews-1-stranger)
+- [Forgenews #2: The Blacksmith, WAKFU news of 26 October 2022](https://www.wakfu.com/en/mmorpg/news/announcements/1523706-forgenews-2-blacksmith)
+- [Forgenews #4: The Survivor, WAKFU news of 1 December 2022](https://www.wakfu.com/en/mmorpg/news/announcements/1552478-forgenews-4-survivor)

@@ -119,6 +119,8 @@ This character is also a figure of the game [[Krosmaster]].
 | 24 | Speaks the language of the [[Bworks]]. He says that he has travelled a lot | [[Ruel Stroud]] | Unknown | 981 | official | [Wakfu novel 5, Danger dans la jungle](https://archive.org/details/wakfu-romans) |
 | 25 | Says that he once had a [[Drhellers\|Drheller]] | [[Ruel Stroud]] | Unknown | Before 981 | official | [Wakfu novel 3, L'affaire est dans le sac](https://archive.org/details/wakfu-romans) |
 | 26 | Wins a heap of kamas at a slot machine in the casino of the [[Floating Island]] | [[Ruel Stroud]] | He should have watched [[Shwarz Smisse]] | 981 | official | [Wakfu novel 4, L'Eau et la Glace](https://archive.org/details/wakfu-romans) |
+| 27 | Works as a waiter in the fine restaurant Wakfuquet's, in love with the girl who brings ice from [[Frigost]] | [[Ruel Stroud]] | To be near her | In his youth | official | [WAKFU Origins: For Whom the Ruel Tolls, WAKFU news of 16 August 2019](https://www.wakfu.com/en/mmorpg/news/announcements/1035904-wakfu-origins-whom-ruel-tolls) |
+| 28 | Fights [[Phil Harmonic]] over the girl with guitar solos. Both are thrown out and laugh. She turns out to be a singer, records one song with them, and so their band begins | [[Ruel Stroud]], [[Phil Harmonic]] | Both courted her | In his youth | official | [WAKFU Origins: For Whom the Ruel Tolls, WAKFU news of 16 August 2019](https://www.wakfu.com/en/mmorpg/news/announcements/1035904-wakfu-origins-whom-ruel-tolls) |
 
 ## Documents
 
@@ -172,3 +174,4 @@ None found.
 - [Wakfu novel 3, L'affaire est dans le sac](https://archive.org/details/wakfu-romans)
 - [Wakfu novel 4, L'Eau et la Glace](https://archive.org/details/wakfu-romans)
 - [Wakfu novel 5, Danger dans la jungle](https://archive.org/details/wakfu-romans)
+- [WAKFU Origins: For Whom the Ruel Tolls, WAKFU news of 16 August 2019](https://www.wakfu.com/en/mmorpg/news/announcements/1035904-wakfu-origins-whom-ruel-tolls)

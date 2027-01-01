@@ -127,6 +127,8 @@ In WAKFU 1.94: [[Goultard trains Percedal in Astrub]].
 | 21 | Is frozen in a block of ice and thawed again by [[Evangelyne]] | [[Percedal]], [[Evangelyne]], [[Messer Smisse]] | He did not want her to betray the others | 981 | official | [Wakfu novel 4, L'Eau et la Glace](https://archive.org/details/wakfu-romans) |
 | 22 | Says that [[Yugo]] would be worthy to become an Iop knight | [[Percedal]], [[Yugo]] | Yugo made a good plan | 981 | official | [Wakfu novel 1, L'Attaque surprise](https://archive.org/details/wakfu-romans) |
 | 23 | His sword can magically change its length, so that he can hide it under his robe. The makers first drew it much bigger | [[Percedal]], Xa | To move him more easily | Real world, before 2009 | staff | [Making Of Wakfu, book 1, page 54](https://archive.org/details/artbook-wakfu-01-1), comment by Xa |
+| 24 | Comes for the fifth year to the statue of [[Goultard]] in the Sidimote Moors, on the day when they once met | [[Percedal]], [[Goultard]] | Goultard had promised to teach him all he knows | At eleven | official | [WAKFU Origins: A Tale of Percedal, WAKFU news of 21 August 2019](https://www.wakfu.com/en/mmorpg/news/announcements/1039265-wakfu-origins-tale-percedal) |
+| 25 | Wins a whistle back from the bully Gronard and blows it. [[Goultard]] appears, stops a sword with his toes and tells the boy that his day has come | [[Percedal]], [[Goultard]], Gronard | The whistle calls Goultard | At eleven | official | [WAKFU Origins: A Tale of Percedal, WAKFU news of 21 August 2019](https://www.wakfu.com/en/mmorpg/news/announcements/1039265-wakfu-origins-tale-percedal) |
 
 ## Documents
 
@@ -179,3 +181,4 @@ None found.
 - [Wakfu novel 4, L'Eau et la Glace](https://archive.org/details/wakfu-romans)
 - [Wakfu novel 1, L'Attaque surprise](https://archive.org/details/wakfu-romans)
 - [Wakfu novel 3, L'affaire est dans le sac](https://archive.org/details/wakfu-romans)
+- [WAKFU Origins: A Tale of Percedal, WAKFU news of 21 August 2019](https://www.wakfu.com/en/mmorpg/news/announcements/1039265-wakfu-origins-tale-percedal)

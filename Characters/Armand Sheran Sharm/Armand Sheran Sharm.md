@@ -53,6 +53,7 @@ in_dofus: not checked
 | 5 | Marries [[Aurora]] | [[Armand Sheran Sharm\|Armand]], [[Aurora]] | Politics | Before season 3 | reported | [Wakfu wiki: Armant Sheran Sharm](https://wakfu.fandom.com/wiki/Armant_Sheran_Sharm) |
 | 6 | Dies against the Necromes and leaves a cherry-like tree | [[Armand Sheran Sharm\|Armand]] | Defending the kingdom | Season 4 | reported | [Wakfu wiki: Armant Sheran Sharm](https://wakfu.fandom.com/wiki/Armant_Sheran_Sharm) |
 | 7 | The card in the game gives the palace of the [[Sadida Kingdom]] as the place of birth | [[Armand Sheran Sharm]] | Unknown | Unknown | official | WAKFU 1.80 game text, the card about this character ([WAKFU](https://www.wakfu.com/)) |
+| 8 | The Tree of Life says that he hides a weak spot in his heart, and asks his little sister to watch over him | [[Armand Sheran Sharm]], [[Amalia Sheran Sharm]] | The Tree can sense the outline of the future | When Amalia is five | official | [WAKFU Origins: Amalia and the Tree, WAKFU news of 4 September 2019](https://www.wakfu.com/en/mmorpg/news/announcements/1045952-wakfu-origins-amalia-tree) |
 
 ## Names and translations
 
@@ -79,3 +80,4 @@ None found.
 - [Wakfu wiki: Armant Sheran Sharm](https://wakfu.fandom.com/wiki/Armant_Sheran_Sharm)
 - [Krosmoz FR wiki: Roi Sheran Sharm](https://krosmoz.fandom.com/fr/wiki/Roi_Sheran_Sharm)
 - [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes)
+- [WAKFU Origins: Amalia and the Tree, WAKFU news of 4 September 2019](https://www.wakfu.com/en/mmorpg/news/announcements/1045952-wakfu-origins-amalia-tree)

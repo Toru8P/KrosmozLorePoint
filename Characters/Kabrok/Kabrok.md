@@ -111,6 +111,7 @@ Born in the Sidimote lands, [[Kabrok]] once chased a bandit called the Black Cro
 | 16 | His weapon as the Black Crow is a crow on his arm that shoots eggs | [[Kabrok]], Tiko | Unknown | 981 | staff | [Making Of Wakfu, book 2, page 13](https://archive.org/details/artbook-wakfu-01-1), comment by Tiko |
 | 17 | His slippers and his bent walk hide that he was once a hero | [[Kabrok]], Xa | The makers wanted to hide his past | Real world, before 2010 | staff | [Making Of Wakfu, book 2, page 23](https://archive.org/details/artbook-wakfu-01-1), comment by Xa |
 | 18 | His shop lies under the ground. The makers first thought of giving it the shape of a drill | Santiago | It was too much work | Real world, before 2010 | staff | [Making Of Wakfu, book 2, page 19](https://archive.org/details/artbook-wakfu-01-1), comment by Santiago |
+| 19 | The one who calls himself the successor is [[Steel Beak]]. He says that the title of Black Crow goes from a master to a trained heir, and that his master had been gone for almost ten years | [[Steel Beak]], [[Kabrok]] | He wants to win the title back | MMO present | official | [Ultimate Boss: Steel Beak, WAKFU devblog of 13 April 2015](https://www.wakfu.com/fr/mmorpg/actualites/devblog/billets/431497-ultimate-boss-steel-beak) |
 
 ## Dialogues
 
@@ -157,3 +158,4 @@ None found.
 - WAKFU 1.94 game text: talks, scenes and quests, in English and French ([WAKFU](https://www.wakfu.com/))
 - KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))
 - [Making Of Wakfu, books 1 and 2, scans](https://archive.org/details/artbook-wakfu-01-1)
+- [Ultimate Boss: Steel Beak, WAKFU devblog of 13 April 2015](https://www.wakfu.com/fr/mmorpg/actualites/devblog/billets/431497-ultimate-boss-steel-beak)

@@ -35,3 +35,7 @@ A round or loose figure. Counting from the founding of the DOFUS era instead of 
 ## What the owner could check
 
 The Season Talk and Kickstarter videos, and any official chronology in an artbook.
+
+## Added from the old site of WAKFU
+
+The first page about the world of WAKFU also says a thousand years after DOFUS, and that nobody knows what ended the older age: [Ankama: Le monde de Wakfu, saved 22 May 2008](https://web.archive.org/web/20080522104915/http://www.wakfu.com/fr/wakfu/le-monde-de-wakfu.html). In 2010 the site counted once from the beginning of the [[Age of the Dofus]] and once from its end: [Ankama: the history of WAKFU, saved 26 December 2010](https://web.archive.org/web/20101226014649/http://www.wakfu.com/fr/mmorpg/decouvrir/histoire-wakfu). The pages show no publish date.

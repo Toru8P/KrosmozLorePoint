@@ -101,6 +101,7 @@ After the queen's death [[Amalia Sheran Sharm|Amalia]] felt boxed in at court. S
 | 12 | Made her doll herself, from cloth, bark and leaves of the province where she was born. It is dearer to her than anything else she owns | [[Amalia Sheran Sharm]] | Unknown | Before 981 | official | [Wakfu novel 1, L'Attaque surprise](https://archive.org/details/wakfu-romans) |
 | 13 | Her doll is magic and obeys her smallest wish. It is often nasty | [[Amalia Sheran Sharm]] | Unknown | 981 | official | [Wakfu novel 1, L'Attaque surprise](https://archive.org/details/wakfu-romans) |
 | 14 | Loses the doll to [[Peti Smisse]] and gets it back in the bedroom of the girl | [[Amalia Sheran Sharm]], [[Peti Smisse]] | Book 2 tells it. Book 5 sums it up | 981 | official | [Wakfu novel 5, Danger dans la jungle](https://archive.org/details/wakfu-romans) |
+| 15 | The Tree of Life speaks to her alone during a game of hide and seek. She promises it to watch over her brother [[Armand Sheran Sharm\|Armand]]. Her mother is still alive | [[Amalia Sheran Sharm]], the Tree of Life | Armand hides a weak spot in his heart, says the Tree | At five | official | [WAKFU Origins: Amalia and the Tree, WAKFU news of 4 September 2019](https://www.wakfu.com/en/mmorpg/news/announcements/1045952-wakfu-origins-amalia-tree) |
 
 ## Documents
 
@@ -143,3 +144,4 @@ None found.
 - KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))
 - [Wakfu novel 1, L'Attaque surprise](https://archive.org/details/wakfu-romans)
 - [Wakfu novel 5, Danger dans la jungle](https://archive.org/details/wakfu-romans)
+- [WAKFU Origins: Amalia and the Tree, WAKFU news of 4 September 2019](https://www.wakfu.com/en/mmorpg/news/announcements/1045952-wakfu-origins-amalia-tree)

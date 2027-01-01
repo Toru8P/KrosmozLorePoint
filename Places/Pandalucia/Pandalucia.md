@@ -53,6 +53,7 @@ The adventurer wakes there in what they believe to be 976, while the villager Pa
 | 12 | Its burned forest was once thick bamboo, home to peaceful Blightopards. They grew hostile when the Pandawas cut the bamboo for its milk | Blightopards, [[Pandawas]] | The forest was cut down | Before the MMO present | official | WAKFU 1.80 game text, scene with a smith in Pandalucia ([WAKFU](https://www.wakfu.com/)) |
 | 13 | The people set the forest on fire to drive the Blightopards off and grow new bamboo. The cursed ground has burned ever since. Blightopards and Pandawas died in the flames | [[Pandawas]] | To clean the rotten soil | Before the MMO present | official | WAKFU 1.80 game text, scene with a smith in Pandalucia and a talk in the burned forest ([WAKFU](https://www.wakfu.com/)) |
 | 14 | The Pandissidents were plain bandits at first. Their numbers grew, and in the end they attacked the villagers of [[Pandalucia]], says a swamp dweller | Pandissidents | Unknown | Before the MMO present | official | WAKFU 1.80 game text, talk in the swamp of Pandalucia ([WAKFU](https://www.wakfu.com/)) |
+| 15 | Took in the [[Pandawas]] when the flood swallowed [[Pandala]] | [[Pandawas]] | [[Ogrest's Chaos]] | During [[Ogrest's Chaos]] | official | [A Bamboo Tree Never Leaves its Bamboo Grove…, WAKFU news of 26 June 2019](https://www.wakfu.com/en/mmorpg/news/announcements/1017496-bamboo-tree-never-leaves-bamboo-grove) |
 
 ## Documents
 
@@ -90,3 +91,4 @@ None found.
 - WAKFU 1.80 game text, a talk about Pandalucia and scene in Pandalucia ([WAKFU](https://www.wakfu.com/))
 - WAKFU 1.80 game text, a talk about Pandalucia ([WAKFU](https://www.wakfu.com/))
 - [DOFUS quest dialogue: The Saga of the Pilgrim Monk](https://dofuswiki.fandom.com/wiki/The_Saga_of_the_Pilgrim_Monk) (game text copied on the Dofus Wiki)
+- [A Bamboo Tree Never Leaves its Bamboo Grove…, WAKFU news of 26 June 2019](https://www.wakfu.com/en/mmorpg/news/announcements/1017496-bamboo-tree-never-leaves-bamboo-grove)

@@ -50,6 +50,7 @@ in_dofus: not checked
 | 2 | Holds a talent show at his inn | [[Phil Harmonic\|Phil]] | A contest | 982 | reported | [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) |
 | 3 | His nephew Albert is the voice thief | [[Yugo]] | Tired of Phil's passive life | 982 | reported | [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) |
 | 4 | He is a renowned musician and holds a talent contest in the tavern of [[Gnashville]] every year, the Barde Academy | [[Phil Harmonic]] | Unknown | MMO present | official | WAKFU 1.55 game text, text of a mercenary contract in Gnashville. 1.80 no longer has this text ([WAKFU](https://www.wakfu.com/)) |
+| 5 | Starts a band with [[Ruel Stroud]] after the two fought over a girl. He was already a famous singer | [[Phil Harmonic]], [[Ruel Stroud]] | The girl sang a song with both of them | In the youth of Ruel | official | [WAKFU Origins: For Whom the Ruel Tolls, WAKFU news of 16 August 2019](https://www.wakfu.com/en/mmorpg/news/announcements/1035904-wakfu-origins-whom-ruel-tolls) |
 
 ## Names and translations
 
@@ -75,3 +76,4 @@ None found.
 
 - [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes)
 - [Krosmoz FR wiki: Ruel Stroud](https://krosmoz.fandom.com/fr/wiki/Ruel_Stroud)
+- [WAKFU Origins: For Whom the Ruel Tolls, WAKFU news of 16 August 2019](https://www.wakfu.com/en/mmorpg/news/announcements/1035904-wakfu-origins-whom-ruel-tolls)

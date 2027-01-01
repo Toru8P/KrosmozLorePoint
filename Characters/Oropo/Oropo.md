@@ -100,6 +100,7 @@ When [[Yugo]] used the six [[Eliatrope Dofus]] against [[Ogrest]], a whole peopl
 | 14 | He defeats the Eliacube for a moment, but that is not enough to leave. He stays trapped, with his memories back | [[Oropo]], [[Eliacube]] | The artifact is too powerful | End of [[One More Gate]] | official | One More Gate game text, talks of Echo ([One More Gate](https://store.steampowered.com/app/1832950/)) |
 | 15 | A Brotherhood member calls Oropo its guide and mentor. Oropo says Toxine acted on her own and against orders, as the Brotherhood never aimed to endanger the Temple Masters | [[Oropo]], [[Brotherhood of the Forgotten]], [[Toxine]] | Unknown | Unknown | reported | [DOFUS quest dialogue: The Trap Closes](https://dofuswiki.fandom.com/wiki/The_Trap_Closes) (game text copied on the Dofus Wiki) |
 | 16 | He tells [[Yugo]] that they are one: the [[Eliotropes]] are versions of Yugo, and he is the last of them | [[Oropo]], [[Yugo]] | Yugo used the six [[Eliatrope Dofus]] | 990 | official | [Wakfu S03E11: Oropo](https://www.youtube.com/watch?v=QHTHlXhlCtY&t=555s) |
+| 17 | Throws [[Raval]] out of the Brotherhood, says that Raval is not even a demigod, and seals the crypt outside time with the [[Eliacube]] and the help of [[Count Harebourg]] | [[Oropo]], [[Raval]], [[Count Harebourg]] | Raval had disobeyed | After 28 Novamaire 711 | official | [WAKFU devblog: Out of the Gods' Sight, Out of Mind](https://www.wakfu.com/en/mmorpg/news/devblog/tickets/808789-out-gods-sight-out-mind) |
 
 ## Documents
 
@@ -145,3 +146,4 @@ None found.
 - KROSMAGA game text in English and French, the lines of the gods and Rushu ([KROSMAGA](https://store.steampowered.com/app/609940/))
 - [DOFUS quest dialogue: The Trap Closes](https://dofuswiki.fandom.com/wiki/The_Trap_Closes) (game text copied on the Dofus Wiki)
 - KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))
+- [WAKFU devblog: Out of the Gods' Sight, Out of Mind](https://www.wakfu.com/en/mmorpg/news/devblog/tickets/808789-out-gods-sight-out-mind)

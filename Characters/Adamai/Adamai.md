@@ -88,6 +88,8 @@ Born from the same Dofus as [[Yugo]], Adamai and his brother were called the Gre
 | 9 | Made a copy of the badge of the guards of Gostus, king of the Gostofs | [[Adamai]] | It may open the door of the lair | MMO present | official | WAKFU 0.107 beta of 2009, game text, description of the item “Medallion-Key to Gostus’ Lair”; gone in 1.80. See [[Lore Told by Removed Items]] ([WAKFU](https://www.wakfu.com/)) |
 | 10 | [[Adamai]] calls himself a messenger of the gods who knows it all and explains the great principles of the universe to incarnated souls | [[Adamai]] | It is his job, he says | MMO present | official | WAKFU beta 0.107 (January 2009) game text, tutorial talk of Adamaï ([WAKFU](https://www.wakfu.com/)) |
 | 11 | [[Adamai]] says the Gostofs are unlucky spirits who never managed to reincarnate | Gostofs | Unknown | MMO present | official | WAKFU beta 0.107 (January 2009) game text, tutorial talk of Adamaï ([WAKFU](https://www.wakfu.com/)) |
+| 12 | Trains on [[Oma Island]] with [[Grougaloragran]], who also wants to teach him to play | [[Adamai]], [[Grougaloragran]] | He is a dragon, but also a child | When he is not yet or just six | official | [WAKFU Origins: A Story About Adamai, WAKFU news of 24 July 2019](https://www.wakfu.com/en/mmorpg/news/announcements/1030127-wakfu-origins-story-adamai) |
+| 13 | Glues the shell of the Dofus of [[Yugo]] and himself together in a tree hut. That evening he takes the shape of a child for the first time without noticing it | [[Adamai]] | Unknown | When he is not yet or just six | official | [WAKFU Origins: A Story About Adamai, WAKFU news of 24 July 2019](https://www.wakfu.com/en/mmorpg/news/announcements/1030127-wakfu-origins-story-adamai) |
 
 ## Names and translations
 
@@ -115,3 +117,4 @@ None found.
 - [WAKFU wiki.gg: Timeline](https://wakfu.wiki.gg/wiki/Timeline)
 - WAKFU 1.63 game text, archives of the Eliatropes
 - KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))
+- [WAKFU Origins: A Story About Adamai, WAKFU news of 24 July 2019](https://www.wakfu.com/en/mmorpg/news/announcements/1030127-wakfu-origins-story-adamai)

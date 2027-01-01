@@ -89,6 +89,7 @@ in_dofus: not checked
 | 3 | Appears in the card work La Roue du destin 3 | [[Miranda]] | Unknown | Unknown | reported | [Krosmoz FR wiki: Miranda](https://krosmoz.fandom.com/fr/wiki/Miranda) |
 | 4 | [[Miranda]] says a parcel is the end result of several years of research, matters more than anything, and that a decoy sent earlier was attacked | [[Miranda]] | The earlier deliveryman was attacked on the main road | MMO present | official | WAKFU 1.80 game text, talk of Miranda ([WAKFU](https://www.wakfu.com/)) |
 | 5 | She sets the prices in the emporium of [[Kabrok]] | [[Miranda]], [[Kabrok]] | Unknown | Waven era, about 1010 | official | Waven game text, sign of Kabrok's Emporium (game files, no web page) |
+| 6 | Her Snouffle senses how rich a customer is | [[Miranda]] | Unknown | 981 | official | [Old wakfu.com, page of Miranda](https://web.archive.org/web/20161015181034/http://www.wakfu.com/fr/aventures/personnages-miranda) (Ankama, no publish date) |
 
 ## Documents
 
@@ -125,3 +126,4 @@ None found.
 - [Krosmoz FR wiki: Kabrok](https://krosmoz.fandom.com/fr/wiki/Kabrok)
 - [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes)
 - KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))
+- [Old wakfu.com, page of Miranda](https://web.archive.org/web/20161015181034/http://www.wakfu.com/fr/aventures/personnages-miranda) (Ankama, no publish date)

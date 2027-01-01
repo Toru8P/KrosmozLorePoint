@@ -81,6 +81,7 @@ This character is also a figure of the game [[Krosmaster]].
 | 3 | Is judged in [[Brakmar]] and faces execution | [[Kriss Krass]] | Breaking the city's rules | 982 | reported | [Wakfu wiki: Kriss Krass](https://wakfu.fandom.com/wiki/Kriss_Krass) |
 | 4 | Is born in 955 | [[Kriss Krass]] | Unknown | 955 | reported | [Wakfu wiki: Timeline](https://wakfu.fandom.com/wiki/Timeline) |
 | 5 | Is saved when [[Maude]] and the group win | [[Maude]], [[Yugo]] | A deciding match | 982 | reported | [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) |
+| 6 | Is the son of Ekmo, an old name in Boufbowl | [[Kriss Krass]], Ekmo | Unknown | Unknown | official | [Old wakfu.com, page of Kriss-Krass](https://web.archive.org/web/20170312165951/http://www.wakfu.com/fr/aventures/personnages-kriss-krass) (Ankama, no publish date) |
 
 ## Names and translations
 
@@ -108,3 +109,4 @@ None found.
 - [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes)
 - [Wakfu wiki: Timeline](https://wakfu.fandom.com/wiki/Timeline)
 - KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))
+- [Old wakfu.com, page of Kriss-Krass](https://web.archive.org/web/20170312165951/http://www.wakfu.com/fr/aventures/personnages-kriss-krass) (Ankama, no publish date)

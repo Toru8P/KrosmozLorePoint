@@ -65,6 +65,7 @@ Bordegann looks for Julienne Cape-Ullet and Romuald Mount-Eggu, who ran away tog
 | 3 | Bordegann says shyly that Alia is, he thinks, his girlfriend; he feels he has known her a very long time and wants to protect her | [[Bordegann]], [[Alia]] | Unknown | MMO present | official | WAKFU 1.94 game text, talk of Bordegann ([WAKFU](https://www.wakfu.com/)) |
 | 4 | On Wabbit Island, Bordegann says he was once chased off by Wabbits when he crossed into their land to ask for help | [[Bordegann]], [[Wabbits]] | He went to ask them for help | MMO present | official | WAKFU 1.94 game text, a talk whose answer names Bordegann ([WAKFU](https://www.wakfu.com/)) |
 | 5 | On Wabbit Island Bordegann fights the Sandyoptera and helps Sindrya build a makeshift boat to flee to Ohwymi; Alia, Bordegann's partner, worries | [[Bordegann]], [[Sindrya]], [[Alia]] | To flee to Ohwymi | MMO present | official | WAKFU 1.94 game text, quest “Heart of the Swarm” ([WAKFU](https://www.wakfu.com/)) |
+| 6 | Was the hero of his village. He found a fountain in the desert, and an evil force took hold of him and made him its guard | [[Bordegann]] | The force lives in the fountain | Before 982 | official | [Old wakfu.com, page of Bordegann](https://web.archive.org/web/20170312165502/http://www.wakfu.com/fr/aventures/personnages-bordegann) (Ankama, no publish date) |
 
 ## Names and translations
 
@@ -91,3 +92,4 @@ None found.
 
 - Waven game text in English and French, the quest Kawaii Island and its talks (game files, no web page)
 - WAKFU 1.94 game text: talks, scenes, quests and books of this story, in English and French ([WAKFU](https://www.wakfu.com/))
+- [Old wakfu.com, page of Bordegann](https://web.archive.org/web/20170312165502/http://www.wakfu.com/fr/aventures/personnages-bordegann) (Ankama, no publish date)

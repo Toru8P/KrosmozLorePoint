@@ -63,6 +63,7 @@ He first gathered six Dofus, misused them and turned his world into a dead land 
 | 7 | Otomai says the stele may protect its user: it sent the hero back to this world at the moment Toross would have killed them | [[Otomai]], [[Toross Mordal]] | Unknown | MMO present | official | WAKFU 1.94 game text, talk of Otomai ([WAKFU](https://www.wakfu.com/)) |
 | 8 | The world behind the stele is the Necroworld. The hero escapes from it just before Toross can hurt them badly | The hero, [[Toross Mordal]] | The stele brings the hero back | MMO present | official | WAKFU 1.94 game text, words of the hero after the fight ([WAKFU](https://www.wakfu.com/)) |
 | 9 | Beaten by the hero, Toross cannot believe that he has lost, and wants to crush them | [[Toross Mordal]], the hero | He thinks that he cannot be beaten | MMO present | official | WAKFU 1.94 game text, scene of the fight in the Necroworld ([WAKFU](https://www.wakfu.com/)) |
+| 10 | Was the greatest hero of his world and the first to hold all six Primordial Dofus. He could not control them, ravaged his world and left his people between life and death | [[Toross Mordal]] | The power of the eggs grew too much for him | Unknown | official | [Dare you battle Toross Mordal?, WAKFU news of 16 July 2024](https://www.wakfu.com/en/mmorpg/news/announcements/1722176-dare-you-battle-toross-mordal) |
 
 ## Names and translations
 
@@ -91,3 +92,4 @@ None found.
 - [Krosmoz wiki (FR): Nécromes](https://krosmoz.fandom.com/fr/wiki/N%C3%A9cromes): used for the facts above
 - [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes): used for the facts above
 - WAKFU 1.94 game text: talks, scenes and quests, in English and French ([WAKFU](https://www.wakfu.com/))
+- [Dare you battle Toross Mordal?, WAKFU news of 16 July 2024](https://www.wakfu.com/en/mmorpg/news/announcements/1722176-dare-you-battle-toross-mordal)

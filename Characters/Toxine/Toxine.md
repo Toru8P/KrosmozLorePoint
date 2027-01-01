@@ -98,6 +98,7 @@ A DOFUS quest line sends the player after her gang, which deals with a necromanc
 | 9 | Sometimes passed herself off as a nurse, swapped the medicines of the patients to see what would happen, and left them in a critical state or worse | [[Toxine]] | It was probably her idea of a joke, says the card | Unknown | official | [Krosmaster card: Anesthesia](https://krosarchive.es/EN/profile/s6-botf-4) (Ankama, 2018, shown on the fan site KrosArchive) |
 | 10 | Has poisons for every occasion. Some work at once, and others sleep in the body for years and then kill without warning | [[Toxine]] | Unknown | Unknown | official | [Krosmaster card: Necrosis](https://krosarchive.es/EN/profile/s6-botf-6) (Ankama, 2018, shown on the fan site KrosArchive) |
 | 11 | Likes to wear costumes and lets her victims believe that they may survive before she kills them | [[Toxine]] | She finds it more fun | Unknown | official | [Krosmaster card: Hemorrhage](https://krosarchive.es/EN/profile/s6-botf-5) (Ankama, 2018, shown on the fan site KrosArchive) |
+| 12 | Slips unseen into the crypt of [[Raval]] and holds a poisoned stinger at the throat, so that [[Oropo]] can speak | [[Toxine]], [[Raval]], [[Oropo]] | Raval had disobeyed the Brotherhood | After 28 Novamaire 711 | official | [WAKFU devblog: Out of the Gods' Sight, Out of Mind](https://www.wakfu.com/en/mmorpg/news/devblog/tickets/808789-out-gods-sight-out-mind) |
 
 ## Documents
 
@@ -141,3 +142,4 @@ None found.
 - [Krosmaster card: Necrosis](https://krosarchive.es/EN/profile/s6-botf-6) (Ankama, 2018, shown on the fan site KrosArchive)
 - [Krosmaster card: Hemorrhage](https://krosarchive.es/EN/profile/s6-botf-5) (Ankama, 2018, shown on the fan site KrosArchive)
 - KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))
+- [WAKFU devblog: Out of the Gods' Sight, Out of Mind](https://www.wakfu.com/en/mmorpg/news/devblog/tickets/808789-out-gods-sight-out-mind)

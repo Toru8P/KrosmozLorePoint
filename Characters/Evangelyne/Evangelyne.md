@@ -114,6 +114,7 @@ In season 2 she grieves at his statue, hears him calling and goes alone to [[Rub
 | 17 | Her bow is her dearest possession. Most arrows she shoots with it are called up by magic | [[Evangelyne]] | Unknown | 981 | official | [Wakfu novel 1, L'Attaque surprise](https://archive.org/details/wakfu-romans) |
 | 18 | Admits to herself, in prison, that she has grown fond of [[Percedal]] | [[Evangelyne]], [[Percedal]] | He is frozen in ice | 981 | official | [Wakfu novel 4, L'Eau et la Glace](https://archive.org/details/wakfu-romans) |
 | 19 | Gives [[Percedal]] a quick kiss on the cheek | [[Evangelyne]], [[Percedal]] | He saved her life | 981 | official | [Wakfu novel 5, Danger dans la jungle](https://archive.org/details/wakfu-romans) |
+| 20 | Has just become a lady companion, the last grade before bodyguard. She finds a letter of her sister, who has run away, and swears to be a better sister | [[Evangelyne]], [[Cleophee]] | The sister feels second to her | At seven | official | [WAKFU Origins: Evangelyne and the Secret Letter, WAKFU news of 2 October 2019](https://www.wakfu.com/en/mmorpg/news/announcements/1050974-wakfu-origins-evangelyne-secret-letter) |
 
 ## Documents
 
@@ -169,3 +170,4 @@ None found.
 - [Wakfu novel 5, Danger dans la jungle](https://archive.org/details/wakfu-romans)
 - [Wakfu novel 4, L'Eau et la Glace](https://archive.org/details/wakfu-romans)
 - [Wakfu novel 1, L'Attaque surprise](https://archive.org/details/wakfu-romans)
+- [WAKFU Origins: Evangelyne and the Secret Letter, WAKFU news of 2 October 2019](https://www.wakfu.com/en/mmorpg/news/announcements/1050974-wakfu-origins-evangelyne-secret-letter)

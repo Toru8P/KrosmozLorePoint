@@ -129,6 +129,7 @@ In WAKFU 1.94: [[Goultard trains Percedal in Astrub]].
 | 31 | Goultard says he visited Karn and gave him one of his hairs as a keepsake; Karn's admiration grew into a hungry madness that coveted Goultard's powers, so Goultard left | [[Goultard]], [[Karn]] | Unknown | Unknown | official | WAKFU 1.94 game text, talk of Goultard ([WAKFU](https://www.wakfu.com/)) |
 | 32 | Goultard has a friend, Melmac, whom he asked to give the hero a dragoturkey | [[Goultard]], Melmac | So the hero can travel faster | MMO present | official | WAKFU 1.94 game text, talk of Goultard ([WAKFU](https://www.wakfu.com/)) |
 | 33 | In a special fight [[Goultard]] calls [[Ruel Stroud]] to help him against [[Ignemikhal]] | [[Goultard]], [[Ruel Stroud]], [[Ignemikhal]] | The dragon is a very strong opponent | MMO present | official | WAKFU 1.94 game text, help page about the fight against Ignemikhal ([WAKFU](https://www.wakfu.com/)) |
+| 34 | Gronard is the son of Koltard, who once posed as the brother of [[Goultard]] | [[Goultard]], Koltard, Gronard | To get rich | Unknown | official | [WAKFU Origins: A Tale of Percedal, WAKFU news of 21 August 2019](https://www.wakfu.com/en/mmorpg/news/announcements/1039265-wakfu-origins-tale-percedal) |
 
 ## Documents
 
@@ -184,3 +185,4 @@ None found.
 - [Karn, Founder of the Guild of Hunters](https://api.dofusdb.fr/documents/539) (DOFUS book, via DofusDB)
 - WAKFU 1.94 game text: talks, scenes and quests, in English and French ([WAKFU](https://www.wakfu.com/))
 - KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))
+- [WAKFU Origins: A Tale of Percedal, WAKFU news of 21 August 2019](https://www.wakfu.com/en/mmorpg/news/announcements/1039265-wakfu-origins-tale-percedal)

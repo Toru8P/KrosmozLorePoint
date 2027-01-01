@@ -208,6 +208,7 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[Father Kwismas]] | Père Nowel | Отец Квождества | game | - | - |
 | [[Feca (god)]] | Féca | Фека | game | - | - |
 | [[Felix]] | Félix | ? | - | - | - |
+| [[Felix Flouk]] | Félix Flouk | ? | - | - | - |
 | [[Feuille]] | Feuille | Фёй | ours | - | - |
 | [[Fire Spirit]] | ? | ? | - | - | - |
 | [[Flayed King]] | Roi Écorché | ? | - | - | yes |
@@ -226,6 +227,7 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[Glip]] | Glip | Глип | game | - | - |
 | [[Glovis]] | Glovis | ? | - | - | - |
 | [[Gobball War Chief]] | Chef de Guerre Bouftou | Военный Вождь Гоббаллов | game | - | - |
+| [[Gobbsage]] | Marabouf | ? | - | - | yes |
 | [[God-King]] | Dieu-Roi | Бог-Король | ours | - | - |
 | [[Goldester Sterone]] | Goldester Sterone | ? | - | - | yes |
 | [[Goomy]] | Gumi | ? | - | - | yes |
@@ -332,6 +334,7 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[Klap-beak the Meteomancer]] | Klap-bec le Météomancien | ? | - | - | yes |
 | [[Klap-Klap]] | Klap-Klap | ? | - | - | - |
 | [[Klime]] | Klime | Клим | game | - | - |
+| [[Klimti Swood]] | Klimti Swoud | ? | - | - | yes |
 | [[Klobar]] | Klobar | Клобар | ours | - | - |
 | [[Korog]] | Kohr | ? | - | - | - |
 | [[Koumiho]] | Koumiho | Кумихо | ours | - | - |
@@ -507,6 +510,7 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[Remington Smisse]] | Remington Smisse | Ремингтон Смисс | game, dub | - | - |
 | [[Remy Crepin]] | Rémi Crépin | ? | - | - | yes |
 | [[Renate]] | Renate | Рената | ours | - | - |
+| [[Reska]] | Reska | ? | - | - | yes |
 | [[Reskue]] | Espeha | ? | - | - | yes |
 | [[Rimanda]] | ? | ? | - | - | - |
 | [[Rob Mirbelec]] | ? | ? | - | - | - |
@@ -567,6 +571,7 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[Spiritia]] | Spiritia | Спиритиа | ours | - | - |
 | [[Spriggiss]] | Spriggiss | ? | - | - | - |
 | [[Sram (god)]] | Sram | Срам | game | - | yes |
+| [[Steel Beak]] | ? | ? | - | - | yes |
 | [[Sthulhu]] | Sthulhu | ? | - | - | - |
 | [[Stook]] | Stook | ? | - | - | - |
 | [[Storclout]] | Sicogne | Сторклаут | ours | - | - |
@@ -648,6 +653,7 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[Aerdala]] | Aerdala | Аэрдала | ours | - | - |
 | [[Akwadala]] | Akwadala | Аквадала | ours | - | - |
 | [[Albuera]] | Albuera | Альбуэра | ours | - | - |
+| [[Alkatrool]] | Alkatrool | ? | - | - | - |
 | [[Amakna]] | Amakna | Амакна | game | - | - |
 | [[Archipelago of Scales]] | Archipel des Écailles | Архипелаг Чешуи | ours | - | - |
 | [[Astrub]] | Astrub | Аструб | game | - | - |
@@ -1090,6 +1096,7 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[Dofus The Treasures of Kerubim (novels)]] | Dofus : Aux trésors de Kerubim (romans) | Дофус: Сокровища Керуба (романы) | ours | - | - |
 | [[Dofus Touch]] | Dofus Touch | Дофус Тач | ours | - | - |
 | [[Eliocalypse - L'enfant lumiere]] | Eliocalypse : l'enfant lumière | Элиокалипсис: Дитя света | ours | - | - |
+| [[Forgenews]] | Forgenews | ? | - | - | yes |
 | [[GAMAKNA]] | GAMAKNA | GAMAKNA | ours | - | - |
 | [[Goultard Bazar]] | Dofus Hors-Série : Goultard Bazar | Базар Голтарда | ours | - | - |
 | [[Goultard the Barbarian]] | Goultard le Barbare | Голтард Варвар | ours | - | - |
@@ -1129,6 +1136,7 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[Remington (comic)]] | Remington | Ремингтон (комикс) | ours | - | - |
 | [[Savara (video game)]] | Savara | Savara | ours | - | - |
 | [[Shak Shaka]] | Wakfu Shak Shaka | Шак Шака | ours | - | - |
+| [[Short stories on the WAKFU website]] | ? | ? | - | - | - |
 | [[Slage]] | Slage | Slage | ours | - | - |
 | [[The Art of Waven]] | The Art of Waven | Искусство Вейвен | ours | - | - |
 | [[The Chronicles of Ecaron]] | Les Chroniques d'Ecaron | Хроники Экарона | ours | - | - |
@@ -1143,6 +1151,7 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[Wakfu Heroes]] | Wakfu Heroes | Герои Вакфу | ours | - | - |
 | [[Wakfu Mag]] | Wakfu Mag | Журнал Вакфу | ours | - | - |
 | [[Wakfu Nebulae and Chronicles]] | Wakfu - Nébuleuses et Chroniques | Вакфу: Туманности и хроники | ours | - | - |
+| [[WAKFU Origins]] | WAKFU origine | ? | - | - | - |
 | [[Wakfu Raiders]] | Wakfu Raiders | Вакфу Рейдерс | ours | - | - |
 | [[Wakfu season 5]] | Saison 5 de Wakfu | Вакфу: Пятый сезон | dub | - | - |
 | [[WAKFU soundtracks]] | Bande originale de la série Wakfu | Музыка Вакфу | ours | - | - |

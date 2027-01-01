@@ -4,7 +4,7 @@ type: generated
 ---
 # World of Twelve Sources
 
-Every work set in the World of Twelve, with a link to its specification. Canon level: main 27, side 46, unclear 23, parody 7. The canon level is our reading unless the note names an official statement.
+Every work set in the World of Twelve, with a link to its specification. Canon level: main 27, side 49, unclear 23, parody 7. The canon level is our reading unless the note names an official statement.
 
 *Written by `_tools/build_vault.py`. Change the notes, not this page.*
 
@@ -52,6 +52,7 @@ Every work set in the World of Twelve, with a link to its specification. Canon l
 | 2012-02-29 | [[WAKFU (MMORPG)]] | Wakfu | mmorpg | main | 969 to 977 (Krosmoz wiki infobox) | Ankama's online game of the Era of Wakfu, after Ogrest's Chaos. | https://www.wakfu.com |
 | 2012-04-13 | [[Dofus Battles 2]] | Dofus: Battles 2 | video game | side | Age of the Dofus (no single year read for this work) | Sequel to Dofus Battles on iOS. | Unknown |
 | 2012-05-11 | [[Wakfu Mag]] | Wakfu Mag | website | side | Era of Wakfu | Bimonthly magazine for WAKFU players, 10 issues. | Unknown |
+| 2012-05-29 | [[Short stories on the WAKFU website]] | Unknown | short story | side | Mostly the time in which WAKFU is played. No years are given | Single tales that Ankama published as news posts before an update. The title is ours. | https://www.wakfu.com/en/mmorpg/news |
 | 2012-06-14 | [[Wakfu (manga)]] | Wakfu | manga | main | After season 2: about 982-983 (computed from 'six months after' and 'within a year') | Five-volume manga after season 2: Jiva demands the Eliatrope Dofus. | Unknown |
 | 2013 | [[Krosmaster Frigost]] | Krosmaster Frigost | board game | unclear | Unknown | Expansion of Krosmaster Arena in which the demons build arenas on Frigost and catch Count Harebourg. | Unknown |
 | 2013 | [[Planete Wakfu]] | Planète Wakfu | website | unclear | Unknown | A magazine of the Wakfu line listed from 2013, with no end date. | Unknown |
@@ -84,8 +85,10 @@ Every work set in the World of Twelve, with a link to its specification. Canon l
 | 2018-10-12 | [[Trool Park]] | Trool Park | board game | unclear | Unknown | Board game about building an amusement park in the universe of DOFUS. | Unknown |
 | 2019 | [[Krosmaster Blast]] | Krosmaster Blast | board game | unclear | Unknown | Quick Krosmaster game for 2 to 4 players, paid for by a Kickstarter campaign in 2018. | Unknown |
 | 2019 | [[Krosmoz Artbook 15 Years]] | Artbook Krosmoz - 15 ans | artbook | side | Unknown | Art book for fifteen years of the Krosmoz. | Unknown |
+| 2019-07-24 | [[WAKFU Origins]] | WAKFU origine | short story | side | Childhood and youth of the heroes, before season 1. No years are given | Six short stories of 2019 about the heroes of the series before they met. | https://www.wakfu.com/en/mmorpg/news/announcements/1030127-wakfu-origins-story-adamai |
 | 2019-09-24 | [[Dofus Retro]] | Dofus Rétro | mmorpg | main | Age of the Dofus (no single year read for this work) | Servers that keep DOFUS as it was in version 1.29, before the 2.0 rework. | Unknown |
 | 2019-10-24 | [[Eliocalypse - L'enfant lumiere]] | Eliocalypse : l'enfant lumière | short story | main | 649 (French wiki) | Two part web story on dofus.com that announces the Eliocalypse update | https://www.dofus.com |
+| 2022-09-22 | [[Forgenews]] | Forgenews | short story | side | No year is given | Serial in six news posts of 2022 and 2023: a Forgelance looks for his brother, whom Cire Momore took. | https://www.wakfu.com/en/mmorpg/news/announcements/1512468-forgenews-1-stranger |
 | 2023 | [[The Art of Waven]] | The Art of Waven | artbook | side | Era of Waven | Art book of Waven. | Unknown |
 | 2023-03-01 | [[Lance Dur (series)]] | La Dernière Aventure du Comte Lance Dur | web series | main | 1023 (Krosmoz wiki: his 70th birthday) | Seven short episodes where an old hero goes on a last adventure to rescue his granddaughter. | https://www.ankama.com/en/animations/project-lance-dur |
 | 2023-07 | [[WAKFU Stories]] | WAKFU Stories | board game | unclear | Unknown | Card game in which heroes in a tavern retell their adventures and mix up their memories. | Unknown |

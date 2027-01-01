@@ -20,7 +20,7 @@ summary: "It holds a piece of the essence of Gobbsage, which Excarnus took in lo
 
 ## What it tells
 
-It holds a piece of the essence of Gobbsage, which [[Excarnus]] took in long ago.
+It holds a piece of the essence of [[Gobbsage]], which [[Excarnus]] took in long ago.
 
 **How sure is it?** The game tells it as a fact, in the description of the item.
 

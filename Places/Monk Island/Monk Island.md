@@ -46,6 +46,7 @@ The map of the island: [[Map of Monk Island (WAKFU)]].
 | 1 | Monk Island was once pleasant: its monks brewed beer and visitors honoured the dead in its cemetery | Monks | Unknown | Several years before the MMO present | official | WAKFU 1.94 game text, talk of an exorcist priest ([WAKFU](https://www.wakfu.com/)) |
 | 2 | When the ghost of the Nun appeared, the monks lost their lives or their minds | The Nun, monks | Unknown | Several years before the MMO present | official | WAKFU 1.94 game text, talk of an exorcist priest ([WAKFU](https://www.wakfu.com/)) |
 | 3 | A priest sent to exorcise the Nun fled; fanatic monks tore off his underpants, now worship them and renamed the place the Sliptorium | The Nun, monks | They saw him as the Nun's chosen one | MMO present | official | WAKFU 1.94 game text, talk of an exorcist priest ([WAKFU](https://www.wakfu.com/)) |
+| 4 | Dan Sominik Kraust left the Nun for a young librarian. The Nun burned both of them and herself. She locks his ghost out and torments the ghost of the librarian | The Nun, Dan Sominik Kraust, a librarian | Jealousy | Several years before the MMO present | official | [Trip to the undieworld!, WAKFU devblog of 14 April 2016](https://www.wakfu.com/fr/mmorpg/actualites/devblog/billets/457646-trip-undieworld) |
 
 ## Names and translations
 
@@ -71,3 +72,4 @@ None found.
 
 - WAKFU 1.94 game text: talks, scenes and quests, in English and French ([WAKFU](https://www.wakfu.com/))
 - WAKFU 1.80 game text, talks and quests with this name, in English and French ([WAKFU](https://www.wakfu.com/))
+- [Trip to the undieworld!, WAKFU devblog of 14 April 2016](https://www.wakfu.com/fr/mmorpg/actualites/devblog/billets/457646-trip-undieworld)

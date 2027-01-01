@@ -69,6 +69,7 @@ The French wiki page is a stub: it names [[Renate]] as innkeeper and mayor of [[
 | 3 | Lives in the [[Sadida Kingdom]] | [[Renate]] | Unknown | Unknown | reported | [Krosmoz FR wiki: Renate](https://krosmoz.fandom.com/fr/wiki/Renate) |
 | 4 | Is a subject of the Sadida king and needs the hero's help, at a time when the queen has just died and spirits are low | [[Renate]] | The queen's death | MMO present | official | WAKFU 1.80 game text, quest “Sink Into Oblivion” ([WAKFU](https://www.wakfu.com/)) |
 | 5 | Gets a bouquet of Crozolily flowers from the hero | [[Renate]] | A request | MMO present | official | WAKFU 1.80 game text, quest “Sink Into Oblivion” ([WAKFU](https://www.wakfu.com/)) |
+| 6 | Was once a star of the cabaret Chez Choumi in [[Brakmar]] | [[Renate]] | Unknown | Before 982 | official | [Old wakfu.com, page of Renate](https://web.archive.org/web/20170312165926/http://www.wakfu.com/fr/aventures/personnages-renate) (Ankama, no publish date) |
 
 ## Names and translations
 
@@ -94,3 +95,4 @@ None found.
 
 - [Krosmoz FR wiki: Renate](https://krosmoz.fandom.com/fr/wiki/Renate)
 - KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))
+- [Old wakfu.com, page of Renate](https://web.archive.org/web/20170312165926/http://www.wakfu.com/fr/aventures/personnages-renate) (Ankama, no publish date)

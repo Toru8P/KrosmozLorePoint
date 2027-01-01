@@ -64,6 +64,7 @@ Women may not play in [[Brakmar]], so [[Maude]] plays for the Brak'n'Black as th
 | 2 | Reveals her face to stop an execution | [[Maude]], [[Kriss Krass]] | To save Kriss | 982 | reported | [Wakfu wiki: Maude](https://wakfu.fandom.com/wiki/Maude) |
 | 3 | Is invited to [[Yugo]] and [[Adamai]]'s 14th birthday | [[Maude]] | Unknown | 983 | reported | [Krosmoz FR wiki: Maude](https://krosmoz.fandom.com/fr/wiki/Maude) |
 | 4 | Is planning a mixed Gobbowl team with [[Kriss Krass]] | [[Maude]] | Unknown | 983 | reported | [Krosmoz FR wiki: Maude](https://krosmoz.fandom.com/fr/wiki/Maude) |
+| 5 | Almost followed [[Kriss Krass]] to [[Bonta]] to marry him, but stayed for her career | [[Maude]], [[Kriss Krass]] | She did not want to give up Boufbowl | Before 982 | official | [Old wakfu.com, page of Maude](https://web.archive.org/web/20170312165417/http://www.wakfu.com/fr/aventures/personnages-maude) (Ankama, no publish date) |
 
 ## Names and translations
 
@@ -90,3 +91,4 @@ None found.
 - [Krosmoz FR wiki: Maude](https://krosmoz.fandom.com/fr/wiki/Maude)
 - [Wakfu wiki: Maude](https://wakfu.fandom.com/wiki/Maude)
 - KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))
+- [Old wakfu.com, page of Maude](https://web.archive.org/web/20170312165417/http://www.wakfu.com/fr/aventures/personnages-maude) (Ankama, no publish date)

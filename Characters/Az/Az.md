@@ -74,6 +74,7 @@ in_dofus: not checked
 | 6 | Is caught in a net by the pirates of the [[Smisse family\|Smisses]] and nearly stuffed by [[Ober Smisse]] | [[Az]], [[Ober Smisse]] | Unknown | 981 | official | [Wakfu novel 1, L'Attaque surprise](https://archive.org/details/wakfu-romans) |
 | 7 | Finds the way to a treasure room through the air shafts of a museum, and draws the plan from memory with ink on his beak | [[Az]] | To help [[Ruel Stroud]] | 981 | official | [Wakfu novel 3, L'affaire est dans le sac](https://archive.org/details/wakfu-romans) |
 | 8 | Was made to be a friend of the same age as [[Yugo]], who can also keep the secret of his origin | [[Az]], Goss | Unknown | Real world, before 2009 | staff | [Making Of Wakfu, book 1, page 27](https://archive.org/details/artbook-wakfu-01-1), comment by Goss |
+| 9 | Is stolen by the Noxines of [[Nox]] while still in the egg. His mother and father fight them off | [[Az]], his parents, [[Nox]] | The text can only guess | Before he hatched | official | [WAKFU Origins: Az's First Flight, WAKFU news of 16 October 2019](https://www.wakfu.com/en/mmorpg/news/announcements/1054645-wakfu-origins-az-first-flight) |
 
 ## Names and translations
 
@@ -93,7 +94,7 @@ None found.
 
 ## Not known
 
-- Who his own parents are.
+- The names of his parents. They are two Tofus in the story Az's First Flight of 2019.
 
 ## Sources
 
@@ -103,3 +104,4 @@ None found.
 - KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))
 - [Wakfu novel 1, L'Attaque surprise](https://archive.org/details/wakfu-romans)
 - [Wakfu novel 3, L'affaire est dans le sac](https://archive.org/details/wakfu-romans)
+- [WAKFU Origins: Az's First Flight, WAKFU news of 16 October 2019](https://www.wakfu.com/en/mmorpg/news/announcements/1054645-wakfu-origins-az-first-flight)

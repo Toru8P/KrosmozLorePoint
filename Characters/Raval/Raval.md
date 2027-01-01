@@ -55,6 +55,9 @@ in_dofus: named
 | 7 | A game text says [[Sram (god)]] beat [[Raval]] and took all the disciples | [[Sram (god)]] | Unknown | Unknown | official | WAKFU 1.63 game text, area task about Raval |
 | 8 | Turned the Bworkette into a constellation to avoid marrying her | [[Raval]] | A blind promise to marry | Unknown | official | [DOFUS book: Bworkette](https://api.dofusdb.fr/documents/327) (DOFUS book, via DofusDB) |
 | 9 | A costume shows [[Raval]], the terrible Protector of Septangel | [[Raval]] | Unknown | Unknown | official | WAKFU 1.63 game text, description of the item “Raval Costume” |
+| 10 | Works in a crypt with one of the four [[Livid hearts]], against the will of [[Oropo]]. The notebook there wonders if the heart could call the soul of a living being | [[Raval]] | To learn what the heart can do | After 28 Novamaire 711 | official | [WAKFU devblog: Out of the Gods' Sight, Out of Mind](https://www.wakfu.com/en/mmorpg/news/devblog/tickets/808789-out-gods-sight-out-mind) |
+| 11 | [[Oropo]], [[Toxine]] and [[Count Harebourg]] break into the crypt. Oropo throws [[Raval]] out of the Brotherhood, and the crypt is sealed outside time with the heart inside | [[Raval]], [[Oropo]], [[Toxine]], [[Count Harebourg]] | Raval had disobeyed | After 28 Novamaire 711. No year is given | official | [WAKFU devblog: Out of the Gods' Sight, Out of Mind](https://www.wakfu.com/en/mmorpg/news/devblog/tickets/808789-out-gods-sight-out-mind) |
+| 12 | Calls [[Toxine]] a traitor and swears revenge | [[Raval]], [[Toxine]] | Toxine held a poisoned stinger at the throat of Raval | After 28 Novamaire 711 | official | [WAKFU devblog: Out of the Gods' Sight, Out of Mind](https://www.wakfu.com/en/mmorpg/news/devblog/tickets/808789-out-gods-sight-out-mind) |
 
 ## Documents
 
@@ -95,3 +98,4 @@ None found.
 - WAKFU 1.63 game text, area task about Raval
 - [DOFUS book: Bworkette](https://api.dofusdb.fr/documents/327) (DOFUS book, via DofusDB)
 - WAKFU 1.63 game text, description of the item “Raval Costume”
+- [WAKFU devblog: Out of the Gods' Sight, Out of Mind](https://www.wakfu.com/en/mmorpg/news/devblog/tickets/808789-out-gods-sight-out-mind)

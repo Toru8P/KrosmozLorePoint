@@ -51,6 +51,7 @@ An old [[Stubbyobs|Stubbyob]] clan once lived in its tunnels. Now pirates besieg
 | 10 | People go there from Albuera. Ephedrya, the island west of Albuera, is forbidden | People of Albuera | A curse and lost souls are said to guard its treasure | Waven era, about 1010 | official | Waven game text, talks of the soldiers of Albuera (game files, no web page) |
 | 11 | Unknown fighters appeared all over Ereboria, attacking everything, including the Stasis reserves; Frida vows that her army will drive them out | Frida Mofette, [[Cyross]] | Unknown | MMO present | official | WAKFU 1.94 game text, talks of Cyross and Frida ([WAKFU](https://www.wakfu.com/)) |
 | 12 | A notice says the great sea captain Black Ink seeks crew at Ereboria to sail off in search of a new island | [[Black Ink]] | To seek adventure | MMO present | official | WAKFU 1.94 game text, a posted notice (book page) ([WAKFU](https://www.wakfu.com/)) |
+| 13 | A guild of five comes for the treasure. Only [[Reska]] gets away. [[Stubbyobs]] hold the caves, and burned dead rise from a swamp of ash | [[Reska]], the Heavy Sleep Watchers, [[Stubbyobs]] | Legends told of a treasure | Seven years before the story of [[Forgenews]] | official | [Forgenews #4: The Survivor, WAKFU news of 1 December 2022](https://www.wakfu.com/en/mmorpg/news/announcements/1552478-forgenews-4-survivor) |
 
 ## Documents
 
@@ -88,3 +89,4 @@ None found.
 - WAKFU 1.80 game text, talk of a Foggernaut colonel and a talk about Ereboria ([WAKFU](https://www.wakfu.com/))
 - WAKFU 1.80 game text, quest “Missing Macawker I”, scene in Ereboria and description of the item “Rigid Cire Momore's Intervention Key” ([WAKFU](https://www.wakfu.com/))
 - WAKFU 1.94 game text: talks, scenes and quests, in English and French ([WAKFU](https://www.wakfu.com/))
+- [Forgenews #4: The Survivor, WAKFU news of 1 December 2022](https://www.wakfu.com/en/mmorpg/news/announcements/1552478-forgenews-4-survivor)

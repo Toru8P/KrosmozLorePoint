@@ -35,3 +35,7 @@ The Spanish translators had to rename the band (Bestias Brutas), which broke the
 ## What the owner could check
 
 The French original and the Spanish client.
+
+## Added from the old site of WAKFU
+
+A third telling, half a joke: the founder Brutas had a letter of his name on each of six claws. A fleeing warrior cut them off, and they fell so that they spelled ASTRUB. Source: [Ankama: the town of Astrub, English page saved 15 December 2010](https://web.archive.org/web/20101215035951/http://www.wakfu.com/en/discover/features/1-astrub-town). The page shows no publish date.

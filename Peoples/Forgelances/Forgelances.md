@@ -47,6 +47,7 @@ Seven pilgrims of different peoples reached the top of Mount Albuera, saw the Tw
 | 8 | Forgelances appeared in large numbers and [[Gidrud]] led them to settle on [[Albuera]] | [[Gidrud]] | To build a refuge against the [[Eliocalypse]] | 652 | official | [DOFUS devblog: Valonia & Forgelances](https://www.dofus.com/en/mmorpg/news/devblog/tickets/1539740-valonia-forgelances) |
 | 9 | Follow no god; they unite around the Original Lance and want to protect the world by their own will | [[Forgelances]], [[Original Lance]] | The gods did not stop the Chaos or the Destroyers | MMO present | official | WAKFU 1.80 game text, talk of Cyross |
 | 10 | One of the seven of the Oath, Nascherite, is a Stubbyob | [[Nascherite]] | Unknown | Unknown | official | WAKFU 1.80 game text, a talk about Nascherite |
+| 11 | One of them says that they have a mission beyond any god, a quest at which the gods have already failed | [[Klimti Swood]] | Mercenaries mock him because he follows no god | Unknown | official | [Forgenews #3: The Atheist, WAKFU news of 17 November 2022](https://www.wakfu.com/en/mmorpg/news/announcements/1549876-forgenews-3-atheist) |
 
 ## Names and translations
 
@@ -77,3 +78,4 @@ None found.
 - [French Krosmoz wiki: Forgelances](https://krosmoz.fandom.com/fr/wiki/Forgelances): used in the facts table
 - WAKFU 1.80 game text, talk of Cyross ([WAKFU](https://www.wakfu.com/))
 - WAKFU 1.80 game text, a talk about Nascherite ([WAKFU](https://www.wakfu.com/))
+- [Forgenews #3: The Atheist, WAKFU news of 17 November 2022](https://www.wakfu.com/en/mmorpg/news/announcements/1549876-forgenews-3-atheist)

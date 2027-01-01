@@ -87,6 +87,7 @@ Jealous of [[Evangelyne]]'s fame, [[Cleophee]] deserts in 982 and founds her own
 | 5 | Is born about 965 | [[Cleophee]] | Unknown | About 965 | reported | [Wakfu wiki: Timeline](https://wakfu.fandom.com/wiki/Timeline) |
 | 6 | Leaves to travel with Black Ink and Elaine | [[Cleophee]] | She has overcome her complex | 982 | reported | [Krosmoz FR wiki: Cléophée](https://krosmoz.fandom.com/fr/wiki/Cléophée) |
 | 8 | Copies all that her older sister [[Evangelyne]] does. The text says that she is jealous of her success | [[Cleophee]], [[Evangelyne]] | Jealousy | Unknown | official | [krosmaster.com (Ankama, archived): Cleophee](https://web.archive.org/web/20151025130413/http://www.krosmaster.com/fr/figurines/95-cleo) |
+| 9 | Runs away again and leaves a letter: she feels that she always comes second to [[Evangelyne]] | [[Cleophee]], [[Evangelyne]] | Evangelyne is always praised | When Evangelyne is seven | official | [WAKFU Origins: Evangelyne and the Secret Letter, WAKFU news of 2 October 2019](https://www.wakfu.com/en/mmorpg/news/announcements/1050974-wakfu-origins-evangelyne-secret-letter) |
 
 ## Documents
 
@@ -123,3 +124,4 @@ None found.
 - [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes)
 - [krosmaster.com (Ankama, archived): Cleophee](https://web.archive.org/web/20151025130413/http://www.krosmaster.com/fr/figurines/95-cleo)
 - KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))
+- [WAKFU Origins: Evangelyne and the Secret Letter, WAKFU news of 2 October 2019](https://www.wakfu.com/en/mmorpg/news/announcements/1050974-wakfu-origins-evangelyne-secret-letter)

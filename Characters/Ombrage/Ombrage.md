@@ -78,6 +78,8 @@ in_dofus: not checked
 | 10 | The huge head of hair of [[Ombrage]] shields her from attacks, and it holds many souls | [[Ombrage]] | Unknown | MMO present | official | WAKFU 1.80 game text, card of the fight effect “Hairy Protection” ([WAKFU](https://www.wakfu.com/)) |
 | 11 | [[Ombrage]] loves her hair more than anything, even more than her own freedom, and hates to have it touched | [[Ombrage]] | Unknown | Unknown | official | WAKFU 1.80 game text, card of the fight effect “Hands off my hairdo!” ([WAKFU](https://www.wakfu.com/)) |
 | 12 | Came very close to seizing the town of [[Katrepat]] for ever | [[Ombrage]], [[Katrepat]] | Unknown | Unknown | official | [Wakfu TCG, card “Bague d'Ombrage” of the set Bonta & Brakmar](https://www.wtcg-return.fr/cartes/bonta-brakmar/bague-dombrage) |
+| 13 | A wig from a shop grows into the head of Yell'Biga, a former Miss Amakna who lives in [[Astrub]]. [[Ombrage]] speaks to her through it and makes her a ghoul | [[Ombrage]], Yell'Biga | To spread her power | MMO present | official | [In Shadofang's Shadow – Part 2, WAKFU news of 13 September 2018](https://www.wakfu.com/en/mmorpg/news/announcements/915883-shadofang-shadow-part-2) |
+| 14 | An exorcism by the [[Sadidas\|Sadida]] Nyrem Retseknal fails. Yell'Biga kisses Nyrem, takes her soul, and Nyrem becomes a ghoul too. [[Ombrage]] wants to rule the [[World of Twelve]] | [[Ombrage]], Yell'Biga, Nyrem Retseknal | Yell'Biga had asked her friend for help | MMO present | official | [In Shadofang's Shadow – Part 2, WAKFU news of 13 September 2018](https://www.wakfu.com/en/mmorpg/news/announcements/915883-shadofang-shadow-part-2) |
 
 ## Names and translations
 
@@ -105,3 +107,4 @@ None found.
 - [Krosmoz FR wiki: Rubilax](https://krosmoz.fandom.com/fr/wiki/Rubilax)
 - [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes)
 - [Wakfu TCG, card “Bague d'Ombrage” of the set Bonta & Brakmar](https://www.wtcg-return.fr/cartes/bonta-brakmar/bague-dombrage)
+- [In Shadofang's Shadow – Part 2, WAKFU news of 13 September 2018](https://www.wakfu.com/en/mmorpg/news/announcements/915883-shadofang-shadow-part-2)

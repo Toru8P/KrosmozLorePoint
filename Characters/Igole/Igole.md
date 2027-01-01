@@ -59,6 +59,7 @@ in_dofus: not checked
 | 3 | Hunts [[Yugo]] and [[Adamai]] and swallows [[Adamai]] | [[Igole]] | Nox's orders | 981 | reported | [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) |
 | 4 | Is nursed by Lotie and renamed Crazy Eye | [[Igole]] | He was hurt after a fall | 981 | reported | [Wakfu wiki: Igôle](https://wakfu.fandom.com/wiki/Igôle) |
 | 5 | Looks like a different animal in the special | [[Igole]] | Another art style | Unknown | reported | [Wakfu wiki: Igôle](https://wakfu.fandom.com/wiki/Igôle) |
+| 6 | Loves sutcaques, a fruit of the Desert of Tears. His collar gives him orders and the powers of a [[Xelors\|Xelor]] | [[Igole]] | Unknown | 981 | official | [Old wakfu.com, page of Igole](https://web.archive.org/web/20161011133638/http://www.wakfu.com/fr/aventures/personnages-igole) (Ankama, no publish date) |
 
 ## Documents
 
@@ -93,3 +94,4 @@ None found.
 - [Krosmoz FR wiki: Igôle](https://krosmoz.fandom.com/fr/wiki/Igôle)
 - [Wakfu wiki: Igôle](https://wakfu.fandom.com/wiki/Igôle)
 - [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes): S1E21
+- [Old wakfu.com, page of Igole](https://web.archive.org/web/20161011133638/http://www.wakfu.com/fr/aventures/personnages-igole) (Ankama, no publish date)

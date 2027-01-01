@@ -73,6 +73,9 @@ Pandiego is a villager of [[Pandalucia]] with a house there, known for bamboo mi
 | 2 | Tells Ruel he is Pandiego; Ruel does not recognise him, and he sees he is in the past | [[Pandiego de la Vega]], [[Ruel Stroud]] | A time anomaly | MMO present | official | WAKFU 1.80 game text, talk of Pandiego ([WAKFU](https://www.wakfu.com/)) |
 | 3 | His account does not fit reality: Amalia is said to have saved the valley although she never left the Sadida Kingdom | [[Pandiego de la Vega]], [[Amalia Sheran Sharm]] | A time anomaly | MMO present | official | WAKFU 1.80 game text, a text without a speaker ([WAKFU](https://www.wakfu.com/)) |
 | 4 | Helps the hero become able to use the Turquoise Dofus | [[Pandiego de la Vega]] | Unknown | MMO present | official | WAKFU 1.80 game text, the hero's answer ([WAKFU](https://www.wakfu.com/)) |
+| 5 | Leaves his valley to look for a young [[Pandawas\|Pandawa]] whom he once helped against the Thirsters. She waits at the harbour | [[Pandiego de la Vega]] | He is in love with her | Unknown | official | [A Bamboo Tree Never Leaves its Bamboo Grove…, WAKFU news of 26 June 2019](https://www.wakfu.com/en/mmorpg/news/announcements/1017496-bamboo-tree-never-leaves-bamboo-grove) |
+| 6 | Comes home after 28 months of travel and finds his sister, a childhood friend and the others turned into Thirsters. The tale stops there | [[Pandiego de la Vega]], his sister | A mysterious illness | Twenty-eight months after he left, during [[Ogrest's Chaos]] | official | [28 Months Later, WAKFU news of 13 September 2019](https://www.wakfu.com/en/mmorpg/news/announcements/1050411-28-months-later) |
+| 7 | Invented a milk pump and a bamboo that grows in salt water | [[Pandiego de la Vega]] | The flood had salted the fields | Before 982 | official | [Old wakfu.com, page of Pandiego](https://web.archive.org/web/20170312165432/http://www.wakfu.com/fr/aventures/personnages-pandiego) (Ankama, no publish date) |
 
 ## Names and translations
 
@@ -97,3 +100,6 @@ None found.
 ## Sources
 
 - WAKFU 1.80 game text in English and French: talks, quests and scenes ([WAKFU](https://www.wakfu.com/))
+- [A Bamboo Tree Never Leaves its Bamboo Grove…, WAKFU news of 26 June 2019](https://www.wakfu.com/en/mmorpg/news/announcements/1017496-bamboo-tree-never-leaves-bamboo-grove)
+- [28 Months Later, WAKFU news of 13 September 2019](https://www.wakfu.com/en/mmorpg/news/announcements/1050411-28-months-later)
+- [Old wakfu.com, page of Pandiego](https://web.archive.org/web/20170312165432/http://www.wakfu.com/fr/aventures/personnages-pandiego) (Ankama, no publish date)

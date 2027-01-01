@@ -73,8 +73,8 @@ Kano fought him and managed to shut him in a prison until a way to send him back
 |---|---|---|---|---|---|---|
 | 1 | Is an old opponent of Kano in the art of the staff | [[Excarnus]], [[Master Kano]] | Unknown | Before the MMO present | official | WAKFU 1.55 game text, a talk about Excarnus |
 | 2 | Was held in a prison by Kano during their fight | [[Master Kano]], [[Excarnus]] | To hold him until a way to send him back is found | Before the MMO present | official | WAKFU 1.55 game text, a talk about Excarnus |
-| 3 | Had his soul tied to the ethereal body of Gobbsage by a jewel | [[Excarnus]], Gobbsage | Unknown | Unknown | official | WAKFU 1.80 game text, description of the item “Excarnus's Crystal” |
-| 4 | Absorbed a part of Gobbsage's essence long ago | [[Excarnus]], Gobbsage | Unknown | Long ago | official | WAKFU 1.80 game text, description of the item “Tortured Soul” |
+| 3 | Had his soul tied to the ethereal body of [[Gobbsage]] by a jewel | [[Excarnus]], [[Gobbsage]] | Unknown | Unknown | official | WAKFU 1.80 game text, description of the item “Excarnus's Crystal” |
+| 4 | Absorbed a part of [[Gobbsage]]'s essence long ago | [[Excarnus]], [[Gobbsage]] | Unknown | Long ago | official | WAKFU 1.80 game text, description of the item “Tortured Soul” |
 | 5 | Has an army of reincarnated gobballs | [[Excarnus]] | Unknown | MMO present | official | WAKFU 1.80 game text, description of the item “Excarnal Potion” |
 | 6 | Incarnates may not meet him | [[Master Kano]] | Order of Kano | MMO present | official | WAKFU 1.80 game text, talk of the guard of Excarnus |
 | 7 | Whoever wears the stripes of [[Excarnus]] must guide wandering souls to [[Externam]] before they turn on the living | [[Excarnus]] | Wandering souls grow hostile and thirst for revenge on the living | Unknown | official | WAKFU 1.80 game text, description of the item “Excarnus Stripes” ([WAKFU](https://www.wakfu.com/)) |

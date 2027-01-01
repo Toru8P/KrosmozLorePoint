@@ -20,7 +20,7 @@ summary: "It tied the soul of Excarnus to the ghostly body of Gobbsage"
 
 ## What it tells
 
-It tied the soul of [[Excarnus]] to the ghostly body of Gobbsage.
+It tied the soul of [[Excarnus]] to the ghostly body of [[Gobbsage]].
 
 **How sure is it?** The game tells it as a fact, in the description of the item.
 
