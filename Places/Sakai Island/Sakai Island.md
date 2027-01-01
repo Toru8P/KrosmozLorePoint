@@ -9,7 +9,7 @@ name_de:
 name_pt:
 name_ja:
 name_ru: "Остров Сакай"
-name_ru_from: "game"
+name_ru_from: "game, mail.ru"
 kind: island
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
@@ -31,9 +31,26 @@ summary: "Island of a mine, later engulfed by Ogrest's Chaos"
 | State in the Dofus era | Workers sent there |
 | State in the Wakfu era | Engulfed |
 
+## In the games
+
+| Stamp on the log of the mine in DOFUS |
+|---|
+| ![Stamp of the mine of Sakai with the French words “fin d'exploitation”](<Sakai Island - DOFUS mine stamp.webp>) |
+
+*Picture: DOFUS 2.7.6, August 2012, © Ankama. Not under the vault's license. From the “Operation Log” in the game. “Fin d'exploitation” is French for: the work has ended.*
+
 ## Description and history
 
 Part of the donations for [[Count Harebourg]]'s workers was meant for people sent there. Later [[Ogrest's Chaos]] swallowed it.
+
+## Music
+
+Which music DOFUS played here in August 2012. The files give the tunes no titles, so each one is named after its places.
+
+| Where | Length | Also heard in |
+|---|---|---|
+| Harbour, plain and snowy forest | 4:02 | The ice fields and the Frozen Lake of [[Frigost Island]] |
+| The abandoned mine | 1:32 | Most dungeons of the game |
 
 ## Facts
 
@@ -47,6 +64,9 @@ Part of the donations for [[Count Harebourg]]'s workers was meant for people sen
 | 6 | The writer had jumped into a whirlwind of mist in [[Emrub]] and come out in the ice of [[Frigost Island]] | An unnamed writer | To reach the real world | Unknown | official | [Dofus Touch book 154, unsigned note](https://github.com/NelsonJQ/d3-library/blob/main/data/touch/en.json) (via [[Dofus Ingame Library]]); [Dofus Touch book 156, unsigned note](https://github.com/NelsonJQ/d3-library/blob/main/data/touch/en.json) (via [[Dofus Ingame Library]]) |
 | 7 | When mining on Sakai was abandoned, Doctor Gobotnegg went mad and set out to turn all living creatures into mechanical ones | Doctor Gobotnegg | Unknown | After the Sakai mines were abandoned | official | [DOFUS book: Wanted: Doctor Gobotnegg](https://api.dofusdb.fr/documents/352) (DOFUS book, via DofusDB) |
 | 8 | It was rich in ore, and [[Count Harebourg]] took from it what he needed for his Water Clock. Now only Goblins live there | [[Count Harebourg]], Goblins | To build the Water Clock | Before the freeze, and the DOFUS era | official | [DOFUS 2.0 Artbook](https://archive.org/details/artbook-wakfu-01-1) (photos of the pages) |
+| 9 | The adventurer [[Dyhas]] explores the island and writes of stones with unknown signs, Goblins in the closed mine and something deep inside that must not be met | [[Dyhas]], [[Goblins]] | For adventure | After the mine was closed | official | DOFUS 2.7.6 (August 2012) game text, book “Dhyas' Journal” (game files, no web page) |
+| 10 | Goblins in the mine speak of a huge gold nugget hidden there | [[Goblins]] | Unknown | After the mine was closed | official | DOFUS 2.7.6 (August 2012) game text, book “Missing Page” (game files, no web page) |
+| 11 | The Goblins go on digging for “the true nugget of Sakai”, as Count Harebourg had told them to | [[Goblins]], [[Count Harebourg]] | The count is sure that it lies under their feet | Present of the game | official | DOFUS 2.7.6 (August 2012) game text, description of the item “Sakai Nugget Fragment” (game files, no web page) |
 
 ## Names and translations
 
@@ -81,3 +101,7 @@ None found.
 - [Dofus Touch book 154, unsigned note](https://github.com/NelsonJQ/d3-library/blob/main/data/touch/en.json) (via [[Dofus Ingame Library]]); [Dofus Touch book 156, unsigned note](https://github.com/NelsonJQ/d3-library/blob/main/data/touch/en.json) (via [[Dofus Ingame Library]])
 - [DOFUS book: Wanted: Doctor Gobotnegg](https://api.dofusdb.fr/documents/352) (DOFUS book, via DofusDB)
 - [DOFUS 2.0 Artbook](https://archive.org/details/artbook-wakfu-01-1) (photos of the pages)
+- DOFUS 2.7.6 (August 2012) game text, book “Dhyas' Journal” (game files, no web page)
+- DOFUS 2.7.6 (August 2012) game text, book “Missing Page” (game files, no web page)
+- DOFUS 2.7.6 (August 2012) game text, description of the item “Sakai Nugget Fragment” (game files, no web page)
+- DOFUS 2.7.6 (August 2012), list of areas and their music (game files, no web page)

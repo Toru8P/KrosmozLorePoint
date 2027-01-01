@@ -8,8 +8,8 @@ name_es: ""
 name_de: ""
 name_pt: ""
 name_ja: ""
-name_ru: "Миноторор"
-name_ru_from: "game"
+name_ru: "Миноторор / Минтавр"
+name_ru_from: "game / mail.ru"
 kind: "creature"
 status: "unknown"
 era: "Age of the Dofus"
@@ -80,7 +80,7 @@ WAKFU game text tells that adventurers who came to take the Dofus he guarded nev
 | 3 | The Crimson Dofus was owned by Crail, Goultard and the Minotoror | [[Minotoror]], [[Goultard]] | Unknown | Unknown | official | [The Crimson Dofus](https://api.dofusdb.fr/documents/752) (DOFUS book, via DofusDB) |
 | 4 | A tale says the Minotoror, angry that the first constellation showed a Gobball, hurled Tofus at it with a Dofus-boosted arm and made a new constellation | [[Minotoror]] | Jealousy of the Gobball | The first constellation | official | [DOFUS book: Minotoror](https://api.dofusdb.fr/documents/323) (DOFUS book, via DofusDB) |
 | 5 | Nikos Monot boasts of having discovered the island of the [[Minotoror]] long ago with a ship they built | Nikos Monot, [[Minotoror]] | Unknown | Long ago | official | DOFUS 1.24 (July 2008) game text, talk of Nikos Monot ([DOFUS](https://www.dofus.com/)) |
-| 6 | An archaeologist says the Minotot is the true master of the maze and the [[Minotoror]] only its faithful disciple, who uses brute force | the Minotot, [[Minotoror]] | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, talk of an unnamed archaeologist at the maze ([DOFUS](https://www.dofus.com/)) |
+| 6 | The archaeologist Lorkos says the Minotot is the true master of the maze and the [[Minotoror]] only its faithful disciple, who uses brute force | the Minotot, [[Minotoror]] | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, talk of an unnamed archaeologist at the maze, said by Lorkos in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
 
 ## Documents
 
@@ -117,3 +117,4 @@ None found.
 - WAKFU 1.63 game text, zodiac page of Minotoror: facts above
 - [The Crimson Dofus](https://api.dofusdb.fr/documents/752): facts above
 - [DOFUS book: Minotoror](https://api.dofusdb.fr/documents/323) (DOFUS book, via DofusDB)
+- DOFUS 1.24 (July 2008) game text, talk of an unnamed archaeologist at the maze, said by Lorkos in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))

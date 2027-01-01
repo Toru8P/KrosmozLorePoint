@@ -9,7 +9,7 @@ name_de:
 name_pt: "Bwork"
 name_ja:
 name_ru: "Бворки"
-name_ru_from: "game"
+name_ru_from: "game, mail.ru"
 kind: race
 era:
 first_seen:
@@ -141,9 +141,9 @@ In [[Krosmaga]] the player is a god and summons them with cards.
 | 21 | Gobrose, held in Bworkcine’s den, would rather stay a slave and raise piwis than be freed for a suitor | Gobrose, Bworkcine | Unknown | MMO present | official | DOFUS 1.24 (July 2008) game text, quests “Find Bworkcine’s Den” and “Some More Words” ([DOFUS](https://www.dofus.com/)) |
 | 22 | Bworknroll is putting together an ideal companion from parts, filling the creature with fresh organs | Bworknroll | To have an ideal companion | MMO present | official | DOFUS 1.24 (July 2008) game text, quests “A Useful Scalpel” and “Cut along the dotted line” ([DOFUS](https://www.dofus.com/)) |
 | 23 | The father of Litol Goblait wants him to be a mage, so Litol is to be taken to the most powerful Bwork Mage with food | Litol Goblait and his father | The father wants a mage | MMO present | official | DOFUS 1.24 (July 2008) game text, quest “Chaperoning Litol” ([DOFUS](https://www.dofus.com/)) |
-| 24 | A legend says the [[Bworks]] own a library with giant stills for making Bwork beer | [[Bworks]] | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk about a legend of the Bworks, speaker without a name ([DOFUS](https://www.dofus.com/)) |
-| 25 | A Bwork veteran fought in the White Goblins’ camp at the battle of Bworkdrift: eight days, over 300 dead in their regiment alone | [[Bworks]], [[Goblins]] | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, talk of an unnamed Bwork veteran ([DOFUS](https://www.dofus.com/)) |
-| 26 | Goblins are said to be the one species [[Bworks]] do not like to eat; only Bwork mages eat them, early in training, to learn to read | [[Bworks]], [[Goblins]] | That is why the two peoples live together | Unknown | official | DOFUS 1.24 (July 2008) game text, talk of an unnamed Bwork veteran ([DOFUS](https://www.dofus.com/)) |
+| 24 | Pinta Gone tells a legend: the [[Bworks]] own a library with giant stills for making Bwork beer | [[Bworks]] | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk about a legend of the Bworks, said by Pinta Gone in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
+| 25 | The Bwork veteran Krazybwork fought in the White Goblins’ camp at the battle of Bworkdrift: eight days, over 300 dead in their regiment alone | [[Bworks]], [[Goblins]] | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, talk of an unnamed Bwork veteran, said by Krazybwork in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
+| 26 | Goblins are said to be the one species [[Bworks]] do not like to eat; only Bwork mages eat them, early in training, to learn to read | [[Bworks]], [[Goblins]] | That is why the two peoples live together | Unknown | official | DOFUS 1.24 (July 2008) game text, talk of an unnamed Bwork veteran, said by Krazybwork in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
 | 27 | Tablets found north of Brakmar describe the Spore Boots, of rare power, as having belonged to the Bworker's clan | Bworker clan | Unknown | Unknown | official | WAKFU 1.94 game text, quest 'Spore Boots' ([WAKFU](https://www.wakfu.com/)) |
 | 28 | They have a prison called Zartacla, where they hold the crew of a merchant ship | [[Bworks]] | Unknown | Waven era, about 1010 | official | Waven game text, the quest Escape from Zartacla (game files, no web page) |
 | 29 | They breed rats on a small island and train them with violence to make them docile mounts | [[Bworks]] | To ride them | Waven era, about 1010 | official | Waven game text, the quest Liberation (game files, no web page) |
@@ -186,3 +186,5 @@ None found.
 - WAKFU 1.94 game text: talks, scenes and quests, in English and French ([WAKFU](https://www.wakfu.com/))
 - KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))
 - [Wakfu novel 5, Danger dans la jungle](https://archive.org/details/wakfu-romans)
+- DOFUS 1.24 (July 2008) game text, a talk about a legend of the Bworks, said by Pinta Gone in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))
+- DOFUS 1.24 (July 2008) game text, talk of an unnamed Bwork veteran, said by Krazybwork in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))

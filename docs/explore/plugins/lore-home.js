@@ -87,7 +87,7 @@ const WORDS = {
   'Open the note': ['Ouvrir la note', 'Открыть заметку'],
   'Back to the list': ['Retour à la liste', 'Назад к списку'],
   'We do not know yet.': ['On ne sait pas encore.', 'Пока неизвестно.'],
-  'The notes themselves are in English.': ['Les notes elles-mêmes sont en anglais.', 'Сами заметки написаны на английском.'],
+  'Most notes are in English.': ['La plupart des notes sont en anglais.', 'Большинство заметок на английском.'],
   'Guide': ['Guide', 'Гайд'],
   'Mini-games': ['Mini-jeux', 'Мини-игры'],
   'Open the guide': ['Ouvrir le guide', 'Открыть гайд'],
@@ -106,7 +106,7 @@ const WORDS = {
   'Look someone or something up': ['Chercher un nom', 'Найти имя или название'],
   'One search for all notes. It knows English, French and Russian names, forgives small mistakes and also looks inside the facts.': ['Une seule recherche pour toutes les notes. Elle connaît les noms anglais, français et russes, pardonne les petites erreurs et cherche aussi dans les faits.', 'Один поиск по всем заметкам. Он знает английские, французские и русские имена, прощает мелкие ошибки и ищет ещё и в самих фактах.'],
   'Follow the story': ['Suivre l\'histoire', 'Проследить историю'],
-  'All events in order, from the beginning of the world. You can also follow the life of one character.': ['Tous les événements dans l\'ordre, depuis le début du monde. Vous pouvez aussi suivre la vie d\'un personnage.', 'Все события по порядку, от начала мира. Можно проследить и жизнь одного персонажа.'],
+  'All events in order, from the beginning of the world. You can also follow the life of one character.': ['Tous les événements dans l\'ordre, depuis le début du monde. Vous pouvez aussi suivre la vie d\'un personnage.', 'Все события по порядку, от начала мира. Можно проследить и судьбу одного персонажа.'],
   'See where things happened': ['Voir où cela s\'est passé', 'Увидеть, где это было'],
   'The maps of the games. Click a place to read what happened there and who has to do with it.': ['Les cartes des jeux. Cliquez sur un lieu pour lire ce qui s\'y est passé et qui y est lié.', 'Карты из игр. Нажмите на место и прочитайте, что там произошло и кто с ним связан.'],
   'Puzzle over open questions': ['Réfléchir aux questions ouvertes', 'Поломать голову над загадками'],
@@ -122,7 +122,7 @@ const WORDS = {
   'A mistake, something new, a question or a translation. You pick from lists, and the form on GitHub is filled in for you.': ['Une erreur, une nouveauté, une question ou une traduction. Vous choisissez dans des listes, et le formulaire sur GitHub est rempli pour vous.', 'Ошибка, новые сведения, вопрос или перевод. Вы выбираете из списков, а форма на GitHub заполняется за вас.'],
   'Every work the lore comes from: when it came out, who made it and which notes use it.': ['Toutes les œuvres d\'où vient le lore : leur date de sortie, leurs auteurs et les notes qui s\'en servent.', 'Все произведения, из которых взят лор: когда вышли, кто их создал и в каких заметках они использованы.'],
   'Just have fun': ['Simplement s\'amuser', 'Просто развлечься'],
-  'Guess a character, choose your favourite, or watch a life go by.': ['Devinez un personnage, choisissez votre favori ou regardez une vie défiler.', 'Угадайте персонажа, выберите любимого или посмотрите чью-то жизнь событие за событием.'],
+  'Guess a character, choose your favourite, or watch a life go by.': ['Devinez un personnage, choisissez votre favori ou regardez une vie défiler.', 'Угадайте персонажа, выберите любимого или посмотрите историю жизни одного из героев.'],
   'Good to know': ['Bon à savoir', 'Полезно знать'],
   'Only one game': ['Un seul jeu', 'Только одна игра'],
   'Pick WAKFU, DOFUS or Waven on the home page, and every plugin shows only that game.': ['Choisissez WAKFU, DOFUS ou Waven sur l\'accueil, et chaque plugin ne montre que ce jeu.', 'Выберите на главной WAKFU, DOFUS или Waven, и все плагины покажут только эту игру.'],
@@ -182,8 +182,13 @@ const WORDS = {
   'Version B': ['Version B', 'Версия B'],
   'Official answer: {0}': ['Réponse officielle : {0}', 'Официальный ответ: {0}'],
   'Compare them in Lore Mysteries': ['Les comparer dans Mystères du lore', 'Сравнить в «Загадках лора»'],
-  'Play this life ({0} events)': ['Revivre cette vie ({0} événements)', 'Показать эту жизнь (событий: {0})'],
-  'A life on the timeline': ['Une vie sur la chronologie', 'Чья-то жизнь по годам'],
+  'Read this note: {0}': ['Lire cette note : {0}', 'Читать заметку: {0}'],
+  'English original': ['Original en anglais', 'Английский оригинал'],
+  'Help to translate': ['Aider à traduire', 'Помочь с переводом'],
+  'This note is not in your language yet.': ['Cette note n\'existe pas encore en français.', 'Этой заметки пока нет на русском.'],
+  'Notes in other languages': ['Notes dans d\'autres langues', 'Заметки на других языках'],
+  'Play this life ({0} events)': ['Revivre cette vie ({0} événements)', 'Смотреть историю жизни (событий: {0})'],
+  'A life on the timeline': ['Une vie sur la chronologie', 'История жизни персонажа'],
   'Not a name, but a question?': ['Pas un nom, mais une question ?', 'Ищете не имя, а ответ?'],
   'Look inside the facts, for example for "immortal" or "prophecy".': ['Cherchez dans les faits eux-mêmes, par exemple « immortal » ou « prophecy » (en anglais).', 'Ищите прямо в фактах, например immortal или prophecy (слова вводятся на английском).'],
   'Search the facts': ['Chercher dans les faits', 'Поиск по фактам'],
@@ -280,8 +285,8 @@ const WORDS = {
   'Pick a character and watch their story, event by event.': ['Choisissez un personnage et regardez son histoire, événement par événement.', 'Выберите персонажа и посмотрите его историю, событие за событием.'],
   'Characters to choose from: {0}': ['Personnages au choix : {0}', 'Персонажей на выбор: {0}'],
   'Surprise me': ['Surprends-moi', 'Удиви меня'],
-  'Whose life? Type a name': ['La vie de qui ? Tapez un nom', 'Чья жизнь? Введите имя'],
-  'No life to play under this name yet. Try another one.': ['Pas encore de vie à regarder sous ce nom. Essayez-en un autre.', 'Под этим именем пока нет истории. Попробуйте другое.'],
+  'Whose life? Type a name': ['La vie de qui ? Tapez un nom', 'Введите имя персонажа'],
+  'No life to play under this name yet. Try another one.': ['Pas encore de vie à regarder sous ce nom. Essayez-en un autre.', 'Для этого имени истории пока нет. Попробуйте другое.'],
   'New round': ['Nouvelle manche', 'Новый раунд'],
   'Start again': ['Recommencer', 'Начать заново'],
   'Share': ['Partager', 'Поделиться'],
@@ -845,7 +850,7 @@ function search(notes, query) {
 /** All notes as the search needs them. `links`: path -> { path: count }. */
 function toFind(notes, links) {
   const used = {};
-  for (const from in links) for (const to in links[from]) used[to] = (used[to] || 0) + 1;
+  for (const from in links) if (!from.startsWith('Translations/')) for (const to in links[from]) used[to] = (used[to] || 0) + 1;
   return notes.map(n => ({ ...n, type: asText(n.fm.type), names: allNames(n.name, n.fm), used: used[n.path] || 0 })).filter(n => n.type && n.type !== 'doc' && n.type !== 'generated');
 }
 
@@ -993,9 +998,12 @@ function factsOf(name, fm) {
   const add = (label, value) => { const text = saySo(value); if (text) out.push([label, text]); };
   const type = asText(fm.type), title = localName(fm) || name.replace(/ \(quest\)$/, '');
   const other = { en: ['English name', fm.name_en || name.replace(/ \(quest\)$/, '')], fr: ['French name', fm.name_fr], ru: ['Russian name', fm.name_ru] };
+  // a main name and its variants: "Гултард / Барабек" with "game / mail.ru" marks the second, a joking one, as (Mail.ru)
+  const variants = (code, from = asText(fm[`name_${code}_from`]).split(' / ')) => asText(fm['name_' + code]).split(' / ').map((n, i) => n.trim() + (asText(from[i]).trim() === 'mail.ru' ? ' (Mail.ru)' : ''));
+  for (const code of ['fr', 'ru']) if (fm['name_' + code]) other[code][1] = variants(code).join(' / ');
   for (const code in other) if (code !== lang && asText(other[code][1]) !== title && !out.some(f => f[1] === asText(other[code][1]))) add(other[code][0], other[code][1]);
   const known = [name, title, fm.name_en, fm.name_fr, fm.name_ru].map(n => plainKey(asText(n)));
-  add('Also called', listOf(fm.aliases).map(asText).filter(a => a && !known.includes(plainKey(a))).slice(0, 4).join(', '));
+  add('Also called', [...(lang === 'en' ? [] : variants(lang).slice(1)), ...listOf(fm.aliases).map(asText)].filter(a => a && !known.includes(plainKey(a))).slice(0, 4).join(', '));
   if (type === 'conflict') { add('State', fm.ruling); add('About', fm.about); return out; }
   if (type === 'statement') { add('Said by', fm.person); add('Work', fm.role); add('When', sayDay(fm.date)); add('About', fm.about); return out; }
   if (type === 'community') { add('By', fm.author); add('When', sayDay(fm.date)); add('About', fm.about); return out; }
@@ -1057,7 +1065,7 @@ const SHELVES = [
   ['Not settled', [['Conflicts', 'split', 'question', 'Different versions'], ['Version changes', 'history', 'version', 'Changes between versions'], ['Community', 'help-circle', 'question', 'Fan theories and sites']]],
   ['Where it comes from', [['Sources', 'clapperboard', 'work', 'Works'], ['Creators', 'feather', 'maker', 'Creators'], ['Companies', 'building-2', 'maker', 'Companies'], ['Statements', 'message-circle', 'maker', 'What the creators said']]],
   ['Lists', [['Timeline.md', 'signpost'], ['Canon Conflicts.md', 'split'], ['Lore Changes by Version.md', 'history'], ['Translation Variants.md', 'languages'], ['World of Twelve Sources.md', 'clapperboard'], ['Creators and Companies.md', 'feather'], ['Source Links.md', 'link']]],
-  ['About this vault', [['Updates.md', 'gift'], ['README.md', 'info'], ['README.fr.md', 'info'], ['README.ru.md', 'info'], ['Rules.md', 'scale'], ['Credits.md', 'heart'], ['Research help', 'search', 'other', 'Help out'], ['Templates', 'copy', 'other', 'Templates'], ['AGENTS.md', 'bot']]],
+  ['About this vault', [['Updates.md', 'gift'], ['README.md', 'info'], ['README.fr.md', 'info'], ['README.ru.md', 'info'], ['Rules.md', 'scale'], ['Credits.md', 'heart'], ['Translations', 'languages', 'other', 'Notes in other languages'], ['Research help', 'search', 'other', 'Help out'], ['Templates', 'copy', 'other', 'Templates'], ['AGENTS.md', 'bot']]],
 ];
 const MACHINES = ['_tools', 'docs']; // the scripts and the website, nothing to read here
 
@@ -1729,7 +1737,7 @@ class LoreView extends ItemView {
   /** Every note with its properties, in a fixed order. */
   notes(wanted = () => true) {
     const { metadataCache: mc, vault } = this.app;
-    return ofGame(this.app, vault.getMarkdownFiles()).filter(f => !/^(Templates|docs)\//.test(f.path) && wanted(f.path)).sort((a, b) => a.path < b.path ? -1 : 1)
+    return ofGame(this.app, vault.getMarkdownFiles()).filter(f => !/^(Templates|docs|Translations)\//.test(f.path) && wanted(f.path)).sort((a, b) => a.path < b.path ? -1 : 1)
       .map(file => ({ file, path: file.path, name: baseName(file.path), fm: (mc.getFileCache(file) || {}).frontmatter || {} }));
   }
 
@@ -2017,7 +2025,7 @@ class View extends LoreView {
 
   /** The last lines of the home page: why the notes are not translated, and whose world this is. */
   drawFoot(inner) {
-    if (lang !== 'en') inner.createEl('p', { cls: 'lh-soft lh-foot', text: tr('The notes themselves are in English.') });
+    if (lang !== 'en') inner.createEl('p', { cls: 'lh-soft lh-foot', text: tr('Most notes are in English.') });
     inner.createEl('p', { cls: 'lh-soft lh-foot', text: tr('This is a fan project, not made or approved by Ankama. WAKFU, DOFUS and their worlds belong to Ankama.') });
   }
 
@@ -2385,7 +2393,7 @@ class View extends LoreView {
       go.createEl('button', { text: tr('Share my champion') }).onclick = () => shared(round.champion, tr('My champion in "Choose one" is {0}, chosen over {1}. Who is yours?', this.callPath(round.champion), fewNames(round.past.filter(p => p.won === round.champion).map(p => this.callPath(p.lost)))), round.past);
       go.createEl('button', { text: tr('Open the note') }).onclick = () => this.openNote(round.champion);
       this.drawPast(main.createDiv({ cls: 'lh-past' }), round.past, true);
-      if (lang !== 'en') inner.createEl('p', { cls: 'lh-soft lh-foot', text: tr('The notes themselves are in English.') });
+      if (lang !== 'en') inner.createEl('p', { cls: 'lh-soft lh-foot', text: tr('Most notes are in English.') });
       return;
     }
     const box = main.createDiv({ cls: 'lh-choices' });
@@ -2419,7 +2427,7 @@ class View extends LoreView {
       if (last) go.createEl('button', { text: tr('Share this match') }).onclick = () => shared(last.won, tr('In "Choose one" I took {0} over {1}. Who would you pick?', this.callPath(last.won), this.callPath(last.lost)), [last]);
       go.createEl('button', { text: tr('Start again') }).onclick = again;
     }
-    if (lang !== 'en') inner.createEl('p', { cls: 'lh-soft lh-foot', text: tr('The notes themselves are in English.') });
+    if (lang !== 'en') inner.createEl('p', { cls: 'lh-soft lh-foot', text: tr('Most notes are in English.') });
   }
 
   /** One block with all that belongs to the winner: the picture, who it is, and the buttons. `lost`: the other one of a single match, in grey beside it. Gives the row for the buttons. */
@@ -2449,7 +2457,7 @@ class View extends LoreView {
     if (!one || begun) go.createEl('button', { cls: one ? '' : 'lh-main', text: begun ? tr('Go on with my round') : tr('Play my own round') }).onclick = () => { if (!begun) keep(null); play(); };
     go.createEl('button', { text: tr('Open the note') }).onclick = () => this.openNote(last.won);
     if (!one) this.drawPast(main.createDiv({ cls: 'lh-past' }), theirs, true, tr('Their choices')); // a single match stands in the block already
-    if (lang !== 'en') inner.createEl('p', { cls: 'lh-soft lh-foot', text: tr('The notes themselves are in English.') });
+    if (lang !== 'en') inner.createEl('p', { cls: 'lh-soft lh-foot', text: tr('Most notes are in English.') });
   }
 
   /** Every choice of this round, the newest first: who was chosen, and over whom. A streak is one group with its number. */
@@ -2596,7 +2604,7 @@ class View extends LoreView {
     box.createEl('h2', { text: now.given ? tr('All the facts') : tr('Facts so far') });
     const open = now.given ? now.hints.length : step + 1, list = box.createEl('ol', { cls: 'lh-facts-open', attr: { reversed: '' } });
     for (let i = open - 1; i >= 0; i--) { const li = list.createEl('li', { attr: { value: String(i + 1) } }); li.createSpan({ cls: 'lh-fact-no', text: String(i + 1), attr: { 'aria-hidden': 'true' } }); li.createSpan({ text: now.hints[i] }); } // the newest stands next to the field
-    if (lang !== 'en') inner.createEl('p', { cls: 'lh-soft lh-foot', text: tr('The notes themselves are in English.') });
+    if (lang !== 'en') inner.createEl('p', { cls: 'lh-soft lh-foot', text: tr('Most notes are in English.') });
   }
 
   /** The end of one turn: who it was, and what it brought. */
@@ -2672,7 +2680,7 @@ class View extends LoreView {
     }
     if (who.given) this.drawAnswer(inner.createDiv({ cls: 'lh-box lh-answer' }), who, call(who.note), streak);
     else inner.createEl('p', { cls: 'lh-soft', text: tr('A wrong answer ends the streak. The further you get, the less known the characters are.') });
-    if (lang !== 'en') inner.createEl('p', { cls: 'lh-soft lh-foot', text: tr('The notes themselves are in English.') });
+    if (lang !== 'en') inner.createEl('p', { cls: 'lh-soft lh-foot', text: tr('Most notes are in English.') });
   }
 
   answer(path) {
@@ -2774,7 +2782,7 @@ class View extends LoreView {
     const pages = all => all.map(([name, what]) => { const f = this.app.metadataCache.getFirstLinkpathDest(name, ''); return f && [name, tr(what), f.path]; }).filter(Boolean);
     this.links(side, tr('Help out'), pages(HELP));
     side.lastElementChild.querySelector('h2').after(side.lastElementChild.createEl('p', { text: tr('Anyone can help. Found a mistake? Press the three dots beside a fact, and a form opens with the fact already in it.') }));
-    if (lang !== 'en') inner.createEl('p', { cls: 'lh-soft lh-foot', text: tr('The notes themselves are in English.') });
+    if (lang !== 'en') inner.createEl('p', { cls: 'lh-soft lh-foot', text: tr('Most notes are in English.') });
   }
 
   /* ---- the mini-games ---- */
@@ -3055,15 +3063,15 @@ class NoteSide {
       const { view } = leaf, el = view && view.contentEl;
       if (!el) continue;
       const file = view.file, inMain = !leaf.getRoot || !workspace.rootSplit || leaf.getRoot() !== workspace.leftSplit && leaf.getRoot() !== workspace.rightSplit;
-      const note = on && inMain && file && this.plugin.known().find(n => n.path === file.path);
+      const note = on && inMain && file && this.plugin.known().find(n => n.path === this.plugin.englishOf(file.path));
       const old = el.querySelector(':scope > .lore-side');
       el.toggleClass('lore-noted', !!note);
       if (!note) { if (old) old.remove(); el.removeClass('lore-slim', 'lore-shut', 'lore-props'); continue; }
-      const mark = JSON.stringify([note.path, note.fm, lang, chosenGame(this.app), note.used, this.plugin.guard.watched, !!this.plugin.facts_, this.plugin.lifeOf(note.path)]);
+      const mark = JSON.stringify([note.path, file.path, note.fm, lang, chosenGame(this.app), note.used, this.plugin.guard.watched, !!this.plugin.facts_, this.plugin.lifeOf(note.path)]);
       if (!old || old.dataset.mark !== mark) {
         if (old) old.remove();
         if (!old || old.dataset.path !== note.path) el.removeClass('lore-props');
-        this.draw(el, note, mark);
+        this.draw(el, note, mark, file.path);
       }
       this.size(el);
     }
@@ -3088,7 +3096,7 @@ class NoteSide {
     if (!open) b.createSpan({ cls: 'lore-side-word', text: tr('Facts') });
   }
 
-  draw(el, note, mark) {
+  draw(el, note, mark, open = note.path) {
     const { plugin } = this, { fm } = note;
     const box = el.createEl('aside', { cls: 'lore-side', attr: { 'aria-label': tr('Facts'), 'data-mark': mark, 'data-path': note.path } });
     const fold = box.createEl('button', { cls: 'lore-side-fold' });
@@ -3133,8 +3141,19 @@ class NoteSide {
     this.speakers(body.createDiv({ cls: 'lore-side-said' }), note);
     const all = body.createEl('button', { cls: 'lore-side-props', text: tr('Show the properties of the note') });
     all.onclick = () => { const on = !el.classList.contains('lore-props'); el.toggleClass('lore-props', on); all.setText(tr(on ? 'Hide the properties of the note' : 'Show the properties of the note')); };
-    if (lang !== 'en') body.createEl('p', { cls: 'lore-side-soft', text: tr('The notes themselves are in English.') });
+    if (!this.app.website) this.tongue(body, note, open); // the website says it above the text
     this.photo(photo, note);
+  }
+
+  /** The same note in another language, the way back to the English, or the way to help. */
+  tongue(body, note, open) {
+    const all = this.plugin.tongues().get(note.path) || {}, go = path => () => this.app.workspace.openLinkText(path, '', false);
+    const button = (icon, text, run) => { const b = body.createEl('button', { cls: 'lore-side-tongue' }); setIcon(b.createSpan(), icon); b.createSpan({ text }); b.onclick = run; };
+    if (open !== note.path) return button('languages', tr('English original'), go(note.path));
+    for (const code of Object.keys(all).sort((a, b) => (b === lang) - (a === lang))) button('languages', tr('Read this note: {0}', LANGS[code] || code.toUpperCase()), () => this.app.workspace.openLinkText(all[code], '', false, { state: { mode: 'preview' } })); // the reading view hides the lines for the builder
+    if (lang === 'en' || all[lang]) return;
+    body.createEl('p', { cls: 'lore-side-soft', text: tr('This note is not in your language yet.') });
+    button('message-square-plus', tr('Help to translate'), () => this.plugin.jump('lore-report', 'whole/' + note.path));
   }
 
   /** The tour of a note: the same light and bubble as on the home page, over the card. */
@@ -3448,8 +3467,25 @@ class Guard {
   noteAt(el) {
     if (!el.closest('.markdown-reading-view')) return null;
     const leaf = this.app.workspace.getLeavesOfType(NOTE).find(l => l.view && l.view.contentEl && l.view.contentEl.contains(el));
-    const file = leaf && leaf.view.file, note = file && this.plugin.known().find(n => n.path === file.path);
+    const file = leaf && leaf.view.file, note = file && this.plugin.known().find(n => n.path === this.plugin.englishOf(file.path));
     return note || { type: 'doc' };
+  }
+
+  /** Words in another language cannot be compared. A fact is known by its number, and all else waits with the note. */
+  foreign(el, note, most) {
+    if (!/^(TR|P|LI)$/.test(el.tagName)) return null;
+    const n = el.tagName === 'TR' ? el.children[0].textContent.trim() : '';
+    const fact = /^\d+$/.test(n) && (this.plugin.facts_ || []).find(f => f.path === note.path && String(f.n) === n);
+    if (fact) return spoilerOf(this.all, plainText(fact.what)) || spoilerOf(this.all, [fact.what, fact.who, fact.why, fact.when].map(plainText).join(' . '), true);
+    return most ? { stage: most, id: `${note.path}|${el.textContent}` } : null;
+  }
+
+  /** Is this part of a note written in another language? The website names the language of each part, Obsidian has a file for it. */
+  isForeign(el) {
+    const part = el.closest('.site-note [lang]');
+    if (part) return part.lang !== 'en';
+    const leaf = this.app.workspace.getLeavesOfType(NOTE).find(l => l.view && l.view.contentEl && l.view.contentEl.contains(el));
+    return !!leaf && !!leaf.view.file && leaf.view.file.path.startsWith('Translations/');
   }
 
   weigh(el) {
@@ -3457,7 +3493,8 @@ class Guard {
     if (note && NO_STORY.has(note.type)) return;
     const most = note && note.type !== 'event' ? this.last(note.path) : 0; // the note goes on after the point the reader has reached
     let found;
-    if (row) {
+    if (note && this.isForeign(el)) found = this.foreign(el, note, most);
+    else if (row) {
       const head = [...el.closest('table').querySelectorAll('th')].map(th => th.textContent.trim()), what = head.indexOf('What');
       const cells = [...el.children].filter((_, i) => head[i] !== 'Source');
       const text = cells.map(c => c.textContent.trim()).join(' . ');
@@ -3922,7 +3959,7 @@ class LoreHome extends LorePlugin {
     await super.onload(); // after these: a home page that is open already is drawn at once and needs them
     const { workspace, metadataCache, vault } = this.app;
     this.registerEvent(workspace.on('lore-places', at => this.drawRow(at)));
-    this.registerEvent(metadataCache.on('resolved', debounce(() => { this.seen = this.all_ = this.facts_ = this.reading = this.lives_ = null; this.refresh(); this.side.dress(); }, 1500, true)));
+    this.registerEvent(metadataCache.on('resolved', debounce(() => { this.seen = this.tongues_ = this.all_ = this.facts_ = this.reading = this.lives_ = null; this.refresh(); this.side.dress(); }, 1500, true)));
     this.registerEvent(vault.on('rename', (file, old) => {
       const mark = this.marks.find(m => m.path === old);
       if (mark) { Object.assign(mark, { path: file.path, name: baseName(file.path) }); this.keepMarks(); }
@@ -4099,6 +4136,26 @@ class LoreHome extends LorePlugin {
     for (const b of this.app.workspace.containerEl.ownerDocument.querySelectorAll('.lore-fact-do')) b.setAttribute('aria-label', tr('Fact {0}: copy or correct', b.dataset.fact));
   }
 
+  /** The notes in other languages, in Obsidian: { the path of the English note: { ru: the path of the Russian one } }. */
+  tongues() {
+    if (!this.tongues_) {
+      const { metadataCache: mc, vault } = this.app, all = this.tongues_ = new Map();
+      for (const f of vault.getMarkdownFiles()) {
+        if (!f.path.startsWith('Translations/')) continue;
+        const fm = (mc.getFileCache(f) || {}).frontmatter || {}, to = mc.getFirstLinkpathDest(linksIn(asText(fm.of))[0] || '', f.path);
+        if (to) all.set(to.path, { ...all.get(to.path), [asText(fm.lang)]: f.path });
+      }
+    }
+    return this.tongues_;
+  }
+
+  /** The English note behind a path: a translation stands for it. */
+  englishOf(path) {
+    if (!path.startsWith('Translations/')) return path;
+    for (const [english, all] of this.tongues()) if (Object.values(all).includes(path)) return english;
+    return path;
+  }
+
   async textOf(path) {
     if (!this.texts.has(path)) { const file = this.app.vault.getFileByPath(path); this.texts.set(path, file ? await this.app.vault.cachedRead(file) : ''); }
     return this.texts.get(path);
@@ -4228,11 +4285,12 @@ class LoreHome extends LorePlugin {
   factCells(el) {
     const out = [];
     for (const table of el.querySelectorAll('table')) {
-      const head = [...table.querySelectorAll('thead th')].map(th => th.textContent.trim());
+      const said = el => el.dataset && el.dataset.said || el.textContent.trim(); // in a translated note: the English behind it
+      const head = [...table.querySelectorAll('thead th')].map(said);
       const at = ['#', 'What', 'Who', 'Why', 'When', 'Status', 'Source'].map(name => head.indexOf(name));
       if (at.includes(-1)) continue;
       for (const row of table.querySelectorAll('tbody tr')) {
-        const cells = [...row.children], fact = Object.fromEntries(FACT.map((name, i) => [name, cells[at[i]] ? cells[at[i]].textContent.trim() : '']));
+        const cells = [...row.children], fact = Object.fromEntries(FACT.map((name, i) => [name, cells[at[i]] ? name === 'what' ? cells[at[i]].textContent.trim() : said(cells[at[i]]) : '']));
         const cell = cells[at[1]], own = cell && cell.children.length === 1 && cell.firstElementChild.tagName === 'SPAN' ? cell.firstElementChild : cell;
         if (own && /^\d+$/.test(fact.n)) out.push([row, fact, own]);
       }
@@ -4293,7 +4351,7 @@ class LoreHome extends LorePlugin {
   known() {
     if (!this.all_) {
       const { metadataCache: mc, vault } = this.app;
-      this.all_ = toFind(vault.getMarkdownFiles().filter(f => !/^(Templates|docs)\//.test(f.path)).map(f => ({ path: f.path, name: baseName(f.path), fm: (mc.getFileCache(f) || {}).frontmatter || {} })), mc.resolvedLinks);
+      this.all_ = toFind(vault.getMarkdownFiles().filter(f => !/^(Templates|docs|Translations)\//.test(f.path)).map(f => ({ path: f.path, name: baseName(f.path), fm: (mc.getFileCache(f) || {}).frontmatter || {} })), mc.resolvedLinks);
     }
     return this.all_;
   }
@@ -4422,7 +4480,7 @@ class LoreHome extends LorePlugin {
   placesOf(path) {
     if (!this.seen) {
       const { metadataCache: mc, vault } = this.app;
-      const notes = vault.getMarkdownFiles().filter(f => !/^(Templates|docs)\//.test(f.path)).map(f => ({ path: f.path, fm: (mc.getFileCache(f) || {}).frontmatter || {} })).filter(n => n.fm.type);
+      const notes = vault.getMarkdownFiles().filter(f => !/^(Templates|docs|Translations)\//.test(f.path)).map(f => ({ path: f.path, fm: (mc.getFileCache(f) || {}).frontmatter || {} })).filter(n => n.fm.type);
       this.seen = buildPlaces(notes, mc.resolvedLinks, name => { const f = mc.getFirstLinkpathDest(name, ''); return f ? f.path : ''; });
     }
     return this.seen(path);

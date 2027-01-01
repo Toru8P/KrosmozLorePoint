@@ -8,8 +8,8 @@ name_es: "Xelor"
 name_de: "Xélor"
 name_pt: "Xelor"
 name_ja:
-name_ru: "Кселор / Кселоры"
-name_ru_from: "game / dub"
+name_ru: "Кселор / Кселоры / Скелор"
+name_ru_from: "game / dub / mail.ru"
 kind: class
 era:
 first_seen: "[[DOFUS (MMORPG)]]"
@@ -73,6 +73,14 @@ In [[Krosmaga]] the player is a god and summons them with cards.
 
 *Picture: KROSMAGA, © Ankama. Not under the vault's license. The model comes from the game's files.*
 
+## Music
+
+Which music DOFUS played here in August 2012. The files give the tunes no titles, so each one is named after its places.
+
+| Where | Length | Also heard in |
+|---|---|---|
+| Inside the temple of the class | 0:28 | Only here |
+
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
@@ -86,10 +94,10 @@ In [[Krosmaga]] the player is a god and summons them with cards.
 | 7 | The Falistos are Xelor demons who gave up their old principles, forged ever stronger hammers, brought chaos, and were beaten and banished underground | Falistos, [[Xelors]] | They had renounced their principles | Unknown | official | DOFUS 1.24 (July 2008) game text, description of the item “Falistos' Maul” ([DOFUS](https://www.dofus.com/)) |
 | 8 | Temporal powder is a flour residue found by ancient Xelor millers; it slows decay, so it keeps food and serves Enutrof women against wrinkles | [[Xelors]], [[Enutrofs]] | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, description of the item “Pinch of Temporal Powder” ([DOFUS](https://www.dofus.com/)) |
 | 9 | A legend says a little Xelor girl who liked to upset the flow of time stole several days from the people of [[Amakna]]. Sweets calmed their anger | A little Xelorette | She took a mischievous pleasure in it | Unknown | official | DOFUS 1.24 (July 2008) game text, description of the item “Doro L. Blak” ([DOFUS](https://www.dofus.com/)) |
-| 10 | A Xelor diviner reads the future in Epyss grain running through an hourglass, using phials of pale Anthir crystal (French) | [[Xelors]], Montrakwartz | Unknown | MMO present | official | DOFUS 1.24 (July 2008) game text, a talk about the Sandglass of Xelor, speaker named Montrakwartz in the neighbouring line ([DOFUS](https://www.dofus.com/)) |
-| 11 | A speaker without a name warns that many people have lost their sight using the pale Anthir crystals (French) that serve to see the future | [[Xelors]] | Using the crystals | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk about phials of crystal, speaker without a name ([DOFUS](https://www.dofus.com/)) |
-| 12 | A speaker without a name says Epyss grain is rare, nearly useless, used often only by Xelors, and can grow almost in the heart of volcanoes | [[Xelors]] | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk about Epyss grain, speaker without a name ([DOFUS](https://www.dofus.com/)) |
-| 13 | A speaker without a name sends the hero to the village of Amakna in the year 633, before the trouble began, with a letter for the speaker’s own past self | [[Xelors]], [[Amakna]] | To stop the time breach from forming | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk about a journey through time, speaker without a name ([DOFUS](https://www.dofus.com/)) |
+| 10 | A Xelor diviner reads the future in Epyss grain running through an hourglass, using phials of pale Anthir crystal (French) | [[Xelors]], Montrakwartz | Unknown | MMO present | official | DOFUS 1.24 (July 2008) game text, a talk about the Sandglass of Xelor, speaker named Montrakwartz in the neighbouring line, said by Kwartzwatch in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
+| 11 | Dragonsly warns that many people have lost their sight using the pale Anthir crystals (French) that serve to see the future | [[Xelors]] | Using the crystals | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk about phials of crystal, said by Dragonsly in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
+| 12 | Iolo Enchoua says Epyss grain is rare, nearly useless, used often only by Xelors, and can grow almost in the heart of volcanoes | [[Xelors]] | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk about Epyss grain, said by Iolo Enchoua in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
+| 13 | Henual sends the hero to the village of Amakna in the year 633, before the trouble began, with a letter for the speaker’s own past self | [[Xelors]], [[Amakna]] | To stop the time breach from forming | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk about a journey through time, said by Henual in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
 | 14 | Followers of [[Xelor (god)\|Xelor]] invented cogs to keep the flow of time steady, because the laws of the World of Twelve do not control it | [[Xelors]] | Time is less stable than fate | Unknown | official | WAKFU 1.94 game text, description of the item “The Cogs of Time” ([WAKFU](https://www.wakfu.com/)) |
 | 15 | Xelors are mages who use mechanical engineering to control time, space, matter and force. This makes them hard to catch | [[Xelors]] | They follow the example of their god | 1010 | official | Waven game text, the text about the god Xelor in the Temple of Scriptures (game files, no web page) |
 
@@ -122,3 +130,8 @@ None found.
 - WAKFU 1.94 game text: talks, scenes, items and quests, in English and French ([WAKFU](https://www.wakfu.com/))
 - Waven game text, the text about the god Xelor in the Temple of Scriptures (game files, no web page)
 - KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))
+- DOFUS 1.24 (July 2008) game text, a talk about the Sandglass of Xelor, speaker named Montrakwartz in the neighbouring line, said by Kwartzwatch in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))
+- DOFUS 1.24 (July 2008) game text, a talk about phials of crystal, said by Dragonsly in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))
+- DOFUS 1.24 (July 2008) game text, a talk about Epyss grain, said by Iolo Enchoua in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))
+- DOFUS 1.24 (July 2008) game text, a talk about a journey through time, said by Henual in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))
+- DOFUS 2.7.6 (August 2012), list of areas and their music (game files, no web page)

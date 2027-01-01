@@ -8,8 +8,8 @@ name_es:
 name_de:
 name_pt:
 name_ja:
-name_ru: "Королевский Гоббалл"
-name_ru_from: "game"
+name_ru: "Королевский Гоббалл / Королевский бараглот"
+name_ru_from: "game / mail.ru"
 kind: creature
 status: unknown
 era: "Unknown"

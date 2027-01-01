@@ -8,8 +8,8 @@ name_es:
 name_de:
 name_pt:
 name_ja:
-name_ru: "Явиан"
-name_ru_from: "game"
+name_ru: "Явиан / Явиань"
+name_ru_from: "game / mail.ru"
 kind: calendar
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"

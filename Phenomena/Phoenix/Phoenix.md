@@ -9,7 +9,7 @@ name_de:
 name_pt: "Fênix"
 name_ja:
 name_ru: "Феникс"
-name_ru_from: "game"
+name_ru_from: "game, mail.ru"
 kind: power
 era: "Era of the Dofus and of Wakfu"
 first_seen: "[[DOFUS (MMORPG)]]"

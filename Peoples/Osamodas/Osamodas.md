@@ -9,7 +9,7 @@ name_de: "Osamodas"
 name_pt: "Osamodas"
 name_ja:
 name_ru: "Осамодас / Озамодас"
-name_ru_from: "game / dub"
+name_ru_from: "game / dub, mail.ru"
 kind: class
 era:
 first_seen: "[[DOFUS (MMORPG)]]"
@@ -57,6 +57,14 @@ In [[Waven]] the hero of the player cannot have this class. The game has a class
 
 The game also counts [[Kabrok]] and [[Mishell]] among the Osamodas.
 
+## Music
+
+Which music DOFUS played here in August 2012. The files give the tunes no titles, so each one is named after its places.
+
+| Where | Length | Also heard in |
+|---|---|---|
+| Inside the temple of the class | 0:54 | Only here |
+
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
@@ -69,7 +77,7 @@ The game also counts [[Kabrok]] and [[Mishell]] among the Osamodas.
 | 6 | The Chaos Plants of the Dorsal Forest come from an attempt by the [[Osamodas]] to make an endless, improved food source. They spread and give off poisonous fumes | [[Osamodas]] | To create an infinite food source | MMO present | official | WAKFU 1.80 game text, task text about the Dorsal Forest ([WAKFU](https://www.wakfu.com/)) |
 | 7 | An Osamodas is so close to the Gobgob that the two can become one. The Osamodas then gains the strength of the dragon blood in its veins | [[Osamodas]], Gobgob | Unknown | Unknown | official | WAKFU 1.55 game text, description of the spell Symbiosa. 1.80 no longer has this text ([WAKFU](https://www.wakfu.com/)) |
 | 8 | A rumour says the Osamodas cut their clothes from the skin of their enemies | [[Osamodas]] | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, class description of the Osamodas ([DOFUS](https://www.dofus.com/)) |
-| 9 | A speaker without a name says a man known as the Bear Man controls bears with a power drawn from an old Osamodas manuscript for summoning the bear | [[Osamodas]], Bear Man | Unknown | MMO present | official | DOFUS 1.24 (July 2008) game text, a talk about a beast attacking Gobball herds, and the talk on receiving the manuscript back, speakers unnamed ([DOFUS](https://www.dofus.com/)) |
+| 9 | Abrazelon Sixgriffe says a man known as the Bear Man controls bears with a power drawn from an old Osamodas manuscript for summoning the bear | [[Osamodas]], Bear Man | Unknown | MMO present | official | DOFUS 1.24 (July 2008) game text, a talk about a beast attacking Gobball herds, and the talk on receiving the manuscript back, said by Abrazelon Sixgriffe in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
 | 10 | An Osamodas can swap bodies for a short time with a creature summoned earlier, while the Osamodas body lies still on the battlefield | [[Osamodas]] | Unknown | MMO present | official | WAKFU beta 0.107 (January 2009) game text, description of the spell of body exchange ([WAKFU](https://www.wakfu.com/)) |
 | 11 | Osamodas speak with animals in their own languages, and care for them with respect | [[Osamodas]] | They follow the example of their god | 1010 | official | Waven game text, the text about the god Osamodas in the Temple of Scriptures (game files, no web page) |
 
@@ -100,3 +108,5 @@ None found.
 - [English WAKFU wiki: Osamodas](https://wakfu.fandom.com/wiki/Osamodas_(Race)): used in the facts table
 - [French Krosmoz wiki: Osamodas](https://krosmoz.fandom.com/fr/wiki/Osamodas): used for names and context
 - Waven game text, the text about the god Osamodas in the Temple of Scriptures (game files, no web page)
+- DOFUS 1.24 (July 2008) game text, a talk about a beast attacking Gobball herds, and the talk on receiving the manuscript back, said by Abrazelon Sixgriffe in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))
+- DOFUS 2.7.6 (August 2012), list of areas and their music (game files, no web page)

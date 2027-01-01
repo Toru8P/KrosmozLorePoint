@@ -9,7 +9,7 @@ name_de: "Ouginak"
 name_pt: "Kilorf"
 name_ja:
 name_ru: "Угинак"
-name_ru_from: "game"
+name_ru_from: "game, mail.ru"
 kind: class
 era:
 first_seen: "[[DOFUS (MMORPG)]]"

@@ -8,8 +8,8 @@ name_es:
 name_de:
 name_pt:
 name_ja:
-name_ru: "Сакриер"
-name_ru_from: "game"
+name_ru: "Сакриер / Жертвор"
+name_ru_from: "game / mail.ru"
 kind: "god"
 status: "alive"
 era: "Creation"
@@ -47,6 +47,12 @@ in_dofus: named
 
 *Picture: KROSMAGA, © Ankama. Not under the vault's license.*
 
+| The god in the book of the class in DOFUS |
+|---|
+| ![Sacrier, painted for the book of the class in DOFUS](<Sacrier (god) - DOFUS painting.webp>) |
+
+*Picture: DOFUS 2.7.6, August 2012, © Ankama. Not under the vault's license. A page of the book “SACRIER” in the game.*
+
 ## Story
 
 Sacrier was not one of the first ten [[Gods]]; she was a lesser goddess who entered the pantheon after the [[Creation of the World of Ten]]. She entered the pantheon during the hard winter after [[Djaul]] killed [[Solar]] ([[Sacrier's ascension]]).
@@ -69,6 +75,8 @@ Sacrier was not one of the first ten [[Gods]]; she was a lesser goddess who ente
 | 12 | Nothing is known about her state since the disaster | [[Sacrier (god)]] | Unknown | 1010 | official | Waven game text, the text about the goddess Sacrier in the Temple of Scriptures (game files, no web page) |
 | 13 | A speaker without a name says the goddess Sacrier profited most from the influence of Lorko, Meridia of Willpower, to carve a place among the Twelve | [[Sacrier (god)\|Sacrier]], Lorko | Unknown | Unknown | reported | [DOFUS quest dialogue: Offering for Lorko](https://dofuswiki.fandom.com/wiki/Offering_for_Lorko) (game text copied on the Dofus Wiki) |
 | 14 | Sometimes appears on battlefields when everyone has left, and sheds a tear on the ground soaked with the blood of the defeated | [[Sacrier (god)\|Sacrier]] | Compassion | Unknown | official | [Ankama: Focus Dieu Sacrieur, 9 September 2016](https://web.archive.org/web/20161017221400/https://www.krosmaga.com/fr/actualites/news/586529-focus-dieu-sacrieur) (krosmaga.com, archived) |
+| 15 | Is called the Mother of Pain, the Scarlet Lady and the Angel of Compassion | [[Sacrier (god)\|Sacrier]] | Titles in a short book about the god | Unknown | official | DOFUS 2.7.6 (August 2012) game text, book “SACRIER” (game files, no web page) |
+| 16 | There is a pool made of her tears. Its water is only a little salty | [[Sacrier (god)\|Sacrier]] | Unknown | Unknown | official | DOFUS 2.7.6 (August 2012) game text, text of a Bonta quest (game files, no web page) |
 
 ## Documents
 
@@ -113,3 +121,5 @@ None found.
 - KROSMAGA game text in English and French, the lines of the gods and Rushu ([KROSMAGA](https://store.steampowered.com/app/609940/))
 - [DOFUS quest dialogue: Offering for Lorko](https://dofuswiki.fandom.com/wiki/Offering_for_Lorko) (game text copied on the Dofus Wiki)
 - [Ankama: Focus Dieu Sacrieur, 9 September 2016](https://web.archive.org/web/20161017221400/https://www.krosmaga.com/fr/actualites/news/586529-focus-dieu-sacrieur) (krosmaga.com, archived)
+- DOFUS 2.7.6 (August 2012) game text, book “SACRIER” (game files, no web page)
+- DOFUS 2.7.6 (August 2012) game text, text of a Bonta quest (game files, no web page)

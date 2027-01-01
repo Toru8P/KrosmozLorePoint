@@ -8,8 +8,8 @@ name_es:
 name_de:
 name_pt:
 name_ja:
-name_ru: "Пандава"
-name_ru_from: "game"
+name_ru: "Пандава / Пандаван"
+name_ru_from: "game / mail.ru"
 kind: "god"
 status: "alive"
 era: "Creation"
@@ -53,6 +53,12 @@ in_dofus: named
 
 *Pictures: DOFUS, © Ankama. Not under the vault's license. Screenshots from the French guide site Dofus pour les Noobs, which does not name the version of the game. The book draws her in another way than WAKFU does. No text says why.*
 
+| The god in the book of the class in DOFUS |
+|---|
+| ![Pandawa, painted for the book of the class in DOFUS](<Pandawa (god) - DOFUS painting.webp>) |
+
+*Picture: DOFUS 2.7.6, August 2012, © Ankama. Not under the vault's license. A page of the book “PANDAWA” in the game.*
+
 ## Story
 
 Pandawa was not one of the first ten [[Gods]]; she was a lesser goddess who entered the pantheon after the [[Creation of the World of Ten]]. Once a minor goddess, she discovered fermentation by watching drunk crows and later became the twelfth goddess ([[Pandawa's ascension]]).
@@ -72,9 +78,9 @@ Pandawa was not one of the first ten [[Gods]]; she was a lesser goddess who ente
 | 9 | Pandiwan Kenobi says Pandawa wanted the Hand ritual held in Amakna because the Pandala spirits are a threat and the Twelve might step in | Pandiwan Kenobi, [[Pandawa (god)\|Pandawa]] | Pandawa does not want to be accused of covering up events on Pandala | Unknown | reported | [DOFUS quest dialogue: In this Garden that Unites Us](https://dofuswiki.fandom.com/wiki/In_this_Garden_that_Unites_Us) (game text copied on the Dofus Wiki) |
 | 10 | Some scholars of Amakna argue that Pandawa was a deity invented by the ancient Pandawas to excuse their heavy drinking | Scholars of Amakna | To excuse drinking, according to these scholars | Unknown | official | DOFUS 1.24 (July 2008) game text, book “Pandawushu Martial Art of Pandawas” by Myamowa Musashwan ([DOFUS](https://www.dofus.com/)) |
 | 11 | [[Pandawas]] offer Pandapiler to the goddess [[Pandawa (god)\|Pandawa]] and keep Pandneken for drink offerings in her honour | [[Pandawa (god)]], [[Pandawas]] | The scholar [[Hel Munster]] is cited: the nectar would delight the goddess | Unknown | official | DOFUS 1.24 (July 2008) game text, descriptions of the items “Pandapiler Flask” and “Pandneken Flask” ([DOFUS](https://www.dofus.com/)) |
-| 12 | The three commandments of the goddess Pandawa each begin with B in French: drink, gorge and fight | [[Pandawa (god)]] | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk about the goddess, speaker without a name ([DOFUS](https://www.dofus.com/)) |
-| 13 | A speaker without a name says the goddess’s only drinking bout has lasted a thousand years, and that her vomit made magic springs near Terrdala and Akwadala | [[Pandawa (god)]], [[Pandala]] | Her divine drinking bout | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk about the cursed springs, speaker without a name ([DOFUS](https://www.dofus.com/)) |
-| 14 | A Pandawa without a name devotee says the goddess told them a flood of water would fall on the world and asked them to save two of every creature | [[Pandawa (god)]] | The goddess asked it | MMO present | official | DOFUS 1.24 (July 2008) game text, a talk of a Pandawa preparing for a flood, speaker without a name ([DOFUS](https://www.dofus.com/)) |
+| 12 | The three commandments of the goddess Pandawa each begin with B in French: drink, gorge and fight | [[Pandawa (god)]] | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk about the goddess, said by Flowarawa the Merchant in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
+| 13 | Swindlewa the Merchant says the goddess’s only drinking bout has lasted a thousand years, and that her vomit made magic springs near Terrdala and Akwadala | [[Pandawa (god)]], [[Pandala]] | Her divine drinking bout | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk about the cursed springs, said by Swindlewa the Merchant in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
+| 14 | The Pandawa devotee Nowa says the goddess told them a flood of water would fall on the world and asked them to save two of every creature | [[Pandawa (god)]] | The goddess asked it | MMO present | official | DOFUS 1.24 (July 2008) game text, a talk of a Pandawa preparing for a flood, said by Nowa in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
 | 15 | None of her disciples have been seen since the Great Wave | [[Pandawa (god)]], [[Pandawas]] | Unknown | 1010 | official | Waven game text, the text about the goddess Pandawa in the Temple of Scriptures (game files, no web page) |
 | 16 | The book about her calls her the Eternal Thirst, the Princess of Pints, the Bamboo Lady and the Big Foamy Bear. Her attributes are the pint and the fan | [[Pandawa (god)]] | Unknown | Unknown | official | [Pandawa](https://api.dofusdb.fr/documents/237) (DOFUS book, via DofusDB) |
 | 17 | A statue of the goddess stood in [[Pandala]]. The assistant of the shaman gave her a thank-you offering there, a flask of Pandneken | [[Pandawa (god)]], [[Pandawas]] | To thank the goddess | Unknown | official | [DOFUS quest: Pandala: Its Goddess](https://dofuswiki.fandom.com/wiki/Pandala:_Its_Goddess) (game text copied on the Dofus Wiki). The quest is no longer in the game |
@@ -126,3 +132,6 @@ None found.
 - [DOFUS quest: Pandala: Its Goddess](https://dofuswiki.fandom.com/wiki/Pandala:_Its_Goddess) (game text copied on the Dofus Wiki)
 - [Dofus pour les Noobs: Dévotion à Pandawa](https://www.dofuspourlesnoobs.com/devotion-a-pandawa.html) (picture of the book)
 - [Dofus pour les Noobs: Pandala : sa déesse...](https://www.dofuspourlesnoobs.com/pandala--sa-deacuteesse.html) (picture of the statue)
+- DOFUS 1.24 (July 2008) game text, a talk about the goddess, said by Flowarawa the Merchant in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))
+- DOFUS 1.24 (July 2008) game text, a talk about the cursed springs, said by Swindlewa the Merchant in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))
+- DOFUS 1.24 (July 2008) game text, a talk of a Pandawa preparing for a flood, said by Nowa in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))

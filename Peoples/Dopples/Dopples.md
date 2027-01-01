@@ -40,7 +40,7 @@ A travel book of 2008 says that they seem to be former believers who left their 
 | 1 | Dopples keep the memory of their old faith in the gods. They are regularly captured and locked in temples, to be converted back by force | Dopples | As a penance | MMO present | official | DOFUS 1.24 (July 2008) game text, book “How to Travel Without Ever Losing Your Way” by Wally Elconom ([DOFUS](https://www.dofus.com/)) |
 | 2 | A stone comes from the world of the Dopples and is worth a great deal to some people of [[Amakna]] | Dopples | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, description of the item “Dopple Stone” ([DOFUS](https://www.dofus.com/)) |
 | 3 | A speaker says Dopples copy others to survive, their origin is unclear, and they once appeared in great numbers, tried to invade and lost | Dopples | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk, speaker without a name ([DOFUS](https://www.dofus.com/)) |
-| 4 | A trainer without a name says the Fecas used Gobballs for combat training until a race called Dopples, which lives only to fight, was discovered a short time ago | [[Fecas]] | Unknown | A short time before the MMO present | official | DOFUS 1.24 (July 2008) game text, a talk of a Dopple trainer, speaker without a name ([DOFUS](https://www.dofus.com/)) |
+| 4 | The trainer Juhdo Pull says the Fecas used Gobballs for combat training until a race called Dopples, which lives only to fight, was discovered a short time ago | [[Fecas]] | Unknown | A short time before the MMO present | official | DOFUS 1.24 (July 2008) game text, a talk of a Dopple trainer, said by Juhdo Pull in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
 
 ## Names and translations
 
@@ -65,3 +65,4 @@ None found.
 ## Sources
 
 - [DOFUS](https://www.dofus.com/): texts of the game client of version 1.24, July 2008
+- DOFUS 1.24 (July 2008) game text, a talk of a Dopple trainer, said by Juhdo Pull in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))

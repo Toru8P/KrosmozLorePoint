@@ -9,7 +9,7 @@ name_de:
 name_pt: 
 name_ja: 
 name_ru: "Дофус"
-name_ru_from: "game"
+name_ru_from: "game, mail.ru"
 kind: dragon egg
 era: Primitive Age
 first_seen: "[[DOFUS (MMORPG)]]"
@@ -18,6 +18,8 @@ summary: "Dragon eggs of great magical power"
 # Dofus
 
 > A Dofus is a dragon egg holding immense power. Gathering the six Primordial ones can make its owner equal to the gods.
+
+*Read in: [Русский](<../../Translations/ru/Dofus (ru).md>)*
 
 ## Profile
 
@@ -48,10 +50,10 @@ Several families exist: the six [[Eliatrope Dofus]], the six Primordial Dofus of
 | 9 | A [[Dofus]] never hatches: the dragon’s spirit is held captive in its shell, which is why these eggs are so powerful | Dragons | The captive spirit gives the egg its power | Unknown | official | DOFUS 1.24 (July 2008) game text, book “How to Travel Without Ever Losing Your Way” by Wally Elconom ([DOFUS](https://www.dofus.com/)) |
 | 10 | An item says only the mating of a black dragon and a white dragon could make the Black-Spotted Dofus, or else it is a hoax | A black dragon and a white dragon | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, description of the item “Black-Spotted Dofus” ([DOFUS](https://www.dofus.com/)) |
 | 11 | Nobody knows the dragon behind the Kaliptus Dofus; it is only told that it ate huge amounts of Kaliptus leaves, laid the egg and died | Unnamed dragon | A terrible attack of wind | Unknown | official | DOFUS 1.24 (July 2008) game text, description of the item “Kaliptus Dofus” ([DOFUS](https://www.dofus.com/)) |
-| 12 | A speaker without a name, who claims to hear the heart of every Dofus, says the goddess told the Grandapan the chosen one will be blessed once the Dofus are gathered | [[Dofus]], [[Grandapan]], [[Pandawa (god)]] | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk about the Grandapan, speaker without a name ([DOFUS](https://www.dofus.com/)) |
-| 13 | A Dofawa is a fake Dofus made from a Dragoturkey egg, with weak magic; a speaker without a name says bringing one into Astrub is punished with prison | [[Dofus]], [[Astrub]] | Unknown | MMO present | official | DOFUS 1.24 (July 2008) game text, talks about a Dofawa, speakers unnamed ([DOFUS](https://www.dofus.com/)) |
-| 14 | A speaker without a name says Xelor’s Divine Clock is set on the beats of the [[Dofus]], and that the hunt for the eggs is upsetting them and the Clock | [[Dofus]], [[Xelor (god)]] | Explorers hunting the eggs | MMO present | official | DOFUS 1.24 (July 2008) game text, a talk about the Divine Clock, speaker without a name ([DOFUS](https://www.dofus.com/)) |
-| 15 | A researcher says dragons sometimes lay whole clutches of [[Dofus]], of which only one egg can give a true dragon | Dragons, [[Dofus]] | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk about collecting monster souls, speaker without a name ([DOFUS](https://www.dofus.com/)) |
+| 12 | [[Grandapan]], who claims to hear the heart of every Dofus, says the goddess told the Grandapan the chosen one will be blessed once the Dofus are gathered | [[Dofus]], [[Grandapan]], [[Pandawa (god)]] | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk about the Grandapan, said by Grandapan in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
+| 13 | A Dofawa is a fake Dofus made from a Dragoturkey egg, with weak magic; Magus Ax says bringing one into Astrub is punished with prison. In the text of 2012 the prison is gone | [[Dofus]], [[Astrub]] | Unknown | MMO present | official | DOFUS 1.24 (July 2008) game text, talks about a Dofawa, said by Magus Ax in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
+| 14 | Henual says Xelor’s Divine Clock is set on the beats of the [[Dofus]], and that the hunt for the eggs is upsetting them and the Clock | [[Dofus]], [[Xelor (god)]] | Explorers hunting the eggs | MMO present | official | DOFUS 1.24 (July 2008) game text, a talk about the Divine Clock, said by Henual in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
+| 15 | The researcher [[Otomai]] says dragons sometimes lay whole clutches of [[Dofus]], of which only one egg can give a true dragon | Dragons, [[Dofus]] | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk about collecting monster souls, said by Otomai in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
 | 16 | The [[Black Dofus]] is the egg of the black dragon Gargoylone and not a Primordial Dofus | Gargoylone | Unknown | Unknown | official | Savara game text in English and French, the stories of the badges ([Savara](https://store.steampowered.com/app/3021630/)) |
 | 17 | An Ouginak archaosologist says some Dofus Age writings held that dragon eggs could be in many places at once, hence their number on markets | Ouginak archaosologist | Unknown | Age of the Dofus | official | WAKFU 1.94 game text, talk, portrait without a name ([WAKFU](https://www.wakfu.com/)) |
 | 18 | She says others thought a Dofus could be duplicated, but there was always an original protected by a guardian | Ouginak archaosologist | Unknown | Age of the Dofus | official | WAKFU 1.94 game text, talk, portrait without a name ([WAKFU](https://www.wakfu.com/)) |
@@ -89,3 +91,7 @@ None found.
 - WAKFU 1.94 game text: talks, scenes and quests, in English and French ([WAKFU](https://www.wakfu.com/))
 - [DOFUS quest dialogue: Offering for Alhera](https://dofuswiki.fandom.com/wiki/Offering_for_Alhera) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: Offering for Scheik](https://dofuswiki.fandom.com/wiki/Offering_for_Scheik) (game text copied on the Dofus Wiki)
+- DOFUS 1.24 (July 2008) game text, a talk about the Grandapan, said by Grandapan in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))
+- DOFUS 1.24 (July 2008) game text, talks about a Dofawa, said by Magus Ax in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))
+- DOFUS 1.24 (July 2008) game text, a talk about the Divine Clock, said by Henual in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))
+- DOFUS 1.24 (July 2008) game text, a talk about collecting monster souls, said by Otomai in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))

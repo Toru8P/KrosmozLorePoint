@@ -8,8 +8,8 @@ name_es:
 name_de:
 name_pt:
 name_ja:
-name_ru: "Лес Трихнидов"
-name_ru_from: "ours"
+name_ru: "Лес Трихнидов / Чурбанидский лес"
+name_ru_from: "ours / mail.ru"
 kind: region
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
@@ -34,6 +34,16 @@ summary: "Remnant forest of living trees north of Amakna village"
 ## Description and history
 
 Settlers burned the living forests, and only a part north-west of [[Amakna]] survived.
+
+## Music
+
+Which music DOFUS played here in August 2012. The files give the tunes no titles, so each one is named after its places.
+
+| Where | Length | Also heard in |
+|---|---|---|
+| The forest | 1:48 | [[Koalak Mountain]], forest of Astrub, parts of [[Otomai Island]] |
+| Its dark part | 2:48 | [[Evil Forest]], dark jungle of [[Otomai Island]], forests of [[Vulkania]], island of Nolifis near [[Pandala]] |
+| Its edge | 3:26 | [[Amakna]], [[Astrub]] |
 
 ## Facts
 
@@ -69,3 +79,4 @@ None found.
 - [DOFUS book: The Treechnid Forest](https://api.dofusdb.fr/documents/23) (DOFUS book, via DofusDB)
 - [DOFUS book: How to Travel Without Ever Losing Your Way](https://api.dofusdb.fr/documents/128) (DOFUS book, via DofusDB)
 - WAKFU 1.63 game text, description of the item “Water Krosmunster”
+- DOFUS 2.7.6 (August 2012), list of areas and their music (game files, no web page)

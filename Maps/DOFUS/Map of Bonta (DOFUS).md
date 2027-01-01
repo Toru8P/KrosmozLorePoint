@@ -4,8 +4,8 @@ type: map
 aliases: []
 name_en: "Bonta"
 name_fr: "Bonta"
-name_ru:
-name_ru_from:
+name_ru: "Бонта"
+name_ru_from: "mail.ru"
 kind: "area map"
 work: "[[DOFUS (MMORPG)]]"
 version: "1.24 of July 2008"

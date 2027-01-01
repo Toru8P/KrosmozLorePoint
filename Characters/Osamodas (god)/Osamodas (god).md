@@ -8,8 +8,8 @@ name_es:
 name_de:
 name_pt:
 name_ja:
-name_ru: "Осамодас"
-name_ru_from: "game"
+name_ru: "Осамодас / Озамодас"
+name_ru_from: "game / mail.ru"
 kind: "god"
 status: "alive"
 era: "Creation"
@@ -58,6 +58,12 @@ in_dofus: named
 | [[Some Ore (quest)\|Some Ore?]] | Four keys are needed to meet the god | Get the ore from the mine of Osamosa and report to the Miner Dragon | 573,355,942 experience |
 | [[In Search of Answers (quest)\|In Search of Answers]] | A disaster is coming and nobody has a real answer | Win the four dungeons of Osamosa, enter the throne room and report to [[Pandora]] | the title Adventurer with Divine Potential, 573,355,942 experience |
 
+| The god in the book of the class in DOFUS |
+|---|
+| ![Osamodas, painted for the book of the class in DOFUS](<Osamodas (god) - DOFUS painting.webp>) |
+
+*Picture: DOFUS 2.7.6, August 2012, © Ankama. Not under the vault's license. A page of the book “OSAMODAS” in the game.*
+
 ## Story
 
 Osamodas is one of the gods who first took shape at [[Incarnam]] ([[Arrival of the gods in the Krosmoz]]) and later took part in the [[Creation of the World of Ten]] with the other [[Gods]]. Osamodas found the dead planet and sent his three dragons ([[Helioboros]], [[Ouronigride]], [[Spiritia]]) to revive it. After [[Ogrest's Chaos]] he repopulated the world with animals. The [[Foggernauts]] worship him under the name [[Oktapodas]].
@@ -88,6 +94,8 @@ Osamodas is one of the gods who first took shape at [[Incarnam]] ([[Arrival of t
 | 20 | When the whip was no longer enough to tame the fiercest creatures, [[Osamodas (god)]] turned to the hammer | [[Osamodas (god)]] | The whip could no longer tame the most aggressive creatures | Unknown | official | WAKFU 1.80 game text, description of the item “Osamodas’ Hammer” ([WAKFU](https://www.wakfu.com/)) |
 | 21 | The [[Foggernauts]] also worship him in the shape of the Giant Kralove. The [[Clans of Waven\|Clans]] think that he may have taken this shape during the Great Wave and kept it | [[Osamodas (god)]], [[Foggernauts]] | Unknown | 1010 | official | Waven game text, the text about the god Osamodas in the Temple of Scriptures (game files, no web page) |
 | 22 | Made the [[Okarus]]. [[Iop (god)\|Iop]] had some of them stolen from his kingdom while he was away | [[Osamodas (god)\|Osamodas]], [[Iop (god)\|Iop]] | Iop wanted new creatures for his festival | Unknown | official | Savara game text in English and French, the stories of the badges ([Savara](https://store.steampowered.com/app/3021630/)) |
+| 23 | Is called the Great Conjurer, the Master of Beasts and the Heavenly Tamer | [[Osamodas (god)\|Osamodas]] | Titles in a short book about the god | Unknown | official | DOFUS 2.7.6 (August 2012) game text, book “OSAMODAS” (game files, no web page) |
+| 24 | The three dragon statues of the temple are said to have been white, black and many-coloured. A festive race in the fields ended in a fight with Tofus and Gobballs, and the statues turned red with blood | Followers of [[Osamodas (god)\|Osamodas]] | A quarrel at the feast | Unknown | official | DOFUS 2.7.6 (August 2012) game text, book of the class Osamodas (game files, no web page) |
 
 ## Dialogues
 
@@ -141,3 +149,5 @@ None found.
 - [DOFUS quest dialogue: The White Dragon](https://dofuswiki.fandom.com/wiki/The_White_Dragon) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: A Time for Secrets](https://dofuswiki.fandom.com/wiki/A_Time_for_Secrets) (game text copied on the Dofus Wiki)
 - Savara game text in English and French, the stories of the badges ([Savara](https://store.steampowered.com/app/3021630/))
+- DOFUS 2.7.6 (August 2012) game text, book “OSAMODAS” (game files, no web page)
+- DOFUS 2.7.6 (August 2012) game text, book of the class Osamodas (game files, no web page)

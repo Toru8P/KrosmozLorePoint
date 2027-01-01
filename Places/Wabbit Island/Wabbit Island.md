@@ -9,7 +9,7 @@ name_de:
 name_pt: 
 name_ja: 
 name_ru: "Остров Кволиков"
-name_ru_from: "game"
+name_ru_from: "game, mail.ru"
 kind: island
 era: "Era of Wakfu"
 first_seen: "[[WAKFU (MMORPG)]]"
@@ -34,6 +34,15 @@ summary: "Island of the war between Wabbits and Lenalds, near Bonta"
 ## Description and history
 
 The [[Wabbits]] led by the [[Wa Wabbit]] fight the [[Lenalds]]. In the MMO the Lenalds seem to have taken over the island.
+
+## Music
+
+Which music DOFUS played here in August 2012. The files give the tunes no titles, so each one is named after its places.
+
+| Where | Length | Also heard in |
+|---|---|---|
+| All islands and the tunnels | 2:55 | Only here |
+| Dungeon | 1:32 | Most dungeons of the game |
 
 ## Facts
 
@@ -80,3 +89,4 @@ None found.
 - [Krosmoz wiki FR: Île des Wabbits](https://krosmoz.fandom.com/fr/wiki/%C3%8Ele_des_Wabbits)
 - [WAKFU wiki: Wabbit Island](https://wakfu.fandom.com/wiki/Wabbit_Island)
 - WAKFU 1.94 game text: talks, scenes, quests and books of this story, in English and French ([WAKFU](https://www.wakfu.com/))
+- DOFUS 2.7.6 (August 2012), list of areas and their music (game files, no web page)

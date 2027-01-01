@@ -8,8 +8,8 @@ name_es:
 name_de: 
 name_pt: 
 name_ja: 
-name_ru: "Спиритиа"
-name_ru_from: "ours"
+name_ru: "Спиритиа / Спирицио"
+name_ru_from: "ours / mail.ru"
 kind: dragon
 status: unknown
 era: Primitive Age

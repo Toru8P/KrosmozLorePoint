@@ -87,7 +87,7 @@ const WORDS = {
   'Open the note': ['Ouvrir la note', 'Открыть заметку'],
   'Back to the list': ['Retour à la liste', 'Назад к списку'],
   'We do not know yet.': ['On ne sait pas encore.', 'Пока неизвестно.'],
-  'The notes themselves are in English.': ['Les notes elles-mêmes sont en anglais.', 'Сами заметки написаны на английском.'],
+  'Most notes are in English.': ['La plupart des notes sont en anglais.', 'Большинство заметок на английском.'],
   'Open lore report': ['Ouvrir « Nous écrire »', 'Открыть «Написать нам»'],
   'Lore report': ['Nous écrire', 'Написать нам'],
   'Find a way to help': ['Chercher une façon d\'aider', 'Чем вы хотите помочь?'],
@@ -306,7 +306,7 @@ const WORDS = {
   'Summary': ['Résumé', 'Краткое описание'],
   'Heading': ['Titre', 'Заголовок'],
   'Translation': ['Traduction', 'Перевод'],
-  'We are starting to collect translations. Yours waits in its issue until the place for it is built.': ['Nous commençons à rassembler des traductions. La vôtre attendra dans son issue jusqu\'à ce que sa place soit construite.', 'Мы только начинаем собирать переводы. Ваш перевод будет ждать в обращении, пока для него не появится место.'],
+  'A second person reads your translation first. Then it stands beside the English note, with your name if you like.': ['Une deuxième personne relit d\'abord votre traduction. Ensuite, elle se trouve à côté de la note anglaise, avec votre nom si vous le voulez.', 'Сначала перевод проверит ещё один человек. Потом он появится рядом с английской заметкой, а с ним и ваше имя, если хотите.'],
   'Your text falls under the licence of the vault (CC BY-SA).': ['Votre texte relève de la licence de la base (CC BY-SA).', 'На ваш текст распространяется лицензия базы (CC BY-SA).'],
   'Choose the language and the note first.': ['Choisissez d\'abord la langue et la note.', 'Сначала выберите язык и заметку.'],
   '{0} of {1} done': ['{0} sur {1} traduits', 'Готово: {0} из {1}'],
@@ -717,7 +717,7 @@ function piecesOf(name, text) {
     }
     if (LEFT_OUT.includes(section)) continue;
     if (!line || /^(-{3,}|\*{3,}|_{3,})$/.test(line)) { flush(); continue; }
-    if (/^!\[/.test(line) || /^[*_(]*Pictures?:/i.test(line) || line.includes('©') || /^<!--/.test(line)) { flush(); continue; }
+    if (/^!\[/.test(line) || /^[*_(]*Pictures?:/i.test(line) || line.includes('©') || /^\*Read in: /.test(line) || /^<!--/.test(line)) { flush(); continue; }
     if (line.startsWith('|')) {
       flush();
       const cells = line.replace(/^\|/, '').replace(/\|$/, '').split(/(?<!\\)\|/).map(c => c.trim());
@@ -1053,7 +1053,7 @@ class LoreView extends ItemView {
   /** Every note with its properties, in a fixed order. */
   notes(wanted = () => true) {
     const { metadataCache: mc, vault } = this.app;
-    return ofGame(this.app, vault.getMarkdownFiles()).filter(f => !/^(Templates|docs)\//.test(f.path) && wanted(f.path)).sort((a, b) => a.path < b.path ? -1 : 1)
+    return ofGame(this.app, vault.getMarkdownFiles()).filter(f => !/^(Templates|docs|Translations)\//.test(f.path) && wanted(f.path)).sort((a, b) => a.path < b.path ? -1 : 1)
       .map(file => ({ file, path: file.path, name: baseName(file.path), fm: (mc.getFileCache(file) || {}).frontmatter || {} }));
   }
 
@@ -1291,7 +1291,7 @@ class View extends LoreView {
     const by = new Map(notes.map(n => [n.path, n]));
     if (!this.restored) { // once, when the notes are known
       this.restored = true;
-      const files = this.app.vault.getMarkdownFiles ? this.app.vault.getMarkdownFiles().map(f => f.path) : [...by.keys()];
+      const files = this.app.vault.getMarkdownFiles ? this.app.vault.getMarkdownFiles().map(f => f.path).filter(p => !p.startsWith('Translations/')) : [...by.keys()];
       this.waiting = unpackDrafts(asText(this.app.loadLocalStorage(KEPT)), files); // also about a note of a game that is not chosen now
     }
     return { notes: notes.filter(n => !(n.fm.type === 'source' && fold(n.fm.medium) === 'website')), by, works: worksOf(notes) };
@@ -1366,6 +1366,23 @@ class View extends LoreView {
     this.facts = this.pictures = this.cut = null;
     this.readFor = this.failed = '';
     this.needing = this.asked = false;
+    this.keep();
+    this.goStep(2);
+  }
+
+  /** "Help to translate" on a note: the card for a whole note, with the note and the reader's language chosen. Lines typed before come back. */
+  startWhole(path) {
+    const language = lang === 'en' ? '' : lang, same = d => d.id === 'whole' && d.note === path && asText(d.language) === language;
+    if (same(this.draft)) return this.goStep(2);
+    const at = this.waiting.findIndex(same);
+    if (at >= 0) return this.resume(at);
+    this.saveLines();
+    this.park();
+    this.draft = { id: 'whole', note: path, language };
+    this.facts = this.pictures = this.cut = null;
+    this.readFor = this.failed = '';
+    this.needing = this.asked = false;
+    this.attach();
     this.keep();
     this.goStep(2);
   }
@@ -1505,6 +1522,7 @@ class View extends LoreView {
 
   goTo(key) {
     if (key.startsWith('case/')) return caseOf(key.slice(5)) && this.choose(key.slice(5));
+    if (key.startsWith('whole/')) return this.data.by.has(key.slice(6)) && this.startWhole(key.slice(6));
     const fact = key.match(/^fact\/([^/]+)\/(why|when|who|)\/(.+)$/);
     if (fact) return this.data.by.has(fact[3]) && this.startFact(fact[3], fact[1], fact[2]);
     if (!this.data.by.has(key)) return;
@@ -1566,7 +1584,7 @@ class View extends LoreView {
   /* ---- Step 2: fill it in ---- */
 
   drawFields(inner, c) {
-    if (c.id === 'whole') inner.createEl('p', { cls: 'lr-told', text: tr('We are starting to collect translations. Yours waits in its issue until the place for it is built.') });
+    if (c.id === 'whole') inner.createEl('p', { cls: 'lr-told', text: tr('A second person reads your translation first. Then it stands beside the English note, with your name if you like.') });
     if (c.id === 'weak') inner.createEl('p', { cls: 'lr-told', text: tr('This is a request, not a vote. We check the source first and then decide. A fact can stay if a better source is found.') });
     const form = inner.createDiv({ cls: 'lr-form' });
     // A field that hangs on another one comes when that one is filled, so the page never asks for what it cannot take yet.

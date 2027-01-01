@@ -8,8 +8,8 @@ name_es:
 name_de: 
 name_pt: 
 name_ja: 
-name_ru: "Мавковный Дофус"
-name_ru_from: "game"
+name_ru: "Мавковный Дофус / Мовковный дофус"
+name_ru_from: "game / mail.ru"
 kind: dragon egg
 era: Age of the Dofus
 first_seen: "[[DOFUS (MMORPG)]]"
@@ -41,8 +41,8 @@ A wooden replica says it copies the egg of the Wabbit Islands. The wiki.gg wiki 
 | 2 | A quest tells how to steal it | Wanald the Wise, a Lenald | Unknown | Unknown | official | [DOFUS quest 1458](https://api.dofusdb.fr/quest-steps/1458) |
 | 3 | A book treats the rumour that it holds great power as speculation | Unknown | Unknown | Unknown | official | [DOFUS book 676](https://api.dofusdb.fr/documents/676) (DOFUS book, via DofusDB) |
 | 4 | Classed as a fake egg | Unknown | Unknown | Unknown | reported | [WAKFU wiki.gg: Dofus](https://wakfu.wiki.gg/wiki/Dofus) |
-| 5 | A Lenald says the [[Wa Wabbit]] spread the rumour that he held a Cawwot Dofus, to draw adventurers whom he could easily rob with his great powers | [[Wa Wabbit]], [[Cawwot Dofus]], [[Lenalds]] | To amuse himself and get rich | Unknown | official | DOFUS 1.24 (July 2008) game text, talks of a Lenald, speaker without a name ([DOFUS](https://www.dofus.com/)) |
-| 6 | A speaker without a name says the [[Cawwot Dofus]] is a carrot enchanted by the Wa himself, which still gives it powerful powers, and that real [[Dofus]] are laid by dragons | [[Cawwot Dofus]], [[Wa Wabbit]], [[Dofus]] | The Wa enchanted it | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk about real and fake Dofus, speaker without a name ([DOFUS](https://www.dofus.com/)) |
+| 5 | Wanald the wise Lenald says the [[Wa Wabbit]] spread the rumour that he held a Cawwot Dofus, to draw adventurers whom he could easily rob with his great powers | [[Wa Wabbit]], [[Cawwot Dofus]], [[Lenalds]] | To amuse himself and get rich | Unknown | official | DOFUS 1.24 (July 2008) game text, talks of a Lenald, said by Wanald the wise Lenald in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
+| 6 | Wanald the wise Lenald says the [[Cawwot Dofus]] is a carrot enchanted by the Wa himself, which still gives it powerful powers, and that real [[Dofus]] are laid by dragons | [[Cawwot Dofus]], [[Wa Wabbit]], [[Dofus]] | The Wa enchanted it | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk about real and fake Dofus, said by Wanald the wise Lenald in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
 | 7 | The hero tells the Wa that Cawwot Dofus were once plentiful but are very rare since Ogrest's Chaos, and that his whole royal line rests on that symbol | The hero, [[Wa Wabbit]] | Unknown | Since Ogrest's Chaos | official | WAKFU 1.94 game text, scene of the bargain with the Wa ([WAKFU](https://www.wakfu.com/)) |
 | 8 | Patwick says the Cawwot Dofus were made by magic by a former Wa Wabbit, and that the later Was have not been able to make any | [[Patwick]], [[Wa Wabbit]] | Unknown | Unknown | official | WAKFU 1.94 game text, a talk the hero's line addresses to Patwick ([WAKFU](https://www.wakfu.com/)) |
 | 9 | Patwick makes a fake Cawwot Dofus from ingredients the hero brings, to fool the Wa Wabbit into handing over the Ivory Dofus | [[Patwick]], [[Wa Wabbit]] | To break the deadlock before war | MMO present | official | WAKFU 1.94 game text, talks of Patwick, quests “The Cawwot and the Stick” and “Twicking the Wa Wabbit” ([WAKFU](https://www.wakfu.com/)) |
@@ -74,3 +74,5 @@ None found.
 - [DOFUS book 676](https://api.dofusdb.fr/documents/676) (DOFUS book, via DofusDB)
 - [WAKFU wiki.gg: Dofus](https://wakfu.wiki.gg/wiki/Dofus)
 - WAKFU 1.94 game text: talks, scenes, quests and books of this story, in English and French ([WAKFU](https://www.wakfu.com/))
+- DOFUS 1.24 (July 2008) game text, talks of a Lenald, said by Wanald the wise Lenald in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))
+- DOFUS 1.24 (July 2008) game text, a talk about real and fake Dofus, said by Wanald the wise Lenald in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))

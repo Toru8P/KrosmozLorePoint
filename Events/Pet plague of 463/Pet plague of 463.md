@@ -50,6 +50,7 @@ The book gives Aperirel of the year 463.
 | 3 | He links the resistance of pets to that of the people of [[Amakna]] | [[Silouate]] | To prevent another such plague | 463 | official | [Dofus Touch book 45, Bwak, by Oshimo Bigglip](https://github.com/NelsonJQ/d3-library/blob/main/data/touch/en.json) (via [[Dofus Ingame Library]]) |
 | 4 | Within two weeks pets depend completely on their owners | Pets of [[Amakna]] | A side effect that [[Silouate]] did not foresee | 463 | official | [Dofus Touch book 45, Bwak, by Oshimo Bigglip](https://github.com/NelsonJQ/d3-library/blob/main/data/touch/en.json) (via [[Dofus Ingame Library]]) |
 | 5 | Oshimo Li’Kross Babine says the pet plague made Oshimo ride in from far away on a Tabi to bring knowledge of animals, and then stay | Oshimo Li’Kross Babine | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, talk of Oshimo Li’Kross Babine ([DOFUS](https://www.dofus.com/)) |
+| 6 | The DOFUS for the computer tells it too: the plague struck only pets, Silouate cast a spell against it and then tied the health of pets to that of the people of Amakna | [[Silouate]] | To stop the plague | Aperirel 463 | official | DOFUS 2.7.6 (August 2012) game text, books on the care of the Madreggon and the Croum (game files, no web page) |
 
 ## Names and translations
 
@@ -74,3 +75,4 @@ None found.
 ## Sources
 
 - [Dofus Touch book 45, Bwak, by Oshimo Bigglip](https://github.com/NelsonJQ/d3-library/blob/main/data/touch/en.json) (via [[Dofus Ingame Library]])
+- DOFUS 2.7.6 (August 2012) game text, books on the care of the Madreggon and the Croum (game files, no web page)

@@ -9,7 +9,7 @@ name_de:
 name_pt: "Piu"
 name_ja:
 name_ru: "Пиви"
-name_ru_from: "game"
+name_ru_from: "game, mail.ru"
 kind: creature family
 era:
 first_seen:

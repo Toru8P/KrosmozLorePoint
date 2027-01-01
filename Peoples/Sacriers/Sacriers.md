@@ -8,8 +8,8 @@ name_es: "Sacrógrito"
 name_de: "Sacrieur"
 name_pt: "Sacrier"
 name_ja:
-name_ru: "Сакриер / Сакриеры"
-name_ru_from: "game / dub"
+name_ru: "Сакриер / Сакриеры / Жертвор"
+name_ru_from: "game / dub / mail.ru"
 kind: class
 era:
 first_seen: "[[DOFUS (MMORPG)]]"
@@ -77,6 +77,14 @@ In [[Krosmaga]] the player is a god and summons them with cards.
 
 *Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files.*
 
+## Music
+
+Which music DOFUS played here in August 2012. The files give the tunes no titles, so each one is named after its places.
+
+| Where | Length | Also heard in |
+|---|---|---|
+| Inside the temple of the class | 0:36 | Only here |
+
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
@@ -86,7 +94,7 @@ In [[Krosmaga]] the player is a god and summons them with cards.
 | 3 | The first Sacrier temple was built under a waterfall | [[Sacriers]] | Perhaps to hide from [[Rushu]]'s anger, which her arrival had roused | Unknown | official | [Sacrier's Blood](https://api.dofusdb.fr/documents/220) (DOFUS book, via DofusDB) |
 | 4 | English wiki: orange hair, pointed ears, males without a nose | [[Sacriers]] | Unknown | Unknown | reported | [English WAKFU wiki: Sacriers](https://wakfu.fandom.com/wiki/Sacrier) |
 | 5 | The Hans, warriors of an ancient tribe known for its taste for blood, are said to have been the first worshippers of the goddess Sacrier | The Hans, Sacrier | Unknown | Ancient times | official | DOFUS 1.24 (July 2008) game text, description of the item “Strap Pado” ([DOFUS](https://www.dofus.com/)) |
-| 6 | A speaker of the [[Sacriers]] says their people are slowly gaining a place in the World and the goddess only very recently revealed their art | [[Sacriers]], [[Sacrier (god)\|Sacrier]] | Unknown | Very recently, says the speaker | official | DOFUS 1.24 (July 2008) game text, talk of an unnamed Sacrier teacher ([DOFUS](https://www.dofus.com/)) |
+| 6 | Chaki Triss says their people are slowly gaining a place in the World and the goddess only very recently revealed their art. In 2012 the words “only very recently” are gone | [[Sacriers]], [[Sacrier (god)\|Sacrier]] | Unknown | Very recently, says the speaker | official | DOFUS 1.24 (July 2008) game text, talk of an unnamed Sacrier teacher, said by Chaki Triss in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
 | 7 | Disciples of Sacrier stand out by the Marks that they wear proudly | [[Sacriers]] | Unknown | MMO present | official | WAKFU beta 0.107 (January 2009) game text, descriptions of the Sacrier mark spells ([WAKFU](https://www.wakfu.com/)) |
 | 8 | A Sacrier can use the tattoo as a whip, even a flaming one, to strike foes; the lashing also hurts the Sacrier | [[Sacriers]] | Unknown | MMO present | official | WAKFU beta 0.107 (January 2009) game text, descriptions of the spells Flagellation and Gouging ([WAKFU](https://www.wakfu.com/)) |
 | 9 | Sacriers risk their lives for their companions. They draw strength from pain and are most dangerous when hurt or cornered | [[Sacriers]] | They are like their goddess | 1010 | official | Waven game text, the text about the goddess Sacrier in the Temple of Scriptures (game files, no web page) |
@@ -119,3 +127,5 @@ None found.
 - [French Krosmoz wiki: Sacriers](https://krosmoz.fandom.com/fr/wiki/Sacrieurs): used for names and context
 - Waven game text, the text about the goddess Sacrier in the Temple of Scriptures (game files, no web page)
 - KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))
+- DOFUS 1.24 (July 2008) game text, talk of an unnamed Sacrier teacher, said by Chaki Triss in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))
+- DOFUS 2.7.6 (August 2012), list of areas and their music (game files, no web page)

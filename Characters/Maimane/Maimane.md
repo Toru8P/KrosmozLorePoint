@@ -8,8 +8,8 @@ name_es: "Maimane"
 name_de: "Maimane"
 name_pt: "Maimane"
 name_ja:
-name_ru: "Майман"
-name_ru_from: "game"
+name_ru: "Майман / Мормун"
+name_ru_from: "game / mail.ru"
 kind: other
 status: unknown
 era: "Age of the Dofus"
@@ -56,6 +56,9 @@ After the [[Crimson Dawn]] they sealed emotions under slabs; the goddess [[Feca 
 | 8 | A costume shows [[Maimane]], Protector of Octolliard | [[Maimane]] | Unknown | Unknown | official | WAKFU 1.63 game text, description of the item “Maimane Costume” |
 | 9 | Tolgnas, Meridia of Tears, says Maimane burying the emotions in the totems gave Tolgnas a break, until Terra Cogita dug them back up | Tolgnas, [[Maimane]], Terra Cogita | Unknown | Unknown | reported | [DOFUS quest dialogue: Offering for Tolgnas](https://dofuswiki.fandom.com/wiki/Offering_for_Tolgnas) (game text copied on the Dofus Wiki) |
 | 10 | Rium of the Terra Cogita clan, a smith of Bonta, says that Uncle Cogita once found Maimane's totems | [[Maimane]], Rium | Unknown | Unknown | reported | [DOFUS quest dialogue: South It Seems](https://dofuswiki.fandom.com/wiki/South_It_Seems) (game text copied on the Dofus Wiki) |
+| 11 | Was attacked. Bonta hears that Maimane will not name the attacker; Divad Dleifrepok of Brakmar says that it was Djaul. The unrest among the people comes from it | [[Maimane]], [[Djaul]] | Unknown | A few days before the quest | official | DOFUS 2.7.6 (August 2012) game text, talks of Amayiro and Divad Dleifrepok (game files, no web page) |
+| 12 | Somebody stopped Djaul. Oto Mustam is sure that it was [[Jiva]]. Elviana Tirips of Bonta says that Jiva did not do it | [[Maimane]], [[Djaul]], [[Oto Mustam]], [[Jiva]] | Nobody in the talks knows who it was | At the attack on Maimane | official | DOFUS 2.7.6 (August 2012) game text, talks of Oto Mustam, Amayiro and Elviana Tirips (game files, no web page) |
+| 13 | Brakmar plans to make Maimane believe that Bonta used Djaul | [[Maimane]], Divad Dleifrepok, [[Brakmar]] | To win Maimane over before an assembly of the Protectors of the Months | After the attack | official | DOFUS 2.7.6 (August 2012) game text, talk of Divad Dleifrepok (game files, no web page) |
 
 ## Documents
 
@@ -94,3 +97,6 @@ None found.
 - WAKFU 1.63 game text, description of the item “Maimane Costume”
 - [DOFUS quest dialogue: Offering for Tolgnas](https://dofuswiki.fandom.com/wiki/Offering_for_Tolgnas) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: South It Seems](https://dofuswiki.fandom.com/wiki/South_It_Seems) (game text copied on the Dofus Wiki)
+- DOFUS 2.7.6 (August 2012) game text, talks of Amayiro and Divad Dleifrepok (game files, no web page)
+- DOFUS 2.7.6 (August 2012) game text, talks of Oto Mustam, Amayiro and Elviana Tirips (game files, no web page)
+- DOFUS 2.7.6 (August 2012) game text, talk of Divad Dleifrepok (game files, no web page)

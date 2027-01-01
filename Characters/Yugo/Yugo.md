@@ -22,6 +22,8 @@ in_dofus: not checked
 
 > Yugo is an [[Eliatropes|Eliatrope]] and the twin of the dragon [[Adamai]]. He is the last king of his people and the main hero of [[Wakfu (TV series)]].
 
+*Read in: [Русский](<../../Translations/ru/Yugo (ru).md>)*
+
 ## Profile
 
 | | |

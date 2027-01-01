@@ -9,7 +9,7 @@ name_de: "Hécate"
 name_pt: "Hecate"
 name_ja:
 name_ru: "Геката"
-name_ru_from: "game"
+name_ru_from: "game, mail.ru"
 kind: demon
 status: unknown
 era: "Age of the Dofus"

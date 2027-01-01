@@ -102,7 +102,7 @@ const WORDS = {
   'Our calendar has no such day.': ['Notre calendrier n\'a pas ce jour.', 'В нашем календаре такого дня нет.'],
   'Our calendar has this day only every fourth year.': ['Notre calendrier n\'a ce jour que tous les quatre ans.', 'В нашем календаре этот день бывает раз в четыре года.'],
   'We know nothing about this day yet.': ['Nous ne savons encore rien de ce jour.', 'Об этом дне пока ничего не известно.'],
-  'The notes themselves are in English.': ['Les notes elles-mêmes sont en anglais.', 'Сами заметки на английском.'],
+  'Most notes are in English.': ['La plupart des notes sont en anglais.', 'Большинство заметок на английском.'],
   'Reading the notes…': ['Lecture des notes…', 'Читаю заметки…'],
   'Not shown, because a note is missing or has changed: {0}': ['Non affiché, car une note manque ou a changé\u00a0: {0}', 'Не показано, потому что заметка пропала или изменилась: {0}'],
   'days': ['les jours', 'дни'],
@@ -816,7 +816,7 @@ class CalendarView extends ItemView {
     if (!card.querySelector('.lc-part')) card.createEl('p', { text: tr('We know nothing about this day yet.') });
     const foot = card.createDiv({ cls: 'lc-foot' });
     if (day.page) this.web(foot, tr('Ankama\'s page of this day'), day.page);
-    if (lang !== 'en') foot.createEl('p', { cls: 'lc-soft', text: tr('The notes themselves are in English.') });
+    if (lang !== 'en') foot.createEl('p', { cls: 'lc-soft', text: tr('Most notes are in English.') });
   }
 
   /* ---- Show me around: a few short steps ---- */

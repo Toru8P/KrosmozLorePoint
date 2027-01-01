@@ -8,8 +8,8 @@ name_es:
 name_de: 
 name_pt: 
 name_ja: 
-name_ru: "Остров Луна / Остров Луны"
-name_ru_from: "game / dub"
+name_ru: "Остров Луна / Остров Луны / Лунный остров"
+name_ru_from: "game / dub / mail.ru"
 kind: island
 era: "Era of Wakfu"
 first_seen: "[[WAKFU (MMORPG)]]"
@@ -34,6 +34,15 @@ summary: "Island of the Kanniball moon god and of LeChouque"
 ## Description and history
 
 It was added in 2015. It has tunnels where carnivorous plants thrive. The Kanniballs' moon god once fought a Stasis shadow of himself, the Darkli Moon. The ghost captain LeChouque lived there for a long time.
+
+## Music
+
+Which music DOFUS played here in August 2012. The files give the tunes no titles, so each one is named after its places.
+
+| Where | Length | Also heard in |
+|---|---|---|
+| Beach, jungle and the boat of the pirates | 3:01 | The island of the [[Minotoror]] |
+| Dungeon of the Kanniballs | 1:32 | Most dungeons of the game |
 
 ## Facts
 
@@ -88,3 +97,4 @@ None found.
 - WAKFU 1.63 game text
 - WAKFU 1.94 game text: talks, scenes and quests, in English and French ([WAKFU](https://www.wakfu.com/))
 - [DOFUS quest dialogue: Leave and Not Come Back](https://dofuswiki.fandom.com/wiki/Leave_and_Not_Come_Back) (game text copied on the Dofus Wiki)
+- DOFUS 2.7.6 (August 2012), list of areas and their music (game files, no web page)

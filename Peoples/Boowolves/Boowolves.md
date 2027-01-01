@@ -8,8 +8,8 @@ name_es: "Milubo"
 name_de:
 name_pt: "Milobo"
 name_ja:
-name_ru: "Буволки"
-name_ru_from: "game"
+name_ru: "Буволки / Боеволки"
+name_ru_from: "game / mail.ru"
 kind: creature family
 era:
 first_seen:

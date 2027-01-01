@@ -35,6 +35,14 @@ summary: "Fire village of Pandala that resisted the opening"
 
 With [[Aerdala]] it rose against the council and receives adventurers with varying warmth.
 
+## Music
+
+Which music DOFUS played here in August 2012. The files give the tunes no titles, so each one is named after its places.
+
+| Where | Length | Also heard in |
+|---|---|---|
+| The village and its border | 4:38 | All of [[Pandala]] |
+
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
@@ -70,3 +78,4 @@ None found.
 - [How to Travel Without Ever Losing Your Way](https://api.dofusdb.fr/documents/128): facts above
 - [JeuxOnLine, 5 June 2020](https://dofus.jeuxonline.info/actualite/58010/refonte-ile-pandala-premieres-informations): facts above
 - [DOFUS quest dialogue: Lantern Festival](https://dofuswiki.fandom.com/wiki/Lantern_Festival) (game text copied on the Dofus Wiki)
+- DOFUS 2.7.6 (August 2012), list of areas and their music (game files, no web page)

@@ -48,6 +48,7 @@ Only the French wiki gives 640.
 | 3 | A wanted notice for Harebourg circulated | [[Count Harebourg]] | Treason accused | Age of the Dofus | official | [Wanted: Count Harebourg](https://api.dofusdb.fr/documents/360) (DOFUS book, via DofusDB) |
 | 4 | Frigost is rediscovered | [[Frigost Island]] | Unknown | 640 | reported | [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline), citing Ankama's studio timeline (Dofus) |
 | 5 | [[Frigost Island]] is found again | [[Count Harebourg]] | Unknown | 640 | official | [Ankama timeline board, photo 5](https://wakfu.fandom.com/zh/wiki/Timeline) |
+| 6 | The sailor John Lorke, fishing in the north-west, came upon a white island that is on no map. Monsters of wood and metal drove him off. Later a stranger paid him to go back there, and he has not seen that person since | John Lorke, a stranger | Chance | Unknown, some time before the quest | official | DOFUS 2.7.6 (August 2012) game text, talk of John Lorke (game files, no web page) |
 
 ## Names and translations
 
@@ -75,3 +76,4 @@ None found.
 - [Wanted: Count Harebourg](https://api.dofusdb.fr/documents/360): facts above
 - [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline), citing Ankama's studio timeline (Dofus)
 - [[Ankama timeline board]], photo 5: the year
+- DOFUS 2.7.6 (August 2012) game text, talk of John Lorke (game files, no web page)

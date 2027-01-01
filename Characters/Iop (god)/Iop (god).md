@@ -9,7 +9,7 @@ name_de:
 name_pt:
 name_ja:
 name_ru: "Иоп"
-name_ru_from: "game"
+name_ru_from: "game, mail.ru"
 kind: "god"
 status: "alive"
 era: "Creation"
@@ -53,6 +53,12 @@ in_dofus: not checked
 
 *Picture: Savara, © Ankama and Doryah Games. Not under the vault's license.*
 
+| The god in the book of the class in DOFUS |
+|---|
+| ![Iop, painted for the book of the class in DOFUS](<Iop (god) - DOFUS painting.webp>) |
+
+*Picture: DOFUS 2.7.6, August 2012, © Ankama. Not under the vault's license. A page of the book “IOP” in the game.*
+
 ## Story
 
 Iop is one of the gods who first took shape at [[Incarnam]] ([[Arrival of the gods in the Krosmoz]]) and later took part in the [[Creation of the World of Ten]] with the other [[Gods]]. His children caused great trouble: his union with a Sadida doll produced [[Cornu Mollu]]. Later the god was reborn as [[Percedal]] according to the wiki.
@@ -79,7 +85,7 @@ Iop is one of the gods who first took shape at [[Incarnam]] ([[Arrival of the go
 | 16 | His titles are the Great Battle Hero, Lord of the Brave and King of the Sword | [[Iop (god)\|Iop]] | Unknown | Unknown | official | [IOP](https://api.dofusdb.fr/documents/227) (DOFUS book, via DofusDB) |
 | 17 | In the war among the gods Iop stayed neutral, then hired out services to gods who asked, and was seen as an opportunist | [[Iop (god)\|Iop]] | To show his superiority once more | The war of the gods | official | [DOFUS book: The Seriane-Kerm Clan](https://api.dofusdb.fr/documents/112) (DOFUS book, via DofusDB) |
 | 18 | Iop himself is said to have given a medal to Oly, a disciple whose only talent was cooking, to make up for her weakness in battle | Oly, [[Iop (god)]] | To make up for her weakness in battle | Unknown | official | DOFUS 1.24 (July 2008) game text, description of the item “Oly Medal” ([DOFUS](https://www.dofus.com/)) |
-| 19 | Writings are said to tell that [[Iop (god)\|Iop]] threw down their sword as the fight was too unequal; the demons fled and Iop won without fighting | [[Iop (god)]] | Left there to give courage to their faithful | The battle against the demons | official | DOFUS 1.24 (July 2008) game text, a talk about the sword of Iop, speaker without a name ([DOFUS](https://www.dofus.com/)) |
+| 19 | Writings are said to tell that [[Iop (god)\|Iop]] threw down their sword as the fight was too unequal; the demons fled and Iop won without fighting. The French of 2012 does not say that he won without a fight | [[Iop (god)]] | Left there to give courage to their faithful | The battle against the demons | official | DOFUS 1.24 (July 2008) game text, a talk about the sword of Iop, said by Laura Theist in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
 | 20 | In 990 it became known that [[Percedal]] is the reincarnation of the god Iop. [[Goultard]] kept the powers of the god | [[Iop (god)\|Iop]], [[Percedal]], [[Goultard]] | Unknown | 990 | official | Waven game text, the text about the god Iop in the Temple of Scriptures (game files, no web page) |
 | 21 | As [[Percedal]] he does not seem to be in danger | [[Iop (god)\|Iop]], [[Percedal]] | Unknown | 1010 | official | Waven game text, the text about the god Iop in the Temple of Scriptures (game files, no web page) |
 | 22 | Stops [[Rushu]] and his [[Shushus]] when they invade the [[World of Twelve]] | [[Iop (god)\|Iop]], [[Rushu]] | Rushu dreams of conquering the universe | Unknown | official | KROSMAGA game text in English and French, the opening scene and the tournament ([KROSMAGA](https://store.steampowered.com/app/609940/)) |
@@ -144,3 +150,4 @@ None found.
 - KROSMAGA game text in English and French, the lines of the gods and Rushu ([KROSMAGA](https://store.steampowered.com/app/609940/))
 - Savara game text in English and French, the talks in the audience chamber ([Savara](https://store.steampowered.com/app/3021630/))
 - Savara game text in English and French, the stories of the badges ([Savara](https://store.steampowered.com/app/3021630/))
+- DOFUS 1.24 (July 2008) game text, a talk about the sword of Iop, said by Laura Theist in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))

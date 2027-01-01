@@ -8,8 +8,8 @@ name_es: ""
 name_de: ""
 name_pt: ""
 name_ja: ""
-name_ru: "Рушу"
-name_ru_from: "dub"
+name_ru: "Рушу / Ру'сю"
+name_ru_from: "dub / mail.ru"
 kind: "demon"
 status: "alive"
 era: "Age of the Dofus"
@@ -21,6 +21,8 @@ in_dofus: named
 # Rushu
 
 > [[Rushu]], lord of the demons, wanted to be a god and made [[Brakmar]] his temple city.
+
+*Read in: [Русский](<../../Translations/ru/Rushu (ru).md>)*
 
 ## Profile
 

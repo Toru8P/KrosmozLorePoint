@@ -9,7 +9,7 @@ name_de: "Rosal"
 name_pt: "Rosal"
 name_ja:
 name_ru: "Розаль"
-name_ru_from: "game"
+name_ru_from: "game, mail.ru"
 kind: other
 status: unknown
 era: "Age of the Dofus"

@@ -8,8 +8,8 @@ name_es: "Aniripsa"
 name_de: "Eniripsa"
 name_pt: "Eniripsa"
 name_ja:
-name_ru: "Энирипса / Энирипсы"
-name_ru_from: "game / dub"
+name_ru: "Энирипса / Энирипсы / Анирипса"
+name_ru_from: "game / dub / mail.ru"
 kind: class
 era:
 first_seen: "[[DOFUS (MMORPG)]]"
@@ -77,6 +77,14 @@ In [[Krosmaga]] the player is a god and summons them with cards.
 
 *Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files.*
 
+## Music
+
+Which music DOFUS played here in August 2012. The files give the tunes no titles, so each one is named after its places.
+
+| Where | Length | Also heard in |
+|---|---|---|
+| Inside the temple of the class | 0:30 | Only here |
+
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
@@ -122,3 +130,4 @@ None found.
 - Waven game text, the text about the goddess Eniripsa in the Temple of Scriptures (game files, no web page)
 - Dofus Pets 1.10.2 game text, in French and English ([Dofus Pets](https://www.apk4fun.com/apk/151580/))
 - KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))
+- DOFUS 2.7.6 (August 2012), list of areas and their music (game files, no web page)

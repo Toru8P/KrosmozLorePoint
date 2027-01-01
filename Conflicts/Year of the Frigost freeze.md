@@ -43,3 +43,7 @@ The board separates two events: [[Djaul]] curses the island in 552, and [[Count 
 ## Added from the DOFUS 2.0 Artbook
 
 The book says that cold air has blown through the castle of [[Count Harebourg]] since the famous month of Descendre 552. This supports 552 and gives the month. Source: [DOFUS 2.0 Artbook](https://archive.org/details/artbook-wakfu-01-1) (photos of the pages)
+
+## Added from DOFUS of 2012
+
+Mayor [[Cantile]] says that the count betrayed the island “in 552” and that the ice is the result. Overheard talk on the island still expects 552 to be a great year for trade. Both support 552. Source: DOFUS 2.7.6 (August 2012) game text, talk of Mayor Cantile, book “The Notes of Mitsu, Bontarian Scout” (game files, no web page)

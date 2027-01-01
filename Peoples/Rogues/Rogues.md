@@ -8,8 +8,8 @@ name_es: "Tymador"
 name_de: "Halsabschneider"
 name_pt: "Ladino"
 name_ja:
-name_ru: "Роуги"
-name_ru_from: "game"
+name_ru: "Роуги / Бандит"
+name_ru_from: "game / mail.ru"
 kind: class
 era:
 first_seen: "[[DOFUS (MMORPG)]]"
@@ -68,12 +68,13 @@ The game also counts [[Remington Smisse]], [[Grany Smisse]] and [[Raphl Lalen]] 
 | 5 | The den is hidden in [[Amakna]] Cemetery | [[Rogues]] | Unknown | Unknown | official | [Rogue's Ruse](https://api.dofusdb.fr/documents/224) (DOFUS book, via DofusDB) |
 | 6 | DOFUS added the class for everyone on 2011-04-05 | [[Rogues]] | Unknown | 2011-04-05 (real world) | reported | [JeuxOnline: Roublards et Zobals disponibles pour tous](https://dofus.jeuxonline.info/actualite/30652/roublards-zobals-disponibles) |
 | 7 | A French wiki says some Rogues stayed loyal to Raval and destroyed the statues of the Twelve in 647 | [[Rogues]] | Unknown | 647 | reported | [French Krosmoz wiki: Rogues](https://krosmoz.fandom.com/fr/wiki/Roublards) |
-| 8 | A Rogue says the lair of the clan is surrounded by water, with its entrance in a dangerous area guarded by members | [[Rogues]] | Unknown | MMO present | official | DOFUS 1.24 (July 2008) game text, talk of an unnamed Rogue ([DOFUS](https://www.dofus.com/)) |
+| 8 | The Rogue Rigal Hookhand says the lair of the clan is surrounded by water, with its entrance in a dangerous area guarded by members | [[Rogues]] | Unknown | MMO present | official | DOFUS 1.24 (July 2008) game text, talk of an unnamed Rogue, said by Rigal Hookhand in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
 | 9 | The Rogue clan is allied with the god [[Sram (god)\|Sram]] | [[Rogues]], [[Sram (god)\|Sram]] | He uses tricks to win more followers | 1010 | official | Waven game text, the text about the god Sram in the Temple of Scriptures (game files, no web page) |
 | 10 | The Billy clan, a gang of Rogues, wants to make slaves of the [[Cracklers]] | [[Rogues]], [[Cracklers]] | Unknown | Waven era, about 1010 | official | Waven game text, text of an achievement (game files, no web page) |
 | 11 | A Rogue without a name says Astrub's honest citizens believe the [[Rogues]] were driven from the old chapel, and that the Rogues let them believe it so they can carry on in peace | [[Rogues]], [[Astrub]] | To pursue their activities in peace | Unknown | reported | [DOFUS quest dialogue: Zam to the Slaughter](https://dofuswiki.fandom.com/wiki/Zam_to_the_Slaughter) (game text copied on the Dofus Wiki) |
 | 12 | The [[Smisse family]] has a city in the sky, the [[Floating Island]]. They bought it from an odd scholar and do not know well how it works. It falls into the sea | [[Rogues]], the Smisses | Crystals in the city go out of control | 981 | official | [Wakfu novel 4, L'Eau et la Glace](https://archive.org/details/wakfu-romans) |
 | 13 | A museum of the Smisses shows their family tree. It names Kouto, Vil and Aero | [[Kouto Smisse]], [[Vil Smisse]], Aero Smisse | Unknown | 981 | official | [Wakfu novel 3, L'affaire est dans le sac](https://archive.org/details/wakfu-romans) |
+| 14 | The Rogues describe themselves as a clan first created by [[Raval]] and the [[Smisse family]]. They ended up swearing loyalty to Eugor, who is [[Sram (god)\|Sram]] | [[Raval]], [[Smisse family]], [[Sram (god)\|Sram]] | Unknown | Unknown | official | DOFUS 2.7.6 (August 2012) game text, description of the class Rogue (game files, no web page) |
 
 ## Names and translations
 
@@ -106,3 +107,5 @@ None found.
 - Waven game text, text of an achievement (game files, no web page)
 - [DOFUS quest dialogue: Zam to the Slaughter](https://dofuswiki.fandom.com/wiki/Zam_to_the_Slaughter) (game text copied on the Dofus Wiki)
 - [Wakfu novel 3, L'affaire est dans le sac](https://archive.org/details/wakfu-romans) and [Wakfu novel 4, L'Eau et la Glace](https://archive.org/details/wakfu-romans)
+- DOFUS 1.24 (July 2008) game text, talk of an unnamed Rogue, said by Rigal Hookhand in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))
+- DOFUS 2.7.6 (August 2012) game text, description of the class Rogue (game files, no web page)

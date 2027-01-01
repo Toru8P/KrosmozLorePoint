@@ -84,6 +84,9 @@ In WAKFU an unnamed speaker, besieged by [[Missiz Freezz]] and her Chafers, says
 | 6 | A list of formulas tried on people of the village names Mayor Cantile and calls the result a partial failure | [[Cantile]] | Unknown | Unknown | official | WAKFU 1.80 game text, a list of formulas ([WAKFU](https://www.wakfu.com/)) |
 | 7 | Her medal is said to have belonged to the former mayor of the buried village | [[Cantile]] | Unknown | MMO present | official | WAKFU 1.80 game text, description of the item “Mayor Cantile's Medal” ([WAKFU](https://www.wakfu.com/)) |
 | 8 | Sroness says the Frigost mayor, [[Cantile]], has understood the danger of the Submerged Ones. No Frigostian soldiers are free, but she agreed to pay for fighters if adventurers volunteer | Sroness, [[Cantile]] | The threat of the Submerged Ones | Unknown | reported | [DOFUS quest dialogue: Beyond the Coast](https://dofuswiki.fandom.com/wiki/Beyond_the_Coast) (game text copied on the Dofus Wiki) |
+| 9 | Lou Bricante, the assistant of the mayor, starts to say “my girlf...” and “Cancan” and then corrects it to “our mayor”. It hints at a couple, and nobody says it openly | Lou Bricante, [[Cantile]] | Unknown | Present of the game | official | DOFUS 2.7.6 (August 2012) game text, talk of Lou Bricante (game files, no web page) |
+| 10 | Wants the count punished, hoping to please [[Djaul]] and win mercy, says the archivist Hugo Frost | [[Cantile]], [[Djaul]], [[Count Harebourg]] | To end the curse | Present of the game | official | DOFUS 2.7.6 (August 2012) game text, talk of Hugo Frost (game files, no web page) |
+| 11 | Says that the count betrayed Frigost in 552 for aims of his own, and that the ice is the result | [[Cantile]], [[Count Harebourg]] | Personal aims | 552 | official | DOFUS 2.7.6 (August 2012) game text, talk of Mayor Cantile (game files, no web page) |
 
 ## Documents
 
@@ -120,3 +123,6 @@ None found.
 - [An Official and Confidential Message](https://api.dofusdb.fr/documents/349): facts above
 - [King Dazahk's Bible](https://api.dofusdb.fr/documents/562): facts above
 - [DOFUS quest dialogue: Beyond the Coast](https://dofuswiki.fandom.com/wiki/Beyond_the_Coast) (game text copied on the Dofus Wiki)
+- DOFUS 2.7.6 (August 2012) game text, talk of Lou Bricante (game files, no web page)
+- DOFUS 2.7.6 (August 2012) game text, talk of Hugo Frost (game files, no web page)
+- DOFUS 2.7.6 (August 2012) game text, talk of Mayor Cantile (game files, no web page)

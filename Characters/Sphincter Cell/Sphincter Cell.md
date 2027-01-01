@@ -8,8 +8,8 @@ name_es: ""
 name_de: ""
 name_pt: ""
 name_ja: ""
-name_ru: "Сфинктер Целл"
-name_ru_from: "game"
+name_ru: "Сфинктер Целл / Спринтер Съел"
+name_ru_from: "game / mail.ru"
 kind: "creature"
 status: "alive"
 era: "Age of the Dofus"
@@ -87,9 +87,9 @@ A wanted notice says the rat lord banished Mastigator, who had struck terror int
 | 4 | A distant cousin called Fhenrat is mentioned | [[Sphincter Cell]] | Unknown | WAKFU era | official | WAKFU 1.63 game text, description of the item “Fhenrat's Pizz'larva” |
 | 5 | He led the Rats of Bonta then those of Amakna Castle | [[Sphincter Cell]] | Unknown | Unknown | reported | [Krosmoz wiki FR: Sphincter Cell](https://krosmoz.fandom.com/fr/wiki/Sphincter_Cell) |
 | 6 | Clawigraphs are rock engravings by rats in the canals under Bonta, handed down from master Sphincter Cell and his disciples | [[Sphincter Cell]] | Unknown | Unknown | reported | [DOFUS quest dialogue: The Pact of the Depths](https://dofuswiki.fandom.com/wiki/The_Pact_of_the_Depths) (game text copied on the Dofus Wiki) |
-| 7 | A rat called Sphincter was the pet of the Pandawushu master Hamatawan Yoshawa, near [[Pandala]], and learned the art by copying its master | [[Sphincter Cell]], Hamatawan Yoshawa | It imitated its master in training | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk about the rat Sphincter, speaker without a name ([DOFUS](https://www.dofus.com/)) |
-| 8 | Yoshawa killed their rival in love, Orukawa Nagitan; a cousin of Orukawa then killed Yoshawa and their beloved and sold their bodies as sausage meat in [[Brakmar]] | Hamatawan Yoshawa, Orukawa Nagitan | Love rivalry, then revenge | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk about the rat Sphincter, speaker without a name ([DOFUS](https://www.dofus.com/)) |
-| 9 | Left alone, the rat lived in the sewers of Amakna castle; it is said to have met [[Otomai]], whose turtle potion made it huge | [[Sphincter Cell]], [[Otomai]] | Effects of the potion given to turtles from Moon Island | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk about the rat Sphincter, speaker without a name ([DOFUS](https://www.dofus.com/)) |
+| 7 | A rat called Sphincter was the pet of the Pandawushu master Hamatawan Yoshawa, near [[Pandala]], and learned the art by copying its master | [[Sphincter Cell]], Hamatawan Yoshawa | It imitated its master in training | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk about the rat Sphincter, said by Aperirel in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
+| 8 | Yoshawa killed their rival in love, Orukawa Nagitan; a cousin of Orukawa then killed Yoshawa and their beloved and sold their bodies as sausage meat in [[Brakmar]] | Hamatawan Yoshawa, Orukawa Nagitan | Love rivalry, then revenge | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk about the rat Sphincter, said by Aperirel in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
+| 9 | Left alone, the rat lived in the sewers of Amakna castle; it is said to have met [[Otomai]], whose turtle potion made it huge | [[Sphincter Cell]], [[Otomai]] | Effects of the potion given to turtles from Moon Island | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk about the rat Sphincter, said by Aperirel in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
 
 ## Names and translations
 
@@ -121,3 +121,4 @@ None found.
 - [Krosmoz wiki FR: Sphincter Cell](https://krosmoz.fandom.com/fr/wiki/Sphincter_Cell): facts above
 - [DOFUS quest dialogue: The Pact of the Depths](https://dofuswiki.fandom.com/wiki/The_Pact_of_the_Depths) (game text copied on the Dofus Wiki)
 - KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))
+- DOFUS 1.24 (July 2008) game text, a talk about the rat Sphincter, said by Aperirel in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))

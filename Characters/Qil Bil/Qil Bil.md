@@ -8,8 +8,8 @@ name_es: ""
 name_de: ""
 name_pt: ""
 name_ja: ""
-name_ru: "Кил Бил"
-name_ru_from: "ours"
+name_ru: "Кил Бил / Хил Бил"
+name_ru_from: "ours / mail.ru"
 kind: "mortal"
 status: "alive"
 era: "Age of the Dofus"
@@ -43,6 +43,12 @@ in_dofus: met
 | Game and version | Name in the game | Where |
 |---|---|---|
 | DOFUS 1.24 | Qil Bil | Seen near the plains of Sidimote, says a quest |
+
+| Wanted poster in DOFUS |
+|---|
+| ![Qil Bil on the wanted poster in DOFUS](<Qil Bil - DOFUS wanted poster.webp>) |
+
+*Picture: DOFUS 2.7.6, August 2012, © Ankama. Not under the vault's license. From the wanted notice in the game.*
 
 ## Story
 

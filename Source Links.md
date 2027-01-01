@@ -4,7 +4,7 @@ type: generated
 ---
 # Source Links
 
-Every web page that the notes cite: 2895 pages on 161 sites. Click a page to open it, or a note to see what was taken from it. Look here first to see whether a site was used before. *Kind*: `Ankama` = a site of the publisher, `staff blog` = Tot's own blog, `fan site` = has a note in `Community/`, `not used` = a site we chose not to use, `other` = not sorted by us. For the works themselves see [[World of Twelve Sources]].
+Every web page that the notes cite: 2899 pages on 163 sites. Click a page to open it, or a note to see what was taken from it. Look here first to see whether a site was used before. *Kind*: `Ankama` = a site of the publisher, `staff blog` = Tot's own blog, `fan site` = has a note in `Community/`, `not used` = a site we chose not to use, `other` = not sorted by us. For the works themselves see [[World of Twelve Sources]].
 
 *Written by `_tools/build_vault.py`. Change the notes, not this page.*
 
@@ -14,15 +14,15 @@ Every web page that the notes cite: 2895 pages on 161 sites. Click a page to ope
 |---|---|---|---|---|---|
 | [api.dofusdb.fr](https://dofusdb.fr/) | fan site | [[DofusDB]] | [[#api.dofusdb.fr\|858]] | 523 | A fan database of Dofus game data, used by this vault to read Ankama's in-game books and quests. |
 | [krosmoz.com](https://www.krosmoz.com/) | Ankama | - | [[#krosmoz.com\|435]] | 110 | - |
-| [dofuswiki.fandom.com](https://dofuswiki.fandom.com/) | fan site | [[Dofus wiki (English)]], [[Dofus wiki (French)]] | [[#dofuswiki.fandom.com\|380]] | 273 | The biggest Dofus wiki, good for quests and in-game books.; A small French Dofus wiki. |
-| [krosmoz.fandom.com](https://krosmoz.fandom.com/) | fan site | [[Krosmoz wiki (English)]], [[Krosmoz wiki (French)]] | [[#krosmoz.fandom.com\|251]] | 635 | A small but well sourced English wiki with a referenced timeline.; The richest fan wiki for story and years; some pages were removed in 2026. |
+| [dofuswiki.fandom.com](https://dofuswiki.fandom.com/) | fan site | [[Dofus wiki (English)]], [[Dofus wiki (French)]] | [[#dofuswiki.fandom.com\|380]] | 275 | The biggest Dofus wiki, good for quests and in-game books.; A small French Dofus wiki. |
+| [krosmoz.fandom.com](https://krosmoz.fandom.com/) | fan site | [[Krosmoz wiki (English)]], [[Krosmoz wiki (French)]] | [[#krosmoz.fandom.com\|251]] | 636 | A small but well sourced English wiki with a referenced timeline.; The richest fan wiki for story and years; some pages were removed in 2026. |
 | [wakfu.com](https://www.wakfu.com/) | Ankama | [[General lore thread]] | [[#wakfu.com\|105]] | 1202 | A pinned English forum thread of 135 pages, 2013 onward, where an Ankama writer answered questions. |
 | [krosarchive.es](https://krosarchive.es/) | other | - | [[#krosarchive.es\|104]] | 71 | - |
-| [wakfu.fandom.com](https://wakfu.fandom.com/) | fan site | [[Wakfu wiki (Fandom English)]], [[Wakfu wiki (Fandom French)]], [[Wakfu wiki (Fandom German)]], [[Wakfu wiki (Fandom Spanish)]] | [[#wakfu.fandom.com\|77]] | 265 | The older Wakfu wiki, kept on Fandom after wiki.gg appeared.; A small French Wakfu wiki.; A small German Wakfu wiki.; A Spanish Wakfu wiki. |
+| [wakfu.fandom.com](https://wakfu.fandom.com/) | fan site | [[Wakfu wiki (Fandom English)]], [[Wakfu wiki (Fandom French)]], [[Wakfu wiki (Fandom German)]], [[Wakfu wiki (Fandom Spanish)]] | [[#wakfu.fandom.com\|77]] | 266 | The older Wakfu wiki, kept on Fandom after wiki.gg appeared.; A small French Wakfu wiki.; A small German Wakfu wiki.; A Spanish Wakfu wiki. |
 | [wakfu.wiki.gg](https://wakfu.wiki.gg/) | fan site | [[Wakfu wiki (wiki.gg)]] | [[#wakfu.wiki.gg\|73]] | 147 | The largest and most active English Wakfu wiki. |
 | [fr.wikipedia.org](https://fr.wikipedia.org/) | other | - | [[#fr.wikipedia.org\|60]] | 196 | - |
 | [youtube.com](https://www.youtube.com/) | other | - | [[#youtube.com\|56]] | 25 | - |
-| [dofus.com](https://www.dofus.com/) | Ankama | [[Dofus RP lore forum]] | [[#dofus.com\|54]] | 216 | The official French forum section where role-players collect background and theories. |
+| [dofus.com](https://www.dofus.com/) | Ankama | [[Dofus RP lore forum]] | [[#dofus.com\|55]] | 218 | The official French forum section where role-players collect background and theories. |
 | [wtcg-return.fr](https://www.wtcg-return.fr/) | other | - | [[#wtcg-return.fr\|37]] | 15 | - |
 | [dofus.jeuxonline.info](https://dofus.jeuxonline.info/) | other | - | [[#dofus.jeuxonline.info\|31]] | 50 | - |
 | [krosmaster.com](http://www.krosmaster.com/) | other | - | [[#krosmaster.com\|28]] | 18 | - |
@@ -45,7 +45,7 @@ Every web page that the notes cite: 2895 pages on 161 sites. Click a page to ope
 | [en.1jour-1jeu.com](https://en.1jour-1jeu.com/) | other | - | [[#en.1jour-1jeu.com\|4]] | 6 | - |
 | [kickstarter.com](https://www.kickstarter.com/) | other | - | [[#kickstarter.com\|4]] | 9 | - |
 | [planetebd.com](https://www.planetebd.com/) | other | - | [[#planetebd.com\|4]] | 16 | - |
-| [vkplay.ru](https://vkplay.ru/) | other | - | [[#vkplay.ru\|4]] | 1 | - |
+| [vkplay.ru](https://vkplay.ru/) | other | - | [[#vkplay.ru\|4]] | 2 | - |
 | [afjv.com](https://afjv.com/) | other | - | [[#afjv.com\|3]] | 3 | - |
 | [breakflip.com](https://www.breakflip.com/) | other | - | [[#breakflip.com\|3]] | 4 | - |
 | [dl.ak.ankama.com](http://www.dl.ak.ankama.com/) | Ankama | - | [[#dl.ak.ankama.com\|3]] | 2 | - |
@@ -63,6 +63,7 @@ Every web page that the notes cite: 2895 pages on 161 sites. Click a page to ope
 | [archive.org](https://archive.org/) | other | - | [[#archive.org\|2]] | 51 | - |
 | [engadget.com](https://www.engadget.com/) | other | - | [[#engadget.com\|2]] | 1 | - |
 | [gamedeveloper.com](https://www.gamedeveloper.com/) | other | - | [[#gamedeveloper.com\|2]] | 2 | - |
+| [gamer.ru](https://www.gamer.ru/) | other | - | [[#gamer.ru\|2]] | 2 | - |
 | [jeuvideo.afjv.com](https://jeuvideo.afjv.com/) | other | - | [[#jeuvideo.afjv.com\|2]] | 1 | - |
 | [jeuxonline.info](https://www.jeuxonline.info/) | other | - | [[#jeuxonline.info\|2]] | 3 | - |
 | [ludovox.fr](https://ludovox.fr/) | other | - | [[#ludovox.fr\|2]] | 2 | - |
@@ -106,6 +107,7 @@ Every web page that the notes cite: 2895 pages on 161 sites. Click a page to ope
 | [dixiesunnews.com](https://dixiesunnews.com/) | other | - | [[#dixiesunnews.com\|1]] | 2 | - |
 | [dlh.net](https://www.dlh.net/) | other | - | [[#dlh.net\|1]] | 3 | - |
 | [dofus-la-serie.com](http://www.dofus-la-serie.com/) | other | - | [[#dofus-la-serie.com\|1]] | 1 | - |
+| [dofus-lumen.ucoz.ru](http://dofus-lumen.ucoz.ru/) | other | - | [[#dofus-lumen.ucoz.ru\|1]] | 1 | - |
 | [eurogamer.de](https://www.eurogamer.de/) | other | - | [[#eurogamer.de\|1]] | 2 | - |
 | [ewdn.com](https://www.ewdn.com/) | other | - | [[#ewdn.com\|1]] | 1 | - |
 | [fictionalcrossover.fandom.com](https://fictionalcrossover.fandom.com/) | other | - | [[#fictionalcrossover.fandom.com\|1]] | 1 | - |
@@ -116,7 +118,6 @@ Every web page that the notes cite: 2895 pages on 161 sites. Click a page to ope
 | [gameblog.fr](https://www.gameblog.fr/) | other | - | [[#gameblog.fr\|1]] | 2 | - |
 | [gamehope.com](https://www.gamehope.com/) | other | - | [[#gamehope.com\|1]] | 1 | - |
 | [gameinformer.com](https://www.gameinformer.com/) | other | - | [[#gameinformer.com\|1]] | 1 | - |
-| [gamer.ru](https://www.gamer.ru/) | other | - | [[#gamer.ru\|1]] | 1 | - |
 | [gamespress.com](https://www.gamespress.com/) | other | - | [[#gamespress.com\|1]] | 2 | - |
 | [gamewave.fr](https://gamewave.fr/) | other | - | [[#gamewave.fr\|1]] | 3 | - |
 | [gamingonphone.com](https://gamingonphone.com/) | other | - | [[#gamingonphone.com\|1]] | 2 | - |
@@ -126,7 +127,7 @@ Every web page that the notes cite: 2895 pages on 161 sites. Click a page to ope
 | [gesellschaftsspiele.spielen.de](https://gesellschaftsspiele.spielen.de/) | other | - | [[#gesellschaftsspiele.spielen.de\|1]] | 2 | - |
 | [guidactik.com](https://guidactik.com/) | other | - | [[#guidactik.com\|1]] | 4 | - |
 | [guilde-ensemble.github.io](https://guilde-ensemble.github.io/) | other | - | [[#guilde-ensemble.github.io\|1]] | 5 | - |
-| [igromania.ru](https://www.igromania.ru/) | other | - | [[#igromania.ru\|1]] | 1 | - |
+| [igromania.ru](https://www.igromania.ru/) | other | - | [[#igromania.ru\|1]] | 2 | - |
 | [imdb.com](https://www.imdb.com/) | other | - | [[#imdb.com\|1]] | 3 | - |
 | [itnews.com.ua](http://itnews.com.ua/) | other | - | [[#itnews.com.ua\|1]] | 1 | - |
 | [jedisjeux.net](https://www.jedisjeux.net/) | other | - | [[#jedisjeux.net\|1]] | 1 | - |
@@ -136,6 +137,7 @@ Every web page that the notes cite: 2895 pages on 161 sites. Click a page to ope
 | [journalventilo.fr](https://www.journalventilo.fr/) | other | - | [[#journalventilo.fr\|1]] | 3 | - |
 | [liberdistri.com](https://www.liberdistri.com/) | other | - | [[#liberdistri.com\|1]] | 3 | - |
 | [littlebiganimation.eu](https://littlebiganimation.eu/) | other | - | [[#littlebiganimation.eu\|1]] | 3 | - |
+| [lurkmore.media](https://lurkmore.media/) | other | - | [[#lurkmore.media\|1]] | 1 | - |
 | [mangaupdates.com](https://www.mangaupdates.com/) | other | - | [[#mangaupdates.com\|1]] | 2 | - |
 | [massivelyop.com](https://massivelyop.com/) | other | - | [[#massivelyop.com\|1]] | 1 | - |
 | [maximegoulet.com](https://maximegoulet.com/) | other | - | [[#maximegoulet.com\|1]] | 1 | - |
@@ -151,7 +153,7 @@ Every web page that the notes cite: 2895 pages on 161 sites. Click a page to ope
 | [onrpg.com](https://www.onrpg.com/) | other | - | [[#onrpg.com\|1]] | 2 | - |
 | [playday.one](https://playday.one/) | other | - | [[#playday.one\|1]] | 4 | - |
 | [qobuz.com](https://www.qobuz.com/) | other | - | [[#qobuz.com\|1]] | 3 | - |
-| [ru.wikipedia.org](https://ru.wikipedia.org/) | other | - | [[#ru.wikipedia.org\|1]] | 2 | - |
+| [ru.wikipedia.org](https://ru.wikipedia.org/) | other | - | [[#ru.wikipedia.org\|1]] | 3 | - |
 | [senscritique.com](https://www.senscritique.com/) | other | - | [[#senscritique.com\|1]] | 1 | - |
 | [sfmag.net](https://www.sfmag.net/) | other | - | [[#sfmag.net\|1]] | 3 | - |
 | [simonandschuster.com](https://www.simonandschuster.com/) | other | - | [[#simonandschuster.com\|1]] | 1 | - |
@@ -1595,7 +1597,7 @@ Every web page that the notes cite: 2895 pages on 161 sites. Click a page to ope
 | [DOFUS quest dialogue: Infinite Nightmare](https://dofuswiki.fandom.com/wiki/Infinite_Nightmare) | [[Oyukipoca]] |
 | [DOFUS quest dialogue: Insectarianism](https://dofuswiki.fandom.com/wiki/Insectarianism) | [[Foggernauts]], [[Stasurvivors]] |
 | [DOFUS quest dialogue: Interference in Amakna](https://dofuswiki.fandom.com/wiki/Interference_in_Amakna) | [[Amayiro]] |
-| [DOFUS quest dialogue: Is Anybody There?](https://dofuswiki.fandom.com/wiki/Is_Anybody_There%3F) | [[Huppermages]], [[Nosilla Budois]] |
+| [DOFUS quest dialogue: Is Anybody There?](https://dofuswiki.fandom.com/wiki/Is_Anybody_There%3F) | [[Class of Nosilla Budois]], [[Huppermages]], [[Nosilla Budois]] |
 | [DOFUS quest dialogue: It's in the Box](https://dofuswiki.fandom.com/wiki/It%27s_in_the_Box) | [[Dimensional Travellers]], [[Xelorium]] |
 | [DOFUS quest dialogue: It's Your Destiny](https://dofuswiki.fandom.com/wiki/It%27s_Your_Destiny) | [[Norrai]] |
 | [DOFUS quest dialogue: Ixnay on the Idnappingkay](https://dofuswiki.fandom.com/wiki/Ixnay_on_the_Idnappingkay) | [[Kanigs]] |
@@ -1794,7 +1796,7 @@ Every web page that the notes cite: 2895 pages on 161 sites. Click a page to ope
 | [DOFUS quest dialogue: The Chokao Case](https://dofuswiki.fandom.com/wiki/The_Chokao_Case) | [[Chokao]], [[Theo Broma]] |
 | [DOFUS quest dialogue: The City of Unspeakable Evil](https://dofuswiki.fandom.com/wiki/The_City_of_Unspeakable_Evil) | [[Dimensional Travellers]], [[Queen of Thieves]] |
 | [DOFUS quest dialogue: The Costs of Fate](https://dofuswiki.fandom.com/wiki/The_Costs_of_Fate) | [[Yor Solismynao]] |
-| [DOFUS quest dialogue: The Dawn Shard](https://dofuswiki.fandom.com/wiki/The_Dawn_Shard) | [[Rob Mirbelec]], [[Sacrier (god)]] |
+| [DOFUS quest dialogue: The Dawn Shard](https://dofuswiki.fandom.com/wiki/The_Dawn_Shard) | [[Rob Mirbelec]], [[Sacrier (god)]], [[The Dawn Shard has a new smith]] |
 | [DOFUS quest dialogue: The Death of My Life](https://dofuswiki.fandom.com/wiki/The_Death_of_My_Life) | [[Livid hearts]] |
 | [DOFUS quest dialogue: The Dofus and the Alchemist](https://dofuswiki.fandom.com/wiki/The_Dofus_and_the_Alchemist) | [[Evil Forest]], [[Otomai]] |
 | [DOFUS quest dialogue: The Dofus Receptacle](https://dofuswiki.fandom.com/wiki/The_Dofus_Receptacle) | [[Pandala]] |
@@ -1835,7 +1837,7 @@ Every web page that the notes cite: 2895 pages on 161 sites. Click a page to ope
 | [DOFUS quest dialogue: Things Will Be Better Before](https://dofuswiki.fandom.com/wiki/Things_Will_Be_Better_Before) | [[Ganymede]], [[Martalo]], [[Zaaps]] |
 | [DOFUS quest dialogue: Thomahon's Blessing](https://dofuswiki.fandom.com/wiki/Thomahon%27s_Blessing) | [[Frigost Island]] |
 | [DOFUS quest dialogue: Three Hearts, One King](https://dofuswiki.fandom.com/wiki/Three_Hearts%2C_One_King) | [[Osavora]], [[Rhoarim]] |
-| [DOFUS quest dialogue: Time Theft](https://dofuswiki.fandom.com/wiki/Time_Theft_%28Quest%29) | [[Danathor]], [[Huppermages]], [[Vil Smisse]] |
+| [DOFUS quest dialogue: Time Theft](https://dofuswiki.fandom.com/wiki/Time_Theft_%28Quest%29) | [[Danathor]], [[Huppermages]], [[The Dawn Shard has a new smith]], [[Vil Smisse]] |
 | [DOFUS quest dialogue: Time to Die](https://dofuswiki.fandom.com/wiki/Time_to_Die) | [[Missiz Freezz]], [[Sylargh]] |
 | [DOFUS quest dialogue: To the Last Sigh](https://dofuswiki.fandom.com/wiki/To_the_Last_Sigh) | [[Kitsous]], [[Koumiho]] |
 | [DOFUS quest dialogue: Tot's Ring](https://dofuswiki.fandom.com/wiki/Tot%27s_Ring) | [[Sram (god)]] |
@@ -1898,7 +1900,7 @@ Every web page that the notes cite: 2895 pages on 161 sites. Click a page to ope
 | [Krosmoz wiki FR: Aguabrial](https://krosmoz.fandom.com/fr/wiki/Aguabrial) | [[Aguabrial]] |
 | [Krosmoz FR wiki: Aiguille](https://krosmoz.fandom.com/fr/wiki/Aiguille) | [[Aiguille]] |
 | [Krosmoz FR wiki: Alibert](https://krosmoz.fandom.com/fr/wiki/Alibert) | [[Alibert]], [[Emelka]], [[How long before season 1 Alibert retired]], [[Jason]], [[Year Az and Yugo were found]], [[Yugo is entrusted to Alibert]] |
-| [Krosmoz wiki FR: Allisterine](https://krosmoz.fandom.com/fr/wiki/Allisterine) | [[Allisterine]], [[When the Eliocalypse happens]] |
+| [Krosmoz wiki FR: Allisterine](https://krosmoz.fandom.com/fr/wiki/Allisterine) | [[Allisteria]], [[Allisterine]], [[When the Eliocalypse happens]] |
 | [Krosmoz wiki FR: Amakna](https://krosmoz.fandom.com/fr/wiki/Amakna) | [[Amakna]] |
 | [Krosmoz FR wiki: Amalia Sheran Sharm](https://krosmoz.fandom.com/fr/wiki/Amalia_Sheran_Sharm) | [[Amalia Sheran Sharm]], [[Amalia's age in season 2]], [[Feuille]], [[Year of the end of Ogrest's Chaos]] |
 | [Krosmoz wiki FR: Amayiro](https://krosmoz.fandom.com/fr/wiki/Amayiro) | [[Amayiro]] |
@@ -2424,7 +2426,7 @@ Every web page that the notes cite: 2895 pages on 161 sites. Click a page to ope
 | [WAKFU Fandom: White Dimension](https://wakfu.fandom.com/wiki/White_Dimension) | [[Qilby]] |
 | [English WAKFU wiki: Xelors](https://wakfu.fandom.com/wiki/Xelor) | [[Xelors]] |
 | [Wakfu wiki (EN): Yugo](https://wakfu.fandom.com/wiki/Yugo) | [[Arrival in the ruined Ingloriom]], [[Gods' fate]], [[Oropo]], [[Qilby]], [[Yugo]] |
-| [Ankama timeline board, photo 2](https://wakfu.fandom.com/zh/wiki/Timeline) | [[Adoption of Homar Cherif]], [[Adventure of Nomekop]], [[Alibert tells the Ogrest legend]], [[Ankama timeline board]], [[Arrival of the first adventurers]], [[Arrival of the Mechasms]], [[Birth of Amalia]], [[Birth of Bolgrot]], [[Birth of Cleophee]], [[Birth of Evangelyne]], [[Birth of Goultard]], [[Birth of Joris Jurgen]], [[Birth of Kriss la Krass]], [[Birth of Noximilien]], [[Birth of Percedal]], [[Birthdays]], [[Births of Ruel and Alibert]], [[Capture of Uk'Not'Allag]], [[Coronation of Allister]], [[Crail joins the Guardians]], [[Crail takes a Dofus from Dark Vlad]], [[Creation of the Primordial Dofus]], [[Creation of the Tormentor]], [[Creation of the World of Ten]], [[Crimson Dawn]], [[Dathura leaves Aguabrial]], [[Death of Allister]], [[Death of Dardondakal]], [[Death of Grougaloragran]], [[Death of Karibd]], [[Death of Nox]], [[Death of Nox's Family]], [[Death of Percedal]], [[Death of Solar]], [[Deaths of Bolgrot and Rykke Errel]], [[Devastation of the Eliatrope planet]], [[Disappearance of Bonta and Brakmar]], [[Disappearance of Lethaline Sigisbul]], [[Djaul captures Jiva]], [[Dreggon invasion of Amakna]], [[Eliatrope Exodus]], [[End of the Long Descendre]], [[Events of Remington and Maskemane]], [[Exile of the Porkass]], [[Fallanster carries the shackles to Astrub]], [[Firefoux's adventure]], [[First invasion of the Shushus]], [[Flight of the Eliatrope Children to Emrub]], [[Foggernauts discover Stasis]], [[Founding of Bonta]], [[Founding of Brakmar]], [[Founding of the Guardians Brotherhood]], [[Founding of the Vili Colony]], [[Freezing of Frigost]], [[Gods and demons pact]], [[Goultard becomes Dark Vlad]], [[Hands of Eniripsa quest]], [[Harebourg stops time on Frigost]], [[Homar Cherif turns evil]], [[Issering kills Count Saverne]], [[Jiva succeeds Solar]], [[Justice Knight story in WAKFU Heroes]], [[Kabrok becomes the Black Crow]], [[Karibd and Silar find an Eliatrope book]], [[Karibd and Silar open a portal to Shukrute]], [[Kerubim tells Joris his adventures]], [[Kriss Krass starts in Gobbowl]], [[Maimane seals the wicked emotions]], [[Nora's Plea]], [[Nox's Discovery of the Eliacube]], [[Ogrest reunites the six Dofus]], [[Ogrest sets out for the Dofus]], [[Ogrest's Chaos]], [[Pandhravan's adventure in Pandala]], [[Percimol's adventure]], [[Possession of Lukryh Leuk]], [[Pym Eoliath's adventure]], [[Qilby's First Imprisonment]], [[Qilby's Release]], [[Qilby's Second Imprisonment]], [[Raval founds the Rogue clan]], [[Reactivation of the Eliacube]], [[Rebirth of Grougaloragran and Chibi]], [[Rebirth of Yugo and Adamai]], [[Rediscovery of Frigost]], [[Return of Percedal]], [[Return of the Foggernauts]], [[Rosal cures Silouate]], [[Rushu's fratricide]], [[Rushu's invasion of the Crimson Claws]], [[Sack of Gisgoul]], [[Sacrier's ascension]], [[Second Crimson Dawn]], [[Second Mechasm War]], [[Shadofang reaches Forfut Village]], [[Shakapark adventure on Oma Island]], [[Shushu Invasion of Amakna]], [[Silas and the Tears of Blood]], [[Silouate ravages the fields]], [[Silvosse turns lumberjacks into Treechnids]], [[Soft Oak saves Feuille]], [[Start of the DOFUS MMORPG]], [[Start of the Era of Wakfu]], [[Start of the WAKFU MMORPG]], [[Story of Brumen Tinctorias]], [[Story of Les Kamas de la soif]], [[Tenebre becomes the Black Knight]], [[Theft of Orgonax's Heart]], [[Theft of the Primordial Dofus]], [[Uk'Not'Allag escapes Amakna prison]], [[Ulgrude declares his love to Jiva]], [[Ulgrude succeeds Menalt]], [[Wabbit invasion of Lenald Island]], [[When the Foggernauts came back]], [[Which Eliatrope Dofus is Grougaloragran's]], [[Year 0]], [[Yugo is entrusted to Alibert]], [[Yugo's Coronation]], [[Zatoishwan's adventure]] |
+| [Ankama timeline board, photo 2](https://wakfu.fandom.com/zh/wiki/Timeline) | [[Adoption of Homar Cherif]], [[Adventure of Nomekop]], [[Alibert tells the Ogrest legend]], [[Ankama timeline board]], [[Arrival of the first adventurers]], [[Arrival of the Mechasms]], [[Birth of Amalia]], [[Birth of Bolgrot]], [[Birth of Cleophee]], [[Birth of Evangelyne]], [[Birth of Goultard]], [[Birth of Joris Jurgen]], [[Birth of Kriss la Krass]], [[Birth of Noximilien]], [[Birth of Percedal]], [[Birthdays]], [[Births of Ruel and Alibert]], [[Capture of Uk'Not'Allag]], [[Coronation of Allister]], [[Crail joins the Guardians]], [[Crail takes a Dofus from Dark Vlad]], [[Creation of the Primordial Dofus]], [[Creation of the Tormentor]], [[Creation of the World of Ten]], [[Crimson Dawn]], [[Dathura leaves Aguabrial]], [[Death of Allister]], [[Death of Dardondakal]], [[Death of Grougaloragran]], [[Death of Karibd]], [[Death of Nox]], [[Death of Nox's Family]], [[Death of Percedal]], [[Death of Solar]], [[Deaths of Bolgrot and Rykke Errel]], [[Devastation of the Eliatrope planet]], [[Disappearance of Bonta and Brakmar]], [[Disappearance of Lethaline Sigisbul]], [[Djaul captures Jiva]], [[Dreggon invasion of Amakna]], [[Eliatrope Exodus]], [[End of the Long Descendre]], [[Events of Remington and Maskemane]], [[Exile of the Porkass]], [[Fallanster carries the shackles to Astrub]], [[Firefoux's adventure]], [[First invasion of the Shushus]], [[Flight of the Eliatrope Children to Emrub]], [[Foggernauts discover Stasis]], [[Founding of Bonta]], [[Founding of Brakmar]], [[Founding of the Guardians Brotherhood]], [[Founding of the Vili Colony]], [[Freezing of Frigost]], [[Gods and demons pact]], [[Goultard becomes Dark Vlad]], [[Hands of Eniripsa quest]], [[Harebourg stops time on Frigost]], [[Homar Cherif turns evil]], [[Issering kills Count Saverne]], [[Jiva succeeds Solar]], [[Justice Knight story in WAKFU Heroes]], [[Kabrok becomes the Black Crow]], [[Karibd and Silar find an Eliatrope book]], [[Karibd and Silar open a portal to Shukrute]], [[Kerubim tells Joris his adventures]], [[Kriss Krass starts in Gobbowl]], [[Maimane seals the wicked emotions]], [[Nora's Plea]], [[Nox's Discovery of the Eliacube]], [[Ogrest reunites the six Dofus]], [[Ogrest sets out for the Dofus]], [[Ogrest's Chaos]], [[Pandhravan's adventure in Pandala]], [[Percimol's adventure]], [[Possession of Lukryh Leuk]], [[Pym Eoliath's adventure]], [[Qilby's First Imprisonment]], [[Qilby's Release]], [[Qilby's Second Imprisonment]], [[Raval founds the Rogue clan]], [[Reactivation of the Eliacube]], [[Rebirth of Grougaloragran and Chibi]], [[Rebirth of Yugo and Adamai]], [[Rediscovery of Frigost]], [[Return of Percedal]], [[Return of the Foggernauts]], [[Rosal cures Silouate]], [[Rushu's fratricide]], [[Rushu's invasion of the Crimson Claws]], [[Sack of Gisgoul]], [[Sacrier's ascension]], [[Second Crimson Dawn]], [[Second Mechasm War]], [[Shadofang reaches Forfut Village]], [[Shakapark adventure on Oma Island]], [[Shushu Invasion of Amakna]], [[Silas and the Tears of Blood]], [[Silouate ravages the fields]], [[Silvosse turns lumberjacks into Treechnids]], [[Soft Oak saves Feuille]], [[Start of the DOFUS MMORPG]], [[Start of the Era of Wakfu]], [[Start of the WAKFU MMORPG]], [[Story of Brumen Tinctorias]], [[Story of Les Kamas de la soif]], [[Tenebre becomes the Black Knight]], [[Theft of Orgonax's Heart]], [[Theft of the Primordial Dofus]], [[Uk'Not'Allag escapes Amakna prison]], [[Ulgrude declares his love to Jiva]], [[Ulgrude succeeds Menalt]], [[Wabbit invasion of Lenald Island]], [[When the Foggernauts came back]], [[Which Eliatrope Dofus is Grougaloragran's]], [[Year 0]], [[Years when Bonta and Brakmar were gone]], [[Yugo is entrusted to Alibert]], [[Yugo's Coronation]], [[Zatoishwan's adventure]] |
 
 ## wakfu.wiki.gg
 
@@ -2640,6 +2642,7 @@ Every web page that the notes cite: 2895 pages on 161 sites. Click a page to ope
 | [DOFUS forum: Dofus moves to Ankama's management (read as a search excerpt)](https://www.dofus.com/en/forum/1096-nomarow-%D0%BD%D0%B8%D0%B3%D1%80%D1%83%D1%81%D1%82/238456-%D0%B4%D0%BE%D1%84%D1%83%D1%81-%D0%BF%D0%B5%D1%80%D0%B5%D1%85%D0%BE%D0%B4%D0%B8%D1%82-%D0%BF%D0%BE%D0%B4-%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8-ankama) | [[Mail.Ru Group]] |
 | [https://www.dofus.com/en/forum/2-general-discussion/319789-keeping-track-story](https://www.dofus.com/en/forum/2-general-discussion/319789-keeping-track-story) | [[N was retconned out of the canon]], [[The Dofus manga as the cause of timeline errors]] |
 | [DOFUS forum, 2016](https://www.dofus.com/en/forum/2-general-discussion/322216-can-i-subscribe-dofus-magazine) | [[Dofus Mag]] |
+| [DOFUS forum: the Updater goes away, 2019-10-29](https://www.dofus.com/en/forum/2-general-discussion/335888-dofus-updater-going-away) | [[DOFUS in Russian (Mail.Ru)]] |
 | [DOFUS news: DOFUS on Unity, artistic direction](https://www.dofus.com/en/mmorpg/news/announcements/1713040-dofus-unity-artistic-direction) | [[Dofus 3]], [[Lorko]] |
 | [DOFUS news: the Krosmoz exhibition in Annecy](https://www.dofus.com/en/mmorpg/news/announcements/1767751-krosmoz-annecy-ankama-sketch-saga) | [[Krosmoz 25th Anniversary Artbook]] |
 | [26 June 2012](https://www.dofus.com/en/mmorpg/news/announcements/290216-dofus-mag-1-available-now) | [[Dofus Mag]] |
@@ -2650,7 +2653,7 @@ Every web page that the notes cite: 2895 pages on 161 sites. Click a page to ope
 | [DOFUS devblog: The Four Horsemen of the Eliocalypse](https://www.dofus.com/en/mmorpg/news/devblog/tickets/1071584-devblog-four-horsemen-eliocalypse) | [[Ankama team on the first Eliocalypse chapter]], [[DOFUS starts the temporal anomalies]], [[Eliocalypse]] |
 | [DOFUS devblog: A New Day for Pandala](https://www.dofus.com/en/mmorpg/news/devblog/tickets/1200540-new-day-pandala) | [[Pandala]], [[Pandala Island Rework]] |
 | [DOFUS devblog: Valonia & Forgelances](https://www.dofus.com/en/mmorpg/news/devblog/tickets/1539740-valonia-forgelances) | [[Albuera]], [[Forgelances]], [[Gigantic lance splits Valonia]], [[Valonia enters the World of Twelve]], [[When the Forgelances settled Albuera]] |
-| [DOFUS devblog: A Guide to the Wonders of Vulkania](https://www.dofus.com/en/mmorpg/news/devblog/tickets/160316-guide-wonders-vulkania) | [[Grozilla and Grasmera devastate Kwismas Island]] |
+| [DOFUS devblog: A Guide to the Wonders of Vulkania](https://www.dofus.com/en/mmorpg/news/devblog/tickets/160316-guide-wonders-vulkania) | [[Grozilla and Grasmera devastate Kwismas Island]], [[Year the two dragons wrecked Kwismas Island]] |
 | [DOFUS devblog: DOFUS Unity](https://www.dofus.com/en/mmorpg/news/devblog/tickets/1620591-dofus-unity-world-twelve-coming-life) | [[DOFUS 3 moves to Unity]] |
 | [DOFUS devblog: Update 3.2: Osavora](https://www.dofus.com/en/mmorpg/news/devblog/tickets/1764037-update-3-2-osavora-osamodas-divine-dimension) | [[Ankama team on what a divine dimension is]], [[Ingloriom]], [[Osavora]], [[Osavora's seasons fall out of sync]] |
 | [DOFUS devblog: The Secrets of the Almanax](https://www.dofus.com/en/mmorpg/news/devblog/tickets/311755-secrets-almanax) | [[The Almanax brings the Meridia]] |
@@ -3072,7 +3075,7 @@ Every web page that the notes cite: 2895 pages on 161 sites. Click a page to ope
 | [VK Play: heroic server, 2012-04-05](https://vkplay.ru/media/news/igrokam_dofus_otkryli_dostup_k_serveru_otu_mustam/) | [[Mail.Ru Group]] |
 | [VK Play: update 2.6.0, 2012-04-04](https://vkplay.ru/media/news/na_servera_dofus_ustanovili_ocherednoe_obnovlenie/) | [[Mail.Ru Group]] |
 | [VK Play: closed test begins, 2011-10-19](https://vkplay.ru/media/news/nachinaetsja_zakrytoe_testirovanie_onlajn_igry_dofus/) | [[Mail.Ru Group]] |
-| [VK Play: launch today, 2011-12-13](https://vkplay.ru/media/news/segodnja_sostoitsja_zapusk_russkoj_versii_dofus/) | [[Mail.Ru Group]] |
+| [VK Play: launch today, 2011-12-13](https://vkplay.ru/media/news/segodnja_sostoitsja_zapusk_russkoj_versii_dofus/) | [[DOFUS in Russian (Mail.Ru)]], [[Mail.Ru Group]] |
 
 ## afjv.com
 
@@ -3206,6 +3209,13 @@ Every web page that the notes cite: 2895 pages on 161 sites. Click a page to ope
 |---|---|
 | [Game Developer: Ankama interview, 2009](https://www.gamedeveloper.com/game-platforms/interview-ankama-talks-i-dofus-i-animation-subscribers) | [[Camille Chafer]] |
 | [Game Developer: Ankama Q&A, 2008-04-17](https://www.gamedeveloper.com/game-platforms/q-a-ankama-discusses-i-dofus-arena-wakfu-i-) | [[Ankama]] |
+
+## gamer.ru
+
+| Page | Cited in |
+|---|---|
+| [Gamer.ru: Mail.Ru about the localisation, 2011-10-11](https://gamer.ru/dofus/nemnogo-o-lokalizatsii) | [[DOFUS in Russian (Mail.Ru)]] |
+| [Gamer.ru: post by Mail.Ru, with comments](https://www.gamer.ru/ru/p/legendarnaya-online-igra-dofus-teper-i-v-rossii-GEbHZfk0tVBJr) | [[Mail.Ru Group]] |
 
 ## jeuvideo.afjv.com
 
@@ -3479,6 +3489,12 @@ Every web page that the notes cite: 2895 pages on 161 sites. Click a page to ope
 |---|---|
 | [http://www.dofus-la-serie.com/fr](http://www.dofus-la-serie.com/fr) | [[Dofus - The Treasures of Kerubim]] |
 
+## dofus-lumen.ucoz.ru
+
+| Page | Cited in |
+|---|---|
+| [Guild Люмен: characters of DOFUS](http://dofus-lumen.ucoz.ru/index/nps_dofusa/0-87) | [[DOFUS in Russian (Mail.Ru)]] |
+
 ## eurogamer.de
 
 | Page | Cited in |
@@ -3539,12 +3555,6 @@ Every web page that the notes cite: 2895 pages on 161 sites. Click a page to ope
 |---|---|
 | [Game Informer, 2011-12-21](https://www.gameinformer.com/games/wakfu/b/pc/archive/2011/12/21/square-enix-announces-wakfu-open-beta-date.aspx) | [[Square Enix]] |
 
-## gamer.ru
-
-| Page | Cited in |
-|---|---|
-| [Gamer.ru: post by Mail.Ru, with comments](https://www.gamer.ru/ru/p/legendarnaya-online-igra-dofus-teper-i-v-rossii-GEbHZfk0tVBJr) | [[Mail.Ru Group]] |
-
 ## gamespress.com
 
 | Page | Cited in |
@@ -3603,7 +3613,7 @@ Every web page that the notes cite: 2895 pages on 161 sites. Click a page to ope
 
 | Page | Cited in |
 |---|---|
-| [Igromania: Dofus in Russia](https://www.igromania.ru/article/19927/Dofus._Legendarnaya_vselennaya_otnyne_i_v_Rossii.html) | [[Mail.Ru Group]] |
+| [Igromania: Dofus in Russia](https://www.igromania.ru/article/19927/Dofus._Legendarnaya_vselennaya_otnyne_i_v_Rossii.html) | [[DOFUS in Russian (Mail.Ru)]], [[Mail.Ru Group]] |
 
 ## imdb.com
 
@@ -3658,6 +3668,12 @@ Every web page that the notes cite: 2895 pages on 161 sites. Click a page to ope
 | Page | Cited in |
 |---|---|
 | [Source](https://littlebiganimation.eu/ankama-transmedia-anthony-roux-1372) | [[Tot on not telling a story twice]], [[Tot on the ten-metre timeline]], [[Tot's talk at Annecy 2016]] |
+
+## lurkmore.media
+
+| Page | Cited in |
+|---|---|
+| [Lurkmore: Вуглускр](https://lurkmore.media/%D0%92%D1%83%D0%B3%D0%BB%D1%83%D1%81%D0%BA%D1%80) | [[DOFUS in Russian (Mail.Ru)]] |
 
 ## mangaupdates.com
 
@@ -3753,7 +3769,7 @@ Every web page that the notes cite: 2895 pages on 161 sites. Click a page to ope
 
 | Page | Cited in |
 |---|---|
-| [Wikipedia RU: Dofus](https://ru.wikipedia.org/wiki/Dofus) | [[DOFUS (MMORPG)]], [[Mail.Ru Group]] |
+| [Wikipedia RU: Dofus](https://ru.wikipedia.org/wiki/Dofus) | [[DOFUS (MMORPG)]], [[DOFUS in Russian (Mail.Ru)]], [[Mail.Ru Group]] |
 
 ## senscritique.com
 
@@ -3888,6 +3904,7 @@ Mostly texts from the game files, which have no web page of their own. `through 
 | Source | Link | Cited in |
 |---|---|---|
 | [[Almanax - Every Day of the Year\|Almanax, 23 Javian]] | through its note | [[Children of Emrub]] |
+| [[Almanax - Every Day of the Year\|Almanax, 4 Junssidor]] | through its note | [[Allisteria]] |
 | [[Ankama timeline board]] | through its note | [[Boufbowl (comic)]], [[Dofus Arena (manga)]], [[Dofus Quest]], [[Hyrkul le tendancieux]], [[Islands of Wakfu]], [[Maskemane (comic)]], [[Ogrest the Legend]], [[Pandala (comic)]], [[Remington (comic)]], [[Shak Shaka]], [[Wakfu Tears of Blood]] |
 | [[Ankama timeline board]], photo 1 | through its note | [[Arrival of the first adventurers]], [[Arrival of the Mechasms]], [[Birth of Goultard]], [[Creation of the Primordial Dofus]], [[Creation of the World of Ten]], [[Devastation of the Eliatrope planet]], [[Eliatrope Exodus]], [[Flight of the Eliatrope Children to Emrub]], [[Founding of the Vili Colony]], [[Gods and demons pact]], [[Nora's Plea]], [[Qilby's First Imprisonment]], [[Reactivation of the Eliacube]], [[Rushu's fratricide]], [[Second Mechasm War]], [[Theft of Orgonax's Heart]], [[Yugo's Coronation]] |
 | [[Ankama timeline board]], photo 2 | through its note | [[Birth of Bolgrot]], [[Crimson Dawn]], [[Dathura leaves Aguabrial]], [[Death of Dardondakal]], [[Death of Solar]], [[Deaths of Bolgrot and Rykke Errel]], [[Disappearance of Bonta and Brakmar]], [[Djaul captures Jiva]], [[End of the Long Descendre]], [[Exile of the Porkass]], [[First invasion of the Shushus]], [[Founding of Bonta]], [[Founding of Brakmar]], [[Founding of the Guardians Brotherhood]], [[Goultard becomes Dark Vlad]], [[Jiva succeeds Solar]], [[Karibd and Silar find an Eliatrope book]], [[Karibd and Silar open a portal to Shukrute]], [[Maimane seals the wicked emotions]], [[Possession of Lukryh Leuk]], [[Raval founds the Rogue clan]], [[Rosal cures Silouate]], [[Sacrier's ascension]], [[Shadofang reaches Forfut Village]], [[Silouate ravages the fields]], [[Silvosse turns lumberjacks into Treechnids]], [[Soft Oak saves Feuille]], [[Ulgrude declares his love to Jiva]], [[Ulgrude succeeds Menalt]], [[Year 0]] |
@@ -3977,6 +3994,181 @@ Mostly texts from the game files, which have no web page of their own. `through 
 | DOFUS 1.24 (July 2008) game text, spells named after Djaul (no description of where they are used) | **missing** | [[Djaul]] |
 | DOFUS 1.24 (July 2008) game text, spells named after Hécate (no description of where they are used) | **missing** | [[Hecate]] |
 | DOFUS 1.24 (July 2008) game text, spells named after Silouate (no description of where they are used) | **missing** | [[Silouate]] |
+| DOFUS 2.7.6 (August 2012) game text in Russian (Mail.Ru), compared with the French and English (game files, no web page) | game files, no web page | [[Akornaddict the Squirrel]], [[Allisteria]], [[Asselo]], [[Assembly of the Protectors of the Months]], [[Az le Tech]], [[Bearendizer]], [[Bob the Enutrof]], [[Captain Haddock'n'roll]], [[Daggero]], [[Discovery of Vulkania]], [[Dremoan]], [[Dyhas]], [[Flasho]], [[Fuji Snowfoux]], [[Herdegrize]], [[Jeff Stobbs]], [[Kolosso]], [[Kroula]], [[Marzwel the Goblin]], [[Mastoslob]], [[Mister Penguin]], [[Musha the Oni]], [[Nomarow Transplent]], [[Pirate Bhey]], [[Rok Gnorok]], [[Santho family]], [[Stellia Blutzell]], [[Sylpester]], [[Terra Bitya]], [[The Masked Avenger]], [[The YeCh'Ti]], [[Tyler Dendur]], [[Vinnie the Bearbarian]], [[Xephires]], [[Zam Bono]] |
+| DOFUS 2.7.6 (August 2012) game text, book of the class Eniripsa (game files, no web page) | game files, no web page | [[Eniripsa (god)]] |
+| DOFUS 2.7.6 (August 2012) game text, book of the class Osamodas (game files, no web page) | game files, no web page | [[Osamodas (god)]] |
+| DOFUS 2.7.6 (August 2012) game text, book of the class Sadida (game files, no web page) | game files, no web page | [[Sadidas]] |
+| DOFUS 2.7.6 (August 2012) game text, book “A flash of lightning, a flashing scythe” (game files, no web page) | game files, no web page | [[Ulgrude]] |
+| DOFUS 2.7.6 (August 2012) game text, book “Dhyas' Journal” (game files, no web page) | game files, no web page | [[Dyhas]], [[Sakai Island]] |
+| DOFUS 2.7.6 (August 2012) game text, book “ENIRIPSA” (game files, no web page) | game files, no web page | [[Eniripsa (god)]] |
+| DOFUS 2.7.6 (August 2012) game text, book “ENUTROF” (game files, no web page) | game files, no web page | [[Enutrof (god)]] |
+| DOFUS 2.7.6 (August 2012) game text, book “Extracts from a Frigostian song” (game files, no web page) | game files, no web page | [[Frigost Island]] |
+| DOFUS 2.7.6 (August 2012) game text, book “Extracts from the Guide Broutard” (game files, no web page) | game files, no web page | [[Frigost Island]] |
+| DOFUS 2.7.6 (August 2012) game text, book “FECA” (game files, no web page) | game files, no web page | [[Feca (god)]] |
+| DOFUS 2.7.6 (August 2012) game text, book “First Kwismas Carol” (game files, no web page) | game files, no web page | [[Father Kwismas]] |
+| DOFUS 2.7.6 (August 2012) game text, book “Fourth Kwismas Carol” (game files, no web page) | game files, no web page | [[Father Kwismas]] |
+| DOFUS 2.7.6 (August 2012) game text, book “How to Travel Without Ever Losing Your Way” (game files, no web page) | game files, no web page | [[Kwismas Island]], [[Moon (monkey)]] |
+| DOFUS 2.7.6 (August 2012) game text, book “Missing Page” (game files, no web page) | game files, no web page | [[Dyhas]], [[Sakai Island]] |
+| DOFUS 2.7.6 (August 2012) game text, book “N's Memoirs” (game files, no web page) | game files, no web page | [[N]] |
+| DOFUS 2.7.6 (August 2012) game text, book “OSAMODAS” (game files, no web page) | game files, no web page | [[Osamodas (god)]] |
+| DOFUS 2.7.6 (August 2012) game text, book “Project Vulkania” (game files, no web page) | game files, no web page | [[Discovery of Vulkania]] |
+| DOFUS 2.7.6 (August 2012) game text, book “Prophets, Cults and Faith” (game files, no web page) | game files, no web page | [[Acidrik Fenlapanse]], [[Divine faith]] |
+| DOFUS 2.7.6 (August 2012) game text, book “SACRIER” (game files, no web page) | game files, no web page | [[Sacrier (god)]] |
+| DOFUS 2.7.6 (August 2012) game text, book “SADIDA” (game files, no web page) | game files, no web page | [[Sadida (god)]] |
+| DOFUS 2.7.6 (August 2012) game text, book “SRAM” (game files, no web page) | game files, no web page | [[Sram (god)]] |
+| DOFUS 2.7.6 (August 2012) game text, book “The Crimson Dawn (part 2)” (game files, no web page) | game files, no web page | [[Hyrkul]] |
+| DOFUS 2.7.6 (August 2012) game text, book “The Greatest Adventure of All Time” (game files, no web page) | game files, no web page | [[Herdegrize]], [[Jeff Stobbs]] |
+| DOFUS 2.7.6 (August 2012) game text, book “The Legend of Grozilla and Grasmera” (game files, no web page) | game files, no web page | [[Discovery of Vulkania]], [[Grozilla]] |
+| DOFUS 2.7.6 (August 2012) game text, book “The Legend of Rykke Errel” (game files, no web page) | game files, no web page | [[Rykke Errel]] |
+| DOFUS 2.7.6 (August 2012) game text, book “The Notes of Mitsu, Bontarian Scout” (game files, no web page) | game files, no web page | [[Frigost Island]] |
+| DOFUS 2.7.6 (August 2012) game text, book “The Wakfu” (game files, no web page) | game files, no web page | [[Wakfu]] |
+| DOFUS 2.7.6 (August 2012) game text, book “Wanted | **missing** | [[Nileza]] |
+| DOFUS 2.7.6 (August 2012) game text, book “XELOR” (game files, no web page) | game files, no web page | [[Xelor (god)]] |
+| DOFUS 2.7.6 (August 2012) game text, books on the care of the Madreggon and the Croum (game files, no web page) | game files, no web page | [[Pet plague of 463]] |
+| DOFUS 2.7.6 (August 2012) game text, books “The Protectors of the Months” and “The Crimson Dawn (part 2)” (game files, no web page) | game files, no web page | [[Raval]] |
+| DOFUS 2.7.6 (August 2012) game text, description of the class Rogue (game files, no web page) | game files, no web page | [[Rogues]], [[Smisse family]] |
+| DOFUS 2.7.6 (August 2012) game text, description of the item “A copy of the Santho family dossier” (game files, no web page) | game files, no web page | [[Santho family]] |
+| DOFUS 2.7.6 (August 2012) game text, description of the item “A Letter from Tyler Dendur” (game files, no web page) | game files, no web page | [[Tyler Dendur]] |
+| DOFUS 2.7.6 (August 2012) game text, description of the item “Az le Tech's Cursed Treasure” (game files, no web page) | game files, no web page | [[Az le Tech]] |
+| DOFUS 2.7.6 (August 2012) game text, description of the item “Bearendizer's Belt” (game files, no web page) | game files, no web page | [[Bearendizer]] |
+| DOFUS 2.7.6 (August 2012) game text, description of the item “Bilby” (game files, no web page) | game files, no web page | [[Bilby]] |
+| DOFUS 2.7.6 (August 2012) game text, description of the item “Creashun Powder” (game files, no web page) | game files, no web page | [[Silouate]] |
+| DOFUS 2.7.6 (August 2012) game text, description of the item “Daggero's Loincloth” (game files, no web page) | game files, no web page | [[Daggero]] |
+| DOFUS 2.7.6 (August 2012) game text, description of the item “Daggero's Staff” (game files, no web page) | game files, no web page | [[Daggero]] |
+| DOFUS 2.7.6 (August 2012) game text, description of the item “Danathor's Belt” (game files, no web page) | game files, no web page | [[Danathor]] |
+| DOFUS 2.7.6 (August 2012) game text, description of the item “Danathor's Helmet” (game files, no web page) | game files, no web page | [[Danathor]] |
+| DOFUS 2.7.6 (August 2012) game text, description of the item “Doggona Rope” (game files, no web page) | game files, no web page | [[Goultard]] |
+| DOFUS 2.7.6 (August 2012) game text, description of the item “Eliatrope Fantasy” (game files, no web page) | game files, no web page | [[Eliatropes]] |
+| DOFUS 2.7.6 (August 2012) game text, description of the item “Enormous Fang” (game files, no web page) | game files, no web page | [[Grozilla]] |
+| DOFUS 2.7.6 (August 2012) game text, description of the item “Forecasting Kralove” (game files, no web page) | game files, no web page | [[Kraloves]] |
+| DOFUS 2.7.6 (August 2012) game text, description of the item “Frigostian Soap” (game files, no web page) | game files, no web page | [[Tyler Dendur]] |
+| DOFUS 2.7.6 (August 2012) game text, description of the item “Fuji Snowfoux Ring” (game files, no web page) | game files, no web page | [[Fuji Snowfoux]] |
+| DOFUS 2.7.6 (August 2012) game text, description of the item “Hail Cape” (game files, no web page) | game files, no web page | [[Ax]] |
+| DOFUS 2.7.6 (August 2012) game text, description of the item “Ice Kama” (game files, no web page) | game files, no web page | [[Frigost Island]] |
+| DOFUS 2.7.6 (August 2012) game text, description of the item “Kat Cap” (game files, no web page) | game files, no web page | [[Katar]] |
+| DOFUS 2.7.6 (August 2012) game text, description of the item “Klime's Great Boots” (game files, no web page) | game files, no web page | [[Klime]] |
+| DOFUS 2.7.6 (August 2012) game text, description of the item “Kolosso Fabric” (game files, no web page) | game files, no web page | [[Kolosso]] |
+| DOFUS 2.7.6 (August 2012) game text, description of the item “Kolosso Ring” (game files, no web page) | game files, no web page | [[Kolosso]] |
+| DOFUS 2.7.6 (August 2012) game text, description of the item “Longevity Potion” (game files, no web page) | game files, no web page | [[Nileza]] |
+| DOFUS 2.7.6 (August 2012) game text, description of the item “Ogrine Seeker” (game files, no web page) | game files, no web page | [[Ogrines]], [[Otomai]] |
+| DOFUS 2.7.6 (August 2012) game text, description of the item “Red Necklace” (game files, no web page) | game files, no web page | [[Daggero]] |
+| DOFUS 2.7.6 (August 2012) game text, description of the item “Retchual Rope” (game files, no web page) | game files, no web page | [[Masqueraiders]] |
+| DOFUS 2.7.6 (August 2012) game text, description of the item “Sakai Nugget Fragment” (game files, no web page) | game files, no web page | [[Sakai Island]] |
+| DOFUS 2.7.6 (August 2012) game text, description of the item “Sinuous Amulet” (game files, no web page) | game files, no web page | [[Frigost Island]] |
+| DOFUS 2.7.6 (August 2012) game text, description of the item “Sleet Amulet” (game files, no web page) | game files, no web page | [[Frigost Island]] |
+| DOFUS 2.7.6 (August 2012) game text, description of the item “Soryo Snowfoux Ear” (game files, no web page) | game files, no web page | [[Fuji Snowfoux]] |
+| DOFUS 2.7.6 (August 2012) game text, description of the item “Stunted Rat Meat” (game files, no web page) | game files, no web page | [[Otomai Island]] |
+| DOFUS 2.7.6 (August 2012) game text, description of the item “The Wakfu” (game files, no web page) | game files, no web page | [[Wakfu]] |
+| DOFUS 2.7.6 (August 2012) game text, description of the item “Thousand Shield” (game files, no web page) | game files, no web page | [[World of Twelve]] |
+| DOFUS 2.7.6 (August 2012) game text, description of the item “Youllbea Mantle” (game files, no web page) | game files, no web page | [[Goultard]] |
+| DOFUS 2.7.6 (August 2012) game text, descriptions of the items of Jack (game files, no web page) | game files, no web page | [[Fuji Snowfoux]] |
+| DOFUS 2.7.6 (August 2012) game text, descriptions of the items of Ougicle (game files, no web page) | game files, no web page | [[Ougicle]] |
+| DOFUS 2.7.6 (August 2012) game text, quest “Hot P.A.N.T.S.” (game files, no web page) | game files, no web page | [[Sylpester]] |
+| DOFUS 2.7.6 (August 2012) game text, quest “Strange Encounter of the First Kind” (game files, no web page) | game files, no web page | [[Xephires]] |
+| DOFUS 2.7.6 (August 2012) game text, quest “Zam to the Slaughter” (game files, no web page) | game files, no web page | [[Zam Bono]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Acidrik Gutsplitter (game files, no web page) | game files, no web page | [[Acidrik Fenlapanse]], [[Herdegrize]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Al Ive (game files, no web page) | game files, no web page | [[Frigost Island]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Alberta Borida (game files, no web page) | game files, no web page | [[Foggernauts]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Allisteria (game files, no web page) | game files, no web page | [[Allisteria]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Amayiro (game files, no web page) | game files, no web page | [[Xephires]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Asselo (game files, no web page) | game files, no web page | [[Asselo]], [[Kallishindri]], [[Nileza]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Babali (game files, no web page) | game files, no web page | [[Masqueraiders]], [[Zam Bono]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Bambelle (game files, no web page) | game files, no web page | [[Freezing of Frigost]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Bapapa (game files, no web page) | game files, no web page | [[Fallanster]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Bisale Vinlenta (game files, no web page) | game files, no web page | [[Count Harebourg]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Bob the Enutrof (game files, no web page) | game files, no web page | [[Bob the Enutrof]], [[Captain Haddock'n'roll]], [[Otomai Island]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Cabotine's Ghost (game files, no web page) | game files, no web page | [[Cabotine]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Captain Haddock'n'roll (game files, no web page) | game files, no web page | [[Captain Haddock'n'roll]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Corpstive (game files, no web page) | game files, no web page | [[Freezing of Frigost]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Counsellor Boyowa (game files, no web page) | game files, no web page | [[Grandapan]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Danathor (game files, no web page) | game files, no web page | [[Danathor]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Disciple of Djaul (game files, no web page) | game files, no web page | [[Djaul]], [[Kwismas Island]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Divad Dleifrepok (game files, no web page) | game files, no web page | [[Assembly of the Protectors of the Months]], [[Maimane]], [[Terra Bitya]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Domen (game files, no web page) | game files, no web page | [[Domen]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Dragonsly (game files, no web page) | game files, no web page | [[Amakna]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Ebru Of El (only in the French text) (game files, no web page) | game files, no web page | [[Sumens]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Elviana Tirips (game files, no web page) | game files, no web page | [[Assembly of the Protectors of the Months]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Elviana Tirips, who reads from an old book (only in the French text) (game files, no web page) | game files, no web page | [[Dardondakal]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Erika Barley (game files, no web page) | game files, no web page | [[Foggernauts]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Fixou the Fox (game files, no web page) | game files, no web page | [[Wabbit invasion of Lenald Island]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Giles Vern (game files, no web page) | game files, no web page | [[Foggernauts]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Grizmine (game files, no web page) | game files, no web page | [[Nosilla Budois]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Hairader (game files, no web page) | game files, no web page | [[Masqueraiders]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Harry Stottel (game files, no web page) | game files, no web page | [[Goultard]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Heike Holo (game files, no web page) | game files, no web page | [[Santho family]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Herb Cut (game files, no web page) | game files, no web page | [[The YeCh'Ti]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Herdegrize (game files, no web page) | game files, no web page | [[Herdegrize]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Hugo Frost (game files, no web page) | game files, no web page | [[Cantile]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Isgrate Giftoyu (game files, no web page) | game files, no web page | [[Allister]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Jeff Stobbs (game files, no web page) | game files, no web page | [[Herdegrize]], [[Jeff Stobbs]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of John Lorke (game files, no web page) | game files, no web page | [[Rediscovery of Frigost]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Justfa Lafs (game files, no web page) | game files, no web page | [[Terra family]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Kimiya (game files, no web page) | game files, no web page | [[Otomai Island]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Kosuke Ichazum (game files, no web page) | game files, no web page | [[Danathor]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Kroula (game files, no web page) | game files, no web page | [[Kroula]], [[Otomai Island]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Lattecup Elder (game files, no web page) | game files, no web page | [[Santho family]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Lethaline Sigisbul (game files, no web page) | game files, no web page | [[Cabotine]], [[Lethaline Sigisbul]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Lou Bricante (game files, no web page) | game files, no web page | [[Cantile]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Mac Gayver (game files, no web page) | game files, no web page | [[Count Harebourg]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Magus Ax (game files, no web page) | game files, no web page | [[Pouchecot]], [[Silvosse]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Magus Ax (only in the French text) (game files, no web page) | game files, no web page | [[Ilyzaelle]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Marge Gondersun (game files, no web page) | game files, no web page | [[Xephires]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Mayor Cantile (game files, no web page) | game files, no web page | [[Cantile]], [[Disappearance of Bonta and Brakmar]], [[Frigost Island]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Mel Chiow (game files, no web page) | game files, no web page | [[Kwismas Island]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Nick (game files, no web page) | game files, no web page | [[Count Harebourg]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Oli Venders (game files, no web page) | game files, no web page | [[Sadidas]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Onme Eadson (game files, no web page) | game files, no web page | [[Boundwons Village]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Oto Mustam (game files, no web page) | game files, no web page | [[Elturt]], [[Menalt]], [[Xephires]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Otomai (game files, no web page) | game files, no web page | [[Otomai]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Raymond Santho (game files, no web page) | game files, no web page | [[Santho family]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Rish Claymore (game files, no web page) | game files, no web page | [[Brumen Tinctorias]], [[Disappearance of Bonta and Brakmar]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Robin Marimoni (game files, no web page) | game files, no web page | [[Santho family]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Ronald the Wise Lenald (game files, no web page) | game files, no web page | [[Lenalds]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Salah Connol (game files, no web page) | game files, no web page | [[Boundwons Village]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Setag (game files, no web page) | game files, no web page | [[Terra Bitya]], [[Terra family]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Shaman Surivitna (game files, no web page) | game files, no web page | [[Akwadala]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Shika Ingalsse (game files, no web page) | game files, no web page | [[Capture of Uk'Not'Allag]], [[Ilyzaelle]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Shika Ingalsse (only in the French text) (game files, no web page) | game files, no web page | [[Ilyzaelle]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Shush Tercesasti (game files, no web page) | game files, no web page | [[Assembly of the Protectors of the Months]], [[Sumens]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Steward San Lavalss (only in the French text) (game files, no web page) | game files, no web page | [[Ilyzaelle]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Sylpester (game files, no web page) | game files, no web page | [[Boundwons Village]], [[Sylpester]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Syn Jorge (game files, no web page) | game files, no web page | [[Second awakening of Grozilla and Grasmera]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Terra Bitya (game files, no web page) | game files, no web page | [[Terra Bitya]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Terra Cogita (game files, no web page) | game files, no web page | [[Terra Bitya]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of the hunters of the YeCh'Ti (game files, no web page) | game files, no web page | [[The YeCh'Ti]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of The Inflatable (game files, no web page) | game files, no web page | [[Sadida (god)]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Vil Smisse (only in the French text) (game files, no web page) | game files, no web page | [[Amayiro]] |
+| DOFUS 2.7.6 (August 2012) game text, talk of Xeloro Verpowered (game files, no web page) | game files, no web page | [[Nosilla Budois]] |
+| DOFUS 2.7.6 (August 2012) game text, talks of Amayiro and Divad Dleifrepok (game files, no web page) | game files, no web page | [[Maimane]] |
+| DOFUS 2.7.6 (August 2012) game text, talks of Amayiro and Oto Mustam (game files, no web page) | game files, no web page | [[Amayiro]], [[Disappearance of Bonta and Brakmar]] |
+| DOFUS 2.7.6 (August 2012) game text, talks of Bouwada and Raymond Santho (game files, no web page) | game files, no web page | [[Santho family]] |
+| DOFUS 2.7.6 (August 2012) game text, talks of Danathor and Amayiro (game files, no web page) | game files, no web page | [[Santho family]] |
+| DOFUS 2.7.6 (August 2012) game text, talks of Danathor and Kosuke Ichazum (game files, no web page) | game files, no web page | [[The Dawn Shard has a new smith]] |
+| DOFUS 2.7.6 (August 2012) game text, talks of Elviana Tirips, Justfa Lafs, Ebru Of El, Divad Dleifrepok, Kaffra Keeper and Shush Tercesasti (game files, no web page) | game files, no web page | [[Assembly of the Protectors of the Months]] |
+| DOFUS 2.7.6 (August 2012) game text, talks of Mary Kwismas, Carol Kwismas and Scooger (game files, no web page) | game files, no web page | [[Grozilla and Grasmera devastate Kwismas Island]] |
+| DOFUS 2.7.6 (August 2012) game text, talks of Oto Mustam, Amayiro and Elviana Tirips (game files, no web page) | game files, no web page | [[Maimane]] |
+| DOFUS 2.7.6 (August 2012) game text, talks of Syn Jorge and Dina Tapio (game files, no web page) | game files, no web page | [[Second awakening of Grozilla and Grasmera]] |
+| DOFUS 2.7.6 (August 2012) game text, talks of Terra Cogita and Elviana Tirips (game files, no web page) | game files, no web page | [[Terra family]] |
+| DOFUS 2.7.6 (August 2012) game text, text of a Bonta quest (game files, no web page) | game files, no web page | [[Sacrier (god)]] |
+| DOFUS 2.7.6 (August 2012) game text, text of a Brakmar quest (game files, no web page) | game files, no web page | [[Akwadala]], [[Order of the Unsound Mind]] |
+| DOFUS 2.7.6 (August 2012) game text, wanted notice for Akornaddict the Squirrel (game files, no web page) | game files, no web page | [[Akornaddict the Squirrel]] |
+| DOFUS 2.7.6 (August 2012) game text, wanted notice for Dremoan (game files, no web page) | game files, no web page | [[Dremoan]] |
+| DOFUS 2.7.6 (August 2012) game text, wanted notice for Flasho (game files, no web page) | game files, no web page | [[Flasho]] |
+| DOFUS 2.7.6 (August 2012) game text, wanted notice for Marzwel the Goblin (game files, no web page) | game files, no web page | [[Marzwel the Goblin]] |
+| DOFUS 2.7.6 (August 2012) game text, wanted notice for Mastoslob (game files, no web page) | game files, no web page | [[Mastoslob]] |
+| DOFUS 2.7.6 (August 2012) game text, wanted notice for Mister Penguin (game files, no web page) | game files, no web page | [[Mister Penguin]] |
+| DOFUS 2.7.6 (August 2012) game text, wanted notice for Musha the Oni (game files, no web page) | game files, no web page | [[Musha the Oni]] |
+| DOFUS 2.7.6 (August 2012) game text, wanted notice for Nomarow Transplent (game files, no web page) | game files, no web page | [[Nomarow Transplent]] |
+| DOFUS 2.7.6 (August 2012) game text, wanted notice for Pirate Bhey (game files, no web page) | game files, no web page | [[Pirate Bhey]] |
+| DOFUS 2.7.6 (August 2012) game text, wanted notice for Rok Gnorok (game files, no web page) | game files, no web page | [[Rok Gnorok]] |
+| DOFUS 2.7.6 (August 2012) game text, wanted notice for Stellia Blutzell (game files, no web page) | game files, no web page | [[Stellia Blutzell]] |
+| DOFUS 2.7.6 (August 2012) game text, wanted notice for The Masked Avenger (game files, no web page) | game files, no web page | [[The Masked Avenger]] |
+| DOFUS 2.7.6 (August 2012) game text, wanted notice for The YeCh'Ti (game files, no web page) | game files, no web page | [[The YeCh'Ti]] |
+| DOFUS 2.7.6 (August 2012) game text, wanted notice for Vinnie the Bearbarian (game files, no web page) | game files, no web page | [[Vinnie the Bearbarian]] |
+| DOFUS 2.7.6 (August 2012) game text, wanted notice of Aermyne, English and French (game files, no web page) | game files, no web page | [[Aermyne]] |
+| DOFUS 2.7.6 (August 2012), list of areas and their music (game files, no web page) | game files, no web page | [[Aerdala]], [[Akwadala]], [[Amakna]], [[Astrub]], [[Bonta]], [[Boundwons Village]], [[Brakmar]], [[Cania Plains]], [[Crackler Mountain]], [[Cras]], [[Dreggon Peninsula]], [[Ecaflips]], [[Eniripsas]], [[Enutrofs]], [[Evil Forest]], [[Fecas]], [[Feudala]], [[Frigost Island]], [[Fungus Cavern]], [[Gisgoul]], [[Incarnam]], [[Iops]], [[Koalak Mountain]], [[Kwismas Island]], [[Moon Island]], [[Osamodas]], [[Otomai Island]], [[Pandala]], [[Pandawas]], [[Rocky Plains]], [[Sacriers]], [[Sadidas]], [[Sakai Island]], [[Sidimote Moors]], [[Srams]], [[Tainela]], [[Terrdala]], [[Treechnid Forest]], [[Trool Fair]], [[Vulkania]], [[Wabbit Island]], [[Xelors]] |
+| DOFUS 2.7.6 (August 2012), map files of the game (game files, no web page) | game files, no web page | [[Map of Incarnam in 2012 (DOFUS)]], [[Map of the World of Twelve in 2012 (DOFUS)]] |
+| DOFUS 2.7.6 game text in Russian, English and French, August 2012 (game files, no web page) | game files, no web page | [[DOFUS in Russian (Mail.Ru)]] |
 | DOFUS book “Eliotrope's Portal” | **missing** | [[Eliotropes]] |
 | DOFUS book “Eliotrope's Portal”, the class guide in their temple, in English and French | **missing** | [[Eliotropes]] |
 | DOFUS game text, “The God-King” | **missing** | [[Eliotropes]] |

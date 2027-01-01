@@ -8,8 +8,8 @@ name_es: "Dragopavo"
 name_de:
 name_pt: "Dragoperu"
 name_ja:
-name_ru: "Драгоиндюшки"
-name_ru_from: "game"
+name_ru: "Драгоиндюшки / Дракиндюки"
+name_ru_from: "game / mail.ru"
 kind: creature family
 era:
 first_seen:

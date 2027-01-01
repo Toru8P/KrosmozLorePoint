@@ -8,8 +8,8 @@ name_es: "Jalató"
 name_de: "Fresssack"
 name_pt: "Papatudo"
 name_ja:
-name_ru: "Гоббаллы"
-name_ru_from: "game"
+name_ru: "Гоббаллы / Бараглоты"
+name_ru_from: "game / mail.ru"
 kind: creature family
 era:
 first_seen:

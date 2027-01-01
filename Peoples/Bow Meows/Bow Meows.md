@@ -8,8 +8,8 @@ name_es:
 name_de:
 name_pt:
 name_ja:
-name_ru:
-name_ru_from:
+name_ru: "Котокот"
+name_ru_from: "mail.ru"
 kind: creature family
 era:
 first_seen:

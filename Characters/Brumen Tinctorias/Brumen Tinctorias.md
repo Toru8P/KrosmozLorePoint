@@ -8,8 +8,8 @@ name_es:
 name_de:
 name_pt:
 name_ja:
-name_ru:
-name_ru_from:
+name_ru: "Брумен Тинктуриас"
+name_ru_from: "mail.ru"
 kind: mortal
 status: unknown
 era: "Age of the Dofus"
@@ -50,6 +50,12 @@ in_dofus: met
 |---|---|---|---|---|
 | DOFUS 1.24 | [[Sidimote Moors]], says the quest | Unknown | Wanted. You fight him and bring him to prison | Unknown |
 
+| Wanted poster in DOFUS |
+|---|
+| ![Brumen Tinctorias on the wanted poster in DOFUS](<Brumen Tinctorias - DOFUS wanted poster.webp>) |
+
+*Picture: DOFUS 2.7.6, August 2012, © Ankama. Not under the vault's license. From the wanted notice in the game.*
+
 ## Story
 
 A book in the game says that [[Iop (god)|Iop]] punished Brumen, for reasons that are not clear. Bitter, he went into the [[Sidimote Moors]]. Their foul air showed him the dark side of what he knew. He took the name Tinctorias because he became a master of dyes.
@@ -75,6 +81,7 @@ We read the last episode of the comic itself. In a tavern a woman named Tassa Iv
 | 11 | Stole the urn of the soldier Sacha from Rish Claymore. Six guards died | [[Brumen Tinctorias]], Sacha, Rish Claymore | He wanted to see her again | Unknown | official | [DOFUS Magazine 7, Spanish edition](https://www.slideshare.net/slideshow/revista-dofus-gua-para-el-dofus-de-los-hielos/49007704) (last episode of the comic) |
 | 12 | A storm of ashes shows that he is near. Tassa thinks that it is the soul of Sacha, others call it his curse | [[Brumen Tinctorias]], Sacha | Unknown | After the theft of the urn | official | [DOFUS Magazine 7, Spanish edition](https://www.slideshare.net/slideshow/revista-dofus-gua-para-el-dofus-de-los-hielos/49007704) (last episode of the comic) |
 | 13 | Wanted peace, which would weaken the influence of the god [[Iop (god)\|Iop]]. The god took it for an attack on the cosmic order. The speaker adds that this may be only what Rish Claymore made of it | [[Brumen Tinctorias]], [[Iop (god)]], Rish Claymore | In memory of Sacha | Unknown | official | [DOFUS Magazine 7, Spanish edition](https://www.slideshare.net/slideshow/revista-dofus-gua-para-el-dofus-de-los-hielos/49007704) (last episode of the comic) |
+| 14 | The seventh company of Rish Claymore went into the moors to look for him and disappeared. Claymore counts 21 lost soldiers | [[Brumen Tinctorias]], Rish Claymore | They hunted him | Before the quest | official | DOFUS 2.7.6 (August 2012) game text, talk of Rish Claymore (game files, no web page) |
 
 ## Names and translations
 
@@ -106,3 +113,4 @@ None found.
 - [DOFUS Magazine 7, Spanish edition](https://www.slideshare.net/slideshow/revista-dofus-gua-para-el-dofus-de-los-hielos/49007704) (last episode of the comic): his life in the moors, the urn, the storm of ashes
 - [DOFUS quest dialogue: Memory Lapse](https://dofuswiki.fandom.com/wiki/Memory_Lapse) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: Living Dead](https://dofuswiki.fandom.com/wiki/Living_Dead) (game text copied on the Dofus Wiki)
+- DOFUS 2.7.6 (August 2012) game text, talk of Rish Claymore (game files, no web page)

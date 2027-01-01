@@ -36,3 +36,7 @@ In his own diary it is the apprentice who drinks the wrong bottle and dies. Nile
 ## What the owner could check
 
 Whether a later game text shows Nileza alive or dead.
+
+## Added from DOFUS of 2012
+
+The text of the item “Longevity Potion” tells the same as Version A: he died before he could use it and took the poisoned blood of a Unikron. So the game itself had this version by August 2012. Source: DOFUS 2.7.6 (August 2012) game text, description of the item “Longevity Potion” (game files, no web page)

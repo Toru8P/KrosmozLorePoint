@@ -9,12 +9,12 @@ name_de: ""
 name_pt: ""
 name_ja: ""
 name_ru: "Эрмина"
-name_ru_from: "ours"
+name_ru_from: "ours, mail.ru"
 kind: "mortal"
 status: "unknown"
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
-summary: "Former nanny of Amakna turned child-killer"
+summary: "Former nanny of Amakna said to torment children"
 in_wakfu: not named
 in_dofus: met
 ---
@@ -44,9 +44,15 @@ in_dofus: met
 |---|---|---|
 | DOFUS 1.24 | [[Aermyne]] ‘Braco’ Scalptaras | Seen near Terrdala, says a quest |
 
+| Wanted poster in DOFUS |
+|---|
+| ![Aermyne on the wanted poster in DOFUS](<Aermyne - DOFUS wanted poster.webp>) |
+
+*Picture: DOFUS 2.7.6, August 2012, © Ankama. Not under the vault's license. From the wanted notice in the game.*
+
 ## Story
 
-She was a well known nanny until a voice in her head told her she was meant for more. She threw the children out with a broom and now is wanted for killing children.
+She was a well known nanny until a voice in her head told her she was meant for more. She threw the children out with a broom and now is wanted. The English notice says for killing children, the French original says for tormenting them.
 
 ## Facts
 
@@ -56,10 +62,11 @@ She was a well known nanny until a voice in her head told her she was meant for 
 | 2 | A voice in her head made her throw the children out | [[Aermyne]] | The voice promised big plans | Unknown | official | [Wanted: Aermyne 'Braco' Scalptaras](https://api.dofusdb.fr/documents/100) (DOFUS book, via DofusDB) |
 | 3 | She is wanted for killing children and sentenced to prison in Astrub | [[Aermyne]] | Her crimes | Age of the Dofus | official | [Wanted: Aermyne 'Braco' Scalptaras](https://api.dofusdb.fr/documents/100) (DOFUS book, via DofusDB) |
 | 4 | The older notice places Aermyne on the island of Pandala and says she also terrorises Pandawa children and threatens to skin them | [[Aermyne]] | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, wanted notice “Wanted: Aermyne ‘Braco’ Scalptaras”, no author named ([DOFUS](https://www.dofus.com/)) |
+| 5 | The French notice does not say that she killed children. It calls her a “bourreau d'enfant”, somebody who torments a child. “Wanted for killing children” stands only in the English | [[Aermyne]] | The translation went further than the original | Unknown | official | DOFUS 2.7.6 (August 2012) game text, wanted notice of Aermyne, English and French (game files, no web page) |
 
 ## Names and translations
 
-None found.
+The French notice says “bourreau d'enfant”, a person who torments a child. The English says “Wanted for killing children”.
 
 ## Changes by version
 
@@ -81,3 +88,4 @@ None found.
 
 - DOFUS 1.24 (July 2008), the list of the people and monsters of the game ([DOFUS](https://www.dofus.com/))
 - [Wanted: Aermyne 'Braco' Scalptaras](https://api.dofusdb.fr/documents/100): facts above
+- DOFUS 2.7.6 (August 2012) game text, wanted notice of Aermyne, English and French (game files, no web page)

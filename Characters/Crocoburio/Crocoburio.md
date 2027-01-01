@@ -9,7 +9,7 @@ name_de:
 name_pt:
 name_ja:
 name_ru: "Крокобурио"
-name_ru_from: "game"
+name_ru_from: "game, mail.ru"
 kind: creature
 status: varies
 era: "Age of the Dofus"

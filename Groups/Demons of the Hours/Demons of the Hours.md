@@ -57,7 +57,7 @@ They fled [[Rushu]] by making a pact with [[Xelor (god)|Xelor]], then used their
 | 8 | Build arenas from places of [[Frigost Island\|Frigost]] and catch [[Count Harebourg]] for them | [[Demons of the Hours]], [[Count Harebourg]] | For their own entertainment | Unknown | official | [Krosmaster Frigost rulebook](https://cdn.1j1ju.com/medias/05/b9/12-krosmaster-arena-frigost-rulebook.pdf) |
 | 9 | The demon X was once called Morko'Ru'Krem | [[Demons of the Hours]] | Unknown | Unknown | official | [Wakfu TCG, card “Démon X” of the set Amakna](https://www.wtcg-return.fr/cartes/amakna/demon-x) |
 | 10 | XVII, the Demon of the seventeenth Hour, has horns able to make one forget almost everything | XVII | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, description of the item “XVII’s Horns” ([DOFUS](https://www.dofus.com/)) |
-| 11 | A speaker without a name says strong magical disturbance can open the doors of time enough for the [[Demons of the Hours]] to slip into the world | [[Demons of the Hours]], [[Xelor (god)]] | Disturbance around the Dofus causes time fluctuations | MMO present | official | DOFUS 1.24 (July 2008) game text, a talk about the Divine Clock, speaker without a name ([DOFUS](https://www.dofus.com/)) |
+| 11 | Henual says strong magical disturbance can open the doors of time enough for the [[Demons of the Hours]] to slip into the world | [[Demons of the Hours]], [[Xelor (god)]] | Disturbance around the Dofus causes time fluctuations | MMO present | official | DOFUS 1.24 (July 2008) game text, a talk about the Divine Clock, said by Henual in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
 
 ## Documents
 
@@ -97,3 +97,4 @@ None found.
 - [DOFUS book: Invasion](https://api.dofusdb.fr/documents/277) (DOFUS book, via DofusDB)
 - [Krosmoz wiki FR: Démons des Heures](https://krosmoz.fandom.com/fr/wiki/D%C3%A9mons_des_Heures)
 - [Wakfu TCG, card “Démon X” of the set Amakna](https://www.wtcg-return.fr/cartes/amakna/demon-x)
+- DOFUS 1.24 (July 2008) game text, a talk about the Divine Clock, said by Henual in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))

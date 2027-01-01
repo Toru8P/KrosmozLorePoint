@@ -8,8 +8,8 @@ name_es: ""
 name_de: ""
 name_pt: ""
 name_ja: ""
-name_ru: "Гиркуль"
-name_ru_from: "ours"
+name_ru: "Гиркуль / Гиркул"
+name_ru_from: "ours / mail.ru"
 kind: "mortal"
 status: "varies"
 era: "Age of the Dofus"
@@ -63,6 +63,8 @@ in_dofus: named
 | 15 | A Brakmarian speaker says Hyrkul got rid of the Hyrkul Helmet after failing to wipe Bonta off the map, and Brakmar kept it as a warning about traitors in the ranks | [[Hyrkul]], [[Brakmar]] | A reminder that the strongest fail with traitors among them | [[Crimson Dawn]] | reported | [DOFUS quest dialogue: Underground Melody](https://dofuswiki.fandom.com/wiki/Underground_Melody) (game text copied on the Dofus Wiki) |
 | 16 | A speaker who once hosted a Black Dragon says the nameless dragon eventually left Hyrkul to his plight, and Hyrkul then became a lich | [[Hyrkul]] | Unknown | Unknown | reported | [DOFUS quest dialogue: The Black Warrior](https://dofuswiki.fandom.com/wiki/The_Black_Warrior) (game text copied on the Dofus Wiki) |
 | 17 | The same speaker says Hyrkul was the puppet of the nameless dragon for over two centuries and, as far as the speaker knows, never broke free | [[Hyrkul]] | Unknown | Over two centuries | reported | [DOFUS quest dialogue: The Black Warrior](https://dofuswiki.fandom.com/wiki/The_Black_Warrior) (game text copied on the Dofus Wiki) |
+| 18 | [[Menalt]] cries that Hyrkul soils the fire of [[Ouronigride]] by using the black fire as a weapon, and will be cursed for it | [[Hyrkul]], [[Menalt]] | Unknown | At the [[Crimson Dawn]] | official | DOFUS 2.7.6 (August 2012) game text, book “The Crimson Dawn (part 2)” (game files, no web page) |
+| 19 | Lost the battle, but left sure that Bonta held no [[Dofus]] | [[Hyrkul]] | [[Jiva]] and [[Pouchecot]] would have shown it | After the Crimson Dawn | official | DOFUS 2.7.6 (August 2012) game text, book “The Crimson Dawn (part 2)” (game files, no web page) |
 
 ## Documents
 
@@ -103,3 +105,4 @@ None found.
 - [DOFUS quest dialogue: Norrdeal](https://dofuswiki.fandom.com/wiki/Norrdeal) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: Underground Melody](https://dofuswiki.fandom.com/wiki/Underground_Melody) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: The Black Warrior](https://dofuswiki.fandom.com/wiki/The_Black_Warrior) (game text copied on the Dofus Wiki)
+- DOFUS 2.7.6 (August 2012) game text, book “The Crimson Dawn (part 2)” (game files, no web page)

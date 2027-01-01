@@ -8,8 +8,8 @@ name_es: ""
 name_de: ""
 name_pt: ""
 name_ja: ""
-name_ru: "Данатор"
-name_ru_from: "ours"
+name_ru: "Данатор / Денатор"
+name_ru_from: "ours / mail.ru"
 kind: "mortal"
 status: "unknown"
 era: "Age of the Dofus"
@@ -60,10 +60,14 @@ He appears as a quest giver with doubtful offers, and in 643 he signed the [[Edi
 | 6 | Danathor covers up the hero's theft from the Bonta Tower of Orders, saying culprits will be arrested and suffer a fatal accident | [[Danathor]], [[Amayiro]] | To close the investigation | Unknown | reported | [DOFUS quest dialogue: Time Theft](https://dofuswiki.fandom.com/wiki/Time_Theft_%28Quest%29) (game text copied on the Dofus Wiki) |
 | 7 | Danathor secretly made a non-aggression pact between Bonta's soldiers and the city's rats, led by the White Rat | [[Danathor]] | An all-out war would help nobody | Unknown | reported | [DOFUS quest dialogue: The Pact of the Depths](https://dofuswiki.fandom.com/wiki/The_Pact_of_the_Depths) (game text copied on the Dofus Wiki) |
 | 8 | Danathor has the adventurer take the White Rat a crate of weapons as a gift, with more promised; Captain Swindels then says he was paid to see that the adventurer does not leave the sewers alive | [[Danathor]] | To settle the incident; who paid the killer is not said | Unknown | reported | [DOFUS quest dialogue: The Pact of the Depths](https://dofuswiki.fandom.com/wiki/The_Pact_of_the_Depths) (game text copied on the Dofus Wiki) |
-| 9 | A fortune teller foresees that [[Danathor]] will stay steward of [[Bonta]] although a rival, Tédeor (French), is winning over Bontarians | [[Danathor]], Tédeor | An election is coming | MMO present | official | DOFUS 1.24 (July 2008) game text, a fortune told about the steward’s election, speaker without a name ([DOFUS](https://www.dofus.com/)) |
+| 9 | The fortune teller Paro Cabanne foresees that [[Danathor]] will stay steward of [[Bonta]] although a rival, Tédeor (French), is winning over Bontarians | [[Danathor]], Tédeor | An election is coming | MMO present | official | DOFUS 1.24 (July 2008) game text, a fortune told about the steward’s election, said by Paro Cabanne in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
 | 10 | Danathor, steward of Bonta, offers 10,000 kamas to have the militiaman Rimaraf killed with a poisoned Rasputin Cake | [[Danathor]], Rimaraf | Rimaraf had been overshadowing him more and more | Unknown | reported | [DOFUS quest dialogue: At Danathor's Service](https://dofuswiki.fandom.com/wiki/At_Danathor%27s_Service) (game text copied on the Dofus Wiki) |
 | 11 | Danathor says he did not want to sign the Treaty of Six, which may endanger Bonta's influence, but Amayiro insisted | [[Danathor]], [[Amayiro]] | Amayiro insisted | Unknown | reported | [DOFUS quest dialogue: At Danathor's Service](https://dofuswiki.fandom.com/wiki/At_Danathor%27s_Service) (game text copied on the Dofus Wiki) |
 | 12 | Larry Poller says Steward Danathor has passed a law by which anyone caught talking about black magic, dark rites or other sorcery linked to demons can be jailed | [[Danathor]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Ambiguous Ambition](https://dofuswiki.fandom.com/wiki/Ambiguous_Ambition) (game text copied on the Dofus Wiki) |
+| 13 | In this version the gift for Jiva is Danathor's own idea: a weapon against Djaul. Danathor does not dare to tell Jiva that nobody can read the Bwork spellbook | [[Danathor]], [[Jiva]] | The secrets of the spellbook were meant to crush [[Brakmar]] | Unknown | official | DOFUS 2.7.6 (August 2012) game text, talk of Danathor (game files, no web page) |
+| 14 | Kosuke Ichazum forges the weapon with the Hammer of Light | Kosuke Ichazum, [[Danathor]] | Unknown | Unknown | official | DOFUS 2.7.6 (August 2012) game text, talk of Kosuke Ichazum (game files, no web page) |
+| 15 | Was chosen as steward of Bonta by Jiva. He was so sly that people took him for a servant of Brakmar | [[Danathor]], [[Jiva]] | Unknown | Unknown | official | DOFUS 2.7.6 (August 2012) game text, description of the item “Danathor's Belt” (game files, no web page) |
+| 16 | A rumour says that he had Rimaraf, the best friend of Amayiro, poisoned with a deadly cake | [[Danathor]], Rimaraf, [[Amayiro]] | Unknown | Unknown | official | DOFUS 2.7.6 (August 2012) game text, description of the item “Danathor's Helmet” (game files, no web page) |
 
 ## Names and translations
 
@@ -71,7 +75,7 @@ None found.
 
 ## Changes by version
 
-None found.
+- [[The Dawn Shard has a new smith]]
 
 ## Canon conflicts
 
@@ -96,3 +100,8 @@ None found.
 - [DOFUS quest dialogue: The Pact of the Depths](https://dofuswiki.fandom.com/wiki/The_Pact_of_the_Depths) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: At Danathor's Service](https://dofuswiki.fandom.com/wiki/At_Danathor%27s_Service) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: Ambiguous Ambition](https://dofuswiki.fandom.com/wiki/Ambiguous_Ambition) (game text copied on the Dofus Wiki)
+- DOFUS 2.7.6 (August 2012) game text, talk of Danathor (game files, no web page)
+- DOFUS 2.7.6 (August 2012) game text, talk of Kosuke Ichazum (game files, no web page)
+- DOFUS 1.24 (July 2008) game text, a fortune told about the steward’s election, said by Paro Cabanne in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))
+- DOFUS 2.7.6 (August 2012) game text, description of the item “Danathor's Belt” (game files, no web page)
+- DOFUS 2.7.6 (August 2012) game text, description of the item “Danathor's Helmet” (game files, no web page)

@@ -8,8 +8,8 @@ name_es: "Abráknido"
 name_de:
 name_pt: "Arvraknídeo"
 name_ja:
-name_ru: "Трихниды"
-name_ru_from: "game"
+name_ru: "Трихниды / Чурбанид"
+name_ru_from: "game / mail.ru"
 kind: creature family
 era:
 first_seen:
@@ -110,9 +110,9 @@ In [[Krosmaga]] the player is a god and summons them with cards.
 | 9 | Kademlia Boulgoure forged war axes to fight the most terrifying Treechnids and the Ancestral Treechnid | Kademlia Boulgoure | To fight the Treechnids | Unknown | official | DOFUS 1.24 (July 2008) game text, descriptions of the items “Treechnid Splitter” and “Ancestral Treechnid Splitter” ([DOFUS](https://www.dofus.com/)) |
 | 10 | Dark Treechnid amber is a kind of coffin in which the Dark Treechnid keeps memories of its summoned creatures once they die | Dark Treechnid | To keep good memories of them | Unknown | official | DOFUS 1.24 (July 2008) game text, description of the item “Dark Treechnid Amber” ([DOFUS](https://www.dofus.com/)) |
 | 11 | A Mushnid is a Treechnid parasitised by mushrooms; a scratched-off scrap of its mycelium grows into a mushroom that infests another Treechnid | Mushnids | Mushrooms infest the bark | Unknown | official | DOFUS 1.24 (July 2008) game text, description of the item “Mushnid Bark” ([DOFUS](https://www.dofus.com/)) |
-| 12 | A speaker without a name says the Treechnid is a kind of tree moved entirely by magic, and that the magic it releases when it dies is great enough to wake a ring | [[Treechnids]] | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk about waking a ring, speaker without a name ([DOFUS](https://www.dofus.com/)) |
+| 12 | Shani Sings says the Treechnid is a kind of tree moved entirely by magic, and that the magic it releases when it dies is great enough to wake a ring | [[Treechnids]] | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk about waking a ring, said by Shani Sings in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
 | 13 | Josette Moresyca says they were taken from their parents, turned into a Treechnid at about five months and raised by a family of Treecklers | Josette Moresyca | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, talk of Josette Moresyca ([DOFUS](https://www.dofus.com/)) |
-| 14 | A speaker without a name says a [[Treechnids\|Treechnid]] bite in their dungeon can bring a curse that turns the bitten person into a Treechnid | [[Treechnids]] | The curse of the forest | MMO present | official | DOFUS 1.24 (July 2008) game text, a talk, speaker without a name in the Treechnid dungeon ([DOFUS](https://www.dofus.com/)) |
+| 14 | Josette Moresyca says a [[Treechnids\|Treechnid]] bite in their dungeon can bring a curse that turns the bitten person into a Treechnid | [[Treechnids]] | The curse of the forest | MMO present | official | DOFUS 1.24 (July 2008) game text, a talk in the Treechnid dungeon, said by Josette Moresyca in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
 | 15 | [[Treechnids]] always have a few Arachnees nesting in their leaves, which are often disturbed and come to help them fight | [[Treechnids]], [[Arachnees]] | The Arachnees are disturbed | MMO present | official | WAKFU beta 0.107 (January 2009) game text, description of the spell that calls an Arachnee ([WAKFU](https://www.wakfu.com/)) |
 | 16 | The makers hid things from DOFUS in the cemetery of the [[Treechnids]] in the second episode, such as the Moskito helmet and the Raziel sword | Kuri | For players who know the game | Real world, before 2009 | staff | [Making Of Wakfu, book 1, page 98](https://archive.org/details/artbook-wakfu-01-1), comment by Kuri |
 
@@ -151,3 +151,5 @@ None found.
 - [French Krosmoz wiki: Polters](https://krosmoz.fandom.com/fr/wiki/Polters): used in the facts table
 - KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))
 - [Making Of Wakfu, books 1 and 2, scans](https://archive.org/details/artbook-wakfu-01-1)
+- DOFUS 1.24 (July 2008) game text, a talk about waking a ring, said by Shani Sings in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))
+- DOFUS 1.24 (July 2008) game text, a talk in the Treechnid dungeon, said by Josette Moresyca in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))

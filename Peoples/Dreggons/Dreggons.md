@@ -8,8 +8,8 @@ name_es: ""
 name_de: ""
 name_pt: ""
 name_ja: ""
-name_ru: "Дреггоны"
-name_ru_from: "game"
+name_ru: "Дреггоны / Драйцоны"
+name_ru_from: "game / mail.ru"
 kind: "creature family"
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
@@ -68,9 +68,9 @@ Beneath the old village of Amakna lay the Dreggon Sanctuary. Its discoverers bre
 | 8 | [[Zeurg]] says Crocabulia is only the Dreggons' guardian and that Osamodas decreed their mother's identity stay a mystery | [[Crocabulia]], [[Osamodas (god)\|Osamodas]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Mother of the Dreggons](https://dofuswiki.fandom.com/wiki/Mother_of_the_Dreggons) (game text copied on the Dofus Wiki) |
 | 9 | Ziho says Amakna village was built on top of the Dreggons' Sanctuary to conceal it, and its people forgot what their ancestors had done | [[Dreggons]] | To hide the wrongdoing, Ziho suggests | Unknown | reported | [DOFUS quest dialogue: Nabur's Lost Love](https://dofuswiki.fandom.com/wiki/Nabur%27s_Lost_Love) (game text copied on the Dofus Wiki) |
 | 10 | An accursed [[Dofus]] seems to be behind the plague of [[Dreggons]], and the small fierce dragons are called the work of an evil mind or a reckless apprentice mage | [[Dreggons]] | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, book “How to Travel Without Ever Losing Your Way” by Wally Elconom ([DOFUS](https://www.dofus.com/)) |
-| 11 | A speaker says their grandfather, who saw the invasion, explained that a Dreggon caught soon after birth is harmless | [[Dreggons]], a speaker without a name | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk, speaker without a name ([DOFUS](https://www.dofus.com/)) |
-| 12 | A speaker without a name says disciples of [[Osamodas (god)\|Osamodas]] built the Dreggon Sanctuary long ago to protect the god’s dragons and help them breed | [[Osamodas (god)]], [[Dreggons]] | To protect the dragons and ease their breeding | Very long ago | official | DOFUS 1.24 (July 2008) game text, a talk, speaker without a name at the ruined old village of Amakna ([DOFUS](https://www.dofus.com/)) |
-| 13 | Sealed in the sanctuary without light or food, the dragons and [[Dreggons]] slept for several hundred years until [[Osamodas (god)\|Osamodas]] woke them | [[Dreggons]], [[Osamodas (god)]] | Osamodas took revenge for the betrayal by their own subjects | Several hundred years | official | DOFUS 1.24 (July 2008) game text, a talk, speaker without a name at the ruined village ([DOFUS](https://www.dofus.com/)) |
+| 11 | A Dreggon tamer says that their grandfather, who saw the invasion, explained that a Dreggon caught soon after birth is harmless | [[Dreggons]], Dreggon Tamer | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk, said by Dreggon Tamer in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
+| 12 | Ziho says disciples of [[Osamodas (god)\|Osamodas]] built the Dreggon Sanctuary long ago to protect the god’s dragons and help them breed | [[Osamodas (god)]], [[Dreggons]] | To protect the dragons and ease their breeding | Very long ago | official | DOFUS 1.24 (July 2008) game text, a talk at the ruined old village of Amakna, said by Ziho in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
+| 13 | Sealed in the sanctuary without light or food, the dragons and [[Dreggons]] slept for several hundred years until [[Osamodas (god)\|Osamodas]] woke them | [[Dreggons]], [[Osamodas (god)]] | Osamodas took revenge for the betrayal by their own subjects | Several hundred years | official | DOFUS 1.24 (July 2008) game text, a talk at the ruined village, said by Ziho in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
 
 ## Documents
 
@@ -107,3 +107,6 @@ None found.
 - [Project Vulkania](https://api.dofusdb.fr/documents/245): facts above
 - [DOFUS quest dialogue: Mother of the Dreggons](https://dofuswiki.fandom.com/wiki/Mother_of_the_Dreggons) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: Nabur's Lost Love](https://dofuswiki.fandom.com/wiki/Nabur%27s_Lost_Love) (game text copied on the Dofus Wiki)
+- DOFUS 1.24 (July 2008) game text, a talk, said by Dreggon Tamer in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))
+- DOFUS 1.24 (July 2008) game text, a talk at the ruined old village of Amakna, said by Ziho in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))
+- DOFUS 1.24 (July 2008) game text, a talk at the ruined village, said by Ziho in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))

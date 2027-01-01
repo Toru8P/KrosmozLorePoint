@@ -8,8 +8,8 @@ name_es:
 name_de:
 name_pt:
 name_ja:
-name_ru: "Капитан Лешук"
-name_ru_from: "game"
+name_ru: "Капитан Лешук / Ле Чак"
+name_ru_from: "game / mail.ru"
 kind: other
 status: unknown
 era: "Unknown"

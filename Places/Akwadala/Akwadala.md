@@ -35,6 +35,14 @@ summary: "Water village of Pandala troubled by Kwapa"
 
 A call to arms offers a bounty against the child-eating Kwapa there.
 
+## Music
+
+Which music DOFUS played here in August 2012. The files give the tunes no titles, so each one is named after its places.
+
+| Where | Length | Also heard in |
+|---|---|---|
+| The village and its border | 4:38 | All of [[Pandala]] |
+
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
@@ -43,6 +51,8 @@ A call to arms offers a bounty against the child-eating Kwapa there.
 | 2 | A bounty is offered for Kwapa expelled from it | Kwapa | Rising threat | Unknown | official | [Call to Arms](https://api.dofusdb.fr/documents/637) (DOFUS book, via DofusDB) |
 | 3 | It became one of five zones of the reworked island | [[Pandala]] | Game rework | 2020 | reported | [JeuxOnLine, 5 June 2020](https://dofus.jeuxonline.info/actualite/58010/refonte-ile-pandala-premieres-informations) |
 | 4 | The Daimya says Kwapa attack rice field workers, are said to drown or steal children, and seem to worship the water spirit [[Akwanokima]] | [[Kwapa]], [[Akwanokima]] | Unknown | Unknown | reported | [DOFUS quest dialogue: In the Name of Art](https://dofuswiki.fandom.com/wiki/In_the_Name_of_Art) (game text copied on the Dofus Wiki) |
+| 5 | A house in the village leads to an underground spring. The goddess [[Pandawa (god)\|Pandawa]] bathed in it for a thousand and one nights | [[Pandawa (god)\|Pandawa]], Shaman Surivitna | To purify herself | Unknown | official | DOFUS 2.7.6 (August 2012) game text, talk of Shaman Surivitna (game files, no web page) |
+| 6 | A legend: when the goddess [[Pandawa (god)\|Pandawa]] bathed naked in its springs at full moon, the moon burst with joy and dozens of rocks fell on [[Pandala]] | [[Pandawa (god)\|Pandawa]] | The joy of the moon | Unknown, a legend | official | DOFUS 2.7.6 (August 2012) game text, text of a Brakmar quest (game files, no web page) |
 
 ## Names and translations
 
@@ -70,3 +80,6 @@ None found.
 - [Call to Arms](https://api.dofusdb.fr/documents/637): facts above
 - [JeuxOnLine, 5 June 2020](https://dofus.jeuxonline.info/actualite/58010/refonte-ile-pandala-premieres-informations): facts above
 - [DOFUS quest dialogue: In the Name of Art](https://dofuswiki.fandom.com/wiki/In_the_Name_of_Art) (game text copied on the Dofus Wiki)
+- DOFUS 2.7.6 (August 2012) game text, talk of Shaman Surivitna (game files, no web page)
+- DOFUS 2.7.6 (August 2012) game text, text of a Brakmar quest (game files, no web page)
+- DOFUS 2.7.6 (August 2012), list of areas and their music (game files, no web page)

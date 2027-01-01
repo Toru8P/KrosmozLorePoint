@@ -4,8 +4,8 @@ type: map
 aliases: []
 name_en: "Sidimote Moor"
 name_fr: "Lande de Sidimote"
-name_ru:
-name_ru_from:
+name_ru: "Сидимотская топь"
+name_ru_from: "mail.ru"
 kind: "area map"
 work: "[[DOFUS (MMORPG)]]"
 version: "1.24 of July 2008"

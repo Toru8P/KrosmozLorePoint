@@ -4,8 +4,8 @@ type: item
 aliases: []
 name_en: "Ecalisor"
 name_fr: "L'Ecaliseur"
-name_ru: 
-name_ru_from: 
+name_ru: "Экализор"
+name_ru_from: "mail.ru"
 kind: "Ring"
 work: "[[WAKFU (MMORPG)]]"
 when: "Long ago"

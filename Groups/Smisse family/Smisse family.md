@@ -74,6 +74,7 @@ In 981 a fleet of airships of the family robs [[Yugo]] and his friends at sea. T
 | 10 | Keep a monstrous Bow Wow named Kroblan in their treasure room. It has six eyes, and only one perfume keeps it calm. Other smells make it angry | [[Messer Smisse]], [[Missiz Smisse]] | To guard the treasure | 981 | official | [Wakfu novel 3, L'affaire est dans le sac](https://archive.org/details/wakfu-romans) |
 | 11 | A stranger with a hand like a machine slows time in the auction hall for everybody except the friends, so that they can walk out. [[Yugo]] knows him: he told them about the Smisses at the inn | [[Yugo]], a stranger | Unknown. In book 5 [[Nox]] says that this time they managed without his help | 981 | official | [Wakfu novel 3, L'affaire est dans le sac](https://archive.org/details/wakfu-romans) |
 | 12 | Flee from their falling city in the finest of their airships | [[Messer Smisse]], [[Missiz Smisse]], [[Peti Smisse]] | The [[Floating Island]] sinks | 981 | official | [Wakfu novel 4, L'Eau et la Glace](https://archive.org/details/wakfu-romans) |
+| 13 | Created the clan of the [[Rogues]] together with [[Raval]], says the description of the class | [[Smisse family]], [[Raval]] | Unknown | Unknown | official | DOFUS 2.7.6 (August 2012) game text, description of the class Rogue (game files, no web page) |
 
 ## Names and translations
 
@@ -105,3 +106,4 @@ None found.
 - [Wakfu novel 5, Danger dans la jungle](https://archive.org/details/wakfu-romans)
 - WAKFU 1.80 game text, the [[Logbooks of the Sea of Mists]] ([WAKFU](https://www.wakfu.com/))
 - WAKFU 1.55 game text in French, the [[Logbooks of the Sea of Mists]] ([WAKFU](https://www.wakfu.com/))
+- DOFUS 2.7.6 (August 2012) game text, description of the class Rogue (game files, no web page)

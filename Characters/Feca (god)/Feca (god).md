@@ -8,8 +8,8 @@ name_es:
 name_de:
 name_pt:
 name_ja:
-name_ru: "Фека"
-name_ru_from: "game"
+name_ru: "Фека / Кефо"
+name_ru_from: "game / mail.ru"
 kind: "god"
 status: "alive"
 era: "Creation"
@@ -47,6 +47,12 @@ in_dofus: named
 
 *Picture: KROSMAGA, © Ankama. Not under the vault's license.*
 
+| The god in the book of the class in DOFUS |
+|---|
+| ![Feca, painted for the book of the class in DOFUS](<Feca (god) - DOFUS painting.webp>) |
+
+*Picture: DOFUS 2.7.6, August 2012, © Ankama. Not under the vault's license. A page of the book “FECA” in the game.*
+
 ## Story
 
 Feca is one of the gods who first took shape at [[Incarnam]] ([[Arrival of the gods in the Krosmoz]]) and later took part in the [[Creation of the World of Ten]] with the other [[Gods]]. She guards her followers with her shield and watches [[Rushu]] closely. She is the mother of the demigods [[Otomai]] and [[Black Bump]] according to the wiki.
@@ -68,6 +74,7 @@ Feca is one of the gods who first took shape at [[Incarnam]] ([[Arrival of the g
 | 11 | A tale says Feca, resting on Otomai Island, struck a crab that pinched her toe into the sky, creating the Craboral constellation | [[Feca (god)\|Feca]], [[Otomai Island]] | Anger at being pinched | Unknown | official | [DOFUS book: Craboral](https://api.dofusdb.fr/documents/325) (DOFUS book, via DofusDB) |
 | 12 | In the long winter after Solar’s death, only the goddesses seemed to heed their disciples: Fecas and Cras used white fire against the cold | [[Feca (god)]], [[Cra (god)]] | The cold of an endless Descendre | After the death of Solar | official | DOFUS 1.24 (July 2008) game text, book “Fragments Retrouvés, Tome VII: Tears of a Goddess” by Acidrik Fenlapanse ([DOFUS](https://www.dofus.com/)) |
 | 13 | She is absent. The writers take it as a sign that the gods do not stay silent by choice | [[Feca (god)]] | She is known for her devotion to her followers | 1010 | official | Waven game text, the text about the goddess Feca in the Temple of Scriptures (game files, no web page) |
+| 14 | Is called the Protector, the Guardian of the Heavenly Herds and the Lady with the Shield | [[Feca (god)\|Feca]] | Titles in a short book about the god | Unknown | official | DOFUS 2.7.6 (August 2012) game text, book “FECA” (game files, no web page) |
 
 ## Documents
 
@@ -110,3 +117,4 @@ None found.
 - [Xelor's Divine Clock](https://api.dofusdb.fr/documents/105) (DOFUS book, via DofusDB)
 - [DOFUS book: Craboral](https://api.dofusdb.fr/documents/325) (DOFUS book, via DofusDB)
 - KROSMAGA game text in English and French, the lines of the gods and Rushu ([KROSMAGA](https://store.steampowered.com/app/609940/))
+- DOFUS 2.7.6 (August 2012) game text, book “FECA” (game files, no web page)

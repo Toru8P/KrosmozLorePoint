@@ -8,8 +8,8 @@ name_es:
 name_de: 
 name_pt: 
 name_ja: 
-name_ru: "Брюмер"
-name_ru_from: "game"
+name_ru: "Брюмер / Бриммлер"
+name_ru_from: "game / mail.ru"
 kind: demon
 status: unknown
 era: Creation, Age of the Dofus

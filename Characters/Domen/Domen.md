@@ -8,8 +8,8 @@ name_es:
 name_de:
 name_pt:
 name_ja:
-name_ru:
-name_ru_from:
+name_ru: "Омен"
+name_ru_from: "mail.ru"
 kind: mortal
 status: dead
 era: "Age of the Dofus"
@@ -51,6 +51,7 @@ See the facts below. They come from conversations in the game, so each one says 
 | 3 | [[Domen]], now a spirit, says that from 635 [[Djaul]], [[Hecate]] and [[Brumaire]] named three representatives to govern Brakmar, and that Domen was and still is Brumaire's | [[Domen]], [[Djaul]], [[Hecate]], [[Brumaire]] | Unknown | From 635, as told | reported | [DOFUS quest dialogue: A Difficult Choice](https://dofuswiki.fandom.com/wiki/A_Difficult_Choice) (game text copied on the Dofus Wiki) |
 | 4 | [[Domen]] says that Oto Mustam seized power through a coup d'etat that overthrew Brakmar's legitimate leaders | [[Oto Mustam]], [[Domen]] | Unknown | Unknown | reported | [DOFUS quest dialogue: A Difficult Choice](https://dofuswiki.fandom.com/wiki/A_Difficult_Choice) (game text copied on the Dofus Wiki) |
 | 5 | [[Oto Mustam]] calls the spirit of [[Domen]] a parasite thought to be gone for good, and speaks of a coming time when Oto is ready to dispose of Kalfen | [[Oto Mustam]], [[Domen]], Kalfen | Unknown | Unknown | reported | [DOFUS quest dialogue: A Difficult Choice](https://dofuswiki.fandom.com/wiki/A_Difficult_Choice) (game text copied on the Dofus Wiki) |
+| 6 | Says that in 635 the guardians named three representatives for Brakmar, one for each great dark cult: Djaul, Hecate and Brumaire. Domen is the one of Brumaire | [[Domen]], [[Djaul]], [[Hecate]], [[Brumaire]] | To govern the city | 635 | official | DOFUS 2.7.6 (August 2012) game text, talk of Domen (game files, no web page) |
 
 ## Names and translations
 
@@ -75,3 +76,4 @@ None found.
 ## Sources
 
 - [DOFUS quest dialogue: A Difficult Choice](https://dofuswiki.fandom.com/wiki/A_Difficult_Choice) (game text copied on the Dofus Wiki)
+- DOFUS 2.7.6 (August 2012) game text, talk of Domen (game files, no web page)

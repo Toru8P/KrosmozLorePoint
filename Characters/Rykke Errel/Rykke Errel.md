@@ -50,6 +50,7 @@ According to the wiki, Rykke faced Bolgrot, who knelt before his courage; the tw
 | 2 | He dared to challenge Bolgrot and befriended him | [[Rykke Errel]], [[Bolgrot]] | Bolgrot terrorised Amakna | Before 130 | reported | [Krosmoz wiki FR: Rykke Errel](https://krosmoz.fandom.com/fr/wiki/Rykke_Errel) |
 | 3 | Bolgrot killed his beloved out of jealousy | [[Bolgrot]] | Jealousy | Before 130 | reported | [Krosmoz wiki FR: Rykke Errel](https://krosmoz.fandom.com/fr/wiki/Rykke_Errel) |
 | 4 | Rykke and Bolgrot killed each other | [[Rykke Errel]], [[Bolgrot]] | Revenge | 130 | reported | [Krosmoz wiki FR: Rykke Errel](https://krosmoz.fandom.com/fr/wiki/Rykke_Errel) |
+| 5 | The legend told in the game: he loved the sorceress [[Helsephine]], and they had no child. Bolgrot killed her, out of anger or jealousy. Rykke brought the dragon down and died of his wounds | [[Rykke Errel]], [[Helsephine]], [[Bolgrot]] | Revenge | Unknown | official | DOFUS 2.7.6 (August 2012) game text, book “The Legend of Rykke Errel” (game files, no web page) |
 
 ## Documents
 
@@ -84,3 +85,4 @@ None found.
 
 - [Esra'Ruoy'Dnim's Invasion](https://api.dofusdb.fr/documents/277): facts above
 - [Krosmoz wiki FR: Rykke Errel](https://krosmoz.fandom.com/fr/wiki/Rykke_Errel): facts above
+- DOFUS 2.7.6 (August 2012) game text, book “The Legend of Rykke Errel” (game files, no web page)

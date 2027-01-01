@@ -8,8 +8,8 @@ name_es:
 name_de:
 name_pt:
 name_ja:
-name_ru: "Энирипса"
-name_ru_from: "game"
+name_ru: "Энирипса / Анирипса"
+name_ru_from: "game / mail.ru"
 kind: "god"
 status: "alive"
 era: "Creation"
@@ -47,6 +47,12 @@ in_dofus: named
 
 *Picture: KROSMAGA, © Ankama. Not under the vault's license.*
 
+| The god in the book of the class in DOFUS |
+|---|
+| ![Eniripsa, painted for the book of the class in DOFUS](<Eniripsa (god) - DOFUS painting.webp>) |
+
+*Picture: DOFUS 2.7.6, August 2012, © Ankama. Not under the vault's license. A page of the book “ENIRIPSA” in the game.*
+
 ## Story
 
 Eniripsa is one of the gods who first took shape at [[Incarnam]] ([[Arrival of the gods in the Krosmoz]]) and later took part in the [[Creation of the World of Ten]] with the other [[Gods]]. She answers the prayers of the sick and was coveted for her flask by [[Enutrof (god)|Enutrof]].
@@ -65,6 +71,8 @@ Eniripsa is one of the gods who first took shape at [[Incarnam]] ([[Arrival of t
 | 8 | She doubted that black-magic gods create worlds | [[Eniripsa (god)\|Eniripsa]] | They usually destroy | At the founding | official | [The Choice of the Gods](https://api.dofusdb.fr/documents/102) (DOFUS book, via DofusDB) |
 | 9 | The wiki names [[Echo]] and [[Harcelo Estep]] as her demigod children | [[Eniripsa (god)\|Eniripsa]] | Unknown | Unknown | reported | [Krosmoz wiki FR: Demi-Dieux](https://krosmoz.fandom.com/fr/wiki/Demi-Dieux) |
 | 10 | The Clans think that she may help survivors in one of the refuges. They have begun to look for her | [[Eniripsa (god)]] | Unknown | 1010 | official | Waven game text, the text about the goddess Eniripsa in the Temple of Scriptures (game files, no web page) |
+| 11 | Is called the Divine Practitioner, the Damsel of the Mushrooms and the Fairy of Miracles | [[Eniripsa (god)\|Eniripsa]] | Titles in a short book about the god | Unknown | official | DOFUS 2.7.6 (August 2012) game text, book “ENIRIPSA” (game files, no web page) |
+| 12 | In this version the temple is a ring of standing stones near the temple of [[Osamodas (god)\|Osamodas]]. The French counts six stones, the English five. The later book describes a building with a glass roof | [[Eniripsas]] | Unknown | Unknown | official | DOFUS 2.7.6 (August 2012) game text, book of the class Eniripsa (game files, no web page) |
 
 ## Documents
 
@@ -105,3 +113,5 @@ None found.
 - [Krosmoz wiki FR: Demi-Dieux](https://krosmoz.fandom.com/fr/wiki/Demi-Dieux)
 - [Xelor's Divine Clock](https://api.dofusdb.fr/documents/105) (DOFUS book, via DofusDB)
 - KROSMAGA game text in English and French, the lines of the gods and Rushu ([KROSMAGA](https://store.steampowered.com/app/609940/))
+- DOFUS 2.7.6 (August 2012) game text, book “ENIRIPSA” (game files, no web page)
+- DOFUS 2.7.6 (August 2012) game text, book of the class Eniripsa (game files, no web page)

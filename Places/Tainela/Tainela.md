@@ -8,8 +8,8 @@ name_es:
 name_de: 
 name_pt: 
 name_ja: 
-name_ru: 
-name_ru_from: 
+name_ru: "Тайнела"
+name_ru_from: "mail.ru"
 kind: region
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
@@ -34,6 +34,15 @@ summary: "Remains of a very old village near Astrub, also called the Cradle"
 ## Description and history
 
 The travel writer Wally Elconom passes on what the elders tell, and adds that time has wiped out the traces of that past.
+
+## Music
+
+Which music DOFUS played here in August 2012. The files give the tunes no titles, so each one is named after its places.
+
+| Where | Length | Also heard in |
+|---|---|---|
+| The cradle | 3:26 | [[Amakna]], [[Astrub]] |
+| Dungeon of the Gobballs | 1:32 | Most dungeons of the game |
 
 ## Facts
 
@@ -65,3 +74,4 @@ None found.
 ## Sources
 
 - [DOFUS](https://www.dofus.com/): texts of the game client of version 1.24, July 2008
+- DOFUS 2.7.6 (August 2012), list of areas and their music (game files, no web page)

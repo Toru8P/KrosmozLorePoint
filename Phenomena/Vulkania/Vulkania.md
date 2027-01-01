@@ -9,7 +9,7 @@ name_de:
 name_pt:
 name_ja:
 name_ru: "Вулкания"
-name_ru_from: "game"
+name_ru_from: "game, mail.ru"
 kind: "holiday"
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
@@ -31,6 +31,15 @@ summary: "The summer holiday island and its festival season"
 ## Explanation
 
 The island was inaugurated in Junssidor 641 with rich guests. It is also the home of the legends of [[Grozilla]] and [[Grasmera]].
+
+## Music
+
+Which music DOFUS played here in August 2012. The files give the tunes no titles, so each one is named after its places.
+
+| Where | Length | Also heard in |
+|---|---|---|
+| The village and the islands | 2:35 | The beaches of [[Otomai Island]] and the rocky inlet of [[Astrub]] |
+| The four forests | 2:48 | [[Evil Forest]], dark part of the [[Treechnid Forest]], dark jungle of [[Otomai Island]], island of Nolifis near [[Pandala]] |
 
 ## Facts
 
@@ -73,3 +82,4 @@ None found.
 - [DOFUS book: Vulkania, Land of Adventure](https://api.dofusdb.fr/documents/246) (DOFUS book, via DofusDB)
 - [DOFUS book: About Billabone Cemetery](https://api.dofusdb.fr/documents/269) (DOFUS book, via DofusDB)
 - [DOFUS book: Onthea Crater](https://api.dofusdb.fr/documents/259) (DOFUS book, via DofusDB)
+- DOFUS 2.7.6 (August 2012), list of areas and their music (game files, no web page)

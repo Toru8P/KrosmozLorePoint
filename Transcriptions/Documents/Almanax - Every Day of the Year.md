@@ -254,7 +254,7 @@ The Protectors and star signs of the months are in [[Calendar of the Twelve]].
 | [1](https://www.krosmoz.com/en/almanax/2026-06-01) | Namyknof | Beaches |  |
 | [2](https://www.krosmoz.com/en/almanax/2026-06-02) | Elgero | Poverty |  |
 | [3](https://www.krosmoz.com/en/almanax/2026-06-03) | Mikart | Discord |  |
-| [4](https://www.krosmoz.com/en/almanax/2026-06-04) | [[Martero]] | Favours | [[Allisterine\|Allisteria]] had to marry a son of the [[Wa Wabbit]] for her uncle [[Allister\|King Allister]]. After several attempts on his life the prince ended the marriage |
+| [4](https://www.krosmoz.com/en/almanax/2026-06-04) | [[Martero]] | Favours | [[Allisteria]] had to marry a son of the [[Wa Wabbit]] for her uncle [[Allister\|King Allister]]. After several attempts on his life the prince ended the marriage |
 | [5](https://www.krosmoz.com/en/almanax/2026-06-05) | Aris | Fever |  |
 | [6](https://www.krosmoz.com/en/almanax/2026-06-06) | Mendelia | Figures | [[Xelor (god)\|Xelor]] chose the [[Demons of the Hours]] to guard time, each for one hour from 1 to 24. There are rumours of a 25th hour |
 | [7](https://www.krosmoz.com/en/almanax/2026-06-07) | [[Halden]] | Claws and Nails |  |

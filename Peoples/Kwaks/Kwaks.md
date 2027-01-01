@@ -8,8 +8,8 @@ name_es:
 name_de:
 name_pt:
 name_ja:
-name_ru: "Кваки"
-name_ru_from: "ours"
+name_ru: "Кваки / Кряки"
+name_ru_from: "ours / mail.ru"
 kind: "creature family"
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"

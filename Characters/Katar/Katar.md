@@ -9,7 +9,7 @@ name_de:
 name_pt:
 name_ja:
 name_ru: "Катар"
-name_ru_from: "ours"
+name_ru_from: "ours, mail.ru"
 kind: mortal
 status: varies
 era: "Age of the Dofus"
@@ -82,6 +82,7 @@ He carried a curse that he passed to [[Goultard]], died, and was called back by 
 | 4 | Rumour said his ghost may have struck the final blow against the champion of [[Brakmar]] | [[Katar]], [[Hyrkul]] | Unknown | Unknown | official | [DOFUS book: Hyrkul's Demise](https://api.dofusdb.fr/documents/503) (DOFUS book, via DofusDB) |
 | 5 | He swore loyalty to the god in return for a body | [[Katar]], [[Cornu Mollu]] | He wanted a body | Unknown | reported | [Wakfu wiki.gg: Cornu Mollu](https://wakfu.wiki.gg/wiki/Cornu_Mollu) |
 | 6 | [[Waven]] counts him among the [[Sacriers]], as a companion to summon | [[Katar]] | Unknown | Unknown | official | Waven game files: the companion Katar (game files, no web page) |
+| 7 | “Lost his head twice”, jokes the text: first he went mad, then he was beheaded | [[Katar]] | Unknown | Unknown | official | DOFUS 2.7.6 (August 2012) game text, description of the item “Kat Cap” (game files, no web page) |
 
 ## Documents
 
@@ -121,3 +122,4 @@ None found.
 - [Wakfu wiki.gg: Cornu Mollu](https://wakfu.wiki.gg/wiki/Cornu_Mollu)
 - Waven game files: the companion Katar (game files, no web page)
 - KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))
+- DOFUS 2.7.6 (August 2012) game text, description of the item “Kat Cap” (game files, no web page)

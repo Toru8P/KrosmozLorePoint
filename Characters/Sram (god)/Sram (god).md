@@ -8,8 +8,8 @@ name_es:
 name_de:
 name_pt:
 name_ja:
-name_ru: "Срам"
-name_ru_from: "game"
+name_ru: "Срам / Рамс"
+name_ru_from: "game / mail.ru"
 kind: "god"
 status: "alive"
 era: "Creation"
@@ -47,6 +47,12 @@ in_dofus: named
 
 *Picture: KROSMAGA, © Ankama. Not under the vault's license.*
 
+| Sram in the book of the class in DOFUS | Sram as Eugor, in the book of the Rogues |
+|---|---|
+| ![Sram, painted for the book of the class in DOFUS](<Sram (god) - DOFUS painting.webp>) | ![Sram as Eugor, painted for the book of the Rogues in DOFUS](<Sram (god) - DOFUS painting as Eugor.webp>) |
+
+*Pictures: DOFUS 2.7.6, August 2012, © Ankama. Not under the vault's license. Pages of the books “SRAM” and “EUGOR (alias SRAM)” in the game.*
+
 ## Story
 
 Sram is one of the gods who first took shape at [[Incarnam]] ([[Arrival of the gods in the Krosmoz]]) and later took part in the [[Creation of the World of Ten]] with the other [[Gods]]. Sram secretly took over the worship of the [[Rogues]] from [[Raval]] under the false name Eugor, then revealed himself. He also helped plan the Dofus with [[Enutrof (god)|Enutrof]].
@@ -71,6 +77,7 @@ Sram is one of the gods who first took shape at [[Incarnam]] ([[Arrival of the g
 | 14 | A speaker says that over 2,000 years ago Sram took one item from every inhabitant in one night with an army of Chafers, and that his followers celebrate it each year | [[Sram (god)\|Sram]], [[Chafers]] | To show he was the greatest thief | Over 2,000 years before the talk | reported | [DOFUS quest dialogue: Get Carting](https://dofuswiki.fandom.com/wiki/Get_Carting) (game text copied on the Dofus Wiki) |
 | 15 | A speaker in Srambad says Sram does not fear the other deities but would gladly avoid a major conflict in his own dimension | [[Sram (god)\|Sram]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Hidden Behind Walls](https://dofuswiki.fandom.com/wiki/Hidden_Behind_Walls) (game text copied on the Dofus Wiki) |
 | 16 | Kart, a Sram, says that since the Night Gates were opened to mortals the god Sram's influence has grown a great deal, and so have Kart's duties and workload | Kart, [[Sram (god)\|Sram]] | The Night Gates were opened to mortals | Unknown | reported | [DOFUS quest dialogue: Tot's Ring](https://dofuswiki.fandom.com/wiki/Tot%27s_Ring) (game text copied on the Dofus Wiki) |
+| 17 | Is also called the Great Sneak (in French “Le Grand Sournois”), the Lord of Darkness and the Invisible Nuisance | [[Sram (god)\|Sram]] | Titles in a short book about the god | Unknown | official | DOFUS 2.7.6 (August 2012) game text, book “SRAM” (game files, no web page) |
 
 ## Documents
 
@@ -116,3 +123,4 @@ None found.
 - [DOFUS quest dialogue: Get Carting](https://dofuswiki.fandom.com/wiki/Get_Carting) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: Hidden Behind Walls](https://dofuswiki.fandom.com/wiki/Hidden_Behind_Walls) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: Tot's Ring](https://dofuswiki.fandom.com/wiki/Tot%27s_Ring) (game text copied on the Dofus Wiki)
+- DOFUS 2.7.6 (August 2012) game text, book “SRAM” (game files, no web page)

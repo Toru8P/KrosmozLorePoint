@@ -79,7 +79,7 @@ The DOFUS guide calls them an oppressed people; WAKFU text shows them locking a 
 | 14 | The two [[Lenalds]] clans teach their techniques at the Dojo of the Gleat Clans | [[Lenalds]] | Unknown | MMO present | official | WAKFU 1.80 game text, description of a fight effect ([WAKFU](https://www.wakfu.com/)) |
 | 15 | The spirits of [[Lenalds]] who fall in a fight add to the power of their Empelol | [[Lenalds]], Lenald Empelol | Unknown | MMO present | official | WAKFU 1.80 game text, description of a fight effect ([WAKFU](https://www.wakfu.com/)) |
 | 16 | Chi is the energy of the fighters of the great Lenald clans: basic blows build it up and special moves spend it | [[Lenalds]] | Unknown | MMO present | official | WAKFU 1.80 game text, card of the fight effect “Chi” ([WAKFU](https://www.wakfu.com/)) |
-| 17 | A Lenald who calls themself the former guardian says the white [[Dofus]] never left Pandala and is hidden in the dungeon of the peninsula, in the north-east | [[Lenalds]], [[Dofus]], [[Pandala]] | Taken away when the Wabbits invaded | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk of a Lenald, speaker without a name ([DOFUS](https://www.dofus.com/)) |
+| 17 | Ronald the Wise Lenald, who calls himself the former guardian, says the white [[Dofus]] never left Pandala and is hidden in the dungeon of the peninsula, in the north-east | [[Lenalds]], [[Dofus]], [[Pandala]] | Taken away when the Wabbits invaded | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk of a Lenald, said by Ronald the Wise Lenald in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
 | 18 | Liz says Inali is the goddess of the Lenalds, who has always protected and guided them | [[Inali]], [[Liz]] | Unknown | Unknown | official | WAKFU 1.94 game text, talk of Liz ([WAKFU](https://www.wakfu.com/)) |
 | 19 | Liz says Inali passed wisdom and benevolence to the Lenalds' ancestors, who handed it down to their people and then to the rest of the world | [[Inali]], [[Liz]] | Unknown | Unknown | official | WAKFU 1.94 game text, talk of Liz ([WAKFU](https://www.wakfu.com/)) |
 | 20 | Every Lenald makes an offering at Inali's sanctuary at least once in life: they throw rice into the river and bow | [[Inali]], [[Lenalds]] | Gratitude and respect | MMO present | official | WAKFU 1.94 game text, talk of Liz ([WAKFU](https://www.wakfu.com/)) |
@@ -91,6 +91,7 @@ The DOFUS guide calls them an oppressed people; WAKFU text shows them locking a 
 | 26 | Liz swears by Inali and fears the agreement between the two peoples rested on a lie of the Wa | [[Liz]], [[Inali]] | Unknown | MMO present | official | WAKFU 1.94 game text, talk of Liz ([WAKFU](https://www.wakfu.com/)) |
 | 27 | A Wabbit speaker senses the Ivory Dofus, sacred artefact of the Lenald goddess Inali, seemingly imbuing a monument; the place will be guarded for the new Lenald and Wabbit friendship | [[Lenalds]], [[Wabbits]], [[Inali]] | Out of respect for the new friendship | MMO present | official | WAKFU 1.94 game text, a talk at a season monument (Wabbit speaker) ([WAKFU](https://www.wakfu.com/)) |
 | 28 | A Lenald says that after the Wabbits' surprise attack one night in Descendre, most survivors sought refuge on Pandala | [[Lenalds]], [[Wabbits]] | The Wabbits attacked | A night in Descendre | reported | [DOFUS quest dialogue: Save the Species](https://dofuswiki.fandom.com/wiki/Save_the_Species) (game text copied on the Dofus Wiki) |
+| 29 | Ronald tells of the white Dofus in two ways. In one talk Ronald hid it in the dungeon of the north-eastern peninsula. In another nobody knows what became of it | Ronald the Wise Lenald | Unknown | Unknown | official | DOFUS 2.7.6 (August 2012) game text, talk of Ronald the Wise Lenald (game files, no web page) |
 
 ## Names and translations
 
@@ -125,3 +126,5 @@ None found.
 - [DOFUS quest dialogue: See Dark Vlad and Die... or Not](https://dofuswiki.fandom.com/wiki/See_Dark_Vlad_and_Die..._or_Not) (game text copied on the Dofus Wiki)
 - WAKFU 1.94 game text: talks, scenes, quests and books of this story, in English and French ([WAKFU](https://www.wakfu.com/))
 - [DOFUS quest dialogue: Save the Species](https://dofuswiki.fandom.com/wiki/Save_the_Species) (game text copied on the Dofus Wiki)
+- DOFUS 1.24 (July 2008) game text, a talk of a Lenald, said by Ronald the Wise Lenald in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))
+- DOFUS 2.7.6 (August 2012) game text, talk of Ronald the Wise Lenald (game files, no web page)

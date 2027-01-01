@@ -8,8 +8,8 @@ name_es:
 name_de:
 name_pt:
 name_ja:
-name_ru: "Граф Хэбург / Граф Харибург"
-name_ru_from: "game / dub"
+name_ru: "Граф Хэбург / Граф Харибург / Граф Зайцберг"
+name_ru_from: "game / dub / mail.ru"
 kind: "demigod"
 status: "unknown"
 era: "Age of the Dofus"
@@ -21,6 +21,8 @@ in_dofus: named
 # Count Harebourg
 
 > Count Harebourg is a demigod [[Xelors|Xelor]] who rules [[Frigost Island|Frigost]] and joined the [[Brotherhood of the Forgotten]].
+
+*Read in: [Русский](<../../Translations/ru/Count Harebourg (ru).md>)*
 
 ## Profile
 
@@ -67,6 +69,12 @@ in_dofus: named
 | Game and version | Name in the game | Name of the map |
 |---|---|---|
 | WAKFU 1.80 | Count Harebourg | Harebourg Tower, Pandalucia Valley, Xelorium - Past |
+
+| Wanted poster in DOFUS |
+|---|
+| ![Count Harebourg on the wanted poster in DOFUS](<Count Harebourg - DOFUS wanted poster.webp>) |
+
+*Picture: DOFUS 2.7.6, August 2012, © Ankama. Not under the vault's license. From the wanted notice in the game.*
 
 ## As a Krosmaster figure
 
@@ -126,13 +134,16 @@ In 550 he wins the Frigost competition with a water clock and receives the Ice D
 | 34 | He has a stranger from [[Emrub]], probably [[N]], work on his broken time machine, promises to bring him home, and sends him to [[Sakai Island]] when the tests fail | [[Count Harebourg]], an unnamed writer | He calls the stranger the missing link in his understanding of space and time | Unknown | official | [Dofus Touch book 155, unsigned note](https://github.com/NelsonJQ/d3-library/blob/main/data/touch/en.json) (via [[Dofus Ingame Library]]); [Dofus Touch book 157, unsigned note](https://github.com/NelsonJQ/d3-library/blob/main/data/touch/en.json) (via [[Dofus Ingame Library]]) |
 | 35 | In a special fight, Nox and Count Harebourg find themselves at the same time on the top of the tower of the Count. Neither understands how | [[Nox]], [[Count Harebourg]] | A disturbance of time | MMO present | official | WAKFU 1.94 game text, scene before the fight against the two clockmakers ([WAKFU](https://www.wakfu.com/)) |
 | 36 | Nox asks the Count to help him against the hero, so that the two can become masters of the disturbance of time. Then one of them leaves or loses, and the other mocks him | [[Nox]], [[Count Harebourg]], the hero | Nox knows the hero as somebody who always gets in his way | MMO present | official | WAKFU 1.94 game text, scenes before and after the fight against the two clockmakers ([WAKFU](https://www.wakfu.com/)) |
-| 37 | Some Frigostians believe a library girl's knowledge woke Count Harebourg's curiosity, and that the relationship that followed led to her loss | [[Count Harebourg]], Pirate Bhey | Unknown | Before the girl's death, as some Frigostians believe | reported | [DOFUS quest dialogue: Wanted: Pirate Bhey](https://dofuswiki.fandom.com/wiki/Wanted%3A_Pirate_Bhey) (game text copied on the Dofus Wiki) |
+| 37 | Some Frigostians believe a library girl's knowledge woke Count Harebourg's curiosity, and that the relationship that followed led to her loss | [[Count Harebourg]], [[Pirate Bhey]] | Unknown | Before the girl's death, as some Frigostians believe | reported | [DOFUS quest dialogue: Wanted: Pirate Bhey](https://dofuswiki.fandom.com/wiki/Wanted%3A_Pirate_Bhey) (game text copied on the Dofus Wiki) |
 | 38 | The Guard of the Day Without End watches all that happens inside Harebourg Castle and stands against the henchmen of the Count | Guard of the Day Without End, [[Count Harebourg]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Castle in the Snow](https://dofuswiki.fandom.com/wiki/Castle_in_the_Snow) (game text copied on the Dofus Wiki) |
 | 39 | Captain Ardier says Count Harebourg wanted to stand shoulder to shoulder with the gods, and that for this the island suffered the wrath of Djaul and endless cold | [[Count Harebourg]], [[Djaul]] | The arrogance of the count | Unknown | reported | [DOFUS quest dialogue: The Icefields](https://dofuswiki.fandom.com/wiki/The_Icefields) (game text copied on the Dofus Wiki) |
 | 40 | A ghost says Count Harebourg's quarters used to be in this part of the castle, and that when the ice covered Frigost Island he took refuge in the Water Clock Tower | [[Count Harebourg]] | The ice covered Frigost Island | When the ice covered Frigost | reported | [DOFUS quest dialogue: The Guard Does Not Surrender](https://dofuswiki.fandom.com/wiki/The_Guard_Does_Not_Surrender) (game text copied on the Dofus Wiki) |
 | 41 | Speaks to the crowd in [[Bonta]] as a politician, after doing the same in [[Amakna]]. He warns that the water is rising, blames the leaders and says that whoever is not with him is against him. He does not give his name | [[Count Harebourg]] | To win people for his plan to end [[Ogrest's Chaos]], a listener says | MMO present | official | [Blue Fear, WAKFU news of 28 October 2019](https://www.wakfu.com/en/mmorpg/news/announcements/1064132-blue-fear) |
 | 42 | Is recognised by [[Felix Flouk]] when they shake hands. The room freezes, and Felix sees trees burn by the thousand and a huge floating platform | [[Count Harebourg]], [[Felix Flouk]] | Felix has visions since an accident | MMO present | official | [Blue Fear, WAKFU news of 28 October 2019](https://www.wakfu.com/en/mmorpg/news/announcements/1064132-blue-fear) |
 | 43 | Helps [[Oropo]] to seal the crypt of [[Raval]] outside time | [[Count Harebourg]], [[Oropo]], [[Raval]] | Raval had disobeyed the Brotherhood | After 28 Novamaire 711 | official | [WAKFU devblog: Out of the Gods' Sight, Out of Mind](https://www.wakfu.com/en/mmorpg/news/devblog/tickets/808789-out-gods-sight-out-mind) |
+| 45 | Mac Gayver, a Xelor who tinkers, worked on the building of the count's machine | Mac Gayver, [[Count Harebourg]] | Unknown | Before the freeze | official | DOFUS 2.7.6 (August 2012) game text, talk of Mac Gayver (game files, no web page) |
+| 46 | The alchemist Bisale Vinlenta describes the winning invention as a giant machine that drew up heat from the earth. It was set to the seasons and warmed the crops with steam. The greenhouses of today use a system that comes from it | [[Count Harebourg]], Bisale Vinlenta | To win the farming contest | 550 | official | DOFUS 2.7.6 (August 2012) game text, talk of Bisale Vinlenta (game files, no web page) |
+| 47 | A child of the buried village says that the count was always kind and would end the freeze if he could | Nick, [[Count Harebourg]] | It is what the parents say | Present of the game | official | DOFUS 2.7.6 (August 2012) game text, talk of Nick (game files, no web page) |
 
 ## Documents
 
@@ -159,6 +170,7 @@ Books, diaries and other papers in the games.
 
 French: Comte Harebourg.
 The English DOFUS texts call him Jacquemart Astron Harebourg where the French ones say Jacquemart Tocante de Harebourg.
+A wanted notice calls him Jacquemart Astron Harebourg in English (August 2012) and Jacquemart Tocante de Harebourg in French.
 
 ## Changes by version
 
@@ -206,3 +218,6 @@ The English DOFUS texts call him Jacquemart Astron Harebourg where the French on
 - KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))
 - [Blue Fear, WAKFU news of 28 October 2019](https://www.wakfu.com/en/mmorpg/news/announcements/1064132-blue-fear)
 - [WAKFU devblog: Out of the Gods' Sight, Out of Mind](https://www.wakfu.com/en/mmorpg/news/devblog/tickets/808789-out-gods-sight-out-mind)
+- DOFUS 2.7.6 (August 2012) game text, talk of Mac Gayver (game files, no web page)
+- DOFUS 2.7.6 (August 2012) game text, talk of Bisale Vinlenta (game files, no web page)
+- DOFUS 2.7.6 (August 2012) game text, talk of Nick (game files, no web page)

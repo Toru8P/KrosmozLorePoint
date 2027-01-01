@@ -9,7 +9,7 @@ name_de:
 name_pt: 
 name_ja: 
 name_ru: "Аструб"
-name_ru_from: "game"
+name_ru_from: "game, mail.ru"
 kind: city
 era: "Era of Wakfu"
 first_seen: "[[WAKFU (MMORPG)]]"
@@ -34,6 +34,17 @@ summary: "City of mercenaries, arrival point of new adventurers"
 ## Description and history
 
 A closed mountain camp that became a city; its name is Brutas spelt backwards. After the flood its people speak of rebuilding everything, and the sewers hide [[Ogrest's Cult]].
+
+## Music
+
+Which music DOFUS played here in August 2012. The files give the tunes no titles, so each one is named after its places.
+
+| Where | Length | Also heard in |
+|---|---|---|
+| City, fields and mines | 3:26 | [[Amakna]], [[Tainela]] |
+| Forest | 1:48 | [[Treechnid Forest]], [[Koalak Mountain]], forest of Astrub, parts of [[Otomai Island]] |
+| Rocky inlet | 2:35 | The beaches of Otomai Island, Vulkania and the rocky inlet of Astrub |
+| Tunnels | 2:27 | The tunnels of Amakna and Astrub, the crypts, the prison, the [[Fungus Cavern]] |
 
 ## Facts
 
@@ -60,8 +71,8 @@ A closed mountain camp that became a city; its name is Brutas spelt backwards. A
 | 19 | The [[Enutrofs]] of [[Astrub]] dug galleries under the town to mine its veins, and a rumour says the foul smells from below make people sick | [[Enutrofs]] | To work the mine veins | MMO present | official | DOFUS 1.24 (July 2008) game text, book “How to Travel Without Ever Losing Your Way” by Wally Elconom ([DOFUS](https://www.dofus.com/)) |
 | 20 | Badufron, a mercenary of [[Astrub]], wrote his manual in memory of his forebear Gradufron, a Gobball keeper who ended up in a Trool’s belly | Badufron, Gradufron | In memory of Gradufron | Unknown | official | DOFUS 1.24 (July 2008) game text, book “How to Be a Perfect Mercenary in Astrub” by Badufron, mercenary of Astrub ([DOFUS](https://www.dofus.com/)) |
 | 21 | Igor Ant (Badufron in French), mercenary chief of [[Astrub]], wrote the Mercenary’s Manual | Igor Ant | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, description of the item “How to Be a Perfect Mercenary in Astrub” ([DOFUS](https://www.dofus.com/)) |
-| 22 | A Cra without a name says they have to represent the Cras on the council of Astrub | [[Astrub]], [[Cras]] | Unknown | MMO present | official | DOFUS 1.24 (July 2008) game text, a talk with a Cra, speaker without a name ([DOFUS](https://www.dofus.com/)) |
-| 23 | A speaker without a name says the council of Astrub asked them to patrol the tunnels under the city, and that old legends add to the unease | [[Astrub]] | Unknown | MMO present | official | DOFUS 1.24 (July 2008) game text, a talk in the tunnels, speaker without a name ([DOFUS](https://www.dofus.com/)) |
+| 22 | The Cra Setsinbol says they have to represent the Cras on the council of Astrub | [[Astrub]], [[Cras]] | Unknown | MMO present | official | DOFUS 1.24 (July 2008) game text, a talk with a Cra, said by Setsinbol in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
+| 23 | Wilde Pyrite says the council of Astrub asked them to patrol the tunnels under the city, and that old legends add to the unease | [[Astrub]] | Unknown | MMO present | official | DOFUS 1.24 (July 2008) game text, a talk in the tunnels, said by Wilde Pyrite in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
 | 24 | A sign says gold and gems in the mines drew crooks and killers to the Honorape district of [[Astrub]], where they gathered around the Sram temple | [[Srams]], crooks of Honorape | Greed, and the old Enutrofs seemed easy prey | MMO present | official | WAKFU beta 0.107 (January 2009) game text, sign about the Honorape district ([WAKFU](https://www.wakfu.com/)) |
 | 25 | In Honorape, a district of [[Astrub]], thieves and killers formed clans with underground networks, and adventurers, many of them [[Iops]], hired out as muscle against them | [[Iops]], clans of thieves | To earn kamas and to fight crime | MMO present | official | WAKFU beta 0.107 (January 2009) game text, sign about the Honorape district ([WAKFU](https://www.wakfu.com/)) |
 | 26 | A sign says the [[Xelors]] started the rise of the Grindorlosh district of [[Astrub]]: they set up workshops and built a trade network with the mines of Honorape | [[Xelors]] | Their search for new clockwork mechanisms | MMO present | official | WAKFU beta 0.107 (January 2009) game text, sign about the Grindorlosh district ([WAKFU](https://www.wakfu.com/)) |
@@ -142,3 +153,6 @@ None found.
 - [DOFUS quest dialogue: Burglareal](https://dofuswiki.fandom.com/wiki/Burglareal) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: Lumberjacks in Distress](https://dofuswiki.fandom.com/wiki/Lumberjacks_in_Distress) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: Get Carting](https://dofuswiki.fandom.com/wiki/Get_Carting) (game text copied on the Dofus Wiki)
+- DOFUS 1.24 (July 2008) game text, a talk with a Cra, said by Setsinbol in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))
+- DOFUS 1.24 (July 2008) game text, a talk in the tunnels, said by Wilde Pyrite in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))
+- DOFUS 2.7.6 (August 2012), list of areas and their music (game files, no web page)

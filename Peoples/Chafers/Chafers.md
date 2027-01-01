@@ -8,8 +8,8 @@ name_es: "Chafer"
 name_de:
 name_pt: "Chafer"
 name_ja:
-name_ru: "Чаферы"
-name_ru_from: "game"
+name_ru: "Чаферы / Скелеты"
+name_ru_from: "game / mail.ru"
 kind: creature family
 era:
 first_seen:

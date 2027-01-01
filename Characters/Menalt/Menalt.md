@@ -8,8 +8,8 @@ name_es: "Menalt"
 name_de: "Menalt"
 name_pt: "Menalt"
 name_ja:
-name_ru: "Меналт"
-name_ru_from: "game"
+name_ru: "Меналт / Менальт"
+name_ru_from: "game / mail.ru"
 kind: creature
 status: dead
 era: "Age of the Dofus"
@@ -56,8 +56,9 @@ in_dofus: named
 | 8 | A hammer symbolises the power of [[Menalt]], centaur warrior and first Protector of Martalo | [[Menalt]] | Unknown | Unknown | official | WAKFU 1.63 game text, description of the item “Ten Ton Hammer” |
 | 9 | Menalt's spirit says they are still the true master of the Order of the Valiant Heart and sent its Centorors against Hyrkul | [[Menalt]], [[Hyrkul]] | Hyrkul was about to attack an ally | Unknown | reported | [DOFUS quest dialogue: Norrdeal](https://dofuswiki.fandom.com/wiki/Norrdeal) (game text copied on the Dofus Wiki) |
 | 10 | An answer about the soul of [[Menalt]] is to be found where the Infinite and the Void meet | [[Menalt]] | Unknown | MMO present | official | DOFUS 1.24 (July 2008) game text, quest “Go where the Infinite and the Void meet” ([DOFUS](https://www.dofus.com/)) |
-| 11 | A centaur says [[Menalt]] cannot rest: buried since the [[Crimson Dawn]], their soul rages because their head was stolen | [[Menalt]] | Their head was taken from them | Since the Crimson Dawn | official | DOFUS 1.24 (July 2008) game text, a talk about Menalt by an unnamed centaur ([DOFUS](https://www.dofus.com/)) |
-| 12 | A centaur says the centaurs became Perceptors above all to find the lost head of [[Menalt]] | Centaurs, [[Menalt]] | To find the head, before Menalt raises an army of the dead | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk about Menalt by an unnamed centaur ([DOFUS](https://www.dofus.com/)) |
+| 11 | The centaur Arpagnagrobis says [[Menalt]] cannot rest: buried since the [[Crimson Dawn]], their soul rages because their head was stolen | [[Menalt]] | Their head was taken from them | Since the Crimson Dawn | official | DOFUS 1.24 (July 2008) game text, a talk about Menalt by an unnamed centaur, said by Arpagnagrobis in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
+| 12 | The centaur Arpagnagrobis says the centaurs became Perceptors above all to find the lost head of [[Menalt]] | Centaurs, [[Menalt]] | To find the head, before Menalt raises an army of the dead | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk about Menalt by an unnamed centaur, said by Arpagnagrobis in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
+| 13 | Oto Mustam says that Menalt used the white fire of [[Helioboros]], and that the black fire of [[Ouronigride]] in the hands of Hyrkul was stronger | [[Menalt]], [[Hyrkul]], [[Oto Mustam]] | Unknown | At the [[Crimson Dawn]] | official | DOFUS 2.7.6 (August 2012) game text, talk of Oto Mustam (game files, no web page) |
 
 ## Documents
 
@@ -98,3 +99,5 @@ None found.
 - [DOFUS book: Order of the Valiant Heart](https://api.dofusdb.fr/documents/251) (DOFUS book, via DofusDB)
 - WAKFU 1.63 game text, description of the item “Ten Ton Hammer”
 - [DOFUS quest dialogue: Norrdeal](https://dofuswiki.fandom.com/wiki/Norrdeal) (game text copied on the Dofus Wiki)
+- DOFUS 1.24 (July 2008) game text, a talk about Menalt by an unnamed centaur, said by Arpagnagrobis in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))
+- DOFUS 2.7.6 (August 2012) game text, talk of Oto Mustam (game files, no web page)

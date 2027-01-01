@@ -67,7 +67,7 @@ History of [[Astrub]], [[Bonta]], [[Brakmar]], [[Allister]], [[Frigost Island]],
 | [[Lorko]] | Art director | [Gamosaurus: interview of Kewl, 2022](https://www.gamosaurus.com/jeux/dofus/un-nouveau-jeu-a-linterieur-de-dofus-kewl-game-designer-ankama) |
 | [[Guillaume Pladys]] | Music | [Gamosaurus: interview of Pitch, 2022-11-29](https://www.gamosaurus.com/interview/interview-de-pitch-directeur-du-pole-audio-dankama) |
 | [[Xavier Houssin]] | Backgrounds | [Geek-Art newsletter: interview of Xaxaxa](https://geekart.substack.com/p/interview-of-the-week-xaxaxa) |
-| [[Mail.Ru Group]] | Russian publisher, 2011 to 2013 | [Wikipedia RU: Dofus](https://ru.wikipedia.org/wiki/Dofus) |
+| [[Mail.Ru Group]] | Russian publisher, 2011 to 2013. Its text is full of jokes: [[DOFUS in Russian (Mail.Ru)]] | [Wikipedia RU: Dofus](https://ru.wikipedia.org/wiki/Dofus) |
 | [[New Tales]] | Partner for the worldwide launch of DOFUS Unity | [New Tales, 2024-05-16](https://www.newtales.com/news/ankama-and-new-tales-team-up-dofus-unity) |
 
 ## Canon conflicts

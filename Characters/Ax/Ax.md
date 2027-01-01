@@ -8,8 +8,8 @@ name_es:
 name_de:
 name_pt:
 name_ja:
-name_ru: "Маг Акс"
-name_ru_from: "game"
+name_ru: "Маг Акс / Кашп Ровски"
+name_ru_from: "game / mail.ru"
 kind: mortal
 status: unknown
 era: "Age of the Dofus"
@@ -58,8 +58,9 @@ He wondered who keeps the days, since months have Protectors and hours have demo
 | 4 | He is also an alchemist, theologian, teacher of magic and astral traveller with a gift for writing | [[Ax]] | Unknown | Unknown | official | [DOFUS quest: Magus Ax's Almanax](https://api.dofusdb.fr/quest-steps/1571) (via DofusDB) |
 | 5 | A chronicle says a fish stuck to his cape for two weeks harmed his reputation | [[Ax]] | A local joke custom | Unknown | official | [DOFUS book: Folkloric Chronicles](https://api.dofusdb.fr/documents/362) (DOFUS book, via DofusDB) |
 | 6 | [[Amayiro]] has the hero ask him how to use the power of a horn | [[Ax]], [[Amayiro]] | Unknown | Unknown | official | [DOFUS quest: A Dark Power](https://api.dofusdb.fr/quest-steps/526) (via DofusDB) |
-| 7 | A speaker without a name says Magus Ax knows a great deal about the world and its creatures, and that the Dofus are one of his specialities | [[Ax]], [[Dofus]] | Unknown | MMO present | official | DOFUS 1.24 (July 2008) game text, a talk about Tofu eggs and a Dofus, speaker without a name ([DOFUS](https://www.dofus.com/)) |
+| 7 | Nowa says Magus Ax knows a great deal about the world and its creatures, and that the Dofus are one of his specialities | [[Ax]], [[Dofus]] | Unknown | MMO present | official | DOFUS 1.24 (July 2008) game text, a talk about Tofu eggs and a Dofus, said by Nowa in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
 | 8 | Antyklime Ax says he is a retired adventurer and the little brother of Magus Ax, and that after finding a Dofus he retired to help his brother put together a book | [[Antyklime Ax]], [[Ax\|Magus Ax]] | Antyklime found a Dofus and then decided to retire | Unknown | reported | [DOFUS quest dialogue: Year of the Dragon](https://dofuswiki.fandom.com/wiki/Year_of_the_Dragon) (game text copied on the Dofus Wiki) |
+| 9 | Count Harebourg notes that few besides Magus Ax can boast of having gone from one dimension to another | [[Ax]], [[Count Harebourg]] | Unknown | Unknown | official | DOFUS 2.7.6 (August 2012) game text, description of the item “Hail Cape” (game files, no web page) |
 
 ## Names and translations
 
@@ -90,3 +91,5 @@ None found.
 - [DOFUS book: Folkloric Chronicles](https://api.dofusdb.fr/documents/362) (DOFUS book, via DofusDB)
 - [DOFUS quest: A Dark Power](https://api.dofusdb.fr/quest-steps/526) (via DofusDB)
 - [DOFUS quest dialogue: Year of the Dragon](https://dofuswiki.fandom.com/wiki/Year_of_the_Dragon) (game text copied on the Dofus Wiki)
+- DOFUS 1.24 (July 2008) game text, a talk about Tofu eggs and a Dofus, said by Nowa in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))
+- DOFUS 2.7.6 (August 2012) game text, description of the item “Hail Cape” (game files, no web page)

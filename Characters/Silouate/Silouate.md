@@ -8,8 +8,8 @@ name_es: "Siluate"
 name_de: "Silouate"
 name_pt: "Siluate"
 name_ja:
-name_ru: "Силуат"
-name_ru_from: "game"
+name_ru: "Силуат / Силуэтт"
+name_ru_from: "game / mail.ru"
 kind: creature
 status: unknown
 era: "Age of the Dofus"
@@ -76,6 +76,7 @@ Farmers fear [[Silouate]] although they are not really bad. They are one of the 
 | 12 | Has moves of their own in the files of the game: a charge with the horns, a tremor, and a call for cattle | [[Silouate]] | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, spells named after Silouate (no description of where they are used) |
 | 13 | Antyklime Ax says the Dark Bleeder caused Silouate's devouring hunger by turning the obsession of the Meridia Arouz with weight to the Bleeder's own advantage | [[Silouate]], [[Brumaire]], Arouz, [[Antyklime Ax]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Offering for Arouz](https://dofuswiki.fandom.com/wiki/Offering_for_Arouz) (game text copied on the Dofus Wiki) |
 | 14 | Antyklime Ax says rumour has it that the Meridia Cocoyuyu helped Rosal to satisfy the voracious appetite of Silouate | [[Silouate]], [[Rosal]], Cocoyuyu, [[Antyklime Ax]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Offering for Cocoyuyu](https://dofuswiki.fandom.com/wiki/Offering_for_Cocoyuyu) (game text copied on the Dofus Wiki) |
+| 15 | After his spell against the plague, the alchemist Creashun took a sample of his muscle while he slept and made a powder from it that strengthens pets | [[Silouate]], Creashun | To make pets hardier | After the plague of 463 | official | DOFUS 2.7.6 (August 2012) game text, description of the item “Creashun Powder” (game files, no web page) |
 
 ## Names and translations
 
@@ -112,3 +113,4 @@ None found.
 - The picture: named by players for this vault, 31 December 2026
 - [DOFUS quest dialogue: Offering for Arouz](https://dofuswiki.fandom.com/wiki/Offering_for_Arouz) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: Offering for Cocoyuyu](https://dofuswiki.fandom.com/wiki/Offering_for_Cocoyuyu) (game text copied on the Dofus Wiki)
+- DOFUS 2.7.6 (August 2012) game text, description of the item “Creashun Powder” (game files, no web page)

@@ -8,8 +8,8 @@ name_es: "Crujidor"
 name_de:
 name_pt:
 name_ja:
-name_ru: "Краклеры"
-name_ru_from: "game"
+name_ru: "Краклеры / Дробители"
+name_ru_from: "game / mail.ru"
 kind: creature family
 era:
 first_seen:

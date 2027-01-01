@@ -8,8 +8,8 @@ name_es:
 name_de: 
 name_pt: 
 name_ja: 
-name_ru: "Заапи"
-name_ru_from: "ours"
+name_ru: "Заапи / Заапчики"
+name_ru_from: "ours / mail.ru"
 kind: power
 era: Age of the Dofus
 first_seen: "[[DOFUS (MMORPG)]]"

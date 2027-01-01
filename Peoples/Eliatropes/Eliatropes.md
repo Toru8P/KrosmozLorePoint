@@ -54,6 +54,7 @@ A young Eliatrope learned the rites of adulthood by copying the dance that creat
 | 13 | Some who were refused the Initiation left and lived on a beach in a sect that worshipped the Platypus | [[Eliatropes]], Shamipus | They were refused, or found their people too violent | Time of [[Islands of Wakfu]] | official | [[Islands of Wakfu]] (2011) game text, talks of the dancers |
 | 14 | Ruins with underground pipes on the island look like Eliatrope work but differ from the usual zaaps | [[Milo Tchatch]], [[Eliatropes]] | Unknown | MMO present | official | WAKFU 1.94 game text, scene with Milo ([WAKFU](https://www.wakfu.com/)) |
 | 15 | Legend says the Akro Belt belonged to an Eliatrope hero who travelled to purify the Krosmoz; in the Wakfu Era a mischievous goblin had it | Akro Belt, Eliatrope hero | Unknown | Era of Wakfu (the goblin) | reported | WAKFU 1.94 game text, quest 'Akro Belt' ([WAKFU](https://www.wakfu.com/)) |
+| 16 | Lyrad the Silent writes that the shower of petals at great feasts goes back to them: the first Eliatropes opened their Initiation with a rain of Wakfu | [[Eliatropes]], Lyrad the Silent | Unknown | The first Eliatropes | official | DOFUS 2.7.6 (August 2012) game text, description of the item “Eliatrope Fantasy” (game files, no web page) |
 
 ## Documents
 
@@ -92,3 +93,4 @@ None found.
 - [DOFUS book 192](https://api.dofusdb.fr/documents/192) (DOFUS book, via DofusDB)
 - WAKFU 1.63 game text, archives of the Eliatropes
 - WAKFU 1.94 game text: talks, scenes and quests, in English and French ([WAKFU](https://www.wakfu.com/))
+- DOFUS 2.7.6 (August 2012) game text, description of the item “Eliatrope Fantasy” (game files, no web page)

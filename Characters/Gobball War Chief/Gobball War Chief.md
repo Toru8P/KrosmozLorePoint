@@ -8,8 +8,8 @@ name_es:
 name_de:
 name_pt:
 name_ja:
-name_ru: "Военный Вождь Гоббаллов"
-name_ru_from: "game"
+name_ru: "Военный Вождь Гоббаллов / Вожак бараглотов"
+name_ru_from: "game / mail.ru"
 kind: "creature"
 status: unknown
 era: "Age of the Dofus"

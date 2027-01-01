@@ -9,7 +9,7 @@ name_de: "Raval"
 name_pt: "Raval"
 name_ja:
 name_ru: "Раваль"
-name_ru_from: "game"
+name_ru_from: "game, mail.ru"
 kind: other
 status: unknown
 era: "Age of the Dofus"
@@ -58,6 +58,7 @@ in_dofus: named
 | 10 | Works in a crypt with one of the four [[Livid hearts]], against the will of [[Oropo]]. The notebook there wonders if the heart could call the soul of a living being | [[Raval]] | To learn what the heart can do | After 28 Novamaire 711 | official | [WAKFU devblog: Out of the Gods' Sight, Out of Mind](https://www.wakfu.com/en/mmorpg/news/devblog/tickets/808789-out-gods-sight-out-mind) |
 | 11 | [[Oropo]], [[Toxine]] and [[Count Harebourg]] break into the crypt. Oropo throws [[Raval]] out of the Brotherhood, and the crypt is sealed outside time with the heart inside | [[Raval]], [[Oropo]], [[Toxine]], [[Count Harebourg]] | Raval had disobeyed | After 28 Novamaire 711. No year is given | official | [WAKFU devblog: Out of the Gods' Sight, Out of Mind](https://www.wakfu.com/en/mmorpg/news/devblog/tickets/808789-out-gods-sight-out-mind) |
 | 12 | Calls [[Toxine]] a traitor and swears revenge | [[Raval]], [[Toxine]] | Toxine held a poisoned stinger at the throat of Raval | After 28 Novamaire 711 | official | [WAKFU devblog: Out of the Gods' Sight, Out of Mind](https://www.wakfu.com/en/mmorpg/news/devblog/tickets/808789-out-gods-sight-out-mind) |
+| 13 | The book about the Protectors says that Raval raised the Knights of the Order of Thunder. The book about the [[Crimson Dawn]] calls them the [[Order of the Valiant Heart]] | [[Raval]] | To save the month of Septangel | At the Crimson Dawn | official | DOFUS 2.7.6 (August 2012) game text, books “The Protectors of the Months” and “The Crimson Dawn (part 2)” (game files, no web page) |
 
 ## Documents
 
@@ -99,3 +100,4 @@ None found.
 - [DOFUS book: Bworkette](https://api.dofusdb.fr/documents/327) (DOFUS book, via DofusDB)
 - WAKFU 1.63 game text, description of the item “Raval Costume”
 - [WAKFU devblog: Out of the Gods' Sight, Out of Mind](https://www.wakfu.com/en/mmorpg/news/devblog/tickets/808789-out-gods-sight-out-mind)
+- DOFUS 2.7.6 (August 2012) game text, books “The Protectors of the Months” and “The Crimson Dawn (part 2)” (game files, no web page)

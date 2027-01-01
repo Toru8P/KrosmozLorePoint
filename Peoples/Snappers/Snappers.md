@@ -8,8 +8,8 @@ name_es: "Pischi"
 name_de: "Fischlein"
 name_pt: "Pesk"
 name_ja:
-name_ru: "Снапперы"
-name_ru_from: "game"
+name_ru: "Снапперы / Цефаль"
+name_ru_from: "game / mail.ru"
 kind: creature family
 era:
 first_seen:

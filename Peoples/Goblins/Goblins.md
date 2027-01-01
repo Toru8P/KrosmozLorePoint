@@ -9,7 +9,7 @@ name_de:
 name_pt:
 name_ja:
 name_ru: "Гоблины"
-name_ru_from: "ours"
+name_ru_from: "ours, mail.ru"
 kind: race
 era:
 first_seen:

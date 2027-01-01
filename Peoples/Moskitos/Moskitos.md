@@ -9,7 +9,7 @@ name_de:
 name_pt: "Moskito"
 name_ja:
 name_ru: "Москиты"
-name_ru_from: "game"
+name_ru_from: "game, mail.ru"
 kind: creature family
 era:
 first_seen:

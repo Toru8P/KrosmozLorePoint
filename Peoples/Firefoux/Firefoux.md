@@ -8,8 +8,8 @@ name_es:
 name_de:
 name_pt:
 name_ja:
-name_ru: "Файрфу"
-name_ru_from: "ours"
+name_ru: "Файрфу / Огнелисы"
+name_ru_from: "ours / mail.ru"
 kind: creature family
 era: "Unknown"
 first_seen: "[[DOFUS (MMORPG)]]"

@@ -8,8 +8,8 @@ name_es:
 name_de:
 name_pt:
 name_ja:
-name_ru: "Равнины Каниа"
-name_ru_from: "game"
+name_ru: "Равнины Каниа / Канийские равнины"
+name_ru_from: "game / mail.ru"
 kind: region
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
@@ -42,6 +42,14 @@ summary: "Wide plains between Bonta and Brakmar"
 | ![Cania Bay in Dofus Pets](<Cania Bay - Dofus Pets place.webp>) | ![Eltneg Wood in Dofus Pets](<Eltneg Wood - Dofus Pets place.webp>) |
 
 *Pictures: [[Dofus Pets (game)|Dofus Pets]] 1.10.2, © Ankama. Not under the vault's license. The game is a light pet game, and the pictures are backgrounds for the pet.*
+
+## Music
+
+Which music DOFUS played here in August 2012. The files give the tunes no titles, so each one is named after its places.
+
+| Where | Length | Also heard in |
+|---|---|---|
+| The whole region | 3:36 | The villages of the [[Dopples]], the pasture of [[Bonta]] |
 
 ## Facts
 
@@ -85,3 +93,4 @@ None found.
 - WAKFU 1.94 game text: talks, scenes and quests, in English and French ([WAKFU](https://www.wakfu.com/))
 - [DOFUS quest dialogue: Offering for Djuuma](https://dofuswiki.fandom.com/wiki/Offering_for_Djuuma) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: Offering for Bo](https://dofuswiki.fandom.com/wiki/Offering_for_Bo) (game text copied on the Dofus Wiki)
+- DOFUS 2.7.6 (August 2012), list of areas and their music (game files, no web page)

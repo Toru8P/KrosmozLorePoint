@@ -8,8 +8,8 @@ name_es:
 name_de: 
 name_pt: 
 name_ja: 
-name_ru: "Виль Смисс"
-name_ru_from: "ours"
+name_ru: "Виль Смисс / Вил Смисс"
+name_ru_from: "ours / mail.ru"
 kind: mortal
 status: unknown
 era: Age of the Dofus

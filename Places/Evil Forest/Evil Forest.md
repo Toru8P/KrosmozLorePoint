@@ -35,6 +35,14 @@ summary: "Haunted wood of Amakna above a buried evil"
 
 See the facts below. They come from conversations in the game, so each one says who claims it.
 
+## Music
+
+Which music DOFUS played here in August 2012. The files give the tunes no titles, so each one is named after its places.
+
+| Where | Length | Also heard in |
+|---|---|---|
+| The forest and its edge | 2:48 | Dark part of the [[Treechnid Forest]], dark jungle of [[Otomai Island]], forests of [[Vulkania]], island of Nolifis near [[Pandala]] |
+
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
@@ -69,3 +77,4 @@ None found.
 - [DOFUS quest dialogue: Where There's Smoke...](https://dofuswiki.fandom.com/wiki/Where_There%27s_Smoke...) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: The Dofus and the Alchemist](https://dofuswiki.fandom.com/wiki/The_Dofus_and_the_Alchemist) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: Might Means Right](https://dofuswiki.fandom.com/wiki/Might_Means_Right) (game text copied on the Dofus Wiki)
+- DOFUS 2.7.6 (August 2012), list of areas and their music (game files, no web page)

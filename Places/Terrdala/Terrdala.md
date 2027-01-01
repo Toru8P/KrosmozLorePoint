@@ -35,6 +35,14 @@ summary: "Earth village of Pandala"
 
 A milk delivery list names a resident there.
 
+## Music
+
+Which music DOFUS played here in August 2012. The files give the tunes no titles, so each one is named after its places.
+
+| Where | Length | Also heard in |
+|---|---|---|
+| The village and its border | 4:38 | All of [[Pandala]] |
+
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
@@ -70,3 +78,4 @@ None found.
 - [Mimilk Delivery List](https://api.dofusdb.fr/documents/646): facts above
 - [JeuxOnLine, 5 June 2020](https://dofus.jeuxonline.info/actualite/58010/refonte-ile-pandala-premieres-informations): facts above
 - [DOFUS quest dialogue: In the Name of Art](https://dofuswiki.fandom.com/wiki/In_the_Name_of_Art) (game text copied on the Dofus Wiki)
+- DOFUS 2.7.6 (August 2012), list of areas and their music (game files, no web page)

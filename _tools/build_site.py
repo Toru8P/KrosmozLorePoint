@@ -16,11 +16,13 @@ from urllib.parse import unquote
 
 import yaml
 
+import translations
+
 VAULT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SOURCE = os.path.join(VAULT, "_tools", "site")
 TARGET = os.path.join(VAULT, "docs", "explore")
 PLUGINS = ["home", "timeline", "map", "mysteries", "calendar", "connections", "quests", "sources", "report"]
-LEFT_OUT = {"Templates", "docs", "AGENTS.md", "README.md", "README.fr.md", "README.ru.md"}
+LEFT_OUT = {"Templates", "docs", translations.FOLDER, "AGENTS.md", "README.md", "README.fr.md", "README.ru.md"}
 PICTURE = re.compile(r"!\[[^\]]*\]\((?:<([^>]+)>|([^)\s]+))\)")
 MANIFEST = {
     "id": "./", "name": "KrosmozLorePoint", "short_name": "Lore Point", "description": "The lore of WAKFU, DOFUS and Waven, with a source for each fact.",
@@ -59,7 +61,7 @@ def notes():
             if not file.endswith(".md") or (root == VAULT and file in LEFT_OUT):
                 continue
             path = os.path.join(root, file)
-            text = read(path)
+            text = translations.READ_IN.sub("", read(path))  # the website has its own switch
             head = re.match(r"---\n(.*?)\n---\n?", text, re.S)
             props = (yaml.load(head.group(1), Plain) if head else None) or {}
             links = {}
@@ -87,6 +89,16 @@ def build():
         out[f"data/{part.replace(' ', '-')}.json"] = lines(rows)
     # Only the rows of the facts, for the search inside them.
     out["data/facts.json"] = lines([path, "## Facts\n" + found[1].strip()] for path, _, _, text in every if (found := FACTS.search(text)))
+    # The notes in other languages: which note has which, then one file for each language.
+    texts, spoken = {path.split("/")[-1][:-3]: (path, text) for path, _, _, text in every}, {}
+    for _, lang, props, text in translations.every(VAULT, lambda text: yaml.load(text.split("---")[1], Plain) or {}):
+        of = translations.name_of(props.get("of"))
+        if of in texts:
+            told = {key: props[key] for key in ("from", "by", "checked_by") if props.get(key)}
+            spoken.setdefault(lang, []).append([texts[of][0], told, translations.merged(lang, texts[of][1], text)])
+    for lang, rows in spoken.items():
+        out[f"data/translated-{lang}.json"] = lines(sorted(rows, key=lambda row: row[0]))
+    out["data/translated.json"] = lines([[lang, translations.NATIVE.get(lang, lang), sorted(row[0] for row in rows)] for lang, rows in sorted(spoken.items())])
     for name in PLUGINS:
         code = read(os.path.join(VAULT, ".obsidian", "plugins", f"lore-{name}", "main.js"))
         out[f"plugins/lore-{name}.js"] = f"loreSite.plugin('lore-{name}', (require, module) => {{\n{code}\n}});\n"

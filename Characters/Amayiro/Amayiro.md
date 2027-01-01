@@ -8,8 +8,8 @@ name_es: ""
 name_de: ""
 name_pt: ""
 name_ja: ""
-name_ru: "Амайиро"
-name_ru_from: "ours"
+name_ru: "Амайиро / Амаиро"
+name_ru_from: "ours / mail.ru"
 kind: "mortal"
 status: "alive"
 era: "Age of the Dofus"
@@ -58,8 +58,10 @@ He directs the Bontarian militia: he orders investigations of bandits in the Can
 | 4 | He planned a trap for Ecaflip bandits with a valuable jewel | [[Amayiro]] | To catch the bandits | Unknown | official | [DOFUS quest step 468](https://api.dofusdb.fr/quest-steps/468) (via DofusDB) |
 | 5 | He was born in 533 | [[Amayiro]] | Unknown | 533 | reported | [Krosmoz wiki FR: Amayiro](https://krosmoz.fandom.com/fr/wiki/Amayiro) |
 | 6 | [[Amayiro]] is the author of the manual for recruits of [[Bonta]] | [[Amayiro]] | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, book “How to Become a Bontarian Inductee” by Amayiro ([DOFUS](https://www.dofus.com/)) |
-| 7 | A speaker says [[Amayiro]] swears only by blades, so the cannons made in [[Bonta]] are often left in the warehouse during battles | [[Amayiro]] | Unknown | MMO present | official | DOFUS 1.24 (July 2008) game text, a talk about cannons, speaker without a name ([DOFUS](https://www.dofus.com/)) |
+| 7 | Moob Tsinhcetoryp says [[Amayiro]] swears only by blades, so the cannons made in [[Bonta]] are often left in the warehouse during battles | [[Amayiro]] | Unknown | MMO present | official | DOFUS 1.24 (July 2008) game text, a talk about cannons, said by Moob Tsinhcetoryp in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
 | 8 | Danathor has Bonta occupy Amaknian mines. In one branch of the quest Amayiro, reading of it, says he had no idea, that the steward has gone too far, and calls a council | [[Danathor]], [[Amayiro]], [[Bonta]], [[Amakna]] | To stop Brakmar taking control of the mines | Unknown | reported | [DOFUS quest dialogue: Interference in Amakna](https://dofuswiki.fandom.com/wiki/Interference_in_Amakna) (game text copied on the Dofus Wiki) |
+| 9 | Somebody tried to poison Amayiro with a cake. The Rogue Inkgo (Caroube Lard in French) confesses under a truth potion that [[Oto Mustam]] hired them | [[Amayiro]], [[Oto Mustam]], Rogue Inkgo | Oto wanted revenge, because he was sure that [[Jiva]] had stopped [[Djaul]] | Unknown | official | DOFUS 2.7.6 (August 2012) game text, talks of Amayiro and Oto Mustam (game files, no web page) |
+| 10 | [[Vil Smisse]] had refused the job | [[Vil Smisse]], [[Oto Mustam]] | The [[Rogues]] had more to lose than to win | Unknown | official | DOFUS 2.7.6 (August 2012) game text, talk of Vil Smisse (only in the French text) (game files, no web page) |
 
 ## Documents
 
@@ -101,3 +103,6 @@ None found.
 - [DOFUS quest step 468](https://api.dofusdb.fr/quest-steps/468): facts above
 - [Krosmoz wiki FR: Amayiro](https://krosmoz.fandom.com/fr/wiki/Amayiro): facts above
 - [DOFUS quest dialogue: Interference in Amakna](https://dofuswiki.fandom.com/wiki/Interference_in_Amakna) (game text copied on the Dofus Wiki)
+- DOFUS 2.7.6 (August 2012) game text, talks of Amayiro and Oto Mustam (game files, no web page)
+- DOFUS 2.7.6 (August 2012) game text, talk of Vil Smisse (only in the French text) (game files, no web page)
+- DOFUS 1.24 (July 2008) game text, a talk about cannons, said by Moob Tsinhcetoryp in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))

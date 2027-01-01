@@ -68,6 +68,7 @@ The wiki's Waven era starts in 1010: the [[Eliocalypse]] ravages most lands, the
 | 16 | The Mineral Tower is said to have risen from the sea a few years ago and to hold a terrible witch come back from the dead | Mineral Tower | Unknown | A few years before the MMO present | official | WAKFU 1.94 game text, a talk, speaker without a name ([WAKFU](https://www.wakfu.com/)) |
 | 17 | Striches were thought to have disappeared decades ago; the reasons are disputed, but it is often said that these impressive fowl were victims of their own stupidity | Striches | Unknown | Decades ago | reported | [DOFUS quest dialogue: Frankenstritch](https://dofuswiki.fandom.com/wiki/Frankenstritch) (game text copied on the Dofus Wiki) |
 | 18 | A teacher of professions says the gods taught the Twelvians to create magic jewellery with natural resources | Twelvians, a speaker without a name | Unknown | Unknown | reported | [DOFUS quest dialogue: The Ring of Living Dangerously](https://dofuswiki.fandom.com/wiki/The_Ring_of_Living_Dangerously) (game text copied on the Dofus Wiki) |
+| 19 | When kingdoms and duchies fought for their independence, a general gathered a thousand chosen soldiers and ended the war. Their shield is given to the bravest | A general without a name, the Thousand | To end the chaos | Unknown | official | DOFUS 2.7.6 (August 2012) game text, description of the item “Thousand Shield” (game files, no web page) |
 
 ## Names and translations
 
@@ -101,3 +102,4 @@ None found.
 - WAKFU 1.94 game text: talks, scenes and quests, in English and French ([WAKFU](https://www.wakfu.com/))
 - [DOFUS quest dialogue: Frankenstritch](https://dofuswiki.fandom.com/wiki/Frankenstritch) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: The Ring of Living Dangerously](https://dofuswiki.fandom.com/wiki/The_Ring_of_Living_Dangerously) (game text copied on the Dofus Wiki)
+- DOFUS 2.7.6 (August 2012) game text, description of the item “Thousand Shield” (game files, no web page)

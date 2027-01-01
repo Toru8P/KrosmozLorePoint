@@ -9,7 +9,7 @@ name_de:
 name_pt: 
 name_ja: 
 name_ru: "Болгрот"
-name_ru_from: "ours"
+name_ru_from: "ours, mail.ru"
 kind: dragon
 status: dead
 era: Age of the Dofus
@@ -21,6 +21,8 @@ in_dofus: named
 # Bolgrot
 
 > Bolgrot is the [[Dragons (people)\|dragon]] born of the egg [[Aguabrial]] laid for [[Djaul]]'s nymph.
+
+*Read in: [Русский](<../../Translations/ru/Bolgrot (ru).md>)*
 
 ## Profile
 

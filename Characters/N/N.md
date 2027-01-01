@@ -28,7 +28,7 @@ monster: false
 | | |
 |---|---|
 | In WAKFU | Not checked |
-| In DOFUS | Not checked in the PC game. Four unsigned notes in [[Dofus Touch]] fit him |
+| In DOFUS | His book "N's Memoirs" is in the PC game. Four unsigned notes in [[Dofus Touch]] tell the same |
 | Kind | Eliatrope |
 | People or class | [[Eliatropes]] |
 | Family | Unknown. He says that Balthazar is not his father |
@@ -86,6 +86,7 @@ The first two parts come from notes in [[Dofus Touch]], which are official but g
 | 15 | Balthazar warned the children of him with stones that lay in the forest, and Cyd called him a proven danger | N, [[Balthazar]], Cyd | Unknown | Before the fight | reported | [[Wakfu The Guardians]], a note signed by Cyd, in the files of [[ASHES]] |
 | 16 | Fraise dreamed of him, and not as the others describe him. She wanted to tell Barron, who drew back | N, Fraise, Barron | Unknown | Before the fight | reported | [[Wakfu The Guardians]], a note signed by Fraise, in the files of [[ASHES]] |
 | 17 | Balthazar asks him if he remembers how he came back to Emrub after his fall. The answer is not told | N, [[Balthazar]] | Unknown | In the chapter "Requiem" | reported | [[Wakfu The Guardians]], French game text in the files of [[ASHES]] |
+| 18 | The book "N's Memoirs" is in DOFUS for the PC too, signed N, with the same story as the four notes | N | Unknown | In the game by August 2012 | official | DOFUS 2.7.6 (August 2012) game text, book “N's Memoirs” (game files, no web page) |
 
 ## Names and translations
 
@@ -120,3 +121,4 @@ None found.
 - [Ankama, 2010-12-16: the final of Les Gardiens](https://www.wakfu.com/fr/mmorpg/actualites/news/276712-wakfu-gardiens-final): the choice between the two
 - [Krosmoz wiki, Wakfu: Les Gardiens](https://krosmoz.fandom.com/wiki/Wakfu:_Les_Gardiens): his way back
 - [All The Tropes](https://allthetropes.org/wiki/Wakfu/Characters?oldid=133383), a text of 2012: his full name
+- DOFUS 2.7.6 (August 2012) game text, book “N's Memoirs” (game files, no web page)

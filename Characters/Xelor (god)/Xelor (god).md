@@ -8,8 +8,8 @@ name_es:
 name_de:
 name_pt:
 name_ja:
-name_ru: "Кселор"
-name_ru_from: "game, dub"
+name_ru: "Кселор / Скелор"
+name_ru_from: "game, dub / mail.ru"
 kind: "god"
 status: "alive"
 era: "Creation"
@@ -47,6 +47,12 @@ in_dofus: named
 
 *Picture: KROSMAGA, © Ankama. Not under the vault's license.*
 
+| The god in the book of the class in DOFUS |
+|---|
+| ![Xelor, painted for the book of the class in DOFUS](<Xelor (god) - DOFUS painting.webp>) |
+
+*Picture: DOFUS 2.7.6, August 2012, © Ankama. Not under the vault's license. A page of the book “XELOR” in the game.*
+
 ## Story
 
 Xelor is one of the gods who first took shape at [[Incarnam]] ([[Arrival of the gods in the Krosmoz]]) and later took part in the [[Creation of the World of Ten]] with the other [[Gods]]. He built the Divine Clock set on the Dofus heartbeats, proclaimed [[Year 0]], and appointed the [[Protectors of the Months]].
@@ -75,6 +81,7 @@ Xelor is one of the gods who first took shape at [[Incarnam]] ([[Arrival of the 
 | 18 | Xelor says Thed Uner was always a most devoted disciple, whose body Xelor uses to influence events in Ohwymi, and that Tal Kasha will not escape punishment | [[Xelor (god)\|Xelor]], Thed Uner, [[Tal Kasha]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Pyramid of Fear](https://dofuswiki.fandom.com/wiki/Pyramid_of_Fear) (game text copied on the Dofus Wiki) |
 | 19 | An FBA agent says the god Xelor is the master of the Outerworld, although the god's orders have not always been followed | [[Xelor (god)\|Xelor]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Reality Is Out There](https://dofuswiki.fandom.com/wiki/Reality_Is_Out_There) (game text copied on the Dofus Wiki) |
 | 20 | Xelor made the Temporal Hand, a clock hand, himself | [[Xelor (god)\|Xelor]] | Unknown | Unknown | official | Dofus Pets 1.10.2 (October 2018) game text, description of the item “Temporal Hand”. A light pet game ([Dofus Pets](https://www.apk4fun.com/apk/151580/)) |
+| 21 | Is called the Master of Time, the Guardian of the Divine Clock and the Lord of the Hours | [[Xelor (god)\|Xelor]] | Titles in a short book about the god | Unknown | official | DOFUS 2.7.6 (August 2012) game text, book “XELOR” (game files, no web page) |
 
 ## Documents
 
@@ -125,3 +132,4 @@ None found.
 - [DOFUS quest dialogue: Pyramid of Fear](https://dofuswiki.fandom.com/wiki/Pyramid_of_Fear) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: Reality Is Out There](https://dofuswiki.fandom.com/wiki/Reality_Is_Out_There) (game text copied on the Dofus Wiki)
 - Dofus Pets 1.10.2 game text, in French and English ([Dofus Pets](https://www.apk4fun.com/apk/151580/))
+- DOFUS 2.7.6 (August 2012) game text, book “XELOR” (game files, no web page)

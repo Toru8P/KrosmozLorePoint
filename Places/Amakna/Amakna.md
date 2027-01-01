@@ -9,7 +9,7 @@ name_de:
 name_pt: 
 name_ja: 
 name_ru: "Амакна"
-name_ru_from: "game"
+name_ru_from: "game, mail.ru"
 kind: nation
 era: "Era of Wakfu"
 first_seen: "[[WAKFU (MMORPG)]]"
@@ -47,6 +47,19 @@ An archipelago of fine food and leather, with a Royal Gobball emblem and orange-
 
 *Pictures: [[Dofus Pets (game)|Dofus Pets]] 1.10.2, © Ankama. Not under the vault's license. The game is a light pet game, and the pictures are backgrounds for the pet.*
 
+## Music
+
+Which music DOFUS played here in August 2012. The files give the tunes no titles, so each one is named after its places.
+
+| Where | Length | Also heard in |
+|---|---|---|
+| Village, fields, forest, harbour and most of the land | 3:26 | [[Astrub]], [[Tainela]] |
+| Amakna Castle | 2:21 | The trunk of the great tree on [[Otomai Island]] |
+| The camps of the Goblins and the Bworks | 2:53 | Only here |
+| The swamp | 2:36 | The swamps of Amakna, the Koalak Mountain and Otomai Island, and the bridges of Pandala |
+| Tunnels and crypts | 2:27 | The tunnels of Amakna and Astrub, the crypts, the prison, the [[Fungus Cavern]] |
+| Dungeons | 1:32 | Most dungeons of the game |
+
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
@@ -68,14 +81,15 @@ An archipelago of fine food and leather, with a Royal Gobball emblem and orange-
 | 16 | The secret brotherhood of Fon wanted to plunge Amakna into chaos; it went under when the island that hid it was swallowed by the sea | brotherhood of Fon | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, description of the item “Small Rowler Blade” ([DOFUS](https://www.dofus.com/)) |
 | 17 | Sarr Ys was a troubadour, friend of Guy-guy (a close relative of the [[Soft Oak]]), who died in a Koin Koin accident at a summer drinking party | Sarr Ys, Guy-guy | A Koin Koin accident | Unknown | official | DOFUS 1.24 (July 2008) game text, description of the item “Sarr Ys’s Flute” ([DOFUS](https://www.dofus.com/)) |
 | 18 | Morgan Faym’n keeps the registers for becoming a Bontarian or a Brakmarian and hands out alignment certificates | Morgan Faym’n | Unknown | MMO present | official | DOFUS 1.24 (July 2008) game text, description of the item “The Bonta Register, The Brakmar Register and Alignment Conversion Certificate” ([DOFUS](https://www.dofus.com/)) |
-| 19 | A writer without a name says old manuscripts show that before the year 150 the flowers were friendly, even helpful; the writer does not know what made them aggressive | [[Amakna]] | Unknown | Before the year 150 | official | DOFUS 1.24 (July 2008) game text, a talk with a writer working on a book about aggressive plants in Amakna, speaker without a name ([DOFUS](https://www.dofus.com/)) |
-| 20 | A Goh without a name player tells a legend: whoever finds the Coup-Devin (French) at the game of Goh will be able to predict time and space | [[Amakna]] | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk of a Goh player at a tavern, speaker without a name ([DOFUS](https://www.dofus.com/)) |
-| 21 | The survivors of the [[Dreggons]] attack on old Amakna village fled to Amakna castle, then rebuilt the village near it with help from people of [[Astrub]] | People of Amakna, [[Dreggons]] | Their village was destroyed | Long ago | official | DOFUS 1.24 (July 2008) game text, a talk, speaker without a name at the ruined village ([DOFUS](https://www.dofus.com/)) |
+| 19 | The writer Erty Trapchet says old manuscripts show that before the year 150 the flowers were friendly, even helpful; the writer does not know what made them aggressive | [[Amakna]] | Unknown | Before the year 150 | official | DOFUS 1.24 (July 2008) game text, a talk with a writer working on a book about aggressive plants in Amakna, said by Erty Trapchet in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
+| 20 | The Goh player Yke Harou tells a legend: whoever finds the Coup-Devin (French) at the game of Goh will be able to predict time and space | [[Amakna]] | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk of a Goh player at a tavern, said by Yke Harou in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
+| 21 | The survivors of the [[Dreggons]] attack on old Amakna village fled to Amakna castle, then rebuilt the village near it with help from people of [[Astrub]] | People of Amakna, [[Dreggons]] | Their village was destroyed | Long ago | official | DOFUS 1.24 (July 2008) game text, a talk at the ruined village, said by Ziho in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
 | 22 | Its fields feed the other nations with the help of a strong fertilizer. It also makes rats and other animals grow and change | Gus Ofild | People need big harvests | Waven era, about 1010 | official | Waven game text, talks of Gus Ofild and texts of the quests in Amakna (game files, no web page) |
 | 23 | An Astrub Fields worker says their father wrote that old Joe has Moogrr trouble, and that apparently quakes are more frequent, harvests poor and plants attack farmers in Amakna | [[Old Joe]] | Unknown | MMO present | official | WAKFU 1.94 game text, talk of a worker of the Astrub Fields, reporting a father's letter ([WAKFU](https://www.wakfu.com/)) |
 | 24 | A concert is held there: [[Waven - Green Katy sings in Amakna]] | [[Green Katy]] | Unknown | Waven era, about 1010 | official | Waven game files, the concert of Amakna (game files, no web page) |
 | 25 | A speaker at the royal library says most of the stones used to build Amakna Castle came from the abandoned home of the Korussant family | [[Amakna]], Korussant family | Unknown | Unknown | reported | [DOFUS quest dialogue: Beyond Glory](https://dofuswiki.fandom.com/wiki/Beyond_Glory) (game text copied on the Dofus Wiki) |
 | 26 | A militia member says a Shushu attack wiped out most of the noble families of Amakna, and the surviving nobles' descendants slowly lost their martial skills | [[Amakna]], [[Shushus]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Beyond Glory](https://dofuswiki.fandom.com/wiki/Beyond_Glory) (game text copied on the Dofus Wiki) |
+| 27 | The water of the castle well was full of moskito larvae. The alchemist Dragonsly found the remedy | Dragonsly | Unknown | 632 | official | DOFUS 2.7.6 (August 2012) game text, talk of Dragonsly (game files, no web page) |
 
 ## Documents
 
@@ -115,3 +129,8 @@ None found.
 - WAKFU 1.55 game text, an old quest about Amakna ([WAKFU](https://www.wakfu.com/))
 - WAKFU 1.94 game text: talks, scenes and quests, in English and French ([WAKFU](https://www.wakfu.com/))
 - [DOFUS quest dialogue: Beyond Glory](https://dofuswiki.fandom.com/wiki/Beyond_Glory) (game text copied on the Dofus Wiki)
+- DOFUS 1.24 (July 2008) game text, a talk with a writer working on a book about aggressive plants in Amakna, said by Erty Trapchet in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))
+- DOFUS 1.24 (July 2008) game text, a talk of a Goh player at a tavern, said by Yke Harou in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))
+- DOFUS 1.24 (July 2008) game text, a talk at the ruined village, said by Ziho in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))
+- DOFUS 2.7.6 (August 2012) game text, talk of Dragonsly (game files, no web page)
+- DOFUS 2.7.6 (August 2012), list of areas and their music (game files, no web page)

@@ -4,8 +4,8 @@ type: map
 aliases: []
 name_en: "Astrub"
 name_fr: "Astrub"
-name_ru:
-name_ru_from:
+name_ru: "Аструб"
+name_ru_from: "mail.ru"
 kind: "area map"
 work: "[[DOFUS (MMORPG)]]"
 version: "1.24 of July 2008"

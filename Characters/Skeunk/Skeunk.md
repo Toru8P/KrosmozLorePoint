@@ -8,8 +8,8 @@ name_es:
 name_de:
 name_pt:
 name_ja:
-name_ru: "Скёнк"
-name_ru_from: "ours"
+name_ru: "Скёнк / Скунки"
+name_ru_from: "ours / mail.ru"
 kind: "mortal"
 status: unknown
 era: "Age of the Dofus"
@@ -64,7 +64,7 @@ He became the hidden mentor of four young Sadidas who had left the teaching of t
 | 4 | Denies being the twin of the bandit Buddy Dubble | [[Buddy Dubble]] | Unknown | Unknown | official | [Wanted: Buddy Dubble!](https://api.dofusdb.fr/documents/413) (DOFUS book, via DofusDB) |
 | 5 | It is whispered that [[Skeunk]] stole a precious object from a creature called the Koolich | [[Skeunk]], the Koolich | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, book “How to Travel Without Ever Losing Your Way” by Wally Elconom ([DOFUS](https://www.dofus.com/)) |
 | 6 | With [[Skeunk]], the four Sadidette sisters, sworn to stay mischievous children, came to master one primordial element each | [[Skeunk]], four Sadidettes | They had renounced the teaching of the spirits of Nature | Unknown | official | DOFUS 1.24 (July 2008) game text, book “How to Travel Without Ever Losing Your Way” by Wally Elconom ([DOFUS](https://www.dofus.com/)) |
-| 7 | The Koolich says [[Skeunk]] and Skeunk’s young [[Sadidas]] stole its Dofus; another speaker says it is said to have gone a little mad since | [[Skeunk]], the Koolich | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, talks of the Koolich and of its guard ([DOFUS](https://www.dofus.com/)) |
+| 7 | The Koolich says [[Skeunk]] and Skeunk’s young [[Sadidas]] stole its Dofus; its guard says it is said to have gone a little mad since | [[Skeunk]], the Koolich | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, talks of the Koolich and of its guard, said by Koolich and Koalak Guard in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
 | 8 | Rigroulak says they guarded the entrance of the hideout of [[Skeunk]] for years before being exiled for an attempted rebellion | Rigroulak, [[Skeunk]] | Attempted rebellion | Unknown | official | DOFUS 1.24 (July 2008) game text, talk of Rigroulak ([DOFUS](https://www.dofus.com/)) |
 
 ## Names and translations
@@ -93,3 +93,4 @@ None found.
 - [How to Travel Without Ever Losing Your Way](https://api.dofusdb.fr/documents/146) (DOFUS book, via DofusDB)
 - [Koalak Time](https://api.dofusdb.fr/quest-steps/1034) (DOFUS quest, via DofusDB)
 - [Wanted: Buddy Dubble!](https://api.dofusdb.fr/documents/413) (DOFUS book, via DofusDB)
+- DOFUS 1.24 (July 2008) game text, talks of the Koolich and of its guard, said by Koolich and Koalak Guard in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))

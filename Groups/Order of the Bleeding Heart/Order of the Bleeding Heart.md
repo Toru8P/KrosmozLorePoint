@@ -9,7 +9,7 @@ name_de: ""
 name_pt: ""
 name_ja: ""
 name_ru: "Орден Кровоточащего Сердца"
-name_ru_from: "ours"
+name_ru_from: "ours, mail.ru"
 kind: "order"
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
@@ -46,7 +46,7 @@ summary: "Warrior order of Brakmar under Djaul"
 
 ## Names and translations
 
-None found.
+The master of the order is Kaffra Kyper in French, and was so in English in August 2012. Later English texts write Kaffra Keeper.
 
 ## Changes by version
 

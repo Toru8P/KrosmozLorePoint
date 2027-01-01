@@ -9,7 +9,7 @@ name_de:
 name_pt: 
 name_ja: 
 name_ru: "Древо Жизни"
-name_ru_from: "game"
+name_ru_from: "game, mail.ru"
 kind: "sacred tree"
 era: "Era of Wakfu"
 first_seen: "[[Wakfu (TV series)]]"

@@ -590,8 +590,8 @@ tr.lore-fact-here > td:first-child { box-shadow: inset 4px 0 0 var(--interactive
 .lore-side.lore-side.lore-side button.lore-side-rest { display: flex; height: auto; min-height: 24px; margin: 2px 0 0; padding: 0; background: none; border: 0; color: var(--f-accent); font-size: 13px; text-decoration: underline; text-underline-offset: 2px; }
 @media (max-width: 640px) { .lore-side.lore-side.lore-side button:is(.lore-side-fact, .lore-side-rest) { min-width: 40px; min-height: 36px; } }
 
-.lore-side.lore-side.lore-side button.lore-side-life { min-height: 36px; margin: 2px 0 4px; border-color: var(--f-accent); font-weight: 600; }
-.lore-side-life span { display: inline-flex; }
+.lore-side.lore-side.lore-side button:is(.lore-side-life, .lore-side-tongue) { min-height: 36px; margin: 2px 0 4px; border-color: var(--f-accent); font-weight: 600; }
+:is(.lore-side-life, .lore-side-tongue) span { display: inline-flex; }
 
 /* One question, two versions: a line comes down and parts. In the note and in the card beside it. */
 .lore-split { --p-line: var(--f-accent, #08756b); --p-soft: var(--f-soft, #48625f); --p-panel: var(--f-panel, #fff); --p-edge: var(--f-line, #c3d8d3); margin: 2px 0 16px; padding-top: 14px; position: relative; container-type: inline-size; }

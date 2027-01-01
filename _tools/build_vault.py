@@ -13,6 +13,9 @@ import urllib.parse
 
 import yaml
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import translations  # noqa: E402  the notes in other languages
+
 VAULT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FOLDERS = {
     "Characters": "character", "Peoples": "people", "Groups": "group", "Places": "place", "Events": "event",
@@ -52,6 +55,15 @@ PICTURE = re.compile(r"!\[[^\]]*\]\((?:<([^>\n]+)>|((?:[^\s()<>]|\([^\s()]*\))+)
 PICTURE_FILES = (".png", ".jpg", ".jpeg", ".webp", ".gif")
 
 
+def props_of(text):
+    """The properties of a text, or nothing when they cannot be read."""
+    match = re.match(r"---\r?\n(.*?)\r?\n---\r?\n?", text, re.S)
+    try:
+        return (yaml.safe_load(match.group(1)) if match else None) or {}
+    except yaml.YAMLError:
+        return {}
+
+
 def load():
     notes, problems = {}, []
     for root, dirs, files in os.walk(VAULT):
@@ -63,7 +75,7 @@ def load():
             rel = os.path.relpath(path, VAULT).replace(os.sep, "/")
             with open(path, encoding="utf-8-sig") as handle:
                 text = handle.read()
-            if rel.startswith("Templates/"):
+            if rel.startswith(("Templates/", translations.FOLDER + "/")):  # translations are checked by translations.py
                 continue
             props, body = {}, text
             match = re.match(r"---\r?\n(.*?)\r?\n---\r?\n?", text, re.S)
@@ -319,7 +331,7 @@ ERAS = [(-1e12, "Before the calendar: creation and the first peoples"), (-9999.5
         (969, "Era of Wakfu (969 and later)")]
 
 
-def write_pages(notes, missing, unknown):
+def write_pages(notes, missing, unknown, translated=()):
     of = lambda kind: [(n, x["props"]) for n, x in notes.items() if x["props"].get("type") == kind]
 
     events = sorted((e for e in of("event") if isinstance(e[1].get("sort_year"), (int, float))),
@@ -375,9 +387,15 @@ def write_pages(notes, missing, unknown):
             rows.append([link(n), cell(p.get("name_fr") or "?"), cell(p.get("name_ru") or "?"), cell(p.get("name_ru_from") or "-"),
                          cell(others or "-"), "yes" if explained else "-"])
         parts.append(f"## {title}\n\n" + table(["English", "French", "Russian", "Russian from", "Other languages", "Explained"], rows))
+    if translated:
+        who = lambda p: cell(p.get("by") or ("written by us, may change" if p.get("from") == "ours" else p.get("from")))
+        parts.insert(0, "## Translated notes\n\n" + table(["Note", "Language", "Written by", "Checked by", "Parts in this language", "English changed since"], [
+            [link(of), translations.NATIVE.get(lang, lang), who(p), cell(p.get("checked_by") or "Nobody yet"), cell(list(have)), cell(late or "-")]
+            for _, of, lang, p, have, late in sorted(translated, key=lambda t: (t[2], t[1].lower()))]))
     page("Translation Variants", "Every name in English, French and Russian. **?** = no source found yet. "
          "**Russian is a label, not a source of knowledge:** *game* = the community Russian text of WAKFU, *dub* = the series and "
-         "works, by Russian Wikipedia, *ours* = written by us, may change. The game text writes Элиотроп for both Eliatrope and Eliotrope. *Explained* means that the dossier's section "
+         "works, by Russian Wikipedia, *mail.ru* = the official Russian text of DOFUS with its many jokes ([[DOFUS in Russian (Mail.Ru)]]), *ours* = written by us, may change. "
+         "The first name is the main one; the sources stand in the same order. The game text writes Элиотроп for both Eliatrope and Eliotrope. *Explained* means that the dossier's section "
          "*Names and translations* says how the meaning or the name differs.", "\n\n".join(parts))
 
     changes = sorted(of("version-change"), key=lambda c: (str(c[1].get("game")), str(c[1].get("date")), c[0]))
@@ -628,7 +646,10 @@ def main():
     missing, owners, unknown, facts = check(notes, problems)
     alias_hits = {t: owners[t.lower()] for t in missing if t.lower() in owners}
     if "--check" not in sys.argv:
-        write_pages(notes, missing, unknown)
+        translations.stamp(VAULT, translations.every(VAULT, props_of), notes)
+    translated = translations.check(translations.every(VAULT, props_of), notes, problems)
+    if "--check" not in sys.argv:
+        write_pages(notes, missing, unknown, translated)
         links_page(notes)
         build_site.write()
     kinds = collections.Counter(x["props"].get("type") for x in notes.values())
@@ -639,6 +660,9 @@ def main():
         print(f"PROBLEM {rel}: {text}")
     for page_name, english, now in outdated():
         print(f"OUTDATED {page_name}: {english} has changed. Update the translation, then write {now} in its 'translated from' line")
+    for rel, _, _, _, _, late in translated:
+        if late:
+            print(f"OUTDATED {rel}: English changed since in {', '.join(late)}. Update it, then delete those fingerprints")
     if "--check" in sys.argv:
         for name in build_site.late():
             problems.append(("docs/explore/" + name, "out of date"))

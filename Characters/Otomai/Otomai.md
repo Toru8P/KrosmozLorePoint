@@ -8,8 +8,8 @@ name_es:
 name_de: 
 name_pt: 
 name_ja: 
-name_ru: "Отомаи"
-name_ru_from: "game"
+name_ru: "Отомаи / Отомай"
+name_ru_from: "game / mail.ru"
 kind: mortal
 status: alive
 era: "Age of the Dofus and Era of Wakfu"
@@ -132,9 +132,9 @@ In WAKFU 1.94: [[Otomai seals the stele of Qilby]].
 | 18 | [[Otomai]] designed flawless soul stones that always capture the souls of monsters killed in battle | [[Otomai]] | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, description of the item “Small Perfect Soul Stone” ([DOFUS](https://www.dofus.com/)) |
 | 19 | A ship captain says [[Otomai]] wanted a pair of every creature on [[Otomai Island]], to breed and cross them and study the hybrids | [[Otomai]] | To study the evolution of hybrids | Unknown | official | DOFUS 1.24 (July 2008) game text, talk of the captain of the ark ([DOFUS](https://www.dofus.com/)) |
 | 20 | Muleze says [[Otomai]] gave up the Tynril laboratory because of an experiment there that they lost control of | [[Otomai]], Muleze | Loss of control of an experiment | Unknown | official | DOFUS 1.24 (July 2008) game text, talk of Muleze ([DOFUS](https://www.dofus.com/)) |
-| 21 | Researchers suspect a bacterium they study, unknown until then, appeared when the world was first formed | researchers of Otomai’s laboratory | Unknown | Start of the world, as they suspect | official | DOFUS 1.24 (July 2008) game text, a talk, speaker without a name in a laboratory of Otomai Island ([DOFUS](https://www.dofus.com/)) |
-| 22 | Plasmogrine, a conscious creature that [[Otomai]] developed from the island’s bacteria, keeps its stomach in another dimension and is nearly immortal | [[Otomai]], Plasmogrine | Research on the secrets of evolution | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk, speaker without a name in a laboratory of Otomai Island ([DOFUS](https://www.dofus.com/)) |
-| 23 | Plasmogrine, fed by hatred of its jailers, broke out of its reinforced cage, leaving little more than a few hairs | Plasmogrine | Hatred of its jailers | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk, speaker without a name in a laboratory of Otomai Island ([DOFUS](https://www.dofus.com/)) |
+| 21 | Researchers suspect a bacterium they study, unknown until then, appeared when the world was first formed | researchers of Otomai’s laboratory | Unknown | Start of the world, as they suspect | official | DOFUS 1.24 (July 2008) game text, a talk in a laboratory of Otomai Island, said by Ellen Meyer in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
+| 22 | Plasmogrine, a conscious creature that [[Otomai]] developed from the island’s bacteria, keeps its stomach in another dimension and is nearly immortal | [[Otomai]], Plasmogrine | Research on the secrets of evolution | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk in a laboratory of Otomai Island, said by Kimiya and Richie Atsh in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
+| 23 | Plasmogrine, fed by hatred of its jailers, broke out of its reinforced cage, leaving little more than a few hairs | Plasmogrine | Hatred of its jailers | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk in a laboratory of Otomai Island, said by Richie Atsh in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
 | 24 | He studies the singing peonies in [[Astrub]]. Ogrest calls him Daddy Otomai | [[Otomai]], [[Ogrest]] | Unknown | Waven era, about 1010 | official | Waven game text, the scene [[Waven - Ogrest and the singing peonies]] (game files, no web page) |
 | 25 | His tower holds the Temple of Scriptures, where [[Evangelyne]] keeps the knowledge about the gods | [[Otomai]], [[Evangelyne]] | Unknown | Waven era, about 1010 | official | Waven game text, quest text about the search for the gods (game files, no web page) |
 | 26 | Otomai says the divine dimensions belong to Ingloriom, on the same astral plane as the mortals' world, reachable only by a special portal | [[Otomai]] | Unknown | MMO present | official | WAKFU 1.94 game text, talk of Otomai ([WAKFU](https://www.wakfu.com/)) |
@@ -159,6 +159,8 @@ In WAKFU 1.94: [[Otomai seals the stele of Qilby]].
 | 45 | Otomai says he made a single Abominable Sept of the Seas from stem cells and, when it grew aggressive, moved it to an arctic isle. Burno says the species had been extinct for centuries | [[Otomai]], Burno | It could not bear the climate or breed, and he could not destroy it | Unknown | reported | [DOFUS quest dialogue: Plotter Against His Will](https://dofuswiki.fandom.com/wiki/Plotter_Against_His_Will) (game text copied on the Dofus Wiki) |
 | 46 | Otomai says he is creating life. He has made so many creatures that he has no time for them, so he asks others to raise them from the egg | [[Otomai]] | His many experiments | Unknown | official | Dofus Pets 1.10.2 (October 2018) game text, first talk of Otomai. A light pet game ([Dofus Pets](https://www.apk4fun.com/apk/151580/)) |
 | 47 | Grown pets may live in his garden, the Garden of Exploration, and go on missions from there | [[Otomai]] | They are ready to leave the nest | Unknown | official | Dofus Pets 1.10.2 (October 2018) game text, talk of Otomai about a grown pet. A light pet game ([Dofus Pets](https://www.apk4fun.com/apk/151580/)) |
+| 48 | Says that a creature with tentacles lives in the peat bog and has to be shut in. The carcass of a dragon lies there, and Otomai thinks that the creature killed it | [[Otomai]], a creature without a name | The dragon was pulled under the peat | Unknown | official | DOFUS 2.7.6 (August 2012) game text, talk of Otomai (game files, no web page) |
+| 49 | It is told that Otomai bred the Ogrine Seeker, an animal that smells [[Ogrines]], to make up for a mistake: to find again what was mislaid or had run away. The text does not say what that was | [[Otomai]] | To repair a mistake, as rumour has it | Unknown | official | DOFUS 2.7.6 (August 2012) game text, description of the item “Ogrine Seeker” (game files, no web page) |
 
 ## Dialogues
 
@@ -218,3 +220,8 @@ None found.
 - [DOFUS quest dialogue: Plotter Against His Will](https://dofuswiki.fandom.com/wiki/Plotter_Against_His_Will) (game text copied on the Dofus Wiki)
 - Dofus Pets 1.10.2 game text, in French and English ([Dofus Pets](https://www.apk4fun.com/apk/151580/))
 - KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))
+- DOFUS 1.24 (July 2008) game text, a talk in a laboratory of Otomai Island, said by Ellen Meyer in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))
+- DOFUS 1.24 (July 2008) game text, a talk in a laboratory of Otomai Island, said by Kimiya and Richie Atsh in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))
+- DOFUS 1.24 (July 2008) game text, a talk in a laboratory of Otomai Island, said by Richie Atsh in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))
+- DOFUS 2.7.6 (August 2012) game text, talk of Otomai (game files, no web page)
+- DOFUS 2.7.6 (August 2012) game text, description of the item “Ogrine Seeker” (game files, no web page)

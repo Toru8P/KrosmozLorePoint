@@ -84,6 +84,7 @@ Seduced by the doll Ibago he laid the [[Ivory Dofus]]. In 132 Hyrkul hunted and 
 | 18 | A speaker who overheard King Leorictus and Ilyzaelle says it seems Dardondakal had several Wyrmwells, a key to his deep wisdom, and that they were scattered after he died | [[Dardondakal]], [[Leorictus]], [[Ilyzaelle]] | Unknown | After Dardondakal died | reported | [DOFUS quest dialogue: My Memory's Gone to Pieces](https://dofuswiki.fandom.com/wiki/My_Memory%27s_Gone_to_Pieces) (game text copied on the Dofus Wiki) |
 | 19 | Dardondakal says Thanatena, queen of Externam, wants to keep him in her kingdom for a reason that escapes him | [[Dardondakal]], [[Thanatena]] | Unknown to Dardondakal | After more than five centuries of death | reported | [DOFUS quest dialogue: Passing Test](https://dofuswiki.fandom.com/wiki/Passing_Test) (game text copied on the Dofus Wiki) |
 | 20 | Gives every intruder the chance to take the [[Ivory Dofus]] from him, and the card says that nobody has ever managed it | [[Dardondakal]] | Unknown | Unknown | official | [Krosmaster card: Dardondakal](https://krosarchive.es/EN/profile/s7-ks7-6) (Ankama, 2019, shown on the fan site KrosArchive) |
+| 21 | An amulet was made from a scale of Dardondakal. It was lost, still unfinished, when [[Djaul]] captured [[Jiva]]. An angel held it during the invasion of the demon [[Esra'Ruoy'Dnim\|Uk'Not'Allag]], and it turned up years later in the Crackler Mountains | [[Dardondakal]], [[Jiva]], [[Djaul]] | Only a being of exceptional power can use it, the old book says | 132, then the early fifth century | official | DOFUS 2.7.6 (August 2012) game text, talk of Elviana Tirips, who reads from an old book (only in the French text) (game files, no web page) |
 
 ## Names and translations
 
@@ -120,3 +121,4 @@ None found.
 - [DOFUS quest dialogue: My Memory's Gone to Pieces](https://dofuswiki.fandom.com/wiki/My_Memory%27s_Gone_to_Pieces) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: Passing Test](https://dofuswiki.fandom.com/wiki/Passing_Test) (game text copied on the Dofus Wiki)
 - [Krosmaster card: Dardondakal](https://krosarchive.es/EN/profile/s7-ks7-6) (Ankama, 2019, shown on the fan site KrosArchive)
+- DOFUS 2.7.6 (August 2012) game text, talk of Elviana Tirips, who reads from an old book (only in the French text) (game files, no web page)

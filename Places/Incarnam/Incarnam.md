@@ -9,7 +9,7 @@ name_de: ""
 name_pt: ""
 name_ja: ""
 name_ru: "Инкарнам"
-name_ru_from: "game"
+name_ru_from: "game, mail.ru"
 kind: "dimension"
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
@@ -35,6 +35,16 @@ summary: "Plane where souls incarnate, above the World of Twelve"
 
 Described on the French wiki as a plane at the top of the Krosmoz egg. Souls leave for [[Astrub]] by balloon; [[Kerubim Crepin]] founded its militia, which guards it against chafers and shushu attacks.
 
+## Music
+
+Which music DOFUS played here in August 2012. The files give the tunes no titles, so each one is named after its places.
+
+| Where | Length | Also heard in |
+|---|---|---|
+| The whole region and its temple | 2:00 | Only here |
+| Cemetery | 2:54 | The cemeteries of Bonta, Incarnam, Amakna, the Sidimote Moors, the Koalak Mountain, Otomai Island and the Zoths, and the den of the Rogues |
+| Dungeon | 1:32 | Most dungeons of the game |
+
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
@@ -57,7 +67,7 @@ Described on the French wiki as a plane at the top of the Krosmoz egg. Souls lea
 | 16 | The Crossroads of Souls joins the places of learning of [[Incarnam]]. Wolfram (French: Gargalou), who calls himself the wisest of the [[Boowolves]], says it is his domain. In 1.80 he says this of the Forgotten Dimension | Wolfram, Chaibon | Unknown | MMO present | official | WAKFU 1.55 game text, talks of Chaibon and Wolfram. 1.80 no longer has these texts ([WAKFU](https://www.wakfu.com/)) |
 | 17 | Ginger ale of Incarnam is made by the gods and refreshes young souls that have just incarnated there | The gods | Unknown | MMO present | official | DOFUS 1.24 (July 2008) game text, description of the item “Ginger Ale” ([DOFUS](https://www.dofus.com/)) |
 | 18 | The guardian of the last elm of [[Incarnam]] says nobody may cut it, and fears an angry [[Sadida (god)\|Sadida]] would destroy all Incarnam | [[Sadida (god)]] | Cutting it profanes Nature | MMO present | official | DOFUS 1.24 (July 2008) game text, talk of the guardian of the elm ([DOFUS](https://www.dofus.com/)) |
-| 19 | A tavern keeper says the twelve gods charged the Milice Céleste (French) with guiding new souls; its sign is a sword on a shield | Milice Céleste | To teach new souls the basics | MMO present | official | DOFUS 1.24 (July 2008) game text, talk of an unnamed tavern keeper ([DOFUS](https://www.dofus.com/)) |
+| 19 | The tavern keeper Fattumy the Kerub Veteran says the twelve gods charged the Milice Céleste (French) with guiding new souls; its sign is a sword on a shield. In 2012 the sentence about the twelve gods is gone | Milice Céleste | To teach new souls the basics | MMO present | official | DOFUS 1.24 (July 2008) game text, talk of an unnamed tavern keeper, said by Fattumy the Kerub Veteran in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
 | 20 | A tale: some say that at the very beginning every living being of the [[World of Twelve]] was a soul wandering in the Krosmoz, and that twelve passages lead from there to [[Incarnam]] | Unknown | Unknown | The beginning, as the tale says | official | [[MaxiMini]], opening of the second browser game (French, 2011). The series is a joke, and the game itself says “some say” |
 
 ## Souls in the game of MaxiMini
@@ -122,3 +132,5 @@ None found.
 - WAKFU 1.55 game text, a talk about Astrub and a talk about Incarnam ([WAKFU](https://www.wakfu.com/))
 - WAKFU 1.55 game text, a talk about Incarnam ([WAKFU](https://www.wakfu.com/))
 - [DOFUS book: Enutrof's Pick](https://api.dofusdb.fr/documents/289) (DOFUS book, via DofusDB)
+- DOFUS 1.24 (July 2008) game text, talk of an unnamed tavern keeper, said by Fattumy the Kerub Veteran in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))
+- DOFUS 2.7.6 (August 2012), list of areas and their music (game files, no web page)

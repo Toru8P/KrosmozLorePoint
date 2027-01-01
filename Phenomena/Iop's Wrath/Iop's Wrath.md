@@ -9,7 +9,7 @@ name_de:
 name_pt:
 name_ja:
 name_ru: "Гнев Иопа"
-name_ru_from: "ours"
+name_ru_from: "ours, mail.ru"
 kind: power
 era: "Era of Wakfu"
 first_seen: "[[WAKFU (MMORPG)]]"

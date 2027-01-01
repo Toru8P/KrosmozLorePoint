@@ -48,6 +48,7 @@ See the facts below. They come from conversations in the game, so each one says 
 |---|---|---|---|---|---|---|
 | 1 | Kallishindri, a singer of Frigost, died in the battle at the castle barracks more than five years ago and was later reincarnated | Kallishindri | Frigost fighting at Harebourg's castle | More than five years ago | reported | [DOFUS quest dialogue: A Crystal-Clear Voice](https://dofuswiki.fandom.com/wiki/A_Crystal-Clear_Voice) (game text copied on the Dofus Wiki) |
 | 2 | A ghost says Kallishindri could sculpt Resonance Crystals with her voice alone, though the ghost never saw it | Kallishindri | Unknown | Unknown | reported | [DOFUS quest dialogue: A Crystal-Clear Voice](https://dofuswiki.fandom.com/wiki/A_Crystal-Clear_Voice) (game text copied on the Dofus Wiki) |
+| 3 | Asselo is the sister of Kallishindri. She says that Kallishindri disappeared while climbing Mount Scauldron. The English text says a few years ago, the French says many | [[Kallishindri]], Asselo | To find out what had become of the people of the castle | Many years ago | official | DOFUS 2.7.6 (August 2012) game text, talk of Asselo (game files, no web page) |
 
 ## Names and translations
 
@@ -71,4 +72,5 @@ None found.
 
 ## Sources
 
-- [DOFUS quest dialogue: A Crystal-Clear Voice](https://dofuswiki.fandom.com/wiki/A_Crystal-Clear_Voice) (game text copied on the Dofus Wiki) 
+- [DOFUS quest dialogue: A Crystal-Clear Voice](https://dofuswiki.fandom.com/wiki/A_Crystal-Clear_Voice) (game text copied on the Dofus Wiki)
+- DOFUS 2.7.6 (August 2012) game text, talk of Asselo (game files, no web page)

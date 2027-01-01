@@ -9,7 +9,7 @@ name_de:
 name_pt:
 name_ja:
 name_ru: "Личинки"
-name_ru_from: "game"
+name_ru_from: "game, mail.ru"
 kind: creature family
 era:
 first_seen:
@@ -80,7 +80,7 @@ In [[Krosmaga]] the player is a god and summons them with cards.
 |---|---|---|---|---|---|---|
 | 1 | Rushu slipped black larvae into the Divine Clock to slow time in Descendre | [[Rushu]] | Rushu felt cheated | Creation of the calendar | official | [Xelor's Divine Clock](https://api.dofusdb.fr/documents/105) (DOFUS book, via DofusDB) |
 | 2 | The Shin Larva is a dungeon keeper | [[Larvae]] | Unknown | Unknown | official | [Hearts for Cuspular](https://api.dofusdb.fr/documents/296) (DOFUS book, via DofusDB) |
-| 3 | A speaker says the Golden Larva is a legendary larva invested with the power of the gods, and its parents would come to look for it | Golden Larva | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk about a golden larva, speaker without a name ([DOFUS](https://www.dofus.com/)) |
+| 3 | [[Oto Mustam]] and Harry Stottel say the Golden Larva is a legendary larva invested with the power of the gods, and its parents would come to look for it | Golden Larva | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk about a golden larva, said by Oto Mustam and Harry Stottel in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
 
 ## Names and translations
 
@@ -107,3 +107,4 @@ None found.
 - [Xelor's Divine Clock](https://api.dofusdb.fr/documents/105) (DOFUS book, via DofusDB): used in the facts table
 - [Hearts for Cuspular](https://api.dofusdb.fr/documents/296) (DOFUS book, via DofusDB): used in the facts table
 - KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))
+- DOFUS 1.24 (July 2008) game text, a talk about a golden larva, said by Oto Mustam and Harry Stottel in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))

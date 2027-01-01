@@ -4,8 +4,8 @@ type: map
 aliases: []
 name_en: "Minotoror Island"
 name_fr: "L'île du Minotoror"
-name_ru:
-name_ru_from:
+name_ru: "Остров минтавров"
+name_ru_from: "mail.ru"
 kind: "area map"
 work: "[[DOFUS (MMORPG)]]"
 version: "1.24 of July 2008"

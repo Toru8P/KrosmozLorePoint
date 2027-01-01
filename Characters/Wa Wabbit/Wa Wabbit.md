@@ -8,8 +8,8 @@ name_es: ""
 name_de: ""
 name_pt: ""
 name_ja: ""
-name_ru: "Кво-Кволик"
-name_ru_from: "game"
+name_ru: "Кво-Кволик / Коволь кволиков"
+name_ru_from: "game / mail.ru"
 kind: "creature"
 status: "unknown"
 era: "Age of the Dofus"
@@ -95,7 +95,7 @@ In WAKFU 1.94 a revolt drives him out, and the hero brings him back: [[The Wa Wa
 | 7 | The [[Viziew]] plots to kill him and take his place; Black Wabbits guard him and his Kween helps the rebels | [[Viziew]], [[Wa Wabbit]] | The Viziew wants the throne and the Kween | Unknown | official | [WAKFU book 423, journal of the Viziew, page 1218-1221](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]]) |
 | 8 | [[Wa Wabbit]] gives the recipe for a vaccine against myxomawosis, an old disease that blocks the way to his castle | [[Wa Wabbit]] | Unknown | MMO present | official | WAKFU 1.80 game text, the quest “Antimawosis” ([WAKFU](https://www.wakfu.com/)) |
 | 9 | Mini Wa is a hidden son of the [[Wa Wabbit]], who may one day take the throne | Mini Wa, [[Wa Wabbit]] | Unknown | MMO present | official | DOFUS 1.24 (July 2008) game text, description of the item “Mini Wa” ([DOFUS](https://www.dofus.com/)) |
-| 10 | The [[Rogues]] side plans to stop the wedding of Allisteria to a Wabbit prince, by disguise and then by attempts on the prince’s life | Allisteria, [[Rogues]] | To prevent the union | MMO present | official | DOFUS 1.24 (July 2008) game text, talks in the Rogues’ story line, speaker without a name ([DOFUS](https://www.dofus.com/)) |
+| 10 | The [[Rogues]] side plans to stop the wedding of Allisteria to a Wabbit prince, by disguise and then by attempts on the prince’s life | Allisteria, [[Rogues]] | To prevent the union | MMO present | official | DOFUS 1.24 (July 2008) game text, talks in the Rogues’ story line, said by Vil Smisse in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
 | 11 | The Wa says he was deposed and confined after a great revolt, though he is the rightful Wa of the island | [[Wa Wabbit]] | A revolt | MMO present | official | WAKFU 1.94 game text, talk of the Wa (quest “When the Wa's Away II”) ([WAKFU](https://www.wakfu.com/)) |
 | 12 | The Wa of the MMO present is the son of Cywus, who named him successor in old age; the Webels hold Cywus and so his line to be illegitimate | [[Wa Wabbit]], [[Cywus]] | Custom of naming the son | After the peace treaty | official | WAKFU 1.94 game text, talk of the Wabbit steward ([WAKFU](https://www.wakfu.com/)) |
 | 13 | The steward says the Webels see the Wa as a glutton raised in plenty while the people suffered; he adds that the Wa never knew how to lead and ruled by fear and anger thanks to his Cawwot Dofus | [[Wa Wabbit]], [[Webels]] | Unknown | MMO present | official | WAKFU 1.94 game text, talk of the Wabbit steward ([WAKFU](https://www.wakfu.com/)) |
@@ -115,7 +115,7 @@ Books, diaries and other papers in the games.
 
 | Document | What it is about | Written by them |
 |---|---|---|
-| [[Almanax - Every Day of the Year\|Almanax, 4 Junssidor]] | [[Allisterine\|Allisteria]] had to marry a son of the [[Wa Wabbit]] for her uncle [[Allister\|King Allister]]. After several attempts on his life the prince ended the marriage | No |
+| [[Almanax - Every Day of the Year\|Almanax, 4 Junssidor]] | [[Allisteria]] had to marry a son of the [[Wa Wabbit]] for her uncle [[Allister\|King Allister]]. After several attempts on his life the prince ended the marriage | No |
 
 ## Names and translations
 
@@ -152,3 +152,4 @@ None found.
 - [DOFUS quest dialogue: Grease Is the Word](https://dofuswiki.fandom.com/wiki/Grease_Is_the_Word) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: A Gift Worthy of a Turtle](https://dofuswiki.fandom.com/wiki/A_Gift_Worthy_of_a_Turtle) (game text copied on the Dofus Wiki)
 - KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))
+- DOFUS 1.24 (July 2008) game text, talks in the Rogues’ story line, said by Vil Smisse in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))

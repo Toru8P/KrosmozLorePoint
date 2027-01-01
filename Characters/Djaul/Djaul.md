@@ -8,8 +8,8 @@ name_es: "Djaul"
 name_de: "Djaul"
 name_pt: "Djaul"
 name_ja:
-name_ru: "Джаул"
-name_ru_from: "game"
+name_ru: "Джаул / Дьявуль"
+name_ru_from: "game / mail.ru"
 kind: demon
 status: unknown
 era: "Age of the Dofus"
@@ -82,6 +82,7 @@ This character is also a figure of the game [[Krosmaster]].
 | 16 | [[Djaul]] boasts of being the most powerful Shushu in the World of Twelve and the Dark Eye of [[Rushu]] | [[Djaul]], [[Rushu]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Mind your backs!](https://dofuswiki.fandom.com/wiki/Mind_your_backs%21) (game text copied on the Dofus Wiki) |
 | 17 | Djaul says Xelor, learning the Non-Aggression Pact was broken by the demon's invasion, ordered the Protectors of the Months not to meddle in Amakna's fate | [[Djaul]], [[Xelor (god)\|Xelor]], [[Protectors of the Months]] | The pact had been infringed | Time of the invasion of Amakna | reported | [DOFUS quest dialogue: Mind your backs!](https://dofuswiki.fandom.com/wiki/Mind_your_backs%21) (game text copied on the Dofus Wiki) |
 | 18 | Djaul plans to have the Bontarians blame Ereziah for freeing Esra'Ruoy'Dnim, as revenge on Ereziah | [[Djaul]], [[Ereziah Melkewel]], [[Esra'Ruoy'Dnim]] | Djaul wants vengeance | Unknown | reported | [DOFUS quest dialogue: Revenge is a Dish Best Served Cold](https://dofuswiki.fandom.com/wiki/Revenge_is_a_Dish_Best_Served_Cold) (game text copied on the Dofus Wiki) |
+| 19 | Makes [[Kwismas Island]] drift near Amakna each Descendre, says one of his followers. One year [[Jiva]] spoiled it | [[Djaul]], [[Jiva]] | To cover the village with snow | For several years | official | DOFUS 2.7.6 (August 2012) game text, talk of Disciple of Djaul (game files, no web page) |
 
 ## Documents
 
@@ -135,3 +136,4 @@ None found.
 - [DOFUS quest dialogue: Apprenticeship: Apocalypse Hero](https://dofuswiki.fandom.com/wiki/Apprenticeship%3A_Apocalypse_Hero) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: Mind your backs!](https://dofuswiki.fandom.com/wiki/Mind_your_backs%21) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: Revenge is a Dish Best Served Cold](https://dofuswiki.fandom.com/wiki/Revenge_is_a_Dish_Best_Served_Cold) (game text copied on the Dofus Wiki)
+- DOFUS 2.7.6 (August 2012) game text, talk of Disciple of Djaul (game files, no web page)

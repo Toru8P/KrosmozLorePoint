@@ -9,7 +9,7 @@ name_de: "Sadida"
 name_pt: "Sadida"
 name_ja:
 name_ru: "Садида / Садиды"
-name_ru_from: "game / dub"
+name_ru_from: "game, mail.ru / dub"
 kind: class
 era:
 first_seen: "[[DOFUS (MMORPG)]]"
@@ -73,6 +73,14 @@ In [[Krosmaga]] the player is a god and summons them with cards.
 
 *Picture: KROSMAGA, © Ankama. Not under the vault's license. The model comes from the game's files.*
 
+## Music
+
+Which music DOFUS played here in August 2012. The files give the tunes no titles, so each one is named after its places.
+
+| Where | Length | Also heard in |
+|---|---|---|
+| Inside the temple of the class | 0:43 | Only here |
+
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
@@ -86,6 +94,8 @@ In [[Krosmaga]] the player is a god and summons them with cards.
 | 7 | The name Kobalte means devil’s copper in old Sadida | [[Sadidas]] | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, description of the item “Kobalt Stone” ([DOFUS](https://www.dofus.com/)) |
 | 8 | Hornbeam wood is said to owe its French name, charme, to the Sadidas, who always mate under hornbeams | [[Sadidas]] | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, description of the item “Hornbeam Wood” ([DOFUS](https://www.dofus.com/)) |
 | 9 | Sadidas talk with their god through trees and flowers. They believe that all plants are living beings which together form one mind | [[Sadidas]], [[Sadida (god)\|Sadida]] | Unknown | 1010 | official | Waven game text, the text about the god Sadida in the Temple of Scriptures (game files, no web page) |
+| 10 | A small group of Sadidas cut down every tree of one rare wood to cleanse the forest. The wood is said to bring bad luck | A small group of [[Sadidas]], Oli Venders | To cleanse the forest | Several decades ago | official | DOFUS 2.7.6 (August 2012) game text, talk of Oli Venders (game files, no web page) |
+| 11 | In this version their temple stands close to the Evil Forest, as a wall against its curse, and a huge tree grows inside. The later book puts the temple into a hollow tree | [[Sadidas]] | To hold back the curse of the forest | Unknown | official | DOFUS 2.7.6 (August 2012) game text, book of the class Sadida (game files, no web page) |
 
 ## Names and translations
 
@@ -116,3 +126,6 @@ None found.
 - [English WAKFU wiki: Sadidas](https://wakfu.fandom.com/wiki/Sadida): used for names and context
 - Waven game text, the text about the god Sadida in the Temple of Scriptures (game files, no web page)
 - KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))
+- DOFUS 2.7.6 (August 2012) game text, talk of Oli Venders (game files, no web page)
+- DOFUS 2.7.6 (August 2012) game text, book of the class Sadida (game files, no web page)
+- DOFUS 2.7.6 (August 2012), list of areas and their music (game files, no web page)

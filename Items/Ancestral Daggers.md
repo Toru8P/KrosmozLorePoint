@@ -4,8 +4,8 @@ type: item
 aliases: []
 name_en: "Ancestral Daggers"
 name_fr: "Dagues Ancestrales"
-name_ru: 
-name_ru_from: 
+name_ru: "Кинжалы предков"
+name_ru_from: "mail.ru"
 kind: "Daggers"
 work: "[[WAKFU (MMORPG)]]"
 when: "Before the island became wild again"

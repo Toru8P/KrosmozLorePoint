@@ -8,8 +8,8 @@ name_es:
 name_de:
 name_pt:
 name_ja:
-name_ru:
-name_ru_from:
+name_ru: "Мяумото Мусашван"
+name_ru_from: "mail.ru"
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
 kind: mortal

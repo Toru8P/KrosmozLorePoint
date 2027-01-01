@@ -39,6 +39,14 @@ The [[Treechnids]], [[Arachnees]] and boars there are called parasitized, and mu
 
 *Pictures: One More Gate, © Ankama. Not under the vault's license. Put together from the game's files.*
 
+## Music
+
+Which music DOFUS played here in August 2012. The files give the tunes no titles, so each one is named after its places.
+
+| Where | Length | Also heard in |
+|---|---|---|
+| The cavern | 2:27 | The tunnels of Amakna and Astrub, the crypts, the prison |
+
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
@@ -68,3 +76,4 @@ None found.
 ## Sources
 
 - One More Gate game text in English and French, names and talks ([One More Gate](https://store.steampowered.com/app/1832950/))
+- DOFUS 2.7.6 (August 2012), list of areas and their music (game files, no web page)

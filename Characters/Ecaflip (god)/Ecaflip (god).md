@@ -8,8 +8,8 @@ name_es:
 name_de:
 name_pt:
 name_ja:
-name_ru: "Экафлип"
-name_ru_from: "game"
+name_ru: "Экафлип / Орлешка"
+name_ru_from: "game / mail.ru"
 kind: "god"
 status: "alive"
 era: "Creation"
@@ -46,6 +46,12 @@ in_dofus: named
 | ![Ecaflip in KROSMAGA, after winning a match](<Ecaflip (god) - KROSMAGA.webp>) |
 
 *Picture: KROSMAGA, © Ankama. Not under the vault's license.*
+
+| The god in the book of the class in DOFUS |
+|---|
+| ![Ecaflip, painted for the book of the class in DOFUS](<Ecaflip (god) - DOFUS painting.webp>) |
+
+*Picture: DOFUS 2.7.6, August 2012, © Ankama. Not under the vault's license. A page of the book “ECAFLIP” in the game.*
 
 ## Story
 

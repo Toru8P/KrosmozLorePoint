@@ -55,7 +55,7 @@ None found.
 
 ## Changes by version
 
-None found.
+- [[The Dawn Shard has a new smith]]
 
 ## Canon conflicts
 

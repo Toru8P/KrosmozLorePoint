@@ -42,6 +42,8 @@ Prophets feed a god with candles and offerings. A god without believers stays we
 | 3 | A god grows each time a prophet lights a candle or makes an offering | Prophets | Devotion feeds them | Always | official | [Prophets, Cults and Faith](https://api.dofusdb.fr/documents/110) (DOFUS book, via DofusDB) |
 | 4 | Without faith a god may vanish | [[Mongrelamus]] | Forgotten by followers | Unknown | reported | [Wakfu wiki.gg: Gods](https://wakfu.wiki.gg/wiki/Gods) |
 | 5 | Tot's 2008 WAKFU concept: gods who lack followers died or merged | Tot | Gods need believers to live | 2008 (real date) | staff | [JeuxOnLine, Tot's first WAKFU sketches](https://dofus.jeuxonline.info/article/2182/wakfu-premiers-croquis-tot) |
+| 6 | Followers of different cults have no children of their own flesh, says a scholar. A soul that likes their values may choose them as spiritual parents | Mortals, souls | A soul looks for the values it likes | Unknown | official | DOFUS 2.7.6 (August 2012) game text, book “Prophets, Cults and Faith” (game files, no web page) |
+| 7 | A child born without a cult can choose its god only until puberty. After that it takes a miracle that the god accepts | Mortals, souls | The time of choosing ends with puberty | Unknown | official | DOFUS 2.7.6 (August 2012) game text, book “Prophets, Cults and Faith” (game files, no web page) |
 
 ## Names and translations
 
@@ -69,3 +71,4 @@ None found.
 - [Prophets, Cults and Faith](https://api.dofusdb.fr/documents/110) (DOFUS book, via DofusDB)
 - [Wakfu wiki.gg: Gods](https://wakfu.wiki.gg/wiki/Gods)
 - [JeuxOnLine, Tot's first WAKFU sketches](https://dofus.jeuxonline.info/article/2182/wakfu-premiers-croquis-tot)
+- DOFUS 2.7.6 (August 2012) game text, book “Prophets, Cults and Faith” (game files, no web page)

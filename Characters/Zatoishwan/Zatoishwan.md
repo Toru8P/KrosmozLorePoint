@@ -8,8 +8,8 @@ name_es:
 name_de:
 name_pt:
 name_ja:
-name_ru: "Затоишван"
-name_ru_from: "ours"
+name_ru: "Затоишван / Затоич-ван"
+name_ru_from: "ours / mail.ru"
 kind: mortal
 status: unknown
 era: "Age of the Dofus"
@@ -43,6 +43,12 @@ in_dofus: met
 | Game and version | Name in the game | Where |
 |---|---|---|
 | DOFUS 1.24 | Zatoishwan | Seen near Terrdala, says a quest |
+
+| Wanted poster in DOFUS |
+|---|
+| ![Zatoishwan on the wanted poster in DOFUS](<Zatoishwan - DOFUS wanted poster.webp>) |
+
+*Picture: DOFUS 2.7.6, August 2012, © Ankama. Not under the vault's license. From the wanted notice in the game.*
 
 ## Story
 

@@ -40,12 +40,11 @@ summary: "Published a Russian localisation of DOFUS; Ankama took the service ove
 
 ## Did it change the lore?
 
-**Names: yes.** Its Russian localisation renamed classes (Enutrof, Sacrier, Ecaflip and others) with Russian wordplay. No source says it changed story or content.
+**Names: yes.** Classes, people, monsters and quests got Russian jokes. **Story: only inside the Russian text.** The book about [[Rykke Errel]] and [[Bolgrot]] tells the end differently, and the class books are mostly new. Nothing of it went into the French or English game. The full account is in [[DOFUS in Russian (Mail.Ru)]].
 
 ## Not known
 
-- The full list of renamed classes, places and characters. A commenter on Gamer.ru also names Кул for [[Cras|Cra]], Рамс for [[Srams|Sram]] and Кефо for [[Fecas|Feca]]; this was not checked in the game.
-- Whether Ankama kept the Russian names after 2013.
+- Whether Ankama changed the Russian text after 2013. Players still used the names in guides of 2016, see [[DOFUS in Russian (Mail.Ru)]].
 - Why Ankama took the game back.
 - Whether Mail.Ru ever published WAKFU or showed the series. No source found says that it did.
 

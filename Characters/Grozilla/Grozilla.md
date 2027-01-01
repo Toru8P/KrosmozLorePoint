@@ -9,7 +9,7 @@ name_de:
 name_pt:
 name_ja:
 name_ru: "Грозилла"
-name_ru_from: "ours"
+name_ru_from: "ours, mail.ru"
 kind: dragon
 status: alive
 era: "Age of the Dofus"
@@ -65,6 +65,8 @@ in_dofus: met
 | 5 | The pair swam to [[Kwismas Island]] with the last Sauroshells, which exploded there | [[Grozilla]], [[Grasmera]] | Unknown | Unknown | official | [DOFUS book: The Legend of Grozilla and Grasmera](https://api.dofusdb.fr/documents/243) (DOFUS book, via DofusDB) |
 | 6 | An expedition found the pair asleep among Sauroshells under the Pinki Crater of [[Vulkania]] | [[Grozilla]] | Unknown | Unknown | official | [DOFUS book: The Legend of Grozilla and Grasmera](https://api.dofusdb.fr/documents/243) (DOFUS book, via DofusDB) |
 | 7 | The French wiki lists it as a child of [[Crocabulia]] | [[Crocabulia]] | Unknown | Unknown | reported | [Krosmoz wiki FR: Crocabulia](https://krosmoz.fandom.com/fr/wiki/Crocabulia) |
+| 8 | [[Osamodas (god)\|Osamodas]] pitied the pair, who mourned for their eggs, and showed them an island of volcanoes where five Dragostesses waited. Their children are the Sauroshells of Vulkania. The writer P. H. Lavcroft pieced this together from dreams | [[Grozilla]], [[Grasmera]], [[Osamodas (god)\|Osamodas]] | They had lost the last Sauroshells on [[Kwismas Island]] | After the explosion | official | DOFUS 2.7.6 (August 2012) game text, book “The Legend of Grozilla and Grasmera” (game files, no web page) |
+| 9 | A huge fang is said to come from an epic fight between the two dragons, one against the other | [[Grozilla]], [[Grasmera]] | Unknown | Unknown | official | DOFUS 2.7.6 (August 2012) game text, description of the item “Enormous Fang” (game files, no web page) |
 
 ## Names and translations
 
@@ -91,3 +93,5 @@ None found.
 - DOFUS 1.24 (July 2008), the list of the people and monsters of the game ([DOFUS](https://www.dofus.com/))
 - [DOFUS book: The Legend of Grozilla and Grasmera](https://api.dofusdb.fr/documents/243) (DOFUS book, via DofusDB)
 - [Krosmoz wiki FR: Crocabulia](https://krosmoz.fandom.com/fr/wiki/Crocabulia)
+- DOFUS 2.7.6 (August 2012) game text, book “The Legend of Grozilla and Grasmera” (game files, no web page)
+- DOFUS 2.7.6 (August 2012) game text, description of the item “Enormous Fang” (game files, no web page)

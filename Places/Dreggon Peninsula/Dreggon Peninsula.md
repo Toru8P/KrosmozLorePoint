@@ -35,6 +35,14 @@ summary: "Southern peninsula of Amakna over the Dreggon Sanctuary"
 
 The first village of [[Amakna]] stood here and was destroyed. Its people bred Dreggons to get [[Dofus]].
 
+## Music
+
+Which music DOFUS played here in August 2012. The files give the tunes no titles, so each one is named after its places.
+
+| Where | Length | Also heard in |
+|---|---|---|
+| The peninsula, the village and the tunnel | 3:00 | Only here |
+
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
@@ -69,3 +77,4 @@ None found.
 
 - [DOFUS book: How to Travel Without Ever Losing Your Way](https://api.dofusdb.fr/documents/146) (DOFUS book, via DofusDB)
 - [DOFUS book: The Legend of Grozilla and Grasmera](https://api.dofusdb.fr/documents/243) (DOFUS book, via DofusDB)
+- DOFUS 2.7.6 (August 2012), list of areas and their music (game files, no web page)

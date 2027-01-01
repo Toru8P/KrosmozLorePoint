@@ -8,8 +8,8 @@ name_es:
 name_de:
 name_pt:
 name_ja:
-name_ru: "Импы"
-name_ru_from: "game"
+name_ru: "Импы / Проказники"
+name_ru_from: "game / mail.ru"
 kind: "race"
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"

@@ -35,6 +35,16 @@ const WORDS = {
   'Not everything could be kept. Check your connection and the free space, then try again.': ['Tout n\'a pas pu être gardé. Vérifiez votre connexion et l\'espace libre, puis réessayez.', 'Удалось сохранить не всё. Проверьте интернет и свободное место, потом попробуйте ещё раз.'],
   'Remove from this device': ['Retirer de cet appareil', 'Удалить с устройства'],
   'Try again': ['Réessayer', 'Попробовать ещё раз'],
+  'This note is not in your language yet.': ['Cette note n\'existe pas encore en français.', 'Этой заметки пока нет на русском.'],
+  'Help to translate': ['Aider à traduire', 'Помочь с переводом'],
+  'Language of this note': ['Langue de cette note', 'Язык заметки'],
+  'We wrote this translation. It may still change.': ['Nous avons écrit cette traduction. Elle peut encore changer.', 'Это наш перевод, он ещё может измениться.'],
+  'Translated by {0}.': ['Traduit par {0}.', 'Перевод: {0}.'],
+  'Translated by a reader.': ['Traduit par un lecteur.', 'Перевод от читателя.'],
+  'An official text.': ['Un texte officiel.', 'Официальный текст.'],
+  'From the Russian version of DOFUS, which liked to joke.': ['De la version russe de DOFUS, qui aimait plaisanter.', 'Из русской версии DOFUS, где любили пошутить.'],
+  'Checked by {0}.': ['Relu par {0}.', 'Проверка: {0}.'],
+  'Parts marked "English" are not translated yet.': ['Les parties marquées « English » ne sont pas encore traduites.', 'Части с пометкой English ещё не переведены.'],
   'There is no note at this address.': ['Il n\'y a pas de note à cette adresse.', 'По этому адресу нет заметки.'],
 };
 
@@ -249,12 +259,7 @@ class Leaf {
     trigger('file-open', file);
     const last = (memory.get('last-notes') || []).filter(p => p !== file.path);
     memory.set('last-notes', [file.path, ...last].slice(0, 12));
-    let text;
-    try { text = await read(file); } catch { return failed(page, () => this.openNote(file)); }
-    if (this.view.file !== file) return; // another note was opened meanwhile
-    const note = page.createEl('article', { cls: 'site-note', attr: { lang: 'en' } });
-    drawNote(note, text, file.path);
-    plugins['lore-home'].dressFacts(note, file.path);
+    if (!await this.drawText(page, file)) return;
     const foot = page.createEl('p', { cls: 'site-note-foot' });
     foot.createEl('a', { text: say('This note on GitHub'), href: `${REPO}/blob/HEAD/${file.path.split('/').map(encodeURIComponent).join('/')}`, attr: { target: '_blank', rel: 'noopener' } });
     const send = foot.createEl('button', { cls: 'site-send' });
@@ -265,8 +270,90 @@ class Leaf {
     page.focus({ preventScroll: true });
   }
 
+  /** The text of the note, in the reader's language when somebody has translated it. */
+  async drawText(page, file) {
+    let text, said;
+    try { text = await read(file); said = await inTongue(file.path); } catch { failed(page, () => this.openNote(file)); return false; }
+    if (this.view.file !== file || !page.isConnected) return false; // another note was opened meanwhile
+    const old = page.querySelector('.site-tongue'), before = page.querySelector('.site-note');
+    const bar = drawTongues(page, file, said, () => this.drawText(page, file));
+    const note = page.createEl('article', { cls: 'site-note', attr: { lang: said.code } });
+    drawNote(note, said.text || text, file.path);
+    if (said.text) ownWords(note, said.code, text);
+    plugins['lore-home'].dressFacts(note, file.path);
+    if (before) { before.replaceWith(note); if (old) old.remove(); if (bar) page.prepend(bar); } // the same page in another language: the reader stays where they were
+    return true;
+  }
+
   updateHeader() { if (front === this) name(); }
   detach() { this.el.remove(); leaves.splice(leaves.indexOf(this), 1); }
+}
+
+/* ---- Notes in other languages ---- */
+
+let chosen = ''; // the language picked on a note; until then it is the language of the page
+let tongues = null; // [[code, its own name, Set of the notes that have it]]
+
+/** Which languages a note has, and its text in the one to show: { code, have, by, text }. */
+async function inTongue(path) {
+  if (!tongues) tongues = (await load('translated')).map(([code, name, paths]) => [code, name, new Set(paths)]);
+  const have = tongues.filter(([, , paths]) => paths.has(path)), code = [chosen, language()].find(c => c === 'en' || have.some(([one]) => one === c)) || 'en';
+  if (code === 'en') return { code, have };
+  const part = 'translated-' + code;
+  if (!parts.has(part)) {
+    const got = load(part).then(rows => new Map(rows.map(([to, ...rest]) => [to, rest])));
+    got.catch(() => parts.delete(part));
+    parts.set(part, got);
+  }
+  const [by, text] = (await parts.get(part)).get(path) || [];
+  return { code: text ? code : 'en', have, by, text };
+}
+
+/** Above the text: the languages of this note, whose translation it is, and the way to help. Nothing when an English reader has nothing to choose. */
+function drawTongues(page, file, { code, have, by, text }, again) {
+  const kind = String((props.get(file.path) || {}).type || ''), mine = language();
+  const lacks = !have.some(([one]) => one === mine) && /^(fr|ru)$/.test(mine) && kind && !/^(doc|generated)$/.test(kind);
+  if (!have.length && !lacks) return null;
+  const bar = page.createDiv({ cls: 'site-tongue' });
+  if (have.length) {
+    const box = bar.createDiv({ cls: 'site-tongue-pick', attr: { role: 'group', 'aria-label': say('Language of this note') } });
+    for (const [one, name] of [['en', 'English'], ...have]) {
+      const b = box.createEl('button', { text: name, attr: { lang: one, 'aria-pressed': String(one === code) } });
+      b.onclick = async () => { chosen = one; await again(); const now = page.querySelector('.site-tongue [aria-pressed="true"]'); if (now) now.focus({ preventScroll: true }); };
+    }
+  }
+  const words = [];
+  if (text) {
+    words.push(by.by ? put('Translated by {0}.', by.by) : say({ ours: 'We wrote this translation. It may still change.', official: 'An official text.', 'mail.ru': 'From the Russian version of DOFUS, which liked to joke.' }[by.from] || 'Translated by a reader.'));
+    if (by.checked_by) words.push(put('Checked by {0}.', by.checked_by));
+    if (/^## .* \{en\}$/m.test(text)) words.push(say('Parts marked "English" are not translated yet.'));
+  } else if (lacks) words.push(say('This note is not in your language yet.'));
+  if (words.length) bar.createSpan({ text: words.join(' ') });
+  if (lacks || text && code === mine && /^## .* \{en\}$/m.test(text)) bar.createEl('button', { cls: 'site-tongue-help', text: say('Help to translate') }).onclick = () => plugins['lore-home'].jump('lore-report', 'whole/' + file.path);
+  return bar;
+}
+
+/** Says for each part which language it is in, and keeps the English behind the facts, so that the buttons of the facts and the doors before spoilers still know them. */
+function ownWords(note, code, english) {
+  let now = code;
+  for (const el of note.children) {
+    if (el.tagName === 'H2') {
+      const mark = el.textContent.match(/ \{(en|same)\}$/);
+      now = mark ? 'en' : code;
+      if (mark) { el.lastChild.data = el.lastChild.data.slice(0, -mark[0].length) + (mark[1] === 'en' ? ' ' : ''); if (mark[1] === 'en') el.createSpan({ cls: 'site-en', text: 'English' }); el.lang = code; continue; }
+    }
+    el.lang = now;
+  }
+  const facts = new Map(plugins['lore-home'].constructor.logic.factRows(english).map(row => [String(row.n), row]));
+  for (const table of note.querySelectorAll('table')) {
+    const head = [...table.querySelectorAll('thead th')];
+    if (head.length !== 7 || head[0].textContent !== '#' && head[0].textContent !== '№' || table.closest('[lang]').lang === 'en') continue;
+    ['#', 'What', 'Who', 'Why', 'When', 'Status', 'Source'].forEach((name, i) => { head[i].dataset.said = name; });
+    for (const row of table.querySelectorAll('tbody tr')) {
+      const fact = facts.get(row.children[0].textContent.trim());
+      if (fact) ['n', 'what', 'who', 'why', 'when', 'status', 'source'].forEach((name, i) => { if (row.children[i]) row.children[i].dataset.said = fact[name]; });
+    }
+  }
 }
 
 function reveal(leaf) {
@@ -734,6 +821,10 @@ async function start() {
   for (const id in plugins) await plugins[id].onload();
   wait.remove();
   on('lore-language', drawRail);
+  on('lore-language', () => { // the open notes too
+    chosen = '';
+    for (const leaf of leaves) if (leaf.type === NOTE && leaf.view) { const page = leaf.contentEl.querySelector('.site-note-page'); if (page) leaf.drawText(page, leaf.view.file); }
+  });
   drawRail();
   await route();
   trigger('layout-change');

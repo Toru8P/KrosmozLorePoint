@@ -32,8 +32,8 @@ test('a point is read, and a broken one is left out', () => {
 });
 
 test('every map and every point of the vault can be read', () => {
-  assert.equal(maps.length, 130);
-  assert.equal(maps.reduce((n, m) => n + m.points.length, 0), 198);
+  assert.equal(maps.length, 132);
+  assert.equal(maps.reduce((n, m) => n + m.points.length, 0), 228);
   for (const m of maps) {
     assert.ok(m.picture && m.game && m.title, m.name);
     for (const p of m.points) assert.ok(!p.map || maps.some(o => o.name === p.map), p.name);
@@ -76,7 +76,8 @@ test('where a place is shown: as a point first, else its own map', () => {
   const at = (place, game) => { const s = L.whereShown(maps, place, game); return s && [s.map.name, s.point && s.point.name]; };
   assert.deepEqual(at('Bonta'), ['Map of the World of Twelve (WAKFU)', 'Bonta']);
   assert.deepEqual(at('Bonta', 'Waven'), ['Map of the World of Twelve (Waven)', 'Bonta']);
-  assert.deepEqual(at('Bonta', 'DOFUS'), ['Map of the World of Twelve (DOFUS)', 'Bonta']);
+  assert.deepEqual(at('Bonta', 'DOFUS'), ['Map of the World of Twelve in 2012 (DOFUS)', 'Bonta']);
+  assert.deepEqual(at('Frigost Island', 'DOFUS'), ['Map of the World of Twelve in 2012 (DOFUS)', 'Frigost Island']);
   assert.deepEqual(at('Aerdala', 'DOFUS'), ['Map of Pandala (DOFUS)', 'Aerdala']);
   assert.deepEqual(at('Vili Colony'), ['Map of the round world (Islands of Wakfu)', 'Vili Valley']);
   assert.deepEqual(at('Katrepat'), ['Map of the World of Twelve (WAKFU)', 'Forfut']);
@@ -87,7 +88,7 @@ test('where a place is shown: as a point first, else its own map', () => {
 test('the start is the world, and the games are never mixed', () => {
   assert.equal(L.startOf(maps), world);
   assert.equal(L.startOf(maps.filter(m => m.game === 'Waven')).name, 'Map of the World of Twelve (Waven)');
-  assert.equal(L.startOf(maps.filter(m => m.game === 'DOFUS')).name, 'Map of the World of Twelve (DOFUS)'); // not Amakna, which has more places
+  assert.equal(L.startOf(maps.filter(m => m.game === 'DOFUS')).name, 'Map of the World of Twelve in 2012 (DOFUS)'); // not Amakna, which has more places
   assert.equal(L.startOf([]), null);
   assert.equal(maps.find(m => m.name.includes('(Islands of Wakfu)')).from, 'Islands of Wakfu Xbox 360, 2011'); // the credit names the right game
   for (const m of maps) for (const up of L.wayUp(maps, m.name)) assert.equal(up.game, m.game, m.name);
@@ -96,9 +97,9 @@ test('the start is the world, and the games are never mixed', () => {
 test('all maps stand in one group', () => {
   const groups = L.groupsOf(maps);
   assert.deepEqual(groups.map(g => g.id), ['large', 'lands', 'under', 'DOFUS', 'Waven']);
-  assert.equal(groups.reduce((n, g) => n + g.maps.length, 0), 130);
-  assert.equal(groups[0].maps.length, 9);
-  assert.equal(groups[3].maps.length, 15);
+  assert.equal(groups.reduce((n, g) => n + g.maps.length, 0), 132);
+  assert.equal(groups[0].maps.length, 10);
+  assert.equal(groups[3].maps.length, 16);
   assert.equal(groups[4].maps.length, 15);
   const of = name => groups.find(g => g.maps.some(m => m.name === name)).id;
   for (const name of ['Bonta Sewers', 'Amakna Mine', 'Schnek Cave', 'Wabbit Tunnels', 'Mineral Tower', 'Rushu\'s Palace']) assert.equal(of(`Map of ${name} (WAKFU)`), 'under', name);

@@ -53,6 +53,8 @@ The wiki puts it after Harebourg beat Djaul in 551. Other records suggest the ma
 | 6 | [[Djaul]] curses [[Frigost Island]] with the Ice Dofus | [[Djaul]] | Unknown | 552 | official | [Ankama timeline board, photo 4](https://wakfu.fandom.com/zh/wiki/Timeline) |
 | 7 | When great waves came, the quay was under water within two hours. The village and Harebourg's castle were the last refuges. Villagers blamed the count, or asked about his water clock and his pact with [[Jiva]] | [[Count Harebourg]], [[Jiva]] | They thought that the gods were angry | Unknown | official | WAKFU 1.80 game text, words of the flood villagers in the past of Frigost ([WAKFU](https://www.wakfu.com/)) |
 | 8 | Kuri says he helped bring about the glaciation of Frigost by persuading Count Harebourg and his advisers not to worry about accepting the offer of Jiva | [[Meridia]], Kuri, [[Count Harebourg]], [[Jiva]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Offering for Kuri](https://dofuswiki.fandom.com/wiki/Offering_for_Kuri) (game text copied on the Dofus Wiki) |
+| 9 | The cold came so fast that lumberjacks were caught in the ice. The survivors then called the forest the forest of the lost pines (Lonesome Pine Trails in English). It took about ten years until work went on | Bambelle, lumberjacks | The island cooled at once | At the freeze and the ten years after | official | DOFUS 2.7.6 (August 2012) game text, talk of Bambelle (game files, no web page) |
+| 10 | The farmer Robert was murdered seconds before the freeze. His soul was not reborn: it was trapped when the curse struck | Robert, called Corpstive as a ghost | The curse | Seconds after his death | official | DOFUS 2.7.6 (August 2012) game text, talk of Corpstive (game files, no web page) |
 
 ## Documents
 
@@ -91,3 +93,5 @@ None found.
 - [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline), citing Ankama's studio timeline (Dofus)
 - [[Ankama timeline board]], photo 4: the year
 - [DOFUS quest dialogue: Offering for Kuri](https://dofuswiki.fandom.com/wiki/Offering_for_Kuri) (game text copied on the Dofus Wiki)
+- DOFUS 2.7.6 (August 2012) game text, talk of Bambelle (game files, no web page)
+- DOFUS 2.7.6 (August 2012) game text, talk of Corpstive (game files, no web page)

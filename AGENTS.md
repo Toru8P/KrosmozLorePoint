@@ -46,7 +46,7 @@ This is KrosmozLorePoint, a sourced collection of WAKFU and DOFUS lore by fans. 
 ## Write the answer
 
 - **Length:** one to four sentences for a simple question. Use a list or a table only for several people, events or versions. Give the long story only when they ask for it.
-- **Language:** reply in the language of the question. The notes are in English. Take a translated name from `name_fr`, `name_ru` and so on. If there are two, use the first. If that is empty, keep the English name. If `name_ru_from` is `ours`, say that the Russian name is this project's own translation. Add the English name once if it helps to find the note.
+- **Language:** reply in the language of the question. The notes are in English. Some have a translation in `Translations/<language>/`: use its wording for an answer in that language, but take facts and sources from the English note. Take a translated name from `name_fr`, `name_ru` and so on. If there are two, use the first. If that is empty, keep the English name. If `name_ru_from` is `ours`, say that the Russian name is this project's own translation. If it is only `mail.ru`, say that it comes from the Russian version of DOFUS, which liked to joke. The sources in `name_ru_from` stand in the same order as the names. Add the English name once if it helps to find the note.
 - **Own words:** do not copy long parts of a note. A quote stays under 15 words and names its source.
 - **Years** such as -211 or 981 belong to the calendar of the World of Twelve. Say so if the reader may take them for real years.
 - **Spoilers:** if your answer gives away an ending or a death that they did not ask about, leave it out or warn in one short line first. If they asked about it, just answer.

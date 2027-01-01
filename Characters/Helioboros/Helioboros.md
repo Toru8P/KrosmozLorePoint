@@ -8,8 +8,8 @@ name_es:
 name_de: 
 name_pt: 
 name_ja: 
-name_ru: "Гелиоборос"
-name_ru_from: "ours"
+name_ru: "Гелиоборос / Гелиобор"
+name_ru_from: "ours / mail.ru"
 kind: dragon
 status: unknown
 era: Primitive Age

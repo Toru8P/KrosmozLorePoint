@@ -8,8 +8,8 @@ name_es:
 name_de:
 name_pt:
 name_ja:
-name_ru: "Ярмарка Трулей"
-name_ru_from: "game"
+name_ru: "Ярмарка Трулей / Трулялярмарка"
+name_ru_from: "game / mail.ru"
 kind: building
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
@@ -34,6 +34,15 @@ summary: "Funfair on the Cania Plains run by Leonzi Trool"
 ## Description and history
 
 Visitors find games of skill and memory, a tombola, Quaquack fishing, a horror museum and an arena.
+
+## Music
+
+Which music DOFUS played here in August 2012. The files give the tunes no titles, so each one is named after its places.
+
+| Where | Length | Also heard in |
+|---|---|---|
+| The fair | 1:55 | Only here |
+| The haunted house | 1:32 | Most dungeons of the game |
 
 ## Facts
 
@@ -79,3 +88,4 @@ None found.
 - [DOFUS quest: Find the Hideout](https://api.dofusdb.fr/quest-steps/464)
 - WAKFU 1.94 game text: talks, scenes and quests, in English and French ([WAKFU](https://www.wakfu.com/))
 - [DOFUS quest dialogue: The Other Side of the Mirror](https://dofuswiki.fandom.com/wiki/The_Other_Side_of_the_Mirror) (game text copied on the Dofus Wiki)
+- DOFUS 2.7.6 (August 2012), list of areas and their music (game files, no web page)

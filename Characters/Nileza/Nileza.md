@@ -8,10 +8,10 @@ name_es: ""
 name_de: ""
 name_pt: ""
 name_ja: ""
-name_ru: "Нилеза"
-name_ru_from: "game"
+name_ru: "Нилеза / Нилезя"
+name_ru_from: "game / mail.ru"
 kind: "mortal"
-status: "alive"
+status: unknown
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
 summary: "Alchemist seeking immortality who worked on the water clock"
@@ -59,6 +59,9 @@ His own journal tells of a workshop explosion that burned his face, an apprentic
 | 11 | A ghost says Kallishindri met Nileza several times for private recitals; the voice apparently made certain plants grow | [[Nileza]], Kallishindri | Unknown | Unknown | reported | [DOFUS quest dialogue: A Crystal-Clear Voice](https://dofuswiki.fandom.com/wiki/A_Crystal-Clear_Voice) (game text copied on the Dofus Wiki) |
 | 12 | The lock of [[Nileza]]'s chest leaves the Key of Life to the Slimsis, of Death to an assistant who cannot die and of Immortality to the Porous Slimsis | [[Nileza]] | Unknown | MMO present | official | WAKFU 1.80 game text, the quest “The Lockpicker” ([WAKFU](https://www.wakfu.com/)) |
 | 13 | A speaker says Nileza's Amakna laboratory was destroyed long ago, and that Nileza went to Frigost years after being declared dead, so must have had a laboratory besides the first and the present one | [[Nileza]] | Unknown | Unknown | reported | [DOFUS quest dialogue: The O'Antitch King](https://dofuswiki.fandom.com/wiki/The_O%27Antitch_King) (game text copied on the Dofus Wiki) |
+| 14 | Asselo was an apprentice of Nileza | Asselo, [[Nileza]] | Unknown | Unknown | official | DOFUS 2.7.6 (August 2012) game text, talk of Asselo (game files, no web page) |
+| 15 | Waste from the alchemy of Nileza made the beast [[Flasho]]: as a cub it bathed in the spoiled water and was then struck by lightning. It became faster than any creature, “except perhaps Jiva” | [[Nileza]], Flasho | Unknown | Unknown | official | DOFUS 2.7.6 (August 2012) game text, book “Wanted: Flasho” (game files, no web page) |
+| 16 | The text of his Longevity Potion says that he died before he could use it: he took the poisoned blood of a Unikron for it | [[Nileza]] | He wanted to become immortal | Unknown | official | DOFUS 2.7.6 (August 2012) game text, description of the item “Longevity Potion” (game files, no web page) |
 
 ## Documents
 
@@ -97,3 +100,6 @@ None found.
 - [DOFUS book: In Search of Immortality](https://api.dofusdb.fr/documents/591) (DOFUS book, via DofusDB)
 - [DOFUS quest dialogue: A Crystal-Clear Voice](https://dofuswiki.fandom.com/wiki/A_Crystal-Clear_Voice) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: The O'Antitch King](https://dofuswiki.fandom.com/wiki/The_O%27Antitch_King) (game text copied on the Dofus Wiki)
+- DOFUS 2.7.6 (August 2012) game text, talk of Asselo (game files, no web page)
+- DOFUS 2.7.6 (August 2012) game text, book “Wanted: Flasho” (game files, no web page)
+- DOFUS 2.7.6 (August 2012) game text, description of the item “Longevity Potion” (game files, no web page)

@@ -9,7 +9,7 @@ name_de: "Jiva"
 name_pt: "Jiva"
 name_ja:
 name_ru: "Джива"
-name_ru_from: "game"
+name_ru_from: "game, mail.ru"
 kind: other
 status: unknown
 era: "Age of the Dofus"
@@ -21,6 +21,8 @@ in_dofus: named
 # Jiva
 
 > [[Jiva]] the Wise took the month of Javian after [[Solar]] was killed. Every year she fights [[Djaul]] so that the new year can start.
+
+*Read in: [Русский](<../../Translations/ru/Jiva (ru).md>)*
 
 ## Profile
 

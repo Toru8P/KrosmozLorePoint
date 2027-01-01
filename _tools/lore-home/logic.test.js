@@ -64,6 +64,14 @@ test('the card beside a note shows only what is known', () => {
   assert.deepEqual(facts, [['Russian name', 'Юго'], ['Also called', 'King'], ['State', 'Alive'], ['In WAKFU', 'You can meet them'], ['In DOFUS', 'Not checked']]);
 });
 
+test('a name with variants: all are shown, the joking ones are marked', () => {
+  const fm = { type: 'character', name_en: 'Goultard', name_fr: 'Goultard', name_ru: 'Гултард / Голтард / Барабек', name_ru_from: 'game / dub / mail.ru' };
+  assert.deepEqual(L.factsOf('Goultard', fm), [['Russian name', 'Гултард / Голтард / Барабек (Mail.ru)']]);
+  L.speak('ru');
+  assert.ok(L.factsOf('Goultard', fm).some(f => f[1] === 'Голтард, Барабек (Mail.ru)'));
+  L.speak('en');
+});
+
 test('a picture is shown only with its credit', () => {
   assert.equal(L.pictureOf('![A](a.png)\nno credit'), null);
   assert.deepEqual(L.pictureOf("![A](<A b.png>)\n*Pictures: WAKFU 1.80, © Ankama. Not under the licence.*"), { file: 'A b.png', credit: 'WAKFU 1.80, © Ankama' });
@@ -75,7 +83,7 @@ test('the picture follows the chosen game, else the first one stays', () => {
   assert.equal(L.pictureOf(text, 'DOFUS').file, 'A - WAKFU model.webp');
   assert.equal(L.pictureOf(text).file, 'A - WAKFU model.webp');
   const cra = read('Characters/Cra (god)/Cra (god).md');
-  assert.deepEqual(['', 'Waven', 'DOFUS'].map(g => L.pictureOf(cra, g).file), ['Cra (god) - KROSMAGA.webp', 'Cra (god) - Waven singing head model.webp', 'Cra (god) - KROSMAGA.webp']);
+  assert.deepEqual(['', 'Waven', 'DOFUS'].map(g => L.pictureOf(cra, g).file), ['Cra (god) - KROSMAGA.webp', 'Cra (god) - Waven singing head model.webp', 'Cra (god) - DOFUS painting.webp']);
 });
 
 test('notes that speak of a note: sites stay out, the closest come first', () => {

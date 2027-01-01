@@ -9,7 +9,7 @@ name_de:
 name_pt: 
 name_ja: 
 name_ru: "Бракмар"
-name_ru_from: "game, dub"
+name_ru_from: "game, dub, mail.ru"
 kind: nation
 era: "Era of Wakfu"
 first_seen: "[[WAKFU (MMORPG)]]"
@@ -18,6 +18,8 @@ summary: "The city-nation of forges, red and black"
 # Brakmar
 
 > [[Brakmar]] is one of the four main nations, proud of its forges and freshly minted kamas.
+
+*Read in: [Русский](<../../Translations/ru/Brakmar (ru).md>)*
 
 ## Profile
 
@@ -34,6 +36,17 @@ summary: "The city-nation of forges, red and black"
 ## Description and history
 
 Archivist Master Barney. Its bank calls the nation engulfed by the Chaos. It once closed its borders because of quarrels with neighbouring nations.
+
+## Music
+
+Which music DOFUS played here in August 2012. The files give the tunes no titles, so each one is named after its places.
+
+| Where | Length | Also heard in |
+|---|---|---|
+| All quarters, the sewers | 3:41 | Only here |
+| The city walls | 4:05 | [[Sidimote Moors]], [[Gisgoul]] |
+
+In fights, Brakmar and the [[Sidimote Moors]] share one tune (our reading of the list).
 
 ## Facts
 
@@ -61,11 +74,11 @@ Archivist Master Barney. Its bank calls the nation engulfed by the Chaos. It onc
 | 21 | The beer of [[Brakmar]] is known for giving strength. Some try to sell beer stolen from the ghost brewers of the Three Pistes | Brewers of Brakmar | Unknown | MMO present | official | WAKFU 1.55 game text, text of a mercenary contract. 1.80 no longer has this text ([WAKFU](https://www.wakfu.com/)) |
 | 22 | Satirev Refibrom is the great judge of Brakmar | Satirev Refibrom | Unknown | MMO present | official | DOFUS 1.24 (July 2008) game text, descriptions of the items “Threat of the Satirev Refibrom” and “Good Vote Certificate” ([DOFUS](https://www.dofus.com/)) |
 | 23 | Houses in the purest style of [[Brakmar]] have horns | People of [[Brakmar]] | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, description of medium houses of Brakmar ([DOFUS](https://www.dofus.com/)) |
-| 24 | The new people of [[Brakmar]] elected three representatives to govern, one for each great dark cult: [[Djaul]], [[Hecate]] and [[Brumaire]] | [[Djaul]], [[Hecate]], [[Brumaire]] | To govern the city as well as possible | After the city resurfaced | official | DOFUS 1.24 (July 2008) game text, a talk by one of those three representatives, unnamed ([DOFUS](https://www.dofus.com/)) |
-| 25 | A head of [[Brakmar]] says more citizens follow [[Djaul]] and want all things dead, and the head for Djaul’s cult threatens civil war | [[Djaul]], a speaker without a name | The cults differ on how to honour darkness | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk by an unnamed head of Brakmar who represents Brumaire ([DOFUS](https://www.dofus.com/)) |
-| 26 | A speaker found bones of primary demonic animals near the mines, which seem to date from the very first divine war | A speaker without a name | Unknown | The very first divine war, the speaker says it seems | official | DOFUS 1.24 (July 2008) game text, a talk about volcanic activity, speaker without a name ([DOFUS](https://www.dofus.com/)) |
-| 27 | A speaker says the demon Lord raised a new library for [[Brakmar]] in a single night | [[Brakmar]] | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk, speaker without a name of Brakmar ([DOFUS](https://www.dofus.com/)) |
-| 28 | A speaker says [[Brakmar]] was built on an old battlefield | [[Brakmar]] | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, talk of an unnamed dragoturkey rider ([DOFUS](https://www.dofus.com/)) |
+| 24 | The new people of [[Brakmar]] elected three representatives to govern, one for each great dark cult: [[Djaul]], [[Hecate]] and [[Brumaire]]. In the French of 2012 the guardians named the three | [[Djaul]], [[Hecate]], [[Brumaire]] | To govern the city as well as possible | After the city resurfaced | official | DOFUS 1.24 (July 2008) game text, a talk by one of those three representatives, said by Domen in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
+| 25 | [[Domen]], a head of [[Brakmar]], says more citizens follow [[Djaul]] and want all things dead, and the head for Djaul’s cult threatens civil war | [[Djaul]], Domen | The cults differ on how to honour darkness | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk by an unnamed head of Brakmar who represents Brumaire, said by Domen in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
+| 26 | Raaga found bones of primary demonic animals near the mines, which seem to date from the very first divine war | Raaga | Unknown | The very first divine war, the speaker says it seems | official | DOFUS 1.24 (July 2008) game text, a talk about volcanic activity, said by Raaga in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
+| 27 | Turkette Qillpen says the demon Lord raised a new library for [[Brakmar]] in a single night | [[Brakmar]] | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk of Brakmar, said by Turkette Qillpen in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
+| 28 | Thanos says [[Brakmar]] was built on an old battlefield | [[Brakmar]] | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, talk of an unnamed dragoturkey rider, said by Thanos in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
 | 29 | The Great Wave took part of its land and many of its crooks. New beliefs and a cult help the city to survive | [[Cult of the Chest-King]] | Unknown | After the [[Great Wave]], about 1000 | official | Waven game text, the opening text about Brakmar (game files, no web page) |
 | 30 | Its rulers send people to the Arena as a punishment. The guards bring the losers to a secret place, the Bloodhaven | [[Cult of the Chest-King]] | The cult turns their bodies into food | Waven era, about 1010 | official | Waven game text, the scene [[Waven - Moumoune and the cult of the Chest-King]] (game files, no web page) |
 | 31 | Orphans can count on nobody there. [[Dualine]] grew up in its alleys, then fought in its pits and in its army | [[Dualine]] | To survive | Before the festival of Iop | official | Savara game text in English and French, the stories of the badges ([Savara](https://store.steampowered.com/app/3021630/)) |
@@ -123,3 +136,9 @@ None found.
 - [DOFUS quest dialogue: The Quiproquo](https://dofuswiki.fandom.com/wiki/The_Quiproquo) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: If I Had a Hammer...](https://dofuswiki.fandom.com/wiki/If_I_Had_a_Hammer...) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: Sewer Raider](https://dofuswiki.fandom.com/wiki/Sewer_Raider) (game text copied on the Dofus Wiki)
+- DOFUS 1.24 (July 2008) game text, a talk by one of those three representatives, said by Domen in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))
+- DOFUS 1.24 (July 2008) game text, a talk by an unnamed head of Brakmar who represents Brumaire, said by Domen in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))
+- DOFUS 1.24 (July 2008) game text, a talk about volcanic activity, said by Raaga in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))
+- DOFUS 1.24 (July 2008) game text, a talk of Brakmar, said by Turkette Qillpen in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))
+- DOFUS 1.24 (July 2008) game text, talk of an unnamed dragoturkey rider, said by Thanos in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))
+- DOFUS 2.7.6 (August 2012), list of areas and their music (game files, no web page)

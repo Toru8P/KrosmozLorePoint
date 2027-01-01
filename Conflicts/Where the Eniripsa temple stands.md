@@ -35,3 +35,7 @@ No source explains the difference.
 ## What the owner could check
 
 The DOFUS map at the time the book was written.
+
+## Added from DOFUS of 2012
+
+The older book names a ring of standing stones near the temple of [[Osamodas]], in French and in English. The glass roof came later. So the place near the other temple is from the older text. Source: DOFUS 2.7.6 (August 2012) game text, book of the class Eniripsa (game files, no web page)

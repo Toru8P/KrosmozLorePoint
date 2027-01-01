@@ -9,7 +9,7 @@ name_de:
 name_pt: "Tofu"
 name_ja:
 name_ru: "Тофу"
-name_ru_from: "game, dub"
+name_ru_from: "game, dub, mail.ru"
 kind: creature family
 era:
 first_seen:

@@ -9,7 +9,7 @@ name_de:
 name_pt: 
 name_ja: 
 name_ru: "Суфокия"
-name_ru_from: "game"
+name_ru_from: "game, mail.ru"
 kind: nation
 era: "Era of Wakfu"
 first_seen: "[[WAKFU (MMORPG)]]"

@@ -8,8 +8,8 @@ name_es:
 name_de: 
 name_pt: 
 name_ja: 
-name_ru: "Гултард / Голтард"
-name_ru_from: "game / dub"
+name_ru: "Гултард / Голтард / Барабек"
+name_ru_from: "game / dub / mail.ru"
 kind: demigod
 status: alive
 era: "Age of the Dofus"
@@ -21,6 +21,8 @@ in_dofus: named
 # Goultard
 
 > A huge [[Iops|Iop]] demigod and the teacher of [[Percedal]].
+
+*Read in: [Русский](<../../Translations/ru/Goultard (ru).md>)*
 
 ## Profile
 
@@ -74,6 +76,12 @@ in_dofus: named
 |---|---|---|---|
 | [[Three Little Kitties I to III (quest)\|Three Little Kitties I to III]] | The hero looks for a piece of [[Rushu]]'s key, and nothing in Dementya is stable | Defeat ten Streyes, study the steles in strange places, defeat Dementya and talk to him again | 36 Infernal Token, 480,181,818 experience |
 | [[Percedal's Training (quest)\|Percedal's Training]] | Goultard has taken [[Percedal]] as a pupil | Go and fight a given monster beside Percedal | 1 Almoken and up to 8,164 experience for each monster |
+
+| The book about his childhood in DOFUS |
+|---|
+| ![A tall dark building, the picture in the book about the childhood of Goultard](<Goultard - DOFUS childhood book.webp>) |
+
+*Picture: DOFUS 2.7.6, August 2012, © Ankama. Not under the vault's license. From the book “Extracts from Goultard's Childhood” in the game. The book does not say which building it is.*
 
 ## As a Krosmaster figure
 
@@ -130,6 +138,9 @@ In WAKFU 1.94: [[Goultard trains Percedal in Astrub]].
 | 32 | Goultard has a friend, Melmac, whom he asked to give the hero a dragoturkey | [[Goultard]], Melmac | So the hero can travel faster | MMO present | official | WAKFU 1.94 game text, talk of Goultard ([WAKFU](https://www.wakfu.com/)) |
 | 33 | In a special fight [[Goultard]] calls [[Ruel Stroud]] to help him against [[Ignemikhal]] | [[Goultard]], [[Ruel Stroud]], [[Ignemikhal]] | The dragon is a very strong opponent | MMO present | official | WAKFU 1.94 game text, help page about the fight against Ignemikhal ([WAKFU](https://www.wakfu.com/)) |
 | 34 | Gronard is the son of Koltard, who once posed as the brother of [[Goultard]] | [[Goultard]], Koltard, Gronard | To get rich | Unknown | official | [WAKFU Origins: A Tale of Percedal, WAKFU news of 21 August 2019](https://www.wakfu.com/en/mmorpg/news/announcements/1039265-wakfu-origins-tale-percedal) |
+| 35 | A very old book about him is called “Goultard, genèse d’un héros” (Goultard, birth of a hero), by H. Mambillin. The library of Astrub does not have it | [[Goultard]], H. Mambillin, Harry Stottel | Unknown | Unknown | official | DOFUS 2.7.6 (August 2012) game text, talk of Harry Stottel (game files, no web page) |
+| 36 | Got a belt for his fifth birthday, which fathers hand down to their sons | [[Goultard]] | A present | At the age of five | official | DOFUS 2.7.6 (August 2012) game text, description of the item “Doggona Rope” (game files, no web page) |
+| 37 | Wore a certain cloak until he met “the three sisters”, then forgot it in a cupboard. The text does not say who they are | [[Goultard]], three sisters without a name | Unknown | In his youth | official | DOFUS 2.7.6 (August 2012) game text, description of the item “Youllbea Mantle” (game files, no web page) |
 
 ## Documents
 
@@ -186,3 +197,6 @@ None found.
 - WAKFU 1.94 game text: talks, scenes and quests, in English and French ([WAKFU](https://www.wakfu.com/))
 - KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))
 - [WAKFU Origins: A Tale of Percedal, WAKFU news of 21 August 2019](https://www.wakfu.com/en/mmorpg/news/announcements/1039265-wakfu-origins-tale-percedal)
+- DOFUS 2.7.6 (August 2012) game text, talk of Harry Stottel (game files, no web page)
+- DOFUS 2.7.6 (August 2012) game text, description of the item “Doggona Rope” (game files, no web page)
+- DOFUS 2.7.6 (August 2012) game text, description of the item “Youllbea Mantle” (game files, no web page)

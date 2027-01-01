@@ -9,7 +9,7 @@ name_de:
 name_pt: 
 name_ja: 
 name_ru: "Бонта"
-name_ru_from: "game, dub"
+name_ru_from: "game, dub, mail.ru"
 kind: nation
 era: "Era of Wakfu"
 first_seen: "[[WAKFU (MMORPG)]]"
@@ -18,6 +18,8 @@ summary: "The white, or divine, city-nation of order"
 # Bonta
 
 > [[Bonta]] is one of the four main nations, known for order, justice and thick forests.
+
+*Read in: [Русский](<../../Translations/ru/Bonta (ru).md>)*
 
 ## Profile
 
@@ -43,6 +45,18 @@ The feca goddess spread her shield over the city after the flood. Its old ruins 
 
 *Picture: [[Dofus Pets (game)|Dofus Pets]] 1.10.2, © Ankama. Not under the vault's license. The game is a light pet game, and the picture is a background for the pet.*
 
+## Music
+
+Which music DOFUS played here in August 2012. The files give the tunes no titles, so each one is named after its places.
+
+| Where | Length | Also heard in |
+|---|---|---|
+| All quarters, the walls and the sewers | 2:48 | Only here |
+| Cemetery of Bonta | 2:54 | The cemeteries of Bonta, Incarnam, Amakna, the Sidimote Moors, the Koalak Mountain, Otomai Island and the Zoths, and the den of the Rogues |
+| Pasture of Bonta | 3:36 | [[Cania Plains]] |
+
+In fights, Bonta and the [[Cania Plains]] share one tune (our reading of the list).
+
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
@@ -59,11 +73,11 @@ The feca goddess spread her shield over the city after the flood. Its old ruins 
 | 10 | Bontarians call a stinging healing plant Mammy's Nettles, and use it in herbal teas, ointments and poultices | [[Bonta]] | Unknown | MMO present | official | WAKFU 1.80 game text, task text ([WAKFU](https://www.wakfu.com/)) |
 | 11 | The Stroud Cave of [[Bonta]] was built by the famous Enutrof family of that name | The Stroud family, [[Enutrofs]] | Unknown | Unknown | official | WAKFU beta of October 2016, game text, description of a dungeon key. 1.80 no longer has this text ([WAKFU](https://www.wakfu.com/)) |
 | 12 | The Crackler’s Blade once cut the granite blocks for the walls of great cities such as [[Bonta]] and [[Brakmar]] | [[Bonta]], [[Brakmar]] | Unknown | In the past | official | DOFUS 1.24 (July 2008) game text, description of the item “Crackler's Blade” ([DOFUS](https://www.dofus.com/)) |
-| 13 | A speaker says the wall of [[Bonta]] has 128,369 Crackler stones, took 250 workers, and one in 32 of them died horribly during the works | Workers of Bonta | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk, speaker without a name ([DOFUS](https://www.dofus.com/)) |
-| 14 | A speaker says the stones of the fortifications of [[Bonta]] were cut from the remains of [[Cracklers]] of the plains | [[Cracklers]], [[Bonta]] | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk, speaker without a name ([DOFUS](https://www.dofus.com/)) |
+| 13 | Ares Truer says the wall of [[Bonta]] has 128,369 Crackler stones, took 250 workers, and one in 32 of them died horribly during the works | Workers of Bonta | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk, said by Ares Truer in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
+| 14 | Shere Hacanon says the stones of the fortifications of [[Bonta]] were cut from the remains of [[Cracklers]] of the plains | [[Cracklers]], [[Bonta]] | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk, said by Shere Hacanon in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
 | 15 | The old cemetery east of [[Bonta]] has been abandoned for almost 100 years and creatures such as the Nova mummy have got in, says a speaker | Unnamed speaker | Unknown | Almost 100 years before the talk | official | DOFUS 1.24 (July 2008) game text, talk of an unnamed speaker to a militia recruit ([DOFUS](https://www.dofus.com/)) |
-| 16 | A speaker says Grace Malcean sits in the Bontarian Parliament | Grace Malcean | Unknown | MMO present | official | DOFUS 1.24 (July 2008) game text, talk of an unnamed speaker who is facing an election ([DOFUS](https://www.dofus.com/)) |
-| 17 | A speaker says that since Dragoturkeys came, [[Bonta]] merchants turned to breeding; selling the shops paid for the paddocks and a new library | [[Bonta]] | Breeding pays better | MMO present | official | DOFUS 1.24 (July 2008) game text, a talk, speaker without a name about the new library of Bonta ([DOFUS](https://www.dofus.com/)) |
+| 16 | [[Danathor]] says Grace Malcean sits in the Bontarian Parliament. The French of 2012 says Great Council instead of Parliament | Grace Malcean | Unknown | MMO present | official | DOFUS 1.24 (July 2008) game text, talk of an unnamed speaker who is facing an election, said by Danathor in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
+| 17 | Scrollum Wormius and Turkette Qillpen say that since Dragoturkeys came, [[Bonta]] merchants turned to breeding; selling the shops paid for the paddocks and a new library | [[Bonta]] | Breeding pays better | MMO present | official | DOFUS 1.24 (July 2008) game text, a talk about the new library of Bonta, said by Scrollum Wormius and Turkette Qillpen in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
 | 18 | It lost most of its land in the Great Wave and was rebuilt under [[Joris Jurgen]] | [[Joris Jurgen]], [[Clans of Waven]] | Unknown | After the [[Great Wave]], about 1000 | official | Waven game text, the opening text about Bonta (game files, no web page) |
 | 19 | A hidden island holds the remains of a forgotten Bonta and hundreds of its people in stasis | [[Joris Jurgen]], [[Count Harebourg]] | There was too little food and room for all | Waven era, about 1010 | official | Waven game text, the scene [[Waven - Joris shows the sleeping Bontarians]] (game files, no web page) |
 | 20 | The city is at war with the Pigs of Pig Island, holds their Princess Piggy and wants to trade her for hostages | Princess Piggy, Bontarians | The Pigs hold people of Bonta | Waven era, about 1010 | official | Waven game text, text of the quest Princess Piggy (game files, no web page) |
@@ -124,3 +138,8 @@ None found.
 - [DOFUS quest dialogue: Offering for Shiva](https://dofuswiki.fandom.com/wiki/Offering_for_Shiva) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: Sewer Time](https://dofuswiki.fandom.com/wiki/Sewer_Time) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: Fixed-Term Burglary](https://dofuswiki.fandom.com/wiki/Fixed-Term_Burglary) (game text copied on the Dofus Wiki)
+- DOFUS 1.24 (July 2008) game text, a talk, said by Ares Truer in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))
+- DOFUS 1.24 (July 2008) game text, a talk, said by Shere Hacanon in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))
+- DOFUS 1.24 (July 2008) game text, talk of an unnamed speaker who is facing an election, said by Danathor in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))
+- DOFUS 1.24 (July 2008) game text, a talk about the new library of Bonta, said by Scrollum Wormius and Turkette Qillpen in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))
+- DOFUS 2.7.6 (August 2012), list of areas and their music (game files, no web page)

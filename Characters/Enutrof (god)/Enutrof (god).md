@@ -8,8 +8,8 @@ name_es:
 name_de:
 name_pt:
 name_ja:
-name_ru: "Энутроф"
-name_ru_from: "game"
+name_ru: "Энутроф / Кладопат"
+name_ru_from: "game / mail.ru"
 kind: "god"
 status: "alive"
 era: "Creation"
@@ -53,6 +53,12 @@ in_dofus: named
 
 *Picture: KROSMAGA, © Ankama. Not under the vault's license.*
 
+| The god in the book of the class in DOFUS |
+|---|
+| ![Enutrof, painted for the book of the class in DOFUS](<Enutrof (god) - DOFUS painting.webp>) |
+
+*Picture: DOFUS 2.7.6, August 2012, © Ankama. Not under the vault's license. A page of the book “ENUTROF” in the game.*
+
 ## Story
 
 Enutrof is one of the gods who first took shape at [[Incarnam]] ([[Arrival of the gods in the Krosmoz]]) and later took part in the [[Creation of the World of Ten]] with the other [[Gods]]. A DOFUS book calls him the eldest of the ten and a dragon god; he schemed with [[Sram (god)|Sram]] and [[Sadida (god)|Sadida]] to make the dragons lay Dofus. After the flood he gave the [[World of Twelve]] the Haven Bag.
@@ -79,6 +85,7 @@ Enutrof is one of the gods who first took shape at [[Incarnam]] ([[Arrival of th
 | 16 | He gets his powers and his shape back, fights against himself and has to part from his powers once more | [[Enutrof (god)\|Enutrof]], [[Ruel Stroud]], [[Mirage]] | Unknown | Waven era, about 1010 | official | Waven game text, the scene [[Waven - Mirage is unmasked]] (game files, no web page) |
 | 17 | [[Evangelyne]] has a theory: his real power may be to turn things into what people desire most. For him that is gold, for Brakmar it is food | [[Enutrof (god)\|Enutrof]], [[Evangelyne]] | The chest makes food in Brakmar | Waven era, about 1010 | official | Waven game text, the scene [[Waven - Moumoune and the cult of the Chest-King]] (game files, no web page) |
 | 18 | A speaker says the Chocochip Festival marks the day Enutrof, starving after weeks of digging, found a chocolate chip in stale bread | [[Enutrof (god)\|Enutrof]] | Bakers made the cookie to honour him | Unknown | reported | [DOFUS quest dialogue: The Chocochip Festival](https://dofuswiki.fandom.com/wiki/The_Chocochip_Festival) (game text copied on the Dofus Wiki) |
+| 19 | Is called the Lord of the Abysses, the Dragon of Blazing Gold, the Miser and the One who Whispers to the Stones | [[Enutrof (god)\|Enutrof]] | Titles in a short book about the god | Unknown | official | DOFUS 2.7.6 (August 2012) game text, book “ENUTROF” (game files, no web page) |
 
 ## Dialogues
 
@@ -129,3 +136,4 @@ None found.
 - WAKFU 1.55 game text, a talk about Enutrof ([WAKFU](https://www.wakfu.com/))
 - KROSMAGA game text in English and French, the lines of the gods and Rushu ([KROSMAGA](https://store.steampowered.com/app/609940/))
 - [DOFUS quest dialogue: The Chocochip Festival](https://dofuswiki.fandom.com/wiki/The_Chocochip_Festival) (game text copied on the Dofus Wiki)
+- DOFUS 2.7.6 (August 2012) game text, book “ENUTROF” (game files, no web page)

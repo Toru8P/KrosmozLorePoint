@@ -48,8 +48,8 @@ The book calls the Crimson Dawn the first great battle and the war of the cities
 | 1 | The Crimson Dawn was the first great battle | [[Jiva]], [[Menalt]], [[Pouchecot]] | Brakmar attacked | Septangel 12, 26 | official | [The Crimson Dawn (part 1)](https://api.dofusdb.fr/documents/275) (DOFUS book, via DofusDB) |
 | 2 | The Edict of Velik was later amended to separate alliances from guilds as regards the right of conquest | [[Edict of Velik]] | To mark that separation | After 25 Junssidor 643 | official | [Edict of Velik](https://api.dofusdb.fr/documents/364) (DOFUS book, via DofusDB) |
 | 3 | Bontarian and Brakmarian warriors covet the Pandala villages | [[Pandala]] | Exceptional resources | Age of the Dofus | official | [How to Travel Without Ever Losing Your Way](https://api.dofusdb.fr/documents/128) (DOFUS book, via DofusDB) |
-| 4 | A head of Brakmar says the war of [[Bonta]] and [[Brakmar]] was once divine, between the guardians of the months, until both cities vanished | A speaker who calls themself Brumaire’s head in [[Brakmar]] | Unknown | The war peaked and the cities then vanished, no year | official | DOFUS 1.24 (July 2008) game text, a talk by an unnamed head of Brakmar who represents Brumaire ([DOFUS](https://www.dofus.com/)) |
-| 5 | A head of Brakmar says the war began when Bontarian warriors stormed [[Brakmar]] in a massacre and the dark cults then voted a clause of vengeance | [[Bonta]], [[Brakmar]] | Vengeance for the attack, says the speaker | After the two cities resurfaced | official | DOFUS 1.24 (July 2008) game text, a talk by an unnamed head of Brakmar who represents Brumaire ([DOFUS](https://www.dofus.com/)) |
+| 4 | [[Domen]], a head of Brakmar, says the war of [[Bonta]] and [[Brakmar]] was once divine, between the guardians of the months, until both cities vanished | [[Domen]] | Unknown | The war peaked and the cities then vanished, no year | official | DOFUS 1.24 (July 2008) game text, a talk by an unnamed head of Brakmar who represents Brumaire, said by Domen in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
+| 5 | [[Domen]], a head of Brakmar, says the war began when Bontarian warriors stormed [[Brakmar]] in a massacre and the dark cults then voted a clause of vengeance | [[Bonta]], [[Brakmar]] | Vengeance for the attack, says the speaker | After the two cities resurfaced | official | DOFUS 1.24 (July 2008) game text, a talk by an unnamed head of Brakmar who represents Brumaire, said by Domen in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
 
 ## Names and translations
 
@@ -77,3 +77,4 @@ None found.
 - [Edict of Velik](https://api.dofusdb.fr/documents/364): facts above
 - [How to Travel Without Ever Losing Your Way](https://api.dofusdb.fr/documents/128): facts above
 - [The War of the Steps](https://api.dofusdb.fr/documents/545): facts above
+- DOFUS 1.24 (July 2008) game text, a talk by an unnamed head of Brakmar who represents Brumaire, said by Domen in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))

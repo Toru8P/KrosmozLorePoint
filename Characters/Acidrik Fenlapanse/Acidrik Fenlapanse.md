@@ -8,8 +8,8 @@ name_es:
 name_de: 
 name_pt: 
 name_ja: 
-name_ru: 
-name_ru_from: 
+name_ru: "Асидрик Кишкорез"
+name_ru_from: "mail.ru"
 kind: mortal
 status: unknown
 era: "Age of the Dofus"
@@ -48,6 +48,8 @@ The books signed with this name in DOFUS 1.24 include The Choice of Gods, The Dr
 |---|---|---|---|---|---|---|
 | 1 | Acidrik Fenlapanse, author of books on the making of the world, claims to be a master diviner who reads past and future in entrails and beer foam | Acidrik Fenlapanse | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, book “Fragments Retrouvés, Tome I: The Hymn of the World” by Acidrik Fenlapanse ([DOFUS](https://www.dofus.com/)) |
 | 2 | The scholar Acidrik Fenlapanse found the Fragments of the History of the World and rewrote them; Angels and Demons is another work of this author | Acidrik Fenlapanse | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, descriptions of the books of Found Fragments and of the book “Angels & Demons” ([DOFUS](https://www.dofus.com/)) |
+| 3 | Says that the old scholar Herdegrize signed books with the name Acidrik and put big mistakes in them. Only Acidrik says so | [[Acidrik Fenlapanse]], Herdegrize | To make readers lose their trust in Acidrik | Unknown | official | DOFUS 2.7.6 (August 2012) game text, talk of Acidrik Gutsplitter (game files, no web page) |
+| 4 | “Prophets, Cults and Faith” is signed with the name Acidrik, but somebody in the book speaks to the writer as [[Herdegrize]]. The game does not explain it | [[Acidrik Fenlapanse]], [[Herdegrize]] | Herdegrize is said to have written under the name of Acidrik | Unknown | official | DOFUS 2.7.6 (August 2012) game text, book “Prophets, Cults and Faith” (game files, no web page) |
 
 ## Names and translations
 
@@ -72,3 +74,5 @@ None found.
 ## Sources
 
 - [DOFUS](https://www.dofus.com/): texts of the game client of version 1.24, July 2008
+- DOFUS 2.7.6 (August 2012) game text, talk of Acidrik Gutsplitter (game files, no web page)
+- DOFUS 2.7.6 (August 2012) game text, book “Prophets, Cults and Faith” (game files, no web page)

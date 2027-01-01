@@ -131,7 +131,7 @@ const WORDS = {
   'Era: {0}': ['Époque\u00a0: {0}', 'Эпоха: {0}'],
   'When: {0}': ['Quand\u00a0: {0}', 'Когда: {0}'],
   'First seen in: {0}': ['Première apparition\u00a0: {0}', 'Первое появление: {0}'],
-  'The notes themselves are in English.': ['Les notes elles-mêmes sont en anglais.', 'Сами заметки на английском.'],
+  'Most notes are in English.': ['La plupart des notes sont en anglais.', 'Большинство заметок на английском.'],
   'Reading the notes…': ['Lecture des notes…', 'Читаю заметки…'],
   'Details': ['Détails', 'Подробности'],
   'The map of connections': ['La carte des liens', 'Карта связей'],
@@ -292,7 +292,7 @@ const SPLITS = {
   dofus: ['In DOFUS', metIn('dofus'), MET],
 };
 /** Lists made by our tools and help pages link to nearly everything, so they would hide the real connections. */
-const LEFT_OUT = ['generated', 'doc'];
+const LEFT_OUT = ['generated', 'doc', 'translation'];
 const MOST = 300;
 const DENSE = 60;
 
@@ -1327,7 +1327,7 @@ class ConnectionsView extends ItemView {
     if (path) row.createEl('button', { text: tr('Another way') }).onclick = () => { this.keep(); this.way = { ...way, closed: [...way.closed, ...(path.length > 2 ? path.slice(1, -1) : [path.join('\n')])] }; this.draw(); this.focusWay(); };
     if (path) row.createEl('button', { text: tr('See both on the map') }).onclick = () => this.pick(a.path, b.path);
     this.seeIn(box, '', `way:${a.path}\n${b.path}`, tr('{0} and {1}', nameOf(a), nameOf(b)));
-    if (lang !== 'en') box.createEl('p', { cls: 'lk-soft', text: tr('The notes themselves are in English.') });
+    if (lang !== 'en') box.createEl('p', { cls: 'lk-soft', text: tr('Most notes are in English.') });
   }
 
   drawPicked() {
@@ -1758,7 +1758,7 @@ class ConnectionsView extends ItemView {
       const ul = part.createEl('ul');
       for (const c of mine) row(ul, c);
     }
-    if (lang !== 'en') side.createEl('p', { cls: 'lk-soft lk-foot', text: tr('The notes themselves are in English.') });
+    if (lang !== 'en') side.createEl('p', { cls: 'lk-soft lk-foot', text: tr('Most notes are in English.') });
   }
 
   /** The words of a note. Read once, and again only after a change in the notes. */

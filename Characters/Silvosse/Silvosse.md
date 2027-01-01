@@ -8,8 +8,8 @@ name_es: "Silvosse"
 name_de: "Silvosse"
 name_pt: "Silvosse"
 name_ja:
-name_ru: "Сильвосс"
-name_ru_from: "game"
+name_ru: "Сильвосс / Сильвасс"
+name_ru_from: "game / mail.ru"
 kind: other
 status: unknown
 era: "Age of the Dofus"
@@ -56,7 +56,8 @@ in_dofus: named
 | 8 | A costume shows [[Silvosse]], Master of Cuttings and Protector of Flovor | [[Silvosse]] | Unknown | Unknown | official | WAKFU 1.63 game text, description of the item “Silvosse Costume” |
 | 9 | The Master of Cuttings, guardian of Flovor, has gone bad and Corruption acts through Silvosse; Simple paid dearly for standing up to the Master | [[Silvosse]], [[Corruption]] | Corruption | Unknown | official | [DOFUS quest: Protect Us From the Protector](https://api.dofusdb.fr/quest-steps/3145) (DOFUS quest, via DofusDB) |
 | 10 | The older French book on Xelor’s Clock calls Silvosse a human hero and master of cuttings, protector of Flovor | [[Silvosse]] | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, book “Fragments Retrouvés, Tome VI: Xelor’s Divine Clock” by Acidrik Fenlapanse ([DOFUS](https://www.dofus.com/)) |
-| 11 | A fair crier says the caged monsters on show are mistakes of [[Silvosse]], master of nature, probably distracted by an evil spirit | [[Silvosse]] | An evil spirit probably distracted Silvosse, says the crier | Unknown | official | DOFUS 1.24 (July 2008) game text, the patter of an unnamed fair crier ([DOFUS](https://www.dofus.com/)) |
+| 11 | The fair crier Frank Genis says the caged monsters on show are mistakes of [[Silvosse]], master of nature, probably distracted by an evil spirit | [[Silvosse]] | An evil spirit probably distracted Silvosse, says the crier | Unknown | official | DOFUS 1.24 (July 2008) game text, the patter of an unnamed fair crier, said by Frank Genis in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
+| 12 | Agrees with [[Pouchecot]] to save the wheat of Astrub. They want certain magic things for it, and a favour that Magus Ax will not name | [[Silvosse]], [[Pouchecot]], [[Ax]] | The fields had been sabotaged | Present of the game | official | DOFUS 2.7.6 (August 2012) game text, talk of Magus Ax (game files, no web page) |
 
 ## Names and translations
 
@@ -87,3 +88,5 @@ None found.
 - [DOFUS book: Order of the Sharp Eye](https://api.dofusdb.fr/documents/242) (DOFUS book, via DofusDB)
 - WAKFU 1.63 game text, description of the item “Silvosse Costume”
 - [DOFUS quest: Protect Us From the Protector](https://api.dofusdb.fr/quest-steps/3145) (DOFUS quest, via DofusDB)
+- DOFUS 1.24 (July 2008) game text, the patter of an unnamed fair crier, said by Frank Genis in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))
+- DOFUS 2.7.6 (August 2012) game text, talk of Magus Ax (game files, no web page)

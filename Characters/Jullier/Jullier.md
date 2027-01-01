@@ -8,8 +8,8 @@ name_es:
 name_de: 
 name_pt: 
 name_ja: 
-name_ru: "Жюльер"
-name_ru_from: "game"
+name_ru: "Жюльер / Июлиерь"
+name_ru_from: "game / mail.ru"
 kind: mortal
 status: unknown
 era: "Age of the Dofus"

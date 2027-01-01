@@ -9,7 +9,7 @@ name_de:
 name_pt: 
 name_ja: 
 name_ru: "Билби"
-name_ru_from: "game"
+name_ru_from: "game, mail.ru"
 kind: creature
 status: unknown
 era: Age of the Dofus
@@ -49,6 +49,7 @@ Attached to [[Goultard|Vald]], with powers proportionate to size.
 | 1 | Is a little Jelly seeking adventure | [[Bilby]] | Unknown | Unknown | reported | [Wikipédia FR: Dofus (manfra)](https://fr.wikipedia.org/wiki/Dofus_(manfra)) |
 | 2 | Is especially attached to Vald | [[Bilby]], [[Goultard]] | Unknown | Unknown | reported | [Wikipédia FR: Dofus (manfra)](https://fr.wikipedia.org/wiki/Dofus_(manfra)) |
 | 3 | Has a special volume, La Bilbible, published in the series | [[Bilby]] | Unknown | 2012 | reported | [Wikipédia FR: Dofus (manfra)](https://fr.wikipedia.org/wiki/Dofus_(manfra)) |
+| 4 | Is a little Jelly looking for adventure, and is very fond of Vald | [[Bilby]], [[Goultard]] | Unknown | Unknown | official | DOFUS 2.7.6 (August 2012) game text, description of the item “Bilby” (game files, no web page) |
 
 ## Names and translations
 
@@ -73,3 +74,4 @@ None found.
 ## Sources
 
 - [Wikipédia FR: Dofus (manfra)](https://fr.wikipedia.org/wiki/Dofus_(manfra)): manga
+- DOFUS 2.7.6 (August 2012) game text, description of the item “Bilby” (game files, no web page)

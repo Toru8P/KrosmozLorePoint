@@ -46,7 +46,7 @@ The [Krosmoz wiki timeline](https://krosmoz.fandom.com/wiki/Timeline) gives year
 | 1 | [[Amakna]] is invaded by [[Dreggons]] | [[Dreggons]] | Unknown | 497 | reported | [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline), citing Ankama's studio timeline (Dofus) |
 | 2 | The Dreggons invade [[Amakna]] | [[Dreggons]] | Unknown | 497 | official | [Ankama timeline board, photo 3](https://wakfu.fandom.com/zh/wiki/Timeline) |
 | 3 | When the Dreggons wrecked [[Amakna]] village, the fastest inhabitants fled to what is now called [[Amakna]] Castle | People of [[Amakna]] | To escape the [[Dreggons]] | Long ago | official | DOFUS 1.24 (July 2008) game text, book “How to Travel Without Ever Losing Your Way” by Wally Elconom ([DOFUS](https://www.dofus.com/)) |
-| 4 | A speaker says a colony of [[Dreggons]] overran a village on a peninsula in the year 493, and the people fled north | [[Dreggons]] | Unknown | 493 | official | DOFUS 1.24 (July 2008) game text, a talk, speaker without a name ([DOFUS](https://www.dofus.com/)) |
+| 4 | Knight Foolgarde says a colony of [[Dreggons]] overran a village on a peninsula in the year 493, and the people fled north | [[Dreggons]] | Unknown | 493 | official | DOFUS 1.24 (July 2008) game text, a talk, said by Knight Foolgarde in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
 
 ## Names and translations
 
@@ -72,3 +72,4 @@ None found.
 
 - [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline), citing Ankama's studio timeline (Dofus)
 - [[Ankama timeline board]], photo 3: the year
+- DOFUS 1.24 (July 2008) game text, a talk, said by Knight Foolgarde in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))

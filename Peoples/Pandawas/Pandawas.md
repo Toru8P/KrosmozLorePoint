@@ -8,8 +8,8 @@ name_es: "Pandawa"
 name_de: "Pandawa"
 name_pt: "Pandawa"
 name_ja:
-name_ru: "Пандава / Пандавы"
-name_ru_from: "game / dub"
+name_ru: "Пандава / Пандавы / Пандаван"
+name_ru_from: "game / dub / mail.ru"
 kind: class
 era:
 first_seen: "[[DOFUS (MMORPG)]]"
@@ -55,6 +55,14 @@ On the left the soul on its way to [[Incarnam]], on the right who it becomes. In
 
 In [[Waven]] the class is missing, and the story says so: nobody has seen a Pandawa who follows the goddess since the [[Great Wave]].
 
+## Music
+
+Which music DOFUS played here in August 2012. The files give the tunes no titles, so each one is named after its places.
+
+| Where | Length | Also heard in |
+|---|---|---|
+| Inside the temple of the class | 0:36 | Only here |
+
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
@@ -82,8 +90,8 @@ In [[Waven]] the class is missing, and the story says so: nobody has seen a Pand
 | 21 | Some [[Pandawas\|Pandawa]] chiefs use the lotus flower to teach followers to live in the world without being touched by it | Pandawa chiefs | The lotus can rise from water without getting wet | Unknown | official | DOFUS 1.24 (July 2008) game text, description of the item “Lotus Flower” ([DOFUS](https://www.dofus.com/)) |
 | 22 | The Bambamulet, a small magic piece of bamboo, was once worn by young [[Pandawas]] after puberty | Young Pandawas | Unknown | In the past | official | DOFUS 1.24 (July 2008) game text, description of the item “Bambamulet” ([DOFUS](https://www.dofus.com/)) |
 | 23 | A newcomer to [[Pandala]] is asked by the shaman’s assistant to honour their goddess with a drink offering, which begins the initiation | [[Pandawas]] | To honour the goddess | MMO present | official | DOFUS 1.24 (July 2008) game text, quest “Good health to the Goddess!” ([DOFUS](https://www.dofus.com/)) |
-| 24 | A Pandawa without a name says Pandasiman, the art of fighting with a shield, was developed to limit losses in the wars among Pandawas | [[Pandawas]] | To limit losses in war | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk about Pandasiman, speaker without a name ([DOFUS](https://www.dofus.com/)) |
-| 25 | A Pandikaze calls the Pandikazes the true essence of the [[Pandawas]] and blames the Grandapan for opening the island and encouraging the hunt for the [[Dofus]] | [[Pandawas]], [[Grandapan]], [[Dofus]] | They say the Dofus bring only ruin, through greedy adventurers | MMO present | official | DOFUS 1.24 (July 2008) game text, a talk of a Pandikaze, speaker without a name ([DOFUS](https://www.dofus.com/)) |
+| 24 | The master of Pandasiman says Pandasiman, the art of fighting with a shield, was developed to limit losses in the wars among Pandawas | [[Pandawas]] | To limit losses in war | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk about Pandasiman, said by Pandasiman Master in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
+| 25 | The chief of the Pandikazes calls the Pandikazes the true essence of the [[Pandawas]] and blames the Grandapan for opening the island and encouraging the hunt for the [[Dofus]] | [[Pandawas]], [[Grandapan]], [[Dofus]] | They say the Dofus bring only ruin, through greedy adventurers | MMO present | official | DOFUS 1.24 (July 2008) game text, a talk of a Pandikaze, said by Pandikaze Chief in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
 | 26 | None of the followers of [[Pandawa (god)\|Pandawa]] have been seen since the [[Great Wave]]. The writers have not given up hope | [[Pandawas]] | Unknown | 1010 | official | Waven game text, the text about the goddess Pandawa in the Temple of Scriptures (game files, no web page) |
 
 ## Names and translations
@@ -119,3 +127,6 @@ None found.
 - [DOFUS quest dialogue: Two Breaths, One Inhalation](https://dofuswiki.fandom.com/wiki/Two_Breaths%2C_One_Inhalation) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: The Saga of the Pilgrim Monk](https://dofuswiki.fandom.com/wiki/The_Saga_of_the_Pilgrim_Monk) (game text copied on the Dofus Wiki)
 - Waven game text, the text about the goddess Pandawa in the Temple of Scriptures (game files, no web page)
+- DOFUS 1.24 (July 2008) game text, a talk about Pandasiman, said by Pandasiman Master in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))
+- DOFUS 1.24 (July 2008) game text, a talk of a Pandikaze, said by Pandikaze Chief in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))
+- DOFUS 2.7.6 (August 2012), list of areas and their music (game files, no web page)

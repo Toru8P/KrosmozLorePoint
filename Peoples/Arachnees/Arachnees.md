@@ -8,8 +8,8 @@ name_es: "Arakna"
 name_de:
 name_pt: "Arakne"
 name_ja:
-name_ru: "Арахны"
-name_ru_from: "game"
+name_ru: "Арахны / Арахни"
+name_ru_from: "game / mail.ru"
 kind: creature family
 era:
 first_seen:

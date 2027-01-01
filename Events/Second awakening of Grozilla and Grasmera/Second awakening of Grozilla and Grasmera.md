@@ -48,6 +48,9 @@ The DOFUS book gives 639: official.
 | 1 | Their first awakening had destroyed the first village of [[Amakna]] | [[Grozilla]], [[Grasmera]] | Unknown | Unknown | official | [DOFUS book: The Legend of Grozilla and Grasmera](https://api.dofusdb.fr/documents/243) (DOFUS book, via DofusDB) |
 | 2 | 639 is the second awakening | [[Grozilla]], [[Grasmera]] | The destruction of the Sauroshells | 639 | official | [DOFUS book: The Legend of Grozilla and Grasmera](https://api.dofusdb.fr/documents/243) (DOFUS book, via DofusDB) |
 | 3 | After much bloodshed they leave the area | [[Grozilla]], [[Grasmera]] | Unknown | 639 | official | [DOFUS book: The Legend of Grozilla and Grasmera](https://api.dofusdb.fr/documents/243) (DOFUS book, via DofusDB) |
+| 4 | Fighters sent by [[Farle and Shika Ingalsse\|Shika Ingalsse]] beat the two dragons for the first time | Shika Ingalsse, [[Grozilla]], [[Grasmera]] | Unknown | 24 Novamaire 639 | official | DOFUS 2.7.6 (August 2012) game text, talk of Syn Jorge (game files, no web page) |
+| 5 | [[Osamodas (god)\|Osamodas]] had shut the two under the Sanctuary. [[Crocabulia]] had displeased him and got one last chance: to watch over a young kind of dragon. The two were there to make sure that she did | [[Osamodas (god)\|Osamodas]], [[Crocabulia]], [[Grozilla]], [[Grasmera]] | So that Crocabulia does her duty | Before [[Xelor's Clock]] | official | DOFUS 2.7.6 (August 2012) game text, talk of Syn Jorge (game files, no web page) |
+| 6 | The Sauroshells turned up in Amakna in Novamaire 639. People hunted them for omelettes, which were sold at high prices for the banquets of King [[Allister]] | Syn Jorge, [[Allister]] | When the last one was destroyed, the two dragons woke | Novamaire 639 | official | DOFUS 2.7.6 (August 2012) game text, talks of Syn Jorge and Dina Tapio (game files, no web page) |
 
 ## Names and translations
 
@@ -72,3 +75,5 @@ None found.
 ## Sources
 
 - [DOFUS book: The Legend of Grozilla and Grasmera](https://api.dofusdb.fr/documents/243) (DOFUS book, via DofusDB)
+- DOFUS 2.7.6 (August 2012) game text, talk of Syn Jorge (game files, no web page)
+- DOFUS 2.7.6 (August 2012) game text, talks of Syn Jorge and Dina Tapio (game files, no web page)

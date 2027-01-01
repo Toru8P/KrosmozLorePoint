@@ -85,7 +85,7 @@ const WORDS = {
   'Open the note': ['Ouvrir la note', 'Открыть заметку'],
   'Back to the list': ['Retour à la liste', 'Назад к списку'],
   'We do not know yet.': ['On ne sait pas encore.', 'Пока неизвестно.'],
-  'The notes themselves are in English.': ['Les notes elles-mêmes sont en anglais.', 'Сами заметки написаны на английском.'],
+  'Most notes are in English.': ['La plupart des notes sont en anglais.', 'Большинство заметок на английском.'],
   'No quests from {0} yet': ['Pas encore de quêtes de {0}', 'Квестов из {0} пока нет'],
   'So far we have read quests of WAKFU, Waven and One More Gate.': ['Pour l\'instant, nous avons lu des quêtes de WAKFU, de Waven et de One More Gate.', 'Пока мы прочитали квесты из WAKFU, Waven и One More Gate.'],
   'Show all games': ['Afficher tous les jeux', 'Показать все игры'],
@@ -502,7 +502,7 @@ class LoreView extends ItemView {
   /** Every note with its properties, in a fixed order. */
   notes(wanted = () => true) {
     const { metadataCache: mc, vault } = this.app;
-    return ofGame(this.app, vault.getMarkdownFiles()).filter(f => !/^(Templates|docs)\//.test(f.path) && wanted(f.path)).sort((a, b) => a.path < b.path ? -1 : 1)
+    return ofGame(this.app, vault.getMarkdownFiles()).filter(f => !/^(Templates|docs|Translations)\//.test(f.path) && wanted(f.path)).sort((a, b) => a.path < b.path ? -1 : 1)
       .map(file => ({ file, path: file.path, name: baseName(file.path), fm: (mc.getFileCache(file) || {}).frontmatter || {} }));
   }
 
@@ -948,7 +948,7 @@ class View extends ListView {
     } else way.createEl('p', { cls: 'lq-soft', text: tr('No link to another quest is known.') });
     card.createDiv({ cls: 'lq-actions' }).createEl('button', { cls: 'lq-main', text: tr('Open the note') }).onclick = () => this.openNote(q.path);
     if (badge) card.createEl('p', { cls: 'lq-soft lq-foot', text: tr('Picture: {0}, © Ankama', 'Waven') });
-    if (lang !== 'en') card.createEl('p', { cls: 'lq-soft lq-foot', text: tr('The notes themselves are in English.') });
+    if (lang !== 'en') card.createEl('p', { cls: 'lq-soft lq-foot', text: tr('Most notes are in English.') });
   }
 
   draw(keep) {

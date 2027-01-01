@@ -9,7 +9,7 @@ name_de: "Iop"
 name_pt: "Iop"
 name_ja:
 name_ru: "Иоп / Иопы"
-name_ru_from: "game / dub"
+name_ru_from: "game, mail.ru / dub"
 kind: class
 era:
 first_seen: "[[DOFUS (MMORPG)]]"
@@ -81,6 +81,14 @@ In [[Krosmaga]] the player is a god and summons them with cards.
 
 *Pictures: KROSMAGA, © Ankama. Not under the vault's license. The models come from the game's files.*
 
+## Music
+
+Which music DOFUS played here in August 2012. The files give the tunes no titles, so each one is named after its places.
+
+| Where | Length | Also heard in |
+|---|---|---|
+| Inside the temple of the class | 0:38 | Only here |
+
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
@@ -128,3 +136,4 @@ None found.
 - [DOFUS quest dialogue: Holbaid's Fury](https://dofuswiki.fandom.com/wiki/Holbaid%27s_Fury) (game text copied on the Dofus Wiki)
 - KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))
 - [Wakfu novel 1, L'Attaque surprise](https://archive.org/details/wakfu-romans)
+- DOFUS 2.7.6 (August 2012), list of areas and their music (game files, no web page)

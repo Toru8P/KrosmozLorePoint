@@ -35,6 +35,14 @@ summary: "Devastated village of the Sidimote Moors, childhood home of Goultard"
 
 [[Goultard]] grew up there; villagers once planned to hand him and his mother to a monster. Later the ruins became popular again as followers of [[Rushu]] gathered. A book places [[Hyrkul]]'s end there.
 
+## Music
+
+Which music DOFUS played here in August 2012. The files give the tunes no titles, so each one is named after its places.
+
+| Where | Length | Also heard in |
+|---|---|---|
+| The devastated village | 4:05 | [[Sidimote Moors]], the walls of [[Brakmar]] |
+
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
@@ -88,3 +96,4 @@ None found.
 - [WAKFU book 431, journal of the Bworkana clan, page 1245](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]])
 - [WAKFU book 431, journal of the Bworkana clan, page 1246](https://github.com/NelsonJQ/d3-library/blob/main/data/wakfu/wk_background_docs.json) (via [[Dofus Ingame Library]])
 - WAKFU 1.94 game text: talks, scenes, quests and books of this story, in English and French ([WAKFU](https://www.wakfu.com/))
+- DOFUS 2.7.6 (August 2012), list of areas and their music (game files, no web page)

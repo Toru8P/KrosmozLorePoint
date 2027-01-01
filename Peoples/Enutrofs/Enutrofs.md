@@ -8,8 +8,8 @@ name_es: "Anutrof"
 name_de: "Enutrof"
 name_pt: "Enutrof"
 name_ja:
-name_ru: "Энутроф / Энутрофы"
-name_ru_from: "game / dub"
+name_ru: "Энутроф / Энутрофы / Кладопат"
+name_ru_from: "game / dub / mail.ru"
 kind: class
 era:
 first_seen: "[[DOFUS (MMORPG)]]"
@@ -63,6 +63,14 @@ The game also counts [[Ruel Stroud]], [[Moumoune Stroud]], [[Alibert]] and [[Cre
 
 *Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files.*
 
+## Music
+
+Which music DOFUS played here in August 2012. The files give the tunes no titles, so each one is named after its places.
+
+| Where | Length | Also heard in |
+|---|---|---|
+| Inside the temple of the class | 0:40 | Only here |
+
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
@@ -77,7 +85,7 @@ The game also counts [[Ruel Stroud]], [[Moumoune Stroud]], [[Alibert]] and [[Cre
 | 8 | As a last resort an Enutrof can call on the power of the [[Drhellers\|Drheller]] and turn into a fighting beast, the Drhellzerker | [[Enutrofs]], [[Drhellers]] | Unknown | Unknown | official | WAKFU 1.55 game text, description of a spell. 1.80 no longer has this text ([WAKFU](https://www.wakfu.com/)) |
 | 9 | Among [[Enutrofs]], a miner who can no longer bear daylight after long work in the mine is said to be gogorified | [[Enutrofs]] | Too much work in the mine | Unknown | official | DOFUS 1.24 (July 2008) game text, description of the item “Gogorified Miner ring” ([DOFUS](https://www.dofus.com/)) |
 | 10 | A sickness struck the [[Enutrofs]] of [[Astrub]], and the Enutrof Pyrite (French) was put in quarantine | Pyrite (French), [[Enutrofs]] | The sickness | MMO present | official | DOFUS 1.24 (July 2008) game text, quest “Kiss from Astrub” ([DOFUS](https://www.dofus.com/)) |
-| 11 | The [[Osamodas]] lent the [[Enutrofs]] of Astrub Tofus that sniff out gas and warn the miners of danger; the miners call them ranifftous (French) | [[Enutrofs]], [[Osamodas]] | To warn when gas becomes dangerous | MMO present | official | DOFUS 1.24 (July 2008) game text, a talk of a miner in the tunnels under Astrub, speaker without a name ([DOFUS](https://www.dofus.com/)) |
+| 11 | The [[Osamodas]] lent the [[Enutrofs]] of Astrub Tofus that sniff out gas and warn the miners of danger; the miners call them ranifftous (French) | [[Enutrofs]], [[Osamodas]] | To warn when gas becomes dangerous | MMO present | official | DOFUS 1.24 (July 2008) game text, a talk of a miner in the tunnels under Astrub, said by Gasdaure in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
 | 12 | The miner Feldz Paffe says their great-grandfather first laid rails between the mines, and their forebears told of a village hidden under a mountain | Feldz Paffe | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, talk of Feldz Paffe ([DOFUS](https://www.dofus.com/)) |
 | 13 | Lulu Bay is named after Lulu, a treasure huntress of the [[Enutrofs]] who stammered so much that she never managed to say her whole first name | Lulu the Enutrofette | People mocked her stammer when she came by | Unknown | official | WAKFU beta 0.107 (January 2009) game text, sign about Lulu Bay ([WAKFU](https://www.wakfu.com/)) |
 | 14 | It is common among the [[Enutrofs]] to keep the very first kama they ever earned, as a memento of the good old days | [[Enutrofs]] | A memory of the good old days | MMO present | official | WAKFU beta 0.107 (January 2009) game text, description of the spell Lucky Kama ([WAKFU](https://www.wakfu.com/)) |
@@ -123,3 +131,5 @@ None found.
 - Waven game text, the text about the god Enutrof in the Temple of Scriptures (game files, no web page)
 - [Ankama: La pelle des profondeurs, parts 1](https://web.archive.org/web/20170525134806/https://www.krosmaga.com/fr/actualites/news/694425-pelle-profondeurs) and [2](https://web.archive.org/web/20170617060106/https://www.krosmaga.com/fr/actualites/news/694841-pelle-profondeurs-libere-delivre) (krosmaga.com, 2017, archived)
 - [Wakfu novel 3, L'affaire est dans le sac](https://archive.org/details/wakfu-romans)
+- DOFUS 1.24 (July 2008) game text, a talk of a miner in the tunnels under Astrub, said by Gasdaure in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))
+- DOFUS 2.7.6 (August 2012), list of areas and their music (game files, no web page)

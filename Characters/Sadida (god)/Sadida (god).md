@@ -9,7 +9,7 @@ name_de:
 name_pt:
 name_ja:
 name_ru: "Садида"
-name_ru_from: "game"
+name_ru_from: "game, mail.ru"
 kind: "god"
 status: "alive"
 era: "Creation"
@@ -47,6 +47,12 @@ in_dofus: named
 
 *Picture: KROSMAGA, © Ankama. Not under the vault's license.*
 
+| Sadida in the book of the class in DOFUS | Sadida with the Ancient, the first Masqueraider |
+|---|---|
+| ![Sadida, painted for the book of the class in DOFUS](<Sadida (god) - DOFUS painting.webp>) | ![Sadida with the Ancient, the first Masqueraider, painted for the book of the Masqueraiders in DOFUS](<Sadida (god) - DOFUS painting with the Ancient.webp>) |
+
+*Pictures: DOFUS 2.7.6, August 2012, © Ankama. Not under the vault's license. Pages of the books about Sadida for the Sadidas and for the Masqueraiders.*
+
 ## Story
 
 Sadida is one of the gods who first took shape at [[Incarnam]] ([[Arrival of the gods in the Krosmoz]]) and later took part in the [[Creation of the World of Ten]] with the other [[Gods]]. His dolls gave the world its [[Dofus]]. He also sealed the dangerous [[Cornu Mollu]] in masks, which links him to the [[Masqueraiders]].
@@ -66,11 +72,13 @@ Sadida is one of the gods who first took shape at [[Incarnam]] ([[Arrival of the
 | 9 | He destroyed with brambles a living scarecrow that he had animated | [[Sadida (god)\|Sadida]] | It had turned cruel | Unknown | official | [Sadida's Brambles](https://api.dofusdb.fr/documents/287) (DOFUS book, via DofusDB) |
 | 10 | He sang while frowning, mindful of his sons the trees, after the flood | [[Sadida (god)\|Sadida]] | Lumberjacks had cut too many trees | After [[Ogrest's Chaos]] | official | WAKFU 1.63 game text, text of a mural |
 | 11 | One night Sadida turned off the stars, causing panic, then quickly turned them back on; Orreip, Meridia of Shooting Stars, tells it | [[Sadida (god)\|Sadida]], [[Meridia]] | Unknown | 15 Frauguctor is the Star Lazing Festival; date of the event Unknown | official | [DOFUS book: Big Days for Little Gods](https://api.dofusdb.fr/documents/677) (DOFUS book, via DofusDB) |
-| 12 | A speaker says [[Sadida (god)\|Sadida]] saw people tearing up too many plants and set guardians over trees, flowers and cereals | [[Sadida (god)]] | Too many plant resources were being taken | Unknown | official | DOFUS 1.24 (July 2008) game text, talk of the guardian of an elm in Incarnam ([DOFUS](https://www.dofus.com/)) |
+| 12 | Semper Dogmatix says [[Sadida (god)\|Sadida]] saw people tearing up too many plants and set guardians over trees, flowers and cereals | [[Sadida (god)]] | Too many plant resources were being taken | Unknown | official | DOFUS 1.24 (July 2008) game text, talk of the guardian of an elm in Incarnam, said by Semper Dogmatix in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
 | 13 | He is presumed to be much weaker since the Great Wave | [[Sadida (god)]] | His well-being and nature are closely tied | 1010 | official | Waven game text, the text about the god Sadida in the Temple of Scriptures (game files, no web page) |
 | 14 | Pol Dullbow says Sadida turned the Bwork Magus who cast the Grafioze curse into a doll and gave it to the first mama Bwork he met, as the Sadidas' revenge was not enough for him | [[Sadida (god)\|Sadida]], [[Bworks]] | The Sadidas' revenge was not enough for Sadida | A few centuries ago | reported | [DOFUS quest dialogue: Ambiguous Ambition](https://dofuswiki.fandom.com/wiki/Ambiguous_Ambition) (game text copied on the Dofus Wiki) |
 | 15 | Sadida himself blessed all the leaves of the Sadida Helmet | [[Sadida (god)\|Sadida]] | Unknown | Unknown | official | Dofus Pets 1.10.2 (October 2018) game text, description of the item “Sadida Helmet”. A light pet game ([Dofus Pets](https://www.apk4fun.com/apk/151580/)) |
 | 16 | Is seen now and then on spring nights with a full moon, dancing on the ridges with a trail of buds and flowers behind him | [[Sadida (god)\|Sadida]] | Unknown | Unknown | official | [Ankama: Focus Dieu Sadida, 16 September 2016](https://web.archive.org/web/20161017221314/https://www.krosmaga.com/fr/actualites/news/586677-focus-dieu-sadida) (krosmaga.com, archived) |
+| 18 | A guardian doll, the Inflatable, says that he made her as a unique creation and gave her this place to watch several decades later | The Inflatable, [[Sadida (god)\|Sadida]] | To keep strangers away | Several decades after she was made | official | DOFUS 2.7.6 (August 2012) game text, talk of The Inflatable (game files, no web page) |
+| 19 | Is called the Doll Master, the Dancer with Soles of Wind and the Father of the People of the Trees | [[Sadida (god)\|Sadida]] | Titles in a short book about the god | Unknown | official | DOFUS 2.7.6 (August 2012) game text, book “SADIDA” (game files, no web page) |
 
 ## Documents
 
@@ -117,3 +125,6 @@ None found.
 - [DOFUS quest dialogue: Ambiguous Ambition](https://dofuswiki.fandom.com/wiki/Ambiguous_Ambition) (game text copied on the Dofus Wiki)
 - Dofus Pets 1.10.2 game text, in French and English ([Dofus Pets](https://www.apk4fun.com/apk/151580/))
 - [Ankama: Focus Dieu Sadida, 16 September 2016](https://web.archive.org/web/20161017221314/https://www.krosmaga.com/fr/actualites/news/586677-focus-dieu-sadida) (krosmaga.com, archived)
+- DOFUS 1.24 (July 2008) game text, talk of the guardian of an elm in Incarnam, said by Semper Dogmatix in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))
+- DOFUS 2.7.6 (August 2012) game text, talk of The Inflatable (game files, no web page)
+- DOFUS 2.7.6 (August 2012) game text, book “SADIDA” (game files, no web page)

@@ -8,8 +8,8 @@ name_es:
 name_de:
 name_pt:
 name_ja:
-name_ru: "Фалланстер"
-name_ru_from: "ours"
+name_ru: "Фалланстер / Фаланстер"
+name_ru_from: "ours / mail.ru"
 kind: mortal
 status: unknown
 era: "Age of the Dofus"
@@ -67,9 +67,10 @@ When the fetters of [[Esra'Ruoy'Dnim|Uk'Not'Allag]] had to be moved away, [[Fall
 | 5 | Fallanster asks for an investigation into the smugglers behind a black market in kidnapped Modsters | [[Fallanster]] | Modsters were being kidnapped | Unknown | official | [DOFUS quest: In the Kingdom of Intrigue](https://api.dofusdb.fr/quest-steps/3149) (via DofusDB) |
 | 6 | Fallanster sat on the Astrub Council and argued that the mercenaries did not care which faith warmed a warrior | [[Fallanster]], [[Astrub]] | To calm the council; Fallanster said other points of view are a strength | Unknown | official | [DOFUS book: News from the Mainland (excerpt)](https://api.dofusdb.fr/documents/666) (DOFUS book, via DofusDB) |
 | 7 | Is head of the council of a city of mercenaries, and rules it with an iron hand. The card shows him as a Feca knight | [[Fallanster]] | Unknown | Unknown | official | [Wakfu TCG, card “Fallanster” of the set Amakna](https://www.wtcg-return.fr/cartes/amakna/fallanster) |
-| 8 | A speaker who gives the name Fallanster says their daughter is Allisteria | [[Fallanster]], Allisteria | Unknown | MMO present | official | DOFUS 1.24 (July 2008) game text, talk of Fallanster ([DOFUS](https://www.dofus.com/)) |
+| 8 | Fallanster says that his daughter is Allisteria | [[Fallanster]], Allisteria | Unknown | MMO present | official | DOFUS 1.24 (July 2008) game text, talk of Fallanster, said by Fallanster in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
 | 9 | [[Fallanster]] says Fallanster's brother King [[Allister]] gave him part of the Trip Trap Shackles and once alone knew of it; it has changed owners since but is back with him | [[Fallanster]], [[Allister]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Let's calm down](https://dofuswiki.fandom.com/wiki/Let%27s_calm_down) (game text copied on the Dofus Wiki) |
 | 10 | Fallanster says the hiding place of the shackle part is protected by Feca glyphs, and that the goddess Feca intervened so that an army could not reach it | [[Fallanster]], [[Feca (god)\|Feca]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Let's calm down](https://dofuswiki.fandom.com/wiki/Let%27s_calm_down) (game text copied on the Dofus Wiki) |
+| 11 | Puts up with the Rogues in Astrub, but his mercenaries lock them up for the smallest slip, says the Rogue Bapapa | [[Fallanster]], [[Rogues]] | He wants no bloodbath | Present of the game | official | DOFUS 2.7.6 (August 2012) game text, talk of Bapapa (game files, no web page) |
 
 ## Names and translations
 
@@ -102,3 +103,5 @@ None found.
 - [DOFUS book: News from the Mainland (excerpt)](https://api.dofusdb.fr/documents/666) (DOFUS book, via DofusDB)
 - [Wakfu TCG, card “Fallanster” of the set Amakna](https://www.wtcg-return.fr/cartes/amakna/fallanster)
 - [DOFUS quest dialogue: Let's calm down](https://dofuswiki.fandom.com/wiki/Let%27s_calm_down) (game text copied on the Dofus Wiki)
+- DOFUS 1.24 (July 2008) game text, talk of Fallanster, said by Fallanster in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))
+- DOFUS 2.7.6 (August 2012) game text, talk of Bapapa (game files, no web page)

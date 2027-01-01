@@ -8,8 +8,8 @@ name_es:
 name_de:
 name_pt:
 name_ja:
-name_ru:
-name_ru_from:
+name_ru: "Зегр"
+name_ru_from: "mail.ru"
 kind: creature
 status: unknown
 era: "Age of the Dofus"
@@ -59,7 +59,7 @@ in_dofus: met
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
 | 1 | Is the master of the [[Osamodas]] class, and is said to give good advice about summoned creatures | [[Zeurg]] | Unknown | MMO present | official | DOFUS 1.24 (July 2008) game text, a talk about a defeat of [[Bonta]] ([DOFUS](https://www.dofus.com/)) |
-| 2 | A speaker without a name says that he has strange customs and keeps scrolls of wisdom, which is even stranger | [[Zeurg]] | Unknown | MMO present | official | DOFUS 1.24 (July 2008) game text, a talk ([DOFUS](https://www.dofus.com/)) |
+| 2 | The scroll seller Virgil Onamaz says that he has strange customs and keeps scrolls of wisdom, which is even stranger | [[Zeurg]] | Unknown | MMO present | official | DOFUS 1.24 (July 2008) game text, a talk, said by Virgil Onamaz, Scroll Seller in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
 | 3 | Had a cousin, Jouik Krampe. Both were fond of tight leather clothes | [[Zeurg]], Jouik Krampe | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, description of the item “Jouik Krampe” ([DOFUS](https://www.dofus.com/)); also in WAKFU 1.94 |
 | 4 | Wrote a letter with a spell that can destroy Holbaids | [[Zeurg]] | Unknown | MMO present | official | DOFUS 1.24 (July 2008) game text, description of the item “Letter from Zeurg” ([DOFUS](https://www.dofus.com/)) |
 | 5 | Says that the horned red creature that crushed the army of [[Bonta]] can only be a Holbaid | [[Zeurg]], [[Shushus]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Holbaid's Fury](https://dofuswiki.fandom.com/wiki/Holbaid%27s_Fury) (game text copied on the Dofus Wiki) |
@@ -96,3 +96,4 @@ None found.
 - [DOFUS quest dialogue: Mother of the Dreggons](https://dofuswiki.fandom.com/wiki/Mother_of_the_Dreggons) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: When the Stars Will Be Favourable](https://dofuswiki.fandom.com/wiki/When_the_Stars_Will_Be_Favourable) (game text copied on the Dofus Wiki)
 - [Dofus RP wiki (French): Zeurg](https://dofus-rp.fandom.com/fr/wiki/Zeurg): looks
+- DOFUS 1.24 (July 2008) game text, a talk, said by Virgil Onamaz, Scroll Seller in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))

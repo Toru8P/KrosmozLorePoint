@@ -35,6 +35,14 @@ summary: "Air village of Pandala that resisted the opening"
 
 It was one of the two villages that rose against the council. The first warrior-monk trained in its mountains.
 
+## Music
+
+Which music DOFUS played here in August 2012. The files give the tunes no titles, so each one is named after its places.
+
+| Where | Length | Also heard in |
+|---|---|---|
+| The village and its border | 4:38 | All of [[Pandala]] |
+
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
@@ -43,7 +51,7 @@ It was one of the two villages that rose against the council. The first warrior-
 | 2 | Its Pandawas rose against the council's opening of the island | [[Pandawas]] | Opposed the Grandapan | After the council's decision to open the island | official | [How to Travel Without Ever Losing Your Way](https://api.dofusdb.fr/documents/128) (DOFUS book, via DofusDB) |
 | 3 | Pandhidharma trained for years high in the Aerdala mountains | Pandhidharma | To perfect martial arts | Ancient times | official | [The Paths of Pandawushu](https://api.dofusdb.fr/documents/635) (DOFUS book, via DofusDB) |
 | 4 | A messenger says many an adventurer was badly received at [[Aerdala]]: they are said to be allies of rebel Pandawas who sabotage every way into the island | [[Aerdala]] | Unknown | MMO present | official | DOFUS 1.24 (July 2008) game text, quest “Visiting Aerdala”, words of the messenger of the sage Lenald ([DOFUS](https://www.dofus.com/)) |
-| 5 | A messenger without a name says Pandawas have disappeared strangely at Aerdala, and that Pandikazes are said to be to blame and linked to the people of Aerdala | [[Aerdala]] | Unknown | MMO present | official | DOFUS 1.24 (July 2008) game text, a talk about a secret meeting at Aerdala, speaker without a name ([DOFUS](https://www.dofus.com/)) |
+| 5 | The messenger Mayoowa the Merchant says Pandawas have disappeared strangely at Aerdala, and that Pandikazes are said to be to blame and linked to the people of Aerdala | [[Aerdala]] | Unknown | MMO present | official | DOFUS 1.24 (July 2008) game text, a talk about a secret meeting at Aerdala, said by Mayoowa the Merchant in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
 
 ## Names and translations
 
@@ -69,3 +77,5 @@ None found.
 
 - [How to Travel Without Ever Losing Your Way](https://api.dofusdb.fr/documents/128): facts above
 - [The Paths of Pandawushu](https://api.dofusdb.fr/documents/635): facts above
+- DOFUS 1.24 (July 2008) game text, a talk about a secret meeting at Aerdala, said by Mayoowa the Merchant in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))
+- DOFUS 2.7.6 (August 2012), list of areas and their music (game files, no web page)

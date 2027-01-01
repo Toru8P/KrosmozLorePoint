@@ -9,7 +9,7 @@ name_de:
 name_pt: 
 name_ja: 
 name_ru: "Рубилакс"
-name_ru_from: "dub"
+name_ru_from: "dub, mail.ru"
 kind: demon
 status: alive
 era: "Era of Wakfu"

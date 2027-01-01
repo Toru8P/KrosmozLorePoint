@@ -8,8 +8,8 @@ name_es: ""
 name_de: ""
 name_pt: ""
 name_ja: ""
-name_ru: "Аллистер"
-name_ru_from: "game"
+name_ru: "Аллистер / Алистер"
+name_ru_from: "game / mail.ru"
 kind: "mortal"
 status: "dead"
 era: "Age of the Dofus"
@@ -69,12 +69,13 @@ In 505 [[Allister]] was still grazing his Gobballs when demons led by [[Esra'Ruo
 | 13 | King [[Allister]] built the Kanojedo of [[Amakna]] in memory of his past exploits and to train young adventurers | [[Allister]] | To remember his exploits and teach the art of war | Unknown | official | DOFUS 1.24 (July 2008) game text, book “How to Travel Without Ever Losing Your Way” by Wally Elconom ([DOFUS](https://www.dofus.com/)) |
 | 14 | It is said that facing Uk'Not'Allag, [[Rushu]]’s demon, did not leave [[Allister]] unharmed, and that the old king hides a heavy secret | [[Allister]], [[Esra'Ruoy'Dnim\|Uk'Not'Allag]] | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, book “How to Travel Without Ever Losing Your Way” by Wally Elconom ([DOFUS](https://www.dofus.com/)) |
 | 15 | The site chief Kartier Tremai feeds workers who finish the walls and roofs of the castle of [[Allister]] | Kartier Tremai | To finish the castle | MMO present | official | DOFUS 1.24 (July 2008) game text, building quests of the site chief ([DOFUS](https://www.dofus.com/)) |
-| 16 | A smuggler says King [[Allister]] banned the sale of aphrodisiacs and of bootlicking potions | [[Allister]] | The smuggler’s own opinion: fear for the king’s heart or of tax favours | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk, speaker without a name who says they smuggle ([DOFUS](https://www.dofus.com/)) |
-| 17 | A speaker without a name says King [[Allister]] pardoned Bhen Neddal, who stole a convoy of potatoes from [[Wabbit Island]] but will not leave prison | [[Allister]], Bhen Neddal | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk, speaker without a name at the prison of Madrestam Harbour ([DOFUS](https://www.dofus.com/)) |
-| 18 | A speaker says counsellor Yse Vewybad sought a way to harm King [[Allister]], did not know how, and has been found out | Yse Vewybad, [[Allister]] | Unknown | MMO present | official | DOFUS 1.24 (July 2008) game text, a talk in the Rogues’ story line, speaker without a name ([DOFUS](https://www.dofus.com/)) |
-| 19 | A royal servant says that the king’s brother [[Fallanster]] wants his daughter Allisteria married, and that the task falls to King [[Allister]] | Fallaster, Allisteria, [[Allister]] | Unknown | MMO present | official | DOFUS 1.24 (July 2008) game text, a talk about the royal wedding, speaker without a name ([DOFUS](https://www.dofus.com/)) |
-| 20 | Many soldiers of the rival cities desert and live as fugitives; King [[Allister]] pities them and offers them a second chance in [[Amakna]] | [[Allister]] | The king pities them | MMO present | official | DOFUS 1.24 (July 2008) game text, talk of an unnamed clerk who writes neutrality papers ([DOFUS](https://www.dofus.com/)) |
+| 16 | The smuggler Red Sharkham says King [[Allister]] banned the sale of aphrodisiacs and of bootlicking potions | [[Allister]] | The smuggler’s own opinion: fear for the king’s heart or of tax favours | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk, said by Red Sharkham in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
+| 17 | Rocco Fidelio says King [[Allister]] pardoned Bhen Neddal, who stole a convoy of potatoes from [[Wabbit Island]] but will not leave prison | [[Allister]], Bhen Neddal | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk at the prison of Madrestam Harbour, said by Rocco Fidelio in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
+| 18 | [[Vil Smisse]] says counsellor Yse Vewybad sought a way to harm King [[Allister]], did not know how, and has been found out | Yse Vewybad, [[Allister]] | Unknown | MMO present | official | DOFUS 1.24 (July 2008) game text, a talk in the Rogues’ story line, said by Vil Smisse in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
+| 19 | Steward San Lavalss says that the king’s brother [[Fallanster]] wants his daughter Allisteria married, and that the task falls to King [[Allister]] | [[Fallanster]], Allisteria, [[Allister]] | Unknown | MMO present | official | DOFUS 1.24 (July 2008) game text, a talk about the royal wedding, said by Steward San Lavalss in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
+| 20 | Many soldiers of the rival cities desert and live as fugitives; King [[Allister]] pities them and offers them a second chance in [[Amakna]] | [[Allister]] | The king pities them | MMO present | official | DOFUS 1.24 (July 2008) game text, talk of an unnamed clerk who writes neutrality papers, said by Morgan Faym'n in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
 | 21 | A speaker without a name says the influence of Ocarian, Meridia of Charisma, had a decisive impact when Allister founded the guild | Ocarian, [[Allister]] | Unknown | In the days of the great demon invasion | reported | [DOFUS quest dialogue: Offering for Ocarian](https://dofuswiki.fandom.com/wiki/Offering_for_Ocarian) (game text copied on the Dofus Wiki) |
+| 22 | Isgrate Giftoyu has been the official storyteller of the court since 14 Flovor 641 | Isgrate Giftoyu, [[Allister]] | Unknown | 14 Flovor 641 | official | DOFUS 2.7.6 (August 2012) game text, talk of Isgrate Giftoyu (game files, no web page) |
 
 ## Documents
 
@@ -83,7 +84,7 @@ Books, diaries and other papers in the games.
 | Document | What it is about | Written by them |
 |---|---|---|
 | [[Almanax - Every Day of the Year\|Almanax, 27 Martalo]] | [[Allister\|Allister]] caught the demon [[Esra'Ruoy'Dnim]] in the middle of a meal. Magic chains took his powers away | No |
-| [[Almanax - Every Day of the Year\|Almanax, 4 Junssidor]] | [[Allisterine\|Allisteria]] had to marry a son of the [[Wa Wabbit]] for her uncle [[Allister\|King Allister]]. After several attempts on his life the prince ended the marriage | No |
+| [[Almanax - Every Day of the Year\|Almanax, 4 Junssidor]] | Allisteria had to marry a son of the [[Wa Wabbit]] for her uncle [[Allister\|King Allister]]. After several attempts on his life the prince ended the marriage | No |
 | [[Almanax - Every Day of the Year\|Almanax, 23 Jullier]] | [[Amayiro]] gave [[Allister\|King Allister]] a ring, as a sign of friendship and not of love | No |
 | [[Almanax - Every Day of the Year\|Almanax, 2 Frauguctor]] | By a law of [[Allister\|King Allister]] a marriage ends when one of the two gives no sign of life for a long time | No |
 | [[Almanax - Every Day of the Year\|Almanax, 6 Descendre]] | Yse Vewybad, an adviser of [[Allister\|King Allister]], wants to be king himself | No |
@@ -118,3 +119,9 @@ None found.
 - [DOFUS book: About Guilds](https://api.dofusdb.fr/documents/659) (DOFUS book, via DofusDB)
 - [Wakfu TCG, card “Allister, Roi d'Amakna” of the set Amakna](https://www.wtcg-return.fr/cartes/amakna/allister-roi-damakna); [Wakfu TCG, card “La Ruse d'Allister” of the set Incarnam](https://www.wtcg-return.fr/cartes/incarnam/la-ruse-dallister)
 - [DOFUS quest dialogue: Offering for Ocarian](https://dofuswiki.fandom.com/wiki/Offering_for_Ocarian) (game text copied on the Dofus Wiki)
+- DOFUS 1.24 (July 2008) game text, a talk, said by Red Sharkham in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))
+- DOFUS 1.24 (July 2008) game text, a talk at the prison of Madrestam Harbour, said by Rocco Fidelio in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))
+- DOFUS 1.24 (July 2008) game text, a talk in the Rogues’ story line, said by Vil Smisse in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))
+- DOFUS 1.24 (July 2008) game text, a talk about the royal wedding, said by Steward San Lavalss in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))
+- DOFUS 1.24 (July 2008) game text, talk of an unnamed clerk who writes neutrality papers, said by Morgan Faym'n in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))
+- DOFUS 2.7.6 (August 2012) game text, talk of Isgrate Giftoyu (game files, no web page)

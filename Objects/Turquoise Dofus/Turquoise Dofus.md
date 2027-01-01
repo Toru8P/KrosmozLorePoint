@@ -9,7 +9,7 @@ name_de:
 name_pt: 
 name_ja: 
 name_ru: "Бирюзовый Дофус"
-name_ru_from: "game"
+name_ru_from: "game, mail.ru"
 kind: dragon egg
 era: Age of the Dofus
 first_seen: "[[DOFUS (MMORPG)]]"

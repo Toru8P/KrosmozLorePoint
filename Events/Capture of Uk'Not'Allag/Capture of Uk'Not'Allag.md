@@ -53,6 +53,7 @@ Krosmoz.com says the invasion began in 505 and the revolt came after seven years
 | 6 | Allister founds the first guild and beats the demon by a trick | [[Allister]], [[Feca (god)]] | Unknown | 512 | reported | [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline), citing Ankama's studio timeline (Dofus) |
 | 7 | The demon is bound with the Trip Trap Shackles | [[Esra'Ruoy'Dnim\|Uk'Not'Allag]] | Unknown | 513 | reported | [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline), citing Ankama's studio timeline (Dofus) |
 | 8 | In 512 [[Allister]], a Feca shepherd, is visited by his goddess, creates his guild and prepares "the ruse"; in 513 he imprisons the demon and frees the World of Twelve | [[Allister]] | Unknown | 513 | official | [Ankama timeline board, photo 4](https://wakfu.fandom.com/zh/wiki/Timeline) |
+| 9 | The guild of Allister looked for the angel [[Ilyzaelle]] after the demon was beaten and locked up, but did not find it | [[Allister's Guild]], [[Ilyzaelle]] | The angel had fought the demon | After the capture | official | DOFUS 2.7.6 (August 2012) game text, talk of Shika Ingalsse (game files, no web page) |
 
 ## Names and translations
 
@@ -80,3 +81,4 @@ None found.
 - [DOFUS book: Esra'Ruoy'Dnim's Invasion](https://api.dofusdb.fr/documents/277) (DOFUS book, via DofusDB)
 - [Krosmoz wiki: Timeline](https://krosmoz.fandom.com/wiki/Timeline), citing Ankama's studio timeline (Dofus)
 - [[Ankama timeline board]], photo 4: the year
+- DOFUS 2.7.6 (August 2012) game text, talk of Shika Ingalsse (game files, no web page)

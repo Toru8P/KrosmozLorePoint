@@ -45,6 +45,9 @@ It enters the planes through [[Incarnam]] and works with [[Stasis]] as a cycle. 
 | 6 | The wiki says it condenses into Ogrines when it meets the four elements | Unknown | Unknown | Unknown | reported | [Krosmoz wiki FR: Wakfu](https://krosmoz.fandom.com/fr/wiki/Wakfu) |
 | 7 | Crystals can be made from it, showing that Wakfu can be solidified | Researchers | Its flow can be arrested | Unknown | official | [On Wakfu](https://api.dofusdb.fr/documents/192) (DOFUS book, via DofusDB) |
 | 8 | It is hard to use [[Wakfu]] magic when the gods turn a deaf ear | The gods | The gods are not listening | Unknown | official | WAKFU 1.80 game text, card of the state “Divine Silence” ([WAKFU](https://www.wakfu.com/)) |
+| 9 | A text quoted in the book says: the world is an egg. At its centre lies the blue of the egg, an ocean of Wakfu, and a huge whale swims in it. Its breath throws out pieces of worlds, which are called islands | The whale of Wakfu | It is a myth. The writer Lyrad warns not to take myths word for word | Unknown | official | DOFUS 2.7.6 (August 2012) game text, book “The Wakfu” (game files, no web page) |
+| 10 | Lyrad calls the petroglyphs of Zinit the main source about the world before the gods | Lyrad, [[Eliatropes]] | Unknown | Unknown | official | DOFUS 2.7.6 (August 2012) game text, book “The Wakfu” (game files, no web page) |
+| 11 | The gods forbid their followers to read the book of Lyrad the Silent about Wakfu, and libraries have banned it. The text calls Lyrad a charlatan, who lived long ago or may still be alive | Lyrad the Silent, [[Gods]] | The book is held to be impious | Unknown | official | DOFUS 2.7.6 (August 2012) game text, description of the item “The Wakfu” (game files, no web page) |
 
 ## Documents
 
@@ -83,3 +86,5 @@ None found.
 - [krosmoz.com: Le Krosmoz, là où tout commence](http://web.archive.org/web/2016/http://www.krosmoz.com/fr/3-primitive/1-genese/8-krosmoz-ou-commence)
 - [On Wakfu](https://api.dofusdb.fr/documents/192) (DOFUS book, via DofusDB)
 - [Krosmoz wiki FR: Wakfu](https://krosmoz.fandom.com/fr/wiki/Wakfu)
+- DOFUS 2.7.6 (August 2012) game text, book “The Wakfu” (game files, no web page)
+- DOFUS 2.7.6 (August 2012) game text, description of the item “The Wakfu” (game files, no web page)

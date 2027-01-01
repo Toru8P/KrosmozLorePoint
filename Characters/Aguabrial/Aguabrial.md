@@ -8,8 +8,8 @@ name_es:
 name_de: 
 name_pt: 
 name_ja: 
-name_ru: "Агуабриаль"
-name_ru_from: "game"
+name_ru: "Агуабриаль / Аквабриаль"
+name_ru_from: "game / mail.ru"
 kind: dragon
 status: alive
 era: Primitive Age

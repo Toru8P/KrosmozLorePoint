@@ -74,6 +74,7 @@ in_dofus: not checked
 | 11 | A costume shows [[Ulgrude]], Protector of Martalo | [[Ulgrude]] | Unknown | Unknown | official | WAKFU 1.63 game text, description of the item “Ulgrude Costume” |
 | 12 | Fell in love with [[Jiva]] at first sight, and since then there is thunder in the air | [[Ulgrude]], [[Jiva]] | Unknown | Unknown | official | [Wakfu TCG, card “Ulgrude, Protecteur de Martalo” of the set Pandala](https://www.wtcg-return.fr/cartes/pandala/ulgrude-protecteur-de-martalo) |
 | 13 | A Bontarian speaker says Ulgrude ripped Hyrkul's briefs off while Hyrkul fled the fight, and Ulgrude, as new protector of Martalo, presented them to Bonta as a trophy | [[Ulgrude]], [[Hyrkul]] | A trophy | [[Crimson Dawn]] | reported | [DOFUS quest dialogue: Fixed-Term Burglary](https://dofuswiki.fandom.com/wiki/Fixed-Term_Burglary) (game text copied on the Dofus Wiki) |
+| 14 | A farmers' song tells that the young Ulgrude asked for the hand of [[Jiva]]. She found him too young and threw him into a cabbage field, where the farmer stuck a fork in him. In his anger he destroyed the gardens with lightning. It is a comic song, not a chronicle | [[Ulgrude]], [[Jiva]] | Love | Unknown | official | DOFUS 2.7.6 (August 2012) game text, book “A flash of lightning, a flashing scythe” (game files, no web page) |
 
 ## Documents
 
@@ -116,3 +117,4 @@ None found.
 - WAKFU 1.63 game text, description of the item “Ulgrude Costume”
 - [Wakfu TCG, card “Ulgrude, Protecteur de Martalo” of the set Pandala](https://www.wtcg-return.fr/cartes/pandala/ulgrude-protecteur-de-martalo)
 - [DOFUS quest dialogue: Fixed-Term Burglary](https://dofuswiki.fandom.com/wiki/Fixed-Term_Burglary) (game text copied on the Dofus Wiki)
+- DOFUS 2.7.6 (August 2012) game text, book “A flash of lightning, a flashing scythe” (game files, no web page)

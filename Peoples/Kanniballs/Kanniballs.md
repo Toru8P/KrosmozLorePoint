@@ -66,7 +66,7 @@ The DOFUS guide says visitors are welcomed, though one should not ask what is se
 | 7 | They call themselves the last Sadidas who keep the old ways of their people | [[Botan Ficus]], [[Kanniballs]] | They guard their island from the madness of the world | MMO present | official | WAKFU 1.80 game text, talk of [[Botan Ficus]] ([WAKFU](https://www.wakfu.com/)) |
 | 8 | The great Kanniball priests of Moon Island use a shovel to call on Zebuth, one of their deities, often shown in the shape of cattle | Zebuth, [[Kanniballs]], [[Moon Island]] | To invoke Zebuth | MMO present | official | DOFUS 1.24 (July 2008) game text, description of the item “Zebuth Shovel” ([DOFUS](https://www.dofus.com/)) |
 | 9 | Kanniball masks match elements: the laughing green one plants, the crying yellow one lightning, the surprised blue one water | [[Kanniballs]] | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, descriptions of the items “Green Mask” and “Yellow Mask” and “Blue Mask” ([DOFUS](https://www.dofus.com/)) |
-| 10 | Lower-ranking [[Kanniballs]] rise by fighting between castes: the winner takes the loser’s mask, and the masks of 4 castes make a new one | [[Kanniballs]] | To go up in rank | MMO present | official | DOFUS 1.24 (July 2008) game text, talk of an unnamed castaway on Moon Island ([DOFUS](https://www.dofus.com/)) |
+| 10 | Lower-ranking [[Kanniballs]] rise by fighting between castes: the winner takes the loser’s mask, and the masks of 4 castes make a new one | [[Kanniballs]] | To go up in rank | MMO present | official | DOFUS 1.24 (July 2008) game text, talk of an unnamed castaway on Moon Island, said by Gropinson Cruaule in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
 | 11 | A Kanniball shield was carved from a totem found on [[Moon Island]] | [[Kanniballs]] | Unknown | Unknown | official | Dofus Pets 1.10.2 (October 2018) game text, description of the item “Kanniball Shield”. A light pet game ([Dofus Pets](https://www.apk4fun.com/apk/151580/)) |
 
 ## Documents
@@ -104,3 +104,4 @@ None found.
 - WAKFU 1.63 game text, quest “Nyl Story - Survivore”: used in the facts table
 - [War Bow Wows](https://api.dofusdb.fr/documents/555) (DOFUS book, via DofusDB): used in the facts table
 - Dofus Pets 1.10.2 game text, in French and English ([Dofus Pets](https://www.apk4fun.com/apk/151580/))
+- DOFUS 1.24 (July 2008) game text, talk of an unnamed castaway on Moon Island, said by Gropinson Cruaule in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))

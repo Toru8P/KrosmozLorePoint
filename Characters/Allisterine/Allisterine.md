@@ -58,7 +58,7 @@ Books, diaries and other papers in the games.
 
 | Document | What it is about | Written by them |
 |---|---|---|
-| [[Almanax - Every Day of the Year\|Almanax, 4 Junssidor]] | [[Allisterine\|Allisteria]] had to marry a son of the [[Wa Wabbit]] for her uncle [[Allister\|King Allister]]. After several attempts on his life the prince ended the marriage | No |
+| [[Almanax - Every Day of the Year\|Almanax, 4 Junssidor]] | Allisteria had to marry a son of the [[Wa Wabbit]] for her uncle [[Allister\|King Allister]]. After several attempts on his life the prince ended the marriage | No |
 
 ## Names and translations
 

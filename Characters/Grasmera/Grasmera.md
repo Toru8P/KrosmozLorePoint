@@ -9,7 +9,7 @@ name_de:
 name_pt:
 name_ja:
 name_ru: "Грасмера"
-name_ru_from: "ours"
+name_ru_from: "ours, mail.ru"
 kind: dragon
 status: alive
 era: "Age of the Dofus"

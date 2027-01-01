@@ -4,8 +4,8 @@ type: map
 aliases: []
 name_en: "Moon Island"
 name_fr: "L'île de Moon"
-name_ru:
-name_ru_from:
+name_ru: "Лунный остров"
+name_ru_from: "mail.ru"
 kind: "area map"
 work: "[[DOFUS (MMORPG)]]"
 version: "1.24 of July 2008"

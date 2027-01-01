@@ -111,7 +111,7 @@ const WORDS = {
   'When': ['Quand', 'Когда'],
   'Source': ['Source', 'Источник'],
   'Or let luck decide': ['Ou laissez faire le hasard', 'Или доверьтесь случаю'],
-  'The notes themselves are in English.': ['Les notes elles-mêmes sont en anglais.', 'Сами заметки на английском.'],
+  'Most notes are in English.': ['La plupart des notes sont en anglais.', 'Большинство заметок на английском.'],
   'Sources disagree': ['Sources en désaccord', 'Разные версии'],
   'official': ['officiel', 'официально'],
   'staff': ['équipe d\'Ankama', 'сотрудник Ankama'],
@@ -1389,7 +1389,7 @@ class TimelineView extends ItemView {
     const show = !this.tour && !settings.known.includes(this.mode);
     el.toggle(show);
     if (!show) return;
-    el.createSpan({ text: tr(HINTS[this.mode]) + (lang === 'en' ? '' : ' ' + tr('The notes themselves are in English.')) });
+    el.createSpan({ text: tr(HINTS[this.mode]) + (lang === 'en' ? '' : ' ' + tr('Most notes are in English.')) });
     el.createEl('button', { text: tr('Got it') }).onclick = () => {
       settings.known = [...settings.known, this.mode];
       this.plugin.saveData(settings);

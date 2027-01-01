@@ -9,7 +9,7 @@ name_de:
 name_pt: 
 name_ja: 
 name_ru: "Заапы"
-name_ru_from: "game"
+name_ru_from: "game, mail.ru"
 kind: power
 era: Era of Wakfu
 first_seen: "[[DOFUS (MMORPG)]]"
@@ -43,8 +43,8 @@ The [[Eliatropes]] invented them. A traveller can go to a Zaap already visited. 
 | 5 | Martalo says that after he informed the Great Timekeeper, the Zaaps were hidden for one year, which let him explore the network undisturbed | [[Martalo]], [[Xelor (god)\|Xelor]] | Martalo had reported the trace of an anomaly | Unknown | reported | [DOFUS quest dialogue: Things Will Be Better Before](https://dofuswiki.fandom.com/wiki/Things_Will_Be_Better_Before) (game text copied on the Dofus Wiki) |
 | 6 | Maysial says the forgotten zaap off the coast of Astrub is probably one of the first ever built in the World of Twelve | Maysial | Unknown | Unknown | reported | [DOFUS quest dialogue: Translucent Dreams](https://dofuswiki.fandom.com/wiki/Translucent_Dreams) (game text copied on the Dofus Wiki) |
 | 7 | An unnamed speaker says that the Biblio-teleport is an artefact of the ancient civilisation, just like the Zaaps | An unnamed speaker | Unknown | Unknown | official | WAKFU 1.80 game text, words in a talk, speaker unknown ([WAKFU](https://www.wakfu.com/)) |
-| 8 | A speaker says the god [[Xelor (god)\|Xelor]] made the Zaaps and Zaapis because Xelors are always late, to give them a head start | [[Xelor (god)]] | Xelors are always late | Unknown | official | DOFUS 1.24 (July 2008) game text, talk of an unnamed zaap repairer ([DOFUS](https://www.dofus.com/)) |
-| 9 | A zaap repairer says the Zaaps are cells of [[Xelor (god)\|Xelor]] that feed on the energy of kamas, and some fall asleep from eating too much | [[Xelor (god)]] | To help servants of Xelor go faster | Unknown | official | DOFUS 1.24 (July 2008) game text, talk of an unnamed zaap repairer ([DOFUS](https://www.dofus.com/)) |
+| 8 | Xelorat Masket says the god [[Xelor (god)\|Xelor]] made the Zaaps and Zaapis because Xelors are always late, to give them a head start | [[Xelor (god)]] | Xelors are always late | Unknown | official | DOFUS 1.24 (July 2008) game text, talk of an unnamed zaap repairer, said by Xelorat Masket in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
+| 9 | The zaap repairer Xelorat Masket says the Zaaps are cells of [[Xelor (god)\|Xelor]] that feed on the energy of kamas, and some fall asleep from eating too much. The French of 2012 says fragments of Xelor, not cells | [[Xelor (god)]] | To help servants of Xelor go faster | Unknown | official | DOFUS 1.24 (July 2008) game text, talk of an unnamed zaap repairer, said by Xelorat Masket in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
 | 10 | Eliatropes travel by Zaap, and an old Zaap at a beach needs Wakfu to work again | [[Eliatropes]] | Unknown | Time of [[Islands of Wakfu]] | official | [[Islands of Wakfu]] (2011) game text, talks of Mina and Yama, a quest text |
 | 11 | The Zaap of Kardia is the heart of the village. Without it the village is cut off from the world | People of Kardia | The village lies alone | Time of [[One More Gate]] | official | One More Gate game text, talks of a guard and Hildegard ([One More Gate](https://store.steampowered.com/app/1832950/)) |
 | 12 | Zaaps are complex Eliatrope technology and need energy, a villager of Kardia says | Unknown | Unknown | Time of [[One More Gate]] | official | One More Gate game text, a talk in Kardia ([One More Gate](https://store.steampowered.com/app/1832950/)) |
@@ -76,3 +76,4 @@ None found.
 - WAKFU 1.63 game text, description of a building or place about Zaaps
 - [DOFUS quest dialogue: Things Will Be Better Before](https://dofuswiki.fandom.com/wiki/Things_Will_Be_Better_Before) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: Translucent Dreams](https://dofuswiki.fandom.com/wiki/Translucent_Dreams) (game text copied on the Dofus Wiki)
+- DOFUS 1.24 (July 2008) game text, talk of an unnamed zaap repairer, said by Xelorat Masket in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))

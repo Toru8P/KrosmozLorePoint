@@ -8,8 +8,8 @@ name_es:
 name_de:
 name_pt:
 name_ja:
-name_ru: "Катигру"
-name_ru_from: "ours"
+name_ru: "Катигру / Катигра"
+name_ru_from: "ours / mail.ru"
 kind: "creature"
 status: unknown
 era: "Age of the Dofus"
@@ -38,6 +38,14 @@ monster: true
 | Died | Unknown |
 | Powers | Unknown |
 | Appears in | Unknown |
+
+## In the games
+
+| Wanted poster in DOFUS |
+|---|
+| ![Katigger on the wanted poster in DOFUS](<Katigger - DOFUS wanted poster.webp>) |
+
+*Picture: DOFUS 2.7.6, August 2012, © Ankama. Not under the vault's license. From the wanted notice in the game.*
 
 ## Story
 

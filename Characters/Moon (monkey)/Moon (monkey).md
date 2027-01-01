@@ -97,6 +97,7 @@ This character is also a figure of the game [[Krosmaster]].
 | 7 | Fighting his dark double, Moon says that he has beaten him once before. The double answers that Moon cheated that time | Moon, Darkli Moon | Unknown | MMO present | official | WAKFU 1.80 game text, words of Moon and his double in a fight ([WAKFU](https://www.wakfu.com/)) |
 | 8 | It is said that the god Moon created Moon Island and took flesh as the chief of its people to watch over it | [[Moon (monkey)\|Moon]] | To watch over the island | Unknown | official | DOFUS 1.24 (July 2008) game text, talk of a holiday agent and of a castaway on Moon Island ([DOFUS](https://www.dofus.com/)) |
 | 9 | [[Moon (monkey)\|Moon]] says he sometimes gets bored up in his tree with only plants and Dough-Doughs for company, and warns that visitors who stay too long upset his worshippers | [[Moon (monkey)\|Moon]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Moon Meeting](https://dofuswiki.fandom.com/wiki/Moon_Meeting) (game text copied on the Dofus Wiki) |
+| 10 | Owns a legendary hammer. Little else is known for certain | [[Moon (monkey)\|Moon]] | Unknown | Unknown | official | DOFUS 2.7.6 (August 2012) game text, book “How to Travel Without Ever Losing Your Way” (game files, no web page) |
 
 ## Names and translations
 
@@ -125,3 +126,4 @@ None found.
 - [Krosmoz FR wiki: Île de Moon](https://krosmoz.fandom.com/fr/wiki/Île_de_Moon)
 - [DOFUS quest dialogue: Moon Meeting](https://dofuswiki.fandom.com/wiki/Moon_Meeting) (game text copied on the Dofus Wiki)
 - KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))
+- DOFUS 2.7.6 (August 2012) game text, book “How to Travel Without Ever Losing Your Way” (game files, no web page)

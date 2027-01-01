@@ -8,8 +8,8 @@ name_es: "Zobal"
 name_de: "Maskerador"
 name_pt: "Zobal"
 name_ja:
-name_ru: "Маскарейдеры"
-name_ru_from: "game"
+name_ru: "Маскарейдеры / Маскадер"
+name_ru_from: "game / mail.ru"
 kind: class
 era:
 first_seen: "[[DOFUS (MMORPG)]]"
@@ -57,6 +57,9 @@ In [[Waven]] no Masqueraider was found. Only the text about the god [[Sadida (go
 | 10 | Scouts of the [[Masqueraiders]] unfold their cloak with two buttons in the collar and hide behind it. Outside fights they wear a mask that still carries their energy | Scouts of the [[Masqueraiders]] | To hide | Unknown | official | WAKFU beta of October 2016, game text, descriptions of the scout’s cloak and mask. 1.80 no longer has this text ([WAKFU](https://www.wakfu.com/)) |
 | 11 | The mask of a master scout has tiny holes that muffle the breath | Master scouts of the [[Masqueraiders]] | So that nobody hears them | Unknown | official | WAKFU beta of October 2016, game text, description of the master scout’s mask. 1.80 no longer has this text ([WAKFU](https://www.wakfu.com/)) |
 | 12 | Masqueraiders also worship [[Sadida (god)\|Sadida]]. The masks he makes hold magic and are a link to the world of spirits | [[Masqueraiders]], [[Sadida (god)\|Sadida]] | For his skill in making masks | 1010 | official | Waven game text, the text about the god Sadida in the Temple of Scriptures (game files, no web page) |
+| 13 | Hairader, the master of their temple, says that they should have the [[Dofus]], because nobody is better able to use such power | Hairader, [[Masqueraiders]] | Many envy their power | Present of the game | official | DOFUS 2.7.6 (August 2012) game text, talk of Hairader (game files, no web page) |
+| 14 | The band of [[Zam Bono]] stole some of their masks | [[Zam Bono]], Babali | Unknown | Before the quest | official | DOFUS 2.7.6 (August 2012) game text, talk of Babali (game files, no web page) |
+| 15 | An old custom that no longer exists: two young people were tied together and plunged head first into Bwork beer. The one who came out first got the mask and was grown up | [[Masqueraiders]] | To find out who was worthy of a mask | Long ago | official | DOFUS 2.7.6 (August 2012) game text, description of the item “Retchual Rope” (game files, no web page) |
 
 ## Names and translations
 
@@ -89,3 +92,6 @@ None found.
 - [JeuxOnline: Roublards et Zobals disponibles pour tous](https://dofus.jeuxonline.info/actualite/30652/roublards-zobals-disponibles): used in the facts table
 - [English WAKFU wiki: Masqueraiders](https://wakfu.fandom.com/wiki/Masqueraider): used for names and context
 - Waven game text, the text about the god Sadida in the Temple of Scriptures (game files, no web page)
+- DOFUS 2.7.6 (August 2012) game text, talk of Hairader (game files, no web page)
+- DOFUS 2.7.6 (August 2012) game text, talk of Babali (game files, no web page)
+- DOFUS 2.7.6 (August 2012) game text, description of the item “Retchual Rope” (game files, no web page)

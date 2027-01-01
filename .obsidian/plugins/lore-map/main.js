@@ -84,7 +84,7 @@ const WORDS = {
   'Open the note': ['Ouvrir la note', 'Открыть заметку'],
   'Back to the list': ['Retour à la liste', 'Назад к списку'],
   'We do not know yet.': ['On ne sait pas encore.', 'Пока неизвестно.'],
-  'The notes themselves are in English.': ['Les notes elles-mêmes sont en anglais.', 'Сами заметки написаны на английском.'],
+  'Most notes are in English.': ['La plupart des notes sont en anglais.', 'Большинство заметок на английском.'],
   'Lore map': ['Carte du lore', 'Карта лора'],
   'Open lore map': ['Ouvrir la carte du lore', 'Открыть карту лора'],
   'Find a place or a map': ['Trouver un lieu ou une carte', 'Найти место или карту'],
@@ -544,7 +544,7 @@ class LoreView extends ItemView {
   /** Every note with its properties, in a fixed order. */
   notes(wanted = () => true) {
     const { metadataCache: mc, vault } = this.app;
-    return ofGame(this.app, vault.getMarkdownFiles()).filter(f => !/^(Templates|docs)\//.test(f.path) && wanted(f.path)).sort((a, b) => a.path < b.path ? -1 : 1)
+    return ofGame(this.app, vault.getMarkdownFiles()).filter(f => !/^(Templates|docs|Translations)\//.test(f.path) && wanted(f.path)).sort((a, b) => a.path < b.path ? -1 : 1)
       .map(file => ({ file, path: file.path, name: baseName(file.path), fm: (mc.getFileCache(file) || {}).frontmatter || {} }));
   }
 
@@ -1303,7 +1303,7 @@ class View extends ListView {
     const box = card.createDiv({ cls: 'lp-actions' });
     if (own) box.createEl('button', { cls: 'lp-main', text: tr('Open its map') }).onclick = () => this.openMap(own.name);
     if (path) box.createEl('button', { cls: own ? '' : 'lp-main', text: tr('Open the note') }).onclick = () => this.openNote(path);
-    if (path && lang !== 'en') card.createEl('p', { cls: 'lp-soft lp-foot', text: tr('The notes themselves are in English.') });
+    if (path && lang !== 'en') card.createEl('p', { cls: 'lp-soft lp-foot', text: tr('Most notes are in English.') });
   }
 
   eventPart(card, events) {

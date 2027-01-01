@@ -9,7 +9,7 @@ name_de: ""
 name_pt: ""
 name_ja: ""
 name_ru: "Пандала"
-name_ru_from: "game"
+name_ru_from: "game, mail.ru"
 kind: "island"
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
@@ -34,6 +34,19 @@ summary: "Island of the Pandawas, linked to the continent in 636"
 ## Description and history
 
 The Pandawas lived there since the world began, but the island was only officially linked to the continent in 636 ([[Opening of Pandala]]). The council under the Grandapan decided to open it to the world; [[Aerdala]] and [[Feudala]] rose against this. The books list the village of Pandala, the four villages [[Aerdala]], [[Akwadala]], [[Terrdala]] and [[Feudala]] and the Nolifis peninsula. The rework of the island added [[Plantala]].
+
+## Music
+
+Which music DOFUS played here in August 2012. The files give the tunes no titles, so each one is named after its places.
+
+| Where | Length | Also heard in |
+|---|---|---|
+| The villages, their borders, the forest and the suburbs | 4:38 | Only here |
+| The bridges | 2:36 | The swamps of Amakna, the Koalak Mountain and Otomai Island, and the bridges of Pandala |
+| The island of Nolifis | 2:48 | [[Evil Forest]], dark part of the [[Treechnid Forest]], dark jungle of [[Otomai Island]], forests of [[Vulkania]], island of Nolifis near [[Pandala]] |
+| Dungeons | 1:32 | Most dungeons of the game |
+
+The four villages do not differ in their music.
 
 ## Facts
 
@@ -63,12 +76,12 @@ The Pandawas lived there since the world began, but the island was only official
 | 22 | Only the people of [[Akwadala]], [[Terrdala]], Feudala and Aerdala had the right to wear their village’s amulet, a key part of its traditional dress | The people of the four villages | Unknown | In the past | official | DOFUS 1.24 (July 2008) game text, descriptions of the four village amulets ([DOFUS](https://www.dofus.com/)) |
 | 23 | In a quest about Poochan’s future husband, the local custom is that the father decides whom a son or daughter marries | Poochan | Unknown | MMO present | official | DOFUS 1.24 (July 2008) game text, quest “Informal agreement” ([DOFUS](https://www.dofus.com/)) |
 | 24 | The [[Enutrofs]] helped the [[Pandawas]] build a bamboo bridge; an Enutrof says its bamboo then split, burnt as if by some kind of acid | [[Pandala]], [[Enutrofs]], [[Pandawas]] | Unknown | MMO present | official | DOFUS 1.24 (July 2008) game text, talks of Enutrof builders at the bridge, speakers unnamed ([DOFUS](https://www.dofus.com/)) |
-| 25 | A speaker without a name says that wearing a Pandawa headpiece on Pandala without being a Pandala Pandawa gives the illness called Pandrista | [[Pandala]] | Wearing the headpiece as an outsider | MMO present | official | DOFUS 1.24 (July 2008) game text, a talk about the headpiece, speaker without a name ([DOFUS](https://www.dofus.com/)) |
-| 26 | A speaker without a name boasts that infecting the Pandawa headpieces with the germs of Pandrista was a brilliant idea | [[Pandala]] | So that adventurers fall ill | MMO present | official | DOFUS 1.24 (July 2008) game text, a muttered talk, speaker without a name ([DOFUS](https://www.dofus.com/)) |
-| 27 | A speaker without a name says the Grandapan’s advisers plan to flood the shops of the world with cheap goods made on Pandala while old Pandawa values are lost | [[Pandala]], [[Grandapan]] | Unknown | MMO present | official | DOFUS 1.24 (July 2008) game text, a talk about the advisers, speaker without a name ([DOFUS](https://www.dofus.com/)) |
-| 28 | Nobody may go near the Dofus receptacle: it draws fierce monsters that guard it, though the Grandapan counts it as a visitor attraction | [[Pandala]], [[Grandapan]] | The object attracts the monsters | MMO present | official | DOFUS 1.24 (July 2008) game text, a talk about the receptacle, speaker without a name ([DOFUS](https://www.dofus.com/)) |
-| 29 | The cursed spring water of Pandala trapped the soul of the first to fall in; whoever falls in now takes the look of the last soul trapped | [[Pandala]] | The water imprisons souls | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk about the cursed springs, speaker without a name ([DOFUS](https://www.dofus.com/)) |
-| 30 | The Pandikazes’ first rule is no Dofus on Pandala; one says the eggs sow violence wherever they are, and it is the greedy adventurers who should be wiped out | [[Pandala]], [[Dofus]] | The violence that follows the eggs | MMO present | official | DOFUS 1.24 (July 2008) game text, talks of a Pandikaze, speaker without a name ([DOFUS](https://www.dofus.com/)) |
+| 25 | Narber the Merchant and Shaman Surivitna say that wearing a Pandawa headpiece on Pandala without being a Pandala Pandawa gives the illness called Pandrista | [[Pandala]] | Wearing the headpiece as an outsider | MMO present | official | DOFUS 1.24 (July 2008) game text, a talk about the headpiece, said by Narber the Merchant and Shaman Surivitna in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
+| 26 | The master of Aerdala boasts that infecting the Pandawa headpieces with the germs of Pandrista was a brilliant idea | [[Pandala]] | So that adventurers fall ill | MMO present | official | DOFUS 1.24 (July 2008) game text, a muttered talk, said by Master of Aerdala in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
+| 27 | Flowarawa the Merchant says the Grandapan’s advisers plan to flood the shops of the world with cheap goods made on Pandala while old Pandawa values are lost | [[Pandala]], [[Grandapan]] | Unknown | MMO present | official | DOFUS 1.24 (July 2008) game text, a talk about the advisers, said by Flowarawa the Merchant in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
+| 28 | Nobody may go near the Dofus receptacle: it draws fierce monsters that guard it, though the Grandapan counts it as a visitor attraction | [[Pandala]], [[Grandapan]] | The object attracts the monsters | MMO present | official | DOFUS 1.24 (July 2008) game text, a talk about the receptacle, said by Guard Zify Erwood in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
+| 29 | The cursed spring water of Pandala trapped the soul of the first to fall in; whoever falls in now takes the look of the last soul trapped | [[Pandala]] | The water imprisons souls | Unknown | official | DOFUS 1.24 (July 2008) game text, a talk about the cursed springs, said by Swindlewa the Merchant in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
+| 30 | The Pandikazes’ first rule is no Dofus on Pandala; one says the eggs sow violence wherever they are, and it is the greedy adventurers who should be wiped out | [[Pandala]], [[Dofus]] | The violence that follows the eggs | MMO present | official | DOFUS 1.24 (July 2008) game text, talks of a Pandikaze, said by Pandikaze Chief in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
 | 31 | The Pandikazes sabotaged the bridge that led to the peninsula of Pandala | [[Pandala]] | Unknown | MMO present | official | DOFUS 1.24 (July 2008) game text, a talk at the broken bridge, speaker without a name ([DOFUS](https://www.dofus.com/)) |
 | 32 | A smith says an old scroll found in the ruins after the island's transformation explains katana forging and speaks of an indestructible blade | a speaker without a name | Unknown | Found after the island's transformation | reported | [DOFUS quest dialogue: Yonkwa: Path of the Sabre](https://dofuswiki.fandom.com/wiki/Yonkwa%3A_Path_of_the_Sabre) (game text copied on the Dofus Wiki) |
 
@@ -110,3 +123,10 @@ None found.
 - [DOFUS quest dialogue: Requiem for a Yokai](https://dofuswiki.fandom.com/wiki/Requiem_for_a_Yokai) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: The Dofus Receptacle](https://dofuswiki.fandom.com/wiki/The_Dofus_Receptacle) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: Yonkwa: Path of the Sabre](https://dofuswiki.fandom.com/wiki/Yonkwa%3A_Path_of_the_Sabre) (game text copied on the Dofus Wiki)
+- DOFUS 1.24 (July 2008) game text, a talk about the headpiece, said by Narber the Merchant and Shaman Surivitna in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))
+- DOFUS 1.24 (July 2008) game text, a muttered talk, said by Master of Aerdala in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))
+- DOFUS 1.24 (July 2008) game text, a talk about the advisers, said by Flowarawa the Merchant in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))
+- DOFUS 1.24 (July 2008) game text, a talk about the receptacle, said by Guard Zify Erwood in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))
+- DOFUS 1.24 (July 2008) game text, a talk about the cursed springs, said by Swindlewa the Merchant in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))
+- DOFUS 1.24 (July 2008) game text, talks of a Pandikaze, said by Pandikaze Chief in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))
+- DOFUS 2.7.6 (August 2012), list of areas and their music (game files, no web page)

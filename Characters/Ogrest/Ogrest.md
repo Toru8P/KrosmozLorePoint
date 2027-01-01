@@ -22,6 +22,8 @@ in_dofus: not checked
 
 > [[Ogrest]] is the only known ogre of the [[World of Twelve]]. [[Otomai]] made him, and his grief flooded the world and opened the Era of Wakfu.
 
+*Read in: [Русский](<../../Translations/ru/Ogrest (ru).md>)*
+
 ## Profile
 
 | | |

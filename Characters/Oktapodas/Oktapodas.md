@@ -39,6 +39,14 @@ in_dofus: not checked
 | Powers | Command of sea creatures |
 | Appears in | [[DOFUS (MMORPG)]] |
 
+## In the games
+
+| The god in a book of DOFUS |
+|---|
+| ![Oktapodas, painted for a book in DOFUS](<Oktapodas - DOFUS painting.webp>) |
+
+*Picture: DOFUS 2.7.6, August 2012, © Ankama. Not under the vault's license. A page of the book “OKTAPODAS” in the game.*
+
 ## Story
 
 He is honoured as a divine [[Kraloves|Kralove]] and technomage. Machines like the Protoflex come from the time when the [[Foggernauts]] split over believing in him.

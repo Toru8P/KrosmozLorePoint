@@ -4,7 +4,7 @@ type: generated
 ---
 # World of Twelve Sources
 
-Every work set in the World of Twelve, with a link to its specification. Canon level: main 27, side 49, unclear 23, parody 7. The canon level is our reading unless the note names an official statement.
+Every work set in the World of Twelve, with a link to its specification. Canon level: main 27, side 49, unclear 23, parody 8. The canon level is our reading unless the note names an official statement.
 
 *Written by `_tools/build_vault.py`. Change the notes, not this page.*
 
@@ -47,6 +47,7 @@ Every work set in the World of Twelve, with a link to its specification. Canon l
 | 2011-10-26 | [[Boufbowl (video game)]] | Boufbowl | video game | side | Unknown | Free browser game about Gobbowl, released in October 2011 and closed in 2014. | Unknown |
 | 2011-10-27 | [[Wakfu The Series (comic)]] | Wakfu, la Série | comic | side | Era of Wakfu, during the search for Yugo's family | Five albums of new adventures of the Brotherhood, the official comic of the TV series. | Unknown |
 | 2011-11 | [[Wakfu The Adventure Game]] | Wakfu, le jeu d'aventures | board game | unclear | Unknown | Board game of 2011 in which the heroes of the Wakfu series solve seven tasks together. | Unknown |
+| 2011-12-13 | [[DOFUS in Russian (Mail.Ru)]] | Unknown | mmorpg | parody | The same as DOFUS at that time | The official Russian text of DOFUS, full of jokes for Russian players. Good to know, but no proof for the lore. | Unknown |
 | 2012 | [[Krosmaster]] | Krosmaster | board game | unclear | Outside time: the fighters come from all eras | Collectible miniatures battle game designed by Tot and Jérôme Peschard. | Unknown |
 | 2012 | [[Krosmaster Arena]] | Krosmaster Arena | video game | unclear | Unknown | Online version of the Krosmaster figurine game. | Unknown |
 | 2012-02-29 | [[WAKFU (MMORPG)]] | Wakfu | mmorpg | main | 969 to 977 (Krosmoz wiki infobox) | Ankama's online game of the Era of Wakfu, after Ogrest's Chaos. | https://www.wakfu.com |

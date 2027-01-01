@@ -8,8 +8,8 @@ name_es: "Sumens"
 name_de: "Sumens"
 name_pt: "Sumens"
 name_ja:
-name_ru: "Саменс"
-name_ru_from: "game"
+name_ru: "Саменс / Сумен"
+name_ru_from: "game / mail.ru"
 kind: other
 status: unknown
 era: "Age of the Dofus"
@@ -56,6 +56,8 @@ in_dofus: named
 | 8 | The tale says Sumens broke the jewel to calm the other Dopples and placed the two dead ones in the sky as a sign | [[Sumens]] | To pay for the accident and honour the victims | Unknown | official | [DOFUS book: Dopples](https://api.dofusdb.fr/documents/324) (DOFUS book, via DofusDB) |
 | 9 | A speaker without a name says Sha, Meridia of Digestion, got angry at Sumens and left Sumens at the mercy of Aisk, despite Enutrof's objections | Sha, [[Sumens]], Aisk, [[Enutrof (god)\|Enutrof]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Offering for Sha](https://dofuswiki.fandom.com/wiki/Offering_for_Sha) (game text copied on the Dofus Wiki) |
 | 10 | Shush Tercesasti says Bontarian renegades revealed that Maimane gave Sumens two statuettes, symbols of mankind's good and evil, with great power | [[Sumens]], [[Maimane]] | Unknown | Unknown | reported | [DOFUS quest dialogue: Apprenticeship: Dark Spy](https://dofuswiki.fandom.com/wiki/Apprenticeship%3A_Dark_Spy) (game text copied on the Dofus Wiki) |
+| 11 | The Protectors of both cities set free the powers of the two statuettes of Sumens, and lost control of them. Each city believed it held both real ones; the one Bonta had stolen was only a copy | [[Sumens]], [[Bonta]], [[Brakmar]] | Each city wanted to use the powers | Unknown | official | DOFUS 2.7.6 (August 2012) game text, talk of Ebru Of El (only in the French text) (game files, no web page) |
+| 12 | Brakmar looks for the second statuette in the Tofu House | [[Sumens]], [[Brakmar]] | It already holds one | Unknown | official | DOFUS 2.7.6 (August 2012) game text, talk of Shush Tercesasti (game files, no web page) |
 
 ## Documents
 
@@ -95,3 +97,5 @@ None found.
 - [DOFUS book: Dopples](https://api.dofusdb.fr/documents/324) (DOFUS book, via DofusDB)
 - [DOFUS quest dialogue: Offering for Sha](https://dofuswiki.fandom.com/wiki/Offering_for_Sha) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: Apprenticeship: Dark Spy](https://dofuswiki.fandom.com/wiki/Apprenticeship%3A_Dark_Spy) (game text copied on the Dofus Wiki)
+- DOFUS 2.7.6 (August 2012) game text, talk of Ebru Of El (only in the French text) (game files, no web page)
+- DOFUS 2.7.6 (August 2012) game text, talk of Shush Tercesasti (game files, no web page)

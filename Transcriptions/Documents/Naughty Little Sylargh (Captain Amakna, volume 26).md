@@ -22,7 +22,7 @@ summary: "Captain Amakna falls into the trap of an Imp who wants the metal of hi
 
 ## What it is
 
-Volume 26 of a popular series of novels about [[Captain Amakna]]. The head of the Amakna Library sent this copy to "Mister S." after an order of 26 Septangel 550. It is a novel, so its story is not proof.
+Volume 26 of a popular series of novels about [[Captain Amakna]]. The head of the Amakna Library sent this copy to "Mister S." after an order of 26 Septangel 550. In DOFUS 2.7.6 (August 2012) the same letter is dated 26 Septangel 551. It is a novel, so its story is not proof.
 
 ## What it tells
 

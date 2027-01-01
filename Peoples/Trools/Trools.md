@@ -8,8 +8,8 @@ name_es:
 name_de:
 name_pt:
 name_ja:
-name_ru: "Трули"
-name_ru_from: "game"
+name_ru: "Трули / Трооль"
+name_ru_from: "game / mail.ru"
 kind: race
 era:
 first_seen:

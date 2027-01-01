@@ -8,8 +8,8 @@ name_es:
 name_de:
 name_pt:
 name_ja:
-name_ru: "Кра"
-name_ru_from: "game"
+name_ru: "Кра / Кул"
+name_ru_from: "game / mail.ru"
 kind: "god"
 status: "alive"
 era: "Creation"
@@ -52,6 +52,12 @@ in_dofus: named
 | ![The singing head of Cra in Waven](<Cra (god) - Waven singing head model.webp>) | ![Cra in Waven, with a Shushu in control of her](<Cra (god) - Waven model.webp>) | ![Cra's portrait in Waven](<Cra (god) - Waven dialogue.webp>) | ![Cra in Waven, as a floating head](<Cra (god) - Waven look 2.webp>) |
 
 *Pictures: Waven, © Ankama. Not under the vault's license. The models were put together from the game's files.*
+
+| The god in the book of the class in DOFUS |
+|---|
+| ![Cra, painted for the book of the class in DOFUS](<Cra (god) - DOFUS painting.webp>) |
+
+*Picture: DOFUS 2.7.6, August 2012, © Ankama. Not under the vault's license. A page of the book “CRA” in the game.*
 
 ## Story
 

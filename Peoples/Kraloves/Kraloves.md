@@ -8,8 +8,8 @@ name_es:
 name_de: 
 name_pt: 
 name_ja: 
-name_ru: "Краловы"
-name_ru_from: "game"
+name_ru: "Краловы / Сопрут"
+name_ru_from: "game / mail.ru"
 kind: creature family
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
@@ -66,6 +66,7 @@ In [[Krosmaga]] the player is a god and summons them with cards.
 | 4 | A Giant Kralove lair is a place to inspect | Unknown | Unknown | Unknown | official | [DOFUS quest step: Around About Done](https://api.dofusdb.fr/quest-steps/1534) (DOFUS quest, via DofusDB) |
 | 5 | The sailor Mobby Diqueriveurse sliced up the tentacles of the Giant Kralove of Moon Island, known for choking drunken sailors | Mobby Diqueriveurse (French) | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, descriptions of the items “Kralove Cutting Sword” and “Amulet of the Depths” ([DOFUS](https://www.dofus.com/)) |
 | 6 | Captain Machab gutted Grobill Dick (French), the great white Kralove, with a shovel | Captain Machab, Grobill Dick | Unknown | Unknown | official | DOFUS 1.24 (July 2008) game text, description of the item “Shovel Ijah” ([DOFUS](https://www.dofus.com/)) |
+| 7 | Many Sufokians keep a small Kralove in a jar and ask it before great decisions | People of Sufokia, [[Kraloves]] | The [[Foggernauts]] believe that Kraloves foretell the future | Present of the game | official | DOFUS 2.7.6 (August 2012) game text, description of the item “Forecasting Kralove” (game files, no web page) |
 
 ## Documents
 
@@ -100,3 +101,4 @@ None found.
 - [DOFUS book: Foggernauts' Steam](https://api.dofusdb.fr/documents/317) (DOFUS book, via DofusDB)
 - [DOFUS book: Oktapodas](https://api.dofusdb.fr/documents/318) (DOFUS book, via DofusDB)
 - KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))
+- DOFUS 2.7.6 (August 2012) game text, description of the item “Forecasting Kralove” (game files, no web page)

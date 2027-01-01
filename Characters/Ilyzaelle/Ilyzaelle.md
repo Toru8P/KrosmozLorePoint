@@ -55,6 +55,10 @@ As a young fighter she received the lance [[Noa]] from the dying centaur Khironi
 | 7 | Guards a portal to [[Externam]] at her belvedere on [[Frigost Island]] against the Brulemes | [[Ilyzaelle]] | She stopped [[Erzal]] opening a portal to the dead but was held there | Unknown | reported | [Krosmoz wiki FR: Ilyzaelle](https://krosmoz.fandom.com/fr/wiki/Ilyzaelle) |
 | 8 | A ghost of the Guard of the Day Without End says most of the dead guards have rallied to Ilyzaelle's cause and fight the spectres that invaded the barracks | [[Ilyzaelle]] | Unknown | Unknown | reported | [DOFUS quest dialogue: The Guard Does Not Surrender](https://dofuswiki.fandom.com/wiki/The_Guard_Does_Not_Surrender) (game text copied on the Dofus Wiki) |
 | 9 | A librarian says Ilyzaelle held Leorictus's funeral urn and, it is said, took it to the Heroes' Cemetery and placed it in the Royal Crypt | [[Ilyzaelle]], [[Leorictus]] | Unknown | After the death of Leorictus | reported | [DOFUS quest dialogue: Leng Plateau](https://dofuswiki.fandom.com/wiki/Leng_Plateau) (game text copied on the Dofus Wiki) |
+| 10 | Challenged the demon [[Esra'Ruoy'Dnim\|Uk'Not'Allag]] to a duel. When he was no longer sure to win, he called his lieutenant Ku'Tan, and the two beat Ilyzaelle | [[Ilyzaelle]], [[Esra'Ruoy'Dnim\|Uk'Not'Allag]], Ku'Tan | To end what the demon did in [[Amakna]] | During the invasion of Amakna | official | DOFUS 2.7.6 (August 2012) game text, talk of Shika Ingalsse (only in the French text) (game files, no web page) |
+| 11 | Magus Ax finds the soul of Ilyzaelle on an astral journey. It is very weak and says that it is held in an ethereal prison; Uk'Not'Allag gave the key to one of his servants | [[Ilyzaelle]], [[Ax\|Magus Ax]] | The demon had locked Ilyzaelle away | Unknown | official | DOFUS 2.7.6 (August 2012) game text, talk of Magus Ax (only in the French text) (game files, no web page) |
+| 12 | Steward San Lavalss saw demons lead a being of light under the water of the Kawaii River. Only one demon came back up | Steward San Lavalss, probably [[Ilyzaelle]] (our reading, the talk gives no name) | Unknown | When the steward was a child | official | DOFUS 2.7.6 (August 2012) game text, talk of Steward San Lavalss (only in the French text) (game files, no web page) |
+| 13 | The key to the prison may be a statuette that looks like a small Bworky. The Legendary Crackler took it about a century ago for a dwarf of its own kind and swore to protect it | The Legendary Crackler, [[Ilyzaelle]] | Nobody knew then what it was for | About a century ago | official | DOFUS 2.7.6 (August 2012) game text, talk of Shika Ingalsse (game files, no web page) |
 
 ## Documents
 
@@ -93,3 +97,7 @@ None found.
 - [JeuxOnline: update 2.43](https://dofus.jeuxonline.info/actualite/53195/maj-243-ilyzaelle-dofus-ivoire)
 - [DOFUS quest dialogue: The Guard Does Not Surrender](https://dofuswiki.fandom.com/wiki/The_Guard_Does_Not_Surrender) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: Leng Plateau](https://dofuswiki.fandom.com/wiki/Leng_Plateau) (game text copied on the Dofus Wiki)
+- DOFUS 2.7.6 (August 2012) game text, talk of Shika Ingalsse (only in the French text) (game files, no web page)
+- DOFUS 2.7.6 (August 2012) game text, talk of Magus Ax (only in the French text) (game files, no web page)
+- DOFUS 2.7.6 (August 2012) game text, talk of Steward San Lavalss (only in the French text) (game files, no web page)
+- DOFUS 2.7.6 (August 2012) game text, talk of Shika Ingalsse (game files, no web page)

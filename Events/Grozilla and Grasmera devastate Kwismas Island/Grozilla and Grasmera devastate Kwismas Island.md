@@ -41,14 +41,20 @@ summary: "The two dragons terrorise the Dreggon Peninsula and wreck parts of Kwi
 
 ## Why it is at this place in the timeline
 
-The DOFUS devblog gives 649.
+The DOFUS devblog gives 649. People in the game say 639: see [[Year the two dragons wrecked Kwismas Island]].
 
 ## Facts
 
 | # | What | Who | Why | When | Status | Source |
 |---|---|---|---|---|---|---|
 | 1 | The dragons settle in the old volcano of [[Vulkania]], opened to visitors each summer | [[Grozilla]], [[Grasmera]] | Driven off the mainland | After 649 | official | [DOFUS devblog: A Guide to the Wonders of Vulkania](https://www.dofus.com/en/mmorpg/news/devblog/tickets/160316-guide-wonders-vulkania) |
+| 2 | Three people of the island speak of the year 639: the two dragons came then, and there was an explosion in Descendre 639. All the goblimps fled | Mary Kwismas, Carol Kwismas, Scooger | Unknown | 639 | official | DOFUS 2.7.6 (August 2012) game text, talks of Mary Kwismas, Carol Kwismas and Scooger (game files, no web page) |
 
 ## Names and translations
 
 None found.
+
+## Sources
+
+- [DOFUS devblog: A Guide to the Wonders of Vulkania](https://www.dofus.com/en/mmorpg/news/devblog/tickets/160316-guide-wonders-vulkania)
+- DOFUS 2.7.6 (August 2012) game text, talks of Mary Kwismas, Carol Kwismas and Scooger (game files, no web page)

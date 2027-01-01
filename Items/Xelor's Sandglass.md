@@ -4,8 +4,8 @@ type: item
 aliases: []
 name_en: "Xelor's Sandglass"
 name_fr: "Sablier de Xélor"
-name_ru: 
-name_ru_from: 
+name_ru: "Песочные часы Скелора"
+name_ru_from: "mail.ru"
 kind: "Tool"
 work: "[[WAKFU (MMORPG)]]"
 when: "Unknown"

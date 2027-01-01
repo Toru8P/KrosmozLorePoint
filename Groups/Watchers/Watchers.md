@@ -51,7 +51,7 @@ They were Lost ones who found their way again. The first generation took the nam
 | 10 | Jullier says a time paradox like running into oneself could very likely rip space-time; Watchers are meant to guard the Continuum, not cause incidents | [[Jullier]] | Unknown | Unknown | reported | [DOFUS quest dialogue: The Root of All Evil](https://dofuswiki.fandom.com/wiki/The_Root_of_All_Evil) (game text copied on the Dofus Wiki) |
 | 11 | Know that a disaster will come on a fixed date: endless seas and no land. To give the islands a future, they keep things outside space and time and strengthen the islands | [[Watchers]] | The disaster cannot be stopped | MMO present | official | WAKFU 1.80 game text, talk about the plan of the Watchers ([WAKFU](https://www.wakfu.com/)) |
 | 12 | The Plagues can travel through time too, which is the greatest danger to the Watchers' plan | [[Watchers]] | Unknown | MMO present | official | WAKFU 1.80 game text, talk about the plan of the Watchers ([WAKFU](https://www.wakfu.com/)) |
-| 13 | A speaker without a name says the god Xelor named them Watcher of Time; this Watcher must keep an eye on the clocks and may only relax just before each hour | [[Xelor (god)]], [[Watchers]] | The Divine Clock seems to be going wrong | MMO present | official | DOFUS 1.24 (July 2008) game text, talks of a Watcher of Time, speaker without a name ([DOFUS](https://www.dofus.com/)) |
+| 13 | Henual says the god Xelor named them Watcher of Time; this Watcher must keep an eye on the clocks and may only relax just before each hour | [[Xelor (god)]], [[Watchers]] | The Divine Clock seems to be going wrong | MMO present | official | DOFUS 1.24 (July 2008) game text, talks of a Watcher of Time, said by Henual in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/)) |
 
 ## Documents
 
@@ -89,3 +89,4 @@ None found.
 - WAKFU 1.80 game text, talk of Pandora and a talk about Watchers ([WAKFU](https://www.wakfu.com/))
 - [DOFUS quest dialogue: Who Watches the Watchers?](https://dofuswiki.fandom.com/wiki/Who_Watches_the_Watchers%3F) (game text copied on the Dofus Wiki)
 - [DOFUS quest dialogue: The Root of All Evil](https://dofuswiki.fandom.com/wiki/The_Root_of_All_Evil) (game text copied on the Dofus Wiki)
+- DOFUS 1.24 (July 2008) game text, talks of a Watcher of Time, said by Henual in DOFUS 2.7.6 (August 2012) ([DOFUS](https://www.dofus.com/))

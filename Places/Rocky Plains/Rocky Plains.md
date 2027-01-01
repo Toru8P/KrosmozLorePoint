@@ -9,7 +9,7 @@ name_de:
 name_pt:
 name_ja:
 name_ru: "Скалистые равнины"
-name_ru_from: "ours"
+name_ru_from: "ours, mail.ru"
 kind: region
 era: "Age of the Dofus"
 first_seen: "[[DOFUS (MMORPG)]]"
@@ -34,6 +34,14 @@ summary: "Rocky land of Cracklers with a cobalt mine"
 ## Description and history
 
 The Rocky Plains mine of the Bontarian Mining Company sought cobalt. After a war it was reopened after decades.
+
+## Music
+
+Which music DOFUS played here in August 2012. The files give the tunes no titles, so each one is named after its places.
+
+| Where | Length | Also heard in |
+|---|---|---|
+| The whole area | 3:36 | All of the [[Cania Plains]] |
 
 ## Facts
 
@@ -68,3 +76,4 @@ None found.
 - [DOFUS book: How to Travel Without Ever Losing Your Way](https://api.dofusdb.fr/documents/128) (DOFUS book, via DofusDB)
 - [DOFUS book: Safety Instructions](https://api.dofusdb.fr/documents/791) (DOFUS book, via DofusDB)
 - [DOFUS book: Zabelle's Tale – Chapter 7](https://api.dofusdb.fr/documents/780) (DOFUS book, via DofusDB)
+- DOFUS 2.7.6 (August 2012), list of areas and their music (game files, no web page)

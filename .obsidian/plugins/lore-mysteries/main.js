@@ -102,7 +102,7 @@ const WORDS = {
   'When': ['Quand', 'Когда'],
   'Source': ['Source', 'Источник'],
   'Or let luck decide': ['Ou laissez faire le hasard', 'Или доверьтесь случаю'],
-  'The notes themselves are in English.': ['Les notes elles-mêmes sont en anglais.', 'Сами заметки на английском.'],
+  'Most notes are in English.': ['La plupart des notes sont en anglais.', 'Большинство заметок на английском.'],
   'Sources disagree': ['Sources en désaccord', 'Разные версии'],
   'Year unknown': ['Année inconnue', 'Год неизвестен'],
   'Lore mysteries': ['Mystères du lore', 'Загадки лора'],
@@ -757,6 +757,7 @@ class MysteriesView extends ItemView {
     const notes = [];
     let step = 0;
     for (const f of vault.getMarkdownFiles()) {
+      if (f.path.startsWith('Translations/')) continue; // the same facts in another language
       const fm = (mc.getFileCache(f) || {}).frontmatter || {};
       const wanted = MENTIONS.includes(f.path.split('/')[0]) || PEOPLE.includes(f.path.split('/')[0]);
       notes.push({ path: f.path, fm, text: wanted ? await vault.cachedRead(f) : '' });
@@ -964,7 +965,7 @@ class MysteriesView extends ItemView {
   drawBoard(root) {
     root.createEl('h2', { text: tr('What is still unsolved?') });
     root.createEl('p', { cls: 'lm-soft', text: tr('Pick a shelf, search a name or press Surprise me. You see the evidence and decide for yourself what to believe.') });
-    if (lang !== 'en') root.createEl('p', { cls: 'lm-soft', text: tr('The notes themselves are in English.') });
+    if (lang !== 'en') root.createEl('p', { cls: 'lm-soft', text: tr('Most notes are in English.') });
     const shelf = (parent, key) => {
       const count = this.index ? this.index.shelves[key].length : null;
       const b = parent.createEl('button', { cls: `lm-shelf is-${key}` });
