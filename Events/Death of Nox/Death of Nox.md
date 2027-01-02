@@ -48,6 +48,7 @@ It is in the closing scene of the last episode of season 1, which the wikis date
 | 3 | It happens near the graves of his wife and children | [[Nox]] | Unknown | After the time rewind | reported | [Wakfu wiki: Grougaloragran](https://wakfu.fandom.com/wiki/Grougaloragran) |
 | 4 | The last scene shows his empty clothing and mask lying on the graves | [[Nox]] | Unknown | End credits of S1E26 | reported | [TV Tropes: Mount Zinit recap](https://tvtropes.org/pmwiki/pmwiki.php/Recap/WakfuS1E26MountZinit) |
 | 5 | [[Nox]] dies | [[Nox]] | Unknown | 981 | official | [Ankama timeline board, photo 6](https://wakfu.fandom.com/zh/wiki/Timeline) |
+| 6 | [[Nox]] turns to ashes on the graves of his family, in a scene after the end credits | [[Nox]] | Unknown | After the time rewind | staff | [Ankama's 25th anniversary show, 9:21](https://www.youtube.com/watch?v=u7s_nDTlBVQ&t=561s) |
 
 ## Names and translations
 
@@ -77,3 +78,4 @@ None found.
 - [Wikipedia: Wakfu (TV series)](https://en.wikipedia.org/wiki/Wakfu_(TV_series)): his body turns to dust
 - [Wakfu wiki: Grougaloragran](https://wakfu.fandom.com/wiki/Grougaloragran): the place
 - [[Ankama timeline board]], photo 6: the year
+- [Ankama's 25th anniversary show](https://www.youtube.com/watch?v=u7s_nDTlBVQ), see [[Ankama Live - The Last Call, 25 years of Ankama]]

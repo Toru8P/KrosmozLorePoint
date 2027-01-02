@@ -92,6 +92,7 @@ in_dofus: not checked
 | 8 | [[Alibert]] is the Clan Member for the whole region of [[Emelka]], besides running his inn and raising little [[Yugo]] | [[Alibert]], [[Yugo]] | Unknown | MMO present | official | WAKFU 1.55 game text, text of a mercenary contract in Emelka. 1.80 no longer has this text ([WAKFU](https://www.wakfu.com/)) |
 | 9 | Hangs up his shovel, as Goss puts it: he gives up everything to raise the child, and rebuilds a ruined house as his inn | [[Alibert]], [[Yugo]] | [[Grougaloragran]] has given him the child | After he gets the child | staff | [Making Of Wakfu, book 1, page 25](https://archive.org/details/artbook-wakfu-01-1), comment by Goss |
 | 10 | Was going to be turned into a bush at the end of the second episode. The makers wanted something stronger and let him age instead | [[Alibert]], Goss | He needed a reason not to go with [[Yugo]] | Real world, before 2009 | staff | [Making Of Wakfu, book 1, page 110](https://archive.org/details/artbook-wakfu-01-1), comment by Goss |
+| 11 | Once had a lover called Gustavio | [[Alibert]], Gustavio | Unknown | In the past | staff | [Ankama's 25th anniversary show, 15:41](https://www.youtube.com/watch?v=u7s_nDTlBVQ&t=941s), a quiz on Ankama's webtoons |
 
 ## Dialogues
 
@@ -136,3 +137,4 @@ None found.
 - [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes): episodes
 - KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))
 - [Making Of Wakfu, books 1 and 2, scans](https://archive.org/details/artbook-wakfu-01-1)
+- [Ankama's 25th anniversary show](https://www.youtube.com/watch?v=u7s_nDTlBVQ), see [[Ankama Live - The Last Call, 25 years of Ankama]]

@@ -165,7 +165,7 @@ That the two scenes belong to book 3 is our conclusion. No record says it in wor
 - What became of the gods: [[Waven - Cra is carried off]], [[Waven - Ruel finds Enutrof in a chest]], [[Waven - Mirage is unmasked]], [[Waven - Joris shows the sleeping Bontarians]].
 - The nations after the flood: [[Astrub]], [[Bonta]], [[Brakmar]] with the [[Cult of the Chest-King]], [[Amakna]] and [[Albuera]].
 
-It was first called Dofus 3 and Dofus Cube while being made.
+It was first called Dofus 3 and Dofus Cube while being made. The name Dofus Cube came from its look, which was to be made of cubes ([Ankama's 25th anniversary show, 17:23](https://www.youtube.com/watch?v=u7s_nDTlBVQ&t=1043s)).
 
 ## Classes
 

@@ -43,7 +43,7 @@ A painter is called to paint Queen [[Ephedra]]. We know only the announcement an
 
 ## What it adds to the lore
 
-Unknown, until somebody has read it. What the games say about the armour stands on the page of [[Cire Momore]].
+Unknown, until somebody has read it. Ankama says that one of its webtoons shows who hides under the armour, but not which one ([Ankama's 25th anniversary show, 15:28](https://www.youtube.com/watch?v=u7s_nDTlBVQ&t=928s)): a princess called Lysmée. A DOFUS book gives Queen [[Ephedra]] a daughter called Lysmea. What the games say about the armour stands on the page of [[Cire Momore]].
 
 ## Parts
 
@@ -63,6 +63,7 @@ None found.
 
 ## Sources
 
+- [Ankama's 25th anniversary show](https://www.youtube.com/watch?v=u7s_nDTlBVQ), see [[Ankama Live - The Last Call, 25 years of Ankama]]
 - [Allskreen on X, announcement of the webtoon for 17 May 2023](https://x.com/allskreen/status/1651594608860622850)
 - [Allskreen, page of the webtoon](https://www.allskreen.com/webtoon/episode/1887)
 - [Allskreen on LinkedIn, article about Lance Dur, with the number of episodes](https://fr.linkedin.com/pulse/lance-dur-s%C3%A9rie-jeunesse-masterclass-vieillesse-allskreen)

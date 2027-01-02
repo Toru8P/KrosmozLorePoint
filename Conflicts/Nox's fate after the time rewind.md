@@ -8,7 +8,7 @@ version_a: "He dies: turns to dust at the graves of his family, shown in the clo
 source_a: "[TV Tropes: Mount Zinit recap](https://tvtropes.org/pmwiki/pmwiki.php/Recap/WakfuS1E26MountZinit)"
 version_b: "He teleports away and his fate is left open"
 source_b: "[Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes)"
-official_answer: "None found"
+official_answer: "He turns to ashes on the graves of his family, says the quiz of [Ankama's 25th anniversary show, 9:21](https://www.youtube.com/watch?v=u7s_nDTlBVQ&t=561s)"
 suggestion: "Both, one after the other: he leaves, then dies. The short summaries stop too early. Watch the end credits of S1E26."
 ruling: open
 ruling_note: ""
@@ -29,6 +29,10 @@ Two readings of the end of season 1.
 ## Version B
 
 [Wikipedia: List of Wakfu episodes](https://en.wikipedia.org/wiki/List_of_Wakfu_episodes) ends with [[Yugo]] sparing him and Nox leaving in despair.
+
+## What Ankama says
+
+In December 2026 a quiz in [Ankama's 25th anniversary show, 9:21](https://www.youtube.com/watch?v=u7s_nDTlBVQ&t=561s) asked for the end of [[Nox]]. The right answer: he turns to ashes on the graves of his family. See [[Ankama Live - The Last Call, 25 years of Ankama]].
 
 ## Possible explanations
 

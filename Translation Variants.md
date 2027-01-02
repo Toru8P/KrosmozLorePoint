@@ -417,7 +417,7 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[Chibi]] | Chibi | Чиби | ours | - | - |
 | [[Chokao]] | ? | ? | - | - | - |
 | [[Chomper]] | Grignoteur | ? | - | - | yes |
-| [[Cire Momore]] | Cire Momore | ? | - | - | - |
+| [[Cire Momore]] | Cire Momore | ? | - | - | yes |
 | [[Claudia]] | Claudia | ? | - | - | yes |
 | [[Cleophee]] | Cléophée | Клеофина | dub | - | yes |
 | [[Clustus Sheran Sharm]] | Clustus Sheran Sharm | Клустус Шеран Шарм | game | - | - |
@@ -493,7 +493,7 @@ Every name in English, French and Russian. **?** = no source found yet. **Russia
 | [[Empress Galantine]] | Impératrice Galantine | ? | - | - | yes |
 | [[Eniripsa (god)]] | Eniripsa | Энирипса / Анирипса | game / mail.ru | - | - |
 | [[Enutrof (god)]] | Enutrof | Энутроф / Кладопат | game / mail.ru | - | - |
-| [[Ephedra]] | Éphèdre | ? | - | - | - |
+| [[Ephedra]] | Éphèdre | ? | - | - | yes |
 | [[Eratz]] | Eratz le Revendicateur | Эратц | ours | - | - |
 | [[Ereziah Melkewel]] | Ereziah Melkewel | Эрезия Мелкевел | ours | - | - |
 | [[Ergo]] | Ergo | ? | - | - | yes |

@@ -50,6 +50,8 @@ Players explore [[Amakna]], [[Bonta]], [[Brakmar]], [[Astrub]], [[Frigost Island
 
 History of [[Astrub]], [[Bonta]], [[Brakmar]], [[Allister]], [[Frigost Island]], [[Pandala]] and the Protectors, told in in-game books and quests.
 
+Before it was called DOFUS, the game had the names Arty Slot: Duel, Arty's World and Sortilej ([Ankama's 25th anniversary show, 48:24](https://www.youtube.com/watch?v=u7s_nDTlBVQ&t=2904s)). The first area added after the release was [[Moon Island]] ([Ankama's 25th anniversary show, 50:49](https://www.youtube.com/watch?v=u7s_nDTlBVQ&t=3049s)).
+
 ## Parts
 
 | # | Title (EN) | Title (FR) | Released | What happens | Links |
@@ -77,4 +79,5 @@ History of [[Astrub]], [[Bonta]], [[Brakmar]], [[Allister]], [[Frigost Island]],
 ## Sources
 
 - [DofusDB documents](https://api.dofusdb.fr/documents/128): book texts read
+- [Ankama's 25th anniversary show](https://www.youtube.com/watch?v=u7s_nDTlBVQ), see [[Ankama Live - The Last Call, 25 years of Ankama]]
 - [Wikipedia search result](https://Www.wikipedia.org/wiki/Dofus): release year (search summary only)

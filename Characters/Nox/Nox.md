@@ -132,6 +132,8 @@ For about two centuries he gathered wakfu with [[Noxines]] and machines, drained
 | 51 | His mind begins to crumble after he has met a dragon. From then on he thinks of nothing else | [[Nox]], [[Grougaloragran]] | He wants to find the dragon again | Before 981 | staff | [Making Of Wakfu, book 1, page 24](https://archive.org/details/artbook-wakfu-01-1), comment by Goss |
 | 52 | Takes in the energy he needs to live through a key. It does not work well, so he swallows the [[Wakfu]] that the [[Noxines]] bring him | [[Nox]] | Unknown | Before 981 | staff | [Making Of Wakfu, book 1, page 82](https://archive.org/details/artbook-wakfu-01-1), comment by Goss |
 | 53 | Was going to have his Crawlies with him when he first faces the heroes. The makers left them out, because he might look weak | [[Nox]], Goss | To show him as strong | Real world, before 2009 | staff | [Making Of Wakfu, book 1, page 108](https://archive.org/details/artbook-wakfu-01-1), comment by Goss |
+| 54 | Trapped real adventurers and turned them into puppets | [[Nox]], adventurers without a name | Unknown | Unknown | staff | [Ankama's 25th anniversary show, 15:44](https://www.youtube.com/watch?v=u7s_nDTlBVQ&t=944s), a quiz on Ankama's webtoons |
+| 55 | Turns to ashes on the graves of his family. Ankama's quiz says that the scene was cut from the TV broadcast and shown in an artbook. Lich, who helped with the quiz, says that it is also in season 1, after the end credits | [[Nox]] | Unknown | 981 | staff | [Ankama's 25th anniversary show, 9:21](https://www.youtube.com/watch?v=u7s_nDTlBVQ&t=561s) |
 
 ## Documents
 
@@ -185,3 +187,4 @@ None found.
 - KROSMAGA, the cards and the models in the files of the game ([KROSMAGA](https://store.steampowered.com/app/609940/))
 - [Wakfu novel 4, L'Eau et la Glace](https://archive.org/details/wakfu-romans)
 - [Making Of Wakfu, book 1, page 16](https://archive.org/details/artbook-wakfu-01-1)
+- [Ankama's 25th anniversary show](https://www.youtube.com/watch?v=u7s_nDTlBVQ), see [[Ankama Live - The Last Call, 25 years of Ankama]]

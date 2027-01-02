@@ -48,7 +48,9 @@ Queen [[Zabelle]] Sheran Sharm of [[Bonta]], keeper of the Ebony Dofus, seeks to
 
 - [[Bonta]] under Zabelle Sheran Sharm.
 - Older [[Joris Jurgen]] and Khan Karkass.
-- Episodes are named after dishes.
+- Episodes are named after dishes. [[Tot]] filmed himself cooking each one, so that the Japanese team could draw it ([Ankama's 25th anniversary show, 6:53](https://www.youtube.com/watch?v=u7s_nDTlBVQ&t=413s)).
+
+**30 or 35 years after the film:** Pauline of Ankama says 30. Zaki, a guest in the same show, says that 30 was the plan and that the anime made it 35 ([Ankama's 25th anniversary show, 2:21:15](https://www.youtube.com/watch?v=u7s_nDTlBVQ&t=8475s)). This page keeps 30, because only a guest gives the other number.
 
 ## Parts
 
@@ -97,4 +99,5 @@ None found.
 - [French Wikipedia, Welsh & Shedar](https://fr.wikipedia.org/wiki/Welsh_%26_Shedar)
 - [Krosmoz wiki (FR), Welsh & Shedar](https://krosmoz.fandom.com/fr/wiki/Welsh_%26_Shedar)
 - [Ankama: Welsh & Shedar](https://www.ankama.com/fr/animations/welsh-shedar): official synopsis, naming the dragon that destroys the village only as a black dragon
+- [Ankama's 25th anniversary show](https://www.youtube.com/watch?v=u7s_nDTlBVQ), see [[Ankama Live - The Last Call, 25 years of Ankama]]
 - [Ankama Animations: Welsh & Shedar](https://www.ankama.com/en/animations/project-welsh-shedar): names the black dragon Asalar; 12 episodes of 26 minutes

@@ -4,7 +4,7 @@ type: generated
 ---
 # Source Links
 
-Every web page that the notes cite: 3148 pages on 170 sites. Click a page to open it, or a note to see what was taken from it. Look here first to see whether a site was used before. *Kind*: `Ankama` = a site of the publisher, `staff blog` = Tot's own blog, `fan site` = has a note in `Community/`, `not used` = a site we chose not to use, `other` = not sorted by us. For the works themselves see [[World of Twelve Sources]].
+Every web page that the notes cite: 3175 pages on 170 sites. Click a page to open it, or a note to see what was taken from it. Look here first to see whether a site was used before. *Kind*: `Ankama` = a site of the publisher, `staff blog` = Tot's own blog, `fan site` = has a note in `Community/`, `not used` = a site we chose not to use, `other` = not sorted by us. For the works themselves see [[World of Twelve Sources]].
 
 *Written by `_tools/build_vault.py`. Change the notes, not this page.*
 
@@ -12,11 +12,11 @@ Every web page that the notes cite: 3148 pages on 170 sites. Click a page to ope
 
 | Site | Kind | Our note | Pages cited | Notes that cite it | What we know |
 |---|---|---|---|---|---|
-| [api.dofusdb.fr](https://dofusdb.fr/) | fan site | [[DofusDB]] | [[#api.dofusdb.fr\|858]] | 524 | A fan database of Dofus game data, used by this vault to read Ankama's in-game books and quests. |
+| [api.dofusdb.fr](https://dofusdb.fr/) | fan site | [[DofusDB]] | [[#api.dofusdb.fr\|858]] | 525 | A fan database of Dofus game data, used by this vault to read Ankama's in-game books and quests. |
 | [krosmoz.com](https://www.krosmoz.com/) | Ankama | - | [[#krosmoz.com\|435]] | 113 | - |
 | [dofuswiki.fandom.com](https://dofuswiki.fandom.com/) | fan site | [[Dofus wiki (English)]], [[Dofus wiki (French)]] | [[#dofuswiki.fandom.com\|380]] | 275 | The biggest Dofus wiki, good for quests and in-game books.; A small French Dofus wiki. |
 | [krosmoz.fandom.com](https://krosmoz.fandom.com/) | fan site | [[Krosmoz wiki (English)]], [[Krosmoz wiki (French)]] | [[#krosmoz.fandom.com\|251]] | 636 | A small but well sourced English wiki with a referenced timeline.; The richest fan wiki for story and years; some pages were removed in 2026. |
-| [youtube.com](https://www.youtube.com/) | other | - | [[#youtube.com\|195]] | 59 | - |
+| [youtube.com](https://www.youtube.com/) | other | - | [[#youtube.com\|222]] | 72 | - |
 | [wakfu.com](https://www.wakfu.com/) | Ankama | [[General lore thread]] | [[#wakfu.com\|105]] | 1211 | A pinned English forum thread of 135 pages, 2013 onward, where an Ankama writer answered questions. |
 | [krosarchive.es](https://krosarchive.es/) | other | - | [[#krosarchive.es\|104]] | 71 | - |
 | [wakfu.fandom.com](https://wakfu.fandom.com/) | fan site | [[Wakfu wiki (Fandom English)]], [[Wakfu wiki (Fandom French)]], [[Wakfu wiki (Fandom German)]], [[Wakfu wiki (Fandom Spanish)]] | [[#wakfu.fandom.com\|77]] | 266 | The older Wakfu wiki, kept on Fandom after wiki.gg appeared.; A small French Wakfu wiki.; A small German Wakfu wiki.; A Spanish Wakfu wiki. |
@@ -479,7 +479,7 @@ Every web page that the notes cite: 3148 pages on 170 sites. Click a page to ope
 | [DOFUS book: Junssidor Orders](https://api.dofusdb.fr/documents/693) | [[Nidas]] |
 | [DOFUS book: Ephemeral Thoughts](https://api.dofusdb.fr/documents/711) | [[Meridia]] |
 | [Mummy Nova](https://api.dofusdb.fr/documents/712) | [[Taurs]] |
-| [DOFUS book: The Queen, the Painter and the Princess](https://api.dofusdb.fr/documents/744) | [[Cire Momore]], [[Ephedra]] |
+| [DOFUS book: The Queen, the Painter and the Princess](https://api.dofusdb.fr/documents/744) | [[Ankama Live - The Last Call, 25 years of Ankama]], [[Cire Momore]], [[Ephedra]] |
 | [DOFUS book 750](https://api.dofusdb.fr/documents/750) | [[Dark Vlad]], [[Emerald Dofus]], [[Nomekop]], [[Which Dofus Dark Vlad held]] |
 | [The Turquoise Dofus](https://api.dofusdb.fr/documents/751) | [[Dragon Pig]], [[Soft Oak]], [[Turquoise Dofus]] |
 | [The Crimson Dofus](https://api.dofusdb.fr/documents/752) | [[Crail]], [[Crimson Dofus]], [[Execution of Crail]], [[Minotoror]], [[Who guards the Crimson Dofus]] |
@@ -2327,6 +2327,33 @@ Every web page that the notes cite: 3148 pages on 170 sites. Click a page to ope
 | [YouTube](https://www.youtube.com/watch?v=pBMotHWMox8) | [[Goddess (song)]], [[Waven - Goddess plays on Taur Island]] |
 | [Wakfu S03E11: Oropo](https://www.youtube.com/watch?v=QHTHlXhlCtY&t=555s) | [[Creation of the Eliotropes]], [[Eliotropes]], [[Eliotropes born by accident or older than Xelor's Clock]], [[Oropo]], [[Yugo]] |
 | [YouTube](https://www.youtube.com/watch?v=rvOvNtlnMZA) | [[Goddess (song)]], [[Waven - Goddess plays on Taur Island]] |
+| [Ankama's 25th anniversary show](https://www.youtube.com/watch?v=u7s_nDTlBVQ) | [[Alibert]], [[Ankama Live - The Last Call, 25 years of Ankama]], [[Cire Momore]], [[Cire Momore (webtoon)]], [[Death of Nox]], [[DOFUS (MMORPG)]], [[Ephedra]], [[Nox]], [[Tainela]], [[Waven (TV series)]], [[Welsh & Shedar]] |
+| [Ankama's 25th anniversary show, 17:23](https://www.youtube.com/watch?v=u7s_nDTlBVQ&t=1043s) | [[Ankama Live - The Last Call, 25 years of Ankama]], [[Waven]] |
+| [Ankama's 25th anniversary show, 35:37](https://www.youtube.com/watch?v=u7s_nDTlBVQ&t=2137s) | [[Ankama Live - The Last Call, 25 years of Ankama]], [[Tainela]] |
+| [37:52](https://www.youtube.com/watch?v=u7s_nDTlBVQ&t=2272s) | [[Ankama Live - The Last Call, 25 years of Ankama]] |
+| [43:06](https://www.youtube.com/watch?v=u7s_nDTlBVQ&t=2586s) | [[Ankama Live - The Last Call, 25 years of Ankama]] |
+| [45:59](https://www.youtube.com/watch?v=u7s_nDTlBVQ&t=2759s) | [[Ankama Live - The Last Call, 25 years of Ankama]] |
+| [Ankama's 25th anniversary show, 48:24](https://www.youtube.com/watch?v=u7s_nDTlBVQ&t=2904s) | [[Ankama Live - The Last Call, 25 years of Ankama]], [[DOFUS (MMORPG)]] |
+| [Ankama's 25th anniversary show, 50:49](https://www.youtube.com/watch?v=u7s_nDTlBVQ&t=3049s) | [[Ankama Live - The Last Call, 25 years of Ankama]], [[DOFUS (MMORPG)]] |
+| [1:07:41](https://www.youtube.com/watch?v=u7s_nDTlBVQ&t=4061s) | [[Ankama Live - The Last Call, 25 years of Ankama]] |
+| [1:08:31](https://www.youtube.com/watch?v=u7s_nDTlBVQ&t=4111s) | [[Ankama Live - The Last Call, 25 years of Ankama]] |
+| [Ankama's 25th anniversary show, 6:53](https://www.youtube.com/watch?v=u7s_nDTlBVQ&t=413s) | [[Ankama Live - The Last Call, 25 years of Ankama]], [[Welsh & Shedar]] |
+| [7:45](https://www.youtube.com/watch?v=u7s_nDTlBVQ&t=465s) | [[Ankama Live - The Last Call, 25 years of Ankama]] |
+| [Ankama's 25th anniversary show, 9:21](https://www.youtube.com/watch?v=u7s_nDTlBVQ&t=561s) | [[Ankama Live - The Last Call, 25 years of Ankama]], [[Death of Nox]], [[Nox]], [[Nox's fate after the time rewind]] |
+| [1:37:11](https://www.youtube.com/watch?v=u7s_nDTlBVQ&t=5831s) | [[Ankama Live - The Last Call, 25 years of Ankama]] |
+| [Ankama's 25th anniversary show, 1:40:41](https://www.youtube.com/watch?v=u7s_nDTlBVQ&t=6041s) | [[Ankama Live - The Last Call, 25 years of Ankama]], [[Waven (TV series)]] |
+| [10:40](https://www.youtube.com/watch?v=u7s_nDTlBVQ&t=640s) | [[Ankama Live - The Last Call, 25 years of Ankama]] |
+| [2:03:37](https://www.youtube.com/watch?v=u7s_nDTlBVQ&t=7417s) | [[Ankama Live - The Last Call, 25 years of Ankama]] |
+| [2:17:44](https://www.youtube.com/watch?v=u7s_nDTlBVQ&t=8264s) | [[Ankama Live - The Last Call, 25 years of Ankama]] |
+| [Ankama's 25th anniversary show, 2:21:15](https://www.youtube.com/watch?v=u7s_nDTlBVQ&t=8475s) | [[Ankama Live - The Last Call, 25 years of Ankama]], [[Welsh & Shedar]] |
+| [2:21:40](https://www.youtube.com/watch?v=u7s_nDTlBVQ&t=8500s) | [[Ankama Live - The Last Call, 25 years of Ankama]] |
+| [2:23:25](https://www.youtube.com/watch?v=u7s_nDTlBVQ&t=8605s) | [[Ankama Live - The Last Call, 25 years of Ankama]] |
+| [2:25:00](https://www.youtube.com/watch?v=u7s_nDTlBVQ&t=8700s) | [[Ankama Live - The Last Call, 25 years of Ankama]] |
+| [Ankama's 25th anniversary show, 15:28](https://www.youtube.com/watch?v=u7s_nDTlBVQ&t=928s) | [[Ankama Live - The Last Call, 25 years of Ankama]], [[Cire Momore]], [[Cire Momore (webtoon)]], [[Ephedra]] |
+| [Ankama's 25th anniversary show, 15:41](https://www.youtube.com/watch?v=u7s_nDTlBVQ&t=941s) | [[Alibert]], [[Ankama Live - The Last Call, 25 years of Ankama]] |
+| [Ankama's 25th anniversary show, 15:44](https://www.youtube.com/watch?v=u7s_nDTlBVQ&t=944s) | [[Ankama Live - The Last Call, 25 years of Ankama]], [[Nox]] |
+| [16:00](https://www.youtube.com/watch?v=u7s_nDTlBVQ&t=960s) | [[Ankama Live - The Last Call, 25 years of Ankama]] |
+| [2:40:29](https://www.youtube.com/watch?v=u7s_nDTlBVQ&t=9629s) | [[Ankama Live - The Last Call, 25 years of Ankama]] |
 | [YouTube](https://www.youtube.com/watch?v=vWSGUfV3vT4) | [[Waven - A horned band plays in the rift of Albuera]] |
 | [YouTube](https://www.youtube.com/watch?v=wjwJFbGPuI8) | [[Waven - Green Katy sings in Amakna]] |
 | [YouTube: Ankama Live DOFUS Retro FAQ](https://www.youtube.com/watch?v=wk3yW376saM) | [[Dofus Retro]] |

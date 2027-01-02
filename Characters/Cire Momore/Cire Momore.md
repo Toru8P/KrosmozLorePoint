@@ -76,6 +76,8 @@ It was made to protect the treasure and comes from the madness of the queen. Tho
 | 10 | Breaks the lance of a [[Forgelances\|Forgelance]] near [[Astrub]] and takes his brother Dayd. It pays no attention to the other one | [[Cire Momore]], [[Klimti Swood]], Dayd Swood | A smith guesses that Dayd had touched its treasure | Unknown | official | [Forgenews #1: The Stranger, WAKFU news of 22 September 2022](https://www.wakfu.com/en/mmorpg/news/announcements/1512468-forgenews-1-stranger) |
 | 11 | People know it from a nursery rhyme that scares children. A witness saw a purplish glow and a candle where its head should be | [[Cire Momore]], [[Klimti Swood]] | Unknown | Unknown | official | [Forgenews #2: The Blacksmith, WAKFU news of 26 October 2022](https://www.wakfu.com/en/mmorpg/news/announcements/1523706-forgenews-2-blacksmith) |
 | 12 | Stands above the channel of the cave with a red stain on its chest when [[Reska]] flees the island | [[Cire Momore]], [[Reska]] | Her guild had come for the treasure | Seven years before the story of [[Forgenews]] | official | [Forgenews #4: The Survivor, WAKFU news of 1 December 2022](https://www.wakfu.com/en/mmorpg/news/announcements/1552478-forgenews-4-survivor) |
+| 13 | Under the armour hides Lysmée, a princess | [[Cire Momore]], Lysmée | Unknown | Unknown | staff | [Ankama's 25th anniversary show, 15:28](https://www.youtube.com/watch?v=u7s_nDTlBVQ&t=928s), a quiz on Ankama's webtoons |
+| 14 | Queen [[Ephedra]] has a daughter, Princess Lysmea | [[Ephedra]], Lysmea | Unknown | Unknown | official | [DOFUS book: The Queen, the Painter and the Princess](https://api.dofusdb.fr/documents/744) (DOFUS book, via DofusDB) |
 
 ## Documents
 
@@ -87,7 +89,7 @@ Books, diaries and other papers in the games.
 
 ## Names and translations
 
-None found.
+The show writes Lysmée, in French. The DOFUS book writes Lysmea, in English. That both are the same princess is our conclusion from the name, the title and the tale. The show does not name her mother.
 
 ## Changes by version
 
@@ -103,7 +105,7 @@ None found.
 
 ## Not known
 
-- What is inside the armour.
+- How Lysmée came to be inside the armour. The quiz that says so gives no reason.
 - Who the prince of the legend is.
 
 ## Sources
@@ -117,3 +119,4 @@ None found.
 - [Forgenews #1: The Stranger, WAKFU news of 22 September 2022](https://www.wakfu.com/en/mmorpg/news/announcements/1512468-forgenews-1-stranger)
 - [Forgenews #2: The Blacksmith, WAKFU news of 26 October 2022](https://www.wakfu.com/en/mmorpg/news/announcements/1523706-forgenews-2-blacksmith)
 - [Forgenews #4: The Survivor, WAKFU news of 1 December 2022](https://www.wakfu.com/en/mmorpg/news/announcements/1552478-forgenews-4-survivor)
+- [Ankama's 25th anniversary show](https://www.youtube.com/watch?v=u7s_nDTlBVQ), see [[Ankama Live - The Last Call, 25 years of Ankama]]

@@ -54,10 +54,11 @@ With a great army she used a time of mourning among the [[Stubbyobs]] to rob the
 | 6 | Ephedra meant Lysmea to marry a governor of Astrub City and bear an heir | [[Ephedra]], Lysmea | To get a descendant, a son Ephedra could shape in her own image | Unknown | official | [DOFUS book: The Queen, the Painter and the Princess](https://api.dofusdb.fr/documents/744) (DOFUS book, via DofusDB) |
 | 7 | The tale says Ephedra made a pact with Itspi, a monster from Externam, gathered the souls required, and burned her soldiers so none could reveal her riches | [[Ephedra]], Itspi | To keep her treasure forever | Unknown | official | [DOFUS book: The Queen, the Painter and the Princess](https://api.dofusdb.fr/documents/744) (DOFUS book, via DofusDB) |
 | 8 | Lysmea tried to poison her mother with belladonna at a banquet with Gustav's help, but a bow wow drank it and Ephedra unmasked them | Lysmea, Gustav, [[Ephedra]] | Lysmea was desperate at her mother's plans for her | Unknown | official | [DOFUS book: The Queen, the Painter and the Princess](https://api.dofusdb.fr/documents/744) (DOFUS book, via DofusDB) |
+| 9 | A princess called Lysmée hides under the armour of [[Cire Momore]]. The show does not name her mother | Lysmée, [[Cire Momore]] | Unknown | Unknown | staff | [Ankama's 25th anniversary show, 15:28](https://www.youtube.com/watch?v=u7s_nDTlBVQ&t=928s), a quiz on Ankama's webtoons |
 
 ## Names and translations
 
-None found.
+That Lysmée and the daughter Lysmea are the same princess is our conclusion from the name. See [[Cire Momore]].
 
 ## Changes by version
 
@@ -81,3 +82,4 @@ None found.
 - WAKFU 1.80 game text, talk of Berylbell Copperbeard and a talk about Berylbell Copperbeard ([WAKFU](https://www.wakfu.com/))
 - WAKFU 1.80 game text, a talk about Ephedra ([WAKFU](https://www.wakfu.com/))
 - [DOFUS book: The Queen, the Painter and the Princess](https://api.dofusdb.fr/documents/744) (DOFUS book, via DofusDB)
+- [Ankama's 25th anniversary show](https://www.youtube.com/watch?v=u7s_nDTlBVQ), see [[Ankama Live - The Last Call, 25 years of Ankama]]

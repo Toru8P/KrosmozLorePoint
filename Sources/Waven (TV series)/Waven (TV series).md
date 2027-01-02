@@ -47,6 +47,8 @@ A magical cataclysm has drowned most of the land and wiped the memory of the few
 - The cataclysm took the survivors' memories.
 - A new captain heroine of the [[Waven]] era.
 
+Ankama says that the series was made for adults from the start, while [[Wakfu (TV series)|Wakfu]] was first meant for children. The first episode was shown in Annecy in 2026 ([Ankama's 25th anniversary show, 1:40:41](https://www.youtube.com/watch?v=u7s_nDTlBVQ&t=6041s)).
+
 ## Parts
 
 | # | Title (EN) | Title (FR) | Released | What happens | Links |
@@ -71,3 +73,4 @@ Release date, titles and in-world year.
 ## Sources
 
 - [Ankama Animations: Waven](https://www.ankama.com/en/animations/project-waven)
+- [Ankama's 25th anniversary show](https://www.youtube.com/watch?v=u7s_nDTlBVQ), see [[Ankama Live - The Last Call, 25 years of Ankama]]

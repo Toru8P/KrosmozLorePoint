@@ -6,6 +6,12 @@ type: doc
 
 What is new in the vault, the newest first. Big additions are summed up here. The notes themselves hold the details.
 
+## 2 January 2027
+
+- **A princess in the armour:** in [[Ankama Live - The Last Call, 25 years of Ankama|Ankama's 25th anniversary show]], Ankama says who hides under the armour of [[Cire Momore]]: a princess called Lysmée. Our page had this as an open question.
+- **More from the show:** [[Alibert]] once had a lover called Gustavio. [[Nox]] turned real adventurers into puppets, and Ankama says again that he turns to ashes on the graves of his family.
+- **Old names:** [[DOFUS (MMORPG)|DOFUS]] was once called Arty Slot: Duel, Arty's World and Sortilej. [[Tainela]] lay beside the mountain of the Cracklers before it was moved.
+
 ## 1 January 2027
 
 - **DOFUS of August 2012, and notes in Russian:** we read all texts of version 2.7.6, in French, English and Russian. 32 characters have new pages, among them wanted people such as [[Nomarow Transplent]], [[Musha the Oni]] and [[Mister Penguin]], and about 100 speakers who had no name now have one. 15 paintings show the gods, 22 wanted posters and some drawings from books inside the game stand on the pages of their people, and two maps show the [[Map of the World of Twelve in 2012 (DOFUS)|World of Twelve]] and [[Map of Incarnam in 2012 (DOFUS)|Incarnam]] in 2012. 239 quests that tell a story have their own pages, with the reason, the task and how it ends, such as [[Nowa's Ark (quest)|Nowa's Ark]], or [[See Dark Vlad and Live (quest)|the question to Dark Vlad]] that shows which Dofus he guards. The pages of places now say which music played there. [[DOFUS in Russian (Mail.Ru)]] explains the jokes in the official Russian text. All 239 of these quests and 45 other notes can be read in Russian, and the quest list shows these quests in Russian too.

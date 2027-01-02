@@ -57,7 +57,7 @@ The French text also calls it Berceau, which means cradle.
 
 ## Changes by version
 
-None found.
+In the early DOFUS, Tainela lay to the left of the mountain of the Cracklers. Later it was moved north of [[Astrub]] ([Ankama's 25th anniversary show, 35:37](https://www.youtube.com/watch?v=u7s_nDTlBVQ&t=2137s)).
 
 ## Canon conflicts
 
@@ -75,3 +75,4 @@ None found.
 
 - [DOFUS](https://www.dofus.com/): texts of the game client of version 1.24, July 2008
 - DOFUS 2.7.6 (August 2012), list of areas and their music (game files, no web page)
+- [Ankama's 25th anniversary show](https://www.youtube.com/watch?v=u7s_nDTlBVQ), see [[Ankama Live - The Last Call, 25 years of Ankama]]
